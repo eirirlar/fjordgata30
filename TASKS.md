@@ -1497,9 +1497,9 @@ Parallelt, utenfor denne tasken: press byggesakskontoret på rammetillatelse, og
 
 #### I. Utsendelsesmappe — mønster for brev + vedlegg som PDF
 
-Når et brev med flere vedlegg skal sendes til en ekstern mottaker (Sivilombudet, DSB, Namsfogden, bank m.fl.), samles sluttpakka i en **midlertidig utsendelsesmappe** under `tmp/utsendelser/`. Hele `tmp/` er gitignored — innholdet skal ikke committes til repo.
+Når et brev med flere vedlegg skal sendes til en ekstern mottaker (Sivilombudet, DSB, Namsfogden, bank m.fl.), samles sluttpakka i en **midlertidig utsendelsesmappe** under `temp/utsendelser/`. Hele `temp/` er gitignored — innholdet skal ikke committes til repo.
 
-**Mappenavn:** `tmp/utsendelser/<kortnavn>_<YYYY-MM-DD>/` (f.eks. `tmp/utsendelser/sivilombudet_klage_2026-10-06/`).
+**Mappenavn:** `temp/utsendelser/<kortnavn>_<YYYY-MM-DD>/` (f.eks. `temp/utsendelser/sivilombudet_klage_2026-10-06/`).
 
 **Innhold:**
 
@@ -1512,7 +1512,7 @@ Når et brev med flere vedlegg skal sendes til en ekstern mottaker (Sivilombudet
 PDF-ene genereres med pandoc + xelatex etter standardoppsettet dokumentert i `README.md` seksjon 3.3. Kilde-dokumenter som .md eller .txt konverteres direkte:
 
 ```bash
-pandoc <kilde>.md -o tmp/utsendelser/<mappe>/<nn>_<beskrivelse>.pdf \
+pandoc <kilde>.md -o temp/utsendelser/<mappe>/<nn>_<beskrivelse>.pdf \
   --pdf-engine=xelatex \
   -V documentclass=scrartcl \
   -V geometry:margin=1in \
@@ -1522,7 +1522,7 @@ pandoc <kilde>.md -o tmp/utsendelser/<mappe>/<nn>_<beskrivelse>.pdf \
 
 Dokumenter som ikke finnes som .md/.txt i repoet (f.eks. originale brev mottatt som PDF fra motpart, uttalelser fra Lovdata/Sivilombudet) brukes i original-form istedenfor regenerert PDF. Grunn: motpartens original er beviset — en regenerert pandoc-PDF har ikke samme bevisverdi. Hvis originalen ikke er tilgjengelig lokalt, flagg det i chat før utsending slik at brukeren selv henter kopien.
 
-**Rydding:** Mappen slettes etter at utsendelsen er sendt — alt varig innhold ligger allerede i repoet som .md-kilder. `tmp/` er gitignored for å hindre at mellomfiler eller sensitive brev følger med en commit ved uhell.
+**Rydding:** Mappen slettes etter at utsendelsen er sendt — alt varig innhold ligger allerede i repoet som .md-kilder. `temp/` er gitignored for å hindre at mellomfiler eller sensitive brev følger med en commit ved uhell.
 
 ---
 
@@ -4280,7 +4280,7 @@ Søknaden om frafall av påløpt tvangsmulkt (sendt 08.10.2026, `leveranser/bran
 - Prinsipalt: fullt innsyn i rutinen.
 - Subsidiært: innsyn i de deler av rutinen som angir kriterier for skjønnsutøvelse (resten kan sladdes).
 
-**Form:** Formelt brev + PDF, sendes postmottak@dsb.no (med kopi postmottak@jd.dep.no). Nummerert vedleggsmappe etter samme mønster som DSB-søknaden: avslagsbrevet og den opprinnelige søknaden som vedlegg. Brev-PDF og vedlegg samles i `tmp/utsendelser/dsb_klage_innsyn_<dato>/` før utsending.
+**Form:** Formelt brev + PDF, sendes postmottak@dsb.no (med kopi postmottak@jd.dep.no). Nummerert vedleggsmappe etter samme mønster som DSB-søknaden: avslagsbrevet og den opprinnelige søknaden som vedlegg. Brev-PDF og vedlegg samles i `temp/utsendelser/dsb_klage_innsyn_<dato>/` før utsending.
 
 **Avhengigheter:** Verbatim-tekst for offentleglova §§ 14, 11 og 32 finnes i `bakgrunn/lovverk/`. Rettleiar til offentleglova (G-2009-419) punkt 7.2.5–7.2.6 lastet ned 10.11.2026 i `bakgrunn/lovverk/rettleiar_offentleglova_2010.pdf` og `bakgrunn/lovverk/rettleiar_offentleglova_2010_punkt_7_2.md` (verbatim excerpt med note om bokstav-nummerendring 2010 → nå).
 
@@ -4314,7 +4314,7 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 
 **Krav:**
 
-- **K1 – Bildemappa i repoet.** `bilder_dir` endres fra `../temp/bilder` til `temp/bilder`, både i `config.json` og i standardverdien i `scripts/config.py`. `temp/` legges i `.gitignore`. Mappa `tmp/` er allerede ignorert, men har en annen bruk og skal ikke blandes. Det som ligger i `../temp/bilder/` nå (zip, `extracted/`, `processed/`, `.zip_hashes.json`) flyttes med `cp -p` eller `mv` slik at filene beholder datoene sine. Flyttingen skjer utenfor prosjektmappen og krever eksplisitt ja fra brukeren. Gammel mappe slettes ikke uten et eget ja.
+- **K1 – Bildemappa i repoet.** `bilder_dir` endres fra `../temp/bilder` til `temp/bilder`, både i `config.json` og i standardverdien i `scripts/config.py`. `temp/` legges i `.gitignore`. Mappa `tmp/` hadde opprinnelig en annen bruk, men er senere (2026-11-29) slått sammen med `temp/`; `tmp/` finnes ikke lenger, og utsendelsesmapper ligger under `temp/utsendelser/`. Det som ligger i `../temp/bilder/` nå (zip, `extracted/`, `processed/`, `.zip_hashes.json`) flyttes med `cp -p` eller `mv` slik at filene beholder datoene sine. Flyttingen skjer utenfor prosjektmappen og krever eksplisitt ja fra brukeren. Gammel mappe slettes ikke uten et eget ja.
 - **K2 – Drive-mappene i config.** `config.json` får listen `drive_folders`. Etiketten er `bilder<N>`, der N er plassen i listen, regnet fra 1. Etiketten utledes av rekkefølgen og lagres derfor ikke som eget felt:
   ```json
   {
