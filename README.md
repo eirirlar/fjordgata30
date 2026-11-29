@@ -10,7 +10,7 @@ Denne README-en er en lenkeindeks til dokumentasjonen under `docs/` + en rask op
 |---|---|
 | [`docs/oppsett.md`](docs/oppsett.md) | Førstegangsoppsett per maskin: `uv`, bildescoring-venv, Pandoc, WhisperX |
 | [`docs/aktivering.md`](docs/aktivering.md) | Aktivering per nytt terminalvindu |
-| [`docs/bildescoring.md`](docs/bildescoring.md) | Bruk av bildescoring-pipelinen |
+| [`docs/bildescoring.md`](docs/bildescoring.md) | Bruk av bildescoring-pipelinen, inkl. henting fra Google Drive (`fetch_images.py`) |
 | [`docs/transkribering.md`](docs/transkribering.md) | Transkribering av lydopptak med WhisperX |
 | [`docs/dokumentkonvertering.md`](docs/dokumentkonvertering.md) | Pandoc → docx/pdf med mermaid-diagrammer |
 | [`docs/analyseverktoy.md`](docs/analyseverktoy.md) | Arealoversikt, konkurranseanalyse, PDF-tegninger |
@@ -24,7 +24,7 @@ Prosjektet dekker fire arbeidsverktøy:
 
 | Verktøy | Formål | Miljø |
 |---|---|---|
-| Bildescoring | Automatisk kvalitetsscoring av arbeidsbilder | Windows (Git Bash / PowerShell) eller Linux |
+| Bildescoring | Henting av arbeidsbilder fra Google Drive og automatisk kvalitetsscoring | Windows (Git Bash / PowerShell) eller Linux |
 | Dokumentkonvertering | Markdown → docx/pdf med mermaid-diagrammer | Windows (Git Bash anbefalt) eller Linux |
 | Transkribering | Lydopptak → tidsstemplet undertekst med taler-ID | **WSL2/Linux** (ikke Windows direkte) |
 | Analyseverktøy | Arealoversikt, konkurransepriser, PDF-tegninger | Windows eller Linux (`uv run`) |

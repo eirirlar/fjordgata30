@@ -10,3 +10,5 @@ bank/*.pdf
 leveranser/*.pdf
 tmp/
 tmp_lovdata/
+temp/
+secrets/

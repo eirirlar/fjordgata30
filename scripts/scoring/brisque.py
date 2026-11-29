@@ -10,7 +10,7 @@ Standalone – ett bilde:
     python3 scripts/scoring/brisque.py <bildefil>
 
 Rekalibrering:
-    find ../temp/bilder/processed -name "*.jpg" | \
+    find temp/bilder/processed -name "*.jpg" | \
         python3 scripts/scoring/brisque.py --recalibrate
 """
 

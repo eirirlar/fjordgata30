@@ -1,3 +1,7 @@
 {
-  "bilder_dir": "../temp/bilder"
+  "bilder_dir": "temp/bilder",
+  "drive_folders": [
+    "https://drive.google.com/drive/u/1/folders/1QFywd-urP-M05tEtHsiT2FpoajxeFnli",
+    "https://drive.google.com/drive/u/1/folders/1ADjFlJn0IKXlC_GGBzE1wizdkqFkbi5f"
+  ]
 }

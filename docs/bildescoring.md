@@ -1,8 +1,17 @@
 # Bildescoring
 
-Pipelinen tar .zip-arkiver fra `../temp/bilder/`, prosesserer bildene, scorer dem med flere modeller, kalibrerer mot manuelle ratings, og produserer en samlet score per bilde. Se [Dataflyt](referanse.md#dataflyt) for oversikt.
+Pipelinen henter bilder fra Google Drive til `temp/bilder/` (git-ignorert, satt i `config.json`), prosesserer bildene, scorer dem med flere modeller, kalibrerer mot manuelle ratings, og produserer en samlet score per bilde. Se [Dataflyt](referanse.md#dataflyt) for oversikt.
 
-**Manuelt steg:** Legg .zip-arkiver fra Google Drive i `../temp/bilder/` før du kjører pipelinen.
+**Første steg – hent nye bilder fra Drive:**
+
+```bash
+uv run scripts/fetch_images.py --dry-run   # vis hva som hentes
+uv run scripts/fetch_images.py             # hent
+```
+
+Drive-mappene står i `config.json` under `drive_folders`. Mappe nummer N i listen hentes, med undermapper, til `temp/bilder/extracted/bilder<N>/`. Nye mapper legges til **sist** i listen, ellers skifter etikettene. Bare bildefiler hentes. Henteloggen `temp/bilder/.drive_sync.json` husker siste hentetidspunkt per mappe, så neste kjøring bare henter det som er lastet opp eller endret på Drive siden sist. Første gang (tom logg) er startdatoen nedlastingstidspunktet i navnet på nyeste `drive-download-*.zip` i `temp/bilder/`, minus 28 dager. Flagg: `--since YYYY-MM-DD` (overstyr startdato), `--folder bilder1`, `--force`, `--full` (list alt og meld filer fjernet fra Drive som `GONE`; lokale filer slettes aldri). Innlogging: se [oppsett.md § 1.2](oppsett.md#12-bildescoring).
+
+Zip-arkiver lagt manuelt i `temp/bilder/` behandles fortsatt som før.
 
 Alle scriptene i denne seksjonen forutsetter at riktig venv er **aktivert** (se [aktivering.md § 2.1](aktivering.md#21-bildescoring)): `.venv-win` på Windows, `.venv-linux` i WSL2/Linux. Etter aktivering er `python`-kommandoen den samme uansett plattform.
 
@@ -25,10 +34,13 @@ Alle enkeltsteg-kommandoer forutsetter aktivert venv (`.venv-win` eller `.venv-l
 **1. Prosessere bilder**
 
 ```bash
-python scripts/process_images.py
+python scripts/process_images.py            # i aktivert venv
+uv run scripts/process_images.py --dry-run  # alternativ uten venv; uv henter Pillow
 ```
 
-Pakker ut `.zip`-arkiver fra `../temp/bilder/` og konverterer til prosesserte JPEG (~500 kB). Utpakkede originaler: `../temp/bilder/extracted/`. Prosesserte bilder: `../temp/bilder/processed/`. Idempotent – hopper over bilder som allerede er prosessert.
+Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
+
+Navngiving er stabil: `processed/.source_hashes.json` kobler sjekksummen til hver original med filnavnet i `processed/`, så en original som er behandlet før, hoppes over. Nye bilder i samme sekund som et eksisterende får neste ledige løpenummer, og nye bilder uten dato får neste ledige `UNPARSABLE_DATE`-nummer. Dato leses fra EXIF (Pillow, deretter ImageMagick for HEIC), ellers fra zip-metadata eller Drive. Begrensning: sjekksummen kan bare sammenlignes mellom originaler. Et gammelt bilde der originalen ikke lenger ligger i `extracted/`, og som hentes på nytt (f.eks. med eldre `--since`), kan bli dobbelt hvis det har løpenummer eller mangler dato.
 
 **2. Råscore bilder – sharpness, exposure, BRISQUE, MUSIQ**
 
