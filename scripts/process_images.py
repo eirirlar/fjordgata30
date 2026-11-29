@@ -1,31 +1,48 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["pillow"]
+# ///
 """
 Bildeprosessering for Fjordgata 30.
 
-Pakker ut .zip-arkiver fra ../temp/bilder/ til ../temp/bilder/extracted/,
-konverterer bilder til JPEG med ~500kB målstørrelse, og lagrer med
-dato-basert filnavn (YYYYMMDD_HHMMSS.jpg) i ../temp/bilder/processed/.
+Pakker ut .zip-arkiver fra <bilder_dir>/ til <bilder_dir>/extracted/, tar med
+bilder hentet fra Google Drive (extracted/bilder<N>/, se fetch_images.py),
+konverterer til JPEG med ~500kB målstørrelse, og lagrer med dato-basert
+filnavn (YYYYMMDD_HHMMSS.jpg) i <bilder_dir>/processed/. bilder_dir står i
+config.json (standard temp/bilder).
 
-Kjøres fra prosjektmappen:
-    python3 scripts/process_images.py
+Navngiving er stabil mellom kjøringer: processed/.source_hashes.json kobler
+sjekksummen (SHA256) til hver original med filnavnet i processed/. En original
+som er behandlet før, hoppes over. Et nytt bilde med samme sekund som et
+eksisterende får neste ledige løpenummer (_001, _002), og et nytt bilde uten
+dato får neste ledige UNPARSABLE_DATE-nummer. Eksisterende navn gis aldri til
+et annet bilde. Kjente begrensninger: et gammelt bilde der originalen ikke
+lenger ligger i extracted/, og som lastes ned på nytt, kan bli dobbelt hvis det
+har løpenummer eller mangler dato.
+
+Kjøres fra prosjektmappen (uv lager eget miljø med Pillow):
+    uv run scripts/process_images.py [--dry-run]
+ImageMagick må være installert (magick på Windows, convert på Linux).
 """
 
 import hashlib
 import json
 import math
 import os
+import re
+import shutil
 import subprocess
 import sys
 import zipfile
-from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 try:
     from PIL import Image
     from PIL.ExifTags import TAGS
 except ImportError:
-    print("FEIL: Pillow er ikke installert. Kjør: pip install Pillow")
+    print("FEIL: Pillow er ikke installert. Se docs/oppsett.md.")
     sys.exit(1)
 
 import config as _cfg
@@ -33,10 +50,14 @@ BILDER_DIR    = _cfg.BILDER_DIR
 EXTRACTED_DIR = _cfg.EXTRACTED_DIR
 PROCESSED_DIR = _cfg.PROCESSED_DIR
 
-IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".heic", ".tiff", ".tif", ".bmp", ".webp", ".raw", ".cr2", ".nef", ".arw"}
+IMAGE_SUFFIXES = _cfg.IMAGE_SUFFIXES
 JPEG_QUALITY = 85
 TARGET_BYTES = 500 * 1024
 HASH_CACHE   = EXTRACTED_DIR / ".zip_hashes.json"
+SOURCE_HASHES = PROCESSED_DIR / ".source_hashes.json"
+UNPARSABLE   = re.compile(r"^UNPARSABLE_DATE_(\d+)\.jpg$")
+# On Windows, "convert" is a system tool (FAT→NTFS); ImageMagick 7 is "magick".
+IMAGEMAGICK  = ["magick"] if shutil.which("magick") else ["convert"]
 
 
 def _sha256(path: Path) -> str:
@@ -117,39 +138,144 @@ def get_exif_datetime(path: Path) -> datetime | None:
         return None
 
 
-def get_image_datetime(path: Path, zip_dates: dict[Path, datetime]) -> datetime | None:
-    """Prioritet: EXIF → ZipInfo-dato. Returnerer None hvis ingen kilde finnes."""
-    return get_exif_datetime(path) or zip_dates.get(path)
+def get_exif_datetime_magick(path: Path) -> datetime | None:
+    """EXIF DateTimeOriginal via ImageMagick, for formats Pillow cannot read (HEIC, RAW)."""
+    try:
+        identify = ["magick", "identify"] if IMAGEMAGICK == ["magick"] else ["identify"]
+        result = subprocess.run(identify + ["-format", "%[EXIF:DateTimeOriginal]", f"{path}[0]"],
+                                capture_output=True, text=True, timeout=60)
+        value = result.stdout.strip()
+        return datetime.strptime(value, "%Y:%m:%d %H:%M:%S") if value else None
+    except Exception:
+        return None
 
 
-def build_filename_map(images: list[Path], zip_dates: dict[Path, datetime]) -> dict[Path, str]:
-    """
-    Tildel destinasjonsfilnavn.
-    - Med dato: YYYYMMDD_HHMMSS.jpg (kollisjon: _001, _002 osv.)
-    - Uten dato: UNPARSABLE_DATE_001.jpg, _002.jpg osv.
-    Sorteres nyeste først; filer uten dato havner til slutt.
-    """
-    images_sorted = sorted(
-        images,
-        key=lambda p: get_image_datetime(p, zip_dates) or datetime.min,
-        reverse=True,
-    )
+def load_drive_dates() -> dict[Path, datetime]:
+    """Fallback dates for files fetched from Drive: photo time from Drive, else upload time (local time)."""
+    if not _cfg.DRIVE_SYNC_FILE.exists():
+        return {}
+    log = json.loads(_cfg.DRIVE_SYNC_FILE.read_text(encoding="utf-8"))
+    dates: dict[Path, datetime] = {}
+    for folder in log.get("folders", {}).values():
+        for info in folder.get("files", {}).values():
+            dt = None
+            if info.get("imageTime"):
+                try:
+                    dt = datetime.strptime(info["imageTime"], "%Y:%m:%d %H:%M:%S")
+                except ValueError:
+                    dt = None
+            if dt is None and info.get("createdTime"):
+                utc = datetime.fromisoformat(info["createdTime"].replace("Z", "+00:00"))
+                dt = utc.astimezone().replace(tzinfo=None)
+            if dt:
+                dates[BILDER_DIR / info["path"]] = dt
+    return dates
 
-    used: defaultdict[str, int] = defaultdict(int)
+
+def get_image_datetime(path: Path, fallback_dates: dict[Path, datetime]) -> datetime | None:
+    """Prioritet: EXIF (Pillow, så ImageMagick) → ZipInfo-dato / Drive-dato. None hvis ingen kilde finnes."""
+    return get_exif_datetime(path) or get_exif_datetime_magick(path) or fallback_dates.get(path)
+
+
+def _load_source_hashes() -> dict | None:
+    if SOURCE_HASHES.exists():
+        return json.loads(SOURCE_HASHES.read_text(encoding="utf-8"))
+    return None
+
+
+def _save_source_hashes(data: dict) -> None:
+    PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+    SOURCE_HASHES.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def _cached_sha256(path: Path, by_path: dict) -> str:
+    """SHA256 of a file, cached on (size, mtime) so unchanged originals are not read again."""
+    st = path.stat()
+    key = path.relative_to(BILDER_DIR).as_posix()
+    cached = by_path.get(key)
+    if cached and cached[0] == st.st_size and abs(cached[1] - st.st_mtime) < 1.0:
+        return cached[2]
+    h = _sha256(path)
+    by_path[key] = [st.st_size, st.st_mtime, h]
+    return h
+
+
+def legacy_filename_map(images_sorted: list[Path], dates: dict[Path, datetime | None]) -> dict[Path, str]:
+    """Navngivingen fra før sjekksum-registeret: løpenummer telles per original, også for like kopier."""
+    used: dict[str, int] = {}
     result: dict[Path, str] = {}
     unparsable = 0
     for path in images_sorted:
-        dt = get_image_datetime(path, zip_dates)
+        dt = dates[path]
         if dt is None:
             unparsable += 1
             result[path] = f"UNPARSABLE_DATE_{unparsable:03d}.jpg"
         else:
             base = dt.strftime("%Y%m%d_%H%M%S")
-            n = used[base]
-            used[base] += 1
+            n = used.get(base, 0)
+            used[base] = n + 1
             result[path] = f"{base}.jpg" if n == 0 else f"{base}_{n:03d}.jpg"
     return result
 
+
+def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
+                   state: dict, bootstrap: bool) -> list[tuple[Path, str, bool]]:
+    """
+    Tildel destinasjonsfilnavn. Returnerer (original, filnavn, skal_konverteres).
+
+    - Original med kjent sjekksum: samme filnavn som før, konverteres ikke.
+    - Med dato: YYYYMMDD_HHMMSS.jpg, ved kollisjon _001, _002 osv. Et navn som
+      finnes i processed/ uten å være knyttet til en annen original, overtas
+      (samme oppførsel som før sjekksum-registeret fantes).
+    - Uten dato: neste ledige UNPARSABLE_DATE-nummer.
+    Ved bootstrap (første kjøring uten sjekksum-registeret) brukes først den
+    gamle navngivingen over originalene i extracted/ (legacy_filename_map), slik
+    at eksisterende filer i processed/ kobles til riktig original.
+    Sorteres nyeste først; filer uten dato havner til slutt (som før).
+    """
+    by_hash: dict[str, str] = state["by_hash"]
+    by_path: dict = state["by_path"]
+    existing = {p.name for p in PROCESSED_DIR.glob("*.jpg")} if PROCESSED_DIR.exists() else set()
+    claimed = set(by_hash.values())
+    unparsable_numbers = [int(m.group(1)) for n in existing | claimed if (m := UNPARSABLE.match(n))]
+    next_unparsable = max(unparsable_numbers, default=0) + 1
+
+    dates = {p: get_image_datetime(p, fallback_dates) for p in images}
+    images_sorted = sorted(images, key=lambda p: dates[p] or datetime.min, reverse=True)
+    legacy: dict[Path, str] = {}
+    if bootstrap:
+        # The old naming read EXIF with Pillow only (no HEIC), then the zip date.
+        old_dates = {p: get_exif_datetime(p) or fallback_dates.get(p) for p in images}
+        legacy = legacy_filename_map(sorted(images, key=lambda p: old_dates[p] or datetime.min, reverse=True),
+                                     old_dates)
+
+    plan: list[tuple[Path, str, bool]] = []
+    for path in images_sorted:
+        h = _cached_sha256(path, by_path)
+        if h in by_hash:
+            plan.append((path, by_hash[h], False))
+            continue
+        dt = dates[path]
+        name, convert = None, True
+        old = legacy.get(path)
+        if old and old in existing and old not in claimed:
+            name, convert = old, False
+        elif dt is None:
+            name = f"UNPARSABLE_DATE_{next_unparsable:03d}.jpg"
+            next_unparsable += 1
+        else:
+            base = dt.strftime("%Y%m%d_%H%M%S")
+            n = 0
+            while True:
+                candidate = f"{base}.jpg" if n == 0 else f"{base}_{n:03d}.jpg"
+                if candidate not in claimed:
+                    name, convert = candidate, candidate not in existing
+                    break
+                n += 1
+        by_hash[h] = name
+        claimed.add(name)
+        plan.append((path, name, convert))
+    return plan
 
 def convert_to_jpeg(src: Path, dst: Path) -> bool:
     """
@@ -159,7 +285,7 @@ def convert_to_jpeg(src: Path, dst: Path) -> bool:
     Bildene forstørres aldri.
     """
     def run_convert(extra_args: list[str]) -> bool:
-        cmd = ["convert", str(src), "-auto-orient"] + extra_args + ["-quality", str(JPEG_QUALITY), str(dst)]
+        cmd = IMAGEMAGICK + [str(src), "-auto-orient"] + extra_args + ["-quality", str(JPEG_QUALITY), str(dst)]
         result = subprocess.run(cmd, capture_output=True, text=True)
         if result.returncode != 0:
             print(f"    FEIL: {result.stderr.strip()}")
@@ -180,18 +306,22 @@ def convert_to_jpeg(src: Path, dst: Path) -> bool:
 
 
 def main() -> None:
+    dry_run = "--dry-run" in sys.argv[1:]
     if not BILDER_DIR.exists():
         print(f"FEIL: Mappen finnes ikke: {BILDER_DIR}")
-        print("Legg .zip-filer i ../temp/bilder/ og prøv igjen.")
+        print("Hent bilder med scripts/fetch_images.py, eller legg .zip-filer i bilder_dir (config.json).")
         sys.exit(1)
 
     print(f"Inndata:   {BILDER_DIR}")
     print(f"Utpakket:  {EXTRACTED_DIR}")
     print(f"Resultat:  {PROCESSED_DIR}")
+    if dry_run:
+        print("Tørrkjøring: ingenting konverteres eller lagres.")
     print()
 
     print("=== Steg 1: Pakk ut zip-arkiver ===")
-    zip_dates = extract_zips()
+    fallback_dates = extract_zips()
+    fallback_dates.update(load_drive_dates())
     print()
 
     print("=== Steg 2: Finn bildefiler ===")
@@ -203,25 +333,39 @@ def main() -> None:
     print()
 
     print("=== Steg 3: Konverter til JPEG (~500kB) ===")
+    state = _load_source_hashes()
+    bootstrap = state is None
+    if bootstrap:
+        print(f"  Sjekksum-registeret finnes ikke; bygges fra originalene i extracted/.")
+        state = {"by_hash": {}, "by_path": {}}
+    plan = plan_filenames(images, fallback_dates, state, bootstrap)
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     ok = skipped = fail = 0
-    for src, dst_name in build_filename_map(images, zip_dates).items():
-        dst = PROCESSED_DIR / dst_name
-        if dst.exists():
+    for src, dst_name, convert in plan:
+        if not convert:
             print(f"  SKIP  {dst_name}")
             skipped += 1
             continue
         print(f"  {src.name}  →  {dst_name}")
-        if convert_to_jpeg(src, dst):
+        if dry_run:
+            ok += 1
+            continue
+        if convert_to_jpeg(src, PROCESSED_DIR / dst_name):
             ok += 1
         else:
             fail += 1
+            h = state["by_path"][src.relative_to(BILDER_DIR).as_posix()][2]
+            state["by_hash"].pop(h, None)
+        if ok % 25 == 0:
+            _save_source_hashes(state)
+    if not dry_run:
+        _save_source_hashes(state)
     print()
 
     print("=== Ferdig ===")
-    print(f"  Konvertert:   {ok}")
+    print(f"  {'Ville blitt konvertert' if dry_run else 'Konvertert'}:   {ok}")
     if skipped:
-        print(f"  Hoppet over:  {skipped}  (fantes allerede i processed/)")
+        print(f"  Hoppet over:  {skipped}  (behandlet før)")
     if fail:
         print(f"  Feilet:       {fail}")
     print(f"\nOriginaler i extracted/ beholdes for manuell verifisering.")

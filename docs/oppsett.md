@@ -97,6 +97,7 @@ Fullstendig avhengighetsliste:
 Python >= 3.10
 ImageMagick              (systemverktøy – ikke pip)
 Pillow                   (EXIF-lesing i process_images.py)
+google-api-python-client, google-auth-oauthlib  (fetch_images.py – hentes av uv run, ikke i venv)
 opencv-contrib-python    (sharpness + exposure – ikke installer opencv-python i samme venv, de kolliderer)
 pyiqa                    (BRISQUE + MUSIQ – laster ned modellvekter ved første kjøring)
 torch                    (kreves av pyiqa, RAM og CLIP)
@@ -108,7 +109,16 @@ requests                 (nedlasting av store modellvekter på Windows)
 python-docx              (post-prosessering av docx – tabellrammer og kolonnebredder)
 ```
 
-**c) Modellvekter (lastes ned ved første kjøring):**
+**c) Google Drive-innlogging (for `fetch_images.py`):**
+
+`fetch_images.py` kjøres med `uv run scripts/fetch_images.py`; uv lager eget miljø med Google-bibliotekene, så ingenting installeres i venven. Scriptet bruker OAuth med bare lesetilgang (`drive.readonly`):
+
+- `secrets/credentials.json` – OAuth-klient av typen «Desktop app». Prosjektet bruker samme OAuth-klient som KodeWorks' dokumentprosjekt; kopier filen inn per maskin.
+- `secrets/token.json` – skrives ved første innlogging, som åpner nettleseren for godkjenning. Kjør første gang selv: `uv run scripts/fetch_images.py --dry-run`.
+
+`secrets/` er git-ignorert og skal aldri committes.
+
+**d) Modellvekter (lastes ned ved første kjøring):**
 
 - **RAM+ (~2 GB):** `score_ram.py` laster ned automatisk til `~/.cache/ram/` ved første kjøring via `requests`.
 - **MUSIQ (104 MB):** På Windows må denne lastes ned manuelt første gang – se [Kjente feil og fallbacks](referanse.md#kjente-feil-og-fallbacks).

@@ -77,6 +77,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T189 [x]` Ny, mer presis innsynsbegjæring til DSB
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
+- `T192 [x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
 
 ## Nye oppgaver
 
@@ -4299,3 +4300,80 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 
 
 
+
+---
+
+### T192 `[x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
+
+**Kontekst:** I dag lastes bildene ned for hånd som zip fra Google Drive og legges i `../temp/bilder/`. Ingen ting registrerer hva som er hentet eller når. Bildemappa ligger dessuten utenfor repoet. Målet er at én kommando henter nye og endrede bilder fra de Drive-mappene som er satt opp, at scriptet husker når hver mappe sist ble hentet, og at bildemappa flyttes til `./temp/bilder/` i repoet (git-ignorert). Henteskriptet bygger på `../kodeworks/docs/src/fetch_from_drive.py` (prosedyren står i `../kodeworks/docs/.claude/skills/fetch-from-drive/SKILL.md`).
+
+**Drive-mapper (begge har undermapper):**
+
+1. `bilder1`: https://drive.google.com/drive/u/1/folders/1QFywd-urP-M05tEtHsiT2FpoajxeFnli
+2. `bilder2`: https://drive.google.com/drive/u/1/folders/1ADjFlJn0IKXlC_GGBzE1wizdkqFkbi5f
+
+**Krav:**
+
+- **K1 – Bildemappa i repoet.** `bilder_dir` endres fra `../temp/bilder` til `temp/bilder`, både i `config.json` og i standardverdien i `scripts/config.py`. `temp/` legges i `.gitignore`. Mappa `tmp/` er allerede ignorert, men har en annen bruk og skal ikke blandes. Det som ligger i `../temp/bilder/` nå (zip, `extracted/`, `processed/`, `.zip_hashes.json`) flyttes med `cp -p` eller `mv` slik at filene beholder datoene sine. Flyttingen skjer utenfor prosjektmappen og krever eksplisitt ja fra brukeren. Gammel mappe slettes ikke uten et eget ja.
+- **K2 – Drive-mappene i config.** `config.json` får listen `drive_folders`. Etiketten er `bilder<N>`, der N er plassen i listen, regnet fra 1. Etiketten utledes av rekkefølgen og lagres derfor ikke som eget felt:
+  ```json
+  {
+    "bilder_dir": "temp/bilder",
+    "drive_folders": [
+      "https://drive.google.com/drive/u/1/folders/1QFywd-urP-M05tEtHsiT2FpoajxeFnli",
+      "https://drive.google.com/drive/u/1/folders/1ADjFlJn0IKXlC_GGBzE1wizdkqFkbi5f"
+    ]
+  }
+  ```
+  `config.py` gjør listen tilgjengelig som `DRIVE_FOLDERS` med etikett og ID per mappe. Nye mapper legges til sist i listen, så etikettene til de eksisterende mappene ikke endres.
+- **K3 – Nytt script `scripts/fetch_images.py`.** Scriptet kopierer det som trengs fra kodeworks-scriptet:
+  - OAuth med bare lesetilgang (`drive.readonly`), med `secrets/credentials.json` og `secrets/token.json`.
+  - Bildefilene hentes enkeltvis, ikke som zip, og bare filer med en endelse som står i `IMAGE_SUFFIXES`.
+  - Undermapper er alltid med.
+  - Hver lokal fil får samme endringsdato som filen har på Drive.
+  - Flagg: `--dry-run`, `--force`, `--folder bilder<N>` og `--since <dato>` (overstyrer startdatoen, se K12).
+- **K4 – Samme mappestruktur.** Bildene lastes ned til `temp/bilder/extracted/bilder<N>/<undermappe>/...`. `process_images.py` plukker dem opp derfra som i dag. `processed/` beholder filnavnene `YYYYMMDD_HHMMSS.jpg`, og zip-veien fungerer fortsatt som reserve.
+- **K5 – Hentelogg.** Loggen skrives til `temp/bilder/.drive_sync.json`, ved siden av `.zip_hashes.json`. For hver mappe lagres tidspunktet for siste vellykkede henting. For hver fil lagres Drive-ID, sti, `modifiedTime` og `md5Checksum`. Neste henting tar bare filer som er lastet opp eller endret på Drive etter mappas siste hentetidspunkt (`createdTime` eller `modifiedTime`), med Drive-søket som filter, så hele mappa ikke må listes. Innenfor det utvalget hentes en fil bare hvis den mangler i loggen eller har fått ny `md5Checksum`. Mappas tidspunkt oppdateres bare når hele hentingen gikk uten feil. Loggen gjelder per maskin og skal ikke i git.
+- **K6 – Ingen sletting.** Bilder som er fjernet fra Drive, beholdes lokalt. Scriptet melder dem som `GONE`.
+- **K7 – Ingen duplikater i behandlingen.** I dag lager `build_filename_map` i `process_images.py` filnavn ut fra opptakstidspunktet. Har to filer samme tidspunkt, får den andre et løpenummer (`_001`, `_002`), og bilder uten opptakstidspunkt nummereres `UNPARSABLE_DATE_NNN`. Ett bilde som finnes både fra en gammel zip og fra Drive, ville derfor blitt `X.jpg` (hoppet over) og `X_001.jpg` (ny), og den nye filen ville blitt behandlet og scoret som et nytt bilde. Nummereringen av `UNPARSABLE_DATE` kan dessuten forskyve seg når nye filer kommer til. Endringer:
+  - `process_images.py` sjekker sjekksummen til originalen. En original med samme sjekksum som en som allerede er behandlet, hoppes over og får ikke løpenummer. Løpenummer gis bare til ulike bilder tatt i samme sekund. Per i dag har 93 filer løpenummer, og de skal beholde navnene sine.
+  - Koblingen mellom sjekksummen til originalen og filnavnet i `processed/` lagres, for eksempel i `temp/bilder/processed/.source_hashes.json`. Første gang bygges den fra originalene som ligger i `extracted/`.
+  - Begrensning: sjekksummen kan bare sammenlignes mellom originaler. Bildene i `processed/` er konvertert og komprimert og har derfor andre sjekksummer enn originalen på Drive. Sjekken beskytter bare bilder der originalen ligger i `extracted/`: de 188 fra siste zip (06.10.2026) og alt som hentes heretter. Eldre bilder er beskyttet fordi de ikke hentes (K12).
+  - Et bilde uten opptakstidspunkt som allerede er behandlet, beholder `UNPARSABLE_DATE`-nummeret sitt. Nye slike bilder får neste ledige nummer, og eksisterende nummer gis aldri til et annet bilde.
+  - Ingen av de 1 415 bildene som er behandlet per 29.11.2026, skal behandles eller scores på nytt. Det verifiseres med `--dry-run` eller ved å telle `processed/` før og etter.
+- **K8 – Bildedato når EXIF mangler.** For filer fra Drive er rekkefølgen EXIF, så `imageMediaMetadata.time` fra Drive, så `createdTime`. Det erstatter fallbacken på zip-metadata.
+- **K9 – Utskrift.** Scriptet skriver linjer med `OK`, `SKIP`, `FAIL` og `GONE`, og til slutt et sammendrag per mappe med siste hentetidspunkt. `FAIL` med 403 eller 404 rapporteres, og scriptet gjetter ikke en annen lenke.
+- **K10 – Innlogging.** Prosjektet bruker samme OAuth-klient som kodeworks. `credentials.json` kopieres fra kodeworks-prosjektets `secrets/` til `secrets/` her. Det er lesing utenfor prosjektmappen og krever ja i samtalen. `secrets/` legges i `.gitignore`. Første gang krever innloggingen godkjenning i nettleseren, og den starter brukeren selv med `! uv run python scripts/fetch_images.py --dry-run`.
+- **K11 – Avhengigheter og dokumentasjon.**
+  - `google-api-python-client` og `google-auth-oauthlib` legges til i `pyproject.toml`.
+  - `docs/bildescoring.md`: det manuelle zip-steget fjernes, og den nye mappa og hentesteget beskrives.
+  - `docs/oppsett.md`: OAuth-oppsettet beskrives.
+  - `docs/referanse.md`: dataflyt-diagrammet og avsnittet «Bildemapper» oppdateres, med mappa nå i repoet.
+  - `README.md` oppdateres.
+  - Stiene i docstringene i `process_images.py`, `scripts/scoring/brisque.py` og `scripts/scoring/musiq.py` rettes.
+  - Det vurderes om `score_all.py` skal få et valg om å hente fra Drive før prosesseringen.
+- **K12 – Startdato for første henting.** De fleste bildene på Drive er allerede behandlet lokalt, og målet er å unngå å laste ned alt. Det er akseptert at noen bilder lastes ned flere ganger.
+  - Det vi vet: den nyeste zip-filen heter `drive-download-20261006T214929Z-1-001.zip`, og navnet viser at den ble lastet ned fra Drive 06.10.2026 kl. 21:49 UTC. Originalene fra den ligger i `extracted/` (188 filer, de fleste fra august–oktober 2026). Det nyeste bildet med dato i `processed/` ble tatt 06.10.2026.
+  - Når henteloggen er tom, regnes startdatoen ut automatisk: nedlastingstidspunktet i navnet på den nyeste `drive-download-*.zip` i `bilder_dir`, minus 28 dagers sikkerhetsmargin. Med dagens filer gir det ca. 08.09.2026. `--since` overstyrer startdatoen.
+  - Startdatoen filtrerer på når filen ble lastet opp eller endret på Drive (`createdTime` / `modifiedTime`), ikke på når bildet ble tatt. Da kommer også gamle bilder med som ble lastet opp etter siste zip.
+  - Bilder i overlappsperioden (lastet opp ca. 08.09.–06.10.2026) blir lastet ned på nytt, men ikke dobbelt behandlet. Originalene deres ligger i `extracted/`, så sjekksum-sjekken i K7 virker, og et filnavn som allerede finnes i `processed/`, hoppes over som i dag.
+  - Svakhet: siste zip kan ha vært et utvalg og ikke hele mappa. Bilder som ble lastet opp før startdatoen og aldri kom med i en zip, blir ikke hentet. Hvis det er mistanke om det, kjøres hentingen med en eldre `--since`.
+  - `--dry-run` ved første henting viser startdatoen som ble brukt og antall filer per mappe, før noe lastes ned.
+
+**Estimat:** 30–45 minutter, inkludert flytting av bildene (ca. 1 400 prosesserte bilder i tillegg til originalene), startdato-logikken og sjekksum-sjekken i behandlingen, test med `--dry-run` og dokumentasjon. Selve nedlastingen av de siste månedenes bilder kommer i tillegg og avhenger av mengden.
+
+**Berørte filer:**
+
+- Opprettes: `scripts/fetch_images.py`, `secrets/credentials.json` (ikke i git), `temp/bilder/.drive_sync.json` (ikke i git), `temp/bilder/processed/.source_hashes.json` (ikke i git)
+- Endres: `config.json`, `scripts/config.py`, `scripts/process_images.py`, `scripts/scoring/brisque.py`, `scripts/scoring/musiq.py`, `.gitignore`, `pyproject.toml`, `docs/bildescoring.md`, `docs/oppsett.md`, `docs/referanse.md`, `README.md`
+- Flyttes: `../temp/bilder/` → `temp/bilder/`
+
+**Løsning:**
+
+- `scripts/fetch_images.py` er skrevet (bygger på kodeworks-scriptet, kjøres med `uv run`, avhengighetene ligger i script-headeren). `config.json` og `scripts/config.py` har `drive_folders` / `DRIVE_FOLDERS`, og `bilder_dir` er `temp/bilder`. `temp/` og `secrets/` står i `.gitignore`.
+- `scripts/process_images.py`: stabil navngiving via `processed/.source_hashes.json`, med bootstrap som gjenskaper den gamle navngivingen for originalene i `extracted/`. Dato fra Drive-loggen som fallback, EXIF via ImageMagick for HEIC, og `--dry-run`. På Windows brukes `magick` i stedet for `convert`, fordi `convert` der er Windows' eget verktøy for konvertering av filsystem.
+- Tørrkjøring mot dagens bilder: 147 hoppes over, 39 konverteres. De 39 er HEIC-bilder fra juli 2026 som aldri ble behandlet. Pillow kan ikke lese HEIC, så de fikk `UNPARSABLE_DATE`-navn som kolliderte med eldre filer og ble hoppet over. Nå får de dato fra EXIF. Tre av dem får løpenummer (`_001`) fordi et annet bilde med samme sekund finnes. Det er trolig JPEG-kopier av samme bilde.
+- Dokumentasjon oppdatert: `docs/bildescoring.md`, `docs/oppsett.md` (ny § 1.2 c), `docs/referanse.md`, `README.md`, og docstringene i `scripts/scoring/brisque.py` og `scripts/scoring/musiq.py`.
+- **Løst 29.11.2026:** `../temp/bilder/` er flyttet til `temp/bilder/`. OAuth-klienten er kopiert fra `../sure-d61/secrets/credentials.json`, og brukeren har gjort første innlogging. Behandlingen ble kjørt før hentingen for å bygge sjekksum-registeret: 39 HEIC-bilder ble konvertert, og `processed/` gikk fra 1 415 til 1 454 bilder. Deretter ble det hentet med `--since 2026-08-01`. Startdatoen ble satt av brukeren for ekstra margin. `bilder1` ga 357 filer, `bilder2` 0. Behandlingen etterpå konverterte 219 nye bilder (93 fra oktober, 126 fra november 2026) og hoppet over 138 hentede bilder som var behandlet før. Ingen nye bilder fikk løpenummer eller `UNPARSABLE_DATE`. `processed/` har nå 1 673 bilder. Scoring er ikke kjørt.
+
+**Kobling:** T36 (bildeprosessering, arkivert).

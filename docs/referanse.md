@@ -8,7 +8,10 @@ Bildescoring-pipelinen:
 
 ```mermaid
 flowchart TD
-    ZIP["../temp/bilder/*.zip"]
+    DRV["Google Drive (config.json: drive_folders)"]
+    FI["fetch_images.py"]
+    ZIP["temp/bilder/*.zip"]
+    EXT["temp/bilder/extracted/"]
     PI["process_images.py"]
     IMGS["processed/*.jpg"]
     SA["score_auto.py"]
@@ -23,7 +26,9 @@ flowchart TD
     BS["build_scores.py"]
     TOT["scores_total.csv"]
 
-    ZIP --> PI --> IMGS
+    DRV --> FI --> EXT
+    ZIP --> PI
+    EXT --> PI --> IMGS
     IMGS --> SA --> AUTO
     IMGS --> SR --> RAM --> SC --> CLIP
     AUTO & CLIP & MAN --> CAL --> W
@@ -127,10 +132,11 @@ fjordgata30/
 ├── CLAUDE.md                  – prosjektkontekst for AI
 ├── TASKS.md                   – oppgaveliste med status
 ├── README.md                  – oversikt + lenker til docs/
-├── config.json                – konfigurasjon (bl.a. bilder_dir)
+├── config.json                – konfigurasjon (bilder_dir, drive_folders)
 ├── scripts/
 │   ├── score_all.py        – kjør hele pipelinen i sekvens
-│   ├── process_images.py      – bildeprosessering (zip → JPEG)
+│   ├── fetch_images.py        – hent nye/endrede bilder fra Google Drive
+│   ├── process_images.py      – bildeprosessering (originaler → JPEG)
 │   ├── score_auto.py          – råscoring, skriver scores_auto.csv
 │   ├── score_ram.py           – RAM-tagging, skriver scores_ram.csv
 │   ├── score_clip.py          – CLIP-scoring, skriver scores_clip.csv
@@ -143,7 +149,7 @@ fjordgata30/
 │   ├── analyse_konkurrentpriser.py – vektet konkurranseanalyse, skriver konkurrent_analyse.md
 │   ├── arealoversikt.py            – summerer arealer fra fg30_arealoversikt.csv (autoritativ kilde)
 │   ├── extract_tegninger.py        – rasteriserer PDF-tegninger til PNG i tegninger/
-│   ├── config.py              – leser config.json, eksponerer BILDER_DIR/PROCESSED_DIR/EXTRACTED_DIR
+│   ├── config.py              – leser config.json, eksponerer BILDER_DIR/PROCESSED_DIR/EXTRACTED_DIR/DRIVE_FOLDERS
 │   └── scoring/               – moduler per metrikk (sharpness, exposure, brisque, musiq)
 ├── data/                      – alle datafiler (scores + weights + konkurranseanalyse)
 │   ├── scores_auto.csv
@@ -187,14 +193,20 @@ fjordgata30/
 └── referat/                   – møtereferater
 ```
 
-Bildemapper (utenfor prosjektet):
+Bildemapper (i prosjektet, git-ignorert; plassering styres av `bilder_dir` i `config.json`):
 
 ```
-../temp/bilder/
-├── *.zip                  – nedlastede arkiver fra Google Drive (input)
-├── extracted/             – utpakkede originaler
+temp/bilder/
+├── *.zip                  – manuelt nedlastede arkiver fra Google Drive (valgfritt)
+├── .drive_sync.json       – hentelogg fra fetch_images.py (siste henting per mappe, filer)
+├── extracted/             – utpakkede originaler fra zip
+│   ├── .zip_hashes.json   – sjekksum per zip, så uendrede arkiver ikke pakkes ut igjen
+│   └── bilder<N>/         – originaler hentet fra Drive-mappe N i config.json
 └── processed/             – prosesserte bilder (output fra process_images.py)
+    └── .source_hashes.json – sjekksum av original → filnavn i processed/
 ```
+
+`secrets/` (git-ignorert) holder OAuth-klienten `credentials.json` og `token.json` for Drive-innlogging.
 
 ## Kjente feil og fallbacks
 

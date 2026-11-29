@@ -11,7 +11,7 @@ Standalone – ett bilde:
     python3 scripts/scoring/musiq.py <bildefil>
 
 Rekalibrering:
-    find ../temp/bilder/processed -name "*.jpg" | \
+    find temp/bilder/processed -name "*.jpg" | \
         python3 scripts/scoring/musiq.py --recalibrate
 """
 
