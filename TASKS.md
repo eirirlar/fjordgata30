@@ -1161,6 +1161,15 @@ Formuleringen «overraskende funn for FG30-siden» stammer fra BYAs egen forklar
 
 ### T147 `[~]` TBRT-sporet videre — DSB, Sivilombudet og statusoppdatering
 
+#### Status 17.11.2026
+
+**Innspill til TBRTs uttalelse til DSB sendt 17.11.2026** (`leveranser/brann/2026-11-17_tbrt_epost_innspill_dsb_uttalelse.md`). Budskap: bokført tvangsmulkt svekker videre finansiering fra bank og støtteordninger, og betalingsutsettelse endrer ikke regnskapet. TBRT svarte samme dag (`bakgrunn/brann/2026-11-17_tbrt_svar_innspill_dsb_uttalelse.md`) at saksfremstillingen allerede er oversendt DSB, og at TBRT legger DSBs konklusjon til grunn.
+
+Åpne punkter:
+
+- Be om innsyn i TBRTs saksfremstilling til DSB (partsinnsyn), og gi eventuelt merknader til DSB.
+- Framdriftsrapport til TBRT før nyttår (lovet i e-posten). Bero på løpende mulkt utløper 01.01.2027, bero på inndriving 15.01.2027.
+
 #### Status 06.10.2026
 
 **Rekkefølge revidert etter Namsfogden-varsel 06.10.2026.** TBRT har overlatt kr 184 000 til Namsfogden i Trøndelag (sak S2026-026646). Brukeren mottok SMS-varsel om forkynnelse 06.10.2026 (frist for henting på Heimdal politistasjon: 12.10.2026). Dette flyttet DSB-vurderingen og tvang Sivilombudet-klagen fram i prioritet. Betalingsutsettelse (opprinnelig delleveranse 4) ble vurdert og forkastet som usannsynlig å få gjennomslag etter at Namsfogden allerede er involvert.
