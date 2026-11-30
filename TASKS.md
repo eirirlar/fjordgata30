@@ -78,6 +78,13 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
 - `T192 [x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
+- `T193 [ ]` Sluttrapport – Byantikvaren
+  - `T193.01 [ ]` Rett avskriftene av tilsagnsbrevet og vedleggene
+  - `T193.02 [ ]` Skriv rapportteksten (review, iterativt)
+  - `T193.03 [ ]` Velg bilder (review, iterativt)
+  - `T193.04 [ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+- `T194 [ ]` Sluttrapport – Kulturminnefondet
+- `T195 [ ]` Sluttrapport – Stiftelsen UNI
 
 ## Nye oppgaver
 
@@ -4377,3 +4384,207 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 - **Løst 29.11.2026:** `../temp/bilder/` er flyttet til `temp/bilder/`. OAuth-klienten er kopiert fra `../sure-d61/secrets/credentials.json`, og brukeren har gjort første innlogging. Behandlingen ble kjørt før hentingen for å bygge sjekksum-registeret: 39 HEIC-bilder ble konvertert, og `processed/` gikk fra 1 415 til 1 454 bilder. Deretter ble det hentet med `--since 2026-08-01`. Startdatoen ble satt av brukeren for ekstra margin. `bilder1` ga 357 filer, `bilder2` 0. Behandlingen etterpå konverterte 219 nye bilder (93 fra oktober, 126 fra november 2026) og hoppet over 138 hentede bilder som var behandlet før. Ingen nye bilder fikk løpenummer eller `UNPARSABLE_DATE`. `processed/` har nå 1 673 bilder. Scoring er ikke kjørt.
 
 **Kobling:** T36 (bildeprosessering, arkivert).
+
+---
+
+### T193 `[ ]` Sluttrapport – Byantikvaren
+
+**Mottaker:** Byantikvaren, Trondheim kommune (tilsagn inntil 500 000 kr, ref. 2025/5928, tilsagn datert 02.05.2025). Formålet med tilskuddet er utbedring av råteskader og utbedring av konstruksjonen med hensyn til skjevheter og stabilitet.
+
+**Mål:** En sluttrapport som dokumenterer alt arbeid siden tilsagnet, med vekt på det antikvariske: bærekonstruksjonen, kjelleren, natursteinsmuren, tømmer som gjenbrukes, avdekkede eldre konstruksjoner og dialogen med Byantikvaren og Riksantikvaren. Brannsikring nevnes bare der den henger sammen med kulturminneverdiene, for eksempel at bygget er sikret mens det står åpent i rivefasen. Denne rapporten skrives først og er mal for sluttrapporten til Kulturminnefondet.
+
+**Krav (kartlagt 30.11.2026 fra tilsagnsbrevet, akseptskjemaet og utbetalingsskjemaet i `bakgrunn/stotte/bya/`):**
+
+- **Hva tilskuddet dekker:** Tiltakstype 1, tilstandsanalyser, sikring og istandsetting av bygning med skader i fundament og konstruksjon. Konkret: utbedring av råteskader og av konstruksjonen med hensyn til skjevheter og stabilitet. Byantikvaren bekreftet 01.07.2026 at overgangen til minilager ikke endrer grunnlaget, «så lenge det benyttes til istandsetting av opprinnelige konstruksjoner», og at 30 % av totalsummen er greit.
+- **Byantikvaren bruker ikke ordet «sluttrapport».** Det som kreves, er en anmodning om utbetaling (vedlegg 2 til tilsagnsbrevet) med disse vedleggene:
+  1. Kopi av betalte fakturaer og prosjektregnskap som viser at egenkapitalkravet er oppfylt. Utskrift fra banken eller bekreftelse fra den som utførte arbeidet, er godkjent som betalingsbevis.
+  2. En skriftlig rapport som beskriver gjennomførte tiltak før, under og etter utførelse, med materialbruk, metoder og bilder.
+- **Antikvariske forutsetninger (akseptskjemaet):** Arbeidet utføres etter antikvariske prinsipper, med løpende dialog med Byantikvaren. Rapporten bør vise begge deler: befaringene og at materialer og metoder er tradisjonelle. Kravet om håndverker med antikvarisk spesialkompetanse står under tiltak på tak og fasade, men bør omtales hvis det er relevant.
+- **Utbetaling:** Tilskuddet utbetales først etter at arbeidet er gjennomført og rapporteringen er godkjent. Kommunen kan kreve tilskuddet tilbake ved lavere kostnader enn budsjettert eller manglende gjennomføring.
+- **MVA:** Tilskuddet beregnes av beløpet uten MVA hvis foretaket er MVA-registrert, ellers med MVA. Regnskapet må vise hvilket grunnlag som er brukt.
+- **Sendes til** byantikvaren.kart@trondheim.kommune.no. Utbetalingen utløses av en EHF-faktura fra tilskuddsmottaker til Trondheim kommune på tilskuddsbeløpet, merket TK-org.kode **525000** i feltet «Deres ref.». Anmodningen (vedlegg 2) og rapporten legges ved fakturaen. **EHF-fakturaen og regnskapsvedlegget er ikke en del av denne oppgaven.** Oppgaven er sluttrapporten.
+- **Originalene** (tilsagnsbrevet, vedlegg 1 og vedlegg 2 som PDF) ble lagt i `temp/` 30.11.2026 og skal ikke ut av `temp/`. Markdown-avskriftene i `bakgrunn/stotte/bya/` er kilden, og utbetalingsanmodningen skal kunne lages ut fra dem alene. Avskriftene har avvik fra originalene, som rettes i første deloppgave.
+- **Frist:** Tilsagnsbrevet satte arbeidene til 30.10.2025 og rapport med regnskap til 01.12.2025, med forbehold om at utsettelse må søkes i god tid. Det ble søkt om forlengelse til 31.12.2026 i endringsmeldingen fra juni 2026. **Det er ikke funnet noe skriftlig svar på forlengelsen.** Bekreftelsen fra 01.07.2026 gjelder bare konseptendringen og støtteintensiteten. Dette må avklares med Byantikvaren.
+- **Utbetalt så langt:** Ingen kilde viser at noe er utbetalt. Ifølge oppgaven om vedleggsrapport ble en utbetalingsanmodning forberedt i august 2026, men det er ikke dokumentert at den er sendt eller at noe er utbetalt. Sjekk med brukeren.
+
+**Avklares med brukeren før arbeidet starter:**
+
+- **Tidspunkt og form.** Kjellerarbeidet står stille fram til befaringen med Riksantikvaren 14.12.2026, og selve utbedringen av bærekonstruksjonen er ikke utført. Skal rapporten dekke kostnadene som er påløpt, med søknad om utsettelse for resten, eller vente til etter befaringen? Tilsagnsbrevet nevner ikke delutbetaling.
+- **Frist.** Gjelder forlengelsen til 31.12.2026?
+
+**Arbeidsform: review, iterativt.** De tre siste deloppgavene kjøres hver for seg i runder:
+
+1. Lag et utkast.
+2. Start 3–4 Opus-agenter parallelt, hver med en egen, relevant rolle (se deloppgavene). Hver agent får dokumentet og kildene og leverer tilbakemeldinger, men endrer ikke noe selv. Agentene startes uten worktree.
+3. Hovedsesjonen samler alle tilbakemeldingene og vurderer dem. Den forkaster det som er feil, går utenfor oppgaven eller strider mot kildene, og velger det som gjør dokumentet bedre. Tilbakemeldingene tas ikke rett inn.
+4. Lag en kuratert ny versjon og kjør en ny runde.
+
+Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde ikke gir vesentlige innvendinger, bare småting. De stopper også når det har gått ca. **20 minutter** på deloppgaven. Hvis tiden stopper arbeidet, rapporteres innvendingene som gjenstår, til brukeren. Hver runde loggføres kort under deloppgaven: antall innspill, hva som ble tatt inn og hva som ble forkastet, med begrunnelse.
+
+**Berørte filer (samlet):**
+
+- Endres: `bakgrunn/stotte/bya/tilsagnsbrev.md`, `bakgrunn/stotte/bya/akseptskjema.md`, `bakgrunn/stotte/bya/utbetalingsskjema.md`
+- Opprettes: `stotte/<dato>_bya_sluttrapport.md`, nye bilder i `bilder/`, PDF bygget med KodeWorks-malen
+- Leses: `stotte/2026-06-25_bya_framdriftsrapport.md`, `stotte/2026-06-25_bya_endringsmelding.md`, `bakgrunn/2026-07-01_bya_bekreftelse_konseptendring.md`, `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md`, `leveranser/2026-04-20_fg30_arbeidsrapport.md`, `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, `referat/*`, `temp/bilder/processed/`, `../kodeworks/docs/`
+
+**Kobling:** T04 (utbetalingsanmodning BYA), T141 (vedleggsrapport KMF/BYA), T21 og T85 (endringsmelding BYA, arkivert), T96 (arbeidsrapport BYA, arkivert), T194 (bruker denne som mal).
+
+---
+
+### T193.01 `[ ]` Rett avskriftene av tilsagnsbrevet og vedleggene
+
+**Mål:** Avskriftene i `bakgrunn/stotte/bya/` skal være så tro mot originalene at utbetalingsanmodningen kan lages ut fra dem alene, uten PDF-ene. Ingen review-runder. Det er en kontroll mot originalene.
+
+**Avvik funnet 30.11.2026 (originalene ligger i `temp/`):**
+
+- `utbetalingsskjema.md` mangler feltene «Eiendommens adresse», «Postnr./sted», «På vegne av eiendommen» og «Mobil». Originalen skriver «tilskuddsbrev med referanse», ikke «tilsagnsbrev». Fotnoten skal gjengis ordrett, med Eye-share.
+- `akseptskjema.md` er en utfylt versjon, ikke det blanke skjemaet. Skill mellom originalskjemaet og det som ble fylt inn. Det må komme fram hvilke opplysninger som var original tekst og hvilke som ble fylt inn.
+- `tilsagnsbrev.md` gjengir forutsetningstabellen omskrevet og mangler journalnr. 52191/2025, e-postadressen for klage (`eskatt.postmottak@trondheim.kommune.no`), punktet om tidligere tilskudd og ordet «primært» ved fristene 30.10.2025 og 01.12.2025. Bruk ordrett tekst der den har betydning for vilkår og frister.
+- Alle tre får `kilde:`-felt med originalt PDF-filnavn:
+  - «Fjordgata 30 - Søknad om tilskudd rehabilitering av bærekonstruksjon(ref. CS0495805).pdf»
+  - «Vedlegg 1 Akseptskjema tilskudd brygger.pdf»
+  - «Vedlegg 2 Anmodning om utbetaling av tilskudd bryggene.pdf»
+
+**Metode:** `pdftotext -layout` på PDF-ene i `temp/`, til stdout eller scratchpad, ikke til nye filer i prosjektet. PDF-ene flyttes ikke.
+
+**Estimat:** 5–10 minutter.
+
+---
+
+### T193.02 `[ ]` Skriv rapportteksten (review, iterativt)
+
+**Mål:** Teksten i sluttrapporten, i Markdown, på norsk. Den dokumenterer alt arbeid siden tilsagnet 02.05.2025, før, under og etter, med materialbruk og metoder, og viser at de antikvariske forutsetningene er fulgt.
+
+**Kilder:** Bruk alle kildene som står under «Leses» i hovedoppgaven. Bruk ingen påstander som ikke står i kildene. Bruk skillen `/framdriftsrapport` og tidligere rapporter til Byantikvaren som utgangspunkt. Bildene settes inn som plassholdere med beskrivelse av hva bildet skal vise. Bildene velges i neste deloppgave.
+
+**Reviewer-roller (forslag):**
+
+- **Byantikvarens saksbehandler**, som skal godkjenne rapporten: dekker den vilkårene, og er det tydelig hva tilskuddet er brukt til?
+- **Bygningsvernfaglig antikvar og tradisjonshåndverker:** materialer, metoder, reversibilitet, gjenbruk og presis fagterminologi.
+- **RIB med kjennskap til bryggekonstruksjoner:** stemmer påstandene om bæring, tverrbjelker, søyler og fundamenter med notater og RIB-bekreftelser?
+- **Kritisk faktasjekker:** hver påstand mot kildene, datoer og tall, og ingen salgsspråk (jf. «Tone og format» i CLAUDE.md).
+
+**Estimat:** inntil 20 minutter.
+
+---
+
+### T193.03 `[ ]` Velg bilder (review, iterativt)
+
+**Mål:** Bilder som underbygger teksten avsnitt for avsnitt, før, under og etter, med bildetekster som stemmer med det bildet faktisk viser.
+
+**Metode:**
+
+- Kjør scoring på bildene fra oktober og november 2026 først (se `docs/bildescoring.md`).
+- Velg ikke bare etter score. Gå også gjennom bilder under score-grensen og vurder dem på innhold. Et teknisk svakt bilde kan være det eneste som dokumenterer et funn eller et arbeidstrinn.
+- Kopier valgte bilder til `bilder/` og sett dem inn i pipe-tabeller, slik arbeidsreglene for bildegrid krever.
+
+**Reviewer-roller (forslag):**
+
+- **Bilderedaktør:** komposisjon, lesbarhet i trykk og variasjon.
+- **Byantikvarens saksbehandler:** dokumenterer bildene det teksten påstår? Mangler det før-, under- eller etter-bilder?
+- **Faktasjekker for bildetekster:** dato, sted i bygget og hva som vises, kontrollert mot EXIF-dato og mot teksten.
+
+Agentene må få se bildene, ikke bare filnavnene.
+
+**Estimat:** inntil 20 minutter, i tillegg til scoringen.
+
+---
+
+### T193.04 `[ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+
+**Mål:** En ferdig PDF i KodeWorks' visuelle profil, med samme innhold som Markdown-kilden.
+
+**Mal:** `../kodeworks/docs/deliverable/visualprofile/document/document-template.md` og veiledningen der. Bygges med Typst via `pnpm build` (se `../kodeworks/docs/README.md`).
+
+**Må avklares før start:**
+
+- Byggeverktøyet bygger bare fra kildemapper det kjenner. Det betyr at rapporten enten må kopieres inn i `../kodeworks/docs/`, som er skriving utenfor prosjektet og krever tillatelse fra brukeren, eller at byggekommandoen pekes hit.
+- Sjekk om malen støtter pipe-tabeller med bilder og bildetekster. Gjør den ikke det, må bildegrid-formatet tilpasses malen uten å bryte Markdown-kilden.
+- Sjekk hvilket selskap som står som avsender i `templates/companies.yaml`. Det skal være KodeWorks Eiendom AS, org.nr. 920 478 506.
+
+**Reviewer-roller (forslag):**
+
+- **Grafisk designer med KodeWorks-profilen:** typografi, luft og bildeplassering.
+- **Mottaker hos Byantikvaren som leser PDF-en:** lesbarhet og struktur.
+- **Teknisk kontroll:** alle bilder er med, ingen avkuttede tabeller, sidetall og metadata er riktige, og innholdet er det samme som i Markdown-kilden.
+
+**Estimat:** inntil 20 minutter, i tillegg til eventuelt oppsett av byggingen.
+
+---
+
+### T194 `[ ]` Sluttrapport – Kulturminnefondet
+
+**Mottaker:** Kulturminnefondet (tilsagn 750 000 kr, innvilget 13.03.2024). Fristen for ferdigstilling er utsatt til 31.12.2026, og fristen for sluttrapporten er **31.03.2027**. Kulturminnefondet har skrevet at dette er absolutt siste frist, og at tilskuddet vil bli tilbakekalt om rapporten ikke kommer inn i tide.
+
+**Mål:** En sluttrapport som dokumenterer alt arbeid siden tilsagnet. Den bygger på sluttrapporten til Byantikvaren og gjenbruker mye derfra, men tilpasses tiltakene Kulturminnefondet har støttet, omdisponeringen av finansieringen og Kulturminnefondets rapportskjema. Brannsikring holdes kort, som for Byantikvaren.
+
+**Krav (kartlagt 30.11.2026 fra tilsagnsbrevet i `bakgrunn/stotte/kmf/`, prosjekt 240126, og vedtakene om omdisponering og utsatt frist av 02.07.2026):**
+
+- **Hva tilskuddet dekker:** Prosjektet «Fjordgata 30 – Tilbakeføring bæring kjeller 1. etg», det vil si istandsetting av bæresystemet i kjeller og 1. etasje. Det omfatter å fjerne og ta vare på opprinnelige og eldre paneler, gulvplater, himlinger og interiør, og å skifte nødvendige søyler og innkassing etter at tilstanden er undersøkt. Omdisponeringen 02.07.2026 endret ikke tiltakene. Den reduserte totalkostnaden fra 5 000 000 til 2 500 000 kr, så Kulturminnefondets andel ble 30 %.
+- **Utbetalingen krever:**
+  1. Skriftlig anmodning og rapport for utført arbeid.
+  2. Bilder av arbeidene før, under og etter gjennomføring.
+  3. Fakturabilag som dokumentasjon.
+  4. **Sluttrapport** om den faglige gjennomføringen og bruken av tilskuddet. Siste del utbetales ikke før prosjektet er avsluttet. Tilskuddet utbetales etterskuddsvis i takt med framdriften, så delutbetaling er mulig.
+- **Vilkår rapporten må vise at er oppfylt:**
+  - Materialer av samme kvalitet, dimensjon og detaljer som de opprinnelige.
+  - Så lite som mulig skiftes ut, og bare der skaden gjør gjenbruk umulig. Notatet om bæresystemet og tilstanden til tømmeret er relevant her.
+  - Byantikvarens anbefalinger følges gjennom hele prosjektet.
+  - Ingen trykkimpregnerte materialer.
+- **Økonomi:**
+  - Privat andel (dugnad, egenkapital, private tilskudd) skal være minst 30 %.
+  - Hvis dugnad eller egne maskiner og materialer føres i rapporten, kreves spesifiserte timelister og en oversikt. Tilskuddet dekker ikke dugnad og egne materialer.
+  - Bekreftelse på andre tilskudd skal legges ved (Byantikvaren og UNI).
+  - Regnskapsbilag oppbevares i 5 år etter siste utbetaling.
+- **Frister:** Tiltakene skal være sluttført innen **31.12.2026**. Sluttrapporten skal være sendt innen **31.03.2027**, og det er «absolutt siste frist». Ellers starter tilbakekalling.
+- **Innsending:** Rapporten sendes i Kulturminnefondets søknadssenter. Rapportskjemaet derfra er ikke lastet ned og må hentes før rapporten skrives.
+- **Signal fra befaringen 12.08.2026:** Saksbehandleren sa at tilskuddet «henger fast i konstruksjonen», og at «så lenge man kan rapportere på noen utgifter, så er det ikke noe problem». Ca. 70 % av tilskuddsbeløpet var da påløpt i kostnader. Ingen utbetaling er dokumentert.
+
+**Steg:**
+
+1. **Avklar tidspunktet og formen.** Tiltakene er ikke fullført før kjelleren er avklart med Riksantikvaren 14.12.2026, og fristen for å sluttføre er 31.12.2026. Avklar med brukeren om dette skal være en delutbetaling nå og sluttrapport innen 31.03.2027, eller en sluttrapport på kostnadene som er påløpt. Hent rapportskjemaet fra søknadssenteret.
+2. **Gjenbruk og tilpass** innholdet fra sluttrapporten til Byantikvaren. Legg til det som er særskilt for Kulturminnefondet: befaringen med Byantikvaren og Kulturminnefondet 12.08.2026, omdisponeringen og støtteintensiteten, og et eget avsnitt for hvert vilkår.
+3. **Regnskap og vedlegg.** Fakturabilag, oversikt over privat andel (minst 30 %), spesifiserte timelister for dugnad og bekreftelse på tilskuddene fra Byantikvaren og UNI.
+4. **Velg bilder.** Bruk stort sett de samme bildene som i rapporten til Byantikvaren, og suppler etter behov. Bildene må vise før, under og etter.
+5. **Skriv rapporten** med `/framdriftsrapport` og framdriftsrapporten fra juni 2026 som mal. Markdown, uten docx.
+
+**Berørte filer:**
+
+- Opprettes: `stotte/<dato>_kmf_sluttrapport.md`, eventuelt et eget dokument for webskjemaet
+- Leses: `bakgrunn/stotte/kmf/*`, `bakgrunn/2026-07-02_kmf_utsettelse_innvilget.md`, `bakgrunn/2026-07-02_kmf_omdisponering_innvilget.md`, `stotte/2026-06-24_kmf_framdriftsrapport.md`, `stotte/2026-06-25_kmf_endringsmelding.md`, `stotte/2026-06-25_kmf_omdisponering_vedlegg.md`, `referat/2026-08-12_befaring_byantikvaren_kmf.md`, samt kildene fra sluttrapporten til Byantikvaren
+
+**Kobling:** T02 (utbetalingsanmodning KMF), T141 (vedleggsrapport KMF/BYA), T01.01, T19 og T20 (tidligere KMF-rapport og -søknader, arkivert), T193 (mal).
+
+---
+
+### T195 `[ ]` Sluttrapport – Stiftelsen UNI
+
+**Mottaker:** Stiftelsen UNI (100 000 kr, ref. UNI-38702, vedtak 03.09.2024). Tilskuddet gjelder brannsikring. Utbetaling ber man om i søknadsportalen («Be om utbetaling»), og det krever bekreftelse fra revisor eller regnskapsfører.
+
+**Mål:** En sluttrapport med brannsikring som hovedtema. Den dokumenterer alt brannrelatert arbeid siden vedtaket. Kulturminneaspektet tas med som ramme, siden bygget er en verneverdig brygge, men holdes kort.
+
+**Krav (kartlagt 30.11.2026 fra tildelingsvedtaket i `bakgrunn/stotte/uni/tildeling.md`):**
+
+- **Hva tilskuddet dekker:** «Brann- og bygningsvern av Fjordgata 30». Midlene er øremerket brannsikring i Fjordgata 30.
+- **Forutsetninger:**
+  - Hele det omsøkte prosjektet på **1 785 000 kr** skal være finansiert og ferdigstilt. Rapporten må vise hvordan, og om prosjektet ble endret av omdisponeringen og overgangen til minilager.
+  - Beløpet utbetales når en **revisor eller registrert regnskapsfører** bekrefter kostnaden.
+  - Kostnadene dokumenteres med fakturakopi og kvittering fra banken på at fakturaen er betalt.
+- **Sluttrapport og utbetaling:** UNI sender sluttrapportskjemaet automatisk tre år etter oppstart. Med vedtaket 03.09.2024 betyr det rundt september 2027, men oppstartsdatoen i UNI-portalen bør sjekkes. Vil man rapportere tidligere, logger man inn i søknadsportalen, åpner prosjektet og klikker «Be om utbetaling» under «Andre valg». Det er altså ingen tidsfrist før 2027, men utbetalingen krever at prosjektet er ferdigstilt.
+- **Hva skjemaet spør om:** Ikke kjent fra kildene. Det ses først når man åpner «Be om utbetaling» i portalen. Brukeren må hente feltene derfra, og tekstene skrives for webskjemaet.
+- **Utbetalt så langt:** Ingenting.
+
+**Steg:**
+
+1. **Avklar tidspunktet.** Avklar med brukeren om rapporten skal sendes nå med «Be om utbetaling», selv om det omsøkte prosjektet ikke er ferdigstilt, eller vente. Hent feltene i rapportskjemaet fra portalen, og avtal hvem som bekrefter kostnaden (revisor eller regnskapsfører).
+2. **Samle det brannrelaterte arbeidet siden vedtaket.** Det gjelder blant annet: pålegg og tilsyn fra Trondheim brann- og redningstjeneste og saken om tvangsmulkt (kort, som bakgrunn), notatene fra rådgivende brann, arbeidsnotatet om brannsikring i etasjevis rivefase fra oktober 2026, fjerningen av brennbare materialer og lettvegger (avfallstonn og sorteringsgrad), branngips som er fjernet, endringene på brannalarmanlegget med Autronica (minilagersløyfen koblet ut og detektorer flyttet til nytt toalett og lunsjrom i november 2026), frostfrie brannslangeskap og at strømmen i 2. etasje er koblet fra. Kilder: `bakgrunn/brann/`, `leveranser/brann/` og e-postsammenstillingene i `bakgrunn/`.
+3. **Velg bilder** med brannfokus: før/etter riving av lettvegger og minilager, containere, brannsentral og O-plan, brannslangeskap og det nye toalett- og lunsjrommet.
+4. **Regnskap.** Kostnadsoversikt for brannsikringen med fakturakopier og bankkvitteringer, klar for bekreftelse fra revisor eller regnskapsfører. Ta med en oversikt over finansieringen av hele prosjektet på 1 785 000 kr.
+5. **Skriv rapporten** med `/framdriftsrapport`, og bruk den tidligere arbeidsrapporten til UNI som utgangspunkt. Markdown, uten docx.
+
+**Berørte filer:**
+
+- Opprettes: `stotte/<dato>_uni_sluttrapport.md`, nye bilder i `bilder/`
+- Leses: `bakgrunn/stotte/uni/*`, `bakgrunn/brann/*`, `leveranser/brann/*`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`
+
+**Kobling:** T95 (utbetalingsanmodning UNI), T01 (arbeidsrapport UNI, arkivert), T142 (UNI-søknad), T07 (rapport til TBRT, arkivert).
