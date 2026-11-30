@@ -87,7 +87,7 @@ Materialene er sortert i fraksjoner som trevirke, gips, isolasjon og elektrisk a
 
 ### Avdekking og kartlegging av bæresystemet
 
-Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. Undersøkelsene avdekket strekkstag av jern i etasjeskillet, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt.
+Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. I november 2026 ble åpningen utvidet ved å fjerne en gulvås, slik at masser og tømmer kunne tas inn og ut av kjelleren. Etasjeskillet er midlertidig stempet ved åpningen. Undersøkelsene avdekket strekkstag av jern i etasjeskillet, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt.
 
 Det viktigste funnet kom da kjellergulvet innenfor landkaret ble åpnet i august 2026. Under gulvbordene lå det opprinnelige bolverket med kavlegulv fortsatt igjen. Konstruksjonen besto av tre lag:
 
@@ -184,6 +184,7 @@ Etter at den tidligere oppdelingen av bygget var revet, ble brannsikringen tilpa
 - Videre graving i kjelleren, innenfor de rammene Riksantikvaren setter. Avhenger av Riksantikvarens befaring 14. desember 2026.
 - Vurdering av fundamenteringen langs langveggene, der den er støpt rundt rundtømmer, og forsterking av fundamenter i utsatte hjørner. Avhenger av videre graving og prosjektering fra rådgivende ingeniør.
 - Midlertidig sikring av bæringen under utskifting av stolper og støping, etter anvisning fra rådgivende ingeniør. Avhenger av prosjekteringen.
+- Permanent løsning for åpningen i etasjeskillet mellom kjeller og 1. etasje, der en gulvås er fjernet og etasjeskillet er midlertidig stempet. Avhenger av anvisning fra rådgivende ingeniør.
 - Nytt kjellergulv og nye fundamenter. Avhenger av videre graving og prosjektering.
 - Utskifting av råteskadde stolper i de ytre stolperekkene, med sikte på gjenbruk av tømmer fra kjelleren. Avhenger av nye fundamenter og midlertidig sikring.
 - Retting av skjevheter med reetablering av bærende elementer og skråavstivning, og stabilisering av yttervegger og etasjeskiller. Avhenger av at bæringen under er på plass.
@@ -194,7 +195,7 @@ Det videre arbeidet dokumenteres på samme måte og legges fram for Byantikvaren
 
 ## Materialbruk og metoder
 
-- **Avgrensning av inngrep.** Bare senere tilføyelser og tømmer som er dokumentert råttent, brannskadet eller uten bærende funksjon, er fjernet. Natursteinsmuren bevares.
+- **Avgrensning av inngrep.** Det som er fjernet, er senere tilføyelser, tømmer som var råttent eller brannskadet, og konstruksjonsdeler som måtte fjernes for å komme videre i arbeidet, som de tverrgående stokkene og en gulvås ved åpningen mellom kjeller og 1. etasje. Alt materiale er behandlet likt: det som kan brukes, er tatt vare på, og det som er råttent, er kastet. Natursteinsmuren bevares.
 - **Gjenbruk.** Brukbart tømmer fra den opprinnelige konstruksjonen er kappet og lagret for gjenbruk. Materialer fra demonteringen er brukt på nytt der det har vært mulig.
 - **Dokumentasjon.** Tilstanden før, under og etter er fotografert, i hovedsak element for element med registrert skadetype. Funn er beskrevet i notat fra kulturminneansvarlig og vist Byantikvaren på befaring.
 - **Verktøy.** Åpninger i vegger, gulv og himlinger er gjort med Fein-sag. Tømmer er kappet med motorsag, med etterkontroll etter bruk. En betonghaug er fjernet med meiselhammer. Graving er gjort med spade, trillebår og liten elektrisk dumper. Det er ikke brukt gravemaskin i kjelleren.
