@@ -12,7 +12,7 @@ Denne README-en er en lenkeindeks til dokumentasjonen under `docs/` + en rask op
 | [`docs/aktivering.md`](docs/aktivering.md) | Aktivering per nytt terminalvindu |
 | [`docs/bildescoring.md`](docs/bildescoring.md) | Bruk av bildescoring-pipelinen, inkl. henting fra Google Drive (`fetch_images.py`) |
 | [`docs/transkribering.md`](docs/transkribering.md) | Transkribering av lydopptak med WhisperX |
-| [`docs/dokumentkonvertering.md`](docs/dokumentkonvertering.md) | Pandoc → docx/pdf med mermaid-diagrammer |
+| [`docs/dokumentkonvertering.md`](docs/dokumentkonvertering.md) | Pandoc → docx/pdf med mermaid-diagrammer, og PDF med KodeWorks-malen (`build_kodeworks_pdf.py`) |
 | [`docs/analyseverktoy.md`](docs/analyseverktoy.md) | Arealoversikt, konkurranseanalyse, PDF-tegninger |
 | [`docs/referanse.md`](docs/referanse.md) | Dataflyt, datafiler, kode-mappestruktur, kjente feil |
 | [`docs/mappestruktur.md`](docs/mappestruktur.md) | Prosjektets dokument-/leveransemapper |
@@ -25,7 +25,7 @@ Prosjektet dekker fire arbeidsverktøy:
 | Verktøy | Formål | Miljø |
 |---|---|---|
 | Bildescoring | Henting av arbeidsbilder fra Google Drive og automatisk kvalitetsscoring | Windows (Git Bash / PowerShell) eller Linux |
-| Dokumentkonvertering | Markdown → docx/pdf med mermaid-diagrammer | Windows (Git Bash anbefalt) eller Linux |
+| Dokumentkonvertering | Markdown → docx/pdf med mermaid-diagrammer, og PDF i KodeWorks-profil via `../kodeworks/docs` | Windows (Git Bash anbefalt) eller Linux |
 | Transkribering | Lydopptak → tidsstemplet undertekst med taler-ID | **WSL2/Linux** (ikke Windows direkte) |
 | Analyseverktøy | Arealoversikt, konkurransepriser, PDF-tegninger | Windows eller Linux (`uv run`) |
 

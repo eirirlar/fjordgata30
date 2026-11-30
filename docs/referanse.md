@@ -149,6 +149,7 @@ fjordgata30/
 │   ├── analyse_konkurrentpriser.py – vektet konkurranseanalyse, skriver konkurrent_analyse.md
 │   ├── arealoversikt.py            – summerer arealer fra fg30_arealoversikt.csv (autoritativ kilde)
 │   ├── extract_tegninger.py        – rasteriserer PDF-tegninger til PNG i tegninger/
+│   ├── build_kodeworks_pdf.py      – bygger Markdown-rapport til PDF med KodeWorks-malen (../kodeworks/docs)
 │   ├── config.py              – leser config.json, eksponerer BILDER_DIR/PROCESSED_DIR/EXTRACTED_DIR/DRIVE_FOLDERS
 │   └── scoring/               – moduler per metrikk (sharpness, exposure, brisque, musiq)
 ├── data/                      – alle datafiler (scores + weights + konkurranseanalyse)

@@ -70,3 +70,18 @@ uv run --with python-docx python ../scripts/format_docx.py fg30_forretningsplan.
 ## Bankpakke
 
 Bankpakka (9 dokumenter) ligger i `bank/`. Markdown → docx-mappingen og regenereringskommandoer er dokumentert i [`bank/MANIFEST.md`](../bank/MANIFEST.md). Standard-flaggene for DOCX og PDF er de samme som over – både `-F mermaid-filter` og xelatex-flaggene brukes i bankpakke-regenereringen.
+
+## PDF med KodeWorks-malen (rapporter til tilskuddsgivere)
+
+Rapporter som skal ha KodeWorks' visuelle profil (grønt tittelbånd, bunntekst med avsender og org.nr., kontaktrad) bygges med dokumentmalen i naborepoet `../kodeworks/docs`, ikke med pandoc:
+
+```bash
+uv run python scripts/build_kodeworks_pdf.py stotte/2026-11-30_bya_sluttrapport.md
+# valgfritt: --output <fil.pdf>  --kodeworks <sti til kodeworks/docs>
+```
+
+- PDF-en skrives som standard til `leveranser/<kildenavn>.pdf`.
+- Scriptet kaller den låste Typst-binæren i `kodeworks/docs/.tools/` med de samme argumentene som `pnpm build` der, og feiler på advarsler. Mangler binæren, kjør `pnpm install` i `kodeworks/docs`.
+- Typst kan bare lese filer under `kodeworks/docs`. Scriptet lager derfor én mappelenke `kodeworks/docs/tmp/fjordgata30` → prosjektroten (junction på Windows, symlink ellers) hvis den mangler. `tmp/` er git-ignorert der. Markdown-kilden og bildene blir liggende i dette repoet.
+- Kilden skrives etter malveiledningen `kodeworks/docs/deliverable/visualprofile/document/README.md`: frontmatter med `title`, `subtitle`, `date` (`YYYY-MM-DD`), `company: KodeWorks Eiendom AS`, `contact` og `lang: nb`. Ukjente felt stopper byggingen. Kapitler er `##`, underkapitler `###`. Faktalinjer står i `::: {.facts}`. Bilder i pipe-tabeller med `../bilder/...`. Malen har ikke kursiv (`*tekst*` blir halvfet), og rå HTML/LaTeX støttes ikke.
+- Mangler i malen løses ikke lokalt, men meldes som forslag til den felles malen i kodeworks-repoet.
