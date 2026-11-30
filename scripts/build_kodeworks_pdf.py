@@ -1,9 +1,11 @@
 """Build a Markdown report into a PDF with the KodeWorks document template.
 
 The template lives in the kodeworks/docs repo and is compiled with its pinned Typst binary. Typst can
-only read files under its root (kodeworks/docs), so this script keeps one directory link
-`kodeworks/docs/tmp/fjordgata30` -> this project root (tmp/ is git-ignored there). The Markdown source
-and its images stay where they are; image paths are resolved relative to the Markdown file.
+only read files under its root (kodeworks/docs), so during the build this script creates a temporary
+directory link `kodeworks/docs/tmp/fjordgata30` -> this project root (tmp/ is git-ignored there), and
+removes it again when the build ends, also when it fails. Only the link is removed, never the files it
+points to. The Markdown source and its images stay where they are; image paths are resolved relative to
+the Markdown file.
 
 The Typst arguments mirror `pnpm build` in kodeworks/docs (src/typst.ts and src/targets/document.ts),
 and any warning from Typst fails the build, as it does there.
@@ -31,24 +33,43 @@ def find_typst(kodeworks: Path) -> Path:
     return candidates[-1]
 
 
-def ensure_link(kodeworks: Path) -> Path:
+def is_link(path: Path) -> bool:
+    """True for a symlink or a Windows junction (Path.is_junction needs Python 3.12)."""
+    return path.is_symlink() or (hasattr(path, "is_junction") and path.is_junction())
+
+
+def create_link(kodeworks: Path) -> Path:
     link = kodeworks / "tmp" / LINK_NAME
-    if link.exists():
-        if link.resolve() != PROJECT_ROOT:
-            sys.exit(f"{link} exists but points to {link.resolve()}, not {PROJECT_ROOT}.")
-        return link
+    if link.exists() or is_link(link):
+        if not is_link(link) or link.resolve() != PROJECT_ROOT:
+            sys.exit(f"{link} exists and is not a link to {PROJECT_ROOT}; remove it by hand.")
+        return link  # left over from an interrupted build; reused and removed below
     link.parent.mkdir(parents=True, exist_ok=True)
     if os.name == "nt":
         # A junction needs no admin rights or developer mode, unlike a symlink.
         subprocess.run(["cmd", "/c", "mklink", "/J", str(link), str(PROJECT_ROOT)], check=True, capture_output=True)
     else:
         link.symlink_to(PROJECT_ROOT, target_is_directory=True)
-    print(f"Created link {link} -> {PROJECT_ROOT}")
     return link
 
 
+def remove_link(link: Path) -> None:
+    """Remove the link itself. Never recurse: that would follow the link and delete project files."""
+    if os.name == "nt":
+        os.rmdir(link)  # removes a junction without touching its target
+    else:
+        link.unlink()
+
+
 def build(source: Path, output: Path, kodeworks: Path) -> None:
-    ensure_link(kodeworks)
+    link = create_link(kodeworks)
+    try:
+        compile_pdf(source, output, kodeworks)
+    finally:
+        remove_link(link)
+
+
+def compile_pdf(source: Path, output: Path, kodeworks: Path) -> None:
     typst = find_typst(kodeworks)
     rel = source.resolve().relative_to(PROJECT_ROOT).as_posix()
     output.parent.mkdir(parents=True, exist_ok=True)

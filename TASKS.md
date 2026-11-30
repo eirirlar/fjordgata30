@@ -83,11 +83,11 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T193.02 [x]` Skriv rapportteksten (review, iterativt)
   - `T193.03 [x]` Velg bilder (review, iterativt)
   - `T193.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
-- `T194 [ ]` Sluttrapport – Kulturminnefondet
-  - `T194.01 [ ]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
-  - `T194.02 [ ]` Skriv rapportteksten (review, iterativt)
-  - `T194.03 [ ]` Velg bilder (review, iterativt)
-  - `T194.04 [ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+- `T194 [x]` Sluttrapport – Kulturminnefondet
+  - `T194.01 [x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet (utgår)
+  - `T194.02 [x]` Skriv rapportteksten (review, iterativt)
+  - `T194.03 [x]` Velg bilder (review, iterativt)
+  - `T194.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T195 [ ]` Sluttrapport – Stiftelsen UNI
 
 ## Nye oppgaver
@@ -4853,7 +4853,7 @@ De nye bildene er kopiert til `bilder/` med originalt filnavn og nedskalert til 
   - To bilder har byttet plass i «Tilstand».
   - Hardt mellomrom i faste uttrykk.
   - Innholdet ellers er uendret.
-- **Lenken** `../kodeworks/docs/tmp/fjordgata30` (junction) blir stående til gjenbruk for sluttrapportene til Kulturminnefondet og UNI. Den er git-ignorert i kodeworks.
+- **Lenken** `../kodeworks/docs/tmp/fjordgata30` (junction) ble først stående til gjenbruk. **Endret 30.11.2026 etter beskjed fra brukeren om at midlertidige lenker skal ryddes bort:** Scriptet lager nå lenken bare mens det bygger og fjerner den i en `finally`. Det fjerner bare lenken (`os.rmdir` på junction, `unlink` på symlink) og sletter aldri rekursivt. Den gamle lenken ble fjernet ved neste bygging. Det er kontrollert at prosjektfilene er urørt.
 - Det er ikke kjørt git og ikke laget docx. Datoen 30.11.2026 må justeres hvis innsendingen skjer senere.
 
 **Berørte filer:**
@@ -4870,7 +4870,7 @@ De nye bildene er kopiert til `bilder/` med originalt filnavn og nedskalert til 
 
 ---
 
-### T194 `[ ]` Sluttrapport – Kulturminnefondet
+### T194 `[x]` Sluttrapport – Kulturminnefondet
 
 **Mottaker:** Kulturminnefondet (tilsagn 750 000 kr, innvilget 13.03.2024). Fristen for ferdigstilling er utsatt til 31.12.2026, og fristen for sluttrapporten er **31.03.2027**. Kulturminnefondet har skrevet at dette er absolutt siste frist, og at tilskuddet vil bli tilbakekalt om rapporten ikke kommer inn i tide.
 
@@ -4947,9 +4947,25 @@ Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter**
 
 **Kobling:** T02 (utbetalingsanmodning KMF), T141 (vedleggsrapport KMF/BYA), T01.01, T19 og T20 (tidligere KMF-rapport og -søknader, arkivert), T193 (mal).
 
+**Løst 30.11.2026:**
+
+- **Kilde:** `stotte/2026-11-30_kmf_sluttrapport.md`
+- **PDF:** `leveranser/2026-11-30_kmf_sluttrapport.pdf`, 15 sider, KodeWorks-malen
+- **Innhold:** 22 bilder
+- **Review:** teksten fikk 2 runder, bildene 1 runde og PDF-en 1 runde.
+- **Avklart:** De åpne spørsmålene er avklart med brukeren. Formuleringen om hva som er fjernet (gulvåsen), er samordnet med Byantikvaren-rapporten, og begge PDF-ene er bygget på nytt.
+- **Utgår:** Første deloppgave, kontroll av originalene og rapportskjemaet.
+- **Adressen i bunnteksten er rettet 30.11.2026.** Brukeren ga tillatelse til endringen i kodeworks-repoet.
+  - Adressene er kontrollert mot Brønnøysundregisteret. KodeWorks AS, KodeWorks Trondheim AS og KodeWorks Eiendom AS er registrert på Beddingen 8, 7042 Trondheim. KodeWorks Oslo AS står på Grønnegata 10, 0350 Oslo.
+  - `../kodeworks/docs/templates/companies.yaml` er oppdatert med disse adressene, og kontorlisten er endret tilsvarende. Malens egen test krever at kontorene er selskapenes adresser.
+  - `tests/brand.test.ts` er oppdatert.
+  - Testene for adressene og `pnpm check` er grønne. Endringene er ikke committet i kodeworks.
+  - Begge PDF-ene er bygget på nytt og viser nå Beddingen 8 i bunnteksten.
+  - Utenfor oppdraget og ikke endret: «Fjordgata 30» som KodeWorks-adresse i kodeworks-repoets bakgrunnsnotater, i eksempelet på stillingsannonse og i designmanualen.
+
 ---
 
-### T194.01 `[ ]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
+### T194.01 `[x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
 
 **Mål:** Kravene og tiltakene som rapporten skrives mot, skal være riktige og ordrette. Byantikvaren-oppgaven viste at avskriftene kan avvike fra originalene, for eksempel med felt som mangler eller «primært» ved frister.
 
@@ -4965,9 +4981,11 @@ Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter**
 
 **Estimat:** 5–10 minutter, i tillegg til at brukeren må skaffe originalene og skjemaet.
 
+**Utgår (30.11.2026):** Ifølge brukeren trengs verken originalene eller rapportskjemaet for å skrive sluttrapporten. Rapporten leveres på KodeWorks-malen (`leveranser/2026-11-30_kmf_sluttrapport.pdf`). Avskriftene i `bakgrunn/stotte/kmf/` er ikke kontrollert mot originalene.
+
 ---
 
-### T194.02 `[ ]` Skriv rapportteksten (review, iterativt)
+### T194.02 `[x]` Skriv rapportteksten (review, iterativt)
 
 **Mål:** Teksten i sluttrapporten i Markdown, på norsk, i `stotte/<dato>_kmf_sluttrapport.md`. Den skal dokumentere arbeidet fra tilsagnet 13.03.2024. Det er en lengre periode enn for Byantikvaren, og omfatter også forarbeidet i 2024–2025. Den skal vise tilstanden før, under og etter, med materialbruk og metoder, og vise at hvert vilkår fra Kulturminnefondet er oppfylt.
 
@@ -4996,9 +5014,44 @@ Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter**
 
 **Estimat:** ca. 20 minutter, inkludert review.
 
+**Review-logg:**
+
+- **Utkast v1:** Skrevet med Byantikvaren-rapporten som utgangspunkt. Perioden starter 13.03.2024, 1. etasje og etasjeskillet har egne avsnitt, og det er lagt til et eget kapittel om vilkårene. Fire påstander som jeg hadde lagt til uten kilde, ble rettet før review.
+- **Runde 1 (v1):** 4 reviewere: saksbehandler i Kulturminnefondet (ny agent), og antikvar, RIB og faktasjekker gjenbrukt fra Byantikvaren-rapporten. 30 innspill, 12 av dem vesentlige.
+  - **Tatt inn i v2:**
+    - Gulvåsen fjernet i november 2026 og midlertidig stemplet etasjeskill (kilde: Kristian 23.11), lagt inn i avsnittet om etasjeskillet, i vilkårene og under gjenstående.
+    - Tilstanden til tømmerveggene i 1. etasje (reisverk etter vannlekkasjer, referat 01.10, post 02.01). Lafting er ikke nevnt.
+    - Vilkåret «så lite som mulig» besvart etter ordlyden.
+    - Avsnitt om andre tilskudd, budsjett, privat andel, framdrift og foto, uten beløp.
+    - Én setning om bruken av tilskuddet, som helhet.
+    - Søknadens mål om «dyptgående kartlegging og planlegging av … arbeidspakker», sitert ordrett.
+    - «Ingen etasjeskillere i 3.–5. etasje».
+    - Henvisning til vedtaket om omdisponering.
+    - Frist for sluttrapport og opprinnelig sluttdato.
+    - Utsagn om dimensjonering og bæresystem presisert.
+    - «Utgangen av november».
+  - **Forkastet:**
+    - Å stryke setningen om rammesøknaden. Brukerens begrunnelse.
+    - «Månedlig» befaring. Avtalen 01.10 om hver 2. uke gjelder.
+    - «(innenfor landkaret)» ved «ovenfor muren». Ordrett sitat.
+    - Å forklare innkassing. Søknadens ord.
+    - Å endre «i hovedsak fotografert». Brukerens bekreftelse.
+- **Runde 2 (v2):** Alle fire påpekte at gulvåsen manglet i selve vilkårsavsnittet. Det er rettet. Ellers er gjengivelsen av søknaden gjort mer ordrett, og to småting er rettet (dimensjoneringen er ikke gjort ennå, og befaringene vises med «blant annet»). Saksbehandleren godkjenner med gulvåsen inne. RIB sier at de konstruktive påstandene holder.
+
+**Spørsmål fra reviewen, avklart med brukeren 30.11.2026:** Spørsmålene var i hovedsak allerede besvart under Byantikvaren-rapporten. Det er samme prosjekt med to tilskuddsgivere, og svarene gjelder begge.
+
+1. **Gulvåsen:** Den er behandlet som alt annet materiale. Det som kan brukes, er tatt vare på, og det som er råttent, er kastet. Rapportene beskriver prinsippet, ikke hver bit. Formuleringen om hva som er fjernet, er gjort generell i begge rapportene: senere tilføyelser, råttent eller brannskadet tømmer, og konstruksjonsdeler som måtte fjernes for å komme videre, som tverrstokkene og en gulvås. Byantikvaren-rapporten har også fått gulvåsen i avsnittet om etasjeskillet og en permanent løsning under gjenstående. Begge PDF-ene er bygget på nytt.
+2. **Eldre interiør:** Besvart under Byantikvaren-rapporten. Det opprinnelige materialet var i hovedsak råtten gulvplank.
+3. **Fristen 31.12.2026:** Besvart under Byantikvaren-rapporten. Det er en sluttrapport, det som gjenstår avhenger av arbeid som må gjøres først, og tilskuddsgiverne ser ikke svart-hvitt på måloppnåelse.
+4. **Masser under «bruk av tilskuddet»:** Dekkes av helhetsprinsippet.
+
+**Lærdom:** Reviewere som gjenbrukes for en ny tilskuddsgiver, skal få beskjed om at svarene brukeren har gitt på konkrete spørsmål for den første rapporten, regnes som avklart.
+
+**Løst 30.11.2026:** Tekst v2 er ferdig etter 2 runder, ca. 3 900 ord, i `stotte/2026-11-30_kmf_sluttrapport.md`.
+
 ---
 
-### T194.03 `[ ]` Velg bilder (review, iterativt)
+### T194.03 `[x]` Velg bilder (review, iterativt)
 
 **Mål:** Ca. 20–26 bilder som underbygger teksten avsnitt for avsnitt og viser før, under og etter.
 
@@ -5028,15 +5081,25 @@ Agentene må se bildene.
 
 **Estimat:** 15–25 minutter, avhengig av hvor mange nye bilder som trengs.
 
+**Løst 30.11.2026:**
+
+- **Utgangspunkt:** De 25 bildene fra Byantikvaren-rapporten, med de samme bildetekstene.
+- **Nytt bilde:** `20261122_130212`, åpningen i etasjeskillet der gulvåsen er fjernet. Bildeteksten er rettet etter faktasjekk, fordi stigen ikke står ned i kjelleren.
+- **Nytt sluttbilde av 1. etasje:** `20261123_143654`. Saksbehandleren etterlyste et oversiktsbilde fra november. Det står nå i par med førbildet fra 13.07.
+- **Fire bilder tatt ut under byggingen** for å unngå par med stående og liggende bilde og tomrom: `20260729_134818`, `20260821_024626`, `20261123_143722` og `20260812_131324`.
+- **Resultat:** 22 bilder i 11 par. Alle datoer er kontrollert mot filnavnene.
+- **Review:** saksbehandler i Kulturminnefondet og faktasjekker for bildetekstene.
+- **Mangel meldt til brukeren:** Det finnes ikke noe identifiserbart førbilde av gulvåsen.
+
 ---
 
-### T194.04 `[ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+### T194.04 `[x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 
 **Mål:** En ferdig PDF i KodeWorks' visuelle profil i `leveranser/<dato>_kmf_sluttrapport.pdf`.
 
 **Fremgangsmåte:**
 
-- **Bygg** med `uv run python scripts/build_kodeworks_pdf.py stotte/<dato>_kmf_sluttrapport.md`. Scriptet og lenken i `../kodeworks/docs/tmp/` finnes fra Byantikvaren-rapporten. Bruken er dokumentert i `docs/dokumentkonvertering.md`.
+- **Bygg** med `uv run python scripts/build_kodeworks_pdf.py stotte/<dato>_kmf_sluttrapport.md`. Scriptet finnes fra Byantikvaren-rapporten. Det lager en midlertidig lenke i `../kodeworks/docs/tmp/` og fjerner den etter byggingen. Bruken er dokumentert i `docs/dokumentkonvertering.md`.
 - **Frontmatter som i Byantikvaren-rapporten:**
   - `title: "Fjordgata 30: …"`
   - `subtitle` med «Kulturminnefondet, prosjekt 240126»
@@ -5049,6 +5112,25 @@ Agentene må se bildene.
 - **Mangler i malen** meldes til brukeren som forslag til den felles malen i kodeworks-repoet. Se mangellisten under bygge-deloppgaven for Byantikvaren, så den ikke meldes dobbelt.
 
 **Estimat:** ca. 15–20 minutter. Byggingen er allerede satt opp.
+
+**Løst 30.11.2026:**
+
+- **PDF:** `leveranser/2026-11-30_kmf_sluttrapport.pdf`, 15 sider, bygget med `scripts/build_kodeworks_pdf.py` uten feil eller advarsler. Den har grønt bånd, bunntekst med KodeWorks Eiendom AS og org.nr. 920 478 506, kontaktrad og datoen 30. november 2026.
+- **Review av PDF-en, 1 runde:**
+  - **Roller:** designer (ny agent), teknisk kontroll (ny agent) og saksbehandler i Kulturminnefondet som mottaker.
+  - **Tatt inn:**
+    - Bildeparene er flyttet opp til teksten de hører til, så de store tomrommene på side 4, 5, 7 og 10 er borte. Det ble gjort med et engangsscript i scratchpad.
+    - Par med stående og liggende bilde er erstattet med par i samme format.
+    - Hardt mellomrom i «1. etasje» i bildetekstene.
+    - Konflikten mellom bildeteksten og brødteksten om bukk og stempling er løst.
+  - Den tekniske kontrollen bekrefter at alt innhold, alle bildetekster og alle metadata er med.
+- **Mangler i malen**, meldes som forslag til den felles malen i kodeworks-repoet (se også mangellisten for Byantikvaren-byggingen):
+  - Mellomoverskrifter (`###`) i brødtekststørrelse er vanskelige å se, og det finnes ingen innholdsfortegnelse.
+  - Orddeling i bildetekstene.
+  - Dobbel luft mellom `##` og `###`.
+  - Mye luft etter faktaboksen.
+  - Bunnteksten viser adressen «Grønnegata 10, 0350 Oslo». Den står ikke i kilden, og må kontrolleres mot riktig adresse for KodeWorks Eiendom AS.
+- **Småting som er igjen:** noen få enslige ord på slutten av avsnitt, og litt tomrom nederst på side 6.
 
 ---
 
