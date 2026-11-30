@@ -78,12 +78,16 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
 - `T192 [x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
-- `T193 [ ]` Sluttrapport – Byantikvaren
+- `T193 [x]` Sluttrapport – Byantikvaren
   - `T193.01 [x]` Rett avskriftene av tilsagnsbrevet og vedleggene
   - `T193.02 [x]` Skriv rapportteksten (review, iterativt)
-  - `T193.03 [ ]` Velg bilder (review, iterativt)
-  - `T193.04 [ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+  - `T193.03 [x]` Velg bilder (review, iterativt)
+  - `T193.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T194 [ ]` Sluttrapport – Kulturminnefondet
+  - `T194.01 [ ]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
+  - `T194.02 [ ]` Skriv rapportteksten (review, iterativt)
+  - `T194.03 [ ]` Velg bilder (review, iterativt)
+  - `T194.04 [ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T195 [ ]` Sluttrapport – Stiftelsen UNI
 
 ## Nye oppgaver
@@ -4387,7 +4391,7 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 
 ---
 
-### T193 `[ ]` Sluttrapport – Byantikvaren
+### T193 `[x]` Sluttrapport – Byantikvaren
 
 **Mottaker:** Byantikvaren, Trondheim kommune (tilsagn inntil 500 000 kr, ref. 2025/5928, tilsagn datert 02.05.2025). Formålet med tilskuddet er utbedring av råteskader og utbedring av konstruksjonen med hensyn til skjevheter og stabilitet.
 
@@ -4430,6 +4434,19 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 - Leses: `stotte/2026-06-25_bya_framdriftsrapport.md`, `stotte/2026-06-25_bya_endringsmelding.md`, `bakgrunn/2026-07-01_bya_bekreftelse_konseptendring.md`, `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md`, `leveranser/2026-04-20_fg30_arbeidsrapport.md`, `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, `referat/*`, `temp/bilder/processed/`, `../kodeworks/docs/`
 
 **Kobling:** T04 (utbetalingsanmodning BYA), T141 (vedleggsrapport KMF/BYA), T21 og T85 (endringsmelding BYA, arkivert), T96 (arbeidsrapport BYA, arkivert), T194 (bruker denne som mal).
+
+**Løst 30.11.2026:** Sluttrapporten er ferdig i fire deloppgaver:
+
+- avskriftene er rettet
+- teksten (v7) er ferdig etter 4 review-runder
+- 26 bilder er valgt (v8)
+- PDF-en er bygget med KodeWorks-malen
+
+**Kilde:** `stotte/2026-11-30_bya_sluttrapport.md` \
+**PDF:** `leveranser/2026-11-30_bya_sluttrapport.pdf`, 14 sider \
+**Byggescript til gjenbruk:** `scripts/build_kodeworks_pdf.py`
+
+Detaljer står under hver deloppgave. Utbetalingsanmodningen (vedlegg 2 med EHF-faktura og regnskap) er ikke en del av denne oppgaven.
 
 ---
 
@@ -4567,7 +4584,7 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 ---
 
-### T193.03 `[ ]` Velg bilder (review, iterativt)
+### T193.03 `[x]` Velg bilder (review, iterativt)
 
 **Mål:** Ca. **26 bilder** i sluttrapporten til Byantikvaren. Bildene skal underbygge teksten avsnitt for avsnitt og vise tilstanden før, under og etter. Bildetekstene skal stemme med det bildet faktisk viser. Oppgaven skal kunne løses i sin helhet fra en ny chat uten mer kontekst enn det som står her og i filene det vises til.
 
@@ -4652,27 +4669,204 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 **Estimat:** 35–45 minutter totalt, forhåndsgodkjent av brukeren. Bildene bruker mange tokens i klassifiseringen og review-rundene.
 
+**Review-logg:**
+
+- **Klassifisering (30.11.2026):** 27 kontaktark (507 bilder fra 2025-01 til 2026-11) i scratchpad, fordelt på 4 agenter etter periode. Bildene fra 23.05.2026 (`20260523_150000_*`) har et syntetisk klokkeslett og usikker dato, og er ikke brukt. Filnavnene settes fra EXIF DateTimeOriginal i `process_images.py`. EXIF-dataene er fjernet i de prosesserte filene, men datoene i filnavnene står seg.
+- **Utkast v8a:** 25 bilder. Brannsentralen har ikke bilde, fordi det ikke finnes noe i arkivet. Plassholderen er fjernet.
+- **Runde 1:** 4 reviewere (bilderedaktør, saksbehandler, faktasjekker, personvern/HMS), ca. 45 innspill, 11 av dem vesentlige.
+  - **Tatt inn:**
+    - Gravebildet med fritidssko er byttet med dumperbildet (`20261113_185911`), av hensyn til HMS. Bildet viser også dumperen teksten nevner.
+    - Bildet med åpen, usikret grop (`20261007_105646`) er byttet med `20261007_105633`. Det løste også spørsmålet om gropa viste natursteinsmuren eller den runde kummen.
+    - Nærbildet `20260812_130337` viste lite på trykk. Det er byttet med `20260812_131105`, svertet tømmer.
+    - `20260928_013144` er flyttet til tilstand, med tekst om råte.
+    - Meiselhammer-bildet er fjernet, fordi det ikke viste arbeidet. Etter-bildet `20261127_110027` er lagt til i stedet.
+    - Oppholdsrommet er byttet til `20261119_063941`, som er ryddigere og viser de gjenbrukte dørene.
+    - Bildetekster rettet: motorsag i stedet for «kapping», «søylene», fraksjonene, fundamentet fra 1980-tallet uten påstand om alderen på kuttene, og steinene «i nærheten av muren, ikke på den».
+  - **Forkastet:**
+    - Endringer i rapportteksten (tverrstokkene og befaringen 27.11, 2,60 m + 20 cm, manuell oppmåling, kilden for kopper/blikkbokser). Teksten er låst i denne deloppgaven, og påstandene kommer fra prosjektets egne folk.
+    - Å fjerne `20260928_013200` (før kapping). Saksbehandleren krever før/under/etter.
+    - Beskjæring og lysjustering. Det hører til byggesteget.
+- **Runde 2:** 4 reviewere, ca. 15 innspill. Bare ett var vesentlig, og det gjaldt teksten (se mangler).
+  - **Tatt inn:**
+    - Radene med bare ett bilde er fjernet ved å flytte `20261113_090400` til avsnittet om stokkene.
+    - «Forkullet» er endret til «svertet», fordi brannskaden ikke kan bekreftes ut fra bildet.
+    - Bildetekstene til `013148`, `105633` og `110027` er gjort nøytrale.
+    - Bildeteksten til oppholdsrommet nevner at dørene og platene er fra minilagercellene. Dørskiltet «221 DRATINI» er et cellenavn, ikke en person, og er ikke sladdet.
+  - **Forkastet:**
+    - Å fjerne flere oversiktsbilder fra kjelleren. De trengs for å dekke før/under/etter.
+  - **Status:** Saksbehandleren godkjenner bildedelen, med ett vilkår om teksten. Rundene er stoppet fordi det bare gjenstår småting (ca. 15 min med review).
+
+**Løsning (30.11.2026):** 26 bilder i 13 rader med to bilder i `stotte/2026-11-30_bya_sluttrapport.md`. Status i frontmatter er v8.
+
+- **Utgangspunkt:** `20250129_131458`, `20250321_141117`
+- **Rydding:** `20260713_115731`, `20260729_134818`, `20260821_024626`, `20261011_202616`, `20261123_143722`, `20261119_063941`
+- **Avdekking:** `20260217_125936_001` (fantes fra før), `20260928_013158`, `20260928_013148`, `20260928_013150`
+- **Tilstand:** `20260812_130951`, `20260928_013144`, `20260812_131105`, `20261007_105633`
+- **Stokker:** `20260928_013200`, `20261112_062142`, `20261113_090400`, `20261122_130237`
+- **Masser:** `20261113_185911`, `20261122_122119`, `20261127_110006`, `20261127_110027`
+- **Mur:** `20260812_131324`, `20261117_135238`
+
+De nye bildene er kopiert til `bilder/` med originalt filnavn og nedskalert til maks 1 600 px. Ingen bilder er skravert, fordi ingen har gjenkjennelige ansikter. Kapittelet «Fotodokumentasjon» er uendret, og arkivet har fortsatt over 1 600 bilder. Det er ikke laget docx.
+
+**Mangler, meldt til brukeren:**
+
+1. **Elementserie.** Rapportteksten sier at elementene i hovedsak er fotografert før, under og etter med skadetype, og tilbyr å ettersende elementfoto. Arkivet har ingen slik serie. Saksbehandler-reviewen krever at dette avklares før innsending: enten skaffes bildene (for eksempel fra mappen «Ain bilder»), eller så justeres påstanden.
+2. **Brannskade.** Det er usikkert om `20260812_131105` viser brannskade eller bare svertet tømmer. Kulturminneansvarlig bør bekrefte. Hvis brannskaden bekreftes, kan bildeteksten si det.
+3. **Bilder som ikke finnes:** brannsentral med O-plan, opplagringsbukken (bilde 7–8 i notatet fra august, ikke i arkivet), prøvegravingen mot Fjordgata 28, de fire ubrukte søylefundamentene, laserscanning og detalj av kavlegulvet med lafteknuter og tappehull.
+4. **Uavklart lag.** `20261007_105633` viser et tett lag rundtømmer på langs. Det er uklart hvilket lag i bolverket det er.
+5. **Byggesteget:** beskjæring til likt format i radene og lysjustering av mørke bilder.
+
 ---
 
-### T193.04 `[ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+### T193.04 `[x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 
-**Mål:** En ferdig PDF i KodeWorks' visuelle profil, med samme innhold som Markdown-kilden.
+**Mål:** En ferdig PDF av sluttrapporten i KodeWorks' visuelle profil, med samme innhold som Markdown-kilden `stotte/2026-11-30_bya_sluttrapport.md`. Tekst og bilder er ferdige og godkjent (v8). Oppgaven skal kunne løses i sin helhet fra en ny chat uten mer kontekst enn det som står her og i filene det vises til.
 
-**Mal:** `../kodeworks/docs/deliverable/visualprofile/document/document-template.md` og veiledningen der. Bygges med Typst via `pnpm build` (se `../kodeworks/docs/README.md`).
+**Avklart med brukeren 30.11.2026:**
 
-**Må avklares før start:**
+- `../kodeworks/docs` brukes **bare** for å få riktig formatering og visuell profil. Brukeren har gitt tillatelse til å bruke repoet: lese, kjøre Typst-binæren derfra og lage én lenke i dets `tmp/`.
+- Filer skal **ikke** kopieres unødvendig fram og tilbake. Markdown-kilden og bildene i `fjordgata30` er originalene.
+- Innholdet er låst. Denne deloppgaven gjelder form, layout og at PDF-en er komplett, ikke innhold. Faktafeil som oppdages, noteres til brukeren i stedet for å rettes.
+- Det er forhåndsgodkjent at oppgaven tar ca. 30–40 minutter, inkludert maks 20 minutter med review. Den kan startes uten ny bekreftelse av tidsestimatet.
 
-- Byggeverktøyet bygger bare fra kildemapper det kjenner. Det betyr at rapporten enten må kopieres inn i `../kodeworks/docs/`, som er skriving utenfor prosjektet og krever tillatelse fra brukeren, eller at byggekommandoen pekes hit.
-- Sjekk om malen støtter pipe-tabeller med bilder og bildetekster. Gjør den ikke det, må bildegrid-formatet tilpasses malen uten å bryte Markdown-kilden.
-- Sjekk hvilket selskap som står som avsender i `templates/companies.yaml`. Det skal være KodeWorks Eiendom AS, org.nr. 920 478 506.
+**Hvordan KodeWorks-malen virker (kartlagt 30.11.2026):**
 
-**Reviewer-roller (forslag):**
+- **Byggingen:** `pnpm build` i `../kodeworks/docs` finner bare `.md`-filer i `deliverable/visualprofile/document/` (`src/targets/document.ts`). Typst kjøres med `--root` lik `kodeworks/docs` og kan ikke lese filer utenfor roten. `templates/brand.typ` leser farger og grafikk med rot-absolutte stier (`/deliverable/visualprofile/profile/...`), så roten kan ikke flyttes til en felles foreldremappe.
+- **Argumentene `pnpm build` gir Typst** (`src/typst.ts`, `sharedArgs` og `compile`): `compile --root <kodeworks/docs> --ignore-system-fonts --ignore-embedded-fonts --diagnostic-format short --font-path templates/fonts --input source=<sti fra roten med / foran> <templates/document.typ> <utfil.pdf>`. Typst kjøres fra `kodeworks/docs`. Binæren er `.tools/typst-0.15.1/typst.exe` på Windows og `typst` på Linux/macOS. Mangler den, henter `pnpm install` den. Advarsler fra Typst skal regnes som feil, slik byggingen gjør.
+- **Veiledning:** `../kodeworks/docs/deliverable/visualprofile/document/README.md`. Ukjente felt i frontmatter stopper byggingen. Felt for dokumentvarianten:
+  - `title`: et kolon gir en liten etikett over tittelen
+  - `subtitle`
+  - `date` på formen `YYYY-MM-DD`
+  - `company: KodeWorks Eiendom AS`, som gir org.nr. 920 478 506 i bunnteksten
+  - `contact` med `name`, `title`, `email` og `phone`
+  - `lang: nb`
+  - `opening: band`, som er standard
+- **Hva malen støtter:**
+  - faktalinjer (`**Etikett:** verdi` med `\` til slutt, rett etter tittelen, eller `::: {.facts}`)
+  - bildetabeller med bilder i header-raden og bildetekst under (2 eller 4 per rad i tekstbredden)
+  - enkle pipe-tabeller, sitater og statusmerker (`[Utført]{.ok}`)
+- **Begrensninger:** Ingen kursiv. `*tekst*` blir halvfet, fordi fonten ikke har kursiv. Rå HTML og LaTeX støttes ikke, og tegn som mangler i profilfonten stopper byggingen med linjenummer. Bildestier leses relativt til Markdown-filas mappe.
+- **Reglene i kodeworks-repoet gjelder for arbeidet der:** Ingen commit. Skriv bare i `tmp/` (git-ignorert). Mangler i malen løses ikke lokalt i ett dokument. De meldes som forslag til endring i den felles malen. Se `../kodeworks/docs/CLAUDE.md`.
 
-- **Grafisk designer med KodeWorks-profilen:** typografi, luft og bildeplassering.
-- **Mottaker hos Byantikvaren som leser PDF-en:** lesbarhet og struktur.
-- **Teknisk kontroll:** alle bilder er med, ingen avkuttede tabeller, sidetall og metadata er riktige, og innholdet er det samme som i Markdown-kilden.
+**Fremgangsmåte:**
 
-**Estimat:** inntil 20 minutter, i tillegg til eventuelt oppsett av byggingen.
+1. **Lenke og test (~2 min).** Lag én mappelenke `../kodeworks/docs/tmp/fjordgata30` som peker til `fjordgata30`-roten. På Windows: `New-Item -ItemType Junction` i PowerShell. På Linux/macOS: `ln -s`. Bygg en rask test med argumentene over, med `--input source=/tmp/fjordgata30/stotte/2026-11-30_bya_sluttrapport.md` og utfil i scratchpad.
+   - **Hvis Typst nekter å lese gjennom lenken** (feil om tilgang utenfor roten), stopp og spør brukeren. Anbefalt alternativ er en liten endring i byggingen i `kodeworks/docs`, slik at den godtar en kildefil utenfor dokumentmappen. Det blir en egen oppgave der. Nødløsningen er å kopiere `.md` og `bilder/` inn i `tmp/` før hver bygging.
+   - Testen vil sannsynligvis feile på frontmatter. Det rettes i steg 2.
+
+2. **Tilpass Markdown-kilden til malen.** Gjør det i originalen i `fjordgata30`, ikke i en kopi. Fila skal fortsatt fungere med pandoc.
+   - **Frontmatter:**
+     - `title: "Fjordgata 30: Rapport om gjennomførte tiltak"`
+     - `subtitle: "Tilskudd til rehabilitering av bærekonstruksjon, Byantikvaren i Trondheim, ref. 2025/5928"`
+     - `date:` (innsendingsdato; bruk dagens dato og nevn det for brukeren)
+     - `company: KodeWorks Eiendom AS`
+     - `contact:` Eirik Larsen, daglig leder, eirik.larsen@kodeworks.no, +47 416 70 269
+     - `lang: nb`
+     - Fjern `author` og `status`. Status for rapporten loggføres i stedet i denne deloppgaven.
+   - **«Om tilskuddet»:** tabellen med tom overskrift gjøres om til faktalinjer i `::: {.facts}`.
+   - **Overskriftsnivåer:** Sjekk hvordan malen viser `#` og `##` når tittelen står i frontmatter. Hvis `#` ikke gir et kapittelnivå, senkes alle kapitteloverskrifter ett nivå.
+   - **Bildestier** `../bilder/...` beholdes. De løses relativt til fila gjennom lenken.
+   - **Tegn og bredde:** Rett det byggingen klager på. Erstatt tegn fonten mangler med ekvivalenter, og del for brede tabeller.
+
+3. **Script for gjenbruk.** Lag `scripts/build_kodeworks_pdf.py`, kjørt med `uv run python scripts/build_kodeworks_pdf.py <kilde.md> [--output <pdf>]`. Scriptet:
+   - finner `../kodeworks/docs` (eller tar `--kodeworks <sti>`)
+   - lager lenken hvis den mangler
+   - kaller Typst-binæren med de samme argumentene som `pnpm build` gir, og feiler på advarsler
+   - skriver PDF-en til `leveranser/<kildenavn>.pdf` som standard
+
+   Scriptet brukes senere for sluttrapportene til Kulturminnefondet og UNI. Dokumenter det i `README.md` (verktøy) og `docs/referanse.md`. Koden skal være på engelsk.
+
+4. **Bygg og les PDF-en.** Bygg til `leveranser/2026-11-30_bya_sluttrapport.pdf` (git-ignorert). Gjør hver side om til PNG med `pdftoppm -r 100 -png` i scratchpad, og se gjennom alle sidene selv. Sjekk mot listen «Before you send» i malveiledningen:
+   - ingen enslige ord på en linje, ingen tomme sider og ingen overskrift nederst på en side
+   - riktig avsender i bunnteksten
+   - kontaktrad og dato
+
+5. **Review, iterativt (maks 20 min).**
+
+   **Hva som reviewes:** Den ferdige PDF-en, ikke Markdown-fila, siden layoutfeil bare synes i PDF-en.
+
+   **Hver runde:**
+   1. Hovedsesjonen bygger og lager sidebilder (PNG, ca. 100 dpi).
+   2. Tre Opus-agenter (uten worktree) går gjennom parallelt, hver i sin rolle. De endrer ingen filer og leverer en nummerert liste. Hvert punkt har sidetall, alvorlighet (VESENTLIG eller SMÅTING), hva som er galt og et kort forslag.
+   3. **Hovedsesjonen vurderer hvert innspill. Agentene gjør det ikke.** Er det riktig? Se på siden selv. Strider det mot brukerens føringer (låst innhold, påstander fra egne folk)? Da skal brukeren spørres. Hvor skal det rettes?
+      - **I Markdown-kilden:** for eksempel en for lang bildetekst, bildepar som bør byttes om, en tabell som er for bred eller faktalinjer.
+      - **Som melding til malen,** når malen ikke kan løse det. Ikke lokale triks. Det samles i en liste til brukeren.
+      - **Forkastes,** med begrunnelse.
+   4. Kilden rettes, PDF-en bygges på nytt, og de endrede sidene kontrolleres.
+   5. **Ny runde med de samme agentene** (SendMessage). De beholder konteksten fra forrige runde, får vite hva som ble tatt inn og forkastet og hvorfor, og ser bare etter det som gjenstår eller er nytt. Forkastede punkter skal ikke gjentas.
+
+   **Roller:**
+   - **Grafisk designer med KodeWorks-profilen:** typografi, luft, sideflyt, bildeplassering og bildestørrelse, at bildepar står fint, og at profilen følges (grønt bånd, bunntekst med KodeWorks Eiendom AS og kontaktrad).
+   - **Mottaker hos Byantikvaren som blar i PDF-en:** er det lett å finne fram, står bildene nær teksten de dokumenterer, og er bildetekstene lesbare?
+   - **Teknisk kontroll:** får `pdftotext` av PDF-en og Markdown-kilden. Sjekker at alle kapitler, avsnitt, bilder og bildetekster i kilden finnes i PDF-en, at ingen tabeller er kuttet, at ingen tegn mangler, at det ikke er tomme sider, enslige ord eller overskrift nederst på en side, og at dato og sidetall er riktige.
+
+   **Avgrensning:** Agentene får beskjed om at innholdet er låst og godkjent. Faktafeil noteres, men rettes ikke.
+
+   **Stopp:** når en runde bare gir SMÅTING, eller etter 20 minutter. Vanligvis trengs 2–3 runder. Stopper det på tid, rapporteres det som gjenstår, til brukeren.
+
+6. **Logg og avslutning.**
+   - Loggfør hver runde under denne deloppgaven: antall innspill, hva som ble tatt inn, hva som ble forkastet med begrunnelse, og mangler i malen.
+   - Marker `[x]` med en **Løsning**-notis: PDF-sti, antall sider, scriptet, endringer i kilden og eventuelle mangler i malen som er meldt til brukeren.
+   - Lenken i `../kodeworks/docs/tmp/` kan bli stående (git-ignorert) til gjenbruk for Kulturminnefondet og UNI. Nevn det i notisen.
+   - Ikke kjør git i noe repo, og ikke lag docx.
+   - Sjekk at det ikke ligger igjen `agent-*`-mapper i `.claude/worktrees/`.
+
+**Review-logg:**
+
+- **Lenke og første bygging (30.11.2026):** Claude Codes sikkerhetsfilter avviste først `New-Item -ItemType Junction`. Brukeren ba deretter om at byggescriptet skulle kjøres. Scriptet laget lenken som junction med `mklink /J`, og PDF-en bygget uten feil eller advarsler på første forsøk (14 sider).
+- **Runde 1:** 3 reviewere (grafisk designer, mottaker hos Byantikvaren, teknisk kontroll), ca. 38 innspill. 10 av dem var merket vesentlig, og nesten alle gjaldt malen.
+  - **Tatt inn (kilden):**
+    - I «Tilstand og fjerning av skadet tømmer» står de to liggende bildene fra 12.08 nå sammen (`130951`, `131105`), og de to stående sammen (`013144`, `105633`). Da forsvinner hullet under det liggende bildet.
+    - Hardt mellomrom (U+00A0) i «1. etasje», «2. etasje», «HRP AS» og «SAAHA AS» (22 steder).
+  - **Forkastet:**
+    - Hardt mellomrom mot enslige ord. Det er et lokalt triks, og mangelen meldes til malen.
+    - Å dele før/etter-paret i 1. etasje for å få rene par.
+    - Oslo-adressen i bunnteksten. Den er bevisst: `companies.yaml` viser begge kontorene i alle bunntekster.
+    - Sjekk av `20260217_125936_001`. Bildet fantes fra tidligere rapporter.
+- **Runde 2:** Alle tre: «ingen vesentlige». De gjenstående småtingene skyldes malen: ujevne bildetekster i blandede par (s. 4, 5 og 11), tomrom nederst på s. 2, 10 og 13 fordi bildepar ikke kan deles, og faktablokken som deles over s. 1–2. Rundene ble stoppet etter ca. 12 minutter med review.
+
+**Mangler i malen, meldes som forslag til den felles malen i kodeworks-repoet (ikke løst lokalt):**
+
+1. **Bildegrid:**
+   - Bildene i en rad bør få lik høyde, eller beskjæres til et felles format.
+   - Bildeteksten bør stå rett under bildet sitt. I dag blir et liggende bilde i en rad med et stående lavt og toppjustert, med 3–4 cm hull under.
+   - Det bør finnes et valg for bildepar over hele bredden, inkludert venstre spalte. Bildene er i dag ca. 53 mm brede, i minste laget for detaljer i mørke kjellerbilder.
+2. **Faktablokk (`::: {.facts}`):** Den bør ikke kunne deles over sideskift.
+3. **Underoverskrifter (`###`):**
+   - De er i samme størrelse og vekt som uthevet brødtekst, og har ingen luft under seg. Derfor leses de som uthevet første linje.
+   - De bør ha luft under seg og gjerne være ett trinn større.
+   - En overskrift bør kreve flere linjer tekst etter seg på samme side.
+4. **Linjebryting:**
+   - Høyere straff for korte sistelinjer (`runt`), og ingen orddeling i siste ord i avsnittet.
+   - Ingen orddeling i bildetekster, og gjerne venstrejusterte bildetekster.
+   - Automatisk lim mellom tall med punktum og ordet etter, som i «1. etasje» og «12. august».
+5. **Navigasjon (valgfritt):** innholdsfortegnelse og/eller nummererte kapitler for lengre rapporter.
+
+**Løsning (30.11.2026):**
+
+- **PDF:** `leveranser/2026-11-30_bya_sluttrapport.pdf`, 14 sider, bygget med KodeWorks-malen. Den har grønt bånd med etiketten «Fjordgata 30», bunntekst med KodeWorks Eiendom AS og org.nr. 920 478 506, kontaktrad og datoen 30. november 2026. Alle 26 bilder og alle bildetekster er med (kontrollert med `pdftotext`).
+- **Script:** `scripts/build_kodeworks_pdf.py <kilde.md> [--output] [--kodeworks]`. Det lager lenken hvis den mangler, kjører Typst-binæren i `kodeworks/docs/.tools/` med de samme argumentene som `pnpm build`, og feiler på advarsler. Det er dokumentert i `docs/dokumentkonvertering.md`, `README.md` og `docs/referanse.md`.
+- **Endringer i kilden:**
+  - Frontmatter følger malen: `title`, `subtitle`, `date: 2026-11-30`, `company`, `contact` og `lang`. `author` og `status` er fjernet.
+  - «Om tilskuddet» står som faktalinjer.
+  - Alle overskrifter er senket ett nivå, fordi malen viser `#` og `##` likt.
+  - To bilder har byttet plass i «Tilstand».
+  - Hardt mellomrom i faste uttrykk.
+  - Innholdet ellers er uendret.
+- **Lenken** `../kodeworks/docs/tmp/fjordgata30` (junction) blir stående til gjenbruk for sluttrapportene til Kulturminnefondet og UNI. Den er git-ignorert i kodeworks.
+- Det er ikke kjørt git og ikke laget docx. Datoen 30.11.2026 må justeres hvis innsendingen skjer senere.
+
+**Berørte filer:**
+
+- Endres: `stotte/2026-11-30_bya_sluttrapport.md` (frontmatter, faktalinjer, overskriftsnivåer, tegn), `README.md`, `docs/referanse.md`, `docs/dokumentkonvertering.md`, `TASKS.md`
+- Opprettes:
+  - `scripts/build_kodeworks_pdf.py`
+  - `leveranser/2026-11-30_bya_sluttrapport.pdf` (git-ignorert)
+  - lenken `../kodeworks/docs/tmp/fjordgata30` (git-ignorert i kodeworks)
+  - sidebilder i scratchpad
+- Leses: `../kodeworks/docs/CLAUDE.md`, `../kodeworks/docs/README.md`, `../kodeworks/docs/deliverable/visualprofile/document/README.md` og `document-template.md`, `../kodeworks/docs/templates/document.typ` og `brand.typ`, `../kodeworks/docs/src/typst.ts` og `src/targets/document.ts`
+
+**Estimat:** 30–40 minutter totalt, forhåndsgodkjent av brukeren.
 
 ---
 
@@ -4680,7 +4874,7 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 **Mottaker:** Kulturminnefondet (tilsagn 750 000 kr, innvilget 13.03.2024). Fristen for ferdigstilling er utsatt til 31.12.2026, og fristen for sluttrapporten er **31.03.2027**. Kulturminnefondet har skrevet at dette er absolutt siste frist, og at tilskuddet vil bli tilbakekalt om rapporten ikke kommer inn i tide.
 
-**Mål:** En sluttrapport som dokumenterer alt arbeid siden tilsagnet. Den bygger på sluttrapporten til Byantikvaren og gjenbruker mye derfra, men tilpasses tiltakene Kulturminnefondet har støttet, omdisponeringen av finansieringen og Kulturminnefondets rapportskjema. Brannsikring holdes kort, som for Byantikvaren.
+**Mål:** En sluttrapport til Kulturminnefondet som dokumenterer alt arbeid siden tilsagnet, bygget som PDF med KodeWorks-malen. Rapporten skal være **inspirert av** sluttrapporten til Byantikvaren, `stotte/2026-11-30_bya_sluttrapport.md`, som er ferdig og har PDF i `leveranser/`. Den skal ikke være en kopi. Struktur, tone, føringer og mye av faktagrunnlaget kan gjenbrukes, men teksten skrives for Kulturminnefondets tiltak, vilkår og rapportskjema. Brannsikring holdes kort, som for Byantikvaren.
 
 **Krav (kartlagt 30.11.2026 fra tilsagnsbrevet i `bakgrunn/stotte/kmf/`, prosjekt 240126, og vedtakene om omdisponering og utsatt frist av 02.07.2026):**
 
@@ -4704,20 +4898,157 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 - **Innsending:** Rapporten sendes i Kulturminnefondets søknadssenter. Rapportskjemaet derfra er ikke lastet ned og må hentes før rapporten skrives.
 - **Signal fra befaringen 12.08.2026:** Saksbehandleren sa at tilskuddet «henger fast i konstruksjonen», og at «så lenge man kan rapportere på noen utgifter, så er det ikke noe problem». Ca. 70 % av tilskuddsbeløpet var da påløpt i kostnader. Ingenting er utbetalt. Utbetalingsanmodningen fra august 2026 ble aldri sendt, fordi tilskuddsgiverne mente det var utført for lite fysisk arbeid. Rapporten må derfor, som rapporten til Byantikvaren, knytte de tidlige kostnadene til det fysiske arbeidet som er gjort nå.
 
-**Steg:**
+**Føringer fra brukeren (gitt for rapporten til Byantikvaren 30.11.2026, og gjelder tilsvarende her):**
 
-1. **Avklar tidspunktet og formen.** Tiltakene er ikke fullført før kjelleren er avklart med Riksantikvaren 14.12.2026, og fristen for å sluttføre er 31.12.2026. Avklar med brukeren om dette skal være en delutbetaling nå og sluttrapport innen 31.03.2027, eller en sluttrapport på kostnadene som er påløpt. Hent rapportskjemaet fra søknadssenteret.
-2. **Gjenbruk og tilpass** innholdet fra sluttrapporten til Byantikvaren. Legg til det som er særskilt for Kulturminnefondet: befaringen med Byantikvaren og Kulturminnefondet 12.08.2026, omdisponeringen og støtteintensiteten, og et eget avsnitt for hvert vilkår.
-3. **Regnskap og vedlegg.** Fakturabilag, oversikt over privat andel (minst 30 %), spesifiserte timelister for dugnad og bekreftelse på tilskuddene fra Byantikvaren og UNI.
-4. **Velg bilder.** Bruk stort sett de samme bildene som i rapporten til Byantikvaren, og suppler etter behov. Bildene må vise før, under og etter.
-5. **Skriv rapporten** med `/framdriftsrapport` og framdriftsrapporten fra juni 2026 som mal. Markdown, uten docx.
+- **Dette er en sluttrapport.** Det som er utført, beskrives. Det som ikke er utført, er ikke utført fordi det avhenger av arbeid som må sluttføres først. Det beskrives i stikkordslister: «Oppnådd», og «Gjenstående, og hva det avhenger av». Tilskuddsgiverne har ifølge brukeren ikke et svart-hvitt syn på måloppnåelse.
+- **Prosjektet beskrives som en helhet.** Forarbeid, rådgivning, kartlegging, myndighetsdialog og fysisk arbeid var alle nødvendige trinn. Dette skal komme fram implisitt, av hvordan trinnene beskrives, ikke som argumentasjon eller sitat fra brukeren. Det svarer på tilbakemeldingen om at det var utført for lite fysisk arbeid.
+- **Ingen kostnadstall i rapporten.** Økonomien (fakturabilag, privat andel, timelister for dugnad, bekreftelse på andre tilskudd) rapporteres separat, og tall i to dokumenter skal ikke kunne avvike fra hverandre. Tall fra innvilgede vedtak (tilskuddsbeløp, godkjent budsjett og støtteintensitet) kan stå. Regnskapsdelen er **ikke** en del av denne oppgaven.
+- **Tverrstokkene beskrives som gjennomført, uten forbehold.** Begrunnelsen er:
+  - de tekniske tegningene i den godkjente rammesøknaden for kontorombygging, som nå er lagt på is, viser betongfundamenter dypere enn stokkene, så fjerningen er en forutsetning
+  - ombrukskartleggingen
+  - RIB-bekreftelsen 05.11.2026
+  - Byantikvarens råd om kontrollert, dokumentert fjerning med gjenbruk
 
-**Berørte filer:**
+  Byantikvarens reaksjon 27.11 omtales ikke.
+- **Holdes utenfor:** Byantikvarens ønsker om lafting og rundtømmer på granittfot, og byggesaken generelt.
+- **Utført av** egne ansatte, innleid personell (KMTE, HRP AS, SAAHA AS) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. Hvilke organisasjoner det er, er ikke tema.
+- **Påstander fra egne folk** (Ole Morten/HRP, Kristian/KMTE, SAAHA, prosjektleder, Ole Stenmo/Harboe & Leganger) strykes eller svekkes ikke uten at brukeren er spurt. Mangel på skriftlig kilde er ikke nok. Påstander som kommer fra Byantikvaren, kan nyanseres.
+- **Fakta brukeren har bekreftet** (står allerede i rapporten til Byantikvaren og kan brukes):
+  - elementene er i hovedsak fotografert før, under og etter, med registrert skadetype
+  - natursteinsmuren er i brukbar stand, og det er ikke gjort inngrep i den (steinene er lagt i nærheten, ikke på den)
+  - fundamenteringen langs langveggene er i ok stand, men støpt rundt rundtømmer i varierende tilstand
+  - stokkene er kappet til 2,60 m med 20 cm tillegg
+  - ingen trykkimpregnerte materialer og ingen gravemaskin
+  - mellomlagret tømmer og gulvplank er gått gjennom: det brukbare er kappet for gjenbruk, det råtne er kastet, og gulvplanken var i hovedsak råtten
+  - tørrmuren og natursteinsmuren er samme mur
 
-- Opprettes: `stotte/<dato>_kmf_sluttrapport.md`, eventuelt et eget dokument for webskjemaet
-- Leses: `bakgrunn/stotte/kmf/*`, `bakgrunn/2026-07-02_kmf_utsettelse_innvilget.md`, `bakgrunn/2026-07-02_kmf_omdisponering_innvilget.md`, `stotte/2026-06-24_kmf_framdriftsrapport.md`, `stotte/2026-06-25_kmf_endringsmelding.md`, `stotte/2026-06-25_kmf_omdisponering_vedlegg.md`, `referat/2026-08-12_befaring_byantikvaren_kmf.md`, samt kildene fra sluttrapporten til Byantikvaren
+**Arbeidsform: review, iterativt** (som for Byantikvaren):
+
+1. Lag et utkast.
+2. Start 3–4 Opus-agenter parallelt (uten worktree), hver i sin rolle. De gir tilbakemeldinger uten å endre filer.
+3. Hovedsesjonen vurderer og kuraterer innspillene og lager en ny versjon. Den forkaster det som er feil, går utenfor oppgaven eller strider mot føringene.
+4. Ny runde med de samme agentene (SendMessage). De får vite hva som ble tatt inn og forkastet, og hvorfor.
+
+Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter** per deloppgave. Hver runde loggføres under deloppgaven. **Brukeren har forhåndsgodkjent tidsbruken (30.11.2026)** for alle deloppgavene, etter estimatene som står under hver av dem, inkludert maks 20 minutter med review per deloppgave. De kan startes uten ny bekreftelse av tidsestimatet.
+
+**Berørte filer (samlet):**
+
+- Opprettes: `stotte/<dato>_kmf_sluttrapport.md`, `leveranser/<dato>_kmf_sluttrapport.pdf` (git-ignorert), eventuelt nye bilder i `bilder/`, og eventuelt en fil med tekster til webskjemaet i søknadssenteret
+- Endres: eventuelt avskrifter i `bakgrunn/stotte/kmf/`, og `TASKS.md`
+- Leses:
+  - **Byantikvaren-rapporten:** `stotte/2026-11-30_bya_sluttrapport.md`, og deloppgavene og review-loggene under Byantikvaren-oppgaven
+  - **Kulturminnefondets egne dokumenter:** `bakgrunn/stotte/kmf/*`, `bakgrunn/2026-07-02_kmf_utsettelse_innvilget.md`, `bakgrunn/2026-07-02_kmf_omdisponering_innvilget.md`
+  - **Tidligere rapporter og meldinger til Kulturminnefondet:** `stotte/2026-06-24_kmf_framdriftsrapport.md`, `stotte/2026-06-25_kmf_endringsmelding.md`, `stotte/2026-06-25_kmf_omdisponering_vedlegg.md`
+  - **Befaringer og grunnlag fra Byantikvaren:** `referat/2026-08-12_befaring_byantikvaren_kmf.md`, `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/*`
+  - **Tidligere rapporter og avvikling:** `leveranser/2026-04-20_fg30_arbeidsrapport.md`, `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md`
+  - **Kjelleren:** `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md`
+  - **E-postsammenstillinger:** `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`
+  - **Referater:** `referat/*`
 
 **Kobling:** T02 (utbetalingsanmodning KMF), T141 (vedleggsrapport KMF/BYA), T01.01, T19 og T20 (tidligere KMF-rapport og -søknader, arkivert), T193 (mal).
+
+---
+
+### T194.01 `[ ]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
+
+**Mål:** Kravene og tiltakene som rapporten skrives mot, skal være riktige og ordrette. Byantikvaren-oppgaven viste at avskriftene kan avvike fra originalene, for eksempel med felt som mangler eller «primært» ved frister.
+
+**Steg:**
+
+1. **Sammenlign avskriftene med originalene.** Gjelder `bakgrunn/stotte/kmf/tilsagnsbrev.md` og vedtakene 02.07.2026 (omdisponering og utsatt frist). Original-PDF-ene ligger ikke i repoet. Be brukeren legge dem i `temp/`. De skal ikke flyttes ut derfra.
+   - Kontroller med `pdftotext -enc UTF-8 -layout` til scratchpad.
+   - Rett avskriftene ordrett der vilkår, frister, tiltak og krav til rapport står.
+   - Legg til `kilde:` med originalt filnavn.
+2. **Hent rapportskjemaet.** Sluttrapporten sendes i Kulturminnefondets søknadssenter. Feltene der er ikke kjent i repoet. Be brukeren hente dem (skjermbilde eller avskrift til `temp/`), og lag en ordrett avskrift i `bakgrunn/stotte/kmf/rapportskjema.md` med `kilde:`.
+   - Har skjemaet egne tekstfelt, skrives rapporten slik at tekstene kan limes inn feltvis. Den fullstendige rapporten legges i tillegg ved som PDF, hvis skjemaet tillater vedlegg.
+3. **Oppdater «Krav» i hovedoppgaven** hvis noe avviker.
+
+**Estimat:** 5–10 minutter, i tillegg til at brukeren må skaffe originalene og skjemaet.
+
+---
+
+### T194.02 `[ ]` Skriv rapportteksten (review, iterativt)
+
+**Mål:** Teksten i sluttrapporten i Markdown, på norsk, i `stotte/<dato>_kmf_sluttrapport.md`. Den skal dokumentere arbeidet fra tilsagnet 13.03.2024. Det er en lengre periode enn for Byantikvaren, og omfatter også forarbeidet i 2024–2025. Den skal vise tilstanden før, under og etter, med materialbruk og metoder, og vise at hvert vilkår fra Kulturminnefondet er oppfylt.
+
+**Fremgangsmåte:**
+
+- Start med strukturen og tonen fra Byantikvaren-rapporten, og skriv for Kulturminnefondet:
+  - **Om tilskuddet:** prosjekt 240126 «Fjordgata 30 – Tilbakeføring bæring kjeller 1. etg», 750 000 kr. Omdisponeringen 02.07.2026 satte totalbudsjettet til 2 500 000 kr og Kulturminnefondets andel til 30 %. Ferdigstilling er satt til 31.12.2026.
+  - **Tiltakene:** istandsetting av bæresystemet i kjeller **og 1. etasje**. Fjerne og ta vare på opprinnelige og eldre paneler, gulvplater, himlinger og interiør. Skifte nødvendige søyler og innkassing etter at tilstanden er undersøkt. Arbeidet i 1. etasje (demontering, avdekking av tømmervegger, strekkstag i etasjeskillet, oppholdsrom) skal få mer plass enn hos Byantikvaren.
+  - **Vilkårene, ett avsnitt eller én stikkordsliste per vilkår:**
+    - materialer av samme kvalitet, dimensjon og detaljer
+    - så lite som mulig skiftet ut
+    - Byantikvarens anbefalinger fulgt
+    - ingen trykkimpregnering
+  - **Befaringen 12.08.2026 med Kulturminnefondet** og hva som kom fram der.
+  - **Oppnådd og gjenstående**, med hva det gjenstående avhenger av.
+- Rapporten til Byantikvaren har allerede tatt inn fire review-runder med rettelser: landkaret og soneinndelingen, bolverkets tre lag, at Byantikvarens bekreftelse 01.10 gjaldt det som var kappet da, Riksantikvarens svar 24.09, «ovenfor muren» fra 12.08, og at tømmeret innenfor landkaret er fjernet. Bruk de presise formuleringene derfra. Ikke gå tilbake til feil som allerede er rettet. Se review-loggen under rapportteksten for Byantikvaren.
+- Bildene settes inn som plassholdere, `> **[Bilde: …]**`.
+- Bruk ingen påstander som ikke står i kildene. Kostnadstall er ikke tillatt, se føringene.
+
+**Reviewer-roller:**
+
+- **Kulturminnefondets saksbehandler**, som skal godkjenne rapporten: er vilkårene dokumentert, er det tydelig hva tilskuddet er brukt til, og stemmer tiltakene med vedtaket?
+- **Bygningsvernfaglig antikvar og tradisjonshåndverker:** materialer, metoder, gjenbruk og fagterminologi.
+- **RIB med kjennskap til bryggekonstruksjoner:** bæring, stokker, fundamenter og strekkstag.
+- **Kritisk faktasjekker:** hver påstand mot kildene, intern konsistens, ingen salgsspråk og ingen kostnadstall.
+
+**Estimat:** ca. 20 minutter, inkludert review.
+
+---
+
+### T194.03 `[ ]` Velg bilder (review, iterativt)
+
+**Mål:** Ca. 20–26 bilder som underbygger teksten avsnitt for avsnitt og viser før, under og etter.
+
+**Fremgangsmåte:**
+
+- **Start med de 26 bildene** som allerede er valgt og ligger i `bilder/`. Bildetekstene finnes i Byantikvaren-rapporten. Gjenbruk der de passer.
+- **Suppler med bilder** fra:
+  - 2024–2025: utgangspunktet og forarbeidet
+  - 1. etasje: paneler, himlinger, tømmervegger og strekkstag
+  - befaringen 12.08.2026
+- **Kilde for nye bilder:** arkivet `temp/bilder/processed/` med scorer i `data/scores_total.csv`. Alle bildene er scoret. Scoren er bare informasjon og ikke et filter.
+- **Metode, skravering og innsetting** følger bildedeloppgaven for Byantikvaren:
+  - kontaktark og klassifisering med agenter bare hvis det trengs mange nye bilder
+  - ansikter skraveres om nødvendig, og er ikke grunn til å utelate et bilde
+  - pipe-tabeller med to bilder per rad og `../bilder/<fil>.jpg`
+  - bilder fra før tilsagnet kan brukes som utgangspunkt
+- Byantikvarens egne illustrasjoner tas ikke med.
+
+**Reviewer-roller:**
+
+- **Bilderedaktør**
+- **Kulturminnefondets saksbehandler:** dokumenterer bildene vilkårene og tiltakene?
+- **Faktasjekker for bildetekster**
+- **Personvern og HMS**
+
+Agentene må se bildene.
+
+**Estimat:** 15–25 minutter, avhengig av hvor mange nye bilder som trengs.
+
+---
+
+### T194.04 `[ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
+
+**Mål:** En ferdig PDF i KodeWorks' visuelle profil i `leveranser/<dato>_kmf_sluttrapport.pdf`.
+
+**Fremgangsmåte:**
+
+- **Bygg** med `uv run python scripts/build_kodeworks_pdf.py stotte/<dato>_kmf_sluttrapport.md`. Scriptet og lenken i `../kodeworks/docs/tmp/` finnes fra Byantikvaren-rapporten. Bruken er dokumentert i `docs/dokumentkonvertering.md`.
+- **Frontmatter som i Byantikvaren-rapporten:**
+  - `title: "Fjordgata 30: …"`
+  - `subtitle` med «Kulturminnefondet, prosjekt 240126»
+  - `date`
+  - `company: KodeWorks Eiendom AS`
+  - `contact`
+  - `lang: nb`
+- **«Om tilskuddet»** skrives som faktalinjer.
+- **Review av PDF-en:** sidebilder med `pdftoppm`, og rollene designer, mottaker hos Kulturminnefondet og teknisk kontroll. Fremgangsmåten er den samme som for byggingen av Byantikvaren-rapporten. Innholdet er låst i denne deloppgaven.
+- **Mangler i malen** meldes til brukeren som forslag til den felles malen i kodeworks-repoet. Se mangellisten under bygge-deloppgaven for Byantikvaren, så den ikke meldes dobbelt.
+
+**Estimat:** ca. 15–20 minutter. Byggingen er allerede satt opp.
 
 ---
 
