@@ -79,8 +79,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
 - `T192 [x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
 - `T193 [ ]` Sluttrapport – Byantikvaren
-  - `T193.01 [ ]` Rett avskriftene av tilsagnsbrevet og vedleggene
-  - `T193.02 [ ]` Skriv rapportteksten (review, iterativt)
+  - `T193.01 [x]` Rett avskriftene av tilsagnsbrevet og vedleggene
+  - `T193.02 [x]` Skriv rapportteksten (review, iterativt)
   - `T193.03 [ ]` Velg bilder (review, iterativt)
   - `T193.04 [ ]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T194 [ ]` Sluttrapport – Kulturminnefondet
@@ -4404,8 +4404,8 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 - **MVA:** Tilskuddet beregnes av beløpet uten MVA hvis foretaket er MVA-registrert, ellers med MVA. Regnskapet må vise hvilket grunnlag som er brukt.
 - **Sendes til** byantikvaren.kart@trondheim.kommune.no. Utbetalingen utløses av en EHF-faktura fra tilskuddsmottaker til Trondheim kommune på tilskuddsbeløpet, merket TK-org.kode **525000** i feltet «Deres ref.». Anmodningen (vedlegg 2) og rapporten legges ved fakturaen. **EHF-fakturaen og regnskapsvedlegget er ikke en del av denne oppgaven.** Oppgaven er sluttrapporten.
 - **Originalene** (tilsagnsbrevet, vedlegg 1 og vedlegg 2 som PDF) ble lagt i `temp/` 30.11.2026 og skal ikke ut av `temp/`. Markdown-avskriftene i `bakgrunn/stotte/bya/` er kilden, og utbetalingsanmodningen skal kunne lages ut fra dem alene. Avskriftene har avvik fra originalene, som rettes i første deloppgave.
-- **Frist:** Tilsagnsbrevet satte arbeidene til 30.10.2025 og rapport med regnskap til 01.12.2025, med forbehold om at utsettelse må søkes i god tid. Det ble søkt om forlengelse til 31.12.2026 i endringsmeldingen fra juni 2026. **Det er ikke funnet noe skriftlig svar på forlengelsen.** Bekreftelsen fra 01.07.2026 gjelder bare konseptendringen og støtteintensiteten. Dette må avklares med Byantikvaren.
-- **Utbetalt så langt:** Ingen kilde viser at noe er utbetalt. Ifølge oppgaven om vedleggsrapport ble en utbetalingsanmodning forberedt i august 2026, men det er ikke dokumentert at den er sendt eller at noe er utbetalt. Sjekk med brukeren.
+- **Frist:** Tilsagnsbrevet satte arbeidene til 30.10.2025 og rapport med regnskap til 01.12.2025, med forbehold om at utsettelse må søkes i god tid. Det ble søkt om forlengelse til 31.12.2026 i endringsmeldingen fra juni 2026. Ifølge brukeren 30.11.2026 er forlengelsen innvilget.
+- **Utbetalt så langt: ingenting.** Ifølge brukeren 30.11.2026 ble utbetalingsanmodningene fra august 2026 til Byantikvaren og Kulturminnefondet aldri sendt. Utbetaling ble tatt opp med tilskuddsgiverne, men de mente det var utført for lite fysisk arbeid. Derfor ble anmodningen holdt tilbake til det fysiske arbeidet kunne vise at kostnadene tidlig i prosjektet (planlegging, rådgivning, kartlegging og myndighetsdialog) var nødvendige for å få det gjort. **Dette er en hovedlinje i rapporten:** den må knytte de tidlige kostnadene til det fysiske arbeidet de gjorde mulig.
 
 **Avklares med brukeren før arbeidet starter:**
 
@@ -4421,6 +4421,8 @@ Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_
 
 Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde ikke gir vesentlige innvendinger, bare småting. De stopper også når det har gått ca. **20 minutter** på deloppgaven. Hvis tiden stopper arbeidet, rapporteres innvendingene som gjenstår, til brukeren. Hver runde loggføres kort under deloppgaven: antall innspill, hva som ble tatt inn og hva som ble forkastet, med begrunnelse.
 
+**Påstander som skal strykes eller nyanseres (brukerens regel 30.11.2026):** Kommer påstanden fra Byantikvaren, kan den strykes eller nyanseres i kurateringen. Kommer den fra prosjektets egne folk (Ole Morten/HRP, Kristian/KMTE, SAAHA, prosjektleder, Ole Stenmo/Harboe & Leganger), skal brukeren spørres før den strykes eller nyanseres. Mangel på skriftlig kilde er ikke nok grunn til å fjerne en påstand fra egne fagfolk.
+
 **Berørte filer (samlet):**
 
 - Endres: `bakgrunn/stotte/bya/tilsagnsbrev.md`, `bakgrunn/stotte/bya/akseptskjema.md`, `bakgrunn/stotte/bya/utbetalingsskjema.md`
@@ -4431,7 +4433,7 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 ---
 
-### T193.01 `[ ]` Rett avskriftene av tilsagnsbrevet og vedleggene
+### T193.01 `[x]` Rett avskriftene av tilsagnsbrevet og vedleggene
 
 **Mål:** Avskriftene i `bakgrunn/stotte/bya/` skal være så tro mot originalene at utbetalingsanmodningen kan lages ut fra dem alene, uten PDF-ene. Ingen review-runder. Det er en kontroll mot originalene.
 
@@ -4449,13 +4451,34 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 **Estimat:** 5–10 minutter.
 
+**Løst 30.11.2026:** Alle tre avskriftene er skrevet på nytt fra `pdftotext -enc UTF-8 -layout` av originalene i `temp/`. Uttrekket ble lagt i scratchpad. Alle tre har frontmatter med `kilde:` (originalt filnavn) og en merknad om kontroll mot originalen.
+
+- `tilsagnsbrev.md`: ordrett tekst med journalnr. 52191/2025, «primært» ved begge fristene, punktet om tidligere tilskudd, e-postadressen for klage, kopimottaker og bunntekst. I forutsetningstabellen er kolonnene «Dokumentasjon» og «Vurdering» slått sammen, fordi tekstuttrekket ikke viser entydig hvilken kolonne merknadene står i. Det står forklart i filen.
+- `utbetalingsskjema.md`: alle felt fra originalen, inkludert «Eiendommens adresse», «Postnr./sted», «På vegne av eiendommen» og «Mobil». Ordlyden er «tilskuddsbrev med referanse», og fotnoten med Eye-share er gjengitt ordrett. En merknad forklarer layouten med to kolonner. Utbetalingsanmodningen kan dermed lages ut fra denne filen alene.
+- `akseptskjema.md`: delt i del 1, det blanke originalskjemaet ordrett, og del 2, de utfylte verdiene fra den tidligere avskriften. Del 2 er merket som ikke verifisert mot det som faktisk ble sendt inn. «Anmodning om sammenslåing» er merket som et tillegg som ikke er et felt i skjemaet.
+
 ---
 
-### T193.02 `[ ]` Skriv rapportteksten (review, iterativt)
+### T193.02 `[x]` Skriv rapportteksten (review, iterativt)
 
 **Mål:** Teksten i sluttrapporten, i Markdown, på norsk. Den dokumenterer alt arbeid siden tilsagnet 02.05.2025, før, under og etter, med materialbruk og metoder, og viser at de antikvariske forutsetningene er fulgt.
 
 **Kilder:** Bruk alle kildene som står under «Leses» i hovedoppgaven. Bruk ingen påstander som ikke står i kildene. Bruk skillen `/framdriftsrapport` og tidligere rapporter til Byantikvaren som utgangspunkt. Bildene settes inn som plassholdere med beskrivelse av hva bildet skal vise. Bildene velges i neste deloppgave.
+
+**Føringer for innholdet fra brukeren (30.11.2026):**
+
+- **Hovedlinje:** Prosjektet presenteres som en helhet. Forarbeid, rådgivning, kartlegging, myndighetsdialog og fysisk arbeid er trinn som alle var nødvendige for å komme dit prosjektet er nå. Det er svaret på tilbakemeldingen om at det var utført for lite fysisk arbeid.
+- **Ingen kostnadstall i sluttrapporten.** Økonomien rapporteres på egen mal, og tall i to dokumenter kan ikke risikere å avvike fra hverandre. Rapporten har ingen påløpte kostnader, ingen beløp per kostnadstype og ingen kobling mellom bilag eller timer og bestemte delresultater. Tall fra innvilgede vedtak (tilskuddsbeløp og godkjent budsjett) kan stå i kapittelet om tilskuddet. Prosjektet beskrives som en helhet der alle trinn var nødvendige.
+- **Budsjettet tas med:** Godkjent prosjektbudsjett var 2 285 714 kr. Det ble søkt nedjustert til 1 666 667 kr, så støtteintensiteten blir 30 %, og forlengelse og nedjustering er innvilget. Tilskuddet på 500 000 kr er uendret.
+- **Tverrstokkene beskrives som gjennomført, uten forbehold.** Grunnlaget:
+  - Fjerningen er en forutsetning i den godkjente rammesøknaden for kontorombyggingen, som er lagt på is, og den er kjent for Byantikvaren.
+  - Det er en del av ombrukskartleggingen å vurdere råte, fjerne det som er dårlig og ta vare på det som kan brukes.
+  - RIB bekreftet 05.11.2026 at bjelkene kan fjernes.
+  - Byantikvaren har hele tiden rådet at det bak muren kan fjernes kontrollert og dokumentert, og at det som kan gjenbrukes, tas vare på. Det er det som er gjort.
+  - Riksantikvarens ansvar, sammen med fylkeskommunen, gjelder graving, ikke tverrstokkene.
+- **Holdes utenfor:** Byantikvarens ønsker om lafting og rundtømmer på granittfot, og byggesaken generelt. Rapporten holder seg innenfor prosjektbeskrivelsen til Byantikvaren og Kulturminnefondet.
+- **Brannsikring:** bare korte avsnitt.
+- **Hvem som har utført arbeidet:** egne ansatte, innleid personell (KMTE, HRP, SAAHA) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. Hvilke organisasjoner det er, er ikke et tema.
 
 **Reviewer-roller (forslag):**
 
@@ -4466,27 +4489,168 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 **Estimat:** inntil 20 minutter.
 
+**Review-logg:**
+
+- **Runde 1 (30.11.2026, utkast v1):** 4 reviewere, 53 innspill, 28 av dem vesentlige.
+  - **Tatt inn:**
+    - Bolverket er plassert *innenfor landkaret* (det var feil plassert «mot kanalen»), med preteritum og Byantikvarens soneinndeling forklart.
+    - Tverrstokkene er beskrevet som bolverkets nederste lag, og de tre lagene i bolverket er med, med dimensjoner.
+    - Bekreftelsen 01.10 er avgrenset til det som var kappet da.
+    - RIBs resonnement er lagt til (stokkene ligger an uten innfesting, og strekkstagene tar strekkreftene).
+    - Påstander uten kilde er strøket eller nyansert: stripefundamentene, «brukbar stand», «god stand», trykkimpregnering og «ikke inngrep i muren».
+    - Massene beskrives som «vår vurdering på stedet».
+    - Riksantikvaren med Vitenskapsmuseet og NIKU.
+    - 2. etasje «pågår».
+    - Statustabell per søkt arbeid, med statusene forberedt, delvis og utført.
+    - Konkrete verktøy.
+    - Fotorutinen er knyttet til arbeidsinstruksen fra 01.09.
+    - Fagterminologi: strekkstag i stedet for strekkfisker, stolpe og søyle skilt.
+  - **Forkastet:**
+    - Å gjengi Byantikvarens reaksjon 27.10 og 27.11 på tverrstokkene. Brukerføringen er at de beskrives som gjennomført.
+    - Å fjerne budsjettallene. Brukeren ba om budsjettet, og det er vedtakstall.
+    - Å stryke setningen om rammesøknaden. Brukeren bekrefter at den er godkjent.
+    - Vedlegg av elementregister. Det finnes ikke i kildene.
+    - Antall, dimensjoner og lagring av sparte stokker. Det er ikke dokumentert.
+    - Oppstartsmøte. Ingen kilde, og kravet gjelder tak og fasade.
+    - Håndtering av fristen 31.12.2026. Det er brukerens beslutning, utenfor rapporten.
+- **Runde 2 (30.11.2026, utkast v2):** 4 reviewere, 26 innspill, 10 av dem vesentlige. Både antikvar og RIB vurderer teksten som faglig god nok etter rettinger.
+  - **Tatt inn i v3:**
+    - Tverrstokkene nevnes åpent i sammendraget.
+    - Rammesøknaden: «følger av senkingen av kjellergulvet», som er mer presist mot søknadsteksten fra 2023.
+    - Riksantikvarens føring er tidfestet: svar 24.09.2026 («ikke grav ned i faste masser», befaring når løst materiale er ryddet).
+    - Midlertidig sikring er lagt til i gjenstående arbeid.
+    - Statusrad 3 er satt til «delvis utført».
+    - Bekreftelsen 01.10 gjelder gjenbruk «utenfor den eldre steinmuren».
+    - Den tvetydige «over natursteinsmuren» er fjernet.
+    - Vestside-skadene er presisert, og vi-formen er nøytralisert.
+  - **Forkastet:**
+    - Å stryke ombrukskartleggingen. Det er oppgitt av brukeren.
+    - Endring av «2,5 m». Kilden sier høyde fra kjellertaket.
+    - Endring av dugnadsformuleringen. Brukerens ordlyd.
+    - Fein-sag strøket. Den er verifisert i arbeidsrapporten fra april.
+  - **Krever brukerens svar:**
+    - Hva skjedde med bjelkene som var mellomlagret i kjelleren (søknadspunkt 4)?
+    - Ble det funnet opprinnelige paneler eller interiør (søknadspunkt 3)?
+    - Er «tørrmuren mot kanalen» den samme muren som natursteinsmuren?
+    - Saksbehandler-reviewen godkjenner fortsatt ikke rapporten som sluttrapport, fordi istandsettingen gjenstår (statustabellen viser det). Brukeren må avgjøre om den sendes som sluttrapport eller som delrapport.
+- **Stoppet etter runde 2** på grunn av tidsrammen (ca. 20 min). Utkast v3 ligger i `stotte/2026-11-30_bya_sluttrapport.md`.
+- **Avklaringer fra brukeren 30.11.2026 (v4–v5):**
+  - Rapporten er en **sluttrapport**. Det som ikke er utført, avhenger av arbeid som må sluttføres først. Byantikvaren har muntlig sagt at de ikke ser svart-hvitt på måloppnåelse.
+  - Statustabellen er erstattet med stikkordslister: oppnådd, og gjenstående med hva det avhenger av.
+  - Mellomlagret tømmer og gulvplank: det som kunne tas vare på, er kappet for gjenbruk, og det råtne er kastet.
+  - Tørrmuren og natursteinsmuren er samme mur. Steinene er lagt i nærheten av muren, ikke på den.
+  - Påstander fra egne folk som er gjeninnført eller rettet:
+    - Fundamenteringen langs langveggene er i ok stand, men støpt rundt rundtømmer i varierende tilstand og må vurderes nærmere.
+    - Elementene er i hovedsak fotografert før, under og etter, med skadetype.
+    - Rammesøknaden: de tekniske tegningene viser betongfundamenter dypere enn stokkene. Fjerningen er derfor en forutsetning. Stokkene var ikke avdekket da søknaden ble laget.
+    - 2,60 m + 20 cm (står i e-postene).
+    - Muren er i brukbar stand.
+    - Ingen trykkimpregnering og ingen gravemaskin.
+  - Helhetsperspektivet skal komme fram implisitt, ikke som sitat. Det er ivaretatt av kapittelet om prosjektets trinn.
+  - De øvrige nyanseringene (fyllmasse og Riksantikvarens vurdering, «underlag», strekkstag, «med sikte på» gjenbruk, «store deler» råteskadet) står etter prosjektleders anbefaling, uten innvending fra brukeren.
+- **Runde 3 (v5):** 4 reviewere, 18 innspill. Påstander fra egne folk er bare stilt som spørsmål, ikke foreslått strøket.
+  - **Tatt inn i v6:**
+    - Avgrensningen fra 12.08 er sitert ordrett («ovenfor muren»).
+    - De to listene over gjenstående arbeid er slått sammen til én, med «avhenger av» per punkt. Vurdering av fundamenteringen langs langveggene og istandsetting foran landkaret er lagt til.
+    - «Med sikte på gjenbruk» står likt i begge listene.
+    - Det står eksplisitt at tømmeret innenfor landkaret er fjernet.
+    - Rammesøknaden er presisert som «lagt på is etter omleggingen til minilager».
+    - Argumenterende innledninger er strøket, så helheten kommer fram implisitt.
+    - Elementfoto kan ettersendes, og videre dokumentasjon legges fram på de faste befaringene.
+  - **Forkastet:**
+    - Å utfordre 2,60 m + 20 cm, begrunnelsen om rammesøknaden og dugnadsformuleringen. Det er brukerens bekreftede påstander.
+    - Å endre «2,5 m målt fra kjellertaket». Kilden er «3 m høyde fra tak kjeller».
+- **Runde 4 (v6, bekreftelse):** Saksbehandler, RIB og antikvar godkjenner.
+  - Antikvar og faktasjekker fant tre interne motsigelser. De er rettet i v7: sammendraget er likt med «Oppnådd», punktet om tilbakeføring er presisert, og overskriften er endret fra «Minst mulig inngrep» til «Avgrensning av inngrep».
+
+**Løst 30.11.2026:** Teksten er ferdig etter 4 review-runder, ca. 2 900 ord, i `stotte/2026-11-30_bya_sluttrapport.md` (status v7 i frontmatter). Bildene er plassholdere og velges i neste deloppgave. Saksbehandler-reviewen minner om at bildene må være på plass før innsending, fordi skjemaet krever beskrivelse «også med bilder».
+
 ---
 
 ### T193.03 `[ ]` Velg bilder (review, iterativt)
 
-**Mål:** Bilder som underbygger teksten avsnitt for avsnitt, før, under og etter, med bildetekster som stemmer med det bildet faktisk viser.
+**Mål:** Ca. **26 bilder** i sluttrapporten til Byantikvaren. Bildene skal underbygge teksten avsnitt for avsnitt og vise tilstanden før, under og etter. Bildetekstene skal stemme med det bildet faktisk viser. Oppgaven skal kunne løses i sin helhet fra en ny chat uten mer kontekst enn det som står her og i filene det vises til.
 
-**Metode:**
+**Hvorfor bilder er påkrevd:** Utbetalingsskjemaet (vedlegg 2) og akseptskjemaet krever en «skriftlig rapport med beskrivelser av gjennomførte tiltak, før, under og etter utførelse. Materialbruk og metoder skal være beskrevet, også med bilder». Se `bakgrunn/stotte/bya/utbetalingsskjema.md`.
 
-- Kjør scoring på bildene fra oktober og november 2026 først (se `docs/bildescoring.md`).
-- Velg ikke bare etter score. Gå også gjennom bilder under score-grensen og vurder dem på innhold. Et teknisk svakt bilde kan være det eneste som dokumenterer et funn eller et arbeidstrinn.
-- Kopier valgte bilder til `bilder/` og sett dem inn i pipe-tabeller, slik arbeidsreglene for bildegrid krever.
+**Inndata:**
 
-**Reviewer-roller (forslag):**
+- **Rapporten:** `stotte/2026-11-30_bya_sluttrapport.md`, teksten er ferdig (v7). Den har 21 bildeplassholdere på formen `> **[Bilde: <hva bildet skal vise>.]**`, plassert under kapitlene. Plassholderne er bildebehovet. Teksten skal **ikke** endres i denne deloppgaven, bortsett fra plassholderne og bildetekstene. Oppdager du en faktafeil i teksten via et bilde, noteres det i loggen og tas opp med brukeren.
+- **Bildearkivet:** `temp/bilder/processed/` har 1 673 JPG-er. Filnavnet `YYYYMMDD_HHMMSS.jpg` er tidspunktet bildet ble tatt (EXIF). Relevant periode er **januar 2025 til november 2026**, ca. 500 bilder. Flest er fra august, oktober og november 2026. Bilder fra januar og mars 2025, altså før tilsagnet 02.05.2025, **kan brukes** for å vise utgangspunktet (avklart av brukeren).
+- **Scorer:** `data/scores_total.csv` har kolonnene `filnavn, sharpness, exposure, brisque, musiq, tag_score, total, manual`. **Alle bildene er scoret**, også oktober og november, så scoringen skal ikke kjøres på nytt. `manual` er manuell rating der den finnes, og den overstyrer `total`. Tags fra RAM+ ligger i `data/scores_ram.csv` og kan brukes som hint om innholdet. Se `docs/bildescoring.md`.
+- **Bilder som finnes fra før:** `bilder/` har 24 bilder fra tidligere rapporter. De kan gjenbrukes, særlig som før-bilder. Sjekk at filnavnet ikke kolliderer før du kopierer inn nye bilder.
+- **Faktagrunnlag for bildetekster:** `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md` (hva som skjedde hvilken dag i oktober og november), `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` (bolverk, kavlegulv og skader), `referat/2026-08-12_befaring_byantikvaren_kmf.md` og `referat/2026-10-01_befaring_byantikvaren.md`.
 
-- **Bilderedaktør:** komposisjon, lesbarhet i trykk og variasjon.
-- **Byantikvarens saksbehandler:** dokumenterer bildene det teksten påstår? Mangler det før-, under- eller etter-bilder?
-- **Faktasjekker for bildetekster:** dato, sted i bygget og hva som vises, kontrollert mot EXIF-dato og mot teksten.
+**Avklart med brukeren 30.11.2026:**
 
-Agentene må få se bildene, ikke bare filnavnene.
+- Ca. 26 bilder, som gir 4–6 sider med bilder.
+- **Ansikter er ikke grunn til å utelate et bilde.** Gjenkjennelige ansikter, særlig av studenter og russ, skraveres om nødvendig.
+- Bilder fra før tilsagnet kan brukes som utgangspunkt.
+- Byantikvarens egne illustrasjoner fra uttalelsen 04.09.2026 skal **ikke** tas med.
+- Det er forhåndsgodkjent at oppgaven tar ca. 35–45 minutter, inkludert maks 20 minutter med review-runder. Det kan startes uten ny bekreftelse av tidsestimatet.
 
-**Estimat:** inntil 20 minutter, i tillegg til scoringen.
+**Fremgangsmåte:**
+
+1. **Bildebehov (~2 min).** Hent ut de 21 plassholderne fra rapporten. Lag en liste over behov med kapittel, hva bildet må vise, om det er før, under eller etter, sannsynlig periode (fra rapportteksten og e-postene) og sted i bygget (kjeller innenfor landkaret, foran landkaret, 1. etasje eller 2. etasje). Plassholderne kan slås sammen eller deles, så lenge totalen blir ca. 26 bilder og hvert tiltak har før/under/etter der det finnes bilder.
+
+2. **Kontaktark (~3 min).** Lag oversiktsark med miniatyrer av alle bildene i perioden 2025-01 til 2026-11, i sesjonens scratchpad-mappe og ikke i prosjektet. Bruk ImageMagick: `magick montage` på Windows, `montage` på Linux. Sjekk først med `magick -version` eller `montage -version`. Ca. 20 bilder per ark (5×4), ca. 300 px per miniatyr, og etikett med filnavn og `total`-score. Det gir ca. 25 ark. Scoren er bare informasjon og **ikke et filter**. Et teknisk svakt bilde kan være det eneste som dokumenterer et funn eller et arbeidstrinn.
+
+3. **Klassifisering (~5 min, 4 Opus-agenter parallelt, uten worktree).** Fordel arkene på periodene til og med juli 2026, august–september 2026, oktober 2026 og november 2026. Hver agent ser på arkene sine (Read på bildefilene) og leverer en tabell med én rad per relevant bilde:
+   - filnavn
+   - sted i bygget
+   - innhold, med stikkord som bolverk, kavlegulv, tverrstokk, natursteinsmur, fyllmasse, fundament fra 1980-tallet, strekkstag, demontering, sortering/container, gjenbrukstømmer, toalett/oppholdsrom, brannsentral, graving og dumper
+   - før, under eller etter
+   - teknisk brukbart, ja/nei
+   - gjenkjennelige ansikter, ja/nei
+   - hvilke behov fra steg 1 bildet kan dekke
+
+   Agentene endrer ingen filer. Irrelevante bilder (privat, dupliserte serier, uskarpe uten innhold) hopper de over.
+
+4. **Utvalg (~10 min, hovedsesjonen).** For hvert behov åpner du 2–4 kandidater i full størrelse og velger ett hovedbilde og ett reservebilde. Prioriter:
+   - innhold som dokumenterer påstanden i teksten
+   - bildepar før og etter fra samme ståsted
+   - variasjon
+   - teknisk kvalitet
+
+   Skriv bildeteksten ut fra det bildet faktisk viser, med dato (`DD.MM.YYYY` fra filnavnet) og sted i bygget, uten tolkning utover kildene. Behov uten godt bilde slås sammen med et annet, eller tas med på listen over mangler til brukeren. Det kan være brukeren har bilder på Drive eller fra Kristian som ikke er hentet.
+
+5. **Skravering av ansikter (ved behov).** Gjør det bare på kopien i `bilder/`, aldri på originalen i `temp/`. Finn ansiktsområdet visuelt og bruk `magick <inn> -region <B>x<H>+<X>+<Y> -blur 0x30 <ut>`. Bruk `-scale 5%` og `-scale 2000%` på regionen hvis du vil ha piksellering. Kontroller resultatet ved å se på bildet. Bildet får suffikset `_skravert` i filnavnet.
+
+6. **Innsetting i rapporten.**
+   - Kopier valgte bilder til `bilder/` med originalt filnavn (sporbarhet til arkivet). Skaler ned til maks ca. 1 600 px på lengste side hvis de er større, men aldri originalen.
+   - Erstatt plassholderne med **Markdown pipe-tabeller**: header-rad med to bilder, separator `:---:|:---:`, og body-rad med bildetekst i kursiv. Se arbeidsregelen om bildegrid i CLAUDE.md. Stien fra `stotte/` er `../bilder/<fil>.jpg`. Eksempel:
+
+     ```
+     | ![](../bilder/20261113_101500.jpg) | ![](../bilder/20261123_141200.jpg) |
+     |:---:|:---:|
+     | *Kjelleren innenfor landkaret før fjerning av omrørte masser, 13.11.2026.* | *Samme område etter fjerning, 23.11.2026.* |
+     ```
+
+   - Står et bilde alene, får tabellen bare én kolonne.
+   - Oppdater kapittelet «Fotodokumentasjon» hvis antallet bilder i arkivet har endret seg.
+   - Sett `status:` i frontmatter til «Tekst og bilder ferdig (v8) — bygging gjenstår» når deloppgaven er ferdig.
+
+7. **Review, iterativt (maks 20 min).** Følg arbeidsformen i hovedoppgaven: 4 Opus-agenter med hver sin rolle gir tilbakemeldinger uten å endre filer. Hovedsesjonen vurderer og kuraterer, og så tas en ny runde. Rundene stopper når en runde bare gir småting, eller når de 20 minuttene er brukt. Agentene **må se bildene**: be dem lese rapporten og åpne hver bildefil den viser til. Gjenbruk samme agenter mellom rundene med SendMessage, så slipper de å lese alt på nytt. Regelen om påstander gjelder også her: påstander fra prosjektets egne folk skal ikke strykes eller svekkes uten at brukeren er spurt.
+
+   **Reviewer-roller:**
+   - **Bilderedaktør:** komposisjon, lesbarhet i trykk (A4, to bilder per rad), variasjon, for mange like bilder og rekkefølge.
+   - **Byantikvarens saksbehandler:** dokumenterer bildene det teksten påstår? Er før, under og etter dekket for hvert tiltak? Mangler det noe vesentlig?
+   - **Faktasjekker for bildetekster:** dato (filnavn), sted i bygget og innhold, kontrollert mot bildet og mot rapporten og kildene.
+   - **Personvern og HMS:** gjenkjennelige ansikter som ikke er skravert, eller dårlig skravert. Forhold på bildene som kan virke uheldige i en rapport til en myndighet (verneutstyr, rot, risiko). Slike bilder byttes til reservebildet heller enn at de forklares bort.
+
+8. **Logg og avslutning.**
+   - Loggfør hver runde under denne deloppgaven: antall innspill, hva som ble tatt inn og hva som ble forkastet. Mønsteret er «Review-logg» under rapportteksten.
+   - Marker deloppgaven `[x]` med en **Løsning**-notis som lister bildene som er brukt, eventuelle skraverte bilder og mangler som er meldt til brukeren.
+   - Ikke kjør git, og ikke lag docx.
+   - Sjekk at det ikke ligger igjen `agent-*`-mapper i `.claude/worktrees/`.
+
+**Berørte filer:**
+
+- Endres: `stotte/2026-11-30_bya_sluttrapport.md` (plassholdere byttes ut med bildetabeller, og frontmatter-status), `TASKS.md`
+- Opprettes: ca. 26 bilder i `bilder/` (eventuelt med `_skravert`), og kontaktark i scratchpad (ikke i prosjektet)
+- Leses: `temp/bilder/processed/`, `data/scores_total.csv`, `data/scores_ram.csv`, `docs/bildescoring.md`, kildene for bildetekstene listet over
+
+**Estimat:** 35–45 minutter totalt, forhåndsgodkjent av brukeren. Bildene bruker mange tokens i klassifiseringen og review-rundene.
 
 ---
 
@@ -4538,7 +4702,7 @@ Agentene må få se bildene, ikke bare filnavnene.
   - Regnskapsbilag oppbevares i 5 år etter siste utbetaling.
 - **Frister:** Tiltakene skal være sluttført innen **31.12.2026**. Sluttrapporten skal være sendt innen **31.03.2027**, og det er «absolutt siste frist». Ellers starter tilbakekalling.
 - **Innsending:** Rapporten sendes i Kulturminnefondets søknadssenter. Rapportskjemaet derfra er ikke lastet ned og må hentes før rapporten skrives.
-- **Signal fra befaringen 12.08.2026:** Saksbehandleren sa at tilskuddet «henger fast i konstruksjonen», og at «så lenge man kan rapportere på noen utgifter, så er det ikke noe problem». Ca. 70 % av tilskuddsbeløpet var da påløpt i kostnader. Ingen utbetaling er dokumentert.
+- **Signal fra befaringen 12.08.2026:** Saksbehandleren sa at tilskuddet «henger fast i konstruksjonen», og at «så lenge man kan rapportere på noen utgifter, så er det ikke noe problem». Ca. 70 % av tilskuddsbeløpet var da påløpt i kostnader. Ingenting er utbetalt. Utbetalingsanmodningen fra august 2026 ble aldri sendt, fordi tilskuddsgiverne mente det var utført for lite fysisk arbeid. Rapporten må derfor, som rapporten til Byantikvaren, knytte de tidlige kostnadene til det fysiske arbeidet som er gjort nå.
 
 **Steg:**
 
