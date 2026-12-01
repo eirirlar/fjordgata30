@@ -88,7 +88,11 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T194.02 [x]` Skriv rapportteksten (review, iterativt)
   - `T194.03 [x]` Velg bilder (review, iterativt)
   - `T194.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
-- `T195 [ ]` Sluttrapport – Stiftelsen UNI
+- `T195 [~]` Sluttrapport – Stiftelsen UNI
+  - `T195.01 [x]` Skriv rapportteksten (review, iterativt)
+  - `T195.02 [x]` Velg bilder (review, iterativt), gjenåpnet og løst på nytt
+  - `T195.03 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet og løst på nytt
+- `T196 [ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
 
 ## Nye oppgaver
 
@@ -864,7 +868,7 @@ Fra samme brainstorm. Skal ikke inn i T144.
 
 #### Løsningsnotat — søknadstekst skrevet 01.09.2026
 
-Full søknadstekst skrevet til **`stotte/2026-09-01_skattefunn_soknad_ombruk_tommer.md`**. Strukturert felt for felt etter Mitt SkatteFUNN, klar til innliming. 13 seksjoner:
+Full søknadstekst skrevet til **`bakgrunn/stotte/skattefunn/soeknad_utkast_2026-09-01.md`**. Strukturert felt for felt etter Mitt SkatteFUNN, klar til innliming. 13 seksjoner:
 
 | Seksjon | Innhold |
 |---|---|
@@ -975,7 +979,7 @@ Kompetansebeskrivelsen i seksjon 5.1 er utvidet tilsvarende. Det er ikke kosmeti
 
 - `TASKS.md` (denne tasken)
 - `stotte/fg30_skattefunn_vurdering.md` — bør merkes som delvis utdatert når T144-søknaden skrives
-- `stotte/2026-09-01_skattefunn_soknad_ombruk_tommer.md` (ny — full søknadstekst, felt for felt etter skjemaet)
+- `bakgrunn/stotte/skattefunn/soeknad_utkast_2026-09-01.md` (ny — full søknadstekst, felt for felt etter skjemaet)
 - `stotte/2026-09-01_skattefunn_soknad_ombruk_tommer.pdf` (ny — PDF av søknaden, 16 sider A4, pandoc + xelatex 01.09.2026)
 
 **PDF-bygg — to ting som må gjøres i byggekopien, ikke i kilden:**
@@ -4448,6 +4452,18 @@ Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde
 
 Detaljer står under hver deloppgave. Utbetalingsanmodningen (vedlegg 2 med EHF-faktura og regnskap) er ikke en del av denne oppgaven.
 
+**Kommentarer fra Kristian 30.11.2026, tatt inn 01.12.2026 etter vurdering og avklaring med brukeren:** Kommentarene er tatt inn i alle tre sluttrapportene der den samme teksten står (Byantikvaren, Kulturminnefondet og UNI). Alle PDF-ene er bygget på nytt: Byantikvaren 15 sider, Kulturminnefondet 15, UNI 9.
+
+- **Tilpasning for byggeperioden:** Vann, avløp og strøm er tilpasset sammen med brannalarm og brannslanger, etter råd fra brannrådgiver, og av rørlegger og elektriker.
+- **Minilagercellene i 2. etasje** er beskrevet som demontert. Brukeren sier at de er ferdig når rapportene leveres. I UNI-rapporten er avsnittet om utkoblet deteksjon satt i preteritum.
+- **HMS:** Ny setning om at toalettet og oppholdsrommet skal ivareta HMS for arbeiderne og bygget fram til ferdigstillelse.
+- **Strekkstagene** er presisert til «i etasjeskillet mellom kjeller og 1. etasje».
+- **Tømmeret** er «lagret i kjelleren mot kanalen i påvente av gjenbruk», som Kristian sier. Brukeren har bekreftet det, selv om e-posten 27.11 sa 1. etasje. Bildet er byttet til `20261122_103708` (kappede stokker i kjelleren).
+- **Prøvegravingen** er beskrevet uten å si hvem som ba om den: en mindre seksjon er klargjort for å se sidesnittet av massene, og prøvegravingen er gjort etter samme skriftlige instruks som alt annet arbeid i kjelleren, med stans ved fast grunn eller funn.
+- **Ellers:** «fyllittskifer-pukk», «elektrisk motorsag», «ikke brukt gravemaskin eller andre bensindrevne maskiner», «KMTE AS» (Brønnøysundregisteret, org.nr. 812 977 342), og at HRP AS også har rollen som rådgivende brann.
+
+**Tilbakemelding fra Ole Morten 01.12.2026, tatt inn samme dag:** Natursteinsmuren skal være synlig fra Nidelva. Det er det Byantikvaren er opptatt av, og det endringsmeldingen fra juni 2026 mente med «bevart synlig». Muren har aldri vært lovet synlig fra innsiden av bygget. Mot kjelleren støpes en ny betongvegg inntil muren, slik at gulv og vegger får vanntette skjøter. Grunnlaget er snittegningen fra Ole Morten og Adnan, som gjelder natursteinsmuren. Setningen «skal stå synlig i den ferdige kjelleren» er rettet i sluttrapportene til Byantikvaren og Kulturminnefondet, og begge PDF-ene er bygget på nytt. UNI-rapporten sier bare at muren bevares, og er ikke endret.
+
 ---
 
 ### T193.01 `[x]` Rett avskriftene av tilsagnsbrevet og vedleggene
@@ -5134,11 +5150,11 @@ Agentene må se bildene.
 
 ---
 
-### T195 `[ ]` Sluttrapport – Stiftelsen UNI
+### T195 `[~]` Sluttrapport – Stiftelsen UNI
 
 **Mottaker:** Stiftelsen UNI (100 000 kr, ref. UNI-38702, vedtak 03.09.2024). Tilskuddet gjelder brannsikring. Utbetaling ber man om i søknadsportalen («Be om utbetaling»), og det krever bekreftelse fra revisor eller regnskapsfører.
 
-**Mål:** En sluttrapport med brannsikring som hovedtema. Den dokumenterer alt brannrelatert arbeid siden vedtaket. Kulturminneaspektet tas med som ramme, siden bygget er en verneverdig brygge, men holdes kort.
+**Mål:** En sluttrapport til Stiftelsen UNI med **brannsikring som hovedtema**, bygget som PDF med KodeWorks-malen. Den dokumenterer alt brannrelatert arbeid siden vedtaket 03.09.2024. Kulturminneaspektet tas med som ramme, siden bygget er en verneverdig brygge, men holdes kort. Rapporten er **inspirert av** de ferdige sluttrapportene til Byantikvaren (`stotte/2026-11-30_bya_sluttrapport.md`) og Kulturminnefondet (`stotte/2026-11-30_kmf_sluttrapport.md`). Struktur, tone, føringer og faktagrunnlag gjenbrukes, men vekten snus: det som var korte avsnitt om brann der, er hovedinnholdet her, og det antikvariske blir rammen.
 
 **Krav (kartlagt 30.11.2026 fra tildelingsvedtaket i `bakgrunn/stotte/uni/tildeling.md`):**
 
@@ -5151,17 +5167,339 @@ Agentene må se bildene.
 - **Hva skjemaet spør om:** Ikke kjent fra kildene. Det ses først når man åpner «Be om utbetaling» i portalen. Brukeren må hente feltene derfra, og tekstene skrives for webskjemaet.
 - **Utbetalt så langt:** Ingenting.
 
+**Avklart, gjelder fra rapportene til Byantikvaren og Kulturminnefondet (brukeren 30.11.2026):** Det er samme prosjekt med flere tilskuddsgivere. Svarene brukeren har gitt der, regnes som avklart og skal ikke spørres om på nytt. Reviewerne skal få beskjed om dette.
+
+- **Dette er en sluttrapport.** Det som er utført, beskrives. Det som ikke er utført, avhenger av arbeid som må sluttføres først, og vises i stikkordslistene «Oppnådd» og «Gjenstående, og hva det avhenger av». Tilskuddsgiverne ser ikke svart-hvitt på måloppnåelse. Det gjelder også UNIs forutsetning om at det omsøkte prosjektet på 1 785 000 kr skal være «finansiert og ferdigstilt».
+- **Prosjektet beskrives som en helhet,** implisitt, uten argumentasjon og uten sitat fra brukeren.
+- **Ingen kostnadstall i rapporten.** Økonomien rapporteres separat: regnskap, fakturakopier og bankkvitteringer, bekreftelse fra revisor eller regnskapsfører, og finansieringen av hele prosjektet. Den er **ikke** en del av denne oppgaven. Tall fra vedtak (tilskuddsbeløp) kan stå.
+- **Originaler og portalskjema trengs ikke.** Rapporten leveres på KodeWorks-malen. Ber UNI-portalen om tekst i egne felt, kan sammendraget limes inn der.
+- **Byggesaken og myndighetsprosessene holdes utenfor.** Pålegget om brannsikring fra Trøndelag brann- og redningstjeneste kan nevnes kort, som bakgrunn for hvorfor brannsikringen er prioritert. Tvangsmulktsaken, klagene, innkrevingen og sakene hos DSB, Sivilombudet og namsfogden omtales ikke. Det er samme prinsipp som for byggesaken i rapportene til Byantikvaren og Kulturminnefondet.
+- **Påstander fra egne folk** (Ole Morten/HRP, Gunnhild/HRP brann, Kristian/KMTE, SAAHA, prosjektleder, Ole Stenmo/Harboe & Leganger) strykes eller svekkes ikke uten at brukeren er spurt. Mangel på skriftlig kilde er ikke nok. Påstander fra myndigheter kan nyanseres.
+- **Fakta som er bekreftet og står i de to andre rapportene,** kan brukes direkte. Det gjelder blant annet:
+  - tverrstokkene og gulvåsen, med den generelle formuleringen om hva som er fjernet
+  - at alt materiale er behandlet likt
+  - foto «i hovedsak» element for element
+  - ingen trykkimpregnering og ingen gravemaskin
+  - KodeWorks Eiendom AS, Beddingen 8, 7042 Trondheim (Brreg)
+- **Hvem som har utført arbeidet:** egne ansatte, innleid personell (KMTE, HRP AS, SAAHA AS) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. Hvilke organisasjoner det er, er ikke tema.
+
+**Arbeidsform: review, iterativt** (som for Byantikvaren og Kulturminnefondet):
+
+1. Lag et utkast.
+2. Start 3–4 Opus-agenter parallelt (uten worktree), hver i sin rolle. De gir tilbakemeldinger uten å endre filer.
+3. Hovedsesjonen vurderer og kuraterer innspillene, og lager en ny versjon.
+4. Ny runde med de samme agentene (SendMessage). De får vite hva som ble tatt inn og forkastet, og hvorfor.
+
+Rundene stopper når en runde bare gir småting, eller etter ca. 20 minutter per deloppgave. Hver runde loggføres under deloppgaven. Faktafeil reviewerne finner, rettes i alle rapportene der de står, slik at rapportene sier det samme om de samme forholdene. **Brukeren har forhåndsgodkjent tidsbruken (30.11.2026)** for alle deloppgavene, etter estimatene som står under hver av dem. Oppgaven kan løses i sin helhet uten ny bekreftelse og uten flere stopp underveis.
+
+**Berørte filer (samlet):**
+
+- Opprettes: `stotte/<dato>_uni_sluttrapport.md`, `leveranser/<dato>_uni_sluttrapport.pdf` (git-ignorert), og eventuelt nye bilder i `bilder/`
+- Endres: `TASKS.md`, og eventuelt de to andre sluttrapportene hvis felles fakta må rettes
+- Leses:
+  - **UNI:** `bakgrunn/stotte/uni/*` (tildeling, søknad), `stotte/` og `ARCHIVE.md` (den tidligere arbeidsrapporten til UNI, arkivert)
+  - **Sluttrapportene som er ferdige:** de til Byantikvaren og Kulturminnefondet, med review-loggene i deloppgavene
+  - **Brann:** `bakgrunn/brann/`, særlig:
+    - `2024-11-08_paalegg_brannsikring.md` og `2024-04-29_tbrt_behov_brannsikring.md`
+    - `2025-03-01_notat_brannsikring_hrp.md`
+    - `2026-02-16_brannkonsept_bkl3_tek17.txt`
+    - `2026-02-26_notat_brannsikring_gjennomforingsfasen.txt`
+    - `2026-05-12_autronica_aarskontroll_brannalarmanlegg.md`
+    - `2026-09-28_tiltaksplan_brannsikring_gjennomforingsfasen.md`, `2026-09-28_brann_ros_byggefasen.md`, `2026-09-28_brann_rutiner_byggefasen.md`, `2026-09-28_byggeplassinstruks_brann.md`
+    - `2026-09-28_plan_midlertidig_oppvarming_vinter.md`
+    - `2026-10-08_epost_hrp_avklaring_gunnhild.md`
+  - **E-poster og møter:** `leveranser/brann/` (bare som faktagrunnlag, ikke saksprosessen), `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md` (tråd 1: arbeidsnotatet om brannsikring i etasjevis rivefase fra rådgivende brann og endringene med Autronica; tråd 17: elektriker og rørlegger), `referat/*`
+
+**Kobling:** T95 (utbetalingsanmodning UNI), T01 (arbeidsrapport UNI, arkivert), T142 (UNI-søknad), T07 (rapport til TBRT, arkivert), T193 og T194 (sluttrapportene til Byantikvaren og Kulturminnefondet, mal).
+
+---
+
+### T195.01 `[x]` Skriv rapportteksten (review, iterativt)
+
+**Mål:** Teksten i sluttrapporten i Markdown, på norsk, i `stotte/<dato>_uni_sluttrapport.md`. Den dokumenterer brannsikringen fra vedtaket 03.09.2024: tilstanden før, under og etter, tiltak og metoder.
+
+**Innhold (forslag til struktur):**
+
+1. **Sammendrag.**
+2. **Om tilskuddet:** UNI-38702, 100 000 kr, «Brann- og bygningsvern av Fjordgata 30», øremerket brannsikring, vedtak 03.09.2024. Skrives som faktalinjer.
+3. **Bygget og brannrisikoen ved oppstart:**
+   - verneverdig trebrygge i tett bryggerekke
+   - stor brannlast: lettvegger, minilagerceller og innredning
+   - mange leietakere
+   - pålegget om brannsikring nevnes kort som bakgrunn
+4. **Prosjektets trinn,** med brannvinkel: brannkonsept og prosjektering, sikring i gjennomføringsfasen, reduksjon av brannlast, tilpasning av tekniske anlegg.
+5. **Gjennomførte tiltak:**
+   - **Brannkonsept og prosjektering:** RIBr, brannkonsept for ferdig bygg, notater.
+   - **Sikring i gjennomføringsfasen:** tiltaksplan, risiko- og sårbarhetsanalyse (ROS), rutiner og byggeplassinstruks, forbud mot varme arbeider, etterkontroll ved motorsag.
+   - **Reduksjon av brannlasten:** avvikling av leieforhold, demontering av lettvegger, minilagerceller og innredning, branngips som er fjernet, og avfall (61,8 tonn, 92,8 % sorteringsgrad).
+   - **Brannalarmanlegget:** årskontrollen, drift hele tiden, arbeidsnotatet om brannsikring i etasjevis rivefase, at minilagersløyfen i 2. etasje er koblet ut og detektorene flyttet til oppholdsrommet i 1. etasje, og oppdatert O-plan.
+   - **Brannslanger:** dekning og frostsikring.
+   - **Elektrisk:** strømmen i 2. etasje er koblet fra, byggstrøm, og oppholdsrommet med strøm og varme.
+   - **Vinter:** plan for midlertidig oppvarming.
+   - **Brann og kulturminnet:** at det å fjerne brennbart materiale og sikre et åpent bygg også verner kulturminnet.
+6. **Oppnådd og gjenstående.** Det gjenstående er blant annet trådløs deteksjon ved oppbygging, og brannkonseptet for det ferdige bygget gjennomført etter igangsettingstillatelse (IG).
+7. **Metoder og hvem som har utført arbeidet.**
+8. **Fotodokumentasjon.**
+
+**Reviewer-roller:**
+
+- **Saksbehandler i Stiftelsen UNI**, som skal godkjenne rapporten: dekker den formålet «brannsikring», og er det tydelig hva midlene er brukt til?
+- **Rådgivende ingeniør brann (RIBr):** er de branntekniske påstandene riktige og presise (brannceller, deteksjon, slangedekning, varme arbeider)?
+- **Bygningsvernfaglig antikvar:** er kulturminnerammen korrekt og kort, og stemmer den med de to andre rapportene?
+- **Kritisk faktasjekker:**
+  - hver påstand mot kildene
+  - ingen kostnadstall
+  - ingenting om tvangsmulkt eller klagesaker
+  - ingen salgsspråk
+  - fakta som også står i rapportene til Byantikvaren og Kulturminnefondet, skal stemme med dem
+
+**Estimat:** ca. 20–25 minutter, inkludert review.
+
+**Løst 30.11.2026:** Teksten er ferdig i `stotte/2026-11-30_uni_sluttrapport.md` etter 2 review-runder. Saksbehandleren i UNI og RIBr godkjenner.
+
+- **Runde 1:**
+  - **Reviewere:** saksbehandler i UNI og RIBr (nye agenter), antikvar og faktasjekker (gjenbrukt). 25 innspill, 11 av dem vesentlige.
+  - **Tatt inn:**
+    - Søknadens tiltak er koblet til «Oppnådd» og «Gjenstående». Forprosjektet er utført, og sprinkler, rømningsveier og brannskiller kommer ved oppbyggingen.
+    - Rapporten sier åpent hvordan riveområdet i 2. etasje er sikret uten deteksjon: uten strøm, og med forbud mot varme arbeider.
+    - Sprinkleranlegget står uten trykk.
+    - Forbeholdene fra rådgivende brann om brannslangene.
+    - Riktig tidslinje for minilagercellene og sløyfen: delvis demontert i begynnelsen av november, sløyfen koblet fra 26.11, resten av rivingen fra 27.11.
+    - Autronicas og Tensios ordlyd.
+    - Elektrisk motorsag og forbud mot vinkelsliper.
+    - Fra antikvaren: bolverket i kjelleren kalles ikke brannlast, og senere tilføyelser er skilt fra opprinnelig materiale.
+  - **Forkastet:**
+    - Kobling mellom UNI-midlene og enkelte kostnader. Helhetsprinsippet.
+    - Samarbeid med brannvesenet. Myndighetssakene holdes utenfor.
+    - Håndslokkere. Ingen kilde for status.
+    - Å stryke «to stedfortredere» og «sprinkler i alle etasjer». Begge har kilde i tiltaksplanen.
+- **Runde 2:** Én motsigelse om minilagercellene er rettet. Det er lagt til at utkoblingen er gjort på grunnlag av arbeidsnotatet fra rådgivende brann. Brannslangen i 2. etasje er presisert.
+- **Før innsending:** Frostsikringen av brannslangeskapene var avtalt til 30.11.2026. Statusen bør oppdateres når den er bekreftet.
+
+---
+
+### T195.02 `[x]` Velg bilder (review, iterativt), gjenåpnet 01.12.2026
+
+**Hvorfor gjenåpnet:** Første utvalg (9 bilder) ble gjort raskt og med feil kriterium: «bildet viser brannlast som fjernes». Bildene dokumenterte ikke det UNI har støttet, eller det søknaden lovet. Ingen bilder viste brannsentral, detektorer, sprinkler, brannslangeskap, instrukser eller nabobryggene. Ett bilde (kjelleren før arbeidet) hadde lite med brann å gjøre. Arkivet ble ikke gjennomgått systematisk, og bildene fikk ingen review med agenter.
+
+**Mål:** Ca. 16–22 bilder som dokumenterer brannsikringen og matcher UNIs formål («brannsikring i Fjordgata 30») og søknaden (forprosjekt; brannsikringsutstyr, sprinkler, rømningsveier, brannskiller; hindre spredning til nabobryggene). Bildene skal vise før, under og etter, og bildetekstene skal stemme med det bildet faktisk viser.
+
+**Utvalgskriterier, i prioritert rekkefølge:**
+
+1. **Brannrisikoen ved oppstart:**
+   - bryggerekka og avstanden til Fjordgata 28 og 32 (spredningsfare)
+   - stor brannlast: lettvegger, minilagerceller, innredning, plank og avfall
+   - mange leieforhold
+2. **Sikringsinstallasjoner:**
+   - brannsentral
+   - detektorer
+   - sprinklerrør og sprinklerkontroll
+   - brannslangeskap
+   - rømningsveier og nødlys
+3. **Rutiner og organisering:**
+   - instrukser og varslingsplan ved brannsentralen
+   - innskrivingsliste
+   - forbuds- og røykeskilt
+   - håndslokkere
+4. **Tiltak:**
+   - brannlast fjernet, før og etter fra samme ståsted
+   - containere og avfall kjørt bort
+   - utkoblet område markert på orienteringsplanen (O-planen)
+   - detektor i oppholdsrommet
+   - brannslangeskapene etter flytting og frostsikring
+5. **Resultat:** et ryddig, åpent bygg med lav brannlast.
+
+Hvert kriterium bør ha minst ett bilde der arkivet har det. Kulturminnet er bare rammen, så maks 2–3 bilder som ikke handler om brann.
+
 **Steg:**
 
-1. **Avklar tidspunktet.** Avklar med brukeren om rapporten skal sendes nå med «Be om utbetaling», selv om det omsøkte prosjektet ikke er ferdigstilt, eller vente. Hent feltene i rapportskjemaet fra portalen, og avtal hvem som bekrefter kostnaden (revisor eller regnskapsfører).
-2. **Samle det brannrelaterte arbeidet siden vedtaket.** Det gjelder blant annet: pålegg og tilsyn fra Trondheim brann- og redningstjeneste og saken om tvangsmulkt (kort, som bakgrunn), notatene fra rådgivende brann, arbeidsnotatet om brannsikring i etasjevis rivefase fra oktober 2026, fjerningen av brennbare materialer og lettvegger (avfallstonn og sorteringsgrad), branngips som er fjernet, endringene på brannalarmanlegget med Autronica (minilagersløyfen koblet ut og detektorer flyttet til nytt toalett og lunsjrom i november 2026), frostfrie brannslangeskap og at strømmen i 2. etasje er koblet fra. Kilder: `bakgrunn/brann/`, `leveranser/brann/` og e-postsammenstillingene i `bakgrunn/`.
-3. **Velg bilder** med brannfokus: før/etter riving av lettvegger og minilager, containere, brannsentral og O-plan, brannslangeskap og det nye toalett- og lunsjrommet.
-4. **Regnskap.** Kostnadsoversikt for brannsikringen med fakturakopier og bankkvitteringer, klar for bekreftelse fra revisor eller regnskapsfører. Ta med en oversikt over finansieringen av hele prosjektet på 1 785 000 kr.
-5. **Skriv rapporten** med `/framdriftsrapport`, og bruk den tidligere arbeidsrapporten til UNI som utgangspunkt. Markdown, uten docx.
+1. **Hent bilder på nytt fra Drive (~5–15 min).** Første henting (29.11.2026, `--since 2026-08-01`) har tre hull:
+   - **Avgrensning i tid:** Bilder som ble lastet opp før 01.08.2026 og ikke var med i den gamle zip-filen, er ikke hentet. Arkivet har ingen bilder fra 2024, og fra 2025 bare januar, mars og juni.
+   - **Opplastet etter 29.11.2026 kl. 14:29:** Dette er ikke hentet. Det gjelder blant annet Autronica-besøket 26.11 (bare 3 bilder i arkivet) og avslutningen av 2. etasje.
+   - **Bare `bilder1` og `bilder2`:** Bare disse står i `config.json` under `drive_folders`. Kristian skrev i oktober at Ain laster opp i en egen mappe («Ain bilder»). Sjekk om den ligger inne i `bilder1`, eller om den må legges til (nye mapper legges til **sist** i listen).
+
+   **Kjør:**
+   - først `uv run scripts/fetch_images.py` (henter alt nytt siden forrige henting)
+   - deretter `uv run scripts/fetch_images.py --full --dry-run`, for å se om det finnes filer på Drive som aldri er hentet
+   - eventuelt `--since 2024-09-01` for å hente perioden siden vedtaket
+
+   Se `docs/bildescoring.md`. Kjør deretter `uv run scripts/process_images.py` og scoring for de nye bildene (`docs/bildescoring.md`, «Kjør hele pipelinen»).
+
+   **Kjente hull å se etter:**
+   - 14.09.2026: Kristian tok fem bilder av plakatene ved brannsentralen (mannskapsliste, arbeidsinstruks, HMS-instruks og varslingsplaner, ifølge tiltaksplanen). Arkivet har i dag ingen bilder fra 14.09, og fra september bare 28.09.
+   - 26.–27.11.2026: Autronica-besøket, brannsentralen og O-planen.
+   - 30.11.2026: frostsikringen av brannslangeskapene.
+
+   Finnes bildene ikke på Drive, meld det til brukeren. De kan ligge på telefonen eller i e-post, eller Kristian kan ta nye. Ikke konkluder med at bilder mangler før hentingen er gjort.
+2. **Kontaktark (~3 min):** av **hele** perioden 2024-09 til 2026-12 i scratchpad, med filnavn og score. Ta også med de 26 bildene med `UNPARSABLE_DATE`, som ikke er gjennomgått.
+3. **Klassifisering (~5 min, 3–4 Opus-agenter parallelt, uten worktree):** Agentene klassifiserer hvert relevant bilde etter de fem kriteriene: sted i bygget, hva bildet viser, før/under/etter, og om det er brukbart. Gjennomgå også bilder med lav score, siden scoren ikke er et filter.
+4. **Utvalg (hovedsesjonen):**
+   - åpne kandidatene i full størrelse
+   - velg et hovedbilde og et reservebilde per behov
+   - skriv bildetekster ut fra det bildet viser, med dato
+   - bruk samme format i hvert par (stående med stående)
+   - sett parene rett etter teksten de dokumenterer
+   - bruk hardt mellomrom i «1. etasje» i bildetekstene
+
+   Ansikter skraveres ved behov (se bildedeloppgaven for Byantikvaren). Teksten kan få små tillegg der et bilde dokumenterer noe teksten ikke nevner. Faktapåstander fra egne folk endres ikke.
+5. **Review, iterativt (maks 20 min).** Agentene må se bildene. Roller:
+   - **Saksbehandler i UNI:** dokumenterer bildene det UNI har støttet, og det søknaden lovet?
+   - **Rådgivende ingeniør brann:** viser bildene riktige installasjoner og tiltak, og stemmer bildetekstene teknisk?
+   - **Faktasjekker for bildetekster:** dato, sted og innhold
+   - **Personvern og HMS**
+6. **Logg** under deloppgaven og **Løsning**-notis. Bygg deretter PDF-en på nytt (neste deloppgave).
+
+**Estimat:** 35–50 minutter, inkludert henting og review. Forhåndsgodkjent av brukeren, i likhet med resten av UNI-oppgaven.
+
+**Første forsøk 30.11.2026 (underkjent av brukeren 01.12.2026):**
+
+- **Bilder:** 9 bilder i 5 rader.
+  - **Gjenbrukt:** kjelleren før, 1. etasje før og etter, sortering, container og oppholdsrommet.
+  - **Nye:** minilagercellene i 2. etasje før rivingen (`20261127_110420` og `_110412`) og container (`20261023_141420`).
+- **Mangel:** Det finnes ikke bilder av brannsentralen eller O-planen, av brannslangeskapene eller av branngips. De kan ettersendes hvis de blir tatt. Det er færre bilder enn målet på 16–22, fordi arkivet har få bilder med brannmotiv.
+- **Review:** Bildene er ikke reviewet av egne agenter. Bildetekstene er kontrollert mot filnavn og innhold i hovedsesjonen.
+
+**Løst på nytt 01.12.2026:**
+
+- **Grunnlag:** Bildene ble hentet på nytt fra Drive og behandlet og scoret i WSL2. Arkivet økte fra 1 673 til 2 784 bilder, blant annet ca. 920 fra januar 2023 da bygget hadde leietakere. Det kom ingen nye bilder fra september–november 2026.
+- **Kandidater:** 1 462 bilder valgt ut på periode (september 2024–desember 2026 og bilder uten dato) og på brannrelevante RAM+-tagger (bl.a. extinguisher, hose, pipe, sign, warehouse, shelf, box, water, dock). Kontaktark med 35 bilder per ark i scratchpad.
+- **Klassifisering:** Fire Opus-agenter klassifiserte arkene parallelt mot de fem brannkriteriene. Funn som ikke var kjent: sprinkler, brannsentral med orienteringsplan, blokkert brannslangeskap, nødutgangsskilt og håndskrevet brannlapp fra 2023, bryggerekka fra vannsiden (2022), og nødutgang med manuell melder, servicemerke på brannslangeskap, røykdetektor og alarmsirene fra 2026.
+- **Utvalg, 20 bilder i 10 par, alle stående:**
+  - Oppstart: bryggerekka (`20221111_103214`, `_104021`), brannlast hos leietakere (`20230112_124709`, `_141640`), alarmoverføring og orienteringsplan og gammel brannlapp (`20230112_132650`, `20230113_140746`)
+  - Rutiner: nødutgang og håndslokker (`20260928_013116`, `20260707_125252`)
+  - Brannlast før og etter: samme butikklokale (`20250109_120008`, `20260718_104444`), samme del av 1. etasje (`20261011_202619`, `20261023_152858`), container og åpent lagerareal (`20261023_141420_sladdet`, `20261103_084258`)
+  - Brannalarm: minilagercellene under rivingen (`20261127_110420`, `_110412`), røykdetektor og alarmsirene (`20261014_114419`, `20260731_080647`)
+  - Brannslanger: blokkert skap i 2023 og servicemerke i 2026 (`20230112_111533`, `20260928_013132`)
+- **Review, én runde med tre Opus-agenter:** (1) saksbehandler i UNI og RIBr, (2) faktasjekk av bildetekster og personvern/HMS, (3) designer og teknisk kontroll. Kuratert:
+  - Tatt inn: «alarmsirene» i stedet for «alarmklokke»; røykdetektoren står i minilagerområdet i 2. etasje (dørnummer 219); «sprinklerhode» lagt til; bildetekstene til minilagercellene sier «under rivingen», ikke «før»; etterbildet fra 23.10 sier at noe isolasjon og avfall gjenstår; «(nederst)» fjernet fra bildeteksten om orienteringsplanen.
+  - Fjernet: oppholdsrommet (`20261122_130259`, med løs panelovn og skjøteledning) og `20261119_063941` (ingen brannfaglig verdi). Motlysbildet `20261123_143654` er byttet med `20261103_084258`.
+  - Bilskilt i `20261023_141420` er pikselert i en kopi (`bilder/20261023_141420_sladdet.jpg`). Originalen er urørt.
+  - Ikke tatt inn: rotasjon av `20230112_132650`. Bildet står riktig (tak og kabelføring øverst), men plakaten og panelet henger opp ned. Servicemerket fra januar 2025 er beholdt med nøytral bildetekst.
+- **Endrede filer:** `stotte/2026-11-30_uni_sluttrapport.md` (bilder, bildetekster og antall bilder i arkivet under Fotodokumentasjon), 15 nye bilder i `bilder/`.
+
+---
+
+### T195.03 `[x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet 01.12.2026
+
+**Mål:** En ferdig PDF i KodeWorks' visuelle profil, i `leveranser/<dato>_uni_sluttrapport.pdf`.
+
+**Fremgangsmåte:**
+
+- **Bygg** med `uv run python scripts/build_kodeworks_pdf.py stotte/<dato>_uni_sluttrapport.md`. Scriptet lager en midlertidig lenke i `../kodeworks/docs/tmp/` og fjerner den etter byggingen. Se `docs/dokumentkonvertering.md`.
+- **Frontmatter som i de to andre rapportene:**
+  - `title: "Fjordgata 30: Sluttrapport"`
+  - `subtitle` med «Brann- og bygningsvern, Stiftelsen UNI, ref. UNI-38702»
+  - `date`
+  - `company: KodeWorks Eiendom AS`
+  - `contact`
+  - `lang: nb`
+- **Review av PDF-en:** sidebilder med `pdftoppm`, og rollene designer, mottaker i UNI og teknisk kontroll. Innholdet er låst.
+- **Lærdom fra Kulturminnefondet-rapporten:**
+  - Plasser bildeparene rett etter teksten de hører til, så det ikke blir store tomrom.
+  - Ikke sett et stående og et liggende bilde i samme par.
+  - Bruk hardt mellomrom i «1. etasje» i bildetekster.
+- **Mangler i malen** meldes ikke på nytt hvis de allerede står i mangellistene for Byantikvaren og Kulturminnefondet.
+
+**Estimat:** ca. 15–20 minutter.
+
+**Løst 30.11.2026:**
+
+- **PDF:** `leveranser/2026-11-30_uni_sluttrapport.pdf`, 9 sider, bygget med `scripts/build_kodeworks_pdf.py` uten feil eller advarsler. Lenken ble fjernet etter byggingen. Bunnteksten viser KodeWorks Eiendom AS og Beddingen 8.
+- **Kontroll:** Sidene og PDF-teksten er sjekket i hovedsesjonen: alle kapitler, bildetekster og bunntekst er med, og det er ingen store tomrom.
+- **Review:** Ingen egen review-runde av PDF-en. Layouten følger mønsteret som ble justert i Kulturminnefondet-rapporten.
+
+**Gjenåpnet 01.12.2026:** PDF-en fikk ingen review-runde med agenter. Etter det nye bildeutvalget bygges PDF-en på nytt, og den gjennomgås i minst én runde med rollene designer, mottaker i UNI og teknisk kontroll, med sidebilder fra `pdftoppm`. Se fremgangsmåten over. Teknisk kontroll sjekker også at alle bilder og bildetekster fra kilden er med, og at par ikke blander stående og liggende bilder.
+
+**Løst på nytt 01.12.2026:**
+
+- **PDF:** `leveranser/2026-11-30_uni_sluttrapport.pdf`, 11 sider, bygget tre ganger med `scripts/build_kodeworks_pdf.py`. Lenken i `../kodeworks/docs/tmp/` ble fjernet hver gang.
+- **Review:** Designer og teknisk kontroll i samme runde som bildereviewen. Tatt inn: avsnittet om sortering i fraksjoner er flyttet opp, og minilagerparet står nå ved avsnittet om utkoblingen i minilagerområdet. Det fjernet tomrommet på side 5 og en overskrift som stod alene nederst på en side. Ingen bilder står feil vei, og parene har lik størrelse.
+- **Orddeling i bildetekster:** slått av i KodeWorks-malen (`../kodeworks/docs/templates/document.typ`, `hyphenate: false` for bildegrid og enkeltbilder), etter brukerens ønske. `pnpm check` og `pnpm test` (292 tester) passerer. Endringen er ikke committet i kodeworks-repoet. BYA- og KMF-rapportene er bygget på nytt med malen (15 sider hver).
+- **Frostsikring:** Brukeren bekreftet at brannslangeskapene er gjort frostsikre. Punktet er flyttet fra gjenstående til oppnådd, og avsnittet om brannslanger er oppdatert.
+
+---
+
+### T196 `[ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+
+**Bakgrunn:** Prosjektet kjører Python på tre forskjellige måter, og det gjør at bildeflyten ikke kan kjøres som én kommando:
+
+1. **Manuelle venv-er** (`.venv-win` og `.venv-linux`) for bildescoringen. De installeres med `uv pip install` etter en liste i `docs/oppsett.md`, og må aktiveres i hvert terminalvindu (`docs/aktivering.md`).
+2. **Avhengigheter i toppen av scriptet** (PEP 723, kjøres med `uv run script.py`): `fetch_images.py`, `process_images.py`, `trace_image_to_svg.py` og `trace_image_to_svg_v2.py`.
+3. **Pakker hentet ad hoc ved kjøring** (`uv run python …`), uten noen fast avhengighetsliste. Det gjelder blant annet `aggregate_timeliste.py` (openpyxl), `download_lovparagraf.py` og `download_arbeidsrett_paragrafer.py` (bs4), `extract_tegninger.py` (PyMuPDF), `format_docx.py` (python-docx) og `parse_saaha_timeliste.py` (pdfplumber).
+
+Brukeren vil kjøre alt med bilder i én operasjon fra WSL2 Ubuntu, uten aktivering og uten å blande `uv run` og venv.
+
+**Mål:**
+
+- Alle Python-avhengigheter står i én `pyproject.toml` med en felles `uv.lock`.
+- Hver plattform har sitt eget uv-styrte miljø, som `uv sync` lager og oppdaterer.
+- Alle script kjøres med `./scripts/uvrun python scripts/<navn>.py`, uten aktivering og uten endringer i skallprofilen, på både Windows (Git Bash) og WSL2.
+- Hele bildeflyten (hente fra Drive, behandle, score, kalibrere og bygge scorefila) kan kjøres med én kommando: `./scripts/uvrun python scripts/score_all.py --fetch`.
+
+**Analyse 01.12.2026, det som må løses:**
+
+1. **Det finnes ingen `pyproject.toml`.** Oppgaven om bildehenting fra Drive skulle legge Google-bibliotekene inn der, men endte med PEP 723 i scriptet. Fila må lages fra bunnen, med `requires-python = "==3.11.*"`. `pyiqa` trekker inn `numba` og `llvmlite`, som ikke lar seg løse på Python 3.12+ (se `docs/oppsett.md` § 1.2 b).
+2. **Grupper av avhengigheter,** så verktøy som ikke trenger maskinlæring slipper å installere `torch`. Forslag til grupper, med `[dependency-groups]` eller extras:
+   - **`bilder`:**
+     - Pillow, numpy, requests
+     - opencv-contrib-python
+     - pyiqa, torch, open-clip-torch
+     - scikit-learn
+     - `transformers<4.41` og fairscale
+     - recognize-anything fra GitHub
+     - google-api-python-client og google-auth-oauthlib
+   - **`dokument`:** python-docx, pdfplumber, pymupdf, beautifulsoup4, openpyxl
+   - **`tegning`:** pypotrace eller tilsvarende for `trace_image_to_svg*`, med numpy og Pillow
+
+   Sjekk hver import mot scriptene (`grep` etter `import`) og ta ikke med pakker som ikke brukes.
+3. **Ett miljø per plattform i samme mappe, uten å endre brukerens skallprofil.** Windows og WSL2 deler arbeidstreet (`/mnt/c/...`), så de kan ikke dele én `.venv`. Brukeren vil ikke ha variabler i `~/.bashrc` eller profilen til Git Bash (01.12.2026). Lag derfor et lite innpakningsscript i repoet, `scripts/uvrun` (bash, kjørbart i både Git Bash og WSL2). Det setter `UV_PROJECT_ENVIRONMENT` ut fra `uname -s` (`.venv-linux` for Linux, `.venv-win` for MINGW/MSYS) bare for dette kallet, og kjører `uv run "$@"`. All bruk dokumenteres som `./scripts/uvrun python scripts/<navn>.py`. Ingenting settes globalt.
+4. **Låsefila må fungere på tvers av plattformer.** `uv lock` lager en universell lås, men må testes for tre ting:
+   - **Samme pakker som i dag:** Dagens venv-er fungerer på begge plattformer (installert fra PyPI etter `docs/oppsett.md` § 1.2 b). Gjenskap dem i stedet for å velge på nytt. Les ut faktiske versjoner med `uv pip freeze --python .venv-linux` og `--python .venv-win`, og lås `pyproject.toml` og `uv.lock` til de samme versjonene, også torch fra PyPI som i dag. Det er ingen ny avgjørelse om CPU eller CUDA.
+   - **recognize-anything** er en git-avhengighet (`git+https://github.com/xinyu1205/recognize-anything.git`). Lås den til en commit, og sjekk at den bygger uten de manuelle stegene som brukes i dag.
+   - **Konflikter:** `transformers<4.41` mot det `open-clip-torch` og `pyiqa` krever, og at `opencv-contrib-python` ikke kolliderer med `opencv-python` eller `opencv-python-headless`, som noen pakker kan trekke inn transitivt. Bruk eventuelt `override-dependencies` eller `conflicts` i `[tool.uv]`.
+5. **PEP 723-headerne** i `fetch_images.py`, `process_images.py` og `trace_image_to_svg*.py` fjernes eller beholdes. Med `uv run script.py` ignorerer uv prosjektmiljøet. Med `uv run python script.py` brukes prosjektmiljøet. Velg én konvensjon (anbefalt: prosjektmiljøet, og headerne fjernes), og bruk den i all dokumentasjon.
+6. **`scripts/score_all.py`** får valget `--fetch` (og `--since`, `--folder`, `--dry-run` sendes videre). Det kjører `fetch_images.py` først med samme Python (`sys.executable`). Uten `--fetch` virker scriptet som i dag. Feil i hentingen stopper kjøringen.
+7. **Systemavhengigheter, utenfor uv:**
+   - ImageMagick med HEIC-støtte (`magick` på Windows, `convert` og `identify` på Linux, sjekk med `convert -list format | grep -i heic`)
+   - pdftotext og pdftoppm (poppler)
+   - pandoc og xelatex
+
+   De dokumenteres med en sjekkliste i `docs/oppsett.md`. Installasjon krever brukerens ja (CLAUDE.md).
+8. **Modellvekter** (RAM+ ca. 2 GB i `~/.cache/ram/`, pyiqa-vekter, CLIP) ligger i hver plattforms hjemmekatalog og påvirkes ikke, men lastes ned på nytt første gang på en ny plattform. Nevn det i dokumentasjonen.
+9. **Innlogging mot Google fra WSL2:** `secrets/token.json` fungerer på tvers av plattformene. Ved ny innlogging kan ikke nettleseren åpnes fra WSL2. Kontroller at `fetch_images.py` skriver ut lenken (`run_local_server` med `open_browser=False` som fallback), og dokumenter det.
+
+**Steg:**
+
+1. Lag `pyproject.toml` med grupper og kjør `uv lock`. Løs konflikter (punkt 4) og noter valgene i en kommentar i fila.
+2. Kjør `./scripts/uvrun sync --group bilder` (eller tilsvarende) på begge plattformer, slik at nye miljøer bygges med `UV_PROJECT_ENVIRONMENT` satt av innpakningsscriptet. **Behold de gamle venv-ene til verifiseringen er ferdig.** Bruk midlertidige navn (for eksempel `.venv-win-uv`) eller ta backup.
+3. Juster scriptene: PEP 723-headere, og `--fetch` i `score_all.py`.
+4. **Verifiser på begge plattformer:**
+   - `uv run python scripts/fetch_images.py --dry-run`
+   - `uv run python scripts/process_images.py --dry-run`
+   - `uv run python scripts/score_all.py` på et lite utvalg (`--limit` der scriptene støtter det)
+   - Sammenlign scorene for noen kjente bilder mot `data/scores_total.csv`. Avvik betyr andre modellversjoner. Fiks dem, eller dokumenter dem.
+   - Kjør også et dokumentverktøy (for eksempel `format_docx.py`) og `build_kodeworks_pdf.py`.
+
+   WSL2-delen kjøres av brukeren eller via `wsl -e bash -lc "…"` hvis brukeren godkjenner det.
+5. **Oppdater dokumentasjonen:**
+   - `docs/oppsett.md`: `./scripts/uvrun sync` i stedet for `uv pip install`-blokkene, hvordan `scripts/uvrun` velger miljø, og sjekklisten for systemverktøy
+   - `docs/aktivering.md`: aktivering for bildescoring trengs ikke lenger
+   - `docs/bildescoring.md`: én kommando for hele flyten
+   - `README.md`, `docs/referanse.md`
+   - `.claude/skills/*` som nevner venv eller aktivering
+   - Python-regelen i CLAUDE.md, hvis formuleringen må justeres
+6. **Rydd opp:** De gamle `.venv-win` og `.venv-linux` slettes først når brukeren har sagt ja (CLAUDE.md om sletting). Sjekk at `.gitignore` dekker de nye miljønavnene, og at `uv.lock` blir committet.
+
+**Avgrensning:** Ingen endring i hva scriptene gjør, ut over `--fetch` i `score_all.py`. Scoremodeller, vekter og kalibrering skal gi samme resultat som før.
+
+**Estimat:** 1–2 timer, inkludert nedlasting av torch og modellvekter på begge plattformer og test. Mesteparten er venting på installasjon. Krever brukerens ja til tidsbruken før start (CLAUDE.md).
+
+**Avklart med brukeren 01.12.2026:** Det er ingen åpne valg. Pakkene gjenskapes fra dagens fungerende venv-er, og miljøet velges av `scripts/uvrun`, uten endringer i skallprofilen.
 
 **Berørte filer:**
 
-- Opprettes: `stotte/<dato>_uni_sluttrapport.md`, nye bilder i `bilder/`
-- Leses: `bakgrunn/stotte/uni/*`, `bakgrunn/brann/*`, `leveranser/brann/*`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`
+- Opprettes: `pyproject.toml`, `uv.lock`, `scripts/uvrun`
+- Endres: `scripts/score_all.py`, `scripts/fetch_images.py`, `scripts/process_images.py`, `scripts/trace_image_to_svg*.py` (headere), `docs/oppsett.md`, `docs/aktivering.md`, `docs/bildescoring.md`, `docs/referanse.md`, `README.md`, `.gitignore`, eventuelt `.claude/skills/*` og `CLAUDE.md`
+- Slettes etter godkjenning: `.venv-win/`, `.venv-linux/` (gamle, manuelt installerte)
 
-**Kobling:** T95 (utbetalingsanmodning UNI), T01 (arbeidsrapport UNI, arkivert), T142 (UNI-søknad), T07 (rapport til TBRT, arkivert).
+**Kobling:** T192 (bildehenting fra Google Drive, som skulle legge avhengigheter i `pyproject.toml`), T195 (UNI-bildene, der behovet for én kommando i WSL2 oppsto), T36 (bildeprosessering, arkivert).

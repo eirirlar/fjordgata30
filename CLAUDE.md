@@ -9,6 +9,7 @@ Se `TASKS.md` for oppgaveliste og status, `historikk.md` for kronologisk histori
 ## Pekere til utdypende dokumentasjon
 
 - **Interessenter (stakeholders):** `docs/interessenter.md`
+- **Støtteordninger (innvilget, søkt, avslått):** `stotte/README.md`. Detaljer og tall håndteres i `../stotte`.
 - **Mappestruktur – prosjektdokumenter:** `docs/mappestruktur.md`
 - **Mappestruktur – kode og data:** `docs/referanse.md`
 - **Verktøy og scripts:** `README.md`

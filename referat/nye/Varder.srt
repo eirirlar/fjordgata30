@@ -1,0 +1,2244 @@
+1
+00:00:04,215 --> 00:00:15,423
+[SPEAKER_00]: Ja, og så er det kapitalvarer, men jeg tenker det er varer hvor mungsbeløpet utgjør 100 000, tror jeg.
+
+2
+00:00:15,443 --> 00:00:16,864
+[SPEAKER_00]: Det kan vi sjekke opp.
+
+3
+00:00:16,904 --> 00:00:28,432
+[SPEAKER_00]: Alle tiltak dere har gjort, hvis det har vært heiskjakt, nå bare ta noen eksempler i utdanning, noen kontorer, noen tiltak hvor mungsbeløpet utgjør ekstra par kroner.
+
+4
+00:00:30,273 --> 00:00:32,034
+[SPEAKER_00]: Det må man ha en oppstilling over.
+
+5
+00:00:32,954 --> 00:00:39,356
+[SPEAKER_00]: Og hvis alle de kostnadene, så viser oppstillingen også oppsløpet og hvor mye fradrag du har hatt.
+
+6
+00:00:39,536 --> 00:00:46,517
+[SPEAKER_00]: Og hvis dette da var kostnader uten fradrag på tidspunktet, så er det tatt null fradrag.
+
+7
+00:00:46,557 --> 00:00:54,800
+[SPEAKER_00]: Men hvis den bruken av de lokalene endres til avgiftspliktig virksomhet, så kan du få en voksen, justere voksen.
+
+8
+00:00:54,820 --> 00:00:58,061
+[SPEAKER_02]: Ja, alle de kostnaderne som jeg har snakket om.
+
+9
+00:00:58,081 --> 00:00:59,081
+[SPEAKER_00]: En tiende faller hvert år.
+
+10
+00:01:00,075 --> 00:01:07,521
+[SPEAKER_00]: Det vil si at det som ble fremladd for fem år siden, da er halvparten av monsen tatt.
+
+11
+00:01:07,541 --> 00:01:16,889
+[SPEAKER_02]: Alle kostnader som jeg snakker om nå har ikke blitt noen nye tekniske installasjoner i bygget.
+
+12
+00:01:16,949 --> 00:01:23,455
+[SPEAKER_02]: Det er kostnader i prosjektering og fjerning av ting forløpig.
+
+13
+00:01:23,495 --> 00:01:27,478
+[SPEAKER_00]: Ja, så det vil da ikke egentlig være en kapitalvare.
+
+14
+00:01:29,444 --> 00:01:33,106
+[SPEAKER_00]: i en sånn justeringsregelverk.
+
+15
+00:01:33,126 --> 00:01:34,947
+[SPEAKER_02]: Men det blir jo det.
+
+16
+00:01:34,967 --> 00:01:40,831
+[SPEAKER_02]: Det er jo helt essensielle steg for å sitte igjen med et bygg som er fullstendig minelager.
+
+17
+00:01:40,871 --> 00:01:55,941
+[SPEAKER_02]: Så jeg må jo prøve å finne argumentasjon for at vi skal få lov til å justere det, og presentere det for dere, og diskutere om det her er god argumentasjon, eller om den kan justeres for å bli gyldig, eller om den er garantert ugyldig.
+
+18
+00:01:56,001 --> 00:01:57,542
+[SPEAKER_02]: Og det er nettopp det dere
+
+19
+00:01:58,780 --> 00:01:59,681
+[SPEAKER_02]: Man er nødt til å hjelpe meg med det.
+
+20
+00:02:00,682 --> 00:02:11,031
+[SPEAKER_00]: Ja, og så er det også for videre fremover pliktig med en løpende justeringsprosjekt.
+
+21
+00:02:11,051 --> 00:02:21,081
+[SPEAKER_00]: Så det går på begge veier, og man har tatt fradrag fra Tor til et bygg, og så flytter en avgiftspliktig ut, og så flytter en avgiftsfri inn.
+
+22
+00:02:21,101 --> 00:02:24,344
+[SPEAKER_00]: Det er bare et bakbetalt monster som blir tatt fradrag for.
+
+23
+00:02:24,973 --> 00:02:28,416
+[SPEAKER_02]: Men hvordan gjøres det i praksis?
+
+24
+00:02:28,456 --> 00:02:29,957
+[SPEAKER_02]: Hvordan gjør man det i praksis egentlig?
+
+25
+00:02:29,977 --> 00:02:32,819
+[SPEAKER_02]: Hvordan krever man tilbake en momsen?
+
+26
+00:02:32,839 --> 00:02:41,605
+[SPEAKER_00]: Man gjør det via, det er helt vanlig, akkurat det tekniske med gredskålsmøter, men man gjør det på en vanlig vis i terminoppgang.
+
+27
+00:02:41,645 --> 00:02:43,887
+[SPEAKER_02]: Ja, og da legger du bare den nødvendige ...
+
+28
+00:02:43,927 --> 00:02:47,630
+[SPEAKER_00]: Det er en egen kode som heter justeringen VA, hvis du skriver det.
+
+29
+00:02:47,670 --> 00:02:48,310
+[SPEAKER_00]: Ok, greit.
+
+30
+00:02:48,671 --> 00:02:51,953
+[SPEAKER_00]: Og så er det bare med tilgjengsdokumenter.
+
+31
+00:02:52,365 --> 00:02:59,890
+[SPEAKER_02]: Men ut fra det du sier nå, så er det jo ikke noe grunn til å gjøre det her i forbindelse med utskillingen av 4830-AS.
+
+32
+00:02:59,910 --> 00:03:01,591
+[SPEAKER_02]: Det kan man gjøre bare i Coldworks igjennom.
+
+33
+00:03:03,372 --> 00:03:19,362
+[SPEAKER_00]: Ja, en eneste er at hvis det er noen kapital, hvis det er noen justeringsposisjoner da, i en fusjon eller fusjon, og man ikke har laget sånne justeringsavtaler, så forfaller alle forpliktelser neste måned.
+
+34
+00:03:20,295 --> 00:03:32,499
+[SPEAKER_00]: Altså når man gjør en sånn type person eller effektiv magdob, så må man gå inn og se om man har noen sånne kapitalvarer og sette opp justeringsoppsett og lage justeringsavtaler.
+
+35
+00:03:32,519 --> 00:03:36,561
+[SPEAKER_02]: Men vil du anbefale å gjøre det her før eller etter opprettelsen av 4830 AS?
+
+36
+00:03:36,601 --> 00:03:46,004
+[SPEAKER_00]: 4830 er opprettelsen av det, altså til stiftelseselskapet.
+
+37
+00:03:46,581 --> 00:03:54,044
+[SPEAKER_02]: Ja, eller hvilken del av prosessen vil du anbefale å gjøre denne tilbakekrevingen av MBA-ene?
+
+38
+00:03:54,084 --> 00:03:56,265
+[SPEAKER_02]: Før eller etter man begynner med 4830?
+
+39
+00:03:56,285 --> 00:04:00,067
+[SPEAKER_00]: Utgangspunkt er ikke det jeg må si.
+
+40
+00:04:00,107 --> 00:04:02,248
+[SPEAKER_02]: Nei, for det her vil du gjerne gjøre det, så fort som mulig.
+
+41
+00:04:03,328 --> 00:04:07,790
+[SPEAKER_00]: Hvis overføring til 4830, for det skulle gjøres via fisjon,
+
+42
+00:04:08,403 --> 00:04:09,984
+[SPEAKER_02]: Ja, men det rekker ikke å gjøre det før nytt år.
+
+43
+00:04:10,024 --> 00:04:19,388
+[SPEAKER_02]: Men jeg har snakket med Judit om det her, og vi er jo veldig enige om at det hadde vært hensiktsmessig å prøve å kreve inn NVA-pengene tilbake igjen så fort som mulig.
+
+44
+00:04:19,408 --> 00:04:21,048
+[SPEAKER_02]: Også med tanke på likviditet, da.
+
+45
+00:04:21,068 --> 00:04:22,549
+[SPEAKER_02]: For det er mye penger, liksom.
+
+46
+00:04:25,891 --> 00:04:36,275
+[SPEAKER_00]: Ja, da kan det jo kanskje være hensiktsmessig å gjøre det før, men jeg har som sagt ikke noe å si, for det er en fusjon, så alle skattenes i alle sånne posisjoner blir videreført.
+
+47
+00:04:37,355 --> 00:04:46,059
+[SPEAKER_00]: Så det endrer egentlig ikke noe så lenge man har disse justeringsoppskiktene og den justeringskapitalen.
+
+48
+00:04:46,099 --> 00:04:50,241
+[SPEAKER_02]: Den justeringskapitalen kommer når vi skal skille ut til et nytt selskap.
+
+49
+00:04:50,261 --> 00:05:04,288
+[SPEAKER_02]: Så i forbindelse med årsoppgjøret så tenker jeg at den justeringskapitalen skal vi ha i mente når vi lager dokumentasjon for MVA-refersjonen, men at vi i hovedsak sikter mot å prøve å få igjen MVA-en i forbindelse med siste MVA-terminen.
+
+50
+00:05:05,770 --> 00:05:10,074
+[SPEAKER_00]: Ja, og da vil en bare tenke på hvilke regler man har for oss.
+
+51
+00:05:10,094 --> 00:05:13,496
+[SPEAKER_00]: Det er i hvert fall en justeringsoversikt, ikke sant?
+
+52
+00:05:13,536 --> 00:05:17,339
+[SPEAKER_00]: Hvis det er noe som er aktuelt, det er du pliktig å ha uansett.
+
+53
+00:05:17,359 --> 00:05:29,089
+[SPEAKER_00]: Så det vil absolutt være et kommand for oss om vi har en uavhengig abslusjon eller ikke.
+
+54
+00:05:29,129 --> 00:05:32,692
+[SPEAKER_00]: Fordi hvilket annet grunn har det
+
+55
+00:05:34,067 --> 00:05:36,148
+[SPEAKER_00]: Hvordan er det tanken der at vi skal få en voksen?
+
+56
+00:05:36,168 --> 00:05:40,491
+[SPEAKER_00]: Hva er begrunnelsen på det?
+
+57
+00:05:40,511 --> 00:05:48,456
+[SPEAKER_02]: Det er egentlig det samme som jeg har sendt over tidligere til dere om at vi går over til noe som er 100% næring.
+
+58
+00:05:48,496 --> 00:05:49,717
+[SPEAKER_02]: Vi bygger om til det.
+
+59
+00:05:49,737 --> 00:05:50,957
+[SPEAKER_02]: Nytt forretningskonsentret.
+
+60
+00:05:52,398 --> 00:05:58,742
+[SPEAKER_00]: Og da er det via justeringsreglene, i hvert fall det middelpartiet jeg klikket på da.
+
+61
+00:05:58,782 --> 00:06:00,363
+[SPEAKER_02]: Ja, det var det jeg gjudde det til og mente.
+
+62
+00:06:03,197 --> 00:06:15,281
+[SPEAKER_00]: Da må man gå systematisk til verks og identifisere alle fakturer, og hvis det er knyttet til noen spesifikke lokaler for eksempel, at tiltakene blir splitt opp.
+
+63
+00:06:17,421 --> 00:06:29,185
+[SPEAKER_00]: I et vanlig motorbygd ville det være hver lokale for eksempel, hver leiertak, hver etasje, hva det måtte være som leies ut, og tidspunkt for renskapelse og spesifikasjonen hos.
+
+64
+00:06:29,445 --> 00:06:35,111
+[SPEAKER_02]: Men det du snakker om nå, det gjør jeg egentlig as we speak.
+
+65
+00:06:36,011 --> 00:06:41,637
+[SPEAKER_02]: Det første jeg holder på med nå er å skille ut den kostnaden som har med støtteordningene gjør.
+
+66
+00:06:41,657 --> 00:06:47,883
+[SPEAKER_02]: Og det er på en måte cirka halvparten av kostnaden som også er relevant for justeringen, som du sier.
+
+67
+00:06:48,159 --> 00:06:59,407
+[SPEAKER_02]: Også i neste fase så går jeg litt lengre tilbake i tid, to og et halvt år til, og kikker på den der kostnaden som jeg mener vi bør kunne få igjen MVA for.
+
+68
+00:06:59,427 --> 00:07:05,692
+[SPEAKER_02]: Også skal jeg sette opp en oversikt med faktura for faktura, som du sier.
+
+69
+00:07:05,712 --> 00:07:15,039
+[SPEAKER_00]: Ja, eller da bruker vi ikke kapitalvarer på en måte, så det som er knyttet til det samme, hvis det er fem fakturer, så er jo det knyttet til den kapitalvaren.
+
+70
+00:07:16,958 --> 00:07:23,604
+[SPEAKER_00]: Men det er og igjen, akkurat som du sier, ikke det spesifiseres på hele faktura for den kapitalvaren, så det blir litt desagert.
+
+71
+00:07:23,624 --> 00:07:29,108
+[SPEAKER_02]: Ja, nei, men jeg tror jeg skjønner hvilken jobb jeg har foran meg om å få presentert det her for dere.
+
+72
+00:07:29,148 --> 00:07:36,114
+[SPEAKER_02]: Og i forhold til aktivering, da, er det mer å si enn hva av justeringen?
+
+73
+00:07:36,154 --> 00:07:44,701
+[SPEAKER_00]: Det eneste var bare rask mens vi sitter knyttet til kapitalvarer.
+
+74
+00:07:49,004 --> 00:07:59,812
+[SPEAKER_00]: Det er på eiendom, ny på eller ombygning av fast eiendom hvor innvåndet avgifter ut til minst 100 000 kroner.
+
+75
+00:07:59,832 --> 00:08:06,357
+[SPEAKER_00]: Det er bygningsbygning i snittet til eiendom på en kapitalvarer.
+
+76
+00:08:06,397 --> 00:08:12,062
+[SPEAKER_02]: Betyr det at man ikke kan gruppere fakturer som er mindre enn 100 000 sammen, eller?
+
+77
+00:08:13,103 --> 00:08:18,527
+[SPEAKER_00]: Jo, hvis det vedrøres sammen ny på eller ombygning.
+
+78
+00:08:19,463 --> 00:08:26,146
+[SPEAKER_00]: Hvis du har 40 frakturer fra en elektriker til en kapitalvarer, så er det kostnadene til den kapitalvaren.
+
+79
+00:08:26,166 --> 00:08:33,889
+[SPEAKER_02]: Så man definerer gruppa av kapitalvarer, og minimumverdien av hver gruppe må være 100 000, for at den skal kunne inngå?
+
+80
+00:08:34,309 --> 00:08:36,050
+[SPEAKER_00]: Ja, i moms.
+
+81
+00:08:36,090 --> 00:08:39,371
+[SPEAKER_02]: I moms, så det vil si at den må være 400 000, den gruppa?
+
+82
+00:08:39,391 --> 00:08:42,572
+[SPEAKER_02]: Perfekt, ja.
+
+83
+00:08:42,632 --> 00:08:42,692
+[SPEAKER_00]: Ok.
+
+84
+00:08:42,712 --> 00:08:43,152
+[SPEAKER_00]: Det er riktig.
+
+85
+00:08:43,793 --> 00:08:46,574
+[SPEAKER_00]: Og så er man jo oppsett, og så blir jo neste steg,
+
+86
+00:08:48,755 --> 00:08:55,144
+[SPEAKER_00]: Sånn typisk steringsoppskikt kan gå opp på et eller annet fall.
+
+87
+00:08:55,244 --> 00:08:56,606
+[SPEAKER_00]: Det er jo en tiårsperspektiv.
+
+88
+00:08:56,626 --> 00:09:03,595
+[SPEAKER_00]: Så det som er tre år tilbake i tid, så er det tre av ti deler av voksen tatt.
+
+89
+00:09:06,365 --> 00:09:08,426
+[SPEAKER_02]: Ja, det forstår jeg.
+
+90
+00:09:09,767 --> 00:09:16,852
+[SPEAKER_02]: Sånn som jeg har brukt AI-greiene her til nå, så har jeg inntrykk av at det er en greie å få med seg sånne ting.
+
+91
+00:09:16,872 --> 00:09:21,414
+[SPEAKER_02]: Plutselig at nå har vi også referater fra Møte her som er bak inn, så det skal gå greit å få med det.
+
+92
+00:09:21,434 --> 00:09:24,656
+[SPEAKER_00]: Ja.
+
+93
+00:09:24,696 --> 00:09:34,242
+[SPEAKER_00]: Så det er uansett, hvis vi har mange egenomstilskap vi har som ikke har unøkkelige tider på investeringsoppskitten, det er ganske vanlig.
+
+94
+00:09:34,262 --> 00:09:35,283
+[SPEAKER_02]: Som ikke har det også?
+
+95
+00:09:36,197 --> 00:09:41,262
+[SPEAKER_00]: Jeg synes ikke jeg har god nok oversikt over justeringsoversiktene.
+
+96
+00:09:41,282 --> 00:09:46,447
+[SPEAKER_02]: Jeg må jo begynne med at jeg har per dag null oversikt over det.
+
+97
+00:09:46,467 --> 00:09:55,516
+[SPEAKER_02]: Og det er regnskapsfører som har det, og vi bytta fra vår interne Nina til Orkla i fjor.
+
+98
+00:09:56,150 --> 00:10:02,973
+[SPEAKER_02]: Så hvordan oversikten ser ut hos Orkla nå, det er noe som jeg må ta kontroll over og finne ut.
+
+99
+00:10:03,013 --> 00:10:08,736
+[SPEAKER_02]: Jeg vet ikke om jeg må nødt til å ha den oversikten langt tilbake i tid, eller om det holder å ha den for nå, liksom?
+
+100
+00:10:09,216 --> 00:10:21,301
+[SPEAKER_00]: Nei, du lager den nå, om du lager den, og da inntekter du tilbake i tid, for du legger inn når disse er blet anskaffet, og antall ord er bort, og antall ord som på en måte, hva skal jeg si, er fått bort.
+
+101
+00:10:21,442 --> 00:10:25,965
+[SPEAKER_02]: Så det er egentlig det som er veien til å gå der.
+
+102
+00:10:40,275 --> 00:10:45,059
+[SPEAKER_00]: Og innrapporteringen, det tekniske bittryttet, det var det jeg vet Resten spør.
+
+103
+00:10:45,099 --> 00:10:46,981
+[SPEAKER_02]: Jeg har veldig inntrykk i at han kan det.
+
+104
+00:10:48,642 --> 00:10:50,004
+[SPEAKER_02]: Men hva med aktivering?
+
+105
+00:10:50,044 --> 00:10:57,830
+[SPEAKER_02]: Går det hånd i hånd med de her kapitalvarene?
+
+106
+00:10:57,850 --> 00:10:59,752
+[SPEAKER_02]: Kan de også aktiveres?
+
+107
+00:10:59,852 --> 00:11:07,298
+[SPEAKER_00]: Egentlig er det ikke den samme vurderingen, fordi den vurderingen trenger ikke å være
+
+108
+00:11:12,402 --> 00:11:17,165
+[SPEAKER_00]: bytta til leikakker som inngår i justeringsforskytten.
+
+109
+00:11:17,205 --> 00:11:17,525
+[SPEAKER_02]: Ikke sant?
+
+110
+00:11:17,605 --> 00:11:18,145
+[SPEAKER_02]: Ok, ja.
+
+111
+00:11:18,165 --> 00:11:20,287
+[SPEAKER_02]: Så vi må nøtte av det.
+
+112
+00:11:20,307 --> 00:11:21,888
+[SPEAKER_00]: Det er ikke 1 til 1.
+
+113
+00:11:21,908 --> 00:11:22,608
+[SPEAKER_02]: Det er ikke 1 til 1.
+
+114
+00:11:22,628 --> 00:11:25,490
+[SPEAKER_02]: Det kommer på om det er opppussing eller velikhold.
+
+115
+00:11:25,510 --> 00:11:26,871
+[SPEAKER_02]: Det har Judith i hvert fall snakket om.
+
+116
+00:11:28,071 --> 00:11:29,172
+[SPEAKER_00]: Ja, det er riktig.
+
+117
+00:11:29,192 --> 00:11:32,814
+[SPEAKER_00]: Det går på aktiveringsplikt.
+
+118
+00:11:32,854 --> 00:11:39,078
+Det er litt viktig å si på skattemøster også, for det er en aktiveringsplikt hvis det er påkostning.
+
+119
+00:11:39,418 --> 00:11:44,259
+Det er ikke å bare ta en ledning og ta 100 prosent fradrag for skatten selv om du vil.
+
+120
+00:11:45,959 --> 00:11:46,179
+[SPEAKER_02]: Nei.
+
+121
+00:11:47,539 --> 00:11:54,481
+[SPEAKER_00]: Så man må fordele det skattfradraget utover periodene.
+
+122
+00:11:54,521 --> 00:12:00,142
+[SPEAKER_00]: Så den vurderingen der er jo...
+
+123
+00:12:00,182 --> 00:12:08,483
+[SPEAKER_00]: Det er jo igjen en vurdering som er ganske vanskelig, men du og dere selv må gjøre en vurdering på om dette er... Hva skal jeg si?
+
+124
+00:12:09,284 --> 00:12:10,726
+[SPEAKER_00]: Eving og Sandberg eller ikke.
+
+125
+00:12:10,766 --> 00:12:12,347
+[SPEAKER_02]: Ja.
+
+126
+00:12:12,367 --> 00:12:20,797
+[SPEAKER_02]: Men da er det to forløringer som gjøres, som sannsynligvis kommer til å angå mye av de samme fakturene, i hvert fall.
+
+127
+00:12:20,997 --> 00:12:28,926
+[SPEAKER_02]: Også får vi se litt hva det... om det ender opp på samme beløp, eller om det blir noe diff på det, men i hvert fall to forskjellige argumentasjoner som må presenteres, da.
+
+128
+00:12:30,361 --> 00:12:39,508
+[SPEAKER_02]: Men jeg tenker at hvis jeg kan få lov å komme et utkast til dere for en dialog før vi begynner å spikre noen ting, så det hadde vært veldig fint for meg.
+
+129
+00:12:39,528 --> 00:12:46,913
+[SPEAKER_02]: For det er noe som er litt nytt for meg, så jeg trenger ikke bare at dere ser på de revisoriene, men også litt veiledning i form av rådgivning.
+
+130
+00:12:46,933 --> 00:12:47,714
+[SPEAKER_02]: Ja.
+
+131
+00:12:49,235 --> 00:12:55,540
+[SPEAKER_00]: Og så er det noe... Ja, hva som er mest og minst disse greiene skal jeg ikke nevne om, men...
+
+132
+00:13:00,891 --> 00:13:05,452
+[SPEAKER_00]: Ja, altså, jeg tenker å si det bare.
+
+133
+00:13:05,472 --> 00:13:21,176
+[SPEAKER_00]: Du setter et oppsett, og så er jo igjen da hovedpoenget det viktige å ha litt fokus på, er det sånn at disse tidsfaktorerne rører litt og dann, og vi fordeler med at hver påkostning er ulike.
+
+134
+00:13:21,197 --> 00:13:25,818
+[SPEAKER_00]: Det er ikke det vi går på, at den vurderingen der er forluftig og rip.
+
+135
+00:13:25,838 --> 00:13:29,839
+[SPEAKER_02]: Og den forklaringen kan man gruppere per kapitalvarer på minimum 400 000?
+
+136
+00:13:31,465 --> 00:13:36,666
+[SPEAKER_00]: Det kan du gjøre, hvis det er sammen med en fallende vurdering, så kan du gjøre det igjen.
+
+137
+00:13:37,166 --> 00:13:41,107
+Ja, og hvis det ikke er... En sikt med størrelseoppskikten er utflukte moms.
+
+138
+00:13:41,747 --> 00:13:46,368
+En sikt med påkostelikehold er jo ikke moms, men skatt.
+
+139
+00:13:46,388 --> 00:13:49,388
+[SPEAKER_00]: Det er sånn...
+
+140
+00:13:49,448 --> 00:13:53,909
+[SPEAKER_00]: Det kan være to forskjellige argumentasjoner.
+
+141
+00:13:53,969 --> 00:13:55,670
+[SPEAKER_02]: Jepp.
+
+142
+00:13:55,710 --> 00:13:57,370
+[SPEAKER_02]: Da har jeg, sånn som jeg forstår det,
+
+143
+00:13:58,128 --> 00:14:03,430
+[SPEAKER_02]: eller leksa til veldig snart frem i tid for at vi skal i helt tatt rekke å bli ferdige med det her.
+
+144
+00:14:03,470 --> 00:14:10,233
+[SPEAKER_02]: Send dere oversikt over støtteordningene og utgaste budsjettet på dem.
+
+145
+00:14:12,054 --> 00:14:13,195
+[SPEAKER_02]: Oversikten kan dere få med en gang.
+
+146
+00:14:13,235 --> 00:14:14,675
+[SPEAKER_02]: Budsjettet tar kanskje litt lengre tid.
+
+147
+00:14:14,715 --> 00:14:20,798
+[SPEAKER_02]: Også sender jeg dere vurderinger rundt kapitalvarer og moms.
+
+148
+00:14:20,818 --> 00:14:28,081
+[SPEAKER_02]: Også sender jeg dere vurderinger rundt aktivering og opppussing eller påkostning ved like hold.
+
+149
+00:14:30,376 --> 00:14:36,461
+[SPEAKER_00]: Og så er det kanskje en separat vurdering i tanken rundt lønnskostene.
+
+150
+00:14:36,521 --> 00:14:40,965
+[SPEAKER_00]: Er det noen lønnskostene som også aktiveres?
+
+151
+00:14:42,787 --> 00:14:49,013
+[SPEAKER_02]: Implicitt så er det jo det, fordi det som inngår i de her støtteordningene, det aktiveres jo.
+
+152
+00:14:49,053 --> 00:14:56,279
+[SPEAKER_02]: Det er i hvert fall det jeg har tenkt å argumentere for, at det skal aktiveres, det som vi har gjort i de her støtteordningene.
+
+153
+00:14:56,735 --> 00:15:08,606
+[SPEAKER_02]: Og der er det lønnskostnader, og det er også dugnadsarbeid som godtas av kulturminnefondet og byene til hverandre som enkapital innsats.
+
+154
+00:15:10,588 --> 00:15:19,617
+[SPEAKER_02]: Så jeg har, det vet jeg om noen vet om kan aktiveres, men det skal jeg undersøke litt før jeg har å rekommendere for eller eventuelt eksplodere.
+
+155
+00:15:20,731 --> 00:15:35,456
+[SPEAKER_00]: Og det er jo en pågående diskusjon, nemlig den kort forrige gang, mellom Skatteetaten og blant annet reviseforeninger, slittet til skattefunn og aktiverte lønnspåstander.
+
+156
+00:15:36,256 --> 00:15:40,698
+[SPEAKER_02]: Ja, skattefunn er vel ikke lov å aktivere, sånn som jeg forstår det.
+
+157
+00:15:42,618 --> 00:15:43,779
+[SPEAKER_00]: Hva skal jeg si?
+
+158
+00:15:43,799 --> 00:15:47,660
+[SPEAKER_00]: Skatteetaten er det, reviseforeningen vet jo at dette er
+
+159
+00:15:48,372 --> 00:15:52,516
+[SPEAKER_00]: Det har vært en praksis i mange år, og endelig utfallet, og det vet man veldig helt ikke ennå.
+
+160
+00:15:52,556 --> 00:15:57,522
+[SPEAKER_00]: Men praksisen vi har gjort er at man har jo aktivert lønnskostnader generelt.
+
+161
+00:15:57,562 --> 00:16:02,567
+[SPEAKER_00]: Det inngår i avtidensgrunnlag, og man får det fra å gå over i den perioden.
+
+162
+00:16:02,587 --> 00:16:03,388
+[SPEAKER_00]: Det har vært praksis.
+
+163
+00:16:04,629 --> 00:16:07,272
+[SPEAKER_00]: Men som eneste stattemyndigheten at det er en praksis, det har vært feil.
+
+164
+00:16:08,325 --> 00:16:29,483
+[SPEAKER_02]: Ja, og så for å sannheten si så var jo den problemstillingen oppe, og vi aktiverte jo ikke Skattefond av den årsaken for å umgå den ekstra skruten din som vi kunne argumentert mot, høres ut som, men som på en måte ikke er ønskelig å ta en diskusjon med Skatteetaten om.
+
+165
+00:16:29,523 --> 00:16:35,588
+[SPEAKER_00]: Det er nok fotpekker mot bakken hvis de vender det, og utifra, ja, de har nok fotpekker ett.
+
+166
+00:16:37,245 --> 00:16:40,066
+[SPEAKER_02]: Ja, reviseudforeninga kan jeg få ta en gang, også kan jeg... Ja, du godkjenner det.
+
+167
+00:16:40,086 --> 00:16:47,789
+[SPEAKER_02]: Skal vi sitte og vette litt hva som... Ja, det er det jeg tenker, om jeg skal utrive å bryte Måkesnø.
+
+168
+00:16:47,809 --> 00:16:48,890
+[SPEAKER_02]: Da kan jeg komme til ferdig makka.
+
+169
+00:16:48,910 --> 00:16:48,970
+[SPEAKER_02]: Ja.
+
+170
+00:16:49,010 --> 00:16:49,070
+[SPEAKER_02]: Ok.
+
+171
+00:16:49,090 --> 00:16:53,772
+[SPEAKER_00]: Det går bra.
+
+172
+00:16:53,792 --> 00:16:58,034
+[SPEAKER_00]: Så har vi en liten vurdering på det.
+
+173
+00:16:58,154 --> 00:16:58,334
+[SPEAKER_02]: Ja.
+
+174
+00:16:58,354 --> 00:16:59,834
+[SPEAKER_02]: Når det gjelder... Ja.
+
+175
+00:16:59,874 --> 00:17:01,795
+[SPEAKER_02]: Er vi ferdige med KV?
+
+176
+00:17:01,815 --> 00:17:02,936
+[SPEAKER_02]: Eller Karolina, noen ting?
+
+177
+00:17:03,096 --> 00:17:03,736
+[SPEAKER_00]: Ja.
+
+178
+00:17:06,119 --> 00:17:11,525
+[SPEAKER_00]: Er det noe i slutt med verdien på disse enda om noen?
+
+179
+00:17:11,565 --> 00:17:12,827
+[SPEAKER_00]: Hva er så motført verdien?
+
+180
+00:17:14,308 --> 00:17:16,351
+[SPEAKER_02]: Den er veldig konservativ, tror jeg.
+
+181
+00:17:17,752 --> 00:17:21,897
+[SPEAKER_00]: Ja, den er motført til kostpris, men virkelig verdier over det.
+
+182
+00:17:21,937 --> 00:17:23,238
+[SPEAKER_02]: Ja, jeg vil si at den
+
+183
+00:17:24,900 --> 00:17:33,643
+[SPEAKER_02]: Altså det går ikke an å ta med noen næringsmerker der på 4830 nå, men bare det arbeidet vi har gjort i kjelleren er jo...
+
+184
+00:17:33,663 --> 00:17:35,223
+[SPEAKER_02]: Det var egentlig priset av...
+
+185
+00:17:35,243 --> 00:17:40,525
+[SPEAKER_02]: Det arbeidet vi har gjort i brygga nå i år, det var egentlig priset av en entreprenør rundt omkring 2000.
+
+186
+00:17:42,326 --> 00:17:46,227
+[SPEAKER_02]: Og vi har brukt vesentlig mindre enn det, så...
+
+187
+00:17:48,289 --> 00:17:50,310
+[SPEAKER_02]: Men jeg vet ikke.
+
+188
+00:17:50,330 --> 00:17:55,894
+[SPEAKER_02]: Jeg tror vi bare skal ta det litt sånn piano med det, og heller fokusere på de aktiveringene for å opprette overbalansen.
+
+189
+00:17:57,354 --> 00:18:01,997
+Ja, det tror jeg.
+
+190
+00:18:02,017 --> 00:18:08,401
+Det viktigste er jo selvfølgelig at det er inventasjon og vurdering, at de er spiller i realiteten.
+
+191
+00:18:09,088 --> 00:18:17,811
+[SPEAKER_00]: Så er det ikke om man vrir, skruer for mye den ene eller andre veien, så er begge deler på en måte en risiko å knytte til.
+
+192
+00:18:17,851 --> 00:18:19,692
+[SPEAKER_02]: Ja, som sagt, konservativt.
+
+193
+00:18:19,732 --> 00:18:26,354
+[SPEAKER_00]: Vi har jo flere selskaper som argumenterer veldig langt for at alt er velikål, fordi de ønsker å starte for andre med en gang.
+
+194
+00:18:26,374 --> 00:18:29,656
+Det er ikke noe bedre det.
+
+195
+00:18:29,696 --> 00:18:31,096
+Nei.
+
+196
+00:18:31,116 --> 00:18:35,958
+[SPEAKER_00]: Så derfor er det bare at argumentasjonen at dette er, ja, gjenspeiler virkeligheten.
+
+197
+00:18:38,859 --> 00:18:51,087
+[SPEAKER_02]: En av visene når man lager en argumentasjon for skatteetaten, at man legger ved noen bilder om hva man er holdt på med og sånne ting, skriver noen flere rapporter og sånt, formatert rett og sånn, eller er det i hovedsak bare tekstlig argumentasjon man presenterer for dem?
+
+198
+00:18:52,167 --> 00:19:01,653
+[SPEAKER_00]: Knyttet til man bare boksker baki, så er det egentlig et skriv man redegjør for eksempel grunnsyn.
+
+199
+00:19:01,693 --> 00:19:06,316
+Og da sier man jo at Vær så god skatteetaten tar styrke til dette.
+
+200
+00:19:07,010 --> 00:19:08,795
+Det er det man gjør.
+
+201
+00:19:08,835 --> 00:19:10,940
+Da kan du spørre på stærkerhelsen hvis du har.
+
+202
+00:19:15,955 --> 00:19:37,409
+[SPEAKER_02]: Ja, også en liten side note som jeg ikke har nevnt så langt, men jeg tror jeg nevnte det akkurat før, men jeg sendte jo en henvendelse til Skatteetaten og ba om tilbakemelding på det her konseptet vi skal gjøre med minnelager hvor det er næringsutleie og det er en sånn valet service ting hvor man har en tjeneste rundt at man færger ut og henter varen og tar det med inn på
+
+203
+00:19:39,498 --> 00:19:42,742
+[SPEAKER_02]: Sånn at man ikke har noe forhold til lagerskjelda i Sør-Sjøla.
+
+204
+00:19:42,782 --> 00:19:54,976
+[SPEAKER_02]: Hvertfall, jeg presenterte konseptet for Skatteetaten da de gav meg tilbakemelding på, og sa at det her er jo ikke en bindende uttalelse, men det her høres ganske selvfølgelig ut at det er momspliktig.
+
+205
+00:19:55,676 --> 00:19:58,780
+[SPEAKER_02]: Så det var tilbakemeldingen fra dem.
+
+206
+00:19:59,627 --> 00:20:05,428
+[SPEAKER_00]: Det er jo en tjeneste at man leverer.
+
+207
+00:20:05,448 --> 00:20:12,709
+[SPEAKER_00]: Det var takket, men da ville jeg vurdere på hva er hoveddelen av tjenesten?
+
+208
+00:20:13,009 --> 00:20:13,889
+[SPEAKER_00]: Er det lager-biten?
+
+209
+00:20:13,909 --> 00:20:19,070
+[SPEAKER_00]: For da er det enten utleie av lager til privatpersoner, det er det som man ikke ligger på?
+
+210
+00:20:19,110 --> 00:20:22,331
+[SPEAKER_02]: Ja, lager-tjenestene er for privat.
+
+211
+00:20:22,351 --> 00:20:25,091
+[SPEAKER_02]: Men da er det en tjeneste, så da ble jeg med på den.
+
+212
+00:20:25,111 --> 00:20:29,392
+[SPEAKER_02]: Også er det utleie av lager-enheter, men det er utelukkende til næring.
+
+213
+00:20:30,830 --> 00:20:37,412
+[SPEAKER_02]: Og så har du et kontorområde i første etasjen på ca 195 kvm.
+
+214
+00:20:37,432 --> 00:20:38,753
+[SPEAKER_02]: Og det er utelukkende etter næring.
+
+215
+00:20:38,793 --> 00:20:42,994
+[SPEAKER_00]: Ja, det er jo 25% på rublebiten.
+
+216
+00:20:43,094 --> 00:20:45,175
+[SPEAKER_02]: Ja.
+
+217
+00:20:45,195 --> 00:20:45,575
+Det er det.
+
+218
+00:20:45,595 --> 00:20:45,815
+Ja.
+
+219
+00:20:50,588 --> 00:20:51,688
+[SPEAKER_00]: Nei, det er ikke det.
+
+220
+00:20:51,728 --> 00:20:55,651
+[SPEAKER_00]: Og det er sånn det er i dag også på kontoer i lokalene.
+
+221
+00:20:55,671 --> 00:20:56,472
+[SPEAKER_02]: Nei, det er jo ikke i bruk i dag.
+
+222
+00:20:56,492 --> 00:20:57,132
+[SPEAKER_02]: Nei, ok.
+
+223
+00:20:57,152 --> 00:21:00,054
+[SPEAKER_00]: Nei, ikke sant.
+
+224
+00:21:00,074 --> 00:21:01,796
+[SPEAKER_02]: Nei, det er det dere driver med.
+
+225
+00:21:01,816 --> 00:21:02,216
+[SPEAKER_02]: Alt er...
+
+226
+00:21:02,236 --> 00:21:05,118
+[SPEAKER_02]: Altså, jeg kunne viste dere bildene nå, men det bruker vi ikke vite på.
+
+227
+00:21:05,138 --> 00:21:07,780
+[SPEAKER_02]: Men det er i hvert fall... Alt er liksom brensket ut.
+
+228
+00:21:07,800 --> 00:21:09,761
+[SPEAKER_02]: Det er bare et råbygg fra 1857.
+
+229
+00:21:14,285 --> 00:21:16,486
+[SPEAKER_02]: Så der vil du ikke være på vinteren.
+
+230
+00:21:16,506 --> 00:21:17,066
+[SPEAKER_02]: Det er ganske kaldt.
+
+231
+00:21:17,126 --> 00:21:17,386
+[SPEAKER_02]: Ja, ok.
+
+232
+00:21:17,406 --> 00:21:20,187
+[SPEAKER_00]: Det er ganske bra.
+
+233
+00:21:22,168 --> 00:21:25,009
+[SPEAKER_00]: Ja, det er jo en liten jobb å gå gjennom det da.
+
+234
+00:21:25,049 --> 00:21:25,830
+[SPEAKER_02]: Ja, men da dytter jeg.
+
+235
+00:21:25,850 --> 00:21:29,771
+[SPEAKER_02]: Alt som er med 4Gata 30 AS, det dytter jeg til etter nytt år.
+
+236
+00:21:29,831 --> 00:21:30,652
+[SPEAKER_02]: For det er, ja.
+
+237
+00:21:31,072 --> 00:21:34,033
+[SPEAKER_02]: Jeg var litt overambisøs i forhold til hva jeg trodde skulle rekke før nytt år her.
+
+238
+00:21:34,053 --> 00:21:34,493
+[SPEAKER_02]: Ja, jeg tror.
+
+239
+00:21:34,673 --> 00:21:36,934
+Det var jo, ja.
+
+240
+00:21:37,114 --> 00:21:40,816
+[SPEAKER_00]: Glønner.
+
+241
+00:21:40,856 --> 00:21:43,777
+[SPEAKER_01]: Men det glønnet er at den er laget ut.
+
+242
+00:21:44,823 --> 00:21:47,404
+[SPEAKER_02]: Heller bygget.
+
+243
+00:21:48,124 --> 00:21:52,465
+[SPEAKER_02]: Ja, Coldworks Oslo leier jo mesteparten.
+
+244
+00:21:52,485 --> 00:21:55,325
+[SPEAKER_02]: Coldworks AS leier vel en liten bit.
+
+245
+00:21:55,365 --> 00:22:00,266
+[SPEAKER_02]: Også er det et lite selskap som heter Fyr Consulting som leier en bitteliten bit.
+
+246
+00:22:00,286 --> 00:22:04,567
+[SPEAKER_02]: Også er det to advokater som leier en liten bit.
+
+247
+00:22:04,587 --> 00:22:07,848
+[SPEAKER_02]: Det er jo en del potensiale for å ta inn flere leietagere.
+
+248
+00:22:10,439 --> 00:22:11,220
+[SPEAKER_02]: Men det er alltid utleder.
+
+249
+00:22:11,360 --> 00:22:14,462
+[SPEAKER_00]: Men de som leier der er avgiftpliktige alle sammen?
+
+250
+00:22:14,963 --> 00:22:21,548
+[SPEAKER_00]: Ja.
+
+251
+00:22:21,589 --> 00:22:33,258
+[SPEAKER_00]: For der er jo egentlig det hovedsaklige vurderingen, jeg vet ikke hva slags vurdering som er prioritert for det, om det er formelsverdien eller negndommen, så må man jo også ta styring til potensiell leierteknologi på den måten.
+
+252
+00:22:34,079 --> 00:22:36,061
+[SPEAKER_00]: Hvilke lokaler som leder.
+
+253
+00:22:38,694 --> 00:22:44,916
+[SPEAKER_02]: Ja, men skal vi gjøre noen øvelser der, tenker vi?
+
+254
+00:22:44,936 --> 00:22:58,521
+[SPEAKER_02]: Altså, jeg fikk jo en maglerte å ta en sånn finger i været vurdering, og han mente at det kanskje lå maks en mil to høyere enn det vi har som på ligningen, altså.
+
+255
+00:22:58,541 --> 00:23:01,402
+[SPEAKER_00]: Ja, på virkeligverdi.
+
+256
+00:23:01,522 --> 00:23:02,963
+Ja.
+
+257
+00:23:03,063 --> 00:23:08,405
+[SPEAKER_00]: Altså, øvrig grense på forholdsverdien er jo virkeligverdi.
+
+258
+00:23:08,627 --> 00:23:17,631
+[SPEAKER_00]: Høyre kan du aldri bli, så hvis den matematiske drengen blir høyre, så kan man nedjustere basert på dokumentasjonen fra en begrepreprøver.
+
+259
+00:23:17,671 --> 00:23:24,635
+[SPEAKER_02]: Ja, jeg har ikke noen spesielt behov for å dra det i en eller andre retning enn jeg i hvert fall.
+
+260
+00:23:25,715 --> 00:23:34,900
+[SPEAKER_00]: Ja, men det kan man jo se på, basert på hvordan det blir da, basert på skattemeldingen og formusverdien.
+
+261
+00:23:37,437 --> 00:23:40,539
+[SPEAKER_02]: Man har litt fleksibilitet der i hvert fall, tenker jeg, i forhold til at man kan få...
+
+262
+00:23:41,560 --> 00:23:49,224
+[SPEAKER_02]: Hvis man ønsker en høyere verdivurdering, så kan man jo ta en megler inn eller to, og så få gjort verdivurderingene, og så argumentere for det.
+
+263
+00:23:49,264 --> 00:23:56,088
+[SPEAKER_02]: Men det skjer ikke noe... I hvert fall ikke akkurat nå, da, før vi har mer taller klar, noe grunn til å begynne å gjøre noen sånne øvelser.
+
+264
+00:23:59,250 --> 00:24:00,110
+Ja, det er greit.
+
+265
+00:24:00,130 --> 00:24:00,570
+Det var bra.
+
+266
+00:24:04,398 --> 00:24:08,701
+[SPEAKER_00]: Og det er utgangspunktet de leiertakerne har vært i tolv måneder.
+
+267
+00:24:08,721 --> 00:24:11,123
+[SPEAKER_00]: Har det vært utskiftninger gjennom året?
+
+268
+00:24:11,163 --> 00:24:14,405
+[SPEAKER_02]: Nei, den som er nå tror jeg har vært i tolv måneder, ja.
+
+269
+00:24:14,425 --> 00:24:17,647
+[SPEAKER_02]: Så over tolv måneder.
+
+270
+00:24:17,667 --> 00:24:23,551
+[SPEAKER_00]: Så leieinntekten der er litt sånn det det var i fjor, og så er vel inntektsregulert den der veien?
+
+271
+00:24:23,571 --> 00:24:24,311
+[SPEAKER_00]: Ja, korrekt.
+
+272
+00:24:29,327 --> 00:24:33,790
+[SPEAKER_01]: Jeg venter å sende litt leiekontrakter og sånne ting etterhvert, kanskje.
+
+273
+00:24:34,270 --> 00:24:35,431
+[SPEAKER_02]: Kontrakter på utleie?
+
+274
+00:24:35,451 --> 00:24:37,953
+[SPEAKER_02]: Ja da, det kan vi jo få sendt.
+
+275
+00:24:37,993 --> 00:24:39,594
+[SPEAKER_02]: Ja.
+
+276
+00:24:39,634 --> 00:24:42,676
+[SPEAKER_00]: Da har du, jeg antar du har en leieplansk prosjekt?
+
+277
+00:24:43,336 --> 00:24:45,838
+[SPEAKER_02]: Ja, det har jeg.
+
+278
+00:24:47,819 --> 00:24:51,422
+[SPEAKER_00]: Og dere fakturerer da i desember for neste år, eller er det en måned til?
+
+279
+00:24:51,442 --> 00:24:54,203
+[SPEAKER_00]: Hvordan gjør dere dette?
+
+280
+00:24:54,223 --> 00:24:56,725
+[SPEAKER_02]: Husk ikke, nå kan jeg si det.
+
+281
+00:25:03,138 --> 00:25:05,898
+[SPEAKER_02]: Jeg noterer at jeg skal få med oversikten til dere.
+
+282
+00:25:15,720 --> 00:25:18,801
+[SPEAKER_02]: Jeg kan estimere antall ledige kontorer.
+
+283
+00:25:18,841 --> 00:25:25,142
+[SPEAKER_02]: Jeg tror vi kunne ha ledd ut ti kontorplasser til.
+
+284
+00:25:25,162 --> 00:25:31,603
+[SPEAKER_00]: Det man legger inn i denne beregningen er antall kvadratmeter
+
+285
+00:25:34,079 --> 00:25:36,480
+[SPEAKER_00]: antallbidraget, men det er ikke utleiet.
+
+286
+00:25:36,520 --> 00:25:41,522
+[SPEAKER_02]: Tenker du inklusive fellessarbeid da, eller?
+
+287
+00:25:41,562 --> 00:25:45,663
+[SPEAKER_00]: Kommer litt derpå.
+
+288
+00:25:45,723 --> 00:25:48,144
+[SPEAKER_00]: Ja, fellessarbeid må tas med.
+
+289
+00:25:48,424 --> 00:25:54,547
+[SPEAKER_00]: Men bør leieintekten felleskostnader, for det er vel noen felleskostnader som... Nei, vi har ikke gjort det sånn.
+
+290
+00:25:54,567 --> 00:25:57,108
+[SPEAKER_02]: Vi har bare gitt leiepris.
+
+291
+00:25:57,148 --> 00:26:00,009
+[SPEAKER_02]: Da er det utgangspunktet
+
+292
+00:26:05,558 --> 00:26:06,318
+[SPEAKER_00]: Ja, det gjør det da.
+
+293
+00:26:06,338 --> 00:26:13,841
+[SPEAKER_02]: Jeg sender jo ikke noen oversikt over det, så hvis dere har noen kommentarer på det, så sier dere bare fra til meg, så får vi nøste opp i det.
+
+294
+00:26:13,882 --> 00:26:19,704
+[SPEAKER_00]: Ja, ja.
+
+295
+00:26:19,744 --> 00:26:24,026
+[SPEAKER_00]: Venter ikke om det har vært nett og formel, for det er noen bakgrunner og litt forskjellig, men det er...
+
+296
+00:26:24,046 --> 00:26:26,247
+[SPEAKER_00]: Vi trenger ikke å syne med det.
+
+297
+00:26:26,267 --> 00:26:27,367
+[SPEAKER_00]: Vi ser på det i oversikt.
+
+298
+00:26:27,387 --> 00:26:27,607
+[SPEAKER_00]: Ja.
+
+299
+00:26:27,647 --> 00:26:30,869
+[SPEAKER_00]: Det er ikke noe stort jobb, ja.
+
+300
+00:26:30,889 --> 00:26:33,690
+[SPEAKER_01]: Får vi gå opp over på energi?
+
+301
+00:26:33,750 --> 00:26:33,970
+[SPEAKER_00]: Energi?
+
+302
+00:26:35,045 --> 00:26:37,928
+[SPEAKER_00]: EnerSky, hva heter det egentlig?
+
+303
+00:26:37,968 --> 00:26:44,414
+[SPEAKER_02]: EnerSky, i hvert fall internasjonalt, men i Norge så kaller vi det EnerSky også.
+
+304
+00:26:44,455 --> 00:26:45,616
+[SPEAKER_00]: EnerSky, den er god.
+
+305
+00:26:48,789 --> 00:26:50,470
+[SPEAKER_00]: Det er ikke galt å gå internasjonalt, er det ikke det?
+
+306
+00:26:50,490 --> 00:26:54,033
+[SPEAKER_02]: Ja, kjærtpangerne er mange navn.
+
+307
+00:26:54,073 --> 00:26:59,476
+[SPEAKER_02]: Jo, NRJ har ikke laget noe særlig presentasjon her, for det er ikke så veldig komplisert.
+
+308
+00:26:59,496 --> 00:27:09,262
+[SPEAKER_02]: Det startet tilbake i 2024, vi stiftet det som en del av Codeworks, ut fra noe spin-off egentlig, fra noe prosjekt vi holdt på med.
+
+309
+00:27:09,973 --> 00:27:26,282
+[SPEAKER_02]: Know-howen brukte vi videre til å gjøre integrasjon med L-Hub for å få tak i målerdata fra smarte strømmelere rundt i Norge, som er litt sånn unødvendig kompleksintegrasjon som folk ville til å betale for å få enklere.
+
+310
+00:27:26,302 --> 00:27:30,524
+[SPEAKER_02]: Så det var liksom hovedidéen, så det var ikke for oss at det skulle bli noen sånn voldsom omsetning på det.
+
+311
+00:27:31,614 --> 00:27:33,796
+[SPEAKER_02]: Så laget vi det greiene her.
+
+312
+00:27:33,836 --> 00:27:36,158
+[SPEAKER_02]: Fikk noen kunder på det ganske fort.
+
+313
+00:27:36,198 --> 00:27:38,479
+[SPEAKER_02]: Fikk støtte fra Norsk og Norge, 500 000.
+
+314
+00:27:38,499 --> 00:27:42,722
+[SPEAKER_02]: Fikk ca. 650 investorer eksterne til en moderat verdivaldering, 2 millioner tror jeg.
+
+315
+00:27:50,974 --> 00:27:56,459
+[SPEAKER_02]: Dere får selvfølgelig aksjerboka hvis jeg ikke har sendt det allerede.
+
+316
+00:27:56,499 --> 00:28:10,810
+[SPEAKER_02]: Også driftet vi en stund, og så kom det noen tilbakemeldinger på at det var noen features som var ønsket av noen av kundene våre, så vi begynte å jobbe med det tidligere i år, eller i desember i fjor.
+
+317
+00:28:10,830 --> 00:28:19,998
+[SPEAKER_02]: Noe som heter Netleje API, som er et produkt som ikke finnes tilstrekkelig godt nok lagd i Norge i dag.
+
+318
+00:28:20,892 --> 00:28:24,814
+[SPEAKER_02]: som gjør oversikt over nettleia på et målepunkt.
+
+319
+00:28:26,195 --> 00:28:50,248
+[SPEAKER_02]: Så her er det litt energitekniske detaljer, men det du kan bruke det til er at du kan, for eksempel som en energirådgiver, hente ut forbruket de siste tre årene og produksjon hvis det er for eksempel solcellerpaneler på taket og sånne ting, og så kan du kombinere det med nettleia API da til å finne ut hva er det egentlig det har kostet for vedkommende i tiden som har vært.
+
+320
+00:28:51,446 --> 00:29:00,295
+[SPEAKER_02]: Og hva hadde det kommet til å koste hvis jeg hadde endret forbruksprofilen, for eksempel ved å installere et 10 kWh batteri?
+
+321
+00:29:00,315 --> 00:29:02,036
+[SPEAKER_02]: Hvordan kunne jeg endret forbruksprofilen?
+
+322
+00:29:02,056 --> 00:29:03,157
+[SPEAKER_02]: Hva hadde vært optimalt?
+
+323
+00:29:03,177 --> 00:29:06,040
+[SPEAKER_02]: Det kan jo bruke våre API-data å regne ut da.
+
+324
+00:29:06,060 --> 00:29:08,062
+[SPEAKER_02]: Hjelpe eksakt på øret egentlig.
+
+325
+00:29:10,728 --> 00:29:16,710
+[SPEAKER_02]: For å understøtte det laget vi også et tredje produkt som var strømprisene.
+
+326
+00:29:16,750 --> 00:29:24,733
+[SPEAKER_02]: Som jeg nå kan kjøpe fra Nordpol, veldig dyrt eller veldig billig fra oss med estimerte vekslingskurser.
+
+327
+00:29:24,773 --> 00:29:28,895
+[SPEAKER_02]: Det ble også populært.
+
+328
+00:29:28,915 --> 00:29:33,357
+[SPEAKER_02]: Nå har vi laget et fjerde produkt som blir lansert til neste år.
+
+329
+00:29:34,227 --> 00:29:37,770
+[SPEAKER_02]: som er forekast 12 måneder frem i tid.
+
+330
+00:29:37,790 --> 00:29:41,454
+[SPEAKER_02]: Hva kommer strømprisen til å være?
+
+331
+00:29:41,494 --> 00:29:44,757
+[SPEAKER_02]: Det gjør vi for hele Norden.
+
+332
+00:29:44,797 --> 00:29:51,102
+[SPEAKER_02]: Det har vi begynt å få ganske høy presisjon på nå, ut fra å hente data fra åpne kilder.
+
+333
+00:29:52,928 --> 00:29:55,170
+[SPEAKER_02]: Tilsammen er det en ganske kraftfull pakke.
+
+334
+00:29:55,210 --> 00:30:01,137
+[SPEAKER_02]: Vi har skrevet mye av dette med AI selvfølgelig, og vi har rigget det for folk som bruker AI.
+
+335
+00:30:01,177 --> 00:30:09,547
+[SPEAKER_02]: De som bruker AI og lurer på hvordan du skal få tak i denne typen data, de finner vår produkt umiddelbart og blir anbefalt å bruke det, og kan gjøre integrasjoner.
+
+336
+00:30:10,795 --> 00:30:25,686
+[SPEAKER_02]: Så vi har nå fått kunder som Prelect, Uno X, Oboz har vi hatt, Sunday Power, en del nettselskap, og nå også Circle K som skal begynne med hjemmelading.
+
+337
+00:30:25,726 --> 00:30:34,173
+[SPEAKER_02]: Så i starten av året så hadde vi jo en sånn ARR, altså annual recurring revenue på rundt 100 000, undercount.
+
+338
+00:30:34,193 --> 00:30:38,276
+[SPEAKER_02]: Og nå, for de neste tolv månedene, så sikter vi på en ARR på 560 000.
+
+339
+00:30:40,684 --> 00:30:52,272
+[SPEAKER_02]: Så alt det vi har gjort der er jo levert av ansatte i Codeworks, og noe er fakturert.
+
+340
+00:30:52,292 --> 00:30:54,594
+[SPEAKER_02]: Vi har skattefunn, og vi har Innovation Norge.
+
+341
+00:30:54,614 --> 00:31:02,379
+[SPEAKER_02]: Innovation Norge er jo brukt opp, og vi har fakturert det vi kan, innenfor budsjettene på støtteordningene.
+
+342
+00:31:02,399 --> 00:31:08,844
+[SPEAKER_02]: Og så har det vært noen frivillig innsats på siden av det, som vi håper å få igjen i form av utbytte senere.
+
+343
+00:31:12,578 --> 00:31:18,663
+[SPEAKER_00]: Så her er inntektsstrømmen, det er jo selskaper som er kunder, eller?
+
+344
+00:31:18,683 --> 00:31:22,828
+[SPEAKER_02]: Vi har noen testkunder som er privatpersoner, men det er selskapene som betaler.
+
+345
+00:31:23,909 --> 00:31:25,150
+[SPEAKER_00]: Ja, nettopp.
+
+346
+00:31:25,170 --> 00:31:28,773
+[SPEAKER_00]: Skjønner.
+
+347
+00:31:28,813 --> 00:31:31,516
+[SPEAKER_00]: Og alt dette her er jo løpende lisensbasert.
+
+348
+00:31:31,921 --> 00:31:33,702
+[SPEAKER_00]: og betaler noe voldelig?
+
+349
+00:31:33,742 --> 00:31:38,345
+[SPEAKER_02]: Ja, man betaler en sånn fast avgift, og så betaler man en per målepunkt på noe av det.
+
+350
+00:31:38,365 --> 00:31:43,109
+[SPEAKER_02]: Så det er litt forskjellig prising med begynningstid og litt forskjellige sånne ting da.
+
+351
+00:31:43,129 --> 00:31:46,931
+[SPEAKER_02]: Så har vi en sånn kundeportal da, som er egentlig nesten et selvstendig produkt da.
+
+352
+00:31:46,951 --> 00:31:53,836
+[SPEAKER_02]: Hvor du kan gjøre veldig mye av arbeidet du ellers måtte ha et ganske dyrt energioppfølgingssystem for å gjøre det.
+
+353
+00:31:53,856 --> 00:31:58,299
+[SPEAKER_02]: Så mindre energirådgiver og sånt, dem er jo helt frelst på det her nå.
+
+354
+00:31:58,379 --> 00:31:59,820
+[SPEAKER_02]: Ja.
+
+355
+00:31:59,840 --> 00:32:01,081
+[SPEAKER_02]: Det begynner å bli ganske solidt.
+
+356
+00:32:02,532 --> 00:32:04,073
+[SPEAKER_00]: Og hvordan foregår faktureringen her?
+
+357
+00:32:04,113 --> 00:32:06,555
+[SPEAKER_00]: Er det manuelle øvelser, eller er det noe...
+
+358
+00:32:06,575 --> 00:32:09,737
+[SPEAKER_02]: Det er delvis manuelt, delvis automatisert.
+
+359
+00:32:09,777 --> 00:32:11,819
+[SPEAKER_02]: Det meste av det er automatisert.
+
+360
+00:32:11,839 --> 00:32:16,823
+[SPEAKER_02]: Vi tar ut faktura og grunnlaget fra løsninger måned for måned.
+
+361
+00:32:16,843 --> 00:32:23,708
+[SPEAKER_02]: Det handler om hvor mange målepunkter du har brukt maksimalt, for eksempel i perioden og litt forskjellig sånne ting.
+
+362
+00:32:23,748 --> 00:32:27,811
+[SPEAKER_02]: Og så lager vi det som et grunnlag for en triple-tax faktura.
+
+363
+00:32:29,500 --> 00:32:34,221
+[SPEAKER_02]: Vi ser egentlig for oss at vi bygger tripleteks integrasjon direkte etter hvert da.
+
+364
+00:32:34,261 --> 00:32:35,742
+[SPEAKER_02]: Men vi har jo ikke gjort det ennå.
+
+365
+00:32:36,822 --> 00:32:40,143
+[SPEAKER_00]: Men det grunnlaget hvor er det du henter informasjonen fra?
+
+366
+00:32:40,163 --> 00:32:49,186
+[SPEAKER_02]: Det henter vi fra noe som heter ops.energi.no som er liksom den løsningen som er det operasjonelle rundt systemet.
+
+367
+00:32:50,366 --> 00:32:51,927
+[SPEAKER_00]: Ja, ikke sant.
+
+368
+00:32:51,967 --> 00:32:53,427
+[SPEAKER_00]: Og der ligger i stedet all informasjon?
+
+369
+00:32:54,052 --> 00:32:59,975
+[SPEAKER_00]: Det virker i målpunkten, så hvis noen plutselig kommer flere målpunkter, færre målpunkter eller noe annet, så fanges det opp der.
+
+370
+00:33:00,015 --> 00:33:03,497
+[SPEAKER_02]: Ja, fanges opp der.
+
+371
+00:33:03,517 --> 00:33:07,379
+[SPEAKER_02]: Og lagret i tidsseriedatabasse med historikk og alt.
+
+372
+00:33:07,419 --> 00:33:15,143
+[SPEAKER_02]: Så den er 100% revisorvennlig, så man kan egentlig veldig enkelt ta ut hvilke rapporter man vil fra det systemet.
+
+373
+00:33:16,283 --> 00:33:19,285
+[SPEAKER_00]: Ja, er det noe systemet kan få lese tidligere til?
+
+374
+00:33:19,365 --> 00:33:19,625
+[SPEAKER_00]: Ja, det kan.
+
+375
+00:33:19,645 --> 00:33:20,565
+[SPEAKER_00]: Så vi kan, ja.
+
+376
+00:33:20,585 --> 00:33:21,126
+[SPEAKER_00]: Men vi får gjerne ha
+
+377
+00:33:25,728 --> 00:33:28,969
+[SPEAKER_00]: Karolina vil gjerne ha det.
+
+378
+00:33:28,989 --> 00:33:38,133
+[SPEAKER_02]: Dere kan få lastetilgang også kan dere få testetilgang hvis dere vil teste og sjekke en måle på komputeren.
+
+379
+00:33:38,173 --> 00:33:39,734
+[SPEAKER_00]: Alt er utenfor våre kontroller.
+
+380
+00:33:40,914 --> 00:33:45,917
+[SPEAKER_02]: Men det kan gjerne være lastetilgang på systemet.
+
+381
+00:33:46,437 --> 00:33:51,639
+[SPEAKER_00]: Det blir mer effektivt for da kan flippere spørre deg og vi kan hente dattene selv.
+
+382
+00:33:51,659 --> 00:33:53,620
+[SPEAKER_00]: Det blir mer effektivt.
+
+383
+00:33:54,187 --> 00:33:57,308
+[SPEAKER_00]: For det blir jo grunnlaget vårt i inntektsprodusjonen.
+
+384
+00:33:57,328 --> 00:33:58,888
+[SPEAKER_00]: Det synes jeg er det.
+
+385
+00:33:58,928 --> 00:34:02,829
+[SPEAKER_02]: Ja, det skjønner jeg.
+
+386
+00:34:02,869 --> 00:34:07,770
+[SPEAKER_00]: Men som sagt, vi vil ikke ha noe mer.
+
+387
+00:34:07,850 --> 00:34:09,610
+[SPEAKER_00]: Vi vil ikke kunne gjøre noe.
+
+388
+00:34:09,630 --> 00:34:10,350
+[SPEAKER_02]: Nei, det får ikke å gjøre.
+
+389
+00:34:10,370 --> 00:34:12,491
+[SPEAKER_00]: Nei, det er fint.
+
+390
+00:34:12,511 --> 00:34:13,051
+Yes.
+
+391
+00:34:13,071 --> 00:34:16,652
+[SPEAKER_02]: Der er det jo...
+
+392
+00:34:16,672 --> 00:34:23,013
+[SPEAKER_00]: Jeg var spentefull i energi også.
+
+393
+00:34:23,290 --> 00:34:24,571
+[SPEAKER_02]: Ja, det er skattefunn.
+
+394
+00:34:25,572 --> 00:34:30,195
+[SPEAKER_02]: Vi jobber hardt med å komme inn i konsortium som skal søke om EU-midler.
+
+395
+00:34:30,215 --> 00:34:33,056
+[SPEAKER_02]: Vi ønsker å søke om flere midler for innovasjon Norge.
+
+396
+00:34:33,076 --> 00:34:36,299
+[SPEAKER_02]: Det kommer sannsynlig å søke om noen enovamidler og sånne ting.
+
+397
+00:34:36,339 --> 00:34:40,361
+[SPEAKER_02]: Og dette er jo egentlig hovedårsaken til at jeg tenkte det var veldig relevant å bytte til dere nå.
+
+398
+00:34:40,381 --> 00:34:52,109
+[SPEAKER_02]: Fordi det systemet som er bygd for å følge opp noen støtteordninger for sønnlitsiv, det bruker jeg jo også i energi- og koldioxidinovn.
+
+399
+00:34:52,737 --> 00:34:58,259
+[SPEAKER_02]: Så rapporteren dere får fra M3-selskapene kommer til å være ganske enetlig da.
+
+400
+00:35:00,160 --> 00:35:01,600
+[SPEAKER_00]: Rett da.
+
+401
+00:35:01,640 --> 00:35:02,101
+[SPEAKER_00]: Skjønner det.
+
+402
+00:35:03,001 --> 00:35:07,963
+[SPEAKER_00]: Det er bra.
+
+403
+00:35:08,003 --> 00:35:11,904
+[SPEAKER_00]: Og det her er jo ikke noe i energi, så er det ingen ansvar på det her.
+
+404
+00:35:11,944 --> 00:35:12,204
+[SPEAKER_02]: Null?
+
+405
+00:35:13,225 --> 00:35:13,605
+Nei.
+
+406
+00:35:13,685 --> 00:35:14,065
+[SPEAKER_00]: Ikke så.
+
+407
+00:35:14,085 --> 00:35:15,766
+[SPEAKER_00]: Så der er jo knyttet til
+
+408
+00:35:17,109 --> 00:35:25,032
+[SPEAKER_00]: Grunnlaget for skattefinansiet er jo fakturer, så det er timelister og den problemstyringen, den er jo ikke der?
+
+409
+00:35:25,072 --> 00:35:25,772
+[SPEAKER_02]: Nei, faktisk ikke.
+
+410
+00:35:25,812 --> 00:35:31,355
+[SPEAKER_02]: Fordi at eierandelen til Codeworks AS er 49,9 prosent.
+
+411
+00:35:32,635 --> 00:35:34,156
+[SPEAKER_00]: Så det er jo en ekstern part.
+
+412
+00:35:34,196 --> 00:35:34,416
+[SPEAKER_02]: Ja.
+
+413
+00:35:35,336 --> 00:35:39,918
+[SPEAKER_00]: Ok, så da får man fakturer som er markedsbedikkelser på en måte.
+
+414
+00:35:40,558 --> 00:35:41,218
+[SPEAKER_02]: Ja.
+
+415
+00:35:41,258 --> 00:35:42,319
+[SPEAKER_00]: Mindre prosjektet, ja.
+
+416
+00:35:42,339 --> 00:35:42,819
+[SPEAKER_00]: Bra.
+
+417
+00:35:46,202 --> 00:35:51,045
+[SPEAKER_00]: Hvor lenge er det nytt prosjekt, eller er det eksisterende?
+
+418
+00:35:52,005 --> 00:36:00,350
+[SPEAKER_02]: Det ble søkt om i år, så det er gyldig for 2026, 2027, 2028, tror jeg.
+
+419
+00:36:00,370 --> 00:36:02,671
+[SPEAKER_02]: Det var bare tre år nå.
+
+420
+00:36:02,691 --> 00:36:07,074
+[SPEAKER_00]: Så det vil si at det vurderer nyknittet at det er ekonomisk vanskelighet til å gjøres nå?
+
+421
+00:36:07,114 --> 00:36:09,055
+[SPEAKER_02]: Ja, og det er vi ikke.
+
+422
+00:36:09,075 --> 00:36:14,678
+[SPEAKER_02]: Og i tillegg så gjør det hver selskap under fem år ha et problemstilling av.
+
+423
+00:36:15,435 --> 00:36:21,319
+[SPEAKER_00]: Ja, det er det også.
+
+424
+00:36:21,339 --> 00:36:22,560
+[SPEAKER_00]: Ja, greit.
+
+425
+00:36:22,580 --> 00:36:27,764
+[SPEAKER_00]: Ja, det er greit.
+
+426
+00:36:27,784 --> 00:36:28,444
+[SPEAKER_02]: Bra.
+
+427
+00:36:30,026 --> 00:36:32,627
+[SPEAKER_01]: Siste punkt.
+
+428
+00:36:32,647 --> 00:36:41,394
+[SPEAKER_01]: I forhold til lyset, er det noe jeg ønsker å ha til i revisjon på den?
+
+429
+00:36:41,454 --> 00:36:43,415
+[SPEAKER_01]: Eller det er ikke så viktig?
+
+430
+00:36:45,580 --> 00:36:48,722
+[SPEAKER_01]: Er dere forvennet mot tidspunkt for revisjon?
+
+431
+00:36:48,742 --> 00:36:58,047
+[SPEAKER_01]: Da kan vi bokke det inn, for hvis det går veldig bra på oss, så kan det være litt vanskelig å håndtere.
+
+432
+00:36:58,067 --> 00:37:08,473
+[SPEAKER_02]: Ønske tidlig revisjon i Codeworks eiendom og sønnelitsi, og deretter energi.
+
+433
+00:37:08,493 --> 00:37:10,494
+[SPEAKER_02]: Energi er ikke så farlig, men det...
+
+434
+00:37:13,491 --> 00:37:18,595
+[SPEAKER_00]: Da må vi forsøke å spike inn noe i tidspunkt.
+
+435
+00:37:18,615 --> 00:37:24,039
+[SPEAKER_02]: Ja, fordi Koldverks eiendom er kanskje viktigst.
+
+436
+00:37:24,300 --> 00:37:28,963
+[SPEAKER_02]: Jeg tenker å gjøre denne overgangen til Fjordgata 30 så fort som mulig over nytt år.
+
+437
+00:37:31,585 --> 00:37:33,947
+[SPEAKER_00]: Da er spørsmålet om dette er mulig å få til.
+
+438
+00:37:33,987 --> 00:37:37,670
+[SPEAKER_00]: Men man har jo 31-12.
+
+439
+00:37:38,317 --> 00:37:47,121
+[SPEAKER_00]: Og så er det jo krav i de siste verdsettelseshjelpsloven på denne oktoberspristen.
+
+440
+00:37:47,141 --> 00:37:55,346
+[SPEAKER_00]: Så hvis man hadde fått revidert selskapet i midten av januar, for eksempel.
+
+441
+00:37:55,386 --> 00:37:59,508
+[SPEAKER_02]: Det hadde vært helt konge hvis dere var kapabelle til å gjøre det.
+
+442
+00:37:59,528 --> 00:38:03,150
+[SPEAKER_00]: Så ville man jo kunne bruke 31 holdtall i hele personen.
+
+443
+00:38:03,190 --> 00:38:07,392
+[SPEAKER_00]: Så hele generalforsamlinga vet hver person før utgangen av februar.
+
+444
+00:38:10,189 --> 00:38:15,012
+[SPEAKER_00]: Så nå det gjør altså egentlig metabolofyr, alt blir elektrøyd.
+
+445
+00:38:15,052 --> 00:38:16,573
+[SPEAKER_00]: Hvis det går.
+
+446
+00:38:16,613 --> 00:38:26,959
+[SPEAKER_02]: Og da er det ikke noe... Ja, angående den, bør det allerede nå opprette selskapet 430 AS?
+
+447
+00:38:26,979 --> 00:38:33,003
+[SPEAKER_02]: Og insisterer du fortsatt på at det skal være eid kun av Codeworks AS?
+
+448
+00:38:33,937 --> 00:38:41,504
+[SPEAKER_02]: Eller bør det allerede nå ta med Kristian og Ole Morten Reff den praten vi hadde tidligere?
+
+449
+00:38:41,524 --> 00:38:49,510
+[SPEAKER_00]: Knyttet til fusjon og de bestemmelsene på eiermessig kontinuitet, så må det være samme eier.
+
+450
+00:38:49,550 --> 00:39:01,741
+[SPEAKER_00]: Men da er det... Sånn som jeg sa i Riksdagspunktet, hvis de er med i eier i overdraging av selskap, så må det også være i årplaktene på fusjonstidspunktet gjennomføring.
+
+451
+00:39:01,939 --> 00:39:07,643
+[SPEAKER_02]: Ja, det var den alternativplanen jeg skiftet for deg, men det er definitivt enkelt, som du sa det.
+
+452
+00:39:08,304 --> 00:39:16,690
+[SPEAKER_00]: Ja, og jeg diskuterte kort da, ikke nødvendigvis bare med din problemstyring, men med en avokadera som jobber med dette her.
+
+453
+00:39:16,750 --> 00:39:22,654
+[SPEAKER_00]: Og jeg var også veldig tydelig på at det alternativet jeg bør prøve å gå.
+
+454
+00:39:22,674 --> 00:39:31,120
+[SPEAKER_02]: Bør 4G30-AS eksistere fra 1.1.2027 med Codeworks AS som jeg gjør, eller er det ikke gjennom Øst?
+
+455
+00:39:33,053 --> 00:39:38,374
+[SPEAKER_00]: Tidspunktet må bare eksistere før fusjonen kan meldes.
+
+456
+00:39:38,454 --> 00:39:42,275
+[SPEAKER_02]: Ja, men da er det bare et tillikset tidspunkt for fusjonsmelding.
+
+457
+00:39:42,315 --> 00:39:53,258
+[SPEAKER_00]: Det er etter revisjonen, så... Ja, her hvis man skal tenke, egentlig er det kavling av revisjonen, men i dette tilfellet så er det kanskje ikke noe hensikt å skille på det, for det blir enklere.
+
+458
+00:39:53,938 --> 00:40:00,179
+[SPEAKER_00]: Men du kan melde det fra, la oss si vi er avidert, la oss si vi er ferdig i slutten av januar.
+
+459
+00:40:01,512 --> 00:40:11,222
+[SPEAKER_00]: Også er det vanlig generalforsamling å gjøre de formelle beslutningene tidlig i februar med virkning fra 1. januar.
+
+460
+00:40:11,262 --> 00:40:14,365
+Så fusjonen blir regnskapsspesiell fra 1. januar.
+
+461
+00:40:14,425 --> 00:40:21,372
+[SPEAKER_00]: Men det blir registrert i mars, kanskje.
+
+462
+00:40:25,329 --> 00:40:29,193
+[SPEAKER_02]: Men for å stille spørsmålet konkret, trenger jeg gjøre noe før nytt år med dette?
+
+463
+00:40:29,233 --> 00:40:30,514
+[SPEAKER_02]: Eller kan jeg bare vente etter nytt år?
+
+464
+00:40:30,534 --> 00:40:34,538
+[SPEAKER_00]: Ja, du bør tenke på å stifte selskapet, for dette er vinteren vår.
+
+465
+00:40:34,558 --> 00:40:36,459
+[SPEAKER_02]: Ja, det var det jeg tenkte på konkret, da.
+
+466
+00:40:36,479 --> 00:40:37,340
+[SPEAKER_02]: Bør jeg stifte det nå?
+
+467
+00:40:38,701 --> 00:40:38,882
+[SPEAKER_02]: Ja.
+
+468
+00:40:38,902 --> 00:40:41,904
+[SPEAKER_00]: Og det er Codeworth's pass.
+
+469
+00:40:41,924 --> 00:40:44,006
+[SPEAKER_00]: Ja, for det tar så lang tid.
+
+470
+00:40:44,026 --> 00:40:48,911
+Nå husker jeg ikke hvordan mange overtakende selskap det er i denne situasjonen, men alle de
+
+471
+00:40:50,054 --> 00:40:52,817
+[SPEAKER_00]: overtakne og bør slett igjen få på plass.
+
+472
+00:40:52,837 --> 00:41:02,124
+[SPEAKER_02]: Ok, så Grønne Gata 10 AS og Fjorde Gata 30 AS bør stiftes nå, og det er Codeworks AS som er eier, ikke sant?
+
+473
+00:41:02,164 --> 00:41:07,769
+[SPEAKER_00]: Men du skulle vel stifte et holdingsselskap?
+
+474
+00:41:07,789 --> 00:41:12,112
+[SPEAKER_02]: Holdingsselskapet er jo Codeworks eiendom, og det er jo den som eier eiendommen i dag.
+
+475
+00:41:12,132 --> 00:41:17,737
+[SPEAKER_02]: Og derfor jeg spør om den som er eier av de nye selskapene, er det Codeworks eiendom eller er det Codeworks AS?
+
+476
+00:41:20,822 --> 00:41:26,933
+[SPEAKER_02]: Nå, du trenger ikke svare nå, du kan svare etterpå, men det må bli rett.
+
+477
+00:41:26,973 --> 00:41:32,502
+[SPEAKER_00]: Da husker jeg feil i farten, fordi jeg tenkte at man sitter etter et nytt konsern, og det gjør man ikke.
+
+478
+00:41:51,048 --> 00:42:03,141
+[SPEAKER_00]: Nå skal det sies at det er nødvendigvis en krise for de som har stiftet et sånt selskap og gjør en vanskelig transaksjon, så det blir det samme eierskapet forut for fusjonen, så overlever man av det også.
+
+479
+00:42:03,261 --> 00:42:05,423
+[SPEAKER_00]: Det er ikke noen verdier der før fusjonen har skjedd.
+
+480
+00:42:05,463 --> 00:42:06,164
+[SPEAKER_00]: Det er 30.000.
+
+481
+00:42:06,184 --> 00:42:06,665
+[SPEAKER_00]: Det er det.
+
+482
+00:42:24,764 --> 00:42:27,786
+[SPEAKER_00]: Skal vi ta en liten oppfølging på det etterpå?
+
+483
+00:42:27,826 --> 00:42:28,346
+[SPEAKER_02]: Ja, ja.
+
+484
+00:42:30,488 --> 00:42:31,849
+[SPEAKER_02]: Absolutt.
+
+485
+00:42:31,889 --> 00:42:34,571
+[SPEAKER_02]: Men da er jeg fornøyd med å møte dere.
+
+486
+00:42:34,591 --> 00:42:35,511
+[SPEAKER_02]: Har dere noe mer?
+
+487
+00:42:35,571 --> 00:42:39,514
+[SPEAKER_00]: Nei, jeg tenker dette er greit.
+
+488
+00:42:39,534 --> 00:42:41,615
+[SPEAKER_00]: Hvordan var fordelingen av årsoppgjør?
+
+489
+00:42:41,635 --> 00:42:42,256
+[SPEAKER_00]: Har vi det?
+
+490
+00:42:42,456 --> 00:42:43,637
+[SPEAKER_00]: Eller er det resten som spør?
+
+491
+00:42:43,657 --> 00:42:44,698
+[SPEAKER_00]: Ja, det er det som spør.
+
+492
+00:42:44,778 --> 00:42:46,279
+[SPEAKER_00]: Er det resten som spør av årsoppgjør?
+
+493
+00:42:46,319 --> 00:42:46,519
+Ja.
+
+494
+00:42:47,159 --> 00:42:51,162
+[SPEAKER_01]: Men vi skulle ha litt status på oss annerledes.
+
+495
+00:42:51,182 --> 00:42:51,982
+[SPEAKER_01]: Du er ikke helt ...
+
+496
+00:42:54,237 --> 00:42:59,918
+[SPEAKER_01]: Den e-posten jeg sender er på fredag.
+
+497
+00:42:59,938 --> 00:43:08,220
+[SPEAKER_01]: Så hvis du ikke har tid nå, så du kunne bare spørre den e-posten om sånn litt.
+
+498
+00:43:08,760 --> 00:43:10,541
+[SPEAKER_01]: Eller vil du fortelle litt nå?
+
+499
+00:43:10,601 --> 00:43:11,281
+[SPEAKER_01]: Er det fredag?
+
+500
+00:43:26,988 --> 00:43:31,909
+[SPEAKER_02]: Eh... 13. oktober fikk jeg post fra deg sist.
+
+501
+00:43:33,569 --> 00:43:33,769
+Ok.
+
+502
+00:43:33,869 --> 00:43:38,250
+[SPEAKER_01]: Nei, men jeg kan... Eller?
+
+503
+00:43:38,310 --> 00:43:38,930
+[SPEAKER_02]: Ja.
+
+504
+00:43:38,970 --> 00:43:40,030
+[SPEAKER_02]: Da tar jeg helt feil nå.
+
+505
+00:43:40,050 --> 00:43:41,671
+[SPEAKER_02]: Det er mulighet til at jeg tar før.
+
+506
+00:43:41,711 --> 00:43:44,151
+[SPEAKER_02]: Nei, jeg finner ikke noe e-post fra fredagen.
+
+507
+00:43:44,311 --> 00:43:50,192
+[SPEAKER_01]: Det var som en svar på det når vi pratet om de tilgangel og sånne ting.
+
+508
+00:43:50,232 --> 00:43:51,992
+[SPEAKER_01]: Tilgang til Triptex og sånt.
+
+509
+00:43:52,052 --> 00:43:55,293
+[SPEAKER_02]: Eh, hvilken e-post sendte du fra, Karoline?
+
+510
+00:43:58,105 --> 00:44:04,507
+[SPEAKER_01]: Karolina, er det bra at du er på?
+
+511
+00:44:04,547 --> 00:44:07,128
+[SPEAKER_02]: Åja, ok, den bak er den nye post, beklager.
+
+512
+00:44:09,348 --> 00:44:11,069
+[SPEAKER_02]: Ja, da vet jeg.
+
+513
+00:44:11,689 --> 00:44:15,910
+[SPEAKER_01]: Utgangen er på plass, kan gå inn i Cold War, kan gå inn i Sunlit.
+
+514
+00:44:15,990 --> 00:44:24,273
+[SPEAKER_01]: Kjører den del punkter på Sunlit som vi trenger for å kunne planlegge kjørselsystemet.
+
+515
+00:44:25,943 --> 00:44:28,244
+[SPEAKER_02]: Nei, jeg har ikke noe informasjon å gi om det akkurat nå.
+
+516
+00:44:28,284 --> 00:44:33,908
+[SPEAKER_02]: Jeg må få zoomet meg litt her nå, så svarte jeg litt senere.
+
+517
+00:44:33,928 --> 00:44:35,909
+[SPEAKER_01]: Ja, vi skriver, så er det perfekt.
+
+518
+00:44:35,929 --> 00:44:40,472
+[SPEAKER_01]: Så får jeg bare den rett inn i bladere, gink og ja.
+
+519
+00:44:40,512 --> 00:44:44,935
+[SPEAKER_02]: Ja, men nå har jeg trykket på stjerne på e-posten min, så den ikke gikk meg hus forbi hvertfall.
+
+520
+00:44:44,955 --> 00:44:48,377
+[SPEAKER_00]: Ja, det er bra.
+
+521
+00:44:48,397 --> 00:44:53,441
+Da tar jeg bare og følger raskt opp med de eierskapet på de selskapene her, så jeg må bare, jeg må bare finne tråden.
+
+522
+00:44:53,461 --> 00:44:55,742
+[SPEAKER_00]: Hvem som har overtakt noen av dem, og
+
+523
+00:44:56,293 --> 00:44:58,154
+[SPEAKER_00]: Hvordan var det for å stifte den?
+
+524
+00:44:58,174 --> 00:44:59,155
+[SPEAKER_00]: Jeg husker ikke det nå.
+
+525
+00:44:59,175 --> 00:45:01,116
+[SPEAKER_02]: Jeg tror det var Coldworks som skulle stifte den.
+
+526
+00:45:01,136 --> 00:45:06,259
+[SPEAKER_02]: Men svær meg når du har fått summa, så snakkes vi nærmere.
+
+527
+00:45:06,279 --> 00:45:06,840
+Ja, det skal jeg gjøre.
+
+528
+00:45:06,880 --> 00:45:08,601
+[SPEAKER_02]: Ok, takk for veldig bra møte.
+
+529
+00:45:08,621 --> 00:45:10,462
+[SPEAKER_02]: Takk for platen.
+
+530
+00:45:10,522 --> 00:45:14,705
+[SPEAKER_02]: Det er veldig behagelig å prate med noen som har kompetanse.
+
+531
+00:45:15,285 --> 00:45:20,348
+[SPEAKER_00]: Vi later sånn, det er det som er.
+
+532
+00:45:20,368 --> 00:45:25,211
+[SPEAKER_02]: Jeg setter pris på de tingene dere sparer tilbake til meg med å
+
+533
+00:45:26,272 --> 00:45:27,813
+[SPEAKER_02]: det dere kjenner.
+
+534
+00:45:27,833 --> 00:45:28,533
+[SPEAKER_02]: Synes det fungerer bra.
+
+535
+00:45:29,513 --> 00:45:30,334
+[SPEAKER_00]: Så bra.
+
+536
+00:45:30,374 --> 00:45:36,316
+[SPEAKER_02]: Også når Karolina kranglet opp detaljene i regnskapet mitt.
+
+537
+00:45:36,336 --> 00:45:36,836
+[SPEAKER_02]: Det er fint.
+
+538
+00:45:36,876 --> 00:45:44,619
+[SPEAKER_00]: Så er det noen ting som man kan tenke at det er detaljer som ikke er det og sånn.
+
+539
+00:45:44,659 --> 00:45:47,540
+[SPEAKER_00]: Så vi prøver å forholde oss til det som vi mener er viktig nå.
+
+540
+00:45:47,580 --> 00:45:51,942
+[SPEAKER_02]: Jeg vil heller ha litt tilsnakk fra dere i skatteetaten for å si det sånn.
+
+541
+00:45:55,065 --> 00:45:56,587
+[SPEAKER_00]: Det er bedre, absolutt.
+
+542
+00:45:56,627 --> 00:45:58,589
+[SPEAKER_00]: Det er veldig fint.
+
+543
+00:45:58,609 --> 00:45:59,710
+[SPEAKER_00]: Tusen takk.
+
+544
+00:45:59,730 --> 00:46:03,313
+[SPEAKER_00]: Men nå tok du opp, så da kommer det innmøte og så videre.
+
+545
+00:46:03,353 --> 00:46:04,014
+Ja, veldig bra.
+
+546
+00:46:04,034 --> 00:46:07,898
+[SPEAKER_02]: Send noe til meg også, så kan jeg sammenstille med min egen.
+
+547
+00:46:07,938 --> 00:46:13,003
+[SPEAKER_00]: Ja, men vi får vel en felles møte i Tidsberg, hvis du tok opp nå på innmøte.
+
+548
+00:46:13,023 --> 00:46:13,784
+[SPEAKER_02]: Ja, sånn da.
+
+549
+00:46:13,804 --> 00:46:16,146
+[SPEAKER_02]: Jeg tok opp ved siden av møte på telefonen.
+
+550
+00:46:16,492 --> 00:46:18,895
+[SPEAKER_00]: Åh, ok.
+
+551
+00:46:18,975 --> 00:46:19,155
+[SPEAKER_02]: Greit.
+
+552
+00:46:19,175 --> 00:46:19,876
+[SPEAKER_02]: Da har vi ikke tatt den.
+
+553
+00:46:19,896 --> 00:46:25,142
+[SPEAKER_02]: Men jeg kan ta en skrevet møtereforhånd ut fra din konseksjon, så sender jeg til dere.
+
+554
+00:46:25,403 --> 00:46:25,583
+[SPEAKER_02]: Greit?
+
+555
+00:46:25,603 --> 00:46:27,926
+[SPEAKER_00]: Det skjer fint, tusen takk.
+
+556
+00:46:27,986 --> 00:46:28,687
+[SPEAKER_01]: Veldig bra.
+
+557
+00:46:28,707 --> 00:46:29,628
+[SPEAKER_02]: Ok, ha det.
+
+558
+00:46:29,728 --> 00:46:31,230
+[SPEAKER_01]: Takk for nå.
+
+559
+00:46:31,250 --> 00:46:31,750
+[SPEAKER_01]: Vi snakkes.
+
+560
+00:46:31,791 --> 00:46:32,191
+[SPEAKER_01]: Ha det.
+
+561
+00:46:32,211 --> 00:46:33,012
+[SPEAKER_01]: Ha det.
+

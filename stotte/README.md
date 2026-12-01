@@ -1,12 +1,36 @@
 # stotte/ – Fjordgata 30 tilskuddsdata
 
-Denne mappen inneholder tilskuddsdata for Fjordgata 30 i `project_cards.json`-format, basert på malen i `../stotte/project_cards_template.json`.
+Denne mappen inneholder tilskuddsdata for Fjordgata 30 i `project_cards.json`-format, basert på malen i `../stotte/project_cards_template.json`, og rapporter og meldinger til tilskuddsgiverne.
+
+## Støtteordninger for Fjordgata 30
+
+Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller har fått avslag på. Beløp, intensitet, kumulering og andre detaljer håndteres i `../stotte` (eget git-prosjekt) og i `project_cards.json`. De gjentas ikke her. Oppdater tabellen når en søknad sendes, innvilges, avslås eller avsluttes.
+
+| Ordning | Status | Mottatt underlag (søknad, tilsagn, vilkår) | Rapporter og meldinger |
+|---|---|---|---|
+| Kulturminnefondet – tilbakeføring av bæring i kjeller og 1. etasje (prosjekt 240126) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/kmf/` | `stotte/*_kmf_*` |
+| Byantikvaren Trondheim – rehabilitering av bærekonstruksjon (ref. 2025/5928) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/bya/` | `stotte/*_bya_*` |
+| Stiftelsen UNI – brann- og bygningsvern (ref. UNI-38702) | Innvilget. Sluttrapport under arbeid | `bakgrunn/stotte/uni/` | `stotte/*_uni_*` |
+| Enova – energikartlegging (26/2548) | Innvilget | `bakgrunn/stotte/enova_kl/` | – |
+| Enova – mulighetsstudie/ombrukskartlegging (26/2555) | Innvilget | `bakgrunn/stotte/enova_om/` | – |
+| Enova – forbedring av energitilstand i yrkesbygg | Innvilget | `bakgrunn/enova/` (vilkår og underlag) | `leveranser/2026-09-18_enova_soeknad_yrkesbygg_*.md` |
+| SkatteFUNN (Forskningsrådet) – «Fra gammel stokk til dokumentert bæreevne» (søknad 50175835) | Søkt. Mottatt av Forskningsrådet 01.12.2026 | `bakgrunn/stotte/skattefunn/` (sendt søknad og utkast) | `stotte/fg30_skattefunn_vurdering.md` |
+
+**Avslått:** Sparebankstiftelsen SMN, Doga, Sparebank 1 Midtnorge, Kavlifondet, E C Dahls Stiftelse, Øienfondet, Håndverksløftet (Sparebankstiftelsen DNB), Norsk Kulturarv «Ta et tak» (inkompatibel med UNI). Kilde: `bakgrunn/stotte/2026-06-26-fg30-stotte.md`, som også beskriver mulige framtidige søknader.
+
+**Vurdert, ikke søkt:** Innovasjon Norge (`stotte/fg30_innovasjon_norge_vurdering.md`).
+
+`project_cards.json` inneholder foreløpig bare de fem første ordningene. Enova yrkesbygg og SkatteFUNN legges inn via `../stotte`.
 
 ## Filer
 
 | Fil | Innhold |
 |-----|---------|
-| `project_cards.json` | Alle aktive tilskuddsprosjekter for KodeWorks Eiendom AS / Fjordgata 30 |
+| `project_cards.json` | Tilskuddsprosjekter for KodeWorks Eiendom AS / Fjordgata 30 i malformatet fra `../stotte` |
+| `*_framdriftsrapport.md`, `*_endringsmelding*.md`, `*_omdisponering_*.md` | Framdriftsrapporter og endringsmeldinger til Kulturminnefondet og Byantikvaren (juni 2026) |
+| `2026-11-30_{bya,kmf,uni}_sluttrapport.md` | Sluttrapporter. PDF bygges med `scripts/build_kodeworks_pdf.py` til `leveranser/` |
+| `2026-06-27_stotte_sammendrag.md` | Sammendrag av `../stotte`-prosjektet: datamodell, støttekoordinering og kumulering |
+| `2026-06-23_hrp_brev_stoetteordninger_ek.md` | Brev til HRP om støtteordninger og egenkapital |
 | `fg30_skattefunn_vurdering.md` | Intern vurdering av Skattefunn-egnethet |
 | `fg30_innovasjon_norge_vurdering.md` | Intern vurdering av IN-egnethet |
 
