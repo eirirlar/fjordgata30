@@ -53,13 +53,13 @@ Tilskuddet gjelder istandsetting av bærekonstruksjonen. For å gjøre det fagli
 
 **Tilstandsvurdering og faglig ledelse.** Prosjektet har hatt kulturminneansvarlig fagkyndig gjennom hele perioden. Demontering og fjerning av konstruksjonselementer er gjort under faglig ledelse, etter vurdering av antikvarisk verdi og gjenbrukspotensial. Det gir grunnlag for å skille mellom det som skal bevares, det som kan gjenbrukes og det som må fjernes.
 
-**Kartlegging og beregninger.** Bæresystemet er kartlagt med hulltaking, oppmåling og laserscanning. Strekkstagene som ble avdekket, er tatt inn i beregningene til rådgivende ingeniør bygg, som også har bekreftet at de tverrgående stokkene i kjelleren kan fjernes uten å påvirke stabiliteten.
+**Kartlegging og beregninger.** Bæresystemet er kartlagt med hulltaking, oppmåling og laserscanning. Strekkstagene som ble avdekket i etasjeskillet mellom kjeller og 1. etasje, er tatt inn i beregningene til rådgivende ingeniør bygg, som også har bekreftet at de tverrgående stokkene i kjelleren kan fjernes uten å påvirke stabiliteten.
 
 **Dialog med kulturminnemyndighetene.** Byantikvaren har fulgt prosjektet med befaringer og skriftlige uttalelser og har gitt føringer for hva som kan fjernes og hva som skal bevares. Riksantikvaren er kontaktet om graving i grunn, som ligger under deres ansvarsområde.
 
 **Tilgang til konstruksjonen.** Alle leieforhold i bygget ble avviklet innen august 2026. Lettvegger, himlinger og innredning fra senere ombygginger er demontert, og avfallet er sortert og kjørt bort. Først da ble bærekonstruksjonen synlig og tilgjengelig.
 
-**Sikring av bygget.** Når bygget står åpent uten den tidligere oppdelingen, må det sikres annerledes. Brannalarm, brannslanger og strømforsyning er tilpasset byggeperioden etter råd fra brannrådgiver.
+**Sikring av bygget.** Når bygget står åpent uten den tidligere oppdelingen, må det sikres annerledes. Brannalarm, brannslanger, vann, avløp og strøm er tilpasset byggeperioden etter råd fra brannrådgiver, og av rørlegger og elektriker.
 
 **Fysisk arbeid.** På dette grunnlaget er det gjennomført demontering, avdekking, fjerning av skadet tømmer og fjerning av omrørte masser i kjelleren, som beskrevet i neste kapittel.
 
@@ -69,9 +69,9 @@ Tilskuddet gjelder istandsetting av bærekonstruksjonen. For å gjøre det fagli
 
 Fra juni 2025 og fram til sommeren 2026 ble det gjennomført over 30 dokumenterte arbeidsøkter med rydding, sortering og avdekking i kjeller og 1. etasje. Plankegulv i store deler av kjelleren ble demontert. Gulvplanken var i hovedsak råtten og ble kjørt bort. Tømmer som var mellomlagret i kjelleren, ble gått gjennom: det som kunne tas vare på, ble kappet i lengder for gjenbruk, og det som var råttent, ble kastet.
 
-Etter at alle leieforhold var avviklet i august 2026, ble arbeidet utvidet til hele bygget. I 1. etasje er lettvegger, himlinger, innredning og sanitæranlegg fra senere ombygginger demontert, slik at de opprinnelige tømmerveggene er synlige. I 2. etasje pågår demonteringen av de gamle minilagercellene. Det er bare senere tilføyelser som er demontert.
+Etter at alle leieforhold var avviklet i august 2026, ble arbeidet utvidet til hele bygget. I 1. etasje er lettvegger, himlinger, innredning og sanitæranlegg fra senere ombygginger demontert, slik at de opprinnelige tømmerveggene er synlige. I 2. etasje er de gamle minilagercellene demontert. Det er bare senere tilføyelser som er demontert.
 
-Materialene er sortert i fraksjoner som trevirke, gips, isolasjon og elektrisk avfall. Per 27. november 2026 er det levert 61,8 tonn til godkjent mottak, med en sorteringsgrad på 92,8 %. Isolasjon, plater, stendere, panelovner og dører fra demonteringen er brukt på nytt til et midlertidig toalett og oppholdsrom i 1. etasje.
+Materialene er sortert i fraksjoner som trevirke, gips, isolasjon og elektrisk avfall. Per 27. november 2026 er det levert 61,8 tonn til godkjent mottak, med en sorteringsgrad på 92,8 %. Isolasjon, plater, stendere, panelovner og dører fra demonteringen er brukt på nytt til et midlertidig toalett og oppholdsrom i 1. etasje. Toalettet og oppholdsrommet skal ivareta HMS for arbeiderne og bygget i anleggsperioden fram til bygget er ferdigstilt.
 
 | ![](../bilder/20260713_115731.jpg) | ![](../bilder/20260729_134818.jpg) |
 |:---:|:---:|
@@ -87,7 +87,7 @@ Materialene er sortert i fraksjoner som trevirke, gips, isolasjon og elektrisk a
 
 ### Avdekking og kartlegging av bæresystemet
 
-Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. I november 2026 ble åpningen utvidet ved å fjerne en gulvås, slik at masser og tømmer kunne tas inn og ut av kjelleren. Etasjeskillet er midlertidig stempet ved åpningen. Undersøkelsene avdekket strekkstag av jern i etasjeskillet, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt.
+Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. I november 2026 ble åpningen utvidet ved å fjerne en gulvås, slik at masser og tømmer kunne tas inn og ut av kjelleren. Etasjeskillet er midlertidig stempet ved åpningen. Undersøkelsene avdekket strekkstag av jern i etasjeskillet mellom kjeller og 1. etasje, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt.
 
 Det viktigste funnet kom da kjellergulvet innenfor landkaret ble åpnet i august 2026. Under gulvbordene lå det opprinnelige bolverket med kavlegulv fortsatt igjen. Konstruksjonen besto av tre lag:
 
@@ -125,25 +125,25 @@ Fjerningen er gjort etter disse føringene. Utførende har arbeidet etter en skr
 
 ### Tverrgående stokker og gjenbruk av tømmer
 
-De grove tverrgående stokkene er det nederste laget i bolverket. De har ikke lenger bærende funksjon, fordi bygget i dag står på konstruksjonen fra 1980-tallet. Stokkene ligger an på muren uten innfesting, og strekkstagene i etasjeskillet tar strekkreftene i langveggene. De tekniske tegningene i den godkjente rammesøknaden for kontorombygging av bygget, som er lagt på is etter omleggingen til minilager, viser betongfundamenter som går dypere enn der stokkene ligger. Fjerning av stokkene er dermed en forutsetning for prosjektet, og vurdering av hva som er råttent og hva som kan brukes på nytt, inngår i ombrukskartleggingen. Rådgivende ingeniør bygg bekreftet 5. november 2026 at stokkene kan fjernes.
+De grove tverrgående stokkene er det nederste laget i bolverket. De har ikke lenger bærende funksjon, fordi bygget i dag står på konstruksjonen fra 1980-tallet. Stokkene ligger an på muren uten innfesting, og strekkstagene i etasjeskillet mellom kjeller og 1. etasje tar strekkreftene i langveggene. De tekniske tegningene i den godkjente rammesøknaden for kontorombygging av bygget, som er lagt på is etter omleggingen til minilager, viser betongfundamenter som går dypere enn der stokkene ligger. Fjerning av stokkene er dermed en forutsetning for prosjektet, og vurdering av hva som er råttent og hva som kan brukes på nytt, inngår i ombrukskartleggingen. Rådgivende ingeniør bygg bekreftet 5. november 2026 at stokkene kan fjernes.
 
-Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundamentene. De lengste ble kappet til 2,60 m med 20 cm tillegg for tilpasning og tapping, kontrollmålt mot stolpehøyden, med sikte på gjenbruk som stolper når stolpene i de ytre stolperekkene skal skiftes. Stokkene i midten ble kortere på grunn av eksisterende søyler. Skadet og råttent tømmer ble skilt ut og fjernet. Det brukbare tømmeret er løftet opp og lagret i 1. etasje.
+Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundamentene. De lengste ble kappet til 2,60 m med 20 cm tillegg for tilpasning og tapping, kontrollmålt mot stolpehøyden, med sikte på gjenbruk som stolper når stolpene i de ytre stolperekkene skal skiftes. Stokkene i midten ble kortere på grunn av eksisterende søyler. Skadet og råttent tømmer ble skilt ut og fjernet. Det brukbare tømmeret er lagret i kjelleren mot kanalen i påvente av gjenbruk.
 
 | ![](../bilder/20260928_013200.jpg) | ![](../bilder/20261112_062142.jpg) |
 |:---:|:---:|
 | *Rundtømmer i bolverket mellom betongfundamentene, før kapping, 28.09.2026.* | *Motorsag og nykappede stokker i kjelleren, 12.11.2026.* |
 
-| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261122_130237.jpg) |
+| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261122_103708.jpg) |
 |:---:|:---:|
-| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker løftet opp og lagret i 1. etasje, 22.11.2026.* |
+| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker lagret i kjelleren i påvente av gjenbruk, 22.11.2026.* |
 
 ### Masser i kjelleren
 
 For å komme til fundamentene og gi plass til nytt kjellergulv må løse masser i kjelleren fjernes. Inngrep i grunnen ligger under Riksantikvarens ansvarsområde. I svar 24. september 2026 tilbød Riksantikvaren befaring når løst materiale er ryddet, og ba om at det ikke graves ned i faste masser i arbeidet som pågår. Arbeidet i kjelleren har fulgt dette: bare løse, omrørte masser er fjernet, og videre graving avventer befaringen.
 
-Først ble det gjort en prøvegraving i hjørnet mot Fjordgata 28, for å forstå grunnmuren i dette området. Deretter er sagflis, løs grus og omrørte masser fjernet i november 2026. Gravingen er gjort for hånd med spade og trillebår og med en liten elektrisk dumper, med fast oppfølging på stedet. Arbeidet skulle stanses dersom det dukket opp lag som ikke var omrørt fyll.
+Det er utført en prøvegraving i hjørnet mot Fjordgata 28, for å forstå grunnmuren i dette hjørnet av eiendommen. En mindre seksjon er klargjort slik at sidesnittet av massene nedover kan ses. Prøvegravingen er utført etter samme skriftlige instruks som alt annet arbeid i kjelleren: arbeidet stanses hvis man treffer fast grunn eller gjør funn. Deretter er sagflis, løs grus og omrørte masser fjernet i november 2026. Gravingen er gjort for hånd med spade og trillebår og med en liten elektrisk dumper, med fast oppfølging på stedet. Arbeidet skulle stanses dersom det dukket opp lag som ikke var omrørt fyll.
 
-Ved fortløpende kontroll på stedet ble massene som er fjernet, vurdert som fyllmasse: koks og kull, rød teglstein, ildfast teglstein og fyllittskifer, sammen med etterlatenskaper som knuste kopper, blikkbokser og rør. Endelig vurdering av massene gjøres av Riksantikvaren. Per november 2026 er to tredeler av arealet gravd ned til ca. 2,5 m målt fra kjellertaket. De fjernede massene ligger i dynger i kjelleren, slik at de kan kontrolleres.
+Ved fortløpende kontroll på stedet ble massene som er fjernet, vurdert som fyllmasse: koks og kull, rød teglstein, ildfast teglstein og fyllittskifer-pukk, sammen med etterlatenskaper som knuste kopper, blikkbokser og rør. Endelig vurdering av massene gjøres av Riksantikvaren. Per november 2026 er to tredeler av arealet gravd ned til ca. 2,5 m målt fra kjellertaket. De fjernede massene ligger i dynger i kjelleren, slik at de kan kontrolleres.
 
 Under arbeidet ble det funnet fire søylefundamenter fra 1980-tallet som aldri ble tatt i bruk. De er registrert. Store steiner fra området mot Fjordgata er flyttet og lagt ut som underlag i nærheten av natursteinsmuren. Det er ikke bygget på muren, og steinene er ikke lagt på den.
 
@@ -157,7 +157,7 @@ Under arbeidet ble det funnet fire søylefundamenter fra 1980-tallet som aldri b
 
 ### Natursteinsmuren
 
-Natursteinsmuren i kjelleren er avdekket og fotografert. Det er ikke gjort inngrep i muren. Stripefundamentene fra 1980-tallet er ikke støpt gjennom muren, men flere steder oppå den. Muren er i brukbar stand. Den bevares og skal stå synlig i den ferdige kjelleren.
+Natursteinsmuren i kjelleren er avdekket og fotografert. Det er ikke gjort inngrep i muren. Stripefundamentene fra 1980-tallet er ikke støpt gjennom muren, men flere steder oppå den. Muren er i brukbar stand. Den bevares og skal være synlig fra Nidelva. Mot kjelleren støpes en ny betongvegg inntil muren, slik at gulv og vegger får vanntette skjøter.
 
 | ![](../bilder/20260812_131324.jpg) | ![](../bilder/20261117_135238.jpg) |
 |:---:|:---:|
@@ -171,9 +171,9 @@ Etter at den tidligere oppdelingen av bygget var revet, ble brannsikringen tilpa
 
 **Oppnådd:**
 
-- Bæresystemet i kjeller og 1. etasje er kartlagt med hulltaking, oppmåling og laserscanning. Strekkstagene i etasjeskillet er tatt inn i beregningene til rådgivende ingeniør.
+- Bæresystemet i kjeller og 1. etasje er kartlagt med hulltaking, oppmåling og laserscanning. Strekkstagene i etasjeskillet mellom kjeller og 1. etasje er tatt inn i beregningene til rådgivende ingeniør.
 - Det opprinnelige bolverket og kavlegulvet innenfor landkaret er avdekket, beskrevet og vist Byantikvaren.
-- Senere tilføyelser er demontert i kjeller og 1. etasje, og bærekonstruksjonen er tilgjengelig. I 2. etasje pågår demonteringen.
+- Senere tilføyelser er demontert i kjeller og 1. etasje, og bærekonstruksjonen er tilgjengelig. I 2. etasje er minilagercellene demontert.
 - Innenfor landkaret er tømmeret nå fjernet. Råttent og brannskadet tømmer og gulvplank er dokumentert og kastet. Brukbart tømmer, både det som var mellomlagret i kjelleren og de tverrgående stokkene, er tatt vare på og kappet i lengder for gjenbruk.
 - Løse, omrørte masser er fjernet på to tredeler av kjellerarealet. Fire ubrukte fundamenter fra 1980-tallet er registrert.
 - Natursteinsmuren er avdekket og bevares.
@@ -198,10 +198,10 @@ Det videre arbeidet dokumenteres på samme måte og legges fram for Byantikvaren
 - **Avgrensning av inngrep.** Det som er fjernet, er senere tilføyelser, tømmer som var råttent eller brannskadet, og konstruksjonsdeler som måtte fjernes for å komme videre i arbeidet, som de tverrgående stokkene og en gulvås ved åpningen mellom kjeller og 1. etasje. Alt materiale er behandlet likt: det som kan brukes, er tatt vare på, og det som er råttent, er kastet. Natursteinsmuren bevares.
 - **Gjenbruk.** Brukbart tømmer fra den opprinnelige konstruksjonen er kappet og lagret for gjenbruk. Materialer fra demonteringen er brukt på nytt der det har vært mulig.
 - **Dokumentasjon.** Tilstanden før, under og etter er fotografert, i hovedsak element for element med registrert skadetype. Funn er beskrevet i notat fra kulturminneansvarlig og vist Byantikvaren på befaring.
-- **Verktøy.** Åpninger i vegger, gulv og himlinger er gjort med Fein-sag. Tømmer er kappet med motorsag, med etterkontroll etter bruk. En betonghaug er fjernet med meiselhammer. Graving er gjort med spade, trillebår og liten elektrisk dumper. Det er ikke brukt gravemaskin i kjelleren.
+- **Verktøy.** Åpninger i vegger, gulv og himlinger er gjort med Fein-sag. Tømmer er kappet med elektrisk motorsag, med etterkontroll etter bruk. En betonghaug er fjernet med meiselhammer. Graving er gjort med spade, trillebår og liten elektrisk dumper. Det er ikke brukt gravemaskin eller andre bensindrevne maskiner.
 - **Ingen trykkimpregnerte materialer** er brukt.
 
-Arbeidet er utført av egne ansatte, innleid personell (KMTE, HRP AS og SAAHA AS) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. HRP AS har vært kulturminneansvarlig og prosjekterende leder og har erfaring fra restaurering av kulturhistoriske brygger i Trondheim. Harboe & Leganger AS har vært rådgivende ingeniør bygg.
+Arbeidet er utført av egne ansatte, innleid personell (KMTE AS, HRP AS og SAAHA AS) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. HRP AS har vært kulturminneansvarlig, prosjekterende leder og rådgivende brann, og har erfaring fra restaurering av kulturhistoriske brygger i Trondheim. Harboe & Leganger AS har vært rådgivende ingeniør bygg.
 
 ## Dialog med Byantikvaren
 
