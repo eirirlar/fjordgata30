@@ -1,0 +1,132 @@
+# Utvalg av Drive-filer som er kildegrunnlaget for kjelleren.
+# Stier er relative til Drive-mappa «Fjordgata 30». Mapper slutter med «/» (alt under dem).
+# Google Dokumenter, Regneark og Presentasjoner står med Drive-navnet (uten filendelse)
+# og eksporteres til .docx/.xlsx/.pptx ved nedlasting.
+# Last ned: uv run scripts/drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt
+# Linjer som starter med «#» lastes ikke ned. Avgrensning og begrunnelse: kilder.md.
+
+# --- Kjeller: beskrivelser, RIB, natursteinsmur ---------------------------------------
+Minilager/Ytelsesbeskrivelse kjeller/
+Minilager/Notat bæresystem i kjellergulv/
+Minilager/2026.05.01 Natursteinsmur Fjordgata 30
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/260123_Fjordgata 30_minilager.pdf
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Areal og mengder.xlsx
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Haucon FUGE BEVEGELSESFUGE DFI L.docx
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Notat Fjordgata 30 13.06.2025.pdf
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Notat_RiB 10.02.2026.pdf
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Prosjektering av vanntette konstruksjoner under grunnvannstand.docx
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Skisser HL 26.04.2024.pdf
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Tegninger for beregninger_HL 27.05.2025.pdf
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/Til Søbstad/
+Minilager/99 Arbeidsmappe OM/Alt fra RiB/X/
+Minilager/99 Arbeidsmappe OM/Notater, utkast/
+Minilager/Entreprenør/03 RiB/Enkel ytelsesbeskrivelse til RiB/
+Minilager/Entreprenør/03 RiB/Notat_RiB 10022026.pdf
+Minilager/Entreprenør/03 RiB/X/
+Minilager/Entreprenør/03 RiB/Historiske dok/25-01-13_Samlet eksi tegninger.pdf
+Minilager/Entreprenør/03 RiB/Historiske dok/250409_A20-12 Plan 1. etasje.pdf
+Minilager/Entreprenør/03 RiB/Historiske dok/Kommenterer til rapport.docx
+Minilager/Entreprenør/03 RiB/Historiske dok/Notat Fjordgata 30 130625.pdf
+Minilager/Entreprenør/03 RiB/Historiske dok/Notat HL Fjordgata 30.pdf
+Minilager/Entreprenør/03 RiB/Historiske dok/Skisser HL Fjordgt 30.pdf
+Minilager/Entreprenør/07 RiG/F-04_Skred- og flomfare 05072023.pdf
+Arkiv/Fjordgata 30 bæresystemer rapport.pdf
+Arkiv/Referat/2023.06.21 Syllstokken
+Arkiv/Referat/2024.04.08 Forutsetninger for laster
+
+# --- Tegninger (PDF) med kjellerplan, snitt og graving ---------------------------------
+Minilager/Entreprenør/01 Tegninger/
+Minilager/Entreprenør/02 Myndigheter/BYA/
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-16 - E-22_ Planer planlagt.pdf
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-25 - E-26_ Snitt planlagt.pdf
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-27 Prinsipp løftet drager.pdf
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-9 - E-15_ Planer eksisterende.pdf
+Minilager/Rammesøknad/Vedlegg E (tegninger)/E-23 - E-24_ Snitt eksisterende.pdf
+Arkiv/Dokumentasjon/2023.04.27 SAHAA/Fjordgata 30 - Planer PDF.pdf
+Arkiv/Dokumentasjon/2023.04.27 SAHAA/Fjordgata 30 - Snitt PDF.pdf
+Arkiv/Dokumentasjon/Fjordgata 30 Utjevning.pdf
+Arkiv/Dokumentasjon/Kvalitetsrapport - Laserskanning - Fjordgata 30.pdf
+Arkiv/Dokumentasjon/Plan -1. etasje_Gravning.pdf
+Arkiv/Dokumentasjon/Snitt A_gravning.pdf
+Arkiv/v2 Plan kjeller areal.pdf
+Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg2_250626_Tegninger fase 1 og fase 2_Fjordgata 30.pdf
+Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/22_81464-6 Plan Kjeller.pdf
+
+# --- Myndigheter: graving og kulturminner ----------------------------------------------
+Minilager/Rammesøknad/I-01_Uttalelse riksantikvaren graving.pdf
+Minilager/Rammesøknad/I-03 Fjordgata 30 - Byantikvarens tilbake melding til endring av godkjent rammesøknad.pdf
+Minilager/Entreprenør/02 Myndigheter/RA/
+Arkiv/Referat/2023.06.02 Mats Riksantikvaren.pdf
+
+# --- Rør, el og vann (bare kjellerdelen) -----------------------------------------------
+Minilager/Entreprenør/05 RiE/
+Minilager/Entreprenør/11 RiV va/
+Minilager/Entreprenør/13 Slokkevann og VA fra kommunen/
+
+# --- Entreprise, priser og forbehold ---------------------------------------------------
+Minilager/Brå og Sørvåg, rammeavtale/
+Minilager/99 Arbeidsmappe OM/Entrepriseunderlag/
+Minilager/99 Arbeidsmappe OM/Prising tidligfase/
+Minilager/99 Arbeidsmappe OM/Grovkalkyle total/
+Minilager/Dugnadsplan
+Minilager/arealoversikt
+Arkiv/Forprosjekt_2025/enterpriseunderlag
+Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Fjordgata30_enterpriseunderlag_Juli2025.pdf
+Arkiv/Forprosjekt_2025/Fjordgata 30 møtereferat
+Arkiv/Forprosjekt_2025/Dybdekartlegginger og risikoer. OML/
+Arkiv/Forprosjekt_2025/Hovedrapport_OML/
+Arkiv/Forprosjekt_2025/Kontrakt/Forutsetninger fase 1
+Arkiv/Forprosjekt_2025/Kontrakt/Forventet tilbudsstruktur
+Arkiv/Forprosjekt_2025/Kontrakt/Ruta/
+Arkiv/Kostnadsoverslag/Consto/kontorapport kjeller.pdf
+Arkiv/Kostnadsoverslag/Riis/Fjordgata_30_estimat.pdf
+Arkiv/Referat/2023.05.08 Innspill fra Mats HRP
+Arkiv/Referat/2023.05.10 Innspill fra fag
+Arkiv/Referat/2023.06.21 Braa og Sørvaag
+Arkiv/Referat/2023.06.21 Consto
+Arkiv/Referat/2023.09.14 Consto oppfølging
+Søknader/Støtte/Arkiv/Sparebank 1 Midtnorge - Samfunnsutbytte/Fjordgata_30_estimat_rehab_fund.pdf
+
+# --- Bakgrunn: tilstandsanalysen 2023 (bare kjellerdelen) ------------------------------
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsanalyse Fjordgata 30 etter NS3451.xlsx
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsanalyse Fjordgata 30 etter NS3451_ink_RiB.xlsx
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsanalyse Fjordgata 30 etter NS3451_ink_RiB_og delsummer.xlsx
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.docx
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.pdf
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_ink RiB.docx
+Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_rev_001_17.02.23.pdf
+
+# --- Referater og prosjektorganisering (lagt til etter review) --------------------------
+Minilager/Referater/Statusmøter planleggingsfasen/
+Minilager/Entreprenør/02 Myndigheter/Rammesøknad/Oversikt fag og ansvarlige.xlsx
+Arkiv/Dokumentasjon/Tilstandsvurdering Fjordgata 30 - Nivå 1.pdf
+# Lydopptak med kjellerinnhold – behandles med motereferat-prosedyren, ikke her (ca. 36–50 MB hver):
+# Minilager/Referater/Fg3012.m4a
+# Minilager/Referater/Voice 261006_110416.m4a
+
+# --- Bare metadata (navn, dato, størrelse): lastes ikke ned som standard ----------------
+# Fjern «# » foran en linje for å laste den ned. Oppført i kilder.md under «Modeller og bilder».
+# Arkiv/Dokumentasjon/2023.04.27 SAHAA/-1. etasje plan.dwg
+# Arkiv/Dokumentasjon/2023.04.27 SAHAA/Snitt A.dwg
+# Arkiv/Dokumentasjon/2023.04.27 SAHAA/Snitt B.dwg
+# Arkiv/Dokumentasjon/2023.04.27 SAHAA/Snitt C.dwg
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A20-11 Plan -1. etasje fase 2.dwg
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A30-12 Snitt A.dwg
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A30-13 Snitt B.dwg
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/
+# Arkiv/Fjordgata_30.ifc
+# Arkiv/v2 modell.ifc
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_Uetg.e57
+# Bilder/HRP AS/Mats/Under brygga/
+# Bilder/HRP AS/Mats/Underetasje/
+# Minilager/98 Bilder/Ole Morten 2026 minilager/Kjeller/
+# Minilager/98 Bilder/Ole Morten 2026 minilager/Hulltaking mellom 1 etg og kjeller 17.02.26/
+# Minilager/Entreprenør/02 Myndigheter/BYA/Skjermbilde 2026-02-26 102727.jpg
+
+# --- Utenfor avgrensningen (bare nevnt i kilder.md) --------------------------------------
+# Minilager/99 Arbeidsmappe OM/Alt fra RiB/Kodeverket_enkeltsider1.pdf   (prospekt)
+# Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Vedlegg 01 Vindusskjema, fasader.pdf
+# Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Vedlegg 02 Vinduskjema oppsett tilstand.pdf
+# Arkiv/Forprosjekt_2025/Kontrakt/Aktiv Bygg (eksempel)/   (kontraktseksempler, Grønnegata 10)
+# Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/   (unntatt Plan Kjeller over)

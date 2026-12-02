@@ -73,7 +73,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T185 [x]` Generelt arkiveringsmønster for dokumenter (speilet av TASKS→ARCHIVE)
 - `T186 [x]` Definer prosjekt-skills for 5 topp-kandidater
 - `T187 [x]` Håndtegnet skisse → semantisk SVG (Fjordgata 30, kjeller)
-- `T188 [~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag
+- `T188 [~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
 - `T189 [x]` Ny, mer presis innsynsbegjæring til DSB
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
@@ -93,6 +93,13 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T195.02 [x]` Velg bilder (review, iterativt), gjenåpnet og løst på nytt
   - `T195.03 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet og løst på nytt
 - `T196 [ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+- `T197 [ ]` Kjeller – felles grunnlag med tegninger og beskrivelser, og tre leveranser
+  - `T197.01 [x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
+  - `T197.02 [ ]` Felles grunnlag og avklaringsliste
+  - `T197.03 [ ]` Tegningsliste og tegninger
+  - `T197.04 [ ]` Anbudsgrunnlag til entreprenør
+  - `T197.05 [ ]` Arbeidsbeskrivelse for eget team
+  - `T197.06 [ ]` Beskrivelse av den ferdige kjelleren til myndighetene
 
 ## Nye oppgaver
 
@@ -4199,6 +4206,7 @@ Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skis
 
 - Operasjonaliserer referat 2026-10-20 Post 01 (bearbeide Ole Mortens utkast til prosjektert underlag).
 - Henger sammen med T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring demontering), T153 (dispensasjon kulturminneloven § 8), T154 (RA-befaring i kjeller).
+- Erstattet av T197 (01.12.2026). `plan_v02.md` brukes der som råmateriale.
 
 ---
 
@@ -4458,7 +4466,7 @@ Detaljer står under hver deloppgave. Utbetalingsanmodningen (vedlegg 2 med EHF-
 - **Minilagercellene i 2. etasje** er beskrevet som demontert. Brukeren sier at de er ferdig når rapportene leveres. I UNI-rapporten er avsnittet om utkoblet deteksjon satt i preteritum.
 - **HMS:** Ny setning om at toalettet og oppholdsrommet skal ivareta HMS for arbeiderne og bygget fram til ferdigstillelse.
 - **Strekkstagene** er presisert til «i etasjeskillet mellom kjeller og 1. etasje».
-- **Tømmeret** er «lagret i kjelleren mot kanalen i påvente av gjenbruk», som Kristian sier. Brukeren har bekreftet det, selv om e-posten 27.11 sa 1. etasje. Bildet er byttet til `20261122_103708` (kappede stokker i kjelleren).
+- **Tømmeret** er «lagret i kjelleren mot kanalen i påvente av gjenbruk», som Kristian sier. Brukeren har bekreftet det, selv om e-posten 27.11 sa 1. etasje. Bildet er byttet til `20261201_143441` (kappede stokker lagret i kjelleren). Kristian påpekte 01.12 at det forrige bildet, `20261122_103708`, viser materialer som er kastet. Det nye bildet er et skjermbilde fra Drive (`IMG_6482.PNG`), beskåret til 3:4 som nabobildet. Bildeteksten har ingen dato fordi skjermbildet ikke viser når bildet ble tatt. PDF-ene til Byantikvaren og Kulturminnefondet er bygget på nytt etter byttet, 15 sider hver.
 - **Prøvegravingen** er beskrevet uten å si hvem som ba om den: en mindre seksjon er klargjort for å se sidesnittet av massene, og prøvegravingen er gjort etter samme skriftlige instruks som alt annet arbeid i kjelleren, med stans ved fast grunn eller funn.
 - **Ellers:** «fyllittskifer-pukk», «elektrisk motorsag», «ikke brukt gravemaskin eller andre bensindrevne maskiner», «KMTE AS» (Brønnøysundregisteret, org.nr. 812 977 342), og at HRP AS også har rollen som rådgivende brann.
 
@@ -5503,3 +5511,353 @@ Brukeren vil kjøre alt med bilder i én operasjon fra WSL2 Ubuntu, uten aktiver
 - Slettes etter godkjenning: `.venv-win/`, `.venv-linux/` (gamle, manuelt installerte)
 
 **Kobling:** T192 (bildehenting fra Google Drive, som skulle legge avhengigheter i `pyproject.toml`), T195 (UNI-bildene, der behovet for én kommando i WSL2 oppsto), T36 (bildeprosessering, arkivert).
+
+
+---
+
+### T197 `[ ]` Kjeller – felles grunnlag med tegninger og beskrivelser, og tre leveranser
+
+**Bakgrunn:** Kjellerarbeidet er planlagt i mange dokumenter fra Ole Morten, RIB og HL: håndskisser, PDF-er, notater, ISY-beskrivelse, kalkyler og entreprisegrunnlag. Det er vanskelig å jobbe med. Den forrige planen (`leveranser/kjeller/plan_v02.md`, ca. 2 160 linjer) blander tre målgrupper i ett dokument, og den ble laget uten flere sentrale kilder som først ble hentet fra Drive 01.12.2026: kjellerplan øst og vest, ISY-utkast for betong (august 2026), areal og mengder, entreprenørens forbehold, rammeavtalen med Brå og Sørvåg, notatet om sammenkobling av gamle og nye fundamenter, og eksisterende DWG-, IFC- og punktskyfiler.
+
+**Mål:** Ett felles grunnlag med tegninger og beskrivelser i `prosjektering/kjeller/`, som er den eneste fasiten. Tre leveranser lages som utdrag av grunnlaget:
+
+1. **Anbudsgrunnlag:** detaljert nok til at en entreprenør kan prise oppdraget uten mange avklaringsspørsmål og uten påslag for usikkerhet, og levere slik at byggherren blir fornøyd.
+2. **Arbeidsbeskrivelse for eget team:** slik at prosjektets egne folk, eventuelt med en innleid betongekspert, kan gjøre alt arbeidet selv: graving, støp, rør og el-føringer.
+3. **Beskrivelse av den ferdige kjelleren:** til brannvesen, Byantikvaren og Riksantikvaren.
+
+Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et krav nå, men grunnlaget skal kunne overføres til det senere uten at beskrivelsene må skrives om.
+
+**Rekkefølge:** Kildekartleggingen gjøres først og leverer et revidert, detaljert forslag til de andre deloppgavene. Brukeren godkjenner forslaget før noen av dem startes. Til da står de bare med mål.
+
+**Planlagt struktur i `prosjektering/kjeller/`:**
+
+- `kilder.md`: kildeliste
+- `avklaringer.md`: avklaringsliste og beslutningslogg
+- `verktoy.md`: vurdering av verktøy for tegninger og modeller
+- `drive_utvalg.txt`: utvalget av Drive-filer som er kildegrunnlaget
+- `tegninger/`, `beskrivelse/`, `mengder.md`, `leveranser/`: lages i de senere deloppgavene
+
+**Regler for motstridende kilder:**
+
+1. Dato i filnavnet eller dokumentet går foran Drive-datoen, fordi Drive-datoen også endres når en fil kopieres eller flyttes.
+2. Ellers gjelder nyeste Drive-dato.
+3. Filer som heter «Utgått» eller ligger i en mappe med det navnet, regnes som erstattet.
+4. Det som fortsatt er uklart, avgjøres ikke av Claude, men føres i avklaringslisten.
+
+**Forutsetninger som ikke kan lages i prosjektet:** RIB må levere armerings- og fundamenttegninger før anbudsgrunnlaget kan prises uten påslag. Dispensasjon etter kulturminneloven for graving blokkerer deler av arbeidet. Begge føres som forutsetninger i avklaringslisten.
+
+**Arbeidsmåte, «review, iterativt»:** Opus-agenter med hver sin rolle leser resultatet og gir bare tilbakemelding, de endrer ingenting. Hovedsesjonen vurderer tilbakemeldingene, tar inn det som er riktig og avviser resten med begrunnelse, og logger det i oppgaven. Runden gjentas til resultatet er godt nok, eller i maks ca. 20 minutter per runde-serie. Påstander fra prosjektets egne folk (Ole Morten, Kristian, RIB, HRP) skal ikke svekkes eller strykes uten å spørre brukeren.
+
+**Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.03. Arbeidsmåten er den samme som i T193.
+
+---
+
+### T197.01 `[x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
+
+**Mål:** Å vite nøyaktig hva som finnes om kjelleren, hva det sier, og hvor det er motstridende, før grunnlaget skrives.
+
+**Leveranser:**
+
+1. **`scripts/drive_fetch.py`:** Gjenskaper nedlastingen fra Drive uten scratchpad-script. Funksjoner:
+   - `ls -R`-liste med størrelse og dato for en mappe (`--list`, skriver til `temp/`)
+   - nedlasting av et utvalg fra en fil (`--select prosjektering/kjeller/drive_utvalg.txt`)
+   - eksport av Google Dokumenter, Regneark og Presentasjoner til `.docx`, `.xlsx` og `.pptx`
+   - nyeste versjon når flere filer har samme navn i samme mappe
+   - filtid lik «sist endret» på Drive
+   - delt disk (`supportsAllDrives=True`), metadata hentes i én flat liste, ikke mappe for mappe
+
+   PEP 723-header som `fetch_images.py`, og innlogging med `secrets/token.json`. Dokumenteres i `README.md` og `docs/referanse.md`.
+2. **`prosjektering/kjeller/drive_utvalg.txt`:** Drive-stiene til kildene, én per linje (filer eller mapper med `/` til slutt), relativt til Drive-mappa «Fjordgata 30». Utgangspunktet er de 224 filene i `temp/ole_morten_drive/` (fra `Minilager/`) og `temp/drive_fjordgata30/`, justert etter avgrensningen under.
+3. **Konverteringer i `bakgrunn/kjeller/`:** én `.md` per kilde som er med, med navn `YYYY-MM-DD_beskrivelse.md` (dokumentets egen dato, ellers Drive-datoen). Frontmatter med `kilde:` (originalt filnavn), `drive:` (Drive-sti) og `drive_endret:` (dato). Originalene blir liggende i `temp/` og skal ikke i git.
+   - PDF: `pdftotext -layout`. Skannede PDF-er uten tekst: les sidene som bilder og transkriber det som gjelder kjelleren, og merk dette i frontmatter.
+   - docx: `pandoc -t gfm`.
+   - xlsx: `uv run --with openpyxl` til Markdown-tabeller per ark.
+   - Kilder som allerede er konvertert i `bakgrunn/kjeller/`, konverteres ikke på nytt. Er Drive-versjonen nyere, konverteres den og den gamle beholdes.
+4. **`prosjektering/kjeller/kilder.md`:** én oppføring per kilde med:
+   - ID (K01, K02 …), tittel, forfatter eller avsender
+   - alle plasseringer (Drive-stier, `bakgrunn/`-fil). Identiske filer i flere mapper (md5) slås sammen til én oppføring
+   - dato i dokumentet og Drive-dato
+   - status: gjeldende, erstattet (av hvilken) eller uklar
+   - hva kilden sier om kjelleren, kort
+   - sentrale tall og løsninger (mål, kote, betongkvalitet, armering, fundamenter, fuger, membran, rør, el)
+   - avvik mot andre kilder, med ID
+5. **`prosjektering/kjeller/avklaringer.md`:** første versjon. Hvert punkt har nummer, kilder, hva som er uklart eller motstridende, hvem som bør avgjøre (byggherre, RIB, Ole Morten, Byantikvaren, Riksantikvaren) og status. Forutsetningene om RIB-tegninger og dispensasjon står med.
+6. **`prosjektering/kjeller/verktoy.md`:** vurdering, uten installasjon, av hvordan DWG, IFC og punktsky (E57) kan brukes til tegningene. Hvilke verktøy som finnes på maskinen, hva som må installeres, størrelse og lisens, og om PDF-versjonene av DWG-tegningene er nok til de første tegningene.
+7. **Revidert forslag til de andre deloppgavene:** skrives inn under hver av dem i denne fila, merket «Forslag fra kildekartleggingen». Med avgrensning, ferdigkriterier, review-roller, format og estimat.
+
+**Avgrensning:**
+
+- **Med:** alt om kjelleren, fundamenter, graving og masser, grunnvann og vanntetting, natursteinsmuren og tømmerkassen, rør og el i kjelleren, og entreprise, priser og forbehold for kjellerarbeidet. Kilder i repoet: `bakgrunn/kjeller/` med `oversikt.md`, `bakgrunn/nye/kjeller/`, `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-04-16_arbeid_ole_morten.txt` og `leveranser/kjeller/plan_v02.md`.
+- **Bare kjellerdelen:** tilstandsanalysen fra 2023, kalkyler og kostnadsoverslag for hele bygget, rammesøknaden, VA- og el-notatene.
+- **Bare som metadata (navn, dato, størrelse):** DWG, IFC, E57 og bildemapper.
+- **Ute:** vindusskjemaer, `Kodeverket_*.pdf` (prospekt), Fjordgata 32-søknadene unntatt plan for kjeller, kontraktseksempler for andre bygg (bare nevnt).
+
+**Review, iterativt** (som under hovedoppgaven), med rollene:
+
+- faktasjekker: kontrollerer tall og påstander i `kilder.md` mot konverteringene
+- Ole Morten (prosjekteringsleder): har alle hans dokumenter kommet med, og er versjonsvalgene riktige?
+- entreprenør: hva mangler for å kunne prise kjellerarbeidet?
+
+**Ferdig når:**
+
+- alle filer i utvalget har en oppføring i `kilder.md` eller står som utenfor avgrensningen
+- alle kilder som er med, er konvertert til `bakgrunn/kjeller/` med frontmatter
+- alle avvik er løst etter reglene eller ført i `avklaringer.md`
+- `scripts/drive_fetch.py` gjenskaper utvalget i en tom mappe med samme filer og filtider (test på et lite utvalg)
+- én review-runde er gjennomført og logget
+- forslaget til de andre deloppgavene er skrevet
+
+**Ikke del av oppgaven:** Gamle filer i `leveranser/kjeller/` (`plan_v01.md`, `utkast/`, `review_v01/`, som den gamle oppgaven sier er slettet) listes i loggen, men slettes ikke uten brukerens ja.
+
+**Estimat:** 60–90 minutter, mest lesing og konvertering av ca. 80–100 dokumenter og én review-runde. Krever brukerens ja til tidsbruken før start.
+
+**Berørte filer:**
+
+- Opprettes: `scripts/drive_fetch.py`, `prosjektering/kjeller/{kilder.md,avklaringer.md,verktoy.md,drive_utvalg.txt}`, konverteringer i `bakgrunn/kjeller/`
+- Endres: `README.md`, `docs/referanse.md`, `docs/mappestruktur.md`, `TASKS.md`
+
+**Løsning (2026-12-01):**
+
+- **`scripts/drive_fetch.py`:**
+  - henter metadata for hele den delte disken i én flat liste og bygger treet fra `parents`
+  - `--list` skriver ls -R til `temp/`
+  - `--select` laster ned utvalget, eksporterer Google-filer, bruker nyeste fil ved like navn og setter filtid lik Drive-tid
+  - det finnes to mapper som heter «Fjordgata 30» på disken, så prosjektmappas ID er standard
+  - test: et lite utvalg (12 filer) gjenskapt i en tom mappe med samme størrelse og filtid; vanlige filer var byte-like
+  - eksporterte Google-filer får ny md5 ved hver eksport (zip-tidsstempler)
+  - rettet underveis: Google-filer ble lastet ned på nytt hver gang, fordi Drive-størrelsen ikke er størrelsen på eksporten
+  - dokumentert i `README.md` og `docs/referanse.md` (avsnittet om Drive-uttrekk)
+- **`prosjektering/kjeller/drive_utvalg.txt`:**
+  - 148 filer, ca. 129 MB, gruppert etter tema
+  - DWG, IFC, E57, bildemapper og to lydopptak står som kommenterte linjer: bare metadata, lastes ikke ned som standard
+  - det som er utenfor avgrensningen, står nederst
+- **Konverteringer:**
+  - 58 nye filer i `bakgrunn/kjeller/`, med frontmatter `kilde:`, `drive:` og `drive_endret:`
+  - PDF med `pdftotext -layout -enc UTF-8`; uten `-enc UTF-8` ødelegger pdftotext æøå på Windows, og konverteringene ble laget på nytt
+  - skannede tegninger og bildedokumenter er transkribert fra bilder og merket i frontmatter
+  - kalkyler og tilstandsanalysen er tatt med som utdrag av kjellerradene
+  - de som allerede var konvertert, er ikke konvertert på nytt
+  - der Drive hadde en nyere versjon, er den konvertert ved siden av den gamle: bæresystemnotatet 17.08, E-16 og E-25/E-26 14.08.2026
+- **`prosjektering/kjeller/kilder.md`:**
+  - 107 oppføringer: K01–K111, der K90–K93 er modeller og bilder (bare metadata)
+  - ny seksjon J med referatene i `referat/` og to lydopptak uten referat
+  - tabell over filer utenfor avgrensningen og filer som mangler på Drive (Byantikvarens svar 05./06.03.2026 og kjellernotatet med sikringsplan må hentes fra e-post)
+- **`prosjektering/kjeller/avklaringer.md`:**
+  - forutsetninger F1–F5: RIB-tegninger, dispensasjon, tillatelser i elva, ingen RIG engasjert, forberedende fase
+  - 38 åpne punkter fordelt på nivåer/omfang, konstruksjon, vann/rør/el og entreprise
+  - R1–R6: retting i repoet
+  - beslutningslogg med fem beslutninger fra referatene og fem avgjort etter versjonsreglene
+- **`prosjektering/kjeller/verktoy.md`:**
+  - FreeCAD 1.1 (med ifcopenshell), Inkscape og poppler finnes; ingen DWG-konverter eller CloudCompare
+  - testet: IFC lest med -1. etasje på +3 100 over «Hav», og vektor-PDF til SVG med `pdftocairo`
+  - anbefaling: SVG over arkitektens vektor-PDF (1:100) for de første tegningene, ingen installasjon nå
+- **Forslag til de andre deloppgavene:** skrevet under hver av dem, merket «Forslag fra kildekartleggingen».
+- **Docs:** `docs/mappestruktur.md` har fått `prosjektering/kjeller/` og `bakgrunn/kjeller/`.
+
+**Review-runde 1 (2026-12-01)** med tre Opus-agenter som bare ga tilbakemelding:
+
+- **Faktasjekker:** 64 punkter sjekket mot originalene, 14 feil eller unøyaktige. Tatt inn:
+  - A1: E-9 og laserskanningen oppgir NN2000, så det er feil at ingen kilde oppgir høydesystem
+  - F2: feil sitat («Omfang», ikke «mengde»)
+  - D4: prisspennet blandet ulikt omfang
+  - motstrid om RIB-notatet 13.06.2025: det gjelder fortsatt for fundamentprinsippene
+  - B&S-sidekolonnene: «Rigg og drift» 15 % og «Usikkerhet» 20 %
+  - sitatene i K03 og K10
+  - kildehenvisningene i A3 og C2
+  - påstanden «æøå rettet» (førte til at alle PDF-konverteringene ble laget på nytt i UTF-8)
+  - mangler: vanntrykk ved gulv 1,7, og sprinklerinnlegget på UK +1,28 under det nye gulvet
+- **Ole Morten (prosjekteringsleder):** referatene var ikke brukt som kilder. Kontrollert mot referatene og tatt inn:
+  - BYA avslo utvidelse av kjelleren 06.03 og 31.03
+  - stripefundamentene er ikke støpt gjennom muren (31.03)
+  - helhetlig plate og dispensasjon for radonsperre (22.10)
+  - RIB godkjente fjerning av tverrbjelkene 05.11
+  - BYAs ønske om rundtømmer på granittfot (01.10)
+  - RAs vilkår om ikke å grave i uomrørte masser (22.10)
+  - natursteinsmuren og massene er ikke motstridende, men gjelder ulike forhold eller steder; B2 og B7 er skrevet om tilsvarende
+  - anslaget målt i bildet fra Ole Mortens røde strek er fjernet
+  - nye punkter: trappegang, målsatt graveplan, radonsperre, ingen RIG
+  - nye kilder: oversikt fag og ansvarlige, utjevning med fastmerker, tilstandsvurdering desember 2023
+  - avvist: at strategien for eget team står i post 06 (den står i post 08, og der er den brukt); at K06/K07 skal merkes som erstattet (skissene er ikke erstattet av noen tegning, bare uten kote)
+- **Entreprenør:** følgende er tatt inn som nye punkter og forutsetninger:
+  - oppdrift og vanntrykk, valg av byggemetode for vann, ingen RIG
+  - forurensede masser, understøping og fundamentnivå for muren
+  - tetthetskrav, ansvarsrett, rigg og tilkomst, en forberedende fase før pris
+  - mangler i ISY: rigg og drift, utførelsesklasse, drenslag
+  - anbefalingen om NS 8405 med enhetspriser og ett ansvar for karet står som innspill under D1, ikke som beslutning
+- **Kontroll:** alle påstander fra reviewene som ble ført som avklart, er kontrollert mot referatene i `referat/` før de ble flyttet til beslutningsloggen. Ingen påstander fra prosjektets folk er svekket.
+- **Gjenstår, venter på brukerens ja:**
+  - R1: feil postnumre i den gamle ISY-konverteringen og `oversikt.md`
+  - R5: rolle i statusmøte 13
+- **Gamle filer i `leveranser/kjeller/`** (ikke slettet): `plan_v01.md`, `plan_v02.md`, `utkast/agent-A/plan.md`, `utkast/agent-B/plan.md`, `utkast/agent-C/plan.md`, `review_v01/` (adnan, ain, kristian, ole_morten, ole_stenmo, sobstad). `plan_v02.md` er tatt med som kilde i `kilder.md`.
+
+---
+
+### T197.02 `[ ]` Felles grunnlag og avklaringsliste
+
+**Mål:** Teknisk beskrivelse per bygningsdel, mengder, og avklaringslisten ført videre med beslutninger. Detaljeres etter kildekartleggingen.
+
+
+**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+
+- **Før start:** avklaringslisten (`prosjektering/kjeller/avklaringer.md`) sendes til Ole Morten og RIB. De punktene som styrer alt annet: gulvkote og høydesystem (A1), kjellerareal (A3), plassering av kjellervegg (A4), natursteinsmurens rolle (B2), fundamentmål (B1) og fuger/seksjonering (B6). Er de ikke avklart ved start, skrives grunnlaget med alternativene side om side og tydelig merket, og ingenting velges på egen hånd.
+- **Avgrensning:** én fil per bygningsdel i `prosjektering/kjeller/beskrivelse/`, med faste ID-er som går igjen i tegninger, mengder og leveranser. Forslag:
+  - G-01 graving og masser
+  - G-02 midlertidig sikring og jekking
+  - F-01 søylefundamenter
+  - F-02 fundamenter mot kanalen
+  - P-01 bunnplate med drenslag, XPS og radon-/fuktsperre
+  - V-01 yttervegg mot natursteinsmur (ensidig forskaling)
+  - V-02 yttervegg over muren (tosidig)
+  - V-03 delevegger
+  - T-01 fuger, svelleprofil og gjennomføringer
+  - K-01 katodisk beskyttelse
+  - R-01 rør
+  - E-01 el
+  - N-01 natursteinsmur, tømmerkasse og bolverk (det som bevares)
+
+  ISY-beskrivelsen 19.10.2026 er skjelettet. NS 3420-postene beholdes som referanse, og feilene som er kjent (avklaringslisten B5, B8, R1) rettes eller merkes. `mengder.md` regner hver mengde fra tegningsmål med formel og kilde-ID.
+- **Ferdig når:**
+  - hvert krav i beskrivelsen har kilde-ID fra `kilder.md` eller viser til et avklaringspunkt
+  - mengdene er avstemt mot ISY, og avvik er forklart
+  - ingen motstrid i kildene er løst uten en logget beslutning
+- **Review:**
+  - faktasjekker (mot `kilder.md` og konverteringene)
+  - RIB (konstruksjon, vanntetthet)
+  - Ole Morten (prosjekteringsleder: versjonsvalg, ingen påstander fra prosjektets folk svekket)
+  - betongentreprenør (kan dette prises?)
+- **Format:** Markdown. Ingen docx før brukeren ber om det.
+- **Estimat:** 60–90 minutter, pluss ventetid på avklaringene.
+
+---
+
+### T197.03 `[ ]` Tegningsliste og tegninger
+
+**Mål:** Nummerert tegningsliste med beskrivelse av hver tegning, og de viktigste tegningene laget, slik at de kan erstattes av CAD eller IFC senere. Detaljeres etter kildekartleggingen og verktøyvurderingen.
+
+
+**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+
+- **Verktøy** (se `prosjektering/kjeller/verktoy.md`):
+  - SVG med arkitektens vektor-PDF som låst underlag, i målestokk 1:100, laget med `pdftocairo -svg`. Det krever ingen installasjon.
+  - Nye bygningsdeler tegnes i egne lag med samme ID som i beskrivelsen.
+  - IFC brukes bare til å kontrollere nivåer og søyleantall.
+  - DWG og punktsky utsettes. Installasjon av ODA File Converter eller CloudCompare krever brukerens ja.
+- **Tegningsliste** (forslag):
+
+  | Nr. | Tegning | Underlag |
+  |---|---|---|
+  | K-100 | Plan kjeller, oversikt: akser, natursteinsmur, ny kjellervegg, søyler | E-16 14.08.2026 |
+  | K-101 | Plan fundamenter og bunnplate | E-16, ISY |
+  | K-200 | Snitt tvers | E-25 |
+  | K-201 | Snitt langs | E-26 |
+  | K-300 | Detalj yttervegg og plate mot natursteinsmur | Snittene 28.08.2026 |
+  | K-301 | Søylegjennomføring med svellebånd | ISY |
+  | K-302 | Støpeskjøt, svelleprofil og fugeblikk | ISY |
+  | K-400 | Graveplan med masser og arkeologiske soner | Plan -1 gravning 2023, ISY |
+  | K-500 | Føringer for rør og el i kjelleren | VA- og el-notat |
+
+- **Håndskissen som var planlagt gjort om til SVG:** dekkes av K-300.
+- **Ferdig når:**
+  - tegningslisten er skrevet med formål, underlag og status for hver tegning
+  - K-100, K-200 og K-300 er laget
+  - hver tegning viser hvilken kote, akse og avklaring den bygger på
+- **Avhengigheter:** A1, A4 og A5 i avklaringslisten. Er de ikke avklart, tegnes alternativene på separate lag.
+- **Review:**
+  - Ole Morten (stemmer tegningene med originalene?)
+  - RIB
+  - entreprenør (kan dette bygges og prises?)
+- **Estimat:** 90–120 minutter.
+
+---
+
+### T197.04 `[ ]` Anbudsgrunnlag til entreprenør
+
+**Mål:** Poster med mengder, grensesnitt mot det prosjektet gjør selv, kvalitetskrav, kontrollpunkter, prisskjema og svar på entreprenørenes forbehold. Detaljeres etter kildekartleggingen.
+
+
+**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+
+- **Innhold:**
+  - orientering og omfang
+  - grensesnittabell mot eget team (hva entreprenøren gjør, hva prosjektet gjør selv)
+  - kontraktsform: byggherren må avgjøre avklaringspunkt D1 først
+  - postliste etter NS 3420 med mengder fra `mengder.md`
+  - regulerbare poster der mengden avhenger av dispensasjon eller arkeologi (graving, arbeid i vann)
+  - opsjoner, f.eks. heisgrube
+  - timepriser og satser for maskiner, som rammeavtalen med B&S mangler
+  - kvalitetskrav og kontrollplan (betongkontroll, armeringskontroll før støp, tetthet)
+  - HMS og koordinering
+  - framdrift tilpasset tidevann
+  - svar på forbeholdene fra B&S
+- **Prisskjema:** Markdown-tabell. xlsx lages bare hvis brukeren ber om det.
+- **Forutsetninger:** RIB-tegninger og dispensasjon (F1 og F2) står som forbehold i grunnlaget. Postene de påvirker merkes regulerbare. Søbstad bes om enhetspriser i stedet for rundsummer.
+- **Ferdig når:**
+  - alle poster har mengde (eller er merket regulerbar) og viser til en bygningsdel-ID
+  - alle kjente forbehold er besvart
+  - et kalkulatør-review finner ingen post som krever påslag for usikkerhet, uten at posten er merket som forutsetning
+- **Review:**
+  - entreprenør/kalkulatør (grunn og betong)
+  - totalentreprenør (B&S, koordinering)
+  - Ole Morten
+  - byggherre (kontrakt og risiko)
+- **Estimat:** 90–120 minutter.
+
+---
+
+### T197.05 `[ ]` Arbeidsbeskrivelse for eget team
+
+**Mål:** Steg for steg per fase, med sjekklister, stoppunkter for kontroll og bestilling av betong og utstyr, skrevet for folk som ikke er betongfagfolk. Detaljeres etter kildekartleggingen.
+
+
+**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+
+- **Faser:**
+  - 0 forberedelse og HMS
+  - 1 rydding og kapping. Bærende tømmer kappes ikke uten en sikringsplan signert av RIB.
+  - 2 graving og masser, med arkeolog der det kreves
+  - 3 fundamenter
+  - 4 drenslag, XPS og radon-/fuktsperre
+  - 5 armering, sammen med innleid betongekspert
+  - 6 støp av bunnplate
+  - 7 vegger
+  - 8 rør og el
+- **Hver fase har:**
+  - sjekkliste
+  - stoppunkter med hvem som godkjenner
+  - bestillinger med ledetid (betong, pumpe, armering, utstyrsleie)
+  - tidevannsvindu
+- **Erfaringer:** fra dugnadsloggen høsten 2026 (rydding, kapping, masseuttak med russegrupper) tas med.
+- **Skrives for** folk som ikke er betongfagfolk.
+- **Ferdig når:**
+  - hver fase kan utføres med beskrivelsen og tegningene alene
+  - alle stoppunkter har en navngitt rolle
+  - grensesnittet mot anbudsgrunnlaget er det samme som i grensesnittabellen der
+- **Review:**
+  - utførende i eget team
+  - betongekspert
+  - HMS
+  - Ole Morten
+- **Estimat:** 60–90 minutter.
+
+---
+
+### T197.06 `[ ]` Beskrivelse av den ferdige kjelleren til myndighetene
+
+**Mål:** Kort beskrivelse til brannvesen, Byantikvaren og Riksantikvaren av hva som bevares, hva som er nytt, og egenskaper for brann og fukt. Detaljeres etter kildekartleggingen.
+
+**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+
+- **Form:** 2–4 sider til brannvesen, Byantikvaren og Riksantikvaren.
+- **Innhold:**
+  - hva som bevares: natursteinsmur, tverrgående tømmerstokker og bolverk, etter avgjørelsen i B2 og B3
+  - hva som er nytt: vanntett betongkjeller, fundamenter og plate
+  - graveomfang sammenlignet med dispensasjonen (A6)
+  - brann: ubrennbar betongkonstruksjon, mot brannkonseptet
+  - fukt: vanntett betong, radon- og fuktsperre, flomnivå (A1)
+- **Avhenger av** A1, A4, A6, B2 og B3 i avklaringslisten og av det felles grunnlaget.
+- **Ferdig når:** hver påstand viser til grunnlaget og ingen åpen avklaring er framstilt som avgjort.
+- **Review:**
+  - Byantikvaren
+  - Riksantikvaren
+  - brannrådgiver
+- **Estimat:** 30–45 minutter.

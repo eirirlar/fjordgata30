@@ -24,11 +24,14 @@ fjordgata30/
 │   ├── tvangsmulkt/OVERSIKT.md   – TBRT → klage → Sivilombud + DSB → Intrum
 │   └── kjeller-ra/OVERSIKT.md    – kjellerarbeid + Riksantikvar-dialog
 ├── referat/                   – møtereferater (Statusmøte 01–05)
+├── prosjektering/             – felles prosjekteringsgrunnlag (tegninger og beskrivelser) som leveranser lages fra
+│   └── kjeller/               – kjelleren: kilder.md, avklaringer.md, verktoy.md, drive_utvalg.txt (senere tegninger/, beskrivelse/, mengder.md, leveranser/)
 ├── bakgrunn/                  – søknader, prosjektbeskrivelse, bakgrunnsdokumenter, arbeidslogger
 │   ├── arbeid_kristian.txt    – arbeidslogg, Kristian Brandsegg
 │   ├── arbeid_ole_morten.txt  – arbeidslogg, Ole Morten Lagmannssveen
 │   ├── ai_feedback.txt        – redaksjonelle merknader fra prosjektleder til arbeidsrapport-utkast
 │   ├── nye/                   – innkommende filer som ikke er klassifisert ennå (opprettes ved behov)
+│   ├── kjeller/               – kjellerdokumenter konvertert til .md med kilde-frontmatter (RIB, HRP, tegninger, entreprise); oversikt.md og kildelista i prosjektering/kjeller/kilder.md
 │   ├── brann/                 – all branndokumentasjon samlet: brannkonsept, brannprosjektering, brannteknisk vurdering, HRPs notat om brannsikring i gjennomføringsfasen, TBRTs pålegg og saksdokumenter i tvangsmulkt-saken (inkl. rammesøknad-vedlegg som underbygger klagen)
 │   │   └── arkiv/             – arkiverte brann-serier og -saker (f.eks. tbrt_tilsynssyklus_2018-2022/)
 │   ├── eiendom/               – historiske eiendomsdokumenter 2013–2015: matrikkel, grunnbok, kjøpekontrakt, prospekt, situasjonskart, skattetakst, IK-kontroll Trondheim Båtforening

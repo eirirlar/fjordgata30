@@ -142,9 +142,9 @@ De grove tverrgående stokkene er det nederste laget i bolverket. De har ikke le
 
 Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundamentene. De lengste ble kappet til 2,60 m med 20 cm tillegg for tilpasning og tapping, kontrollmålt mot stolpehøyden, med sikte på gjenbruk som stolper når stolpene i de ytre stolperekkene skal skiftes. Stokkene i midten ble kortere på grunn av eksisterende søyler. Skadet og råttent tømmer ble skilt ut og fjernet. Det brukbare tømmeret er lagret i kjelleren mot kanalen i påvente av gjenbruk.
 
-| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261122_103708.jpg) |
+| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261201_143441.jpg) |
 |:---:|:---:|
-| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker lagret i kjelleren i påvente av gjenbruk, 22.11.2026.* |
+| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker lagret i kjelleren mot kanalen i påvente av gjenbruk.* |
 
 ### Kjeller: masser og natursteinsmuren
 

@@ -136,6 +136,7 @@ fjordgata30/
 ├── scripts/
 │   ├── score_all.py        – kjør hele pipelinen i sekvens
 │   ├── fetch_images.py        – hent nye/endrede bilder fra Google Drive
+│   ├── drive_fetch.py         – ls -R-liste og nedlasting av et utvalg fra Drive-mappa «Fjordgata 30» (til temp/)
 │   ├── process_images.py      – bildeprosessering (originaler → JPEG)
 │   ├── score_auto.py          – råscoring, skriver scores_auto.csv
 │   ├── score_ram.py           – RAM-tagging, skriver scores_ram.csv
@@ -208,6 +209,25 @@ temp/bilder/
 ```
 
 `secrets/` (git-ignorert) holder OAuth-klienten `credentials.json` og `token.json` for Drive-innlogging.
+
+## Drive-uttrekk (`drive_fetch.py`)
+
+Henter metadata for hele Drive-mappa «Fjordgata 30» (delt disk) i én flat liste og bygger mappetreet fra `parents`. Innlogging som `fetch_images.py`: `secrets/credentials.json` og `secrets/token.json` (bare lesetilgang).
+
+```bash
+# ls -R-liste med størrelse og dato (standard: temp/drive_fjordgata30_ls-R.txt)
+uv run scripts/drive_fetch.py --list [--out temp/<fil>.txt]
+
+# last ned et utvalg (standard mål: temp/drive_fjordgata30/)
+uv run scripts/drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt [--dest <mappe>] [--dry-run] [--force]
+```
+
+- **Utvalgsfil:** én Drive-sti per linje, relativt til «Fjordgata 30». Mapper slutter med `/` og tar med alt under. Linjer som starter med `#` ignoreres. Google Dokumenter, Regneark og Presentasjoner står med Drive-navnet uten filendelse og eksporteres til `.docx`, `.xlsx` og `.pptx` (Tegninger til `.pdf`).
+- **Samme navn i samme mappe:** bare den nyeste filen tas med.
+- **Filtid:** settes lik «sist endret» på Drive. Filer med samme størrelse og filtid lastes ikke ned på nytt (`--force` overstyrer).
+- **Rotmappe:** to mapper på den delte disken heter «Fjordgata 30». Standard er prosjektmappa (ID i scriptet). `--root` tar navn, ID eller URL.
+- **Eksporterte Google-filer:** md5 varierer mellom nedlastinger (zip-tidsstempler), selv om innholdet er likt.
+- Alt havner i `temp/`, som ikke er i git.
 
 ## Kjente feil og fallbacks
 
