@@ -133,9 +133,9 @@ Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundament
 |:---:|:---:|
 | *Rundtømmer i bolverket mellom betongfundamentene, før kapping, 28.09.2026.* | *Motorsag og nykappede stokker i kjelleren, 12.11.2026.* |
 
-| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261122_103708.jpg) |
+| ![](../bilder/20261113_090400.jpg) | ![](../bilder/20261201_143441.jpg) |
 |:---:|:---:|
-| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker lagret i kjelleren i påvente av gjenbruk, 22.11.2026.* |
+| *Kappede stokker stablet mellom søylene i kjelleren, natursteinsmuren bak, 13.11.2026.* | *Kappede stokker lagret i kjelleren mot kanalen i påvente av gjenbruk.* |
 
 ### Masser i kjelleren
 
