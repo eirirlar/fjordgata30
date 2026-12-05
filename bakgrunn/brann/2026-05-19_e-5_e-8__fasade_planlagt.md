@@ -9,6 +9,9 @@ malestokk: "1:100"
 format: A3
 dato: 2026-05-19
 kilde: "E-5 - E-8_ Fasade planlagt.pdf"
+drive: "Fjordgata 30/Minilager/Rammesøknad/Vedlegg E (tegninger)/E-5 - E-8_ Fasade planlagt.pdf"
+drive_url: "https://drive.google.com/file/d/1ix7RGcaVkPt_EoEBs99nZHUzpl5IwWsv/view"
+erstattet_av: bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md (nyere versjon sendt som tilleggsdokumentasjon 24.09.2026)
 ---
 
 # E-5 – E-8 Fasade planlagt

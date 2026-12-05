@@ -1,0 +1,529 @@
+{
+  "_om": "Grunnlag for graveplan K-400 og snitt K-401/K-402. Koordinater i meter i aksesystemet: u langs akse A->G (A=0), v langs akse 9->1 (akse 9 = 0, mot Fjordgata; akse 1 = 31,7, mot Nidelva). Koter i NN2000. Hver verdi har kilde i feltet 'kilde'. Lest av vektor-PDF (1:100) eller IFC 2026-12-03. Kjøres med: uv run scripts/kjeller_graveplan.py",
+  "akser_u": {
+    "A": 0.0,
+    "B": 2.7,
+    "C": 5.4,
+    "D": 8.6,
+    "E": 11.8,
+    "F": 14.7,
+    "G": 17.4
+  },
+  "akser_v": {
+    "9": 0.0,
+    "8": 5.0,
+    "7": 8.5,
+    "6": 13.7,
+    "5": 15.7,
+    "4": 18.9,
+    "3": 23.7,
+    "2": 27.2,
+    "1": 31.7
+  },
+  "nivaaer": {
+    "uk_dekke_planlagt": {
+      "z": 4.5,
+      "kilde": "E-25/E-26 (14.08.2026): gulv 1,7 + høydemål 2 800 / 2 815"
+    },
+    "uk_dekke_i_dag": {
+      "z": 4.1,
+      "toleranse": 0.15,
+      "kilde": "AN1 (revidert): «taket» som prosjektets folk måler fra, er underkant av bjelkene og dragerne under 1. etasje. IFC «eksisterende»: underkant bjelker +4,29–4,36 i modellens høydesystem (ca. +4,05–4,35 i NN2000, AN20). Ole Mortens tall (3,0 og 3,45 m, e-post 27.11) passer med gulv +1,70 og ISY-oppbyggingen når taket ligger på ca. +4,10–4,15."
+    },
+    "etasje1_planlagt": {
+      "z": 4.9,
+      "kilde": "E-25"
+    },
+    "etasje1_eksisterende": {
+      "z": 4.7,
+      "kilde": "E-23"
+    },
+    "gulv_kjeller": {
+      "z": 1.7,
+      "kilde": "E-25, E-5–E-8 (NN2000)"
+    },
+    "krypkjeller": {
+      "z": 3.0,
+      "kilde": "E-25"
+    },
+    "terreng_fjordgata": {
+      "z": 4.6,
+      "kilde": "E-25 (E-23: 4,5)"
+    },
+    "stormflo_200aar": {
+      "z": 2.86,
+      "kilde": "F-04 Skred- og flomfare (Rambøll 2023): Kartverkets stormflohøyde med klimafremskriving"
+    },
+    "dim_vannstand": {
+      "z": 3.2,
+      "kilde": "RIB-notat 10.02.2026"
+    },
+    "middel_lavvann": {
+      "z": -0.99,
+      "kilde": "Kartverket, vannstand.kartverket.no, Trondheim (TRD), NN2000, hentet 2026-12-03 (bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md). E-25 «Normal fjære 0,7» er over sjøkartnull (CD = −1,74 NN2000)"
+    },
+    "middel_hoyvann": {
+      "z": 0.86,
+      "kilde": "Kartverket, vannstand.kartverket.no, Trondheim (TRD), NN2000, hentet 2026-12-03 (bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md). E-25 «Normal flo 2,6» er over sjøkartnull"
+    },
+    "hoyeste_astronomiske_tidevann": {
+      "z": 1.71,
+      "kilde": "Kartverket, vannstand.kartverket.no, Trondheim (TRD), NN2000, hentet 2026-12-03 (bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md)"
+    },
+    "stormflo_200aar_i_dag": {
+      "z": 2.32,
+      "kilde": "Kartverket, vannstand.kartverket.no, Trondheim (TRD), NN2000, hentet 2026-12-03 (bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md)"
+    }
+  },
+  "oppbygging": {
+    "bunnplate": {
+      "t": 0.45,
+      "kilde": "ISY 05.14 (0,45 m i alternativ A); tykk plate 0,70 m som såle i alternativ B (beregninger § 2, AN45)"
+    },
+    "xps_under_plate": {
+      "t": 0.05,
+      "kilde": "ISY 03.10"
+    },
+    "fundament": {
+      "t": 0.4,
+      "b": 2.0,
+      "antall": 25,
+      "kilde": "ISY 05.1 (25 stk 2,0 × 2,0 × 0,40); brukes bare i alternativ A"
+    },
+    "xps_under_fundament": {
+      "t": 0.05,
+      "kilde": "ISY 05.29"
+    },
+    "renseskikt": {
+      "t": 0.1,
+      "kilde": "Renseskikt av betong i stedet for drenslag og sand (review 2026-12-03: prosjekteringsleder, RIB og entreprenør; AN8 erstattet av AN44)"
+    }
+  },
+  "heisgrube": {
+    "u": [
+      2.7,
+      5.4
+    ],
+    "v": [
+      9.6,
+      12.0
+    ],
+    "kilde": "E-16: heis 6,1 m² (plassering ±0,2 m). Dybde under gulv: 1,2 m i A (heistype ikke valgt), 0,5 m (lav grube) i B (AN10)."
+  },
+  "murer": {
+    "sidevegg_A_innside_u": {
+      "u": 0.3,
+      "kilde": "IFC «eksisterende» og «standard» (yttervegg/betongvegg langs akse A)"
+    },
+    "sidevegg_G_innside_u": {
+      "u": 17.35,
+      "kilde": "IFC «eksisterende» og «standard» (yttervegg langs akse G)"
+    },
+    "sydvegg_innside_v": {
+      "v": 0.45,
+      "kilde": "IFC «standard» (betongvegg mot Fjordgata, v 0,13–0,47)"
+    },
+    "ny_kjellervegg_mot_mur": {
+      "v": [
+        19.25,
+        19.45
+      ],
+      "u": [
+        0.28,
+        11.89
+      ],
+      "kilde": "E-16 (14.08.2026), svart vegg ved akse 4"
+    },
+    "e16_murlinje": {
+      "v": [
+        19.4,
+        19.8
+      ],
+      "kilde": "E-16 (14.08.2026), rød dobbel stiplet linje «eksisterende steinmur», hele bredden A–G. Samme plassering som Ole Mortens linje «Steinmurens ca. plassering. Basert på punktsky modellen» (beskrivelse -001, 18.03.2026)"
+    },
+    "mur_ytterside_v": {
+      "v": 21.6,
+      "spenn": [
+        21.6,
+        21.9
+      ],
+      "kilde": "IFC «eksisterende»: stripefundamentene fra 1983 og elvebunnen slutter ved v 21,6–21,8 (fundamentene er «støpt inntil natursteinmuren», beskrivelse -001). E-25: kjellerplata slutter ved v 21,9. IFC «standard» (2023): kjellervegg ved v 21,6–21,8. Plan og snitt gravning 2023: kjellervegg ca. 2,9 m nord for akse 4"
+    },
+    "mur_topp_z": {
+      "z": 2.9,
+      "kilde": "E-23/E-25: underkant krypkjellerdekket (3,0)"
+    },
+    "eg_utvidelse": {
+      "u": [
+        12.09,
+        17.35
+      ],
+      "v": [
+        19.45,
+        23.92
+      ],
+      "kilde": "E-16: kjeller (lagerceller og sjakt) i akse E–G fortsetter forbi murlinja til ca. akse 3 (vegg ved v 23,92) Arealet (5,26 × 4,47 = 23,5 m²) er med i plata (mengder.md)."
+    },
+    "trappegang": {
+      "u": [
+        12.09,
+        17.35
+      ],
+      "v": [
+        23.92,
+        30.42
+      ],
+      "kilde": "E-16: trapp 28,2 m² og rom mot akse 1. Fundamentering uklar (A9)"
+    }
+  },
+  "sok_snitt_langs_u": {
+    "u": 6.76,
+    "kilde": "E-16: snitt A mellom akse C og D"
+  },
+  "snitt_tvers_v": {
+    "v": 10.4,
+    "kilde": "valgt gjennom søylerekka ved v 10,4 (IFC), mellom akse 6 og 7"
+  },
+  "terreng_e23": {
+    "kilde": "E-23 Snitt A eksisterende (06.02.2026, NN2000), lest av vektor-PDF/bilde 150 dpi, ±0,05 m. Mellom v ≈ 2 og 7 ligger terrenget opp mot undersiden av det gamle gulvet.",
+    "punkter": [
+      [
+        0.0,
+        4.5
+      ],
+      [
+        0.32,
+        4.29
+      ],
+      [
+        0.83,
+        3.74
+      ],
+      [
+        1.37,
+        3.23
+      ],
+      [
+        2.05,
+        2.94
+      ],
+      [
+        3.0,
+        2.92
+      ],
+      [
+        5.0,
+        2.88
+      ],
+      [
+        6.5,
+        2.8
+      ],
+      [
+        7.4,
+        2.71
+      ],
+      [
+        8.08,
+        2.57
+      ],
+      [
+        8.76,
+        2.42
+      ],
+      [
+        9.43,
+        2.27
+      ],
+      [
+        10.11,
+        2.16
+      ],
+      [
+        10.79,
+        2.25
+      ],
+      [
+        11.46,
+        2.27
+      ],
+      [
+        12.14,
+        2.13
+      ],
+      [
+        12.81,
+        2.0
+      ],
+      [
+        13.49,
+        1.84
+      ],
+      [
+        14.17,
+        1.69
+      ],
+      [
+        14.84,
+        1.54
+      ],
+      [
+        15.52,
+        1.4
+      ],
+      [
+        16.2,
+        1.3
+      ],
+      [
+        16.87,
+        1.22
+      ],
+      [
+        17.55,
+        1.13
+      ],
+      [
+        18.22,
+        1.05
+      ],
+      [
+        18.9,
+        0.96
+      ],
+      [
+        21.3,
+        0.69
+      ],
+      [
+        23.1,
+        0.62
+      ],
+      [
+        24.5,
+        0.55
+      ]
+    ]
+  },
+  "terreng_e25": {
+    "kilde": "E-25 Snitt A planlagt (14.08.2026), rød stiplet linje uten påskrift. Samme form som E-23, men 0,1–0,2 m høyere.",
+    "punkter": [
+      [
+        0.57,
+        4.36
+      ],
+      [
+        1.33,
+        3.44
+      ],
+      [
+        2.04,
+        3.11
+      ],
+      [
+        2.84,
+        3.11
+      ],
+      [
+        3.66,
+        3.09
+      ],
+      [
+        4.5,
+        3.04
+      ],
+      [
+        5.35,
+        2.99
+      ],
+      [
+        6.19,
+        2.94
+      ],
+      [
+        7.04,
+        2.89
+      ],
+      [
+        7.83,
+        2.76
+      ],
+      [
+        8.65,
+        2.58
+      ],
+      [
+        9.48,
+        2.4
+      ],
+      [
+        10.35,
+        2.33
+      ],
+      [
+        11.28,
+        2.44
+      ],
+      [
+        12.06,
+        2.27
+      ],
+      [
+        12.89,
+        2.09
+      ],
+      [
+        13.74,
+        1.93
+      ],
+      [
+        14.57,
+        1.79
+      ],
+      [
+        15.41,
+        1.64
+      ],
+      [
+        16.38,
+        1.48
+      ],
+      [
+        17.22,
+        1.36
+      ],
+      [
+        18.06,
+        1.24
+      ],
+      [
+        18.9,
+        1.12
+      ],
+      [
+        19.73,
+        0.99
+      ],
+      [
+        20.57,
+        0.87
+      ],
+      [
+        21.31,
+        0.78
+      ],
+      [
+        22.17,
+        0.75
+      ]
+    ]
+  },
+  "status_2026_11_24": {
+    "kilde": "Statusmøte 14 (24.11.2026), post 01–02: masse fjernet ned til ca. 2,5 m under taket; nærmest Fjordgata 1,70–1,80 m under taket med 20–30 cm fyllmasse igjen. Hvor det er gravd, er ikke målt inn.",
+    "under_tak_m": 2.5,
+    "under_tak_fjordgata_m": [
+      1.7,
+      1.8
+    ],
+    "profil": {
+      "punkter": [
+        [
+          0.45,
+          2.35
+        ],
+        [
+          3.0,
+          2.35
+        ],
+        [
+          4.0,
+          1.6
+        ],
+        [
+          19.45,
+          1.6
+        ]
+      ],
+      "kilde": "AN22 (revidert 2026-12-03): «2,5 m høyde» under taket (+4,10) gir +1,60; nærmest Fjordgata 1,70–1,80 m under taket gir +2,30–2,40. Grensen ved v ≈ 3–4 (e-post 13.11, 23.11, statusmøte 24.11)."
+    }
+  },
+  "soyler_ifc": {
+    "kilde": "IFC «eksisterende» (SAAHA 2023), søyler i -1. etasje sør for murlinja. Søylene innerst mot Fjordgata mangler i modellen (S8). ISY regner 25 fundamenter.",
+    "uv": [
+      [
+        12.32,
+        6.27
+      ],
+      [
+        5.57,
+        6.4
+      ],
+      [
+        5.57,
+        10.4
+      ],
+      [
+        12.28,
+        10.5
+      ],
+      [
+        2.27,
+        13.96
+      ],
+      [
+        5.56,
+        13.98
+      ],
+      [
+        12.25,
+        14.16
+      ],
+      [
+        15.19,
+        14.63
+      ],
+      [
+        2.27,
+        16.05
+      ],
+      [
+        12.72,
+        18.89
+      ],
+      [
+        15.06,
+        18.94
+      ],
+      [
+        5.55,
+        18.95
+      ],
+      [
+        2.21,
+        19.0
+      ],
+      [
+        9.1,
+        19.28
+      ]
+    ]
+  },
+  "alternativer": {
+    "A": {
+      "navn": "ISY-løsningen (prosjekteringsleder)",
+      "gulv_kjeller": 1.7,
+      "plate_t": 0.45,
+      "fundamenter": true,
+      "heis_dybde": 1.2,
+      "kilde": "E-25 gulv +1,70, ISY 05.14 plate 0,45 m, XPS 0,05 m, renseskikt 0,10 m, punktfundamenter 0,40 m (05.1). Gir 3,0 og 3,45 m under taket (+4,10–4,15), som i e-post 27.11."
+    },
+    "B": {
+      "navn": "Plate som såle",
+      "gulv_kjeller": 1.7,
+      "plate_t": 0.7,
+      "fundamenter": false,
+      "heis_dybde": 0.5,
+      "kilde": "E-25 gulv +1,70, plate 0,70 m som såle uten egne fundamenter (beregninger § 2, AN45), XPS 0,05 m, renseskikt 0,10 m, heis med lav grube 0,5 m (AN10)."
+    }
+  }
+}

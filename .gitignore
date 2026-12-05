@@ -6,9 +6,13 @@ __pycache__/
 .venv-linux/
 whisper-env/
 bank/*.docx
-bank/*.pdf
-leveranser/*.pdf
 tmp/
 tmp_lovdata/
 temp/
 secrets/
+
+# PDF lages fra kilden (.md, .csv, .svg, bilder) og committes ikke. Originaler ligger på Drive,
+# og konverteringen i repoet lenker til dem (drive: / drive_url:). Unntak føres som !-linjer under,
+# med begrunnelse i en kommentar.
+*.pdf
+*.PDF

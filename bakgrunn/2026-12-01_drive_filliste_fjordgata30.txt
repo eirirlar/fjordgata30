@@ -1,0 +1,4068 @@
+Kilde: Google Drive, mappa «Fjordgata 30» (delt disk). Generert 2026-12-01 med: uv run scripts/drive_fetch.py --list
+
+Fjordgata 30 (Drive), 3595 filer, 12.4 GB
+
+.:
+  160.9 kB  2026-06-19  Alternetive kontorer
+    5.3 GB  2026-03-30  Arkiv/
+    1.3 GB  2026-06-26  Bilder/
+    1.3 MB  2026-06-18  Brann/
+    1.0 kB  2024-04-08  Dagens bygg/
+   23.7 kB  2026-08-28  Forecast - Fjordgata 30 - minilager
+   31.4 kB  2026-04-27  Forecast - Fjordgata 30 - minilager.xlsx
+   52.6 kB  2026-03-19  Forecast - Fjordgata 30.xlsx
+    1.0 kB  2026-03-27  Fullmakt for målerdata
+    5.5 GB  2026-12-01  Minilager/
+  152.4 MB  2026-08-26  Søknader/
+
+'./Arkiv':
+  328.2 kB  2022-02-28  1 etasje kontor.pdf
+  110.6 kB  2022-02-28  2 etasje hems.pdf
+  109.9 kB  2022-02-28  2 etasje.pdf
+    9.4 MB  2023-03-31  20230331-tegninger fjordgata.pdf
+  113.2 kB  2022-02-28  3 etasje hems.pdf
+  115.5 kB  2022-02-28  3 etasje.pdf
+    5.9 kB  2023-06-28  Arbeidsoppgaver og ansvar
+    5.2 MB  2023-08-07  Arbeidstilsynet/
+  222.0 MB  2024-01-22  Dokumentasjon/
+  345.8 MB  2024-09-10  EC Dahls Eiendom/
+  150.2 MB  2023-10-13  Entreprenør Datarom/
+    1.0 kB  2022-09-21  Estimat
+   20.8 MB  2023-11-22  Fase1/
+  659.1 kB  2022-02-12  Fjordgata 30 bæresystemer rapport.pdf
+    1.0 kB  2022-02-28  Fjordgata 30 inntekter og utgifter i dag
+  480.3 kB  2022-02-12  Fjordgata 30 minilager arealplaner.pdf
+    4.2 kB  2022-02-28  Fjordgata 30 minilager kalkyler
+   11.8 MB  2022-02-12  Fjordgata_30.ifc
+  216.8 MB  2026-03-30  Forprosjekt_2025/
+   29.0 kB  2025-04-25  fremdriftsplan
+   95.9 kB  2024-07-02  Fremdriftsplan 2 Fjordgata 30
+    3.1 kB  2023-11-13  Fremdriftsplan Fjordgata 30
+    1.0 kB  2023-01-05  Fremdriftsplan Fjordgata 30
+   10.2 kB  2023-06-29  Fremdriftsplan v2.xlsx
+    1.0 kB  2024-07-02  Investorer/
+    1.0 kB  2024-12-02  Kontakter
+    6.8 MB  2023-11-13  Kostnadsoverslag/
+    1.0 kB  2023-08-30  Leietakere/
+   10.4 kB  2023-07-06  Liste over fokusområder for prisestimering.xlsx
+    1.3 kB  2025-02-04  Lønnsomhet
+  480.3 kB  2022-02-12  Minilager oppover Fjordgata 30 arealplaner (1).pdf
+    3.2 GB  2023-08-29  Modell/
+    1.0 kB  2023-09-14  Notat intensjonsavtale Consto
+    2.1 kB  2023-08-16  Notes
+   25.0 MB  2022-09-13  Nytt kontor v1.ifc
+   24.9 MB  2022-09-13  Nytt kontor v1.pdf
+    2.2 kB  2024-04-12  Pressekonf Kulturminnefondet/
+  111.6 MB  2023-08-22  Prospekt/
+    6.5 MB  2024-04-18  Referat/
+    1.0 kB  2024-03-19  Restaureringsplan
+   60.3 kB  2022-02-28  snitt.pdf
+  228.7 kB  2022-09-21  v2 estimat greenadvisers.pdf
+  153.9 kB  2022-09-21  v2 estimat veidekke.pdf
+    9.2 MB  2022-09-21  v2 modell presentasjon.pdf
+   13.3 MB  2022-09-21  v2 modell.ifc
+  157.9 kB  2022-09-21  v2 Plan 1. etasje areal.pdf
+  171.1 kB  2022-09-21  v2 Plan 2. etasje areal.pdf
+  127.9 kB  2022-09-21  v2 Plan 3. etasje areal.pdf
+  157.7 kB  2022-09-21  v2 Plan 4. etasje areal.pdf
+  116.4 kB  2022-09-21  v2 Plan 5. etasje areal.pdf
+   44.5 kB  2022-09-21  v2 Plan kjeller areal.pdf
+   62.8 kB  2022-09-21  v2 Romskjema.pdf
+    4.3 MB  2022-10-17  v3 modell presentasjon.pdf
+   38.6 MB  2023-12-08  Ventliasjon/
+  570.3 kB  2023-03-08  Verdivurdering F30_1_237772.pdf
+  620.6 MB  2024-03-23  video1_sahaa.mp4
+  301.2 MB  2025-04-13  video2_sahaa.mp4
+
+'./Arkiv/Arbeidstilsynet':
+    3.2 MB  2023-06-08  [completed] Bekreftelse fra tiltakshaver.docx.pdf
+  234.7 kB  2023-06-08  [completed] bekreftelse-pa-medvirkning-fra-leietaker-som-arbeidsgiver_bokmal.docx.pdf
+  203.7 kB  2023-06-08  Bekreftelse fra tiltakshaver.docx
+   27.3 kB  2023-06-07  bekreftelse-pa-medvirkning-fra-amu_bokmal.docx
+   26.9 kB  2023-06-07  bekreftelse-pa-medvirkning-fra-arbeidstakernes-representant_-bokmal.docx
+  205.2 kB  2023-06-08  bekreftelse-pa-medvirkning-fra-leietaker-som-arbeidsgiver_bokmal.docx
+  204.9 kB  2023-06-07  bekreftelse-pa-medvirkning-fra-verneombudet_bokmal.docx
+  469.1 kB  2023-07-05  Følgebrev Arbeidstilsynet.pdf
+  344.5 kB  2023-07-06  Søknad om arbeidstilsynets samtykke.pdf
+  307.1 kB  2023-08-07  Vi trenger flere opplysninger for å behandle søknaden – varsel om avslag på søknad (1).pdf
+
+'./Arkiv/Dokumentasjon':
+   56.2 MB  2022-09-13  2015/
+    2.8 kB  2022-09-14  2022.09.14 Notater fra byggrådgiver
+   20.4 MB  2023-01-04  2022.11.14_Fjordgata 30_Byantikvaren .pdf
+    6.3 MB  2023-02-28  2023.02.16 Tilstandsvurdering HRP/
+   25.4 MB  2023-04-29  2023.04.27 SAHAA/
+   30.4 MB  2023-06-02  230601_Fjordgata 30_Forhåndskonferanse_redigert.pdf
+    3.5 MB  2023-06-22  230622 Ombrukskartlegging.pdf
+    5.0 MB  2024-01-08  Brannteknikk Rambøll/
+   80.1 kB  2023-03-09  Fjordgata 30 Utjevning.pdf
+    8.9 kB  2023-01-17  Forslag til fremdriftsplan Fjordgata 30, januar 2023.xlsx
+    1.2 MB  2023-03-06  Kvalitetsrapport - Laserskanning - Fjordgata 30.pdf
+    9.2 MB  2022-09-14  Nytt kontor v2.pdf
+  199.4 kB  2023-06-08  Plan -1. etasje_Gravning.pdf
+    1.8 MB  2023-06-08  Snitt A_gravning.pdf
+    2.9 MB  2023-12-02  Tilstandsvurdering Fjordgata 30 - Nivå 1.pdf
+    2.9 MB  2023-02-17  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_rev_001_17.02.23.pdf
+   56.7 MB  2024-01-22  Tradisjonsbygg Referanser/
+
+'./Arkiv/Dokumentasjon/2015':
+   12.0 kB  2022-09-13  Bygningsinformasjon_1_42706.pdf
+   23.2 kB  2022-09-13  Eiendomsinformasjon_1_42707.pdf
+    7.3 kB  2022-09-13  Eiendomsopplysninger_1_42709.pdf
+   11.7 MB  2022-09-13  Fjordgata_30_eksisterende.pln
+   25.0 MB  2022-09-13  Fjordgata_30_IDE_220829 (1).ifc
+  134.5 kB  2022-09-13  Info vedr ferdigattest_1_42695.pdf
+    1.1 MB  2022-09-13  Kommuneplanens arealdel 2012 2024_1_42696.pdf
+  101.2 kB  2022-09-13  Midlertidig brukstillatelse og ferdigattest_1_42697.pdf
+  756.5 kB  2022-09-13  Prospekt_Fjordgata_30.pdf
+   10.0 MB  2022-09-13  reguleringskart_1_42698.pdf
+    3.5 MB  2022-09-13  Reguleringsplan R118 midtbyplanen_1_42700.pdf
+    1.4 MB  2022-09-13  Situasjonskart antikvariske verdi_1_42701.pdf
+  554.4 kB  2022-09-13  Situasjonskart regulering_1_42702.pdf
+    1.8 MB  2022-09-13  Situasjonskart_1_42703.pdf
+  108.5 kB  2022-09-13  Skattetakst_1_42704.pdf
+   40.5 kB  2022-09-13  Udbye, Martin_0856_26-03-2014_1_45422.pdf
+
+'./Arkiv/Dokumentasjon/2023.02.16 Tilstandsvurdering HRP':
+  155.8 kB  2023-02-16  Kommentarer til tilstandsvurdering
+    2.9 MB  2023-02-16  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.pdf
+    2.9 MB  2023-02-28  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_rev_001.pdf
+  259.1 kB  2023-02-16  Vedlegg 01 Vindusskjema, fasader.pdf
+  115.2 kB  2023-02-16  Vedlegg 02 Vinduskjema oppsett tilstand.pdf
+
+'./Arkiv/Dokumentasjon/2023.04.27 SAHAA':
+  160.4 kB  2023-04-29  -1. etasje plan.dwg
+    6.0 MB  2023-04-29  1. etasje plan.dwg
+  510.4 kB  2023-04-29  2. etasje plan.dwg
+  274.1 kB  2023-04-29  3. etasje plan.dwg
+  541.9 kB  2023-04-29  4. etasje plan.dwg
+  351.1 kB  2023-04-29  5. etasje plan.dwg
+  411.9 kB  2023-04-29  Fasade Nord.dwg
+  184.5 kB  2023-04-29  Fasade Sør.dwg
+  164.3 kB  2023-04-29  Fjordgata 30 - Fasader PDF.pdf
+    2.5 MB  2023-04-29  Fjordgata 30 - Planer PDF.pdf
+    1.7 MB  2023-04-29  Fjordgata 30 - Snitt PDF.pdf
+    8.2 MB  2023-04-29  Snitt A.dwg
+    3.2 MB  2023-04-29  Snitt B.dwg
+  889.9 kB  2023-04-29  Snitt C.dwg
+  255.4 kB  2023-04-29  Takplan.dwg
+
+'./Arkiv/Dokumentasjon/Brannteknikk Rambøll':
+  462.5 kB  2023-06-26  00U F 200 20 001 - Plan U.etg.pdf
+  471.8 kB  2023-06-26  01 F 200 20 001 - Plan 1.etg.pdf
+  460.6 kB  2023-06-26  02 F 200 20 001 - Plan 2.etg.pdf
+  462.0 kB  2023-06-26  03 F 200 20 001 - Plan 3.etg.pdf
+  478.8 kB  2023-06-26  04 F 200 20 001 - Plan 4.etg.pdf
+  505.3 kB  2023-06-26  05 F 200 20 001 - Plan 5.etg.pdf
+  443.4 kB  2023-06-26  06T F 200 20 001 - Takplan.pdf
+    1.4 MB  2023-06-26  F-RAP-001 Fjordgata 30 - Brannteknisk konsept til rammesøknad.pdf
+  305.7 kB  2024-01-08  Fjordgata 30  Midlertidige branntiltak Svarnotat 05122023.pdf
+
+'./Arkiv/Dokumentasjon/Tradisjonsbygg Referanser':
+   56.7 MB  2024-01-22  Arkiv/
+   20.0 kB  2024-01-22  Tradisjonsbygg Referanser
+
+'./Arkiv/Dokumentasjon/Tradisjonsbygg Referanser/Arkiv':
+   19.6 MB  2024-01-19  R1.doc
+   13.2 MB  2024-01-19  R2.doc
+   19.9 MB  2024-01-19  R3.doc
+  403.3 kB  2024-01-19  R4.docx
+    2.9 MB  2024-01-19  R5.docx
+  665.6 kB  2024-01-19  R6.docx
+   20.0 kB  2024-01-22  Tradisjonsbygg Referanser
+
+'./Arkiv/EC Dahls Eiendom':
+    9.3 kB  2024-09-06  EcDahls Eiendom
+  345.7 MB  2024-09-06  EkstraMatriale/
+    3.3 kB  2024-09-10  Kostnadsoversikt Fjordgata 30
+    2.1 kB  2024-09-06  Leieinntekter
+
+'./Arkiv/EC Dahls Eiendom/EkstraMatriale':
+   30.4 MB  2024-09-06  230601_Fjordgata 30_Forhåndskonferanse_redigert.pdf
+    3.5 MB  2024-09-06  230622 Ombrukskartlegging.pdf
+    2.5 MB  2024-09-06  Fjordgata 30 - Planer PDF.pdf
+    1.7 MB  2024-09-06  Fjordgata 30 - Snitt PDF.pdf
+  480.3 kB  2024-09-06  Fjordgata 30 minilager arealplaner.pdf
+   80.1 kB  2024-09-06  Fjordgata 30 Utjevning.pdf
+    5.7 kB  2024-09-06  fremdriftsplan.xlsx
+    1.2 MB  2024-09-06  Kvalitetsrapport - Laserskanning - Fjordgata 30.pdf
+    1.8 MB  2024-09-06  Snitt A_gravning.pdf
+    2.9 MB  2024-09-06  Tilstandsvurdering Fjordgata 30 - Nivå 1.pdf
+  301.2 MB  2024-09-06  video2_sahaa.mp4
+
+'./Arkiv/Entreprenør Datarom':
+   77.7 MB  2023-08-29  01_Tegninger_Modell/
+   26.6 MB  2023-07-07  230601_Fjordgata 30_Forhåndskonferanse_komprimert.pdf
+    2.5 MB  2023-06-21  Nabovarsel/
+   43.4 MB  2023-10-13  Rammesøknad/
+
+'./Arkiv/Entreprenør Datarom/01_Tegninger_Modell':
+    3.6 MB  2023-07-05  02_Planer/
+    2.5 MB  2023-07-04  03_Snitt/
+    1.0 MB  2023-07-05  04_Fasader/
+   70.7 MB  2023-08-29  IFC-modell/
+
+'./Arkiv/Entreprenør Datarom/01_Tegninger_Modell/02_Planer':
+  924.2 kB  2023-07-03  E-01 - E-07 Planer-eksisterende.pdf
+    2.7 MB  2023-07-05  E-15 - E-21 Planer-planlagt.pdf
+
+'./Arkiv/Entreprenør Datarom/01_Tegninger_Modell/03_Snitt':
+  901.1 kB  2023-07-03  E-08 - E-10 Snitt-eksisterende.pdf
+    1.6 MB  2023-07-04  E-22 - E-24 Snitt-planlagt.pdf
+
+'./Arkiv/Entreprenør Datarom/01_Tegninger_Modell/04_Fasader':
+  401.3 kB  2023-07-05  E-11 - E-14 Fasader-eksisterende.pdf
+  601.0 kB  2023-07-05  E-25 - E-26 - E-29 - E-30 Fasader-planlagt.pdf
+
+'./Arkiv/Entreprenør Datarom/01_Tegninger_Modell/IFC-modell':
+   14.0 MB  2023-08-29  20230929-Fjordgata eksisterende.ifc
+   56.6 MB  2023-08-29  20230929-Fjordgata standard.ifc
+
+'./Arkiv/Entreprenør Datarom/Nabovarsel':
+  434.8 kB  2023-06-21  20230621_Følgebrev nabovarsel.pdf
+  465.7 kB  2023-06-20  230620_Dispssøknad.pdf
+  597.2 kB  2023-06-15  D-01_Situasjonskart.pdf
+   95.7 kB  2023-06-15  D-02_Utomhusplan.pdf
+  346.7 kB  2023-06-21  OPPRISS eksisterende_Vedlegg E.pdf
+  527.1 kB  2023-06-21  OPPRISS planlagt_Vedlegg E.pdf
+
+'./Arkiv/Entreprenør Datarom/Rammesøknad':
+  464.9 kB  2023-06-28  230628 Følgebrev Rammesøknad-arbeidsdokument.pdf
+  480.5 kB  2023-06-29  230629 Følgebrev Rammesøknad-arbeidsdokument.pdf
+  465.5 kB  2023-06-22  B-01_Dispensasjonssøknad.pdf
+  596.3 kB  2023-06-22  D-01_Situasjonskart.pdf
+   96.4 kB  2023-06-22  D-02_Utomhusplan.pdf
+  924.2 kB  2023-07-03  E-01 - E-07 Planer-eksisterende.pdf
+  901.1 kB  2023-07-03  E-08 - E-10 Snitt-eksisterende.pdf
+  401.3 kB  2023-07-05  E-11 - E-14 Fasader-eksisterende.pdf
+    2.7 MB  2023-07-05  E-15 - E-21 Planer-planlagt.pdf
+    1.6 MB  2023-07-04  E-22 - E-24 Snitt-planlagt.pdf
+  601.0 kB  2023-07-05  E-25 - E-26 - E-29 - E-30 Fasader-planlagt.pdf
+  450.8 kB  2023-06-22  F-01_Følgebrev nabovarsel.pdf
+  489.2 kB  2023-07-05  F-02_Følgebrev Rammesøknad.pdf
+    4.6 MB  2023-07-04  F-03_Brannkonsept.pdf
+  897.2 kB  2023-07-05  F-04_Skred- og flomfare.pdf
+  611.2 kB  2023-07-04  F-05_Notat-VA.pdf
+  772.5 kB  2023-07-04  F-06_Notat-El-kraft.pdf
+  178.7 kB  2023-07-03  F-07_Notat-Ventilasjon.pdf
+    8.3 MB  2023-07-05  F-08_Illustrasjoner.pdf
+   99.1 kB  2023-06-22  G-01_Ansvar PRO - Arkitektur.pdf
+  142.8 kB  2023-06-22  G-02_Ansvar PRO - Brann.pdf
+  180.8 kB  2023-06-30  Gjennomføringsplan.pdf
+  102.8 kB  2023-06-28  I-01_Uttalelse riksantikvaren graving.pdf
+  604.8 kB  2023-06-29  I-02_Tilgjengelig slokkevann.pdf
+    6.0 MB  2023-07-04  I-03_Byantikvarens uttalelse.pdf
+   10.4 MB  2023-10-13  Komplettering rammesøknad/
+  464.4 kB  2023-07-06  Søknad om rammetillatelse.pdf
+
+'./Arkiv/Entreprenør Datarom/Rammesøknad/Komplettering rammesøknad':
+  451.7 kB  2023-10-13  B-02_Dispssøknad.pdf
+    8.2 MB  2023-10-13  E-30_Eksisterende godkjente tegninger.pdf
+  480.3 kB  2023-10-13  F-09_Følgebrev komplettering av søknad.pdf
+  615.5 kB  2023-10-13  I-04_Uttalelse Trondheim havn.pdf
+  688.7 kB  2023-10-13  I-05_Uttalelse Byantikvaren.pdf
+
+'./Arkiv/Fase1':
+  828.0 kB  2023-11-22  A20-33 Plan 1. etasje_Uten -1..pdf
+   20.0 MB  2023-11-22  Arkiv/
+
+'./Arkiv/Fase1/Arkiv':
+  788.5 kB  2023-11-22  A20-33 Plan 1. etasje.pdf
+    9.0 MB  2023-11-22  Skjermbilde 2023-11-21 kl. 16.17.40.png
+   10.2 MB  2023-11-22  Skjermbilde 2023-11-21 kl. 16.20.12.png
+
+'./Arkiv/Forprosjekt_2025':
+  971.1 kB  2025-03-20  ARK/
+    7.3 kB  2024-11-11  Chatgpt
+  151.9 MB  2025-11-01  Datarom FG30 2025/
+  466.5 kB  2025-03-04  Dybdekartlegginger og risikoer. OML/
+    4.3 MB  2026-03-30  Eksisterende tegninger /
+  734.3 kB  2025-09-07  enterpriseunderlag
+  411.8 kB  2025-09-07  enterpriseunderlag.docx
+   14.8 kB  2025-06-19  Fjordgata 30 møtereferat
+    9.7 MB  2025-04-28  Fjordgata 30_TBRT_2025_04
+   46.0 MB  2025-01-08  Fjordgata 32 søknader/
+   18.7 kB  2025-04-23  Forprosjekt overordnet plan Q1_2025
+   60.8 kB  2025-03-26  Forprosjekt_Kontrakt_H_L
+   45.9 kB  2025-09-01  Forprosjekt_Kontrakt_HRP_Miljøkartlegging
+  914.9 kB  2025-03-04  Hovedrapport_OML/
+    3.7 kB  2024-11-28  intensjonsavtale kmte kwe
+    3.7 kB  2024-11-25  intensjonsavtale sahaa kwe
+  956.1 kB  2025-10-07  Kontrakt/
+   45.9 kB  2025-09-01  Kopi av Forprosjekt_Kontrakt_HRP_Miljøkartlegging
+  168.8 kB  2025-09-01  Miljøkartlegging/
+   14.5 kB  2025-12-02  Økonomi/
+
+'./Arkiv/Forprosjekt_2025/ARK':
+  836.7 kB  2025-03-20  A20-12 Plan 1. etasje.pdf
+  134.4 kB  2025-01-21  A20-13 Plan 2. etasje.pdf
+
+'./Arkiv/Forprosjekt_2025/Datarom FG30 2025':
+  151.9 MB  2025-08-15  Entrepriseunderlag 2025/
+    3.0 kB  2025-11-01  veiledende gjennomføringsplan
+
+'./Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025':
+    2.0 MB  2025-07-04  Fjordgata30_enterpriseunderlag_Juli2025.pdf
+    1.5 MB  2025-06-27  Vedlegg1_Fjordgata 30, rammetillatelse for hovedombygging.PDF
+    8.5 MB  2025-06-27  Vedlegg2_250626_Tegninger fase 1 og fase 2_Fjordgata 30.pdf
+   14.3 MB  2025-06-27  Vedlegg3_20250527_Interiørkonsept.pdf
+  178.3 kB  2025-06-27  Vedlegg5_ 250423_2. etasje_Fjordgata 30.dwg
+  285.7 kB  2025-06-27  Vedlegg5_ 250423_3. etasje_Fjordgata 30.dwg
+  211.5 kB  2025-06-27  Vedlegg5_ 250423_4. etasje_Fjordgata 30.dwg
+  234.0 kB  2025-06-27  Vedlegg5_ 250423_5. etasje_Fjordgata 30.dwg
+    3.5 MB  2025-06-27  Vedlegg5_250423_1. etasje_Fjordgata 30.dwg
+   15.0 MB  2025-07-04  Vedlegg5_dwg-filer/
+   97.5 MB  2025-08-15  Vedlegg5_ifc-filer/
+    2.9 MB  2025-06-27  Vedlegg6_Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.pdf
+    1.1 MB  2025-06-27  Vedlegg7_RiB Notat Fjordgata 30 130625.pdf
+  460.6 kB  2025-06-27  Vedlegg8_ 02 F 200 20 001 - Plan 2.etg.pdf
+  462.0 kB  2025-06-27  Vedlegg8_ 03 F 200 20 001 - Plan 3.etg.pdf
+  478.8 kB  2025-06-27  Vedlegg8_ 04 F 200 20 001 - Plan 4.etg.pdf
+  505.3 kB  2025-06-27  Vedlegg8_ 05 F 200 20 001 - Plan 5.etg.pdf
+  443.4 kB  2025-06-27  Vedlegg8_ 06T F 200 20 001 - Takplan.pdf
+  462.5 kB  2025-06-27  Vedlegg8_00U F 200 20 001 - Plan U.etg.pdf
+  471.8 kB  2025-06-27  Vedlegg8_01 F 200 20 001 - Plan 1.etg.pdf
+    1.4 MB  2025-06-27  Vedlegg8_F-RAP-001 Fjordgata 30 - Brannteknisk konsept til rammesøknad.pdf
+
+'./Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer':
+  138.4 kB  2025-07-04  Vedlegg5_A20-11 Plan -1. etasje fase 2.dwg
+  258.4 kB  2025-07-04  Vedlegg5_A20-12 Plan 1. etasje fase 2.dwg
+  673.4 kB  2025-07-04  Vedlegg5_A20-13 Plan 2. etasje fase 2.dwg
+  282.8 kB  2025-07-04  Vedlegg5_A20-14 Plan 3. etasje fase 2.dwg
+  672.4 kB  2025-07-04  Vedlegg5_A20-15 Plan 4. etasje fase 2.dwg
+  377.6 kB  2025-07-04  Vedlegg5_A20-16 Plan 5. etasje fase 2.dwg
+    3.0 MB  2025-07-04  Vedlegg5_A20-18 Plan 1. etasje fase 1.dwg
+  161.1 kB  2025-07-04  Vedlegg5_A20-19 Plan 2. etasje fase 1.dwg
+    5.7 MB  2025-07-04  Vedlegg5_A30-12 Snitt A.dwg
+    2.0 MB  2025-07-04  Vedlegg5_A30-13 Snitt B.dwg
+  647.0 kB  2025-07-04  Vedlegg5_A40-26 Fasade Sør.dwg
+    1.1 MB  2025-07-04  Vedlegg5_A40-27 Fasde Nord.dwg
+
+'./Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer':
+   14.0 MB  2025-08-11  IFC_20230929-Fjordgata eksisterende.ifc
+   37.4 MB  2025-08-15  IFC_250812_IFC fase 1.ifc
+   46.0 MB  2025-08-15  IFC_250812_IFC fase 2 .ifc
+
+'./Arkiv/Forprosjekt_2025/Dybdekartlegginger og risikoer. OML':
+   17.3 kB  2025-03-04  Fjordgata 30, risikopunkter.docx
+  449.2 kB  2025-01-03  Schweigaards gate 28 _ pushak.html
+
+'./Arkiv/Forprosjekt_2025/Eksisterende tegninger ':
+    2.2 MB  2025-01-13  25-01-13_Samlet eksi tegninger.pdf
+    2.2 MB  2026-03-30  Kopi av 25-01-13_Samlet eksi tegninger.pdf
+
+'./Arkiv/Forprosjekt_2025/Fjordgata 32 søknader':
+  176.4 kB  2025-01-08  22_81464-1 23_ANKO_Gjennomføringsplan.pdf
+   52.4 kB  2025-01-08  22_81464-1 arealskjema.pdf
+  475.1 kB  2025-01-08  22_81464-1 dispensasjon.pdf
+   39.7 kB  2025-01-08  22_81464-1 eksisterende og nytt areal.pdf
+    3.4 MB  2025-01-08  22_81464-1 fasader, ny.pdf
+  253.4 kB  2025-01-08  22_81464-1 følgebrev.pdf
+  710.6 kB  2025-01-08  22_81464-1 nabovarsel.pdf
+   13.9 MB  2025-01-08  22_81464-1 plantegninger, ny.pdf
+   39.3 kB  2025-01-08  22_81464-1 samtykke fra Arbeidstilsynet.pdf
+    1.0 MB  2025-01-08  22_81464-1 situasjonsplan.pdf
+    3.3 MB  2025-01-08  22_81464-1 snitt, nytt.pdf
+  229.7 kB  2025-01-08  22_81464-1 søknad.pdf
+    5.4 MB  2025-01-08  22_81464-1 uttalelse fra kulturminnemyndigheten.pdf
+  164.3 kB  2025-01-08  22_81464-1 vedleggsopplysninger.pdf
+  315.2 kB  2025-01-08  22_81464-11 Fjordgata 32, saksptotokoll 06.10 1373513_2_1.pdf
+  285.1 kB  2025-01-08  22_81464-12 Fjordgata 32, orientering om politisk vedtak.pdf
+    3.4 MB  2025-01-08  22_81464-6 Fasader.pdf
+    1.1 MB  2025-01-08  22_81464-6 Fjordgata 32, politisk behandling.pdf
+  232.7 kB  2025-01-08  22_81464-6 Plan 1.pdf
+  330.1 kB  2025-01-08  22_81464-6 Plan Kjeller.pdf
+    5.8 MB  2025-01-08  22_81464-6 Planer 2 til tak.pdf
+  246.1 kB  2025-01-08  22_81464-6 Redegjørelse.pdf
+  254.4 kB  2025-01-08  22_81464-6 Redegjørelseetasjehøyder.pdf
+    1.0 MB  2025-01-08  22_81464-6 Situasjonsplan.pdf
+    3.3 MB  2025-01-08  22_81464-6 Snitt.pdf
+  459.7 kB  2025-01-08  22_81464-6 Søknad om dispensasjon.pdf
+
+'./Arkiv/Forprosjekt_2025/Hovedrapport_OML':
+  914.9 kB  2025-03-04  Fjordgata 30, Hovedrapport_OML – rev 04.03.25.docx
+
+'./Arkiv/Forprosjekt_2025/Kontrakt':
+  229.5 kB  2025-09-24  Aktiv Bygg (eksempel)/
+    2.0 kB  2025-10-07  Forutsetninger fase 1
+   12.2 kB  2025-09-25  Forventet tilbudsstruktur
+  712.4 kB  2025-10-06  Ruta/
+
+'./Arkiv/Forprosjekt_2025/Kontrakt/Aktiv Bygg (eksempel)':
+    5.2 kB  2025-09-24  Aktiv Bygg evaluering
+   24.1 kB  2025-09-24  Grønnegata 10. Forslag gjennomføring åpen bok prinsipp.docx
+   37.9 kB  2025-09-24  Grønnegt. 10 - Eksempel på kontraktsformular iht. NS8407.eml
+  115.4 kB  2025-09-24  Kopi av Budsjett Grønnegt 10 30.05.xlsx
+   46.8 kB  2025-09-24  Samspillsavtale. NS 8407.docx
+
+'./Arkiv/Forprosjekt_2025/Kontrakt/Ruta':
+   67.1 kB  2025-10-06  01 Estimat - Fjordgata 30.pdf
+  150.9 kB  2025-10-06  02 Gjennomføring Fase 1.pdf
+   67.3 kB  2025-10-06  03 Estimat rev 1- Fjordgata 30.pdf
+   15.8 kB  2025-10-06  04 Rutas kommenterer om revidert estimat.docx
+   82.0 kB  2025-10-06  05 Ole Morten's spørsmål til Rutas estimat - Fjordgata 30.docx
+    1.0 kB  2025-09-24  Notat
+  328.2 kB  2025-10-06  Utgår. Rutas kommenterer om estimat.docx
+
+'./Arkiv/Forprosjekt_2025/Miljøkartlegging':
+       0 B  2025-09-01  Forprosjekt_Kontrakt_HRP_Miljøkartlegging
+  168.8 kB  2025-09-01  KTR skjema_FG30_miljøkartlegging.pdf
+
+'./Arkiv/Forprosjekt_2025/Økonomi':
+   14.5 kB  2025-12-02  fjordgata30_cashflow_v3.xlsx
+
+'./Arkiv/Investorer':
+    1.0 kB  2024-07-02  Investorer
+
+'./Arkiv/Kostnadsoverslag':
+   77.1 kB  2023-09-05  BRA -arealer.pdf
+   44.7 kB  2023-09-05  BTA-arealer.pdf
+    5.6 kB  2023-10-27  Cash flow
+    3.5 MB  2023-09-18  Consto/
+    2.7 MB  2023-09-05  E-15 - E-21 Planer-planlagt.pdf
+    7.0 kB  2023-09-28  Kostnadsoverslag Mal
+    1.0 kB  2023-11-13  Lønnsomhet
+  577.7 kB  2023-11-13  Riis/
+
+'./Arkiv/Kostnadsoverslag/Consto':
+  203.6 kB  2023-09-08  2023.09.08 Consto presentasjon av kalkyle
+    2.3 MB  2023-09-05  Arkiv/
+   33.5 kB  2023-09-08  Fjordgata 30 kost.odt
+   99.7 kB  2023-09-14  Intensjonsavtale Fjordgata 30.pdf
+  289.2 kB  2023-09-18  kontorapport kjeller.pdf
+  289.9 kB  2023-09-18  kontorapport total kalkyle.pdf
+  290.2 kB  2023-09-18  kontorapport uten kjeller.pdf
+
+'./Arkiv/Kostnadsoverslag/Consto/Arkiv':
+  137.1 kB  2023-09-05  Kalkyleoverslag 2 siffer.pdf
+    2.0 MB  2023-09-05  Oppgaveforståelse med gjennomføringsplan.pdf
+  106.4 kB  2023-09-05  Tilbudsbrev Fjordgata 30.pdf
+
+'./Arkiv/Kostnadsoverslag/Riis':
+  577.7 kB  2023-11-13  Fjordgata_30_estimat.pdf
+
+'./Arkiv/Leietakere':
+    1.0 kB  2023-08-30  Potensielle leietakere
+
+'./Arkiv/Modell':
+   56.6 MB  2023-08-29  20230929-Fjordgata standard.ifc
+    3.1 GB  2023-03-06  Punktsky_Segmentert/
+
+'./Arkiv/Modell/Punktsky_Segmentert':
+  609.6 MB  2023-03-06  Fjordgata30_10mm_1etg.e57
+  493.1 MB  2023-03-06  Fjordgata30_10mm_2etg.e57
+  457.7 MB  2023-03-06  Fjordgata30_10mm_3etg.e57
+  427.2 MB  2023-03-06  Fjordgata30_10mm_4etg.e57
+  345.0 MB  2023-03-06  Fjordgata30_10mm_5etg.e57
+  282.4 MB  2023-03-06  Fjordgata30_10mm_UB.e57
+  515.2 MB  2023-03-06  Fjordgata30_10mm_Uetg.e57
+
+'./Arkiv/Pressekonf Kulturminnefondet':
+    2.2 kB  2024-04-12  chatgpt
+
+'./Arkiv/Prospekt':
+    4.9 MB  2023-08-07  Prospekt utkast 2023.08.07/
+   38.1 MB  2023-08-15  Prospekt utkast 2023.08.15/
+   34.8 MB  2023-08-18  Prospekt utkast 2023.08.18/
+   33.7 MB  2023-08-22  Prospekt utkast 2023.08.22/
+   27.9 kB  2023-08-22  Tekst til prospekt
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.07':
+  368.2 kB  2023-08-07  Kodeverket_Invitasjon.pdf
+    4.5 MB  2023-08-07  Kodeverket_Prospekt.pdf
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.15':
+    6.1 kB  2023-08-15  .DS_Store
+   34.9 MB  2023-08-15  Høy oppløsning/
+    3.3 MB  2023-08-15  Lav oppløsning/
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.15/Høy oppløsning':
+    6.1 kB  2023-08-15  .DS_Store
+    1.1 MB  2023-08-15  Kodeverket_invitasjon_vol1.pdf
+   16.9 MB  2023-08-15  Kodeverket_prospekt_dobbeltsider.pdf
+   16.9 MB  2023-08-15  Kodeverket_prospekt_enkeltsider.pdf
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.15/Lav oppløsning':
+    6.1 kB  2023-08-15  .DS_Store
+    3.3 MB  2023-08-15  Kodeverket_prospekt_liten.pdf
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.18':
+    1.1 MB  2023-08-15  Kodeverket_invitasjon_vol1.pdf
+   16.9 MB  2023-08-18  Kodeverket_prospekt_dobbeltsider.pdf
+   16.9 MB  2023-08-18  Kodeverket_prospekt_enkeltsider1.pdf
+
+'./Arkiv/Prospekt/Prospekt utkast 2023.08.22':
+   16.9 MB  2023-08-22  Kodeverket_enkeltsider1.pdf
+   16.9 MB  2023-08-22  Kodeverket_prospekt_dobbeltsider1.pdf
+
+'./Arkiv/Referat':
+    1.0 kB  2023-01-03  2022.01.03 Ole Morten tilstandsvurdering tilbud
+  124.1 kB  2023-01-03  2022.11.14 Møtereferat møte med Byantikvar.pdf
+   68.3 kB  2023-01-04  2022.12.20 Byantikvar uttalelse.pdf
+    4.6 kB  2023-01-04  2023.01.04 Tilsvar brannvesenet
+    2.1 kB  2023-02-16  2023.02.16 Presentasjon av tilstandsvurdering
+    2.2 kB  2023-02-17  2023.02.17 Planlegge fremdrift
+    1.0 kB  2023-04-13  2023.04.13 SAHAA FG30
+    2.9 kB  2023-05-10  2023.05.08 Innspill fra Mats HRP
+    1.3 MB  2023-05-10  2023.05.10 Innspill fra fag
+    3.8 kB  2023-06-05  2023.06.02 Forhåndskonferanse Eiriks notater
+  178.1 kB  2023-06-02  2023.06.02 Mats Riksantikvaren.pdf
+  809.9 kB  2023-06-21  2023.06.21 Braa og Sørvaag
+    1.0 MB  2023-06-21  2023.06.21 Consto
+    1.1 MB  2023-06-21  2023.06.21 Syllstokken
+    1.0 kB  2023-06-21  2023.06.21 Tradisjonsbygg
+    3.3 kB  2023-07-07  2023.07.06 Mail til entreprenører
+    1.0 kB  2023-08-16  2023.08.16 Statusmøte
+    1.8 MB  2023-09-14  2023.09.14 Consto oppfølging
+    2.1 kB  2023-11-28  2023.11.28 Fase 1 møte
+    1.0 kB  2023-12-04  2023.12.04 Riis prep
+    1.1 kB  2024-01-08  2024.01.08 Branntilsyn prep
+    1.0 kB  2024-02-17  2024.02.17 Byantikvaren
+    2.3 kB  2024-04-18  2024.04.08 Anmodning støtte Brannvesenet
+    1.1 kB  2024-04-08  2024.04.08 Forutsetninger for laster
+
+'./Arkiv/Ventliasjon':
+  103.2 kB  2023-12-08  1etgVentilasjon.png
+   58.8 kB  2023-12-08  2etgVentilasjon.png
+    4.1 MB  2023-12-08  IMG_20231208_103335.jpg
+    3.8 MB  2023-12-08  IMG_20231208_103347.jpg
+    4.3 MB  2023-12-08  IMG_20231208_103357.jpg
+    4.1 MB  2023-12-08  IMG_20231208_103412.jpg
+    2.4 MB  2023-12-08  IMG_20231208_110624.jpg
+    1.5 MB  2023-12-08  IMG_20231208_110749.jpg
+    1.2 MB  2023-12-08  IMG_20231208_110812.jpg
+    1.3 MB  2023-12-08  IMG_20231208_110828.jpg
+    1.9 MB  2023-12-08  IMG_20231208_110847.jpg
+    1.4 MB  2023-12-08  IMG_20231208_110904.jpg
+    1.8 MB  2023-12-08  IMG_20231208_110937.jpg
+    1.8 MB  2023-12-08  IMG_20231208_111002.jpg
+    1.7 MB  2023-12-08  IMG_20231208_111017.jpg
+    1.7 MB  2023-12-08  IMG_20231208_111127.jpg
+    1.8 MB  2023-12-08  IMG_20231208_111148.jpg
+    1.3 MB  2023-12-08  IMG_20231208_111258.jpg
+    2.3 MB  2023-12-08  IMG_20231208_111759.jpg
+    4.6 kB  2023-12-08  VENTILASJON
+
+'./Bilder':
+  446.8 MB  2023-01-26  HRP AS/
+   23.8 MB  2026-06-26  Kristian/
+  741.7 MB  2026-06-18  processed/
+   28.3 MB  2023-12-11  Rambøll/
+       0 B  2023-12-14  Riis/
+   82.1 MB  2023-06-05  SAAHA/
+
+'./Bilder/HRP AS':
+  446.8 MB  2023-01-26  Mats/
+
+'./Bilder/HRP AS/Mats':
+   97.5 MB  2023-01-12  1 etg/
+  306.6 MB  2023-01-26  Under brygga/
+   42.7 MB  2023-01-16  Underetasje/
+
+'./Bilder/HRP AS/Mats/1 etg':
+    3.0 MB  2023-01-12  20230112_103710.jpg
+    2.5 MB  2023-01-12  20230112_103716.jpg
+    3.0 MB  2023-01-12  20230112_103732.jpg
+    2.8 MB  2023-01-12  20230112_103741.jpg
+    3.0 MB  2023-01-12  20230112_103749.jpg
+    3.0 MB  2023-01-12  20230112_103803.jpg
+    3.4 MB  2023-01-12  20230112_103818.jpg
+    3.1 MB  2023-01-12  20230112_103823.jpg
+    3.5 MB  2023-01-12  20230112_103905.jpg
+    3.0 MB  2023-01-12  20230112_103914.jpg
+    2.8 MB  2023-01-12  20230112_103918.jpg
+    2.9 MB  2023-01-12  20230112_103927.jpg
+    2.6 MB  2023-01-12  20230112_103944.jpg
+    2.7 MB  2023-01-12  20230112_103952.jpg
+    3.1 MB  2023-01-12  20230112_104853.jpg
+    2.4 MB  2023-01-12  20230112_104901.jpg
+    2.8 MB  2023-01-12  20230112_104912.jpg
+    2.9 MB  2023-01-12  20230112_104917.jpg
+    3.2 MB  2023-01-12  20230112_105702.jpg
+    3.3 MB  2023-01-12  20230112_105706.jpg
+    3.3 MB  2023-01-12  20230112_105713.jpg
+    2.2 MB  2023-01-12  20230112_105734.jpg
+    3.5 MB  2023-01-12  20230112_112515.jpg
+    3.2 MB  2023-01-12  20230112_123537.jpg
+    3.5 MB  2023-01-12  20230112_123556.jpg
+    3.0 MB  2023-01-12  20230112_123606.jpg
+    2.9 MB  2023-01-12  20230112_123614.jpg
+    3.5 MB  2023-01-12  20230112_123719.jpg
+    3.3 MB  2023-01-12  20230112_123736.jpg
+    3.2 MB  2023-01-12  20230112_123739.jpg
+    3.5 MB  2023-01-12  20230112_125042.jpg
+    3.3 MB  2023-01-12  20230112_125046.jpg
+
+'./Bilder/HRP AS/Mats/Under brygga':
+    3.9 MB  2023-01-26  20230126_125818.jpg
+    3.6 MB  2023-01-26  20230126_125823.jpg
+    3.3 MB  2023-01-26  20230126_125835.jpg
+    3.2 MB  2023-01-26  20230126_125838.jpg
+    4.0 MB  2023-01-26  20230126_125905.jpg
+    4.0 MB  2023-01-26  20230126_130001.jpg
+    3.8 MB  2023-01-26  20230126_130008.jpg
+    3.3 MB  2023-01-26  20230126_130019.jpg
+    2.9 MB  2023-01-26  20230126_130025.jpg
+    3.6 MB  2023-01-26  20230126_130028.jpg
+    3.7 MB  2023-01-26  20230126_130037.jpg
+    3.7 MB  2023-01-26  20230126_130056.jpg
+    3.7 MB  2023-01-26  20230126_130106.jpg
+    3.7 MB  2023-01-26  20230126_130116.jpg
+    3.8 MB  2023-01-26  20230126_130127.jpg
+    3.3 MB  2023-01-26  20230126_130132.jpg
+    3.4 MB  2023-01-26  20230126_130139.jpg
+    3.0 MB  2023-01-26  20230126_130151.jpg
+    3.2 MB  2023-01-26  20230126_130241.jpg
+    3.8 MB  2023-01-26  20230126_130246.jpg
+    3.8 MB  2023-01-26  20230126_130248.jpg
+    3.7 MB  2023-01-26  20230126_130250.jpg
+    2.8 MB  2023-01-26  20230126_130304.jpg
+    3.4 MB  2023-01-26  20230126_130510.jpg
+    2.7 MB  2023-01-26  20230126_130514.jpg
+    2.9 MB  2023-01-26  20230126_130518.jpg
+    2.3 MB  2023-01-26  20230126_130545.jpg
+    2.5 MB  2023-01-26  20230126_130551.jpg
+    3.0 MB  2023-01-26  20230126_130600.jpg
+    2.9 MB  2023-01-26  20230126_130605.jpg
+    2.6 MB  2023-01-26  20230126_130612.jpg
+    3.0 MB  2023-01-26  20230126_130624.jpg
+    2.8 MB  2023-01-26  20230126_130641.jpg
+    2.9 MB  2023-01-26  20230126_130656.jpg
+    4.5 MB  2023-01-26  20230126_130743.jpg
+    4.9 MB  2023-01-26  20230126_130748.jpg
+    5.4 MB  2023-01-26  20230126_130756.jpg
+    4.7 MB  2023-01-26  20230126_130811.jpg
+    4.3 MB  2023-01-26  20230126_130831.jpg
+    2.8 MB  2023-01-26  20230126_130835.jpg
+    3.9 MB  2023-01-26  20230126_130841.jpg
+    3.0 MB  2023-01-26  20230126_130856.jpg
+    4.3 MB  2023-01-26  20230126_130908.jpg
+    4.1 MB  2023-01-26  20230126_130913.jpg
+    4.7 MB  2023-01-26  20230126_130929.jpg
+    4.5 MB  2023-01-26  20230126_130934.jpg
+    4.5 MB  2023-01-26  20230126_130950.jpg
+    3.4 MB  2023-01-26  20230126_131010.jpg
+    3.2 MB  2023-01-26  20230126_131015.jpg
+    4.5 MB  2023-01-26  20230126_131030.jpg
+    3.6 MB  2023-01-26  20230126_131036.jpg
+    4.1 MB  2023-01-26  20230126_131049.jpg
+    3.7 MB  2023-01-26  20230126_131210.jpg
+    3.8 MB  2023-01-26  20230126_131216.jpg
+    4.3 MB  2023-01-26  20230126_131230.jpg
+    4.0 MB  2023-01-26  20230126_131249.jpg
+    4.1 MB  2023-01-26  20230126_131257.jpg
+    3.8 MB  2023-01-26  20230126_131301.jpg
+    4.5 MB  2023-01-26  20230126_131305.jpg
+    3.5 MB  2023-01-26  20230126_131314.jpg
+    3.8 MB  2023-01-26  20230126_131325.jpg
+    3.2 MB  2023-01-26  20230126_131342.jpg
+    3.4 MB  2023-01-26  20230126_131351.jpg
+    4.2 MB  2023-01-26  20230126_131355.jpg
+    4.4 MB  2023-01-26  20230126_131357.jpg
+    3.3 MB  2023-01-26  20230126_131404.jpg
+    3.5 MB  2023-01-26  20230126_131409.jpg
+    3.9 MB  2023-01-26  20230126_131418.jpg
+    3.9 MB  2023-01-26  20230126_131444.jpg
+    3.9 MB  2023-01-26  20230126_131518.jpg
+    3.5 MB  2023-01-26  20230126_131525.jpg
+    3.7 MB  2023-01-26  20230126_131536.jpg
+    3.6 MB  2023-01-26  20230126_131554.jpg
+    3.9 MB  2023-01-26  20230126_131609.jpg
+    4.1 MB  2023-01-26  20230126_131638.jpg
+    4.2 MB  2023-01-26  20230126_131645.jpg
+    3.7 MB  2023-01-26  20230126_131701.jpg
+    3.6 MB  2023-01-26  20230126_131708.jpg
+    3.2 MB  2023-01-26  20230126_141311.jpg
+    3.8 MB  2023-01-26  20230126_141320.jpg
+    2.7 MB  2023-01-26  20230126_142525.jpg
+    2.3 MB  2023-01-26  20230126_142530.jpg
+    2.2 MB  2023-01-26  20230126_142545.jpg
+    2.0 MB  2023-01-26  20230126_142558.jpg
+    2.1 MB  2023-01-26  20230126_142611.jpg
+    2.3 MB  2023-01-26  20230126_151113.jpg
+
+'./Bilder/HRP AS/Mats/Underetasje':
+    3.4 MB  2023-01-16  20230116_110003.jpg
+    3.3 MB  2023-01-16  20230116_110007.jpg
+    3.4 MB  2023-01-16  20230116_110032.jpg
+    2.2 MB  2023-01-16  20230116_112332.jpg
+    3.0 MB  2023-01-16  20230116_112337.jpg
+    3.3 MB  2023-01-16  20230116_112343.jpg
+    4.2 MB  2023-01-16  20230116_112350.jpg
+    3.8 MB  2023-01-16  20230116_112356.jpg
+    2.5 MB  2023-01-16  20230116_112402.jpg
+    1.9 MB  2023-01-16  20230116_112540.jpg
+    1.8 MB  2023-01-16  20230116_112558.jpg
+    2.3 MB  2023-01-16  20230116_112618.jpg
+    2.4 MB  2023-01-16  20230116_112726.jpg
+    1.9 MB  2023-01-16  20230116_112811.jpg
+    1.5 MB  2023-01-16  20230116_112834.jpg
+    2.1 MB  2023-01-16  20230116_112851.jpg
+
+'./Bilder/Kristian':
+    3.0 MB  2026-06-26  FG30_Bilder_2026_05_24_ Fordelingsskap andre etasje.jpg
+    3.4 MB  2026-06-26  FG30_Bilder_2026_05_24_ Merket kabel til Kodeworks.jpg
+    2.9 MB  2026-06-26  FG30_Bilder_2026_05_24_ Regulator til venstre vifte i fjerde.jpg
+    2.7 MB  2026-06-26  FG30_Bilder_2026_05_24_ Stikk til h vifte.jpg
+    2.5 MB  2026-06-26  FG30_Bilder_2026_05_24_ Stikk til v vifte.jpg
+    3.2 MB  2026-06-26  FG30_Bilder_2026_05_24_ Strøm til vifter i fjerde etasje.jpg
+    2.8 MB  2026-06-26  FG30_Bilder_2026_05_24_ Strømførende kabel til Kodeworks.jpg
+    3.3 MB  2026-06-26  FG30_Bilder_2026_05_24_Plenty kabler i butikk første etasje.jpg
+
+'./Bilder/processed':
+  164.5 kB  2026-06-18  20201228_121146.jpg
+  184.9 kB  2026-06-18  20221020_050156.jpg
+  165.6 kB  2026-06-18  20221020_050220.jpg
+  303.9 kB  2026-06-18  20221103_022936.jpg
+  287.8 kB  2026-06-18  20221107_034938.jpg
+  564.7 kB  2026-06-18  20221116_230620.jpg
+  576.0 kB  2026-06-18  20221116_230622.jpg
+  597.4 kB  2026-06-18  20221116_230622_001.jpg
+  570.5 kB  2026-06-18  20221116_230622_002.jpg
+  583.1 kB  2026-06-18  20221116_230622_003.jpg
+  673.4 kB  2026-06-18  20221116_230626.jpg
+  578.2 kB  2026-06-18  20221116_230626_001.jpg
+  570.4 kB  2026-06-18  20221116_230628.jpg
+  582.8 kB  2026-06-18  20221116_230628_001.jpg
+  579.7 kB  2026-06-18  20221116_230630.jpg
+  576.3 kB  2026-06-18  20221116_230630_001.jpg
+  603.7 kB  2026-06-18  20221116_230632.jpg
+  606.7 kB  2026-06-18  20221116_230634.jpg
+  587.5 kB  2026-06-18  20221116_230634_001.jpg
+  598.0 kB  2026-06-18  20221116_230636.jpg
+  598.6 kB  2026-06-18  20221116_230636_001.jpg
+  599.1 kB  2026-06-18  20221116_230638.jpg
+  625.2 kB  2026-06-18  20221116_230638_001.jpg
+  640.7 kB  2026-06-18  20221116_230640.jpg
+  623.2 kB  2026-06-18  20221116_230640_001.jpg
+  589.4 kB  2026-06-18  20221116_230640_002.jpg
+  633.2 kB  2026-06-18  20221116_230642.jpg
+  663.5 kB  2026-06-18  20221116_230642_001.jpg
+  562.3 kB  2026-06-18  20221116_230642_002.jpg
+  573.4 kB  2026-06-18  20221208_001158.jpg
+  614.0 kB  2026-06-18  20221208_001200.jpg
+  610.9 kB  2026-06-18  20221208_001202.jpg
+  634.8 kB  2026-06-18  20221208_001202_001.jpg
+  633.7 kB  2026-06-18  20221208_001204.jpg
+  669.6 kB  2026-06-18  20221208_001204_001.jpg
+  631.2 kB  2026-06-18  20221208_001206.jpg
+  619.6 kB  2026-06-18  20221208_001206_001.jpg
+  636.0 kB  2026-06-18  20221208_001208.jpg
+  619.0 kB  2026-06-18  20221208_001210.jpg
+  555.8 kB  2026-06-18  20221208_001212.jpg
+  623.9 kB  2026-06-18  20221208_001212_001.jpg
+  670.8 kB  2026-06-18  20221208_001214.jpg
+  648.1 kB  2026-06-18  20221208_001216.jpg
+  615.7 kB  2026-06-18  20221208_001216_001.jpg
+  549.3 kB  2026-06-18  20221208_001220.jpg
+  553.4 kB  2026-06-18  20221208_001222.jpg
+  572.4 kB  2026-06-18  20221208_001222_001.jpg
+  577.7 kB  2026-06-18  20221208_001224.jpg
+  629.9 kB  2026-06-18  20221208_001224_001.jpg
+  544.3 kB  2026-06-18  20221208_001228.jpg
+  549.1 kB  2026-06-18  20221208_001228_001.jpg
+  555.2 kB  2026-06-18  20221208_001230.jpg
+  525.3 kB  2026-06-18  20221208_001230_001.jpg
+  655.6 kB  2026-06-18  20221208_001234.jpg
+  626.8 kB  2026-06-18  20221208_001236.jpg
+  636.7 kB  2026-06-18  20221208_001236_001.jpg
+  624.5 kB  2026-06-18  20221208_001238.jpg
+  636.6 kB  2026-06-18  20221208_001238_001.jpg
+  634.9 kB  2026-06-18  20221208_001240.jpg
+  609.5 kB  2026-06-18  20221208_001242.jpg
+  564.2 kB  2026-06-18  20221208_001242_001.jpg
+  564.0 kB  2026-06-18  20221208_001244.jpg
+  611.5 kB  2026-06-18  20221208_001244_001.jpg
+  565.5 kB  2026-06-18  20221208_001244_002.jpg
+  587.2 kB  2026-06-18  20221208_001246.jpg
+  594.4 kB  2026-06-18  20221208_001248.jpg
+  518.5 kB  2026-06-18  20230112_015734.jpg
+  475.5 kB  2026-06-18  20230112_101228.jpg
+  488.8 kB  2026-06-18  20230112_101231.jpg
+  561.8 kB  2026-06-18  20230112_101239.jpg
+  425.3 kB  2026-06-18  20230112_101249.jpg
+  486.2 kB  2026-06-18  20230112_101259.jpg
+  459.5 kB  2026-06-18  20230112_101300.jpg
+  443.6 kB  2026-06-18  20230112_101305.jpg
+  439.9 kB  2026-06-18  20230112_101308.jpg
+  481.6 kB  2026-06-18  20230112_101411.jpg
+  580.6 kB  2026-06-18  20230112_101413.jpg
+  372.7 kB  2026-06-18  20230112_101431.jpg
+  516.8 kB  2026-06-18  20230112_101549.jpg
+  468.8 kB  2026-06-18  20230112_101554.jpg
+  517.4 kB  2026-06-18  20230112_101556.jpg
+  554.7 kB  2026-06-18  20230112_101608.jpg
+  583.0 kB  2026-06-18  20230112_101612.jpg
+  479.1 kB  2026-06-18  20230112_101621.jpg
+  567.2 kB  2026-06-18  20230112_101628.jpg
+  497.6 kB  2026-06-18  20230112_101632.jpg
+  485.2 kB  2026-06-18  20230112_101638.jpg
+  547.1 kB  2026-06-18  20230112_101646.jpg
+  547.9 kB  2026-06-18  20230112_101655.jpg
+  498.6 kB  2026-06-18  20230112_101715.jpg
+  507.3 kB  2026-06-18  20230112_101719.jpg
+  429.6 kB  2026-06-18  20230112_101722.jpg
+  505.1 kB  2026-06-18  20230112_101728.jpg
+  563.6 kB  2026-06-18  20230112_101730.jpg
+  512.5 kB  2026-06-18  20230112_101742.jpg
+  710.4 kB  2026-06-18  20230112_101748.jpg
+  683.8 kB  2026-06-18  20230112_101749.jpg
+  551.0 kB  2026-06-18  20230112_101752.jpg
+  476.4 kB  2026-06-18  20230112_101758.jpg
+  525.2 kB  2026-06-18  20230112_101813.jpg
+  476.3 kB  2026-06-18  20230112_101822.jpg
+  478.5 kB  2026-06-18  20230112_101825.jpg
+  474.5 kB  2026-06-18  20230112_101833.jpg
+  626.8 kB  2026-06-18  20230112_101841.jpg
+  562.1 kB  2026-06-18  20230112_101845.jpg
+  589.7 kB  2026-06-18  20230112_101852.jpg
+  584.5 kB  2026-06-18  20230112_101858.jpg
+  570.9 kB  2026-06-18  20230112_101900.jpg
+  546.5 kB  2026-06-18  20230112_101902.jpg
+  603.5 kB  2026-06-18  20230112_101911.jpg
+  560.8 kB  2026-06-18  20230112_101915.jpg
+  616.9 kB  2026-06-18  20230112_101921.jpg
+  603.3 kB  2026-06-18  20230112_101929.jpg
+  552.3 kB  2026-06-18  20230112_101934.jpg
+  573.5 kB  2026-06-18  20230112_101936.jpg
+  574.0 kB  2026-06-18  20230112_102215.jpg
+  574.7 kB  2026-06-18  20230112_102216.jpg
+  587.6 kB  2026-06-18  20230112_103710.jpg
+  559.1 kB  2026-06-18  20230112_103717.jpg
+  580.9 kB  2026-06-18  20230112_103732.jpg
+  538.9 kB  2026-06-18  20230112_103742.jpg
+  549.5 kB  2026-06-18  20230112_103750.jpg
+  561.9 kB  2026-06-18  20230112_103803.jpg
+  576.3 kB  2026-06-18  20230112_103818.jpg
+  522.2 kB  2026-06-18  20230112_103823.jpg
+  579.8 kB  2026-06-18  20230112_103905.jpg
+  640.0 kB  2026-06-18  20230112_103914.jpg
+  602.7 kB  2026-06-18  20230112_103918.jpg
+  585.2 kB  2026-06-18  20230112_103927.jpg
+  540.0 kB  2026-06-18  20230112_103944.jpg
+  536.9 kB  2026-06-18  20230112_103952.jpg
+  496.6 kB  2026-06-18  20230112_104115.jpg
+  487.2 kB  2026-06-18  20230112_104118.jpg
+  529.2 kB  2026-06-18  20230112_104120.jpg
+  493.0 kB  2026-06-18  20230112_104129.jpg
+  515.3 kB  2026-06-18  20230112_104133.jpg
+  441.8 kB  2026-06-18  20230112_104136.jpg
+  400.2 kB  2026-06-18  20230112_104140.jpg
+  488.2 kB  2026-06-18  20230112_104147.jpg
+  461.8 kB  2026-06-18  20230112_104153.jpg
+  423.5 kB  2026-06-18  20230112_104200.jpg
+  467.6 kB  2026-06-18  20230112_104202.jpg
+  453.6 kB  2026-06-18  20230112_104208.jpg
+  416.0 kB  2026-06-18  20230112_104211.jpg
+  599.3 kB  2026-06-18  20230112_104214.jpg
+  586.5 kB  2026-06-18  20230112_104219.jpg
+  454.6 kB  2026-06-18  20230112_104220.jpg
+  550.3 kB  2026-06-18  20230112_104222.jpg
+  461.0 kB  2026-06-18  20230112_104226.jpg
+  586.2 kB  2026-06-18  20230112_104228.jpg
+  635.1 kB  2026-06-18  20230112_104231.jpg
+  587.2 kB  2026-06-18  20230112_104236.jpg
+  482.2 kB  2026-06-18  20230112_104240.jpg
+  508.6 kB  2026-06-18  20230112_104252.jpg
+  549.6 kB  2026-06-18  20230112_104258.jpg
+  433.8 kB  2026-06-18  20230112_104300.jpg
+  464.4 kB  2026-06-18  20230112_104306.jpg
+  465.4 kB  2026-06-18  20230112_104309.jpg
+  556.0 kB  2026-06-18  20230112_104311.jpg
+  568.6 kB  2026-06-18  20230112_104327.jpg
+  470.8 kB  2026-06-18  20230112_104338.jpg
+  428.5 kB  2026-06-18  20230112_104341.jpg
+  431.3 kB  2026-06-18  20230112_104346.jpg
+  590.5 kB  2026-06-18  20230112_104853.jpg
+  503.3 kB  2026-06-18  20230112_104901.jpg
+  538.9 kB  2026-06-18  20230112_104912.jpg
+  554.0 kB  2026-06-18  20230112_104918.jpg
+  546.8 kB  2026-06-18  20230112_105702.jpg
+  546.5 kB  2026-06-18  20230112_105706.jpg
+  555.3 kB  2026-06-18  20230112_105713.jpg
+  587.8 kB  2026-06-18  20230112_111459.jpg
+  509.2 kB  2026-06-18  20230112_111501.jpg
+  440.8 kB  2026-06-18  20230112_111503.jpg
+  453.7 kB  2026-06-18  20230112_111508.jpg
+  485.3 kB  2026-06-18  20230112_111513.jpg
+  664.9 kB  2026-06-18  20230112_111522.jpg
+  672.8 kB  2026-06-18  20230112_111526.jpg
+  561.9 kB  2026-06-18  20230112_111528.jpg
+  581.8 kB  2026-06-18  20230112_111530.jpg
+  552.5 kB  2026-06-18  20230112_111531.jpg
+  621.6 kB  2026-06-18  20230112_111533.jpg
+  525.8 kB  2026-06-18  20230112_111536.jpg
+  612.3 kB  2026-06-18  20230112_111543.jpg
+  428.5 kB  2026-06-18  20230112_111548.jpg
+  489.1 kB  2026-06-18  20230112_111552.jpg
+  500.0 kB  2026-06-18  20230112_111610.jpg
+  455.0 kB  2026-06-18  20230112_111613.jpg
+  432.3 kB  2026-06-18  20230112_111617.jpg
+  464.2 kB  2026-06-18  20230112_111620.jpg
+  474.0 kB  2026-06-18  20230112_111628.jpg
+  549.3 kB  2026-06-18  20230112_111634.jpg
+  526.2 kB  2026-06-18  20230112_111635.jpg
+  523.5 kB  2026-06-18  20230112_111653.jpg
+  513.8 kB  2026-06-18  20230112_111708.jpg
+  421.1 kB  2026-06-18  20230112_112516.jpg
+  651.8 kB  2026-06-18  20230112_123537.jpg
+  662.0 kB  2026-06-18  20230112_123557.jpg
+  668.5 kB  2026-06-18  20230112_123606.jpg
+  671.7 kB  2026-06-18  20230112_123614.jpg
+  673.4 kB  2026-06-18  20230112_123618.jpg
+  687.9 kB  2026-06-18  20230112_123621.jpg
+  669.5 kB  2026-06-18  20230112_123630.jpg
+  636.8 kB  2026-06-18  20230112_123632.jpg
+  550.0 kB  2026-06-18  20230112_123636.jpg
+  561.7 kB  2026-06-18  20230112_123638.jpg
+  477.2 kB  2026-06-18  20230112_123640.jpg
+  708.6 kB  2026-06-18  20230112_123643.jpg
+  649.4 kB  2026-06-18  20230112_123651.jpg
+  666.6 kB  2026-06-18  20230112_123652.jpg
+  532.7 kB  2026-06-18  20230112_123655.jpg
+  686.4 kB  2026-06-18  20230112_123701.jpg
+  701.3 kB  2026-06-18  20230112_123701_001.jpg
+  683.2 kB  2026-06-18  20230112_123704.jpg
+  536.3 kB  2026-06-18  20230112_123706.jpg
+  631.4 kB  2026-06-18  20230112_123716.jpg
+  655.2 kB  2026-06-18  20230112_123719.jpg
+  664.1 kB  2026-06-18  20230112_123731.jpg
+  650.7 kB  2026-06-18  20230112_123736.jpg
+  644.8 kB  2026-06-18  20230112_123739.jpg
+  565.6 kB  2026-06-18  20230112_123742.jpg
+  575.1 kB  2026-06-18  20230112_123744.jpg
+  675.0 kB  2026-06-18  20230112_123748.jpg
+  668.5 kB  2026-06-18  20230112_123749.jpg
+  404.9 kB  2026-06-18  20230112_123755.jpg
+  587.5 kB  2026-06-18  20230112_123758.jpg
+  519.3 kB  2026-06-18  20230112_123801.jpg
+  468.9 kB  2026-06-18  20230112_123804.jpg
+  522.3 kB  2026-06-18  20230112_123807.jpg
+  443.1 kB  2026-06-18  20230112_123810.jpg
+  465.7 kB  2026-06-18  20230112_123820.jpg
+  521.8 kB  2026-06-18  20230112_123822.jpg
+  437.4 kB  2026-06-18  20230112_123824.jpg
+  633.4 kB  2026-06-18  20230112_123829.jpg
+  602.7 kB  2026-06-18  20230112_123831.jpg
+  574.7 kB  2026-06-18  20230112_124701.jpg
+  520.7 kB  2026-06-18  20230112_124706.jpg
+  647.3 kB  2026-06-18  20230112_124709.jpg
+  584.1 kB  2026-06-18  20230112_124713.jpg
+  563.0 kB  2026-06-18  20230112_124716.jpg
+  661.7 kB  2026-06-18  20230112_124720.jpg
+  676.4 kB  2026-06-18  20230112_124738.jpg
+  629.6 kB  2026-06-18  20230112_124741.jpg
+  508.3 kB  2026-06-18  20230112_124744.jpg
+  603.9 kB  2026-06-18  20230112_124750.jpg
+  506.4 kB  2026-06-18  20230112_124753.jpg
+  621.2 kB  2026-06-18  20230112_124755.jpg
+  436.9 kB  2026-06-18  20230112_124806.jpg
+  650.8 kB  2026-06-18  20230112_124808.jpg
+  620.6 kB  2026-06-18  20230112_124813.jpg
+  623.0 kB  2026-06-18  20230112_124815.jpg
+  606.7 kB  2026-06-18  20230112_124821.jpg
+  569.9 kB  2026-06-18  20230112_124825.jpg
+  479.5 kB  2026-06-18  20230112_125042.jpg
+  537.4 kB  2026-06-18  20230112_125046.jpg
+  616.4 kB  2026-06-18  20230112_125829.jpg
+  644.1 kB  2026-06-18  20230112_125830.jpg
+  507.5 kB  2026-06-18  20230112_125833.jpg
+  512.1 kB  2026-06-18  20230112_125836.jpg
+  608.6 kB  2026-06-18  20230112_125838.jpg
+  642.9 kB  2026-06-18  20230112_125840.jpg
+  643.5 kB  2026-06-18  20230112_125842.jpg
+  635.3 kB  2026-06-18  20230112_125849.jpg
+  618.2 kB  2026-06-18  20230112_125852.jpg
+  616.7 kB  2026-06-18  20230112_125902.jpg
+  630.3 kB  2026-06-18  20230112_125904.jpg
+  733.6 kB  2026-06-18  20230112_125928.jpg
+  739.0 kB  2026-06-18  20230112_125929.jpg
+  602.1 kB  2026-06-18  20230112_125935.jpg
+  636.5 kB  2026-06-18  20230112_125945.jpg
+  556.8 kB  2026-06-18  20230112_125949.jpg
+  643.1 kB  2026-06-18  20230112_125955.jpg
+  675.1 kB  2026-06-18  20230112_130014.jpg
+  653.0 kB  2026-06-18  20230112_130019.jpg
+  588.6 kB  2026-06-18  20230112_130022.jpg
+  657.0 kB  2026-06-18  20230112_130025.jpg
+  641.6 kB  2026-06-18  20230112_130028.jpg
+  546.4 kB  2026-06-18  20230112_130031.jpg
+  661.9 kB  2026-06-18  20230112_130040.jpg
+  634.2 kB  2026-06-18  20230112_130057.jpg
+  634.1 kB  2026-06-18  20230112_130057_001.jpg
+  598.5 kB  2026-06-18  20230112_130102.jpg
+  440.9 kB  2026-06-18  20230112_132634.jpg
+  579.3 kB  2026-06-18  20230112_132637.jpg
+  456.5 kB  2026-06-18  20230112_132642.jpg
+  462.2 kB  2026-06-18  20230112_132647.jpg
+  425.1 kB  2026-06-18  20230112_132650.jpg
+  461.2 kB  2026-06-18  20230112_132652.jpg
+  547.8 kB  2026-06-18  20230112_132654.jpg
+  459.2 kB  2026-06-18  20230112_132656.jpg
+  537.7 kB  2026-06-18  20230112_132702.jpg
+  422.1 kB  2026-06-18  20230112_132715.jpg
+  614.3 kB  2026-06-18  20230112_132731.jpg
+  558.7 kB  2026-06-18  20230112_132738.jpg
+  510.9 kB  2026-06-18  20230112_132802.jpg
+  501.2 kB  2026-06-18  20230112_132811.jpg
+  508.6 kB  2026-06-18  20230112_132812.jpg
+  579.8 kB  2026-06-18  20230112_132818.jpg
+  561.6 kB  2026-06-18  20230112_132821.jpg
+  521.1 kB  2026-06-18  20230112_132824.jpg
+  460.6 kB  2026-06-18  20230112_132828.jpg
+  562.7 kB  2026-06-18  20230112_132837.jpg
+  529.4 kB  2026-06-18  20230112_132840.jpg
+  514.6 kB  2026-06-18  20230112_132850.jpg
+  478.1 kB  2026-06-18  20230112_132936.jpg
+  472.6 kB  2026-06-18  20230112_132951.jpg
+  523.3 kB  2026-06-18  20230112_132953.jpg
+  522.8 kB  2026-06-18  20230112_133000.jpg
+  524.5 kB  2026-06-18  20230112_133001.jpg
+  447.7 kB  2026-06-18  20230112_133004.jpg
+  510.3 kB  2026-06-18  20230112_133006.jpg
+  474.0 kB  2026-06-18  20230112_133011.jpg
+  578.9 kB  2026-06-18  20230112_133018.jpg
+  682.1 kB  2026-06-18  20230112_133036.jpg
+  596.6 kB  2026-06-18  20230112_133104.jpg
+  547.7 kB  2026-06-18  20230112_133110.jpg
+  431.4 kB  2026-06-18  20230112_133117.jpg
+  463.8 kB  2026-06-18  20230112_133149.jpg
+  476.9 kB  2026-06-18  20230112_133213.jpg
+  447.2 kB  2026-06-18  20230112_133225.jpg
+  544.9 kB  2026-06-18  20230112_133247.jpg
+  543.7 kB  2026-06-18  20230112_133248.jpg
+  525.0 kB  2026-06-18  20230112_133252.jpg
+  508.3 kB  2026-06-18  20230112_133311.jpg
+  480.2 kB  2026-06-18  20230112_133322.jpg
+  518.7 kB  2026-06-18  20230112_133334.jpg
+  444.8 kB  2026-06-18  20230112_133337.jpg
+  456.8 kB  2026-06-18  20230112_133340.jpg
+  715.7 kB  2026-06-18  20230112_133342.jpg
+  625.9 kB  2026-06-18  20230112_133344.jpg
+  466.1 kB  2026-06-18  20230112_133347.jpg
+  489.9 kB  2026-06-18  20230112_133400.jpg
+  417.2 kB  2026-06-18  20230112_133404.jpg
+  420.7 kB  2026-06-18  20230112_133407.jpg
+  366.6 kB  2026-06-18  20230112_133410.jpg
+  374.3 kB  2026-06-18  20230112_133412.jpg
+  433.6 kB  2026-06-18  20230112_133417.jpg
+  491.0 kB  2026-06-18  20230112_133426.jpg
+  459.1 kB  2026-06-18  20230112_133431.jpg
+  510.5 kB  2026-06-18  20230112_133433.jpg
+  491.1 kB  2026-06-18  20230112_141537.jpg
+  550.2 kB  2026-06-18  20230112_141543.jpg
+  493.2 kB  2026-06-18  20230112_141545.jpg
+  577.1 kB  2026-06-18  20230112_141554.jpg
+  450.5 kB  2026-06-18  20230112_141556.jpg
+  679.2 kB  2026-06-18  20230112_141558.jpg
+  671.0 kB  2026-06-18  20230112_141600.jpg
+  664.2 kB  2026-06-18  20230112_141609.jpg
+  683.0 kB  2026-06-18  20230112_141611.jpg
+  513.6 kB  2026-06-18  20230112_141619.jpg
+  648.7 kB  2026-06-18  20230112_141626.jpg
+  682.2 kB  2026-06-18  20230112_141628.jpg
+  666.3 kB  2026-06-18  20230112_141640.jpg
+  705.7 kB  2026-06-18  20230112_141644.jpg
+  577.3 kB  2026-06-18  20230112_141650.jpg
+  433.6 kB  2026-06-18  20230112_141655.jpg
+  572.2 kB  2026-06-18  20230112_141658.jpg
+  454.6 kB  2026-06-18  20230112_141707.jpg
+  720.7 kB  2026-06-18  20230112_141713.jpg
+  696.1 kB  2026-06-18  20230112_141715.jpg
+  674.8 kB  2026-06-18  20230112_141719.jpg
+  681.0 kB  2026-06-18  20230112_141721.jpg
+  739.1 kB  2026-06-18  20230112_141727.jpg
+  645.8 kB  2026-06-18  20230112_141740.jpg
+  383.5 kB  2026-06-18  20230112_141816.jpg
+  674.0 kB  2026-06-18  20230112_141831.jpg
+  671.7 kB  2026-06-18  20230112_141840.jpg
+  656.2 kB  2026-06-18  20230112_141850.jpg
+  685.8 kB  2026-06-18  20230112_141856.jpg
+  540.5 kB  2026-06-18  20230112_141943.jpg
+  644.2 kB  2026-06-18  20230112_141954.jpg
+  562.9 kB  2026-06-18  20230112_141959.jpg
+  632.4 kB  2026-06-18  20230112_142002.jpg
+  691.0 kB  2026-06-18  20230112_142005.jpg
+  675.3 kB  2026-06-18  20230112_142011.jpg
+  589.5 kB  2026-06-18  20230112_142012.jpg
+  646.8 kB  2026-06-18  20230112_142017.jpg
+  645.0 kB  2026-06-18  20230112_142022.jpg
+  568.0 kB  2026-06-18  20230112_142026.jpg
+  640.7 kB  2026-06-18  20230112_142058.jpg
+  531.5 kB  2026-06-18  20230112_142106.jpg
+  640.1 kB  2026-06-18  20230112_142142.jpg
+  571.0 kB  2026-06-18  20230112_142156.jpg
+  590.9 kB  2026-06-18  20230112_142157.jpg
+  569.0 kB  2026-06-18  20230112_143936.jpg
+  471.9 kB  2026-06-18  20230112_143942.jpg
+  630.1 kB  2026-06-18  20230112_143946.jpg
+  582.3 kB  2026-06-18  20230112_143959.jpg
+  567.0 kB  2026-06-18  20230112_144000.jpg
+  511.2 kB  2026-06-18  20230112_144001.jpg
+  646.9 kB  2026-06-18  20230112_144005.jpg
+  550.2 kB  2026-06-18  20230112_144008.jpg
+  558.4 kB  2026-06-18  20230112_144011.jpg
+  541.8 kB  2026-06-18  20230112_144013.jpg
+  480.2 kB  2026-06-18  20230112_144018.jpg
+  490.4 kB  2026-06-18  20230112_144032.jpg
+  531.6 kB  2026-06-18  20230112_144047.jpg
+  540.4 kB  2026-06-18  20230112_144048.jpg
+  526.3 kB  2026-06-18  20230112_144050.jpg
+  557.5 kB  2026-06-18  20230112_144057.jpg
+  552.0 kB  2026-06-18  20230112_144125.jpg
+  501.2 kB  2026-06-18  20230112_144131.jpg
+  491.5 kB  2026-06-18  20230112_144135.jpg
+  505.3 kB  2026-06-18  20230112_144140.jpg
+  644.8 kB  2026-06-18  20230112_144206.jpg
+  586.6 kB  2026-06-18  20230112_144209.jpg
+  635.2 kB  2026-06-18  20230112_144215.jpg
+  622.4 kB  2026-06-18  20230112_144223.jpg
+  675.6 kB  2026-06-18  20230112_144234.jpg
+  717.6 kB  2026-06-18  20230112_144237.jpg
+  651.8 kB  2026-06-18  20230112_144241.jpg
+  637.2 kB  2026-06-18  20230112_144250.jpg
+  572.8 kB  2026-06-18  20230112_144302.jpg
+  470.1 kB  2026-06-18  20230112_144313.jpg
+  631.9 kB  2026-06-18  20230112_144318.jpg
+  626.1 kB  2026-06-18  20230112_144323.jpg
+  616.2 kB  2026-06-18  20230112_144330.jpg
+  605.6 kB  2026-06-18  20230112_144332.jpg
+  585.2 kB  2026-06-18  20230112_144334.jpg
+  635.8 kB  2026-06-18  20230112_144341.jpg
+  533.4 kB  2026-06-18  20230112_144353.jpg
+  585.1 kB  2026-06-18  20230112_144354.jpg
+  556.3 kB  2026-06-18  20230112_144431.jpg
+  584.7 kB  2026-06-18  20230112_144431_001.jpg
+  636.7 kB  2026-06-18  20230112_144433.jpg
+  612.0 kB  2026-06-18  20230112_144439.jpg
+  613.5 kB  2026-06-18  20230112_144440.jpg
+  485.5 kB  2026-06-18  20230112_144443.jpg
+  485.2 kB  2026-06-18  20230112_144445.jpg
+  642.5 kB  2026-06-18  20230112_144538.jpg
+  576.7 kB  2026-06-18  20230112_144540.jpg
+  555.6 kB  2026-06-18  20230112_144546.jpg
+  644.9 kB  2026-06-18  20230112_144558.jpg
+  651.8 kB  2026-06-18  20230112_144559.jpg
+  663.0 kB  2026-06-18  20230112_144601.jpg
+  655.2 kB  2026-06-18  20230112_144609.jpg
+  695.2 kB  2026-06-18  20230112_144611.jpg
+  596.4 kB  2026-06-18  20230112_144621.jpg
+  571.3 kB  2026-06-18  20230112_144625.jpg
+  608.1 kB  2026-06-18  20230112_144628.jpg
+  621.8 kB  2026-06-18  20230112_144631.jpg
+  582.4 kB  2026-06-18  20230112_144639.jpg
+  574.7 kB  2026-06-18  20230112_144641.jpg
+  629.9 kB  2026-06-18  20230112_144815.jpg
+  599.1 kB  2026-06-18  20230112_144819.jpg
+  615.6 kB  2026-06-18  20230112_144831.jpg
+  590.5 kB  2026-06-18  20230112_144834.jpg
+  570.7 kB  2026-06-18  20230112_144846.jpg
+  514.2 kB  2026-06-18  20230112_144857.jpg
+  498.3 kB  2026-06-18  20230112_144904.jpg
+  443.4 kB  2026-06-18  20230112_144907.jpg
+  489.0 kB  2026-06-18  20230112_144916.jpg
+  526.1 kB  2026-06-18  20230112_144925.jpg
+  604.1 kB  2026-06-18  20230112_144928.jpg
+  449.1 kB  2026-06-18  20230112_145002.jpg
+  521.3 kB  2026-06-18  20230112_145004.jpg
+  500.9 kB  2026-06-18  20230112_145007.jpg
+  489.3 kB  2026-06-18  20230112_145009.jpg
+  586.0 kB  2026-06-18  20230112_145021.jpg
+  652.3 kB  2026-06-18  20230112_151500.jpg
+  612.5 kB  2026-06-18  20230112_151505.jpg
+  578.1 kB  2026-06-18  20230112_151507.jpg
+  597.5 kB  2026-06-18  20230112_151514.jpg
+  570.1 kB  2026-06-18  20230112_151537.jpg
+  557.0 kB  2026-06-18  20230112_151539.jpg
+  441.3 kB  2026-06-18  20230112_151541.jpg
+  552.0 kB  2026-06-18  20230112_151550.jpg
+  603.6 kB  2026-06-18  20230112_151604.jpg
+  565.4 kB  2026-06-18  20230112_151612.jpg
+  577.6 kB  2026-06-18  20230112_151613.jpg
+  546.7 kB  2026-06-18  20230112_151615.jpg
+  521.2 kB  2026-06-18  20230112_151632.jpg
+  570.6 kB  2026-06-18  20230112_151633.jpg
+  669.8 kB  2026-06-18  20230112_151639.jpg
+  626.7 kB  2026-06-18  20230112_151732.jpg
+  622.2 kB  2026-06-18  20230112_151739.jpg
+  518.3 kB  2026-06-18  20230112_151741.jpg
+  649.1 kB  2026-06-18  20230112_151755.jpg
+  668.7 kB  2026-06-18  20230112_151755_001.jpg
+  564.0 kB  2026-06-18  20230112_151759.jpg
+  599.0 kB  2026-06-18  20230112_151800.jpg
+  531.3 kB  2026-06-18  20230112_151805.jpg
+  575.8 kB  2026-06-18  20230112_151813.jpg
+  574.8 kB  2026-06-18  20230112_151815.jpg
+  635.3 kB  2026-06-18  20230112_151819.jpg
+  619.4 kB  2026-06-18  20230112_151821.jpg
+  620.3 kB  2026-06-18  20230112_151839.jpg
+  572.3 kB  2026-06-18  20230112_151845.jpg
+  558.4 kB  2026-06-18  20230112_151909.jpg
+  554.5 kB  2026-06-18  20230112_151915.jpg
+  602.5 kB  2026-06-18  20230112_151934.jpg
+  615.0 kB  2026-06-18  20230112_151935.jpg
+  587.8 kB  2026-06-18  20230112_151936.jpg
+  551.9 kB  2026-06-18  20230112_151944.jpg
+  555.1 kB  2026-06-18  20230112_151956.jpg
+  616.5 kB  2026-06-18  20230112_152002.jpg
+  571.0 kB  2026-06-18  20230112_152255.jpg
+  608.3 kB  2026-06-18  20230112_152257.jpg
+  632.0 kB  2026-06-18  20230112_152334.jpg
+  655.8 kB  2026-06-18  20230112_152335.jpg
+  632.6 kB  2026-06-18  20230112_152345.jpg
+  634.8 kB  2026-06-18  20230112_152347.jpg
+  639.5 kB  2026-06-18  20230112_152357.jpg
+  615.0 kB  2026-06-18  20230112_152421.jpg
+  606.3 kB  2026-06-18  20230112_152422.jpg
+  560.9 kB  2026-06-18  20230112_152432.jpg
+  541.3 kB  2026-06-18  20230112_152435.jpg
+  632.6 kB  2026-06-18  20230112_152512.jpg
+  615.4 kB  2026-06-18  20230112_152513.jpg
+  510.9 kB  2026-06-18  20230112_152528.jpg
+  607.3 kB  2026-06-18  20230112_152534.jpg
+  537.2 kB  2026-06-18  20230112_152536.jpg
+  603.8 kB  2026-06-18  20230112_152548.jpg
+  615.4 kB  2026-06-18  20230112_152722.jpg
+  616.8 kB  2026-06-18  20230112_152727.jpg
+  592.2 kB  2026-06-18  20230112_152814.jpg
+  557.2 kB  2026-06-18  20230112_152818.jpg
+  547.6 kB  2026-06-18  20230112_152821.jpg
+  595.1 kB  2026-06-18  20230112_152829.jpg
+  503.9 kB  2026-06-18  20230112_152857.jpg
+  516.9 kB  2026-06-18  20230112_152901.jpg
+  537.5 kB  2026-06-18  20230112_152923.jpg
+  538.6 kB  2026-06-18  20230112_152924.jpg
+  553.8 kB  2026-06-18  20230112_152935.jpg
+  601.0 kB  2026-06-18  20230112_152947.jpg
+  484.7 kB  2026-06-18  20230112_152951.jpg
+  612.6 kB  2026-06-18  20230112_153020.jpg
+  525.6 kB  2026-06-18  20230112_153026.jpg
+  535.4 kB  2026-06-18  20230112_153029.jpg
+  475.6 kB  2026-06-18  20230112_153042.jpg
+  550.7 kB  2026-06-18  20230112_153046.jpg
+  586.5 kB  2026-06-18  20230112_153056.jpg
+  590.0 kB  2026-06-18  20230112_153100.jpg
+  459.1 kB  2026-06-18  20230112_153107.jpg
+  507.8 kB  2026-06-18  20230112_153115.jpg
+  433.5 kB  2026-06-18  20230112_153120.jpg
+  457.9 kB  2026-06-18  20230112_153131.jpg
+  473.3 kB  2026-06-18  20230112_153136.jpg
+  511.3 kB  2026-06-18  20230112_153137.jpg
+  547.0 kB  2026-06-18  20230112_153215.jpg
+  483.6 kB  2026-06-18  20230112_153622.jpg
+  572.1 kB  2026-06-18  20230112_153636.jpg
+  485.0 kB  2026-06-18  20230112_153641.jpg
+  403.7 kB  2026-06-18  20230112_153651.jpg
+  416.3 kB  2026-06-18  20230112_153657.jpg
+  502.6 kB  2026-06-18  20230112_153703.jpg
+  433.8 kB  2026-06-18  20230112_153710.jpg
+  434.8 kB  2026-06-18  20230112_153713.jpg
+  477.3 kB  2026-06-18  20230112_153716.jpg
+  492.6 kB  2026-06-18  20230112_153721.jpg
+  490.1 kB  2026-06-18  20230112_153731.jpg
+  495.4 kB  2026-06-18  20230112_153732.jpg
+  510.1 kB  2026-06-18  20230112_153737.jpg
+  439.5 kB  2026-06-18  20230112_153743.jpg
+  516.1 kB  2026-06-18  20230112_153751.jpg
+  526.2 kB  2026-06-18  20230112_153753.jpg
+  534.2 kB  2026-06-18  20230112_153758.jpg
+  431.3 kB  2026-06-18  20230112_153809.jpg
+  436.0 kB  2026-06-18  20230112_153810.jpg
+  526.1 kB  2026-06-18  20230112_153812.jpg
+  532.7 kB  2026-06-18  20230112_153813.jpg
+  439.8 kB  2026-06-18  20230112_153815.jpg
+  521.5 kB  2026-06-18  20230112_153819.jpg
+  514.7 kB  2026-06-18  20230112_153826.jpg
+  649.8 kB  2026-06-18  20230112_153831.jpg
+  596.2 kB  2026-06-18  20230112_153834.jpg
+  534.5 kB  2026-06-18  20230112_153836.jpg
+  494.4 kB  2026-06-18  20230112_153837.jpg
+  535.3 kB  2026-06-18  20230112_153851.jpg
+  471.9 kB  2026-06-18  20230112_153854.jpg
+  535.9 kB  2026-06-18  20230112_153856.jpg
+  549.8 kB  2026-06-18  20230112_153902.jpg
+  508.2 kB  2026-06-18  20230112_153907.jpg
+  567.2 kB  2026-06-18  20230112_153942.jpg
+  518.4 kB  2026-06-18  20230112_153945.jpg
+  450.7 kB  2026-06-18  20230112_153952.jpg
+  453.4 kB  2026-06-18  20230112_153953.jpg
+  457.4 kB  2026-06-18  20230112_153954.jpg
+  500.3 kB  2026-06-18  20230112_154010.jpg
+  450.4 kB  2026-06-18  20230112_154034.jpg
+  445.8 kB  2026-06-18  20230112_154036.jpg
+  692.2 kB  2026-06-18  20230113_133054.jpg
+  689.9 kB  2026-06-18  20230113_133100.jpg
+  689.3 kB  2026-06-18  20230113_133101.jpg
+  643.7 kB  2026-06-18  20230113_133112.jpg
+  533.3 kB  2026-06-18  20230113_133120.jpg
+  501.4 kB  2026-06-18  20230113_133120_001.jpg
+  569.6 kB  2026-06-18  20230113_133131.jpg
+  498.7 kB  2026-06-18  20230113_133134.jpg
+  661.4 kB  2026-06-18  20230113_133148.jpg
+  645.7 kB  2026-06-18  20230113_133149.jpg
+  656.2 kB  2026-06-18  20230113_133153.jpg
+  722.8 kB  2026-06-18  20230113_133203.jpg
+  730.7 kB  2026-06-18  20230113_133204.jpg
+  685.2 kB  2026-06-18  20230113_133206.jpg
+  689.4 kB  2026-06-18  20230113_133221.jpg
+  687.6 kB  2026-06-18  20230113_133221_001.jpg
+  675.8 kB  2026-06-18  20230113_133232.jpg
+  672.5 kB  2026-06-18  20230113_133233.jpg
+  559.2 kB  2026-06-18  20230113_133244.jpg
+  480.9 kB  2026-06-18  20230113_133252.jpg
+  610.7 kB  2026-06-18  20230113_133313.jpg
+  589.1 kB  2026-06-18  20230113_133315.jpg
+  710.2 kB  2026-06-18  20230113_133341.jpg
+  706.3 kB  2026-06-18  20230113_133342.jpg
+  661.6 kB  2026-06-18  20230113_133344.jpg
+  522.6 kB  2026-06-18  20230113_133359.jpg
+  495.4 kB  2026-06-18  20230113_133402.jpg
+  516.8 kB  2026-06-18  20230113_133410.jpg
+  531.7 kB  2026-06-18  20230113_133421.jpg
+  513.6 kB  2026-06-18  20230113_133425.jpg
+  599.6 kB  2026-06-18  20230113_133431.jpg
+  586.8 kB  2026-06-18  20230113_133434.jpg
+  533.2 kB  2026-06-18  20230113_133444.jpg
+  466.5 kB  2026-06-18  20230113_133458.jpg
+  551.3 kB  2026-06-18  20230113_133520.jpg
+  658.5 kB  2026-06-18  20230113_133539.jpg
+  535.2 kB  2026-06-18  20230113_133550.jpg
+  672.6 kB  2026-06-18  20230113_133642.jpg
+  574.6 kB  2026-06-18  20230113_133658.jpg
+  623.2 kB  2026-06-18  20230113_133716.jpg
+  629.4 kB  2026-06-18  20230113_133747.jpg
+  590.8 kB  2026-06-18  20230113_133751.jpg
+  563.7 kB  2026-06-18  20230113_133822.jpg
+  632.4 kB  2026-06-18  20230113_133828.jpg
+  601.8 kB  2026-06-18  20230113_133835.jpg
+  655.7 kB  2026-06-18  20230113_133839.jpg
+  365.0 kB  2026-06-18  20230113_133901.jpg
+  571.4 kB  2026-06-18  20230113_133917.jpg
+  641.8 kB  2026-06-18  20230113_133940.jpg
+  647.7 kB  2026-06-18  20230113_133947.jpg
+  608.4 kB  2026-06-18  20230113_133958.jpg
+  657.6 kB  2026-06-18  20230113_133959.jpg
+  597.8 kB  2026-06-18  20230113_134005.jpg
+  639.6 kB  2026-06-18  20230113_134025.jpg
+  656.3 kB  2026-06-18  20230113_134029.jpg
+  648.4 kB  2026-06-18  20230113_134034.jpg
+  435.1 kB  2026-06-18  20230113_134048.jpg
+  457.5 kB  2026-06-18  20230113_134054.jpg
+  446.5 kB  2026-06-18  20230113_134059.jpg
+  617.0 kB  2026-06-18  20230113_134133.jpg
+  619.6 kB  2026-06-18  20230113_134134.jpg
+  602.2 kB  2026-06-18  20230113_134207.jpg
+  618.3 kB  2026-06-18  20230113_134221.jpg
+  669.6 kB  2026-06-18  20230113_134227.jpg
+  668.3 kB  2026-06-18  20230113_134229.jpg
+  571.6 kB  2026-06-18  20230113_134245.jpg
+  745.2 kB  2026-06-18  20230113_134254.jpg
+  770.8 kB  2026-06-18  20230113_134256.jpg
+  568.6 kB  2026-06-18  20230113_134301.jpg
+  638.7 kB  2026-06-18  20230113_134311.jpg
+  593.4 kB  2026-06-18  20230113_134316.jpg
+  559.7 kB  2026-06-18  20230113_134322.jpg
+  570.8 kB  2026-06-18  20230113_134330.jpg
+  648.8 kB  2026-06-18  20230113_134356.jpg
+  636.3 kB  2026-06-18  20230113_134400.jpg
+  573.2 kB  2026-06-18  20230113_134409.jpg
+  618.0 kB  2026-06-18  20230113_134432.jpg
+  616.5 kB  2026-06-18  20230113_134449.jpg
+  574.4 kB  2026-06-18  20230113_134454.jpg
+  636.4 kB  2026-06-18  20230113_134512.jpg
+  605.3 kB  2026-06-18  20230113_134531.jpg
+  593.9 kB  2026-06-18  20230113_134600.jpg
+  573.7 kB  2026-06-18  20230113_134601.jpg
+  599.0 kB  2026-06-18  20230113_134615.jpg
+  516.3 kB  2026-06-18  20230113_134619.jpg
+  619.5 kB  2026-06-18  20230113_134626.jpg
+  568.6 kB  2026-06-18  20230113_134644.jpg
+  546.1 kB  2026-06-18  20230113_134705.jpg
+  514.5 kB  2026-06-18  20230113_134716.jpg
+  537.8 kB  2026-06-18  20230113_134718.jpg
+  565.7 kB  2026-06-18  20230113_134727.jpg
+  569.9 kB  2026-06-18  20230113_134735.jpg
+  612.6 kB  2026-06-18  20230113_134741.jpg
+  556.7 kB  2026-06-18  20230113_134747.jpg
+  460.1 kB  2026-06-18  20230113_134755.jpg
+  502.5 kB  2026-06-18  20230113_134757.jpg
+  510.7 kB  2026-06-18  20230113_134801.jpg
+  513.9 kB  2026-06-18  20230113_134811.jpg
+  611.4 kB  2026-06-18  20230113_134816.jpg
+  567.0 kB  2026-06-18  20230113_134819.jpg
+  627.9 kB  2026-06-18  20230113_134822.jpg
+  597.7 kB  2026-06-18  20230113_134837.jpg
+  591.5 kB  2026-06-18  20230113_134850.jpg
+  581.7 kB  2026-06-18  20230113_134902.jpg
+  617.6 kB  2026-06-18  20230113_134909.jpg
+  690.0 kB  2026-06-18  20230113_134928.jpg
+  655.8 kB  2026-06-18  20230113_135008.jpg
+  587.2 kB  2026-06-18  20230113_135018.jpg
+  625.7 kB  2026-06-18  20230113_135031.jpg
+  557.5 kB  2026-06-18  20230113_135036.jpg
+  559.0 kB  2026-06-18  20230113_135044.jpg
+  500.4 kB  2026-06-18  20230113_135048.jpg
+  623.2 kB  2026-06-18  20230113_135051.jpg
+  573.5 kB  2026-06-18  20230113_135054.jpg
+  579.4 kB  2026-06-18  20230113_140252.jpg
+  592.3 kB  2026-06-18  20230113_140307.jpg
+  615.1 kB  2026-06-18  20230113_140320.jpg
+  527.0 kB  2026-06-18  20230113_140332.jpg
+  600.2 kB  2026-06-18  20230113_140342.jpg
+  543.3 kB  2026-06-18  20230113_140350.jpg
+  603.7 kB  2026-06-18  20230113_140414.jpg
+  552.1 kB  2026-06-18  20230113_140429.jpg
+  560.7 kB  2026-06-18  20230113_140446.jpg
+  501.9 kB  2026-06-18  20230113_140453.jpg
+  616.3 kB  2026-06-18  20230113_140459.jpg
+  529.7 kB  2026-06-18  20230113_140507.jpg
+  528.6 kB  2026-06-18  20230113_140520.jpg
+  575.8 kB  2026-06-18  20230113_140547.jpg
+  634.0 kB  2026-06-18  20230113_140602.jpg
+  560.9 kB  2026-06-18  20230113_140606.jpg
+  588.3 kB  2026-06-18  20230113_140612.jpg
+  570.8 kB  2026-06-18  20230113_140616.jpg
+  476.9 kB  2026-06-18  20230113_140626.jpg
+  546.5 kB  2026-06-18  20230113_140628.jpg
+  566.3 kB  2026-06-18  20230113_140637.jpg
+  647.7 kB  2026-06-18  20230113_140644.jpg
+  604.8 kB  2026-06-18  20230113_140647.jpg
+  613.6 kB  2026-06-18  20230113_140651.jpg
+  521.4 kB  2026-06-18  20230113_140654.jpg
+  442.9 kB  2026-06-18  20230113_140701.jpg
+  499.6 kB  2026-06-18  20230113_140707.jpg
+  461.1 kB  2026-06-18  20230113_140711.jpg
+  506.6 kB  2026-06-18  20230113_140720.jpg
+  563.2 kB  2026-06-18  20230113_140746.jpg
+  518.1 kB  2026-06-18  20230113_140750.jpg
+  538.1 kB  2026-06-18  20230113_140801.jpg
+  529.7 kB  2026-06-18  20230113_140803.jpg
+  561.6 kB  2026-06-18  20230113_140816.jpg
+  560.6 kB  2026-06-18  20230113_140822.jpg
+  592.6 kB  2026-06-18  20230113_140832.jpg
+  616.1 kB  2026-06-18  20230113_140842.jpg
+  622.9 kB  2026-06-18  20230113_140848.jpg
+  618.5 kB  2026-06-18  20230113_140855.jpg
+  623.7 kB  2026-06-18  20230113_140901.jpg
+  578.7 kB  2026-06-18  20230113_140913.jpg
+  612.4 kB  2026-06-18  20230113_140921.jpg
+  654.4 kB  2026-06-18  20230113_140933.jpg
+  594.9 kB  2026-06-18  20230113_140943.jpg
+  644.3 kB  2026-06-18  20230113_140954.jpg
+  629.9 kB  2026-06-18  20230113_141000.jpg
+  552.9 kB  2026-06-18  20230113_141011.jpg
+  614.2 kB  2026-06-18  20230113_141027.jpg
+  643.1 kB  2026-06-18  20230113_141040.jpg
+  564.9 kB  2026-06-18  20230113_141050.jpg
+  643.5 kB  2026-06-18  20230113_141057.jpg
+  551.9 kB  2026-06-18  20230113_141104.jpg
+  521.4 kB  2026-06-18  20230113_141110.jpg
+  646.5 kB  2026-06-18  20230113_141118.jpg
+  691.9 kB  2026-06-18  20230113_141121.jpg
+  549.1 kB  2026-06-18  20230113_141123.jpg
+  608.6 kB  2026-06-18  20230113_141134.jpg
+  585.6 kB  2026-06-18  20230113_141140.jpg
+  481.9 kB  2026-06-18  20230113_141147.jpg
+  520.7 kB  2026-06-18  20230113_141151.jpg
+  517.1 kB  2026-06-18  20230113_141207.jpg
+  581.4 kB  2026-06-18  20230113_141211.jpg
+  557.1 kB  2026-06-18  20230113_141224.jpg
+  638.7 kB  2026-06-18  20230113_141256.jpg
+  549.8 kB  2026-06-18  20230113_141311.jpg
+  585.7 kB  2026-06-18  20230113_141331.jpg
+  608.8 kB  2026-06-18  20230113_141402.jpg
+  646.3 kB  2026-06-18  20230113_141409.jpg
+  524.2 kB  2026-06-18  20230113_141416.jpg
+  651.6 kB  2026-06-18  20230113_141506.jpg
+  653.6 kB  2026-06-18  20230113_141517.jpg
+  583.4 kB  2026-06-18  20230113_141538.jpg
+  577.8 kB  2026-06-18  20230113_141546.jpg
+  600.8 kB  2026-06-18  20230113_141553.jpg
+  603.1 kB  2026-06-18  20230113_141606.jpg
+  620.8 kB  2026-06-18  20230113_141626.jpg
+  576.9 kB  2026-06-18  20230113_141635.jpg
+  558.4 kB  2026-06-18  20230113_141647.jpg
+  580.5 kB  2026-06-18  20230113_141654.jpg
+  674.2 kB  2026-06-18  20230113_141659.jpg
+  588.6 kB  2026-06-18  20230113_141702.jpg
+  633.5 kB  2026-06-18  20230113_141705.jpg
+  556.2 kB  2026-06-18  20230113_141709.jpg
+  591.7 kB  2026-06-18  20230113_141732.jpg
+  525.5 kB  2026-06-18  20230113_141750.jpg
+  559.7 kB  2026-06-18  20230113_141802.jpg
+  590.7 kB  2026-06-18  20230113_141841.jpg
+  566.6 kB  2026-06-18  20230113_141851.jpg
+  605.5 kB  2026-06-18  20230113_141902.jpg
+  631.8 kB  2026-06-18  20230113_141912.jpg
+  568.0 kB  2026-06-18  20230113_141927.jpg
+  621.8 kB  2026-06-18  20230113_142006.jpg
+  591.4 kB  2026-06-18  20230113_142013.jpg
+  534.2 kB  2026-06-18  20230113_142018.jpg
+  693.2 kB  2026-06-18  20230113_142023.jpg
+  644.0 kB  2026-06-18  20230113_142026.jpg
+  598.1 kB  2026-06-18  20230113_142034.jpg
+  617.1 kB  2026-06-18  20230113_142045.jpg
+  525.8 kB  2026-06-18  20230113_142053.jpg
+  579.2 kB  2026-06-18  20230113_142107.jpg
+  577.5 kB  2026-06-18  20230113_142119.jpg
+  517.8 kB  2026-06-18  20230113_142141.jpg
+  552.7 kB  2026-06-18  20230113_142154.jpg
+  586.5 kB  2026-06-18  20230113_142235.jpg
+  495.0 kB  2026-06-18  20230113_142238.jpg
+  620.1 kB  2026-06-18  20230113_142252.jpg
+  424.4 kB  2026-06-18  20230113_142303.jpg
+  574.2 kB  2026-06-18  20230113_142329.jpg
+  612.0 kB  2026-06-18  20230113_142338.jpg
+  566.8 kB  2026-06-18  20230113_142351.jpg
+  591.3 kB  2026-06-18  20230113_142400.jpg
+  660.7 kB  2026-06-18  20230113_142415.jpg
+  597.4 kB  2026-06-18  20230113_142422.jpg
+  543.1 kB  2026-06-18  20230113_143401.jpg
+  709.3 kB  2026-06-18  20230116_105917.jpg
+  749.6 kB  2026-06-18  20230116_105920.jpg
+  786.9 kB  2026-06-18  20230116_105926.jpg
+  786.6 kB  2026-06-18  20230116_105928.jpg
+  791.8 kB  2026-06-18  20230116_105942.jpg
+  711.9 kB  2026-06-18  20230116_110004.jpg
+  721.3 kB  2026-06-18  20230116_110008.jpg
+  704.5 kB  2026-06-18  20230116_110032.jpg
+  681.9 kB  2026-06-18  20230116_110036.jpg
+  731.7 kB  2026-06-18  20230116_110039.jpg
+  719.0 kB  2026-06-18  20230116_110044.jpg
+  718.6 kB  2026-06-18  20230116_110045.jpg
+  735.0 kB  2026-06-18  20230116_110057.jpg
+  742.4 kB  2026-06-18  20230116_110204.jpg
+  759.0 kB  2026-06-18  20230116_110206.jpg
+  785.4 kB  2026-06-18  20230116_110210.jpg
+  786.1 kB  2026-06-18  20230116_110211.jpg
+  774.2 kB  2026-06-18  20230116_110231.jpg
+  758.9 kB  2026-06-18  20230116_110232.jpg
+  736.3 kB  2026-06-18  20230116_110238.jpg
+  751.1 kB  2026-06-18  20230116_110241.jpg
+  757.0 kB  2026-06-18  20230116_110242.jpg
+  680.9 kB  2026-06-18  20230116_110249.jpg
+  683.1 kB  2026-06-18  20230116_110250.jpg
+  657.5 kB  2026-06-18  20230116_111953.jpg
+  669.6 kB  2026-06-18  20230116_111954.jpg
+  717.5 kB  2026-06-18  20230116_111957.jpg
+  665.0 kB  2026-06-18  20230116_111959.jpg
+  685.5 kB  2026-06-18  20230116_112002.jpg
+  675.6 kB  2026-06-18  20230116_112005.jpg
+  700.7 kB  2026-06-18  20230116_112012.jpg
+  669.7 kB  2026-06-18  20230116_112020.jpg
+  693.8 kB  2026-06-18  20230116_112024.jpg
+  662.6 kB  2026-06-18  20230116_112026.jpg
+  642.1 kB  2026-06-18  20230116_112030.jpg
+  590.7 kB  2026-06-18  20230116_112045.jpg
+  555.9 kB  2026-06-18  20230116_112048.jpg
+  587.5 kB  2026-06-18  20230116_112051.jpg
+  670.1 kB  2026-06-18  20230116_112104.jpg
+  669.5 kB  2026-06-18  20230116_112105.jpg
+  634.2 kB  2026-06-18  20230116_112119.jpg
+  657.4 kB  2026-06-18  20230116_112122.jpg
+  626.1 kB  2026-06-18  20230116_112124.jpg
+  637.5 kB  2026-06-18  20230116_112128.jpg
+  618.0 kB  2026-06-18  20230116_112130.jpg
+  640.0 kB  2026-06-18  20230116_112131.jpg
+  627.1 kB  2026-06-18  20230116_112158.jpg
+  614.7 kB  2026-06-18  20230116_112206.jpg
+  642.5 kB  2026-06-18  20230116_112211.jpg
+  577.5 kB  2026-06-18  20230116_112215.jpg
+  581.3 kB  2026-06-18  20230116_112316.jpg
+  606.2 kB  2026-06-18  20230116_112317.jpg
+  612.6 kB  2026-06-18  20230116_112319.jpg
+  625.0 kB  2026-06-18  20230116_112320.jpg
+  682.3 kB  2026-06-18  20230116_112329.jpg
+  682.2 kB  2026-06-18  20230116_112329_001.jpg
+  633.0 kB  2026-06-18  20230116_112332.jpg
+  603.7 kB  2026-06-18  20230116_112332_001.jpg
+  613.6 kB  2026-06-18  20230116_112332_002.jpg
+  623.1 kB  2026-06-18  20230116_112336.jpg
+  616.6 kB  2026-06-18  20230116_112337.jpg
+  580.8 kB  2026-06-18  20230116_112344.jpg
+  686.5 kB  2026-06-18  20230116_112350.jpg
+  645.4 kB  2026-06-18  20230116_112356.jpg
+  631.4 kB  2026-06-18  20230116_112359.jpg
+  578.5 kB  2026-06-18  20230116_112402.jpg
+  604.7 kB  2026-06-18  20230116_112402_001.jpg
+  610.3 kB  2026-06-18  20230116_112406.jpg
+  558.4 kB  2026-06-18  20230116_112407.jpg
+  626.2 kB  2026-06-18  20230116_112409.jpg
+  605.8 kB  2026-06-18  20230116_112415.jpg
+  634.9 kB  2026-06-18  20230116_112418.jpg
+  643.6 kB  2026-06-18  20230116_112544.jpg
+  561.7 kB  2026-06-18  20230116_112601.jpg
+  635.0 kB  2026-06-18  20230116_112622.jpg
+  662.8 kB  2026-06-18  20230116_112729.jpg
+  679.0 kB  2026-06-18  20230116_112815.jpg
+  605.6 kB  2026-06-18  20230116_112837.jpg
+  598.0 kB  2026-06-18  20230116_112855.jpg
+  686.5 kB  2026-06-18  20230116_112954.jpg
+  685.9 kB  2026-06-18  20230116_112955.jpg
+  644.9 kB  2026-06-18  20230116_112956.jpg
+  670.2 kB  2026-06-18  20230116_113001.jpg
+  732.8 kB  2026-06-18  20230116_113011.jpg
+  728.3 kB  2026-06-18  20230116_113011_001.jpg
+  649.8 kB  2026-06-18  20230116_113016.jpg
+  693.1 kB  2026-06-18  20230116_113020.jpg
+  709.3 kB  2026-06-18  20230116_113022.jpg
+  686.0 kB  2026-06-18  20230116_113025.jpg
+  684.7 kB  2026-06-18  20230116_113026.jpg
+  639.0 kB  2026-06-18  20230116_113031.jpg
+  618.5 kB  2026-06-18  20230116_113032.jpg
+  676.5 kB  2026-06-18  20230116_113037.jpg
+  599.0 kB  2026-06-18  20230116_113042.jpg
+  611.0 kB  2026-06-18  20230116_113047.jpg
+  638.4 kB  2026-06-18  20230116_113051.jpg
+  690.9 kB  2026-06-18  20230116_113052.jpg
+  603.8 kB  2026-06-18  20230116_113054.jpg
+  598.0 kB  2026-06-18  20230116_113057.jpg
+  535.2 kB  2026-06-18  20230116_113100.jpg
+  600.9 kB  2026-06-18  20230116_113104.jpg
+  615.2 kB  2026-06-18  20230116_113105.jpg
+  663.7 kB  2026-06-18  20230116_113111.jpg
+  653.7 kB  2026-06-18  20230116_113114.jpg
+  655.1 kB  2026-06-18  20230116_113117.jpg
+  637.4 kB  2026-06-18  20230116_113126.jpg
+  641.5 kB  2026-06-18  20230116_113127.jpg
+  648.1 kB  2026-06-18  20230116_113216.jpg
+  683.7 kB  2026-06-18  20230116_113221.jpg
+  656.0 kB  2026-06-18  20230116_113225.jpg
+  706.6 kB  2026-06-18  20230116_113228.jpg
+  534.0 kB  2026-06-18  20230116_113253.jpg
+  543.8 kB  2026-06-18  20230116_113254.jpg
+  563.2 kB  2026-06-18  20230116_113309.jpg
+  656.0 kB  2026-06-18  20230116_113315.jpg
+  688.1 kB  2026-06-18  20230116_113317.jpg
+  702.1 kB  2026-06-18  20230116_113320.jpg
+  734.0 kB  2026-06-18  20230116_113323.jpg
+  708.6 kB  2026-06-18  20230116_113329.jpg
+  678.2 kB  2026-06-18  20230116_113332.jpg
+  685.2 kB  2026-06-18  20230116_113339.jpg
+  669.9 kB  2026-06-18  20230116_113346.jpg
+  684.5 kB  2026-06-18  20230116_113353.jpg
+  689.0 kB  2026-06-18  20230116_113353_001.jpg
+  690.6 kB  2026-06-18  20230116_113414.jpg
+  688.6 kB  2026-06-18  20230116_113415.jpg
+  700.2 kB  2026-06-18  20230116_113416.jpg
+  642.5 kB  2026-06-18  20230116_113438.jpg
+  606.1 kB  2026-06-18  20230116_113439.jpg
+  760.8 kB  2026-06-18  20230116_113446.jpg
+  762.5 kB  2026-06-18  20230116_113447.jpg
+  628.5 kB  2026-06-18  20230116_113450.jpg
+  669.7 kB  2026-06-18  20230116_113454.jpg
+  680.4 kB  2026-06-18  20230116_113514.jpg
+  656.1 kB  2026-06-18  20230116_113516.jpg
+  653.9 kB  2026-06-18  20230116_113516_001.jpg
+  653.7 kB  2026-06-18  20230116_113519.jpg
+  640.4 kB  2026-06-18  20230116_113520.jpg
+  628.1 kB  2026-06-18  20230116_113521.jpg
+  665.7 kB  2026-06-18  20230116_113529.jpg
+  662.8 kB  2026-06-18  20230116_113531.jpg
+  698.4 kB  2026-06-18  20230116_113539.jpg
+  718.3 kB  2026-06-18  20230116_113540.jpg
+  693.7 kB  2026-06-18  20230116_113543.jpg
+  653.1 kB  2026-06-18  20230116_113548.jpg
+  669.8 kB  2026-06-18  20230116_113551.jpg
+  668.0 kB  2026-06-18  20230116_113559.jpg
+  674.2 kB  2026-06-18  20230116_113600.jpg
+  663.9 kB  2026-06-18  20230116_113612.jpg
+  668.0 kB  2026-06-18  20230116_113613.jpg
+  623.3 kB  2026-06-18  20230116_113618.jpg
+  679.6 kB  2026-06-18  20230116_113623.jpg
+  671.9 kB  2026-06-18  20230116_113627.jpg
+  576.7 kB  2026-06-18  20230116_113632.jpg
+  601.1 kB  2026-06-18  20230116_113634.jpg
+  650.5 kB  2026-06-18  20230116_113637.jpg
+  636.8 kB  2026-06-18  20230116_113638.jpg
+  668.9 kB  2026-06-18  20230116_113646.jpg
+  664.5 kB  2026-06-18  20230116_113648.jpg
+  604.7 kB  2026-06-18  20230116_113654.jpg
+  599.1 kB  2026-06-18  20230116_113658.jpg
+  716.5 kB  2026-06-18  20230116_113701.jpg
+  717.4 kB  2026-06-18  20230116_113705.jpg
+  670.2 kB  2026-06-18  20230116_113709.jpg
+  689.6 kB  2026-06-18  20230116_113714.jpg
+  701.9 kB  2026-06-18  20230116_113715.jpg
+  681.6 kB  2026-06-18  20230116_113722.jpg
+  662.2 kB  2026-06-18  20230116_113748.jpg
+  707.7 kB  2026-06-18  20230116_113756.jpg
+  710.3 kB  2026-06-18  20230116_113757.jpg
+  713.0 kB  2026-06-18  20230116_113757_001.jpg
+  733.3 kB  2026-06-18  20230116_113800.jpg
+  700.8 kB  2026-06-18  20230116_113804.jpg
+  584.9 kB  2026-06-18  20230116_113820.jpg
+  620.1 kB  2026-06-18  20230116_113821.jpg
+  604.1 kB  2026-06-18  20230116_113837.jpg
+  597.9 kB  2026-06-18  20230116_113842.jpg
+  665.1 kB  2026-06-18  20230116_113847.jpg
+  685.1 kB  2026-06-18  20230126_125203.jpg
+  680.7 kB  2026-06-18  20230126_125204.jpg
+  691.0 kB  2026-06-18  20230126_125205.jpg
+  715.4 kB  2026-06-18  20230126_125818.jpg
+  628.9 kB  2026-06-18  20230126_125823.jpg
+  603.6 kB  2026-06-18  20230126_125836.jpg
+  626.1 kB  2026-06-18  20230126_125838.jpg
+  500.4 kB  2026-06-18  20230126_125905.jpg
+  556.3 kB  2026-06-18  20230126_130002.jpg
+  614.8 kB  2026-06-18  20230126_130009.jpg
+  564.0 kB  2026-06-18  20230126_130019.jpg
+  588.7 kB  2026-06-18  20230126_130026.jpg
+  603.6 kB  2026-06-18  20230126_130029.jpg
+  609.1 kB  2026-06-18  20230126_130037.jpg
+  481.8 kB  2026-06-18  20230126_130057.jpg
+  569.9 kB  2026-06-18  20230126_130107.jpg
+  524.5 kB  2026-06-18  20230126_130117.jpg
+  534.7 kB  2026-06-18  20230126_130128.jpg
+  598.8 kB  2026-06-18  20230126_130132.jpg
+  574.3 kB  2026-06-18  20230126_130139.jpg
+  530.5 kB  2026-06-18  20230126_130153.jpg
+  666.2 kB  2026-06-18  20230126_130241.jpg
+  683.1 kB  2026-06-18  20230126_130246.jpg
+  676.3 kB  2026-06-18  20230126_130248.jpg
+  669.7 kB  2026-06-18  20230126_130250.jpg
+  607.3 kB  2026-06-18  20230126_130304.jpg
+  729.8 kB  2026-06-18  20230126_130511.jpg
+  633.2 kB  2026-06-18  20230126_130514.jpg
+  711.5 kB  2026-06-18  20230126_130518.jpg
+  596.9 kB  2026-06-18  20230126_130546.jpg
+  709.2 kB  2026-06-18  20230126_130547.jpg
+  587.9 kB  2026-06-18  20230126_130550.jpg
+  588.6 kB  2026-06-18  20230126_130551.jpg
+  659.4 kB  2026-06-18  20230126_130557.jpg
+  620.2 kB  2026-06-18  20230126_130600.jpg
+  669.0 kB  2026-06-18  20230126_130601.jpg
+  670.3 kB  2026-06-18  20230126_130604.jpg
+  607.9 kB  2026-06-18  20230126_130606.jpg
+  537.4 kB  2026-06-18  20230126_130612.jpg
+  599.7 kB  2026-06-18  20230126_130616.jpg
+  609.3 kB  2026-06-18  20230126_130618.jpg
+  603.9 kB  2026-06-18  20230126_130621.jpg
+  627.0 kB  2026-06-18  20230126_130625.jpg
+  615.2 kB  2026-06-18  20230126_130631.jpg
+  593.3 kB  2026-06-18  20230126_130641.jpg
+  683.2 kB  2026-06-18  20230126_130643.jpg
+  631.6 kB  2026-06-18  20230126_130645.jpg
+  658.8 kB  2026-06-18  20230126_130646.jpg
+  705.2 kB  2026-06-18  20230126_130657.jpg
+  624.3 kB  2026-06-18  20230126_130657_001.jpg
+  680.5 kB  2026-06-18  20230126_130658.jpg
+  740.3 kB  2026-06-18  20230126_130704.jpg
+  724.7 kB  2026-06-18  20230126_130706.jpg
+  552.8 kB  2026-06-18  20230126_130712.jpg
+  587.1 kB  2026-06-18  20230126_130727.jpg
+  747.3 kB  2026-06-18  20230126_130740.jpg
+  736.7 kB  2026-06-18  20230126_130743.jpg
+  671.0 kB  2026-06-18  20230126_130744.jpg
+  718.3 kB  2026-06-18  20230126_130748.jpg
+  726.5 kB  2026-06-18  20230126_130756.jpg
+  701.0 kB  2026-06-18  20230126_130812.jpg
+  714.4 kB  2026-06-18  20230126_130821.jpg
+  719.8 kB  2026-06-18  20230126_130822.jpg
+  731.7 kB  2026-06-18  20230126_130824.jpg
+  643.8 kB  2026-06-18  20230126_130828.jpg
+  670.9 kB  2026-06-18  20230126_130829.jpg
+  675.5 kB  2026-06-18  20230126_130831.jpg
+  755.6 kB  2026-06-18  20230126_130831_001.jpg
+  680.3 kB  2026-06-18  20230126_130835.jpg
+  731.9 kB  2026-06-18  20230126_130841.jpg
+  683.0 kB  2026-06-18  20230126_130845.jpg
+  698.7 kB  2026-06-18  20230126_130849.jpg
+  675.6 kB  2026-06-18  20230126_130856.jpg
+  540.9 kB  2026-06-18  20230126_130900.jpg
+  754.2 kB  2026-06-18  20230126_130901.jpg
+  779.2 kB  2026-06-18  20230126_130908.jpg
+  692.4 kB  2026-06-18  20230126_130909.jpg
+  670.1 kB  2026-06-18  20230126_130911.jpg
+  736.3 kB  2026-06-18  20230126_130913.jpg
+  747.1 kB  2026-06-18  20230126_130929.jpg
+  724.8 kB  2026-06-18  20230126_130934.jpg
+  797.3 kB  2026-06-18  20230126_130950.jpg
+  594.3 kB  2026-06-18  20230126_130953.jpg
+  594.2 kB  2026-06-18  20230126_130954.jpg
+  633.4 kB  2026-06-18  20230126_130958.jpg
+  626.4 kB  2026-06-18  20230126_131000.jpg
+  718.6 kB  2026-06-18  20230126_131008.jpg
+  716.5 kB  2026-06-18  20230126_131009.jpg
+  744.8 kB  2026-06-18  20230126_131010.jpg
+  731.9 kB  2026-06-18  20230126_131016.jpg
+  742.1 kB  2026-06-18  20230126_131031.jpg
+  701.7 kB  2026-06-18  20230126_131037.jpg
+  741.8 kB  2026-06-18  20230126_131050.jpg
+  671.4 kB  2026-06-18  20230126_131106.jpg
+  628.1 kB  2026-06-18  20230126_131107.jpg
+  664.4 kB  2026-06-18  20230126_131120.jpg
+  673.7 kB  2026-06-18  20230126_131121.jpg
+  675.1 kB  2026-06-18  20230126_131121_001.jpg
+  645.3 kB  2026-06-18  20230126_131122.jpg
+  665.7 kB  2026-06-18  20230126_131134.jpg
+  651.1 kB  2026-06-18  20230126_131136.jpg
+  672.0 kB  2026-06-18  20230126_131138.jpg
+  644.6 kB  2026-06-18  20230126_131145.jpg
+  657.4 kB  2026-06-18  20230126_131158.jpg
+  643.3 kB  2026-06-18  20230126_131159.jpg
+  668.7 kB  2026-06-18  20230126_131210.jpg
+  681.3 kB  2026-06-18  20230126_131216.jpg
+  670.9 kB  2026-06-18  20230126_131231.jpg
+  629.1 kB  2026-06-18  20230126_131251.jpg
+  676.0 kB  2026-06-18  20230126_131258.jpg
+  697.9 kB  2026-06-18  20230126_131302.jpg
+  662.7 kB  2026-06-18  20230126_131305.jpg
+  615.9 kB  2026-06-18  20230126_131314.jpg
+  560.9 kB  2026-06-18  20230126_131326.jpg
+  594.8 kB  2026-06-18  20230126_131342.jpg
+  659.3 kB  2026-06-18  20230126_131352.jpg
+  663.7 kB  2026-06-18  20230126_131355.jpg
+  688.4 kB  2026-06-18  20230126_131357.jpg
+  508.4 kB  2026-06-18  20230126_131406.jpg
+  522.3 kB  2026-06-18  20230126_131411.jpg
+  616.1 kB  2026-06-18  20230126_131419.jpg
+  652.8 kB  2026-06-18  20230126_131446.jpg
+  632.0 kB  2026-06-18  20230126_131520.jpg
+  604.2 kB  2026-06-18  20230126_131527.jpg
+  556.6 kB  2026-06-18  20230126_131539.jpg
+  577.5 kB  2026-06-18  20230126_131556.jpg
+  569.4 kB  2026-06-18  20230126_131611.jpg
+  647.0 kB  2026-06-18  20230126_131640.jpg
+  615.0 kB  2026-06-18  20230126_131646.jpg
+  649.4 kB  2026-06-18  20230126_131701.jpg
+  636.9 kB  2026-06-18  20230126_131709.jpg
+  597.9 kB  2026-06-18  20230126_141312.jpg
+  614.8 kB  2026-06-18  20230126_141321.jpg
+  558.6 kB  2026-06-18  20230126_142245.jpg
+  502.2 kB  2026-06-18  20230126_142304.jpg
+  633.7 kB  2026-06-18  20230126_142354.jpg
+  635.2 kB  2026-06-18  20230126_142410.jpg
+  488.9 kB  2026-06-18  20230126_142528.jpg
+  532.1 kB  2026-06-18  20230126_142533.jpg
+  517.0 kB  2026-06-18  20230126_142548.jpg
+  517.8 kB  2026-06-18  20230126_142601.jpg
+  518.2 kB  2026-06-18  20230126_142614.jpg
+  548.0 kB  2026-06-18  20230126_151114.jpg
+  362.2 kB  2026-06-18  20230602_093200.jpg
+  346.3 kB  2026-06-18  20230602_093207.jpg
+  309.0 kB  2026-06-18  20230602_093222.jpg
+  548.5 kB  2026-06-18  20231113_141733.jpg
+  539.4 kB  2026-06-18  20231113_142025.jpg
+  556.1 kB  2026-06-18  20231113_142134.jpg
+  429.4 kB  2026-06-18  20231113_142251.jpg
+  588.4 kB  2026-06-18  20231113_142419.jpg
+  529.4 kB  2026-06-18  20231113_142529.jpg
+  561.6 kB  2026-06-18  20231113_142742.jpg
+  601.2 kB  2026-06-18  20231113_143333.jpg
+  583.5 kB  2026-06-18  20250109_114732.jpg
+  495.3 kB  2026-06-18  20250109_114745.jpg
+  503.6 kB  2026-06-18  20250109_114750.jpg
+  520.8 kB  2026-06-18  20250109_114756.jpg
+  555.6 kB  2026-06-18  20250109_114759.jpg
+  541.3 kB  2026-06-18  20250109_115148.jpg
+  535.5 kB  2026-06-18  20250109_115153.jpg
+  486.4 kB  2026-06-18  20250109_115215.jpg
+  477.4 kB  2026-06-18  20250109_115221.jpg
+  619.5 kB  2026-06-18  20250109_115954.jpg
+  457.5 kB  2026-06-18  20250109_120001.jpg
+  675.1 kB  2026-06-18  20250109_120008.jpg
+  625.0 kB  2026-06-18  20250109_120016.jpg
+  693.8 kB  2026-06-18  20250109_120030.jpg
+  689.1 kB  2026-06-18  20250109_120033.jpg
+  626.1 kB  2026-06-18  20250109_121920.jpg
+  622.9 kB  2026-06-18  20250109_121922.jpg
+  636.8 kB  2026-06-18  20250109_121924.jpg
+  646.5 kB  2026-06-18  20250109_121930.jpg
+  634.1 kB  2026-06-18  20250109_121936.jpg
+  681.6 kB  2026-06-18  20250109_121944.jpg
+  639.9 kB  2026-06-18  20250109_122002.jpg
+  635.0 kB  2026-06-18  20250109_122003.jpg
+  661.6 kB  2026-06-18  20250109_122132.jpg
+  692.1 kB  2026-06-18  20250109_122201.jpg
+  629.3 kB  2026-06-18  20250109_122205.jpg
+  615.1 kB  2026-06-18  20250129_131458.jpg
+  679.3 kB  2026-06-18  20250129_131500.jpg
+  691.5 kB  2026-06-18  20250129_131504.jpg
+  676.3 kB  2026-06-18  20250321_141030.jpg
+  676.5 kB  2026-06-18  20250321_141031.jpg
+  665.2 kB  2026-06-18  20250321_141035.jpg
+  694.8 kB  2026-06-18  20250321_141036.jpg
+  718.3 kB  2026-06-18  20250321_141042.jpg
+  715.3 kB  2026-06-18  20250321_141043.jpg
+  704.0 kB  2026-06-18  20250321_141045.jpg
+  713.2 kB  2026-06-18  20250321_141050.jpg
+  699.6 kB  2026-06-18  20250321_141055.jpg
+  630.5 kB  2026-06-18  20250321_141110.jpg
+  671.3 kB  2026-06-18  20250321_141111.jpg
+  630.0 kB  2026-06-18  20250321_141113.jpg
+  640.7 kB  2026-06-18  20250321_141117.jpg
+  677.8 kB  2026-06-18  20250321_141119.jpg
+  712.2 kB  2026-06-18  20250321_141122.jpg
+  643.5 kB  2026-06-18  20250321_141125.jpg
+  647.9 kB  2026-06-18  20250321_141128.jpg
+  651.4 kB  2026-06-18  20250321_141135.jpg
+  753.4 kB  2026-06-18  20250321_141142.jpg
+  692.3 kB  2026-06-18  20250321_141144.jpg
+  729.5 kB  2026-06-18  20250321_141155.jpg
+  725.9 kB  2026-06-18  20250321_141200.jpg
+  738.7 kB  2026-06-18  20250321_141215.jpg
+  666.5 kB  2026-06-18  20250321_141220.jpg
+  716.2 kB  2026-06-18  20250321_141313.jpg
+  787.7 kB  2026-06-18  20250321_141334.jpg
+  763.6 kB  2026-06-18  20250321_141342.jpg
+  751.2 kB  2026-06-18  20250321_141346.jpg
+  755.3 kB  2026-06-18  20250321_141348.jpg
+  702.2 kB  2026-06-18  20250619_122620.jpg
+  696.4 kB  2026-06-18  20250619_122622.jpg
+  708.7 kB  2026-06-18  20250619_122625.jpg
+  683.5 kB  2026-06-18  20250619_122628.jpg
+  696.2 kB  2026-06-18  20250619_122629.jpg
+  638.5 kB  2026-06-18  20250619_122636.jpg
+  634.0 kB  2026-06-18  20260217_122809.jpg
+  614.5 kB  2026-06-18  20260217_122811.jpg
+  650.0 kB  2026-06-18  20260217_123611.jpg
+  648.8 kB  2026-06-18  20260217_123612.jpg
+  662.5 kB  2026-06-18  20260217_123615.jpg
+  664.7 kB  2026-06-18  20260217_123615_001.jpg
+  660.4 kB  2026-06-18  20260217_124624.jpg
+  654.1 kB  2026-06-18  20260217_124625.jpg
+  667.4 kB  2026-06-18  20260217_124626.jpg
+  662.4 kB  2026-06-18  20260217_125906.jpg
+  662.0 kB  2026-06-18  20260217_125907.jpg
+  686.1 kB  2026-06-18  20260217_125936.jpg
+  681.7 kB  2026-06-18  20260217_125936_001.jpg
+  676.9 kB  2026-06-18  20260217_125941.jpg
+  677.4 kB  2026-06-18  20260217_125941_001.jpg
+  624.3 kB  2026-06-18  20260217_135054.jpg
+  634.2 kB  2026-06-18  20260217_135054_001.jpg
+  638.2 kB  2026-06-18  20260217_135056.jpg
+  645.8 kB  2026-06-18  20260217_135057.jpg
+  135.4 kB  2026-06-18  20260523_150000.jpg
+  164.4 kB  2026-06-18  20260523_150000_001.jpg
+  133.5 kB  2026-06-18  20260523_150000_002.jpg
+  169.3 kB  2026-06-18  20260523_150000_003.jpg
+  178.2 kB  2026-06-18  20260523_150000_004.jpg
+  315.8 kB  2026-06-18  20260523_150000_005.jpg
+  169.8 kB  2026-06-18  20260523_150000_006.jpg
+  590.2 kB  2026-06-18  20260528_134537.jpg
+  662.9 kB  2026-06-18  20260528_134540.jpg
+  629.6 kB  2026-06-18  20260528_134541.jpg
+  488.0 kB  2026-06-18  20260528_134548.jpg
+  542.5 kB  2026-06-18  20260528_134550.jpg
+  621.2 kB  2026-06-18  20260528_134551.jpg
+  608.2 kB  2026-06-18  20260528_134556.jpg
+  603.5 kB  2026-06-18  20260528_134557.jpg
+  599.3 kB  2026-06-18  20260528_134558.jpg
+  464.8 kB  2026-06-18  20260528_134604.jpg
+  570.5 kB  2026-06-18  20260528_134609.jpg
+  538.3 kB  2026-06-18  20260528_134611.jpg
+  470.8 kB  2026-06-18  20260528_134624.jpg
+  497.1 kB  2026-06-18  20260528_134625.jpg
+  476.4 kB  2026-06-18  20260528_134627.jpg
+  444.4 kB  2026-06-18  20260528_134631.jpg
+  440.6 kB  2026-06-18  20260528_134632.jpg
+  514.3 kB  2026-06-18  20260528_134634.jpg
+  546.0 kB  2026-06-18  20260528_134640.jpg
+  490.1 kB  2026-06-18  20260528_134641.jpg
+  490.5 kB  2026-06-18  20260528_134642.jpg
+  597.7 kB  2026-06-18  20260528_134718.jpg
+  599.3 kB  2026-06-18  20260528_134718_001.jpg
+  576.4 kB  2026-06-18  20260528_134719.jpg
+  146.3 kB  2026-06-18  20260612_150000.jpg
+  169.5 kB  2026-06-18  20260612_150000_001.jpg
+
+'./Bilder/Rambøll':
+    4.2 MB  2023-12-11  Fjgt 30 Gang mellom boder (7).msg
+    2.8 MB  2023-12-11  IMG_1073.jpg
+    4.1 MB  2023-12-11  IMG_1074.jpg
+    3.5 MB  2023-12-11  IMG_1075.jpg
+    3.2 MB  2023-12-11  IMG_1076.jpg
+    2.7 MB  2023-12-11  IMG_1077.jpg
+    3.0 MB  2023-12-11  IMG_1079.jpg
+    1.6 MB  2023-12-11  IMG_1090.jpg
+    3.2 MB  2023-12-11  IMG_1092.jpg
+
+'./Bilder/Riis':
+
+'./Bilder/SAAHA':
+  244.8 kB  2021-01-04  F09FDA24-EB04-4DD7-AEAE-0097A1F21A92_1_105_c.jpeg
+  479.9 kB  2023-06-05  IMG_0919.jpeg
+  450.8 kB  2023-06-05  IMG_0920.jpeg
+  403.1 kB  2023-06-05  IMG_0921.jpeg
+  880.4 kB  2022-11-17  IMG_5484.HEIC
+  858.3 kB  2022-11-17  IMG_5486.HEIC
+  951.0 kB  2022-11-17  IMG_5487.HEIC
+  853.8 kB  2022-11-17  IMG_5488.HEIC
+    1.0 MB  2022-11-17  IMG_5489.HEIC
+  925.8 kB  2022-11-17  IMG_5490.HEIC
+    2.0 MB  2022-11-17  IMG_5492.HEIC
+  882.4 kB  2022-11-17  IMG_5496.HEIC
+  874.6 kB  2022-11-17  IMG_5497.HEIC
+    1.4 MB  2022-11-17  IMG_5500.HEIC
+    1.0 MB  2022-11-17  IMG_5502.HEIC
+    1.4 MB  2022-11-17  IMG_5503.HEIC
+    1.1 MB  2022-11-17  IMG_5508.HEIC
+  936.6 kB  2022-11-17  IMG_5510.HEIC
+    1.0 MB  2022-11-17  IMG_5511.HEIC
+    1.2 MB  2022-11-17  IMG_5513.HEIC
+    1.2 MB  2022-11-17  IMG_5516.HEIC
+    1.1 MB  2022-11-17  IMG_5518.HEIC
+  908.9 kB  2022-11-17  IMG_5520.HEIC
+    1.2 MB  2022-11-17  IMG_5522.HEIC
+    1.6 MB  2022-11-17  IMG_5523.HEIC
+    1.8 MB  2022-11-17  IMG_5524.HEIC
+    1.5 MB  2022-11-17  IMG_5525.HEIC
+    1.3 MB  2022-11-17  IMG_5529.HEIC
+  953.1 kB  2022-12-08  IMG_5531.HEIC
+    1.3 MB  2022-12-08  IMG_5532.HEIC
+    1.4 MB  2022-12-08  IMG_5534.HEIC
+    1.6 MB  2022-12-08  IMG_5535.HEIC
+    1.6 MB  2022-12-08  IMG_5536.HEIC
+    1.2 MB  2022-12-08  IMG_5537.HEIC
+    1.2 MB  2022-12-08  IMG_5539.HEIC
+    1.1 MB  2022-12-08  IMG_5541.HEIC
+    1.5 MB  2022-12-08  IMG_5545.HEIC
+    1.4 MB  2022-12-08  IMG_5547.HEIC
+    1.2 MB  2022-12-08  IMG_5550.HEIC
+    1.2 MB  2022-12-08  IMG_5551.HEIC
+    1.3 MB  2022-12-08  IMG_5554.HEIC
+    1.2 MB  2022-12-08  IMG_5555.HEIC
+    1.2 MB  2022-12-08  IMG_5556.HEIC
+  988.1 kB  2022-12-08  IMG_5561.HEIC
+  886.5 kB  2022-12-08  IMG_5563.HEIC
+  698.6 kB  2022-12-08  IMG_5564.HEIC
+    1.2 MB  2022-12-08  IMG_5565.HEIC
+  810.7 kB  2022-12-08  IMG_5567.HEIC
+  863.0 kB  2022-12-08  IMG_5572.HEIC
+  725.1 kB  2022-12-08  IMG_5574.HEIC
+  696.4 kB  2022-12-08  IMG_5575.HEIC
+  557.0 kB  2022-12-08  IMG_5577.HEIC
+    1.7 MB  2022-12-08  IMG_5582.HEIC
+    1.5 MB  2022-12-08  IMG_5585.HEIC
+    1.3 MB  2022-12-08  IMG_5586.HEIC
+    1.6 MB  2022-12-08  IMG_5588.HEIC
+    1.6 MB  2022-12-08  IMG_5590.HEIC
+    1.3 MB  2022-12-08  IMG_5593.HEIC
+  762.8 kB  2022-12-08  IMG_5595.HEIC
+    1.3 MB  2022-12-08  IMG_5596.HEIC
+    1.3 MB  2022-12-08  IMG_5597.HEIC
+    1.1 MB  2022-12-08  IMG_5598.HEIC
+    1.2 MB  2022-12-08  IMG_5599.HEIC
+    1.3 MB  2022-12-08  IMG_5603.HEIC
+    1.1 MB  2022-12-08  IMG_5604.HEIC
+    3.1 MB  2022-11-07  Merakerbrua - år. 1950.png
+    1.9 MB  2022-10-20  Skjermbilde 2022-10-20 kl. 14.01.51.png
+    1.8 MB  2022-10-20  Skjermbilde 2022-10-20 kl. 14.02.16.png
+    1.9 MB  2022-11-03  Skjermbilde 2022-11-03 kl. 10.29.27.png
+
+'./Brann':
+    4.4 kB  2025-05-26  2025.05.26 Klage på vedtak om tvangsmulkt
+    1.0 kB  2025-10-09  2025.10.09 Krav om ny behandling
+    2.5 kB  2026-02-27  2026.02.27 Status Fjordgata 30
+  195.5 kB  2026-06-11  3 gangs innkreving av tvangsmulkt - perioden 15042026 - 26052026 - Fjordgata 30 - 5001401149.pdf
+  219.2 kB  2025-12-30  FG30, notat om brannsikring_HRP.docx
+    8.7 kB  2025-12-30  Fjordgata 30 Rapport 2025
+  333.7 kB  2025-05-07  Pålegg om brannsikring - Fjordgata 30 - 5001401149.pdf
+   16.1 kB  2026-06-18  tbrt_klage_innkrevinger_2026.docx
+  242.3 kB  2025-05-07  Tilsynsrapport - Fjordgata 30 - 5001401149.pdf
+  276.2 kB  2025-05-07  Vedtak om tvangsmulkt - Fjordgata 30 - 5001401149.pdf
+
+'./Dagens bygg':
+    1.0 kB  2024-04-08  linker
+
+'./Minilager':
+    6.6 kB  2026-05-01  2026.05.01 Natursteinsmur Fjordgata 30
+    5.2 GB  2026-12-01  98 Bilder/
+   60.6 MB  2026-08-11  99 Arbeidsmappe OM/
+    2.6 kB  2026-06-29  arealoversikt
+    3.5 MB  2026-07-01  Bank/
+   79.9 kB  2026-10-19  Brå og Sørvåg, rammeavtale/
+    7.6 kB  2026-11-30  Dugnadsplan
+   81.6 MB  2026-04-08  Entreprenør/
+   25.9 kB  2026-06-23  fg30_forretningsplan.docx
+    5.1 MB  2026-08-17  Notat bæresystem i kjellergulv/
+   14.6 MB  2026-09-24  Rammesøknad/
+  140.8 MB  2026-11-24  Referater/
+   26.2 kB  2026-06-22  scores_total
+   66.4 kB  2026-06-22  scores_total.csv
+    3.8 MB  2026-10-19  Ytelsesbeskrivelse kjeller/
+
+'./Minilager/98 Bilder':
+  266.2 MB  2026-11-26  Ain 2026 minilager/
+  380.1 MB  2026-08-21  Eirik 2026 minilager/
+  854.5 MB  2026-12-01  Kristian 2026 minilager/
+    3.7 GB  2026-05-28  Ole Morten 2026 minilager/
+       0 B  2026-04-20  Saaha 2026 minilager/
+
+'./Minilager/98 Bilder/Ain 2026 minilager':
+    3.1 MB  2026-10-07  20261007_133153.jpg
+    3.3 MB  2026-10-07  20261007_133310.jpg
+    4.2 MB  2026-10-07  20261007_133546.jpg
+    4.5 MB  2026-10-07  20261007_133607.jpg
+    4.1 MB  2026-10-07  20261007_133613.jpg
+    5.5 MB  2026-10-07  20261007_133625.jpg
+    3.5 MB  2026-10-08  20261008_111801.jpg
+    3.4 MB  2026-10-08  20261008_111808.jpg
+    5.0 MB  2026-10-15  20261014_114301.jpg
+    3.2 MB  2026-10-15  20261014_114417.jpg
+    3.5 MB  2026-10-15  20261014_114433.jpg
+    3.5 MB  2026-10-15  20261014_114433.jpg
+    4.6 MB  2026-10-15  20261014_123237.jpg
+    4.6 MB  2026-10-15  20261014_123237.jpg
+    4.2 MB  2026-10-15  20261014_123240.jpg
+    4.2 MB  2026-10-15  20261014_123240.jpg
+    3.7 MB  2026-10-15  20261014_123244.jpg
+    3.7 MB  2026-10-15  20261014_123244.jpg
+    4.1 MB  2026-10-15  20261014_123248.jpg
+    4.1 MB  2026-10-15  20261014_123248.jpg
+    3.7 MB  2026-10-15  20261014_123252.jpg
+    4.9 MB  2026-10-15  20261014_123307.jpg
+    3.6 MB  2026-10-15  20261014_123616.jpg
+    2.9 MB  2026-10-15  20261014_123646.jpg
+    4.2 MB  2026-10-15  20261014_123704.jpg
+    4.2 MB  2026-10-15  20261014_123721.jpg
+    4.1 MB  2026-10-15  20261014_123732.jpg
+    4.5 MB  2026-10-15  20261014_123749.jpg
+    4.4 MB  2026-10-15  20261014_123905.jpg
+    1.8 MB  2026-10-30  20261026_084400.jpg
+    3.7 MB  2026-10-30  20261026_114554.mp4
+    3.1 MB  2026-10-30  20261026_114631.jpg
+    2.9 MB  2026-10-30  20261026_114708.jpg
+    2.3 MB  2026-10-30  20261026_114745.jpg
+    2.8 MB  2026-10-30  20261028_104811.jpg
+    2.8 MB  2026-10-30  20261028_104819.jpg
+    2.4 MB  2026-10-30  20261028_135512.jpg
+    3.8 MB  2026-10-30  20261028_135548.jpg
+    2.9 MB  2026-11-03  20261102_135225.jpg
+    2.9 MB  2026-11-03  20261102_135225.jpg
+    2.4 MB  2026-11-03  20261103_084257.jpg
+    2.9 MB  2026-11-03  20261103_134800.jpg
+    4.1 MB  2026-11-12  20261112_062141.jpg
+    4.1 MB  2026-11-12  20261112_062145.jpg
+    4.6 MB  2026-11-12  20261112_062151.jpg
+    5.1 MB  2026-11-12  20261112_062201.jpg
+    3.9 MB  2026-11-12  20261112_062208.jpg
+    5.3 MB  2026-11-12  20261112_062303.jpg
+    2.9 MB  2026-11-12  20261112_065327.jpg
+    2.6 MB  2026-11-12  20261112_065343.jpg
+    2.8 MB  2026-11-17  20261117_134533.jpg
+    2.9 MB  2026-11-17  20261117_134549.jpg
+    4.5 MB  2026-11-17  20261117_134557.jpg
+    3.6 MB  2026-11-17  20261117_135150.jpg
+    3.6 MB  2026-11-17  20261117_135155.jpg
+    4.0 MB  2026-11-17  20261117_135203.jpg
+    4.8 MB  2026-11-17  20261117_135236.jpg
+    4.7 MB  2026-11-17  20261117_135254.jpg
+    2.7 MB  2026-11-19  20261119_063940.jpg
+    2.8 MB  2026-11-19  20261119_064001.jpg
+    3.5 MB  2026-11-19  20261119_064227.jpg
+    3.6 MB  2026-11-19  20261119_064245.jpg
+    3.8 MB  2026-11-19  20261119_064252.jpg
+    4.6 MB  2026-11-23  20261123_115625.jpg
+    4.5 MB  2026-11-23  20261123_115631.jpg
+    4.0 MB  2026-11-23  20261123_115641.jpg
+    5.0 MB  2026-11-26  20261126_071844.jpg
+    5.0 MB  2026-11-26  20261126_071849.jpg
+    4.7 MB  2026-11-26  20261126_071901.jpg
+    5.6 MB  2026-10-07  Skannitud_20261007-1350.pdf
+
+'./Minilager/98 Bilder/Eirik 2026 minilager':
+    5.1 MB  2026-08-12  20260812_125443.jpg
+    4.4 MB  2026-08-12  20260812_125548.jpg
+    3.9 MB  2026-08-12  20260812_125552.jpg
+    4.9 MB  2026-08-12  20260812_125602.jpg
+    7.5 MB  2026-08-12  20260812_125627.jpg
+    8.3 MB  2026-08-12  20260812_125650.jpg
+    9.5 MB  2026-08-12  20260812_125654.jpg
+    7.9 MB  2026-08-12  20260812_125700.jpg
+    6.9 MB  2026-08-12  20260812_125705.jpg
+    9.4 MB  2026-08-12  20260812_125709.jpg
+    8.5 MB  2026-08-12  20260812_125716.jpg
+    7.7 MB  2026-08-12  20260812_125725.jpg
+    7.6 MB  2026-08-12  20260812_125751.jpg
+    8.8 MB  2026-08-12  20260812_125756.jpg
+    8.3 MB  2026-08-12  20260812_125806.jpg
+   10.9 MB  2026-08-12  20260812_125815.jpg
+    7.8 MB  2026-08-12  20260812_125830.jpg
+    9.6 MB  2026-08-12  20260812_125922.jpg
+    9.3 MB  2026-08-12  20260812_125937.jpg
+    9.1 MB  2026-08-12  20260812_125948.jpg
+    8.6 MB  2026-08-12  20260812_130006.jpg
+    8.8 MB  2026-08-12  20260812_130023.jpg
+    6.8 MB  2026-08-12  20260812_130042.jpg
+    8.1 MB  2026-08-12  20260812_130104.jpg
+    9.9 MB  2026-08-12  20260812_130118.jpg
+    6.9 MB  2026-08-12  20260812_130126.jpg
+    7.8 MB  2026-08-12  20260812_130145.jpg
+    7.9 MB  2026-08-12  20260812_130203.jpg
+    7.9 MB  2026-08-12  20260812_130232.jpg
+    7.5 MB  2026-08-12  20260812_130243.jpg
+    7.5 MB  2026-08-12  20260812_130257.jpg
+    6.3 MB  2026-08-12  20260812_130321.jpg
+    8.6 MB  2026-08-12  20260812_130336.jpg
+    5.5 MB  2026-08-12  20260812_130753.jpg
+    4.4 MB  2026-08-12  20260812_130759.jpg
+    4.2 MB  2026-08-12  20260812_130815.jpg
+    4.9 MB  2026-08-12  20260812_130825.jpg
+    3.4 MB  2026-08-12  20260812_130829.jpg
+    3.1 MB  2026-08-12  20260812_130847.jpg
+    3.5 MB  2026-08-12  20260812_130856.jpg
+    3.1 MB  2026-08-12  20260812_130858.jpg
+    3.5 MB  2026-08-12  20260812_130908.jpg
+    4.0 MB  2026-08-12  20260812_130919.jpg
+    4.0 MB  2026-08-12  20260812_130926.jpg
+    4.7 MB  2026-08-12  20260812_130932.jpg
+    3.8 MB  2026-08-12  20260812_130944.jpg
+    2.9 MB  2026-08-12  20260812_130947.jpg
+    3.0 MB  2026-08-12  20260812_130951.jpg
+    2.8 MB  2026-08-12  20260812_130958.jpg
+    3.8 MB  2026-08-12  20260812_131018.jpg
+    3.3 MB  2026-08-12  20260812_131034.jpg
+    3.4 MB  2026-08-12  20260812_131046.jpg
+    4.0 MB  2026-08-12  20260812_131105.jpg
+    2.7 MB  2026-08-12  20260812_131129.jpg
+    3.4 MB  2026-08-12  20260812_131146.jpg
+    3.1 MB  2026-08-12  20260812_131154.jpg
+    3.7 MB  2026-08-12  20260812_131158.jpg
+    3.8 MB  2026-08-12  20260812_131209.jpg
+    3.1 MB  2026-08-12  20260812_131217.jpg
+    4.0 MB  2026-08-12  20260812_131227.jpg
+    3.2 MB  2026-08-12  20260812_131251.jpg
+    4.2 MB  2026-08-12  20260812_131306.jpg
+    3.7 MB  2026-08-12  20260812_131320.jpg
+    4.0 MB  2026-08-12  20260812_131323.jpg
+    3.4 MB  2026-08-12  20260812_131354.jpg
+    2.6 MB  2026-08-12  20260812_131408.jpg
+  356.1 kB  2026-08-21  IMG_20260821_103044.jpg
+  459.0 kB  2026-08-21  IMG_20260821_103049.jpg
+  514.2 kB  2026-08-21  IMG_20260821_103053.jpg
+  456.9 kB  2026-08-21  IMG_20260821_103129.jpg
+
+'./Minilager/98 Bilder/Kristian 2026 minilager':
+   86.2 kB  2026-05-23  03cf3dc6-fced-40c2-983a-1ac3bd43a4a4.jpeg
+  118.2 kB  2026-05-23  12455348-1cfa-4cf4-90a1-2e2a7c0ec715.jpeg
+  225.4 kB  2026-09-28  24954115-4c3e-4e17-9875-45770ee9302b.jpg
+   99.2 kB  2026-05-23  28215795-cc5c-4701-bbbb-2590914b0aec.jpeg
+   87.7 kB  2026-06-12  2d39fae1-8a9d-418f-ad06-16b7b128f692.jpeg
+   89.5 kB  2026-05-23  399a64ab-9ce8-4599-a320-ce14a2784128.jpeg
+  165.8 kB  2026-09-28  3cf7a774-a3c7-4f7e-a9ad-85ba2cbca992.jpg
+  208.7 kB  2026-09-28  558cd30a-7619-407b-b85e-204e70318f40.jpg
+  108.7 kB  2026-09-28  65ee455d-08eb-48cb-8d5b-a3537b093b5c.jpg
+   92.2 kB  2026-05-23  65f07eb7-867b-4a6d-ad67-5249cd6f656d.jpeg
+   84.9 kB  2026-06-12  66dfee86-11c4-4b5b-b716-db58134da98d.jpeg
+  219.0 kB  2026-09-28  66e9f7c0-c848-45e0-a49e-9670df0a30d0.jpg
+  209.6 kB  2026-09-28  73418e09-d179-4c1b-b0c0-348518369f97.jpg
+  315.4 kB  2026-09-28  736c2826-4513-4d19-90ea-d5112321f005.jpg
+  249.9 kB  2026-09-28  776f927e-0b10-4594-ac73-50434273742f.jpg
+   62.1 kB  2026-09-28  7e7e893e-dbf2-46cf-bdf6-be4c4492bc3f.jpg
+  229.3 kB  2026-09-28  862408fb-5fc6-43ed-81af-3a3bf920be15.jpg
+  310.4 kB  2026-09-28  89129919-4b37-40a4-8aba-155518c042e1.jpg
+  212.5 kB  2026-09-28  8d198a54-a3e4-4cee-8e1c-58d176dd2bff.jpg
+  174.1 kB  2026-09-28  9545a5a2-5ed2-4682-b00a-0bca4a0c795d.jpg
+  299.7 kB  2026-09-28  9579d592-c966-4630-b7ee-3c0f49418008.jpg
+  225.9 kB  2026-05-23  967d0cd0-7bdf-4c4a-a8f3-ff5e225c7294.jpeg
+  119.3 kB  2026-09-28  a27c0130-e4ac-4a40-a589-7b49d4b947ec.jpg
+  131.2 kB  2026-09-28  ac1c63c3-d638-40d4-b0b3-0def59478d92.jpg
+  323.3 kB  2026-10-07  att.-_MSSmFIXhdQjdMYRpLolhfI2_UimIm_-NB7evKLbnw.jpg
+  234.0 kB  2026-10-07  att.00ikPY-Z57GEqseu2v_4HAe0j8KhyH6cKEOQhT1wP78.jpg
+  337.5 kB  2026-11-24  att.10v4jVr3hdSuIe7OmAw-mOsnkDhPkaVRxl2WxkMvFPA.jpg
+  310.7 kB  2026-10-07  att.1_ol3Rb77SR1Ihw7eJtW-Gljfk7b_uBWUfwOim3CVas.jpg
+  286.3 kB  2026-10-07  att.2a86zz5HIvbPb3QUlDQ8PtN1LRKdZZKtodKPKzBf1NM.jpg
+  327.8 kB  2026-10-07  att.2eTO8DxGwAfRDQJ3Mt_A7tJY-sofZX8tJBAfqmqJBJI.jpg
+  191.6 kB  2026-10-11  att.2hHfws52tLLwumm05SgYC4uZO4_6aUTCdK3YHgzteYs.jpg
+  206.1 kB  2026-10-07  att.2jNf-H2y4-Djkq80PTs0Fko5BxCWASuPw6uJbY6v6E0.jpg
+  310.7 kB  2026-10-07  att.4cSrlK_vWJ-kl_Jp3cEI_ol4uvFFwbwcdOS6pjSuXdc.jpg
+  194.1 kB  2026-11-24  att.5mtNmu5nEMgfOPReHu_DejD-VnVvANF8kP6NJNsiPwM.jpg
+  260.7 kB  2026-11-23  att.72B1WJQlUIoBJoMCsTdm8mES9ovkrnEsPAa8RCpoxNA.jpg
+  322.4 kB  2026-10-07  att.8rBmkvbBdvjeez0Q672ZY2zTJlQ8jnJXEI7u_ATxC00.jpg
+  296.3 kB  2026-10-07  att.9KVTy8qXlnpKI1pUBZiZhRIt1B5ONJ67sIdU6JBXi0I.jpg
+  211.2 kB  2026-11-23  att._8i9eDC2CuNXy8TPx4XtjHJT4umFMHf-IPv997k8Vng.jpg
+  221.5 kB  2026-10-07  att.a0c0ATLjYGnB-N8hDhnyCmI12Yt0S-stS037OI51bgE.jpg
+  169.6 kB  2026-10-11  att.aucu9H_BNZz-EC41Fi6naaimYJDTfU7ukyAvcTr3x0A.jpg
+  250.7 kB  2026-10-11  att.aUgSjyqgsY4NxjuOREHsnAkaEzTRkxhhx8v4B1MT8s8.jpg
+  310.1 kB  2026-11-24  att.AYGNxkFc8mioVQ-8TfFuPj4BzHZMOYnvzkfpHIpGpzk.jpg
+  386.7 kB  2026-11-24  att.B2758xu3-gIl3T7KgbWY1A7uhBE7wgGSwNjJg0edXiU.jpg
+  230.9 kB  2026-11-23  att.CqKtOpY0QR5kfQRoPJFvTact1XMPOY8otjd8wX4Ue5Y.jpg
+  152.9 kB  2026-10-07  att.Cw70bT4FlE9kNe6YRTRX7H-FzYDj4fnNKK2so2G5Tgs.jpg
+  301.0 kB  2026-10-07  att.cZwY6MP5RCg8OkjQs_FGKvbMWVjC7Lv49RKqX8uWerw.jpg
+  293.4 kB  2026-11-23  att.E42PPfn-iQS_jN0cwDWsNgVR-beV1onbYipfOuU7LfU.jpg
+  295.1 kB  2026-10-11  att.EKdyHo371mby43pnFXhPCB6EYX3z-HumOaqXb8UtuY4.jpg
+  161.0 kB  2026-07-27  att.F4gxjYSbwLwkovg8wwAKoMP9n8sM7smD9CWGSDHGPdE.jpg
+  161.0 kB  2026-07-07  att.F4gxjYSbwLwkovg8wwAKoMP9n8sM7smD9CWGSDHGPdE.jpg
+  139.5 kB  2026-10-11  att.GEmjnIoaP6z6mzXFV2bkZNrqaJXbStiNbKN6okb21Zg.jpg
+  332.0 kB  2026-10-07  att.h0uKO2M4FbaWbCXJ1mYQIZlowNNz2aisg_5kXYFYfDo.jpg
+  147.6 kB  2026-11-23  att.H1yK8OZjtaxH3qzp4L3DtyyEDAF1AyZt76G0kdMmdgA.jpg
+  106.3 kB  2026-10-11  att.hVrdjvzJlLi5nL3Grxo-VA9jW1WA5i_VL9g4Z4HYH4U.jpg
+  134.3 kB  2026-11-23  att.i5ctAn3inuAhqA1GLqVOY84hkaHOiMgB3xXvKuk4b8c.jpg
+   60.4 kB  2026-07-27  att.I5s04EsH_AV4aN2inN7i_ag94QzC6tZgn6NSa2laNuQ.jpg
+   60.4 kB  2026-07-07  att.I5s04EsH_AV4aN2inN7i_ag94QzC6tZgn6NSa2laNuQ.jpg
+  314.8 kB  2026-11-23  att.iccV0nf9jTmLODBWosgzZsDQpV3cnC5VicdCGkrlF9A.jpg
+  323.1 kB  2026-11-23  att.igNWoRAfBDit2IhokMy0ZStOTEIaUohljwx1zltM7mE.jpg
+  160.6 kB  2026-07-27  att.IZGUzIjswsmGK8Gzxarh4Xth-Xyc87sut0jgdxQ7ZNY.jpg
+  160.6 kB  2026-07-07  att.IZGUzIjswsmGK8Gzxarh4Xth-Xyc87sut0jgdxQ7ZNY.jpg
+  251.7 kB  2026-10-11  att.j1MjhSiea9n_yYLffLFw_6mnqJcm5W0cra3WXldok5Y.jpg
+    3.6 MB  2026-11-24  att.JguGrljphMIld-Xd2OJYgF3O3qGq_7mi75OCOViqoG8.mp4
+  208.0 kB  2026-11-24  att.JmNoihYIXs7TLoj6WZToNTyzKztYsuqo5dZ-a-yu8aM.jpg
+  232.4 kB  2026-11-24  att.jVMepyPUK_Mb4jLkBAPJe6Ez8oiKfTQK5L8qPhye2J4.jpg
+  279.2 kB  2026-11-23  att.kEnCEFd--2tmhmpJJxxryFIVrBb0mcVhOhNu-PL2yBo.jpg
+  178.3 kB  2026-10-11  att.Kie35OPUM6Q7VIuXWANzxIqTzwWWPgWzrYM-oK40PdI.jpg
+  337.4 kB  2026-10-11  att.LwKklGBY62Xi8NZUEr77d8MJvmKMGtzYV-_1EEuC4qY.jpg
+  287.4 kB  2026-10-07  att.lxS5FkAZJMe1PEZT-020AcJoCQa-13tDOw4i47qXUzE.jpg
+  200.8 kB  2026-07-27  att.Mxw7_6QEcMjoU4T8lzmK7jlmQ8JUeuyeGs7IZm1s684.jpg
+  200.8 kB  2026-07-07  att.Mxw7_6QEcMjoU4T8lzmK7jlmQ8JUeuyeGs7IZm1s684.jpg
+  359.0 kB  2026-11-23  att.noQvbKD3mQlwwXlRmrzwSZONpbY_52vm1OCE28i0C7k.jpg
+  282.0 kB  2026-11-24  att.nQczzvYyyQbkp6E2IzVKE7Wo5-XSYklf-PDMIl4gync.jpg
+  158.8 kB  2026-10-11  att.NWHdjrdQyYU00yz0FeUxvwGb8eU_LRqxywpGzMLZg3E.jpg
+  272.5 kB  2026-10-07  att.OfJlUDWjkTf7TTXicW5iAXyz3UeBPcQdQLwYHsMDrOQ.jpg
+  322.0 kB  2026-10-11  att.oHq7Q1ZIbwnso84NP78A36BWz2r32llN89kGeH2ifJw.jpg
+  265.1 kB  2026-11-24  att.oia6RgLGvPLQvapqyfmw_vzlUSvHi380K89S9Tv7c2Y.jpg
+  306.2 kB  2026-10-07  att.ois71N41rsEm0VcOs5KfbjKZRFPt8pImshVscIxofOM.jpg
+  330.4 kB  2026-11-24  att.Op_JwHV4KMygFckDblXPnwfBVzOhQqqwCvbKyJi3zZw.jpg
+  321.1 kB  2026-10-07  att.oSiBWs-P-Cq-Wde80utQtqYvdsWn2j4Ci1gFcL2UEQg.jpg
+  157.5 kB  2026-10-11  att.pFIQHudVwo85xy7eYvrVEz4BD5qWjdH2kuiIzm4bBaQ.jpg
+  404.4 kB  2026-11-23  att.PyQOom_6p9yb-rmYnRbacDfLEe10LuyYmaKlWviWTJA.jpg
+  415.7 kB  2026-11-23  att.q8p1990yqxhVHvQfLZsLvhwevUNMzh540ZEqMKKmJjg.jpg
+  227.4 kB  2026-11-24  att.QAKjVkCO9kqDQ0zNjQwAUlSQI0tQ8dsMqnaubPpQPyY.jpg
+  205.7 kB  2026-10-07  att.qLkMNU4SM6-cLiezNq69Fb6JKhB7wDoVre1bTLyzul0.jpg
+  307.4 kB  2026-10-07  att.Qrgpj3d2ii9MkiGqpNYC4njXIU9n_4SliOYJcJTEntg.jpg
+  156.8 kB  2026-10-11  att.qygNE3N4fKsg8uCoaxL7YQSQncsON26ELe0Hq3Bl0X0.jpg
+  192.5 kB  2026-11-23  att.rR70QwH6fZmztg3l8azHRiBswW-zKd2d34xKrUF3Mo8.jpg
+  374.7 kB  2026-10-11  att.RrClrlMiMlshXizQFKpWrZYQDUD2ICuOITt2iUkV-iA.jpg
+  272.8 kB  2026-10-07  att.RskLd_1v35FJEviDPKse6rs_5Ix2Vh1L21fX5c_WIzU.jpg
+  262.7 kB  2026-07-27  att.S5I77PlbhY9eeLxIQMZ93qviQrOMjIeXYfsUTX009cg.jpg
+  341.7 kB  2026-10-07  att.sxYYElAM7h_UrgZwRdHmBMjVYNEs3y26xy2aQdujVFM.jpg
+  292.5 kB  2026-10-07  att.U4ngCN8zvzMV-pnrpZSW6Ke85JASPCxWZ74ikNEMBT8.jpg
+  265.2 kB  2026-11-24  att.U8zioICyTGjiE76cBIUULUlAWs8MOPvKYNwCy9kKYqc.jpg
+  170.3 kB  2026-11-24  att.UCZlob62n61nUoel0sz1kmjJJ8Muv18gTS15ID2RESM.jpg
+  344.0 kB  2026-11-24  att.v3qD6kwT0pNjECu-7shHb_bR2FDmWjm1r1qfVT7RavA.jpg
+  337.6 kB  2026-10-07  att.v5ptLeG_rCsFTtSsQOzX9TBXXf13SjATOYm9Gp_vZx4.jpg
+  302.4 kB  2026-10-07  att.Vaae25Clj4X3pRYioUjG6zRLzQgqbxCPQkN2y-JcZYs.jpg
+  210.5 kB  2026-10-07  att.VOJSyHPv80ts-ISRb9mnLelf4iQQPhLFLttxhm2Mvhg.jpg
+  151.8 kB  2026-10-07  att.VTKvoIcUNISGH6fPAzNN63zW6mzVSrm-3QZCHleyuCw.jpg
+  176.4 kB  2026-10-11  att.wajdhsIsMNnL6esV1Iu8pKmbxxWFWjF888ZkWrAlins.jpg
+  168.2 kB  2026-10-11  att.Wh1R9okQGlC_wUD8T4mSSdRKjS7Xq0EGeTkeO4yMCXc.jpg
+  276.5 kB  2026-10-07  att.WkQ2Xil5ddQFZowC5j-Z2rDQEXLfP3R1xXbhD_WSWUY.jpg
+  260.6 kB  2026-07-27  att.Y1UGJqUT7nHDPqOKNknvCYB3WZrfZj7S7go6Qb_nouQ.jpg
+  260.6 kB  2026-07-07  att.Y1UGJqUT7nHDPqOKNknvCYB3WZrfZj7S7go6Qb_nouQ.jpg
+  324.9 kB  2026-10-07  att.Y2hzaCBnCgbqxUuA16vxJuQLS07UtuYlLuZUulFeE-g.jpg
+  209.0 kB  2026-10-11  att.Y9yUinIpIuyZL2Ze2WyWpw4OUXE-m-SzdqSnYkcv2WQ.jpg
+  337.2 kB  2026-10-07  att.yTsi1knf8KML0-Wgf7Sl40Kn7YIoagl0imzpG69ypWI.jpg
+  217.0 kB  2026-10-11  att.z317HEn8kONl_3kiEGEH7PIob-OCnIGz-V9q_oOXIc0.jpg
+  293.1 kB  2026-10-11  att.z8bELs52-11Fz44_zETb-tnRKKNiuIG0jzUZWdKJRTw.jpg
+  311.8 kB  2026-10-07  att.zESa13Nj_BdRIXDAPNpljxdOzV8bW-zWjdsnCoO1fkI.jpg
+    3.1 MB  2026-10-06  baf2b38d-d3ee-4f26-a288-f4539f5b58f1.mp4
+   83.5 kB  2026-06-20  c86e552e-14c3-44a7-9e42-986982802e00.jpg
+  162.6 kB  2026-09-28  cfa0ba4b-758f-4b89-a885-51d643555591.jpg
+  101.0 kB  2026-05-23  d23090c4-d0e3-4ae8-877d-32bfbb863ca4.jpeg
+   94.1 kB  2026-09-28  d9ecfaeb-aece-4825-9312-f96883102d05.jpg
+  128.0 kB  2026-09-28  dc9d7771-430c-4d60-b7c8-c8d13e7e06ee.jpg
+  377.4 kB  2026-10-06  e098064c-7f58-4caa-8cc1-f633e72f4f9a.jpg
+  203.3 kB  2026-09-28  e3fc5224-1aeb-40dc-87b9-dfff8beeb8af.jpg
+   91.7 kB  2026-06-20  fb7006f0-ded6-4d08-9bda-1b9e9f257bf2.jpg
+  113.3 kB  2026-08-25  image0 (1).jpeg
+    3.7 MB  2026-08-25  image0.jpeg
+  110.1 kB  2026-08-25  image1 (1).jpeg
+    3.0 MB  2026-08-25  image1.jpeg
+  103.2 kB  2026-08-25  image2.jpeg
+  138.8 kB  2026-08-25  image3 (1).jpeg
+    3.3 MB  2026-08-25  image3.jpeg
+  138.9 kB  2026-08-25  image4.jpeg
+    1.9 MB  2026-07-27  IMG_4112.HEIC
+    1.7 MB  2026-07-27  IMG_4113.HEIC
+    1.8 MB  2026-07-27  IMG_4114.HEIC
+    1.8 MB  2026-07-27  IMG_4115.HEIC
+    1.6 MB  2026-07-27  IMG_4119.HEIC
+    1.9 MB  2026-07-27  IMG_4120.HEIC
+    2.5 MB  2026-07-27  IMG_4121.HEIC
+    1.8 MB  2026-07-27  IMG_4122.HEIC
+    2.2 MB  2026-07-27  IMG_4123.HEIC
+    2.2 MB  2026-07-27  IMG_4124.HEIC
+    2.1 MB  2026-07-27  IMG_4125.HEIC
+    2.0 MB  2026-07-27  IMG_4129.HEIC
+    2.2 MB  2026-07-27  IMG_4130.HEIC
+    2.0 MB  2026-07-27  IMG_4138.HEIC
+    2.3 MB  2026-07-27  IMG_4139.HEIC
+    1.2 MB  2026-07-27  IMG_4396.HEIC
+    1.0 MB  2026-07-27  IMG_4397.HEIC
+    1.2 MB  2026-07-27  IMG_4398.HEIC
+    1.7 MB  2026-08-03  IMG_4399.HEIC
+    1.7 MB  2026-07-27  IMG_4399.HEIC
+    1.8 MB  2026-08-03  IMG_4401.HEIC
+    1.1 MB  2026-08-03  IMG_4402.HEIC
+    2.4 MB  2026-08-03  IMG_4403.HEIC
+    2.3 MB  2026-08-03  IMG_4404.HEIC
+   45.5 MB  2026-08-03  IMG_4405.MOV
+    1.5 MB  2026-08-03  IMG_4410.HEIC
+    1.5 MB  2026-08-03  IMG_4412.HEIC
+    2.1 MB  2026-08-03  IMG_4413.HEIC
+    2.1 MB  2026-08-03  IMG_4414.HEIC
+    1.3 MB  2026-08-03  IMG_4416.HEIC
+    1.8 MB  2026-08-03  IMG_4417.HEIC
+    1.8 MB  2026-08-03  IMG_4419.HEIC
+    1.9 MB  2026-08-03  IMG_4420.HEIC
+    1.4 MB  2026-08-03  IMG_4421.HEIC
+    1.9 MB  2026-08-03  IMG_4422.HEIC
+    1.7 MB  2026-08-03  IMG_4423.HEIC
+    1.2 MB  2026-08-03  IMG_4424.HEIC
+    2.1 MB  2026-08-03  IMG_4425.HEIC
+    1.8 MB  2026-08-03  IMG_4426.HEIC
+  911.3 kB  2026-08-03  IMG_4427.HEIC
+    1.1 MB  2026-08-03  IMG_4428.HEIC
+    2.9 MB  2026-08-25  IMG_4757.jpeg
+    4.4 MB  2026-08-25  IMG_4758.jpeg
+    2.9 MB  2026-08-25  IMG_4759.jpeg
+    2.6 MB  2026-10-23  IMG_6126.HEIC
+    3.3 MB  2026-10-23  IMG_6127.HEIC
+    1.4 MB  2026-10-23  IMG_6128.HEIC
+    2.0 MB  2026-10-23  IMG_6129.HEIC
+    1.8 MB  2026-10-23  IMG_6130.HEIC
+    2.3 MB  2026-10-23  IMG_6131.HEIC
+   66.9 MB  2026-10-23  IMG_6132.MOV
+   48.8 MB  2026-10-23  IMG_6133.MOV
+   57.7 MB  2026-10-23  IMG_6134.MOV
+   15.6 MB  2026-10-23  IMG_6135.MOV
+   43.4 MB  2026-10-23  IMG_6136.MOV
+  118.8 MB  2026-10-23  IMG_6137.MOV
+    1.5 MB  2026-10-23  IMG_6138.HEIC
+    1.8 MB  2026-10-23  IMG_6139.HEIC
+    1.9 MB  2026-10-23  IMG_6140.HEIC
+    1.4 MB  2026-10-23  IMG_6141.HEIC
+    1.6 MB  2026-10-23  IMG_6142.HEIC
+  870.0 kB  2026-10-23  IMG_6143.HEIC
+   93.0 MB  2026-10-23  IMG_6144.MOV
+    2.0 MB  2026-11-14  IMG_6307.HEIC
+    2.2 MB  2026-11-14  IMG_6308.HEIC
+    2.5 MB  2026-11-14  IMG_6309.HEIC
+    2.5 MB  2026-11-14  IMG_6310.HEIC
+    1.4 MB  2026-11-14  IMG_6311.HEIC
+    3.2 MB  2026-11-14  IMG_6312.HEIC
+    3.2 MB  2026-11-14  IMG_6313.HEIC
+    3.2 MB  2026-11-14  IMG_6314.HEIC
+    2.7 MB  2026-11-14  IMG_6315.HEIC
+    3.3 MB  2026-11-14  IMG_6316.HEIC
+    2.5 MB  2026-11-14  IMG_6317.HEIC
+    2.9 MB  2026-11-14  IMG_6318.HEIC
+    3.1 MB  2026-11-14  IMG_6319.HEIC
+    2.1 MB  2026-11-14  IMG_6320.HEIC
+    2.4 MB  2026-11-14  IMG_6321.HEIC
+    3.1 MB  2026-11-14  IMG_6322.HEIC
+    1.6 MB  2026-11-14  IMG_6323.HEIC
+    1.7 MB  2026-11-14  IMG_6324.HEIC
+    3.5 MB  2026-11-14  IMG_6325.HEIC
+    3.0 MB  2026-11-14  IMG_6327.HEIC
+    2.3 MB  2026-11-14  IMG_6334.HEIC
+    2.7 MB  2026-11-14  IMG_6335.HEIC
+    2.6 MB  2026-11-14  IMG_6336.HEIC
+    1.3 MB  2026-11-14  IMG_6340.HEIC
+    2.3 MB  2026-11-23  IMG_6341.HEIC
+    2.3 MB  2026-11-14  IMG_6341.HEIC
+    2.7 MB  2026-11-23  IMG_6343.HEIC
+    2.7 MB  2026-11-14  IMG_6343.HEIC
+    3.0 MB  2026-11-23  IMG_6344.HEIC
+    3.0 MB  2026-11-14  IMG_6344.HEIC
+    3.1 MB  2026-11-23  IMG_6345.HEIC
+    3.1 MB  2026-11-14  IMG_6345.HEIC
+    2.8 MB  2026-11-23  IMG_6346.HEIC
+    2.8 MB  2026-11-14  IMG_6346.HEIC
+    2.3 MB  2026-11-23  IMG_6347.HEIC
+    2.3 MB  2026-11-14  IMG_6347.HEIC
+    3.1 MB  2026-11-23  IMG_6348.HEIC
+    3.1 MB  2026-11-14  IMG_6348.HEIC
+    2.6 MB  2026-11-23  IMG_6349.HEIC
+    2.6 MB  2026-11-14  IMG_6349.HEIC
+    1.4 MB  2026-11-23  IMG_6350.HEIC
+    1.4 MB  2026-11-14  IMG_6350.HEIC
+    2.3 MB  2026-11-23  IMG_6378.HEIC
+    2.0 MB  2026-11-23  IMG_6379.HEIC
+    1.9 MB  2026-11-23  IMG_6380.HEIC
+    2.2 MB  2026-11-23  IMG_6381.HEIC
+    3.2 MB  2026-11-23  IMG_6384.HEIC
+    2.7 MB  2026-11-23  IMG_6385.HEIC
+    2.3 MB  2026-11-23  IMG_6386.HEIC
+    2.5 MB  2026-11-23  IMG_6387.HEIC
+   19.6 MB  2026-11-23  IMG_6388.MOV
+    2.7 MB  2026-11-23  IMG_6389.HEIC
+    2.7 MB  2026-11-23  IMG_6390.HEIC
+    2.5 MB  2026-11-23  IMG_6391.HEIC
+    3.4 MB  2026-11-23  IMG_6392.HEIC
+    1.9 MB  2026-11-23  IMG_6393.HEIC
+    2.0 MB  2026-11-23  IMG_6394.HEIC
+    1.2 MB  2026-11-23  IMG_6395.HEIC
+    1.5 MB  2026-11-23  IMG_6396.HEIC
+    1.5 MB  2026-11-23  IMG_6397.HEIC
+    1.2 MB  2026-11-23  IMG_6398.HEIC
+    1.3 MB  2026-11-23  IMG_6399.HEIC
+    1.3 MB  2026-11-23  IMG_6400.HEIC
+    1.4 MB  2026-11-23  IMG_6401.HEIC
+    1.6 MB  2026-11-23  IMG_6402.HEIC
+    2.1 MB  2026-11-23  IMG_6403.HEIC
+    2.5 MB  2026-11-23  IMG_6404.HEIC
+    2.1 MB  2026-11-23  IMG_6405.HEIC
+    2.6 MB  2026-11-23  IMG_6406.HEIC
+    1.8 MB  2026-11-23  IMG_6407.HEIC
+    2.6 MB  2026-11-27  IMG_6452.HEIC
+    2.4 MB  2026-11-27  IMG_6453.HEIC
+    1.9 MB  2026-11-27  IMG_6454.HEIC
+    2.8 MB  2026-11-27  IMG_6455.HEIC
+    2.8 MB  2026-11-27  IMG_6456.HEIC
+    2.5 MB  2026-11-27  IMG_6457.HEIC
+    2.6 MB  2026-11-27  IMG_6458.HEIC
+    1.1 MB  2026-11-27  IMG_6459.HEIC
+    2.2 MB  2026-11-27  IMG_6460.HEIC
+    2.6 MB  2026-11-27  IMG_6461.HEIC
+   10.6 MB  2026-12-01  IMG_6482.PNG
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager':
+   97.8 MB  2026-05-28  28.05.2026 Etter dugnad/
+    3.3 GB  2025-01-09  Bildemappe til fordeling/
+  159.9 MB  2026-02-17  Hulltaking mellom 1 etg og kjeller 17.02.26/
+  188.7 MB  2025-06-19  Kjeller/
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/28.05.2026 Etter dugnad':
+    4.2 MB  2026-05-28  20260528_134537.jpg
+    4.9 MB  2026-05-28  20260528_134539.jpg
+    4.4 MB  2026-05-28  20260528_134540.jpg
+    4.2 MB  2026-05-28  20260528_134548.jpg
+    4.1 MB  2026-05-28  20260528_134549.jpg
+    4.4 MB  2026-05-28  20260528_134551.jpg
+    4.1 MB  2026-05-28  20260528_134556.jpg
+    3.9 MB  2026-05-28  20260528_134557.jpg
+    4.1 MB  2026-05-28  20260528_134558.jpg
+    4.1 MB  2026-05-28  20260528_134604.jpg
+    3.7 MB  2026-05-28  20260528_134608.jpg
+    3.7 MB  2026-05-28  20260528_134611.jpg
+    3.9 MB  2026-05-28  20260528_134624.jpg
+    3.9 MB  2026-05-28  20260528_134625.jpg
+    4.0 MB  2026-05-28  20260528_134626.jpg
+    3.6 MB  2026-05-28  20260528_134631.jpg
+    3.7 MB  2026-05-28  20260528_134632.jpg
+    3.9 MB  2026-05-28  20260528_134634.jpg
+    4.1 MB  2026-05-28  20260528_134639.jpg
+    3.8 MB  2026-05-28  20260528_134641.jpg
+    3.8 MB  2026-05-28  20260528_134642.jpg
+    4.6 MB  2026-05-28  20260528_134717.jpg
+    4.5 MB  2026-05-28  20260528_134718.jpg
+    4.2 MB  2026-05-28  20260528_134719.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Bildemappe til fordeling':
+    3.0 MB  2025-01-09  20250109_114732.jpg
+    3.4 MB  2025-01-09  20250109_114745.jpg
+    3.3 MB  2025-01-09  20250109_114750.jpg
+    2.9 MB  2025-01-09  20250109_114756.jpg
+    3.3 MB  2025-01-09  20250109_114759.jpg
+    3.2 MB  2025-01-09  20250109_115148.jpg
+    3.1 MB  2025-01-09  20250109_115152.jpg
+    2.6 MB  2025-01-09  20250109_115215.jpg
+    2.8 MB  2025-01-09  20250109_115221.jpg
+    2.7 MB  2025-01-09  20250109_115954.jpg
+    2.5 MB  2025-01-09  20250109_120000.jpg
+    3.3 MB  2025-01-09  20250109_120008.jpg
+    3.0 MB  2025-01-09  20250109_120015.jpg
+    3.5 MB  2025-01-09  20250109_120030.jpg
+    3.4 MB  2025-01-09  20250109_120033.jpg
+    3.5 MB  2025-01-09  20250109_121920.jpg
+    3.4 MB  2025-01-09  20250109_121922.jpg
+    3.5 MB  2025-01-09  20250109_121923.jpg
+    3.2 MB  2025-01-09  20250109_121930.jpg
+    3.5 MB  2025-01-09  20250109_121936.jpg
+    3.7 MB  2025-01-09  20250109_121944.jpg
+    3.4 MB  2025-01-09  20250109_122002.jpg
+    3.3 MB  2025-01-09  20250109_122003.jpg
+    3.8 MB  2025-01-09  20250109_122131.jpg
+    3.8 MB  2025-01-09  20250109_122201.jpg
+    3.8 MB  2025-01-09  20250109_122205.jpg
+    1.6 GB  2023-01-12  Bilder 12.01.23/
+  829.8 MB  2023-01-13  Bilder 13.01.23/
+  566.4 MB  2023-01-16  Bilder 16.01.23/
+  207.1 MB  2023-01-26  Bilder 26.01.23/
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Bildemappe til fordeling/Bilder 12.01.23':
+    3.6 MB  2023-01-12  20230112_101228.jpg
+    3.5 MB  2023-01-12  20230112_101231.jpg
+    3.0 MB  2023-01-12  20230112_101239.jpg
+    2.8 MB  2023-01-12  20230112_101249.jpg
+    3.5 MB  2023-01-12  20230112_101258.jpg
+    3.1 MB  2023-01-12  20230112_101300.jpg
+    2.9 MB  2023-01-12  20230112_101305.jpg
+    2.9 MB  2023-01-12  20230112_101308.jpg
+    3.1 MB  2023-01-12  20230112_101411.jpg
+    3.8 MB  2023-01-12  20230112_101413.jpg
+    2.8 MB  2023-01-12  20230112_101430.jpg
+    3.4 MB  2023-01-12  20230112_101549.jpg
+    3.5 MB  2023-01-12  20230112_101554.jpg
+    3.6 MB  2023-01-12  20230112_101556.jpg
+    3.2 MB  2023-01-12  20230112_101608.jpg
+    4.0 MB  2023-01-12  20230112_101612.jpg
+    3.1 MB  2023-01-12  20230112_101621.jpg
+    3.6 MB  2023-01-12  20230112_101628.jpg
+    3.1 MB  2023-01-12  20230112_101632.jpg
+    3.0 MB  2023-01-12  20230112_101638.jpg
+    3.3 MB  2023-01-12  20230112_101645.jpg
+    3.1 MB  2023-01-12  20230112_101655.jpg
+    3.4 MB  2023-01-12  20230112_101714.jpg
+    3.1 MB  2023-01-12  20230112_101719.jpg
+    2.9 MB  2023-01-12  20230112_101722.jpg
+    3.4 MB  2023-01-12  20230112_101728.jpg
+    3.3 MB  2023-01-12  20230112_101730.jpg
+    3.0 MB  2023-01-12  20230112_101742.jpg
+    4.3 MB  2023-01-12  20230112_101748.jpg
+    3.7 MB  2023-01-12  20230112_101749.jpg
+    3.2 MB  2023-01-12  20230112_101752.jpg
+    3.1 MB  2023-01-12  20230112_101758.jpg
+    3.2 MB  2023-01-12  20230112_101813.jpg
+    2.5 MB  2023-01-12  20230112_101822.jpg
+    2.9 MB  2023-01-12  20230112_101824.jpg
+    3.0 MB  2023-01-12  20230112_101833.jpg
+    4.1 MB  2023-01-12  20230112_101840.jpg
+    3.1 MB  2023-01-12  20230112_101845.jpg
+    3.2 MB  2023-01-12  20230112_101852.jpg
+    3.2 MB  2023-01-12  20230112_101858.jpg
+    3.6 MB  2023-01-12  20230112_101900.jpg
+    3.5 MB  2023-01-12  20230112_101902.jpg
+    3.4 MB  2023-01-12  20230112_101910.jpg
+    2.7 MB  2023-01-12  20230112_101915.jpg
+    3.0 MB  2023-01-12  20230112_101920.jpg
+    3.2 MB  2023-01-12  20230112_101929.jpg
+    3.1 MB  2023-01-12  20230112_101934.jpg
+    3.0 MB  2023-01-12  20230112_101936.jpg
+    3.2 MB  2023-01-12  20230112_102215.jpg
+    3.2 MB  2023-01-12  20230112_102216.jpg
+    2.7 MB  2023-01-12  20230112_104114.jpg
+    3.2 MB  2023-01-12  20230112_104117.jpg
+    3.6 MB  2023-01-12  20230112_104120.jpg
+    2.9 MB  2023-01-12  20230112_104128.jpg
+    3.6 MB  2023-01-12  20230112_104133.jpg
+    4.1 MB  2023-01-12  20230112_104136.jpg
+    3.9 MB  2023-01-12  20230112_104140.jpg
+    3.3 MB  2023-01-12  20230112_104147.jpg
+    3.3 MB  2023-01-12  20230112_104153.jpg
+    4.0 MB  2023-01-12  20230112_104200.jpg
+    3.9 MB  2023-01-12  20230112_104202.jpg
+    3.5 MB  2023-01-12  20230112_104208.jpg
+    3.1 MB  2023-01-12  20230112_104211.jpg
+    3.5 MB  2023-01-12  20230112_104214.jpg
+    3.9 MB  2023-01-12  20230112_104219.jpg
+    3.9 MB  2023-01-12  20230112_104220.jpg
+    3.2 MB  2023-01-12  20230112_104222.jpg
+    2.8 MB  2023-01-12  20230112_104225.jpg
+    3.5 MB  2023-01-12  20230112_104227.jpg
+    3.5 MB  2023-01-12  20230112_104231.jpg
+    3.5 MB  2023-01-12  20230112_104236.jpg
+    3.5 MB  2023-01-12  20230112_104240.jpg
+    4.0 MB  2023-01-12  20230112_104252.jpg
+    3.9 MB  2023-01-12  20230112_104258.jpg
+    3.6 MB  2023-01-12  20230112_104300.jpg
+    3.0 MB  2023-01-12  20230112_104306.jpg
+    3.2 MB  2023-01-12  20230112_104309.jpg
+    3.3 MB  2023-01-12  20230112_104311.jpg
+    3.7 MB  2023-01-12  20230112_104326.jpg
+    3.9 MB  2023-01-12  20230112_104338.jpg
+    3.8 MB  2023-01-12  20230112_104341.jpg
+    3.1 MB  2023-01-12  20230112_104346.jpg
+    3.7 MB  2023-01-12  20230112_111459.jpg
+    3.1 MB  2023-01-12  20230112_111501.jpg
+    2.7 MB  2023-01-12  20230112_111503.jpg
+    2.9 MB  2023-01-12  20230112_111508.jpg
+    2.9 MB  2023-01-12  20230112_111513.jpg
+    4.2 MB  2023-01-12  20230112_111522.jpg
+    3.7 MB  2023-01-12  20230112_111526.jpg
+    2.6 MB  2023-01-12  20230112_111527.jpg
+    2.7 MB  2023-01-12  20230112_111530.jpg
+    2.8 MB  2023-01-12  20230112_111531.jpg
+    3.0 MB  2023-01-12  20230112_111533.jpg
+    3.3 MB  2023-01-12  20230112_111536.jpg
+    3.2 MB  2023-01-12  20230112_111543.jpg
+    3.8 MB  2023-01-12  20230112_111548.jpg
+    3.9 MB  2023-01-12  20230112_111552.jpg
+    2.9 MB  2023-01-12  20230112_111610.jpg
+    3.9 MB  2023-01-12  20230112_111613.jpg
+    3.8 MB  2023-01-12  20230112_111617.jpg
+    3.4 MB  2023-01-12  20230112_111620.jpg
+    2.4 MB  2023-01-12  20230112_111628.jpg
+    2.7 MB  2023-01-12  20230112_111634.jpg
+    3.2 MB  2023-01-12  20230112_111635.jpg
+    3.1 MB  2023-01-12  20230112_111653.jpg
+    3.0 MB  2023-01-12  20230112_111707.jpg
+    3.3 MB  2023-01-12  20230112_123618.jpg
+    3.6 MB  2023-01-12  20230112_123621.jpg
+    3.7 MB  2023-01-12  20230112_123630.jpg
+    3.3 MB  2023-01-12  20230112_123632.jpg
+    2.9 MB  2023-01-12  20230112_123635.jpg
+    3.1 MB  2023-01-12  20230112_123638.jpg
+    3.0 MB  2023-01-12  20230112_123640.jpg
+    4.3 MB  2023-01-12  20230112_123643.jpg
+    3.3 MB  2023-01-12  20230112_123650.jpg
+    3.1 MB  2023-01-12  20230112_123652.jpg
+    3.0 MB  2023-01-12  20230112_123655.jpg
+    3.6 MB  2023-01-12  20230112_123701(0).jpg
+    3.5 MB  2023-01-12  20230112_123701.jpg
+    3.2 MB  2023-01-12  20230112_123704.jpg
+    2.9 MB  2023-01-12  20230112_123706.jpg
+    3.1 MB  2023-01-12  20230112_123715.jpg
+    3.4 MB  2023-01-12  20230112_123731.jpg
+    3.4 MB  2023-01-12  20230112_123742.jpg
+    3.2 MB  2023-01-12  20230112_123744.jpg
+    3.6 MB  2023-01-12  20230112_123748.jpg
+    3.6 MB  2023-01-12  20230112_123749.jpg
+    3.4 MB  2023-01-12  20230112_123754.jpg
+    3.4 MB  2023-01-12  20230112_123757.jpg
+    3.5 MB  2023-01-12  20230112_123800.jpg
+    3.8 MB  2023-01-12  20230112_123803.jpg
+    2.5 MB  2023-01-12  20230112_123807.jpg
+    2.5 MB  2023-01-12  20230112_123810.jpg
+    3.5 MB  2023-01-12  20230112_123820.jpg
+    3.5 MB  2023-01-12  20230112_123821.jpg
+    4.0 MB  2023-01-12  20230112_123823.jpg
+    3.0 MB  2023-01-12  20230112_123829.jpg
+    3.0 MB  2023-01-12  20230112_123831.jpg
+    3.2 MB  2023-01-12  20230112_124700.jpg
+    3.6 MB  2023-01-12  20230112_124706.jpg
+    3.4 MB  2023-01-12  20230112_124709.jpg
+    3.2 MB  2023-01-12  20230112_124713.jpg
+    3.6 MB  2023-01-12  20230112_124716.jpg
+    3.4 MB  2023-01-12  20230112_124720.jpg
+    3.4 MB  2023-01-12  20230112_124738.jpg
+    3.2 MB  2023-01-12  20230112_124741.jpg
+    3.2 MB  2023-01-12  20230112_124744.jpg
+    2.9 MB  2023-01-12  20230112_124750.jpg
+    2.9 MB  2023-01-12  20230112_124752.jpg
+    4.0 MB  2023-01-12  20230112_124755.jpg
+    3.1 MB  2023-01-12  20230112_124805.jpg
+    3.1 MB  2023-01-12  20230112_124808.jpg
+    3.3 MB  2023-01-12  20230112_124813.jpg
+    3.2 MB  2023-01-12  20230112_124814.jpg
+    3.5 MB  2023-01-12  20230112_124821.jpg
+    2.6 MB  2023-01-12  20230112_124825.jpg
+    3.3 MB  2023-01-12  20230112_125828.jpg
+    3.4 MB  2023-01-12  20230112_125830.jpg
+    3.1 MB  2023-01-12  20230112_125833.jpg
+    2.5 MB  2023-01-12  20230112_125836.jpg
+    2.7 MB  2023-01-12  20230112_125837.jpg
+    3.6 MB  2023-01-12  20230112_125840.jpg
+    3.3 MB  2023-01-12  20230112_125841.jpg
+    3.2 MB  2023-01-12  20230112_125849.jpg
+    3.0 MB  2023-01-12  20230112_125852.jpg
+    3.2 MB  2023-01-12  20230112_125902.jpg
+    3.3 MB  2023-01-12  20230112_125904.jpg
+    3.7 MB  2023-01-12  20230112_125928.jpg
+    3.9 MB  2023-01-12  20230112_125929.jpg
+    2.9 MB  2023-01-12  20230112_125934.jpg
+    3.5 MB  2023-01-12  20230112_125945.jpg
+    3.5 MB  2023-01-12  20230112_125949.jpg
+    3.3 MB  2023-01-12  20230112_125955.jpg
+    3.6 MB  2023-01-12  20230112_130014.jpg
+    3.2 MB  2023-01-12  20230112_130019.jpg
+    3.3 MB  2023-01-12  20230112_130022.jpg
+    3.5 MB  2023-01-12  20230112_130025.jpg
+    3.3 MB  2023-01-12  20230112_130028.jpg
+    3.3 MB  2023-01-12  20230112_130031.jpg
+    4.4 MB  2023-01-12  20230112_130040.jpg
+    3.1 MB  2023-01-12  20230112_130056.jpg
+    3.1 MB  2023-01-12  20230112_130057.jpg
+    3.3 MB  2023-01-12  20230112_130102.jpg
+    3.8 MB  2023-01-12  20230112_132634.jpg
+    4.0 MB  2023-01-12  20230112_132636.jpg
+    2.9 MB  2023-01-12  20230112_132642.jpg
+    2.7 MB  2023-01-12  20230112_132647.jpg
+    3.5 MB  2023-01-12  20230112_132650.jpg
+    2.7 MB  2023-01-12  20230112_132652.jpg
+    4.1 MB  2023-01-12  20230112_132654.jpg
+    3.8 MB  2023-01-12  20230112_132656.jpg
+    3.0 MB  2023-01-12  20230112_132702.jpg
+    2.9 MB  2023-01-12  20230112_132715.jpg
+    3.8 MB  2023-01-12  20230112_132731.jpg
+    3.4 MB  2023-01-12  20230112_132738.jpg
+    1.5 MB  2023-01-12  20230112_132801.jpg
+    3.1 MB  2023-01-12  20230112_132811.jpg
+    3.2 MB  2023-01-12  20230112_132812.jpg
+    3.3 MB  2023-01-12  20230112_132818.jpg
+    2.9 MB  2023-01-12  20230112_132820.jpg
+    3.1 MB  2023-01-12  20230112_132823.jpg
+    2.7 MB  2023-01-12  20230112_132827.jpg
+    2.9 MB  2023-01-12  20230112_132837.jpg
+    2.8 MB  2023-01-12  20230112_132840.jpg
+    1.9 MB  2023-01-12  20230112_132849.jpg
+    2.7 MB  2023-01-12  20230112_132936.jpg
+    3.0 MB  2023-01-12  20230112_132951.jpg
+    2.8 MB  2023-01-12  20230112_132953.jpg
+    3.1 MB  2023-01-12  20230112_133000.jpg
+    3.2 MB  2023-01-12  20230112_133001.jpg
+    3.7 MB  2023-01-12  20230112_133004.jpg
+    3.3 MB  2023-01-12  20230112_133006.jpg
+    3.5 MB  2023-01-12  20230112_133011.jpg
+    3.0 MB  2023-01-12  20230112_133018.jpg
+    3.5 MB  2023-01-12  20230112_133036.jpg
+    3.2 MB  2023-01-12  20230112_133103.jpg
+    2.9 MB  2023-01-12  20230112_133110.jpg
+    2.8 MB  2023-01-12  20230112_133117.jpg
+    3.2 MB  2023-01-12  20230112_133148.jpg
+    3.0 MB  2023-01-12  20230112_133213.jpg
+    2.9 MB  2023-01-12  20230112_133225.jpg
+    3.3 MB  2023-01-12  20230112_133247.jpg
+    3.3 MB  2023-01-12  20230112_133248.jpg
+    3.0 MB  2023-01-12  20230112_133252.jpg
+    2.6 MB  2023-01-12  20230112_133310.jpg
+    2.5 MB  2023-01-12  20230112_133322.jpg
+    3.1 MB  2023-01-12  20230112_133334.jpg
+    3.3 MB  2023-01-12  20230112_133337.jpg
+    3.1 MB  2023-01-12  20230112_133340.jpg
+    4.9 MB  2023-01-12  20230112_133342.jpg
+    3.8 MB  2023-01-12  20230112_133344.jpg
+    3.8 MB  2023-01-12  20230112_133347.jpg
+    3.4 MB  2023-01-12  20230112_133400.jpg
+    3.1 MB  2023-01-12  20230112_133404.jpg
+    3.1 MB  2023-01-12  20230112_133406.jpg
+    3.1 MB  2023-01-12  20230112_133410.jpg
+    3.1 MB  2023-01-12  20230112_133412.jpg
+    3.3 MB  2023-01-12  20230112_133416.jpg
+    3.8 MB  2023-01-12  20230112_133425.jpg
+    3.4 MB  2023-01-12  20230112_133431.jpg
+    3.6 MB  2023-01-12  20230112_133433.jpg
+    2.6 MB  2023-01-12  20230112_141537.jpg
+    1.9 MB  2023-01-12  20230112_141543.jpg
+    3.3 MB  2023-01-12  20230112_141545.jpg
+    3.3 MB  2023-01-12  20230112_141553.jpg
+    2.9 MB  2023-01-12  20230112_141556.jpg
+    4.1 MB  2023-01-12  20230112_141558.jpg
+    3.8 MB  2023-01-12  20230112_141600.jpg
+    3.7 MB  2023-01-12  20230112_141609.jpg
+    3.9 MB  2023-01-12  20230112_141611.jpg
+    3.3 MB  2023-01-12  20230112_141619.jpg
+    4.5 MB  2023-01-12  20230112_141625.jpg
+    4.7 MB  2023-01-12  20230112_141627.jpg
+    3.8 MB  2023-01-12  20230112_141640.jpg
+    3.8 MB  2023-01-12  20230112_141644.jpg
+    3.9 MB  2023-01-12  20230112_141650.jpg
+    3.7 MB  2023-01-12  20230112_141655.jpg
+    3.4 MB  2023-01-12  20230112_141658.jpg
+    2.5 MB  2023-01-12  20230112_141707.jpg
+    4.3 MB  2023-01-12  20230112_141713.jpg
+    3.5 MB  2023-01-12  20230112_141715.jpg
+    3.8 MB  2023-01-12  20230112_141719.jpg
+    3.8 MB  2023-01-12  20230112_141721.jpg
+    4.3 MB  2023-01-12  20230112_141726.jpg
+    4.3 MB  2023-01-12  20230112_141740.jpg
+    3.0 MB  2023-01-12  20230112_141816.jpg
+    3.9 MB  2023-01-12  20230112_141828.jpg
+    4.4 MB  2023-01-12  20230112_141837.jpg
+    4.3 MB  2023-01-12  20230112_141847.jpg
+    4.2 MB  2023-01-12  20230112_141854.jpg
+    2.6 MB  2023-01-12  20230112_141943.jpg
+    4.0 MB  2023-01-12  20230112_141954.jpg
+    2.8 MB  2023-01-12  20230112_141958.jpg
+    3.4 MB  2023-01-12  20230112_142002.jpg
+    3.7 MB  2023-01-12  20230112_142005.jpg
+    3.2 MB  2023-01-12  20230112_142011.jpg
+    3.3 MB  2023-01-12  20230112_142012.jpg
+    3.2 MB  2023-01-12  20230112_142017.jpg
+    3.8 MB  2023-01-12  20230112_142022.jpg
+    3.3 MB  2023-01-12  20230112_142026.jpg
+    3.5 MB  2023-01-12  20230112_142058.jpg
+    3.8 MB  2023-01-12  20230112_142106.jpg
+    3.9 MB  2023-01-12  20230112_142142.jpg
+    3.7 MB  2023-01-12  20230112_142155.jpg
+    3.8 MB  2023-01-12  20230112_142156.jpg
+    3.0 MB  2023-01-12  20230112_143936.jpg
+    2.7 MB  2023-01-12  20230112_143942.jpg
+    3.6 MB  2023-01-12  20230112_143946.jpg
+    4.0 MB  2023-01-12  20230112_143959(0).jpg
+    3.2 MB  2023-01-12  20230112_143959.jpg
+    3.7 MB  2023-01-12  20230112_144001.jpg
+    3.4 MB  2023-01-12  20230112_144005.jpg
+    3.4 MB  2023-01-12  20230112_144008.jpg
+    3.8 MB  2023-01-12  20230112_144011.jpg
+    3.3 MB  2023-01-12  20230112_144013.jpg
+    3.0 MB  2023-01-12  20230112_144018.jpg
+    2.9 MB  2023-01-12  20230112_144032.jpg
+    2.7 MB  2023-01-12  20230112_144047.jpg
+    2.7 MB  2023-01-12  20230112_144048.jpg
+    2.6 MB  2023-01-12  20230112_144049.jpg
+    3.5 MB  2023-01-12  20230112_144057.jpg
+    3.7 MB  2023-01-12  20230112_144123.jpg
+    3.3 MB  2023-01-12  20230112_144128.jpg
+    3.2 MB  2023-01-12  20230112_144132.jpg
+    3.0 MB  2023-01-12  20230112_144137.jpg
+    4.2 MB  2023-01-12  20230112_144206.jpg
+    3.3 MB  2023-01-12  20230112_144209.jpg
+    3.5 MB  2023-01-12  20230112_144215.jpg
+    3.5 MB  2023-01-12  20230112_144222.jpg
+    4.7 MB  2023-01-12  20230112_144234.jpg
+    3.8 MB  2023-01-12  20230112_144236.jpg
+    3.5 MB  2023-01-12  20230112_144241.jpg
+    3.5 MB  2023-01-12  20230112_144249.jpg
+    3.4 MB  2023-01-12  20230112_144259.jpg
+    3.2 MB  2023-01-12  20230112_144309.jpg
+    3.2 MB  2023-01-12  20230112_144318.jpg
+    3.4 MB  2023-01-12  20230112_144323.jpg
+    3.6 MB  2023-01-12  20230112_144329.jpg
+    3.3 MB  2023-01-12  20230112_144332.jpg
+    3.0 MB  2023-01-12  20230112_144333.jpg
+    3.8 MB  2023-01-12  20230112_144340.jpg
+    3.7 MB  2023-01-12  20230112_144351.jpg
+    3.0 MB  2023-01-12  20230112_144354.jpg
+    3.7 MB  2023-01-12  20230112_144430.jpg
+    3.8 MB  2023-01-12  20230112_144431.jpg
+    3.5 MB  2023-01-12  20230112_144433.jpg
+    4.0 MB  2023-01-12  20230112_144439.jpg
+    4.2 MB  2023-01-12  20230112_144440.jpg
+    3.6 MB  2023-01-12  20230112_144443.jpg
+    3.7 MB  2023-01-12  20230112_144444.jpg
+    3.2 MB  2023-01-12  20230112_144537.jpg
+    3.1 MB  2023-01-12  20230112_144539.jpg
+    3.1 MB  2023-01-12  20230112_144546.jpg
+    3.3 MB  2023-01-12  20230112_144558.jpg
+    3.3 MB  2023-01-12  20230112_144559.jpg
+    3.4 MB  2023-01-12  20230112_144601.jpg
+    3.6 MB  2023-01-12  20230112_144609.jpg
+    3.9 MB  2023-01-12  20230112_144611.jpg
+    2.9 MB  2023-01-12  20230112_144621.jpg
+    3.5 MB  2023-01-12  20230112_144625.jpg
+    3.9 MB  2023-01-12  20230112_144628.jpg
+    3.5 MB  2023-01-12  20230112_144630.jpg
+    3.6 MB  2023-01-12  20230112_144638.jpg
+    3.6 MB  2023-01-12  20230112_144641.jpg
+    3.6 MB  2023-01-12  20230112_144815.jpg
+    3.1 MB  2023-01-12  20230112_144818.jpg
+    3.5 MB  2023-01-12  20230112_144830.jpg
+    2.6 MB  2023-01-12  20230112_144833.jpg
+    3.0 MB  2023-01-12  20230112_144846.jpg
+    3.0 MB  2023-01-12  20230112_144857.jpg
+    4.0 MB  2023-01-12  20230112_144901.jpg
+    3.0 MB  2023-01-12  20230112_144906.jpg
+    3.5 MB  2023-01-12  20230112_144916.jpg
+    3.9 MB  2023-01-12  20230112_144925.jpg
+    4.1 MB  2023-01-12  20230112_144928.jpg
+    2.8 MB  2023-01-12  20230112_145002.jpg
+    3.1 MB  2023-01-12  20230112_145003.jpg
+    3.1 MB  2023-01-12  20230112_145007.jpg
+    3.0 MB  2023-01-12  20230112_145009.jpg
+    3.9 MB  2023-01-12  20230112_145020.jpg
+    3.0 MB  2023-01-12  20230112_151500.jpg
+    3.1 MB  2023-01-12  20230112_151505.jpg
+    3.0 MB  2023-01-12  20230112_151507.jpg
+    3.4 MB  2023-01-12  20230112_151514.jpg
+    3.4 MB  2023-01-12  20230112_151537.jpg
+    3.2 MB  2023-01-12  20230112_151538.jpg
+    2.8 MB  2023-01-12  20230112_151541.jpg
+    3.3 MB  2023-01-12  20230112_151550.jpg
+    3.2 MB  2023-01-12  20230112_151603.jpg
+    3.2 MB  2023-01-12  20230112_151612.jpg
+    3.0 MB  2023-01-12  20230112_151613.jpg
+    2.5 MB  2023-01-12  20230112_151614.jpg
+    2.9 MB  2023-01-12  20230112_151632.jpg
+    2.9 MB  2023-01-12  20230112_151633.jpg
+    3.2 MB  2023-01-12  20230112_151639.jpg
+    4.1 MB  2023-01-12  20230112_151731.jpg
+    3.6 MB  2023-01-12  20230112_151739.jpg
+    3.0 MB  2023-01-12  20230112_151741.jpg
+    3.1 MB  2023-01-12  20230112_151754.jpg
+    3.0 MB  2023-01-12  20230112_151755.jpg
+    3.4 MB  2023-01-12  20230112_151759(0).jpg
+    3.3 MB  2023-01-12  20230112_151759.jpg
+    3.2 MB  2023-01-12  20230112_151805.jpg
+    3.2 MB  2023-01-12  20230112_151813.jpg
+    3.1 MB  2023-01-12  20230112_151814.jpg
+    3.6 MB  2023-01-12  20230112_151818.jpg
+    3.7 MB  2023-01-12  20230112_151821.jpg
+    3.8 MB  2023-01-12  20230112_151839.jpg
+    3.5 MB  2023-01-12  20230112_151845.jpg
+    3.2 MB  2023-01-12  20230112_151909.jpg
+    3.1 MB  2023-01-12  20230112_151914.jpg
+    3.4 MB  2023-01-12  20230112_151934.jpg
+    3.6 MB  2023-01-12  20230112_151935.jpg
+    3.1 MB  2023-01-12  20230112_151936.jpg
+    2.9 MB  2023-01-12  20230112_151941.jpg
+    3.2 MB  2023-01-12  20230112_151953.jpg
+    3.3 MB  2023-01-12  20230112_152001.jpg
+    2.9 MB  2023-01-12  20230112_152255.jpg
+    3.0 MB  2023-01-12  20230112_152256.jpg
+    3.6 MB  2023-01-12  20230112_152333.jpg
+    3.5 MB  2023-01-12  20230112_152335.jpg
+    3.2 MB  2023-01-12  20230112_152345.jpg
+    3.3 MB  2023-01-12  20230112_152346.jpg
+    3.7 MB  2023-01-12  20230112_152354.jpg
+    3.5 MB  2023-01-12  20230112_152420.jpg
+    3.4 MB  2023-01-12  20230112_152422.jpg
+    3.1 MB  2023-01-12  20230112_152432.jpg
+    3.0 MB  2023-01-12  20230112_152435.jpg
+    3.3 MB  2023-01-12  20230112_152511.jpg
+    3.3 MB  2023-01-12  20230112_152512.jpg
+    2.8 MB  2023-01-12  20230112_152528.jpg
+    3.4 MB  2023-01-12  20230112_152534.jpg
+    3.0 MB  2023-01-12  20230112_152536.jpg
+    3.5 MB  2023-01-12  20230112_152547.jpg
+    3.7 MB  2023-01-12  20230112_152721.jpg
+    3.7 MB  2023-01-12  20230112_152727.jpg
+    3.3 MB  2023-01-12  20230112_152814.jpg
+    3.7 MB  2023-01-12  20230112_152818.jpg
+    2.9 MB  2023-01-12  20230112_152821.jpg
+    3.4 MB  2023-01-12  20230112_152829.jpg
+    3.0 MB  2023-01-12  20230112_152857.jpg
+    3.3 MB  2023-01-12  20230112_152901.jpg
+    3.2 MB  2023-01-12  20230112_152923.jpg
+    3.2 MB  2023-01-12  20230112_152924.jpg
+    3.6 MB  2023-01-12  20230112_152935.jpg
+    3.4 MB  2023-01-12  20230112_152947.jpg
+    2.9 MB  2023-01-12  20230112_152950.jpg
+    3.3 MB  2023-01-12  20230112_153019.jpg
+    3.2 MB  2023-01-12  20230112_153025.jpg
+    3.2 MB  2023-01-12  20230112_153028.jpg
+    3.0 MB  2023-01-12  20230112_153042.jpg
+    3.1 MB  2023-01-12  20230112_153046.jpg
+    3.1 MB  2023-01-12  20230112_153056.jpg
+    3.2 MB  2023-01-12  20230112_153100.jpg
+    3.1 MB  2023-01-12  20230112_153107.jpg
+    3.3 MB  2023-01-12  20230112_153115.jpg
+    2.6 MB  2023-01-12  20230112_153120.jpg
+    3.2 MB  2023-01-12  20230112_153131.jpg
+    2.8 MB  2023-01-12  20230112_153135.jpg
+    2.8 MB  2023-01-12  20230112_153137.jpg
+    3.3 MB  2023-01-12  20230112_153215.jpg
+    2.8 MB  2023-01-12  20230112_153622.jpg
+    3.3 MB  2023-01-12  20230112_153636.jpg
+    3.3 MB  2023-01-12  20230112_153641.jpg
+    3.0 MB  2023-01-12  20230112_153651.jpg
+    3.8 MB  2023-01-12  20230112_153656.jpg
+    3.4 MB  2023-01-12  20230112_153703.jpg
+    3.6 MB  2023-01-12  20230112_153709.jpg
+    2.8 MB  2023-01-12  20230112_153712.jpg
+    3.0 MB  2023-01-12  20230112_153715.jpg
+    3.1 MB  2023-01-12  20230112_153721.jpg
+    3.4 MB  2023-01-12  20230112_153731.jpg
+    3.4 MB  2023-01-12  20230112_153732.jpg
+    3.8 MB  2023-01-12  20230112_153737.jpg
+    3.4 MB  2023-01-12  20230112_153743.jpg
+    3.4 MB  2023-01-12  20230112_153751.jpg
+    3.3 MB  2023-01-12  20230112_153753.jpg
+    3.7 MB  2023-01-12  20230112_153758.jpg
+    3.7 MB  2023-01-12  20230112_153809.jpg
+    3.6 MB  2023-01-12  20230112_153810.jpg
+    3.1 MB  2023-01-12  20230112_153812.jpg
+    3.9 MB  2023-01-12  20230112_153813.jpg
+    3.6 MB  2023-01-12  20230112_153815.jpg
+    3.6 MB  2023-01-12  20230112_153818.jpg
+    2.9 MB  2023-01-12  20230112_153826.jpg
+    4.0 MB  2023-01-12  20230112_153830.jpg
+    4.0 MB  2023-01-12  20230112_153834.jpg
+    2.7 MB  2023-01-12  20230112_153836.jpg
+    2.6 MB  2023-01-12  20230112_153837.jpg
+    3.2 MB  2023-01-12  20230112_153850.jpg
+    2.8 MB  2023-01-12  20230112_153854.jpg
+    2.9 MB  2023-01-12  20230112_153856.jpg
+    3.0 MB  2023-01-12  20230112_153902.jpg
+    2.4 MB  2023-01-12  20230112_153907.jpg
+    3.1 MB  2023-01-12  20230112_153942.jpg
+    2.8 MB  2023-01-12  20230112_153945.jpg
+    2.6 MB  2023-01-12  20230112_153952.jpg
+    2.6 MB  2023-01-12  20230112_153953.jpg
+    2.7 MB  2023-01-12  20230112_153954.jpg
+    2.7 MB  2023-01-12  20230112_154010.jpg
+    2.9 MB  2023-01-12  20230112_154033.jpg
+    2.5 MB  2023-01-12  20230112_154036.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Bildemappe til fordeling/Bilder 13.01.23':
+    4.6 MB  2023-01-13  20230113_133054.jpg
+    4.3 MB  2023-01-13  20230113_133100(0).jpg
+    4.1 MB  2023-01-13  20230113_133100.jpg
+    3.0 MB  2023-01-13  20230113_133111.jpg
+    3.5 MB  2023-01-13  20230113_133119.jpg
+    3.6 MB  2023-01-13  20230113_133120.jpg
+    2.7 MB  2023-01-13  20230113_133130.jpg
+    2.5 MB  2023-01-13  20230113_133134.jpg
+    3.2 MB  2023-01-13  20230113_133147.jpg
+    3.3 MB  2023-01-13  20230113_133148.jpg
+    3.6 MB  2023-01-13  20230113_133153.jpg
+    3.9 MB  2023-01-13  20230113_133203(0).jpg
+    3.9 MB  2023-01-13  20230113_133203.jpg
+    3.6 MB  2023-01-13  20230113_133205.jpg
+    3.8 MB  2023-01-13  20230113_133220.jpg
+    3.8 MB  2023-01-13  20230113_133221.jpg
+    3.1 MB  2023-01-13  20230113_133231.jpg
+    3.1 MB  2023-01-13  20230113_133233.jpg
+    3.4 MB  2023-01-13  20230113_133244.jpg
+    3.4 MB  2023-01-13  20230113_133250.jpg
+    3.9 MB  2023-01-13  20230113_133312.jpg
+    3.3 MB  2023-01-13  20230113_133315.jpg
+    4.4 MB  2023-01-13  20230113_133340.jpg
+    4.5 MB  2023-01-13  20230113_133341.jpg
+    4.0 MB  2023-01-13  20230113_133344.jpg
+    3.2 MB  2023-01-13  20230113_133357.jpg
+    3.0 MB  2023-01-13  20230113_133400.jpg
+    3.1 MB  2023-01-13  20230113_133407.jpg
+    3.3 MB  2023-01-13  20230113_133419.jpg
+    3.2 MB  2023-01-13  20230113_133423.jpg
+    3.1 MB  2023-01-13  20230113_133431.jpg
+    3.3 MB  2023-01-13  20230113_133434.jpg
+    3.2 MB  2023-01-13  20230113_133442.jpg
+    2.8 MB  2023-01-13  20230113_133455.jpg
+    3.0 MB  2023-01-13  20230113_133520.jpg
+    3.9 MB  2023-01-13  20230113_133539.jpg
+    4.9 MB  2023-01-13  20230113_133548.jpg
+    3.5 MB  2023-01-13  20230113_133642.jpg
+    3.4 MB  2023-01-13  20230113_133657.jpg
+    3.6 MB  2023-01-13  20230113_133716.jpg
+    3.4 MB  2023-01-13  20230113_133747.jpg
+    3.3 MB  2023-01-13  20230113_133751.jpg
+    3.5 MB  2023-01-13  20230113_133822.jpg
+    3.4 MB  2023-01-13  20230113_133828.jpg
+    3.1 MB  2023-01-13  20230113_133835.jpg
+    3.7 MB  2023-01-13  20230113_133839.jpg
+    1.5 MB  2023-01-13  20230113_133857.jpg
+    4.3 MB  2023-01-13  20230113_133914.jpg
+    3.6 MB  2023-01-13  20230113_133940.jpg
+    3.6 MB  2023-01-13  20230113_133947.jpg
+    3.7 MB  2023-01-13  20230113_133958.jpg
+    4.1 MB  2023-01-13  20230113_133959.jpg
+    4.1 MB  2023-01-13  20230113_134004.jpg
+    4.0 MB  2023-01-13  20230113_134024.jpg
+    5.0 MB  2023-01-13  20230113_134027.jpg
+    4.9 MB  2023-01-13  20230113_134032.jpg
+    3.2 MB  2023-01-13  20230113_134046.jpg
+    3.3 MB  2023-01-13  20230113_134052.jpg
+    3.2 MB  2023-01-13  20230113_134056.jpg
+    3.8 MB  2023-01-13  20230113_134133.jpg
+    3.9 MB  2023-01-13  20230113_134134.jpg
+    4.2 MB  2023-01-13  20230113_134203.jpg
+    4.1 MB  2023-01-13  20230113_134219.jpg
+    3.7 MB  2023-01-13  20230113_134227.jpg
+    3.7 MB  2023-01-13  20230113_134229.jpg
+    3.5 MB  2023-01-13  20230113_134244.jpg
+    4.1 MB  2023-01-13  20230113_134254.jpg
+    4.5 MB  2023-01-13  20230113_134256.jpg
+    3.3 MB  2023-01-13  20230113_134300.jpg
+    3.9 MB  2023-01-13  20230113_134308.jpg
+    4.5 MB  2023-01-13  20230113_134313.jpg
+    3.1 MB  2023-01-13  20230113_134321.jpg
+    3.2 MB  2023-01-13  20230113_134330.jpg
+    3.1 MB  2023-01-13  20230113_134355.jpg
+    3.7 MB  2023-01-13  20230113_134359.jpg
+    3.8 MB  2023-01-13  20230113_134405.jpg
+    3.8 MB  2023-01-13  20230113_134430.jpg
+    3.6 MB  2023-01-13  20230113_134446.jpg
+    3.4 MB  2023-01-13  20230113_134453.jpg
+    3.5 MB  2023-01-13  20230113_134509.jpg
+    3.7 MB  2023-01-13  20230113_134529.jpg
+    3.3 MB  2023-01-13  20230113_134559.jpg
+    3.2 MB  2023-01-13  20230113_134601.jpg
+    3.1 MB  2023-01-13  20230113_134615.jpg
+    2.6 MB  2023-01-13  20230113_134618.jpg
+    3.5 MB  2023-01-13  20230113_134626.jpg
+    3.3 MB  2023-01-13  20230113_134642.jpg
+    3.8 MB  2023-01-13  20230113_134701.jpg
+    2.9 MB  2023-01-13  20230113_134716.jpg
+    3.0 MB  2023-01-13  20230113_134718.jpg
+    3.0 MB  2023-01-13  20230113_134726.jpg
+    3.4 MB  2023-01-13  20230113_134732.jpg
+    3.9 MB  2023-01-13  20230113_134738.jpg
+    3.6 MB  2023-01-13  20230113_134744.jpg
+    2.7 MB  2023-01-13  20230113_134755.jpg
+    3.1 MB  2023-01-13  20230113_134757.jpg
+    3.1 MB  2023-01-13  20230113_134800.jpg
+    3.4 MB  2023-01-13  20230113_134811.jpg
+    3.9 MB  2023-01-13  20230113_134816.jpg
+    3.4 MB  2023-01-13  20230113_134818.jpg
+    3.2 MB  2023-01-13  20230113_134821.jpg
+    4.4 MB  2023-01-13  20230113_134834.jpg
+    4.2 MB  2023-01-13  20230113_134847.jpg
+    3.1 MB  2023-01-13  20230113_134902.jpg
+    3.7 MB  2023-01-13  20230113_134909.jpg
+    4.9 MB  2023-01-13  20230113_134925.jpg
+    3.3 MB  2023-01-13  20230113_135008.jpg
+    3.7 MB  2023-01-13  20230113_135015.jpg
+    4.3 MB  2023-01-13  20230113_135028.jpg
+    3.4 MB  2023-01-13  20230113_135036.jpg
+    3.3 MB  2023-01-13  20230113_135044.jpg
+    2.7 MB  2023-01-13  20230113_135048.jpg
+    3.2 MB  2023-01-13  20230113_135051.jpg
+    2.9 MB  2023-01-13  20230113_135053.jpg
+    4.3 MB  2023-01-13  20230113_140249.jpg
+    3.9 MB  2023-01-13  20230113_140304.jpg
+    3.9 MB  2023-01-13  20230113_140317.jpg
+    3.4 MB  2023-01-13  20230113_140329.jpg
+    3.6 MB  2023-01-13  20230113_140342.jpg
+    3.0 MB  2023-01-13  20230113_140350.jpg
+    3.0 MB  2023-01-13  20230113_140414.jpg
+    4.3 MB  2023-01-13  20230113_140426.jpg
+    3.9 MB  2023-01-13  20230113_140442.jpg
+    4.1 MB  2023-01-13  20230113_140450.jpg
+    4.2 MB  2023-01-13  20230113_140455.jpg
+    3.6 MB  2023-01-13  20230113_140504.jpg
+    4.0 MB  2023-01-13  20230113_140516.jpg
+    4.6 MB  2023-01-13  20230113_140544.jpg
+    4.5 MB  2023-01-13  20230113_140559.jpg
+    3.4 MB  2023-01-13  20230113_140606.jpg
+    3.4 MB  2023-01-13  20230113_140611.jpg
+    2.9 MB  2023-01-13  20230113_140616.jpg
+    3.0 MB  2023-01-13  20230113_140626.jpg
+    3.3 MB  2023-01-13  20230113_140628.jpg
+    3.3 MB  2023-01-13  20230113_140637.jpg
+    3.5 MB  2023-01-13  20230113_140644.jpg
+    3.2 MB  2023-01-13  20230113_140646.jpg
+    3.1 MB  2023-01-13  20230113_140651.jpg
+    2.8 MB  2023-01-13  20230113_140654.jpg
+    2.6 MB  2023-01-13  20230113_140701.jpg
+    2.9 MB  2023-01-13  20230113_140707.jpg
+    2.9 MB  2023-01-13  20230113_140711.jpg
+    3.1 MB  2023-01-13  20230113_140720.jpg
+    3.3 MB  2023-01-13  20230113_140745.jpg
+    3.5 MB  2023-01-13  20230113_140750.jpg
+    3.6 MB  2023-01-13  20230113_140801.jpg
+    3.5 MB  2023-01-13  20230113_140803.jpg
+    3.9 MB  2023-01-13  20230113_140813.jpg
+    3.7 MB  2023-01-13  20230113_140819.jpg
+    4.4 MB  2023-01-13  20230113_140828.jpg
+    4.4 MB  2023-01-13  20230113_140839.jpg
+    4.3 MB  2023-01-13  20230113_140845.jpg
+    4.5 MB  2023-01-13  20230113_140851.jpg
+    4.3 MB  2023-01-13  20230113_140857.jpg
+    4.4 MB  2023-01-13  20230113_140910.jpg
+    4.7 MB  2023-01-13  20230113_140918.jpg
+    4.0 MB  2023-01-13  20230113_140931.jpg
+    3.8 MB  2023-01-13  20230113_140940.jpg
+    4.9 MB  2023-01-13  20230113_140951.jpg
+    4.5 MB  2023-01-13  20230113_140957.jpg
+    3.3 MB  2023-01-13  20230113_141009.jpg
+    4.0 MB  2023-01-13  20230113_141025.jpg
+    4.1 MB  2023-01-13  20230113_141037.jpg
+    3.8 MB  2023-01-13  20230113_141047.jpg
+    4.5 MB  2023-01-13  20230113_141054.jpg
+    4.5 MB  2023-01-13  20230113_141100.jpg
+    3.3 MB  2023-01-13  20230113_141109.jpg
+    3.0 MB  2023-01-13  20230113_141118.jpg
+    3.7 MB  2023-01-13  20230113_141121.jpg
+    3.0 MB  2023-01-13  20230113_141123.jpg
+    4.3 MB  2023-01-13  20230113_141131.jpg
+    4.1 MB  2023-01-13  20230113_141137.jpg
+    2.8 MB  2023-01-13  20230113_141147.jpg
+    2.8 MB  2023-01-13  20230113_141150.jpg
+    2.8 MB  2023-01-13  20230113_141206.jpg
+    3.2 MB  2023-01-13  20230113_141211.jpg
+    3.2 MB  2023-01-13  20230113_141223.jpg
+    4.1 MB  2023-01-13  20230113_141253.jpg
+    3.4 MB  2023-01-13  20230113_141308.jpg
+    3.9 MB  2023-01-13  20230113_141327.jpg
+    4.4 MB  2023-01-13  20230113_141359.jpg
+    4.6 MB  2023-01-13  20230113_141407.jpg
+    4.2 MB  2023-01-13  20230113_141413.jpg
+    4.1 MB  2023-01-13  20230113_141503.jpg
+    4.5 MB  2023-01-13  20230113_141515.jpg
+    4.7 MB  2023-01-13  20230113_141536.jpg
+    3.2 MB  2023-01-13  20230113_141546.jpg
+    3.8 MB  2023-01-13  20230113_141551.jpg
+    3.0 MB  2023-01-13  20230113_141603.jpg
+    3.9 MB  2023-01-13  20230113_141623.jpg
+    3.0 MB  2023-01-13  20230113_141633.jpg
+    4.0 MB  2023-01-13  20230113_141646.jpg
+    3.2 MB  2023-01-13  20230113_141654.jpg
+    3.7 MB  2023-01-13  20230113_141659.jpg
+    3.4 MB  2023-01-13  20230113_141702.jpg
+    3.1 MB  2023-01-13  20230113_141704.jpg
+    3.2 MB  2023-01-13  20230113_141709.jpg
+    3.8 MB  2023-01-13  20230113_141729.jpg
+    3.8 MB  2023-01-13  20230113_141747.jpg
+    4.2 MB  2023-01-13  20230113_141758.jpg
+    4.1 MB  2023-01-13  20230113_141838.jpg
+    4.2 MB  2023-01-13  20230113_141846.jpg
+    4.0 MB  2023-01-13  20230113_141859.jpg
+    4.8 MB  2023-01-13  20230113_141909.jpg
+    4.4 MB  2023-01-13  20230113_141924.jpg
+    3.7 MB  2023-01-13  20230113_142004.jpg
+    3.5 MB  2023-01-13  20230113_142013.jpg
+    3.2 MB  2023-01-13  20230113_142018.jpg
+    3.7 MB  2023-01-13  20230113_142023.jpg
+    3.1 MB  2023-01-13  20230113_142025.jpg
+    4.3 MB  2023-01-13  20230113_142032.jpg
+    3.7 MB  2023-01-13  20230113_142042.jpg
+    2.8 MB  2023-01-13  20230113_142053.jpg
+    3.5 MB  2023-01-13  20230113_142103.jpg
+    4.0 MB  2023-01-13  20230113_142115.jpg
+    3.8 MB  2023-01-13  20230113_142138.jpg
+    4.3 MB  2023-01-13  20230113_142151.jpg
+    3.2 MB  2023-01-13  20230113_142234.jpg
+    3.1 MB  2023-01-13  20230113_142237.jpg
+    3.8 MB  2023-01-13  20230113_142249.jpg
+    3.1 MB  2023-01-13  20230113_142259.jpg
+    3.7 MB  2023-01-13  20230113_142326.jpg
+    3.8 MB  2023-01-13  20230113_142335.jpg
+    3.6 MB  2023-01-13  20230113_142348.jpg
+    3.6 MB  2023-01-13  20230113_142357.jpg
+    4.1 MB  2023-01-13  20230113_142412.jpg
+    4.2 MB  2023-01-13  20230113_142420.jpg
+    5.1 MB  2023-01-13  20230113_143358.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Bildemappe til fordeling/Bilder 16.01.23':
+    3.7 MB  2023-01-16  20230116_105916.jpg
+    3.7 MB  2023-01-16  20230116_105919.jpg
+    3.2 MB  2023-01-16  20230116_105926.jpg
+    3.0 MB  2023-01-16  20230116_105928.jpg
+    2.9 MB  2023-01-16  20230116_105942.jpg
+    3.1 MB  2023-01-16  20230116_110036.jpg
+    3.7 MB  2023-01-16  20230116_110038.jpg
+    3.5 MB  2023-01-16  20230116_110044.jpg
+    3.5 MB  2023-01-16  20230116_110045.jpg
+    4.4 MB  2023-01-16  20230116_110057.jpg
+    3.6 MB  2023-01-16  20230116_110204.jpg
+    3.7 MB  2023-01-16  20230116_110205.jpg
+    3.2 MB  2023-01-16  20230116_110210.jpg
+    3.2 MB  2023-01-16  20230116_110211.jpg
+    2.9 MB  2023-01-16  20230116_110231.jpg
+    2.8 MB  2023-01-16  20230116_110232.jpg
+    3.8 MB  2023-01-16  20230116_110238.jpg
+    3.7 MB  2023-01-16  20230116_110240.jpg
+    3.8 MB  2023-01-16  20230116_110241.jpg
+    2.3 MB  2023-01-16  20230116_110249.jpg
+    2.3 MB  2023-01-16  20230116_110250.jpg
+    3.3 MB  2023-01-16  20230116_111953.jpg
+    3.4 MB  2023-01-16  20230116_111954.jpg
+    3.2 MB  2023-01-16  20230116_111957.jpg
+    3.0 MB  2023-01-16  20230116_111959.jpg
+    3.2 MB  2023-01-16  20230116_112001.jpg
+    3.4 MB  2023-01-16  20230116_112005.jpg
+    3.6 MB  2023-01-16  20230116_112012.jpg
+    3.4 MB  2023-01-16  20230116_112020.jpg
+    3.2 MB  2023-01-16  20230116_112023.jpg
+    2.9 MB  2023-01-16  20230116_112026.jpg
+    3.4 MB  2023-01-16  20230116_112029.jpg
+    3.5 MB  2023-01-16  20230116_112045.jpg
+    3.0 MB  2023-01-16  20230116_112048.jpg
+    2.6 MB  2023-01-16  20230116_112051.jpg
+    3.1 MB  2023-01-16  20230116_112104.jpg
+    3.0 MB  2023-01-16  20230116_112105.jpg
+    3.4 MB  2023-01-16  20230116_112119.jpg
+    3.1 MB  2023-01-16  20230116_112122.jpg
+    3.2 MB  2023-01-16  20230116_112124.jpg
+    3.5 MB  2023-01-16  20230116_112128.jpg
+    3.8 MB  2023-01-16  20230116_112129.jpg
+    2.9 MB  2023-01-16  20230116_112130.jpg
+    3.9 MB  2023-01-16  20230116_112158.jpg
+    3.0 MB  2023-01-16  20230116_112206.jpg
+    3.7 MB  2023-01-16  20230116_112211.jpg
+    3.8 MB  2023-01-16  20230116_112215.jpg
+    3.2 MB  2023-01-16  20230116_112316.jpg
+    3.3 MB  2023-01-16  20230116_112317.jpg
+    3.3 MB  2023-01-16  20230116_112318.jpg
+    3.4 MB  2023-01-16  20230116_112319.jpg
+    3.5 MB  2023-01-16  20230116_112328.jpg
+    3.4 MB  2023-01-16  20230116_112329.jpg
+    3.1 MB  2023-01-16  20230116_112331.jpg
+    3.4 MB  2023-01-16  20230116_112332.jpg
+    3.4 MB  2023-01-16  20230116_112336.jpg
+    2.9 MB  2023-01-16  20230116_112359.jpg
+    3.6 MB  2023-01-16  20230116_112401.jpg
+    3.0 MB  2023-01-16  20230116_112405.jpg
+    2.8 MB  2023-01-16  20230116_112407.jpg
+    3.0 MB  2023-01-16  20230116_112409.jpg
+    3.4 MB  2023-01-16  20230116_112415.jpg
+    3.1 MB  2023-01-16  20230116_112418.jpg
+    3.7 MB  2023-01-16  20230116_112953.jpg
+    3.8 MB  2023-01-16  20230116_112955.jpg
+    3.3 MB  2023-01-16  20230116_112956.jpg
+    3.3 MB  2023-01-16  20230116_113001.jpg
+    4.2 MB  2023-01-16  20230116_113011(0).jpg
+    3.8 MB  2023-01-16  20230116_113011.jpg
+    4.1 MB  2023-01-16  20230116_113016.jpg
+    3.5 MB  2023-01-16  20230116_113020.jpg
+    3.8 MB  2023-01-16  20230116_113021.jpg
+    3.5 MB  2023-01-16  20230116_113025(0).jpg
+    3.5 MB  2023-01-16  20230116_113025.jpg
+    2.8 MB  2023-01-16  20230116_113030.jpg
+    2.8 MB  2023-01-16  20230116_113031.jpg
+    3.6 MB  2023-01-16  20230116_113037.jpg
+    3.6 MB  2023-01-16  20230116_113042.jpg
+    3.6 MB  2023-01-16  20230116_113047.jpg
+    3.6 MB  2023-01-16  20230116_113051.jpg
+    3.2 MB  2023-01-16  20230116_113052.jpg
+    3.0 MB  2023-01-16  20230116_113054.jpg
+    3.1 MB  2023-01-16  20230116_113056.jpg
+    3.1 MB  2023-01-16  20230116_113100.jpg
+    3.5 MB  2023-01-16  20230116_113104.jpg
+    3.6 MB  2023-01-16  20230116_113105.jpg
+    3.1 MB  2023-01-16  20230116_113111.jpg
+    3.1 MB  2023-01-16  20230116_113114.jpg
+    3.1 MB  2023-01-16  20230116_113116.jpg
+    3.6 MB  2023-01-16  20230116_113126.jpg
+    3.7 MB  2023-01-16  20230116_113127.jpg
+    3.6 MB  2023-01-16  20230116_113216.jpg
+    3.4 MB  2023-01-16  20230116_113221.jpg
+    3.3 MB  2023-01-16  20230116_113225.jpg
+    3.5 MB  2023-01-16  20230116_113228.jpg
+    3.0 MB  2023-01-16  20230116_113252.jpg
+    3.2 MB  2023-01-16  20230116_113254.jpg
+    3.2 MB  2023-01-16  20230116_113309.jpg
+    3.5 MB  2023-01-16  20230116_113315.jpg
+    3.8 MB  2023-01-16  20230116_113317.jpg
+    4.7 MB  2023-01-16  20230116_113320.jpg
+    4.1 MB  2023-01-16  20230116_113323.jpg
+    4.5 MB  2023-01-16  20230116_113329.jpg
+    3.7 MB  2023-01-16  20230116_113331.jpg
+    3.8 MB  2023-01-16  20230116_113339.jpg
+    3.7 MB  2023-01-16  20230116_113346.jpg
+    3.6 MB  2023-01-16  20230116_113352.jpg
+    3.4 MB  2023-01-16  20230116_113353.jpg
+    3.7 MB  2023-01-16  20230116_113414.jpg
+    3.6 MB  2023-01-16  20230116_113415.jpg
+    4.0 MB  2023-01-16  20230116_113416.jpg
+    3.6 MB  2023-01-16  20230116_113438.jpg
+    4.2 MB  2023-01-16  20230116_113439.jpg
+    4.1 MB  2023-01-16  20230116_113446(0).jpg
+    4.0 MB  2023-01-16  20230116_113446.jpg
+    3.2 MB  2023-01-16  20230116_113450.jpg
+    3.3 MB  2023-01-16  20230116_113454.jpg
+    3.5 MB  2023-01-16  20230116_113514.jpg
+    3.5 MB  2023-01-16  20230116_113515.jpg
+    3.4 MB  2023-01-16  20230116_113516.jpg
+    3.3 MB  2023-01-16  20230116_113518.jpg
+    3.2 MB  2023-01-16  20230116_113519.jpg
+    3.7 MB  2023-01-16  20230116_113521.jpg
+    3.7 MB  2023-01-16  20230116_113529.jpg
+    3.2 MB  2023-01-16  20230116_113531.jpg
+    4.1 MB  2023-01-16  20230116_113539.jpg
+    4.3 MB  2023-01-16  20230116_113540.jpg
+    3.3 MB  2023-01-16  20230116_113542.jpg
+    3.4 MB  2023-01-16  20230116_113548.jpg
+    3.0 MB  2023-01-16  20230116_113551.jpg
+    2.9 MB  2023-01-16  20230116_113558.jpg
+    2.8 MB  2023-01-16  20230116_113600.jpg
+    3.9 MB  2023-01-16  20230116_113612(0).jpg
+    4.0 MB  2023-01-16  20230116_113612.jpg
+    4.1 MB  2023-01-16  20230116_113618.jpg
+    3.2 MB  2023-01-16  20230116_113623.jpg
+    3.2 MB  2023-01-16  20230116_113627.jpg
+    3.3 MB  2023-01-16  20230116_113632.jpg
+    3.3 MB  2023-01-16  20230116_113633.jpg
+    3.6 MB  2023-01-16  20230116_113636.jpg
+    4.1 MB  2023-01-16  20230116_113638.jpg
+    3.4 MB  2023-01-16  20230116_113646.jpg
+    3.7 MB  2023-01-16  20230116_113648.jpg
+    3.4 MB  2023-01-16  20230116_113654.jpg
+    3.2 MB  2023-01-16  20230116_113658.jpg
+    3.9 MB  2023-01-16  20230116_113700.jpg
+    3.9 MB  2023-01-16  20230116_113705.jpg
+    3.2 MB  2023-01-16  20230116_113709.jpg
+    4.1 MB  2023-01-16  20230116_113713.jpg
+    4.0 MB  2023-01-16  20230116_113715.jpg
+    4.6 MB  2023-01-16  20230116_113722.jpg
+    3.4 MB  2023-01-16  20230116_113748.jpg
+    4.3 MB  2023-01-16  20230116_113756.jpg
+    4.4 MB  2023-01-16  20230116_113757(0).jpg
+    4.4 MB  2023-01-16  20230116_113757.jpg
+    4.9 MB  2023-01-16  20230116_113800.jpg
+    3.6 MB  2023-01-16  20230116_113804.jpg
+    3.6 MB  2023-01-16  20230116_113820.jpg
+    3.7 MB  2023-01-16  20230116_113821.jpg
+    4.8 MB  2023-01-16  20230116_113834.jpg
+    4.4 MB  2023-01-16  20230116_113839.jpg
+    4.0 MB  2023-01-16  20230116_113844.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Bildemappe til fordeling/Bilder 26.01.23':
+    2.2 MB  2023-01-26  20230126_125202.jpg
+    2.2 MB  2023-01-26  20230126_125203.jpg
+    2.3 MB  2023-01-26  20230126_125205.jpg
+    3.6 MB  2023-01-26  20230126_130547.jpg
+    2.9 MB  2023-01-26  20230126_130549.jpg
+    3.6 MB  2023-01-26  20230126_130556.jpg
+    3.0 MB  2023-01-26  20230126_130601.jpg
+    3.2 MB  2023-01-26  20230126_130604.jpg
+    3.1 MB  2023-01-26  20230126_130616.jpg
+    3.6 MB  2023-01-26  20230126_130617.jpg
+    3.5 MB  2023-01-26  20230126_130620.jpg
+    3.5 MB  2023-01-26  20230126_130631.jpg
+    3.2 MB  2023-01-26  20230126_130643.jpg
+    2.9 MB  2023-01-26  20230126_130645.jpg
+    2.8 MB  2023-01-26  20230126_130646.jpg
+    4.1 MB  2023-01-26  20230126_130657(0).jpg
+    3.4 MB  2023-01-26  20230126_130657.jpg
+    4.0 MB  2023-01-26  20230126_130704.jpg
+    4.0 MB  2023-01-26  20230126_130706.jpg
+    2.5 MB  2023-01-26  20230126_130709.jpg
+    4.2 MB  2023-01-26  20230126_130724.jpg
+    3.7 MB  2023-01-26  20230126_130740.jpg
+    3.7 MB  2023-01-26  20230126_130743.jpg
+    3.7 MB  2023-01-26  20230126_130821.jpg
+    3.7 MB  2023-01-26  20230126_130822.jpg
+    3.5 MB  2023-01-26  20230126_130823.jpg
+    3.0 MB  2023-01-26  20230126_130828.jpg
+    3.9 MB  2023-01-26  20230126_130829.jpg
+    4.5 MB  2023-01-26  20230126_130830.jpg
+    4.0 MB  2023-01-26  20230126_130845.jpg
+    3.8 MB  2023-01-26  20230126_130849.jpg
+    3.2 MB  2023-01-26  20230126_130900.jpg
+    3.7 MB  2023-01-26  20230126_130901.jpg
+    4.5 MB  2023-01-26  20230126_130909.jpg
+    4.2 MB  2023-01-26  20230126_130910.jpg
+    4.0 MB  2023-01-26  20230126_130953.jpg
+    4.0 MB  2023-01-26  20230126_130954.jpg
+    3.7 MB  2023-01-26  20230126_130958.jpg
+    4.0 MB  2023-01-26  20230126_131000.jpg
+    4.4 MB  2023-01-26  20230126_131008.jpg
+    4.4 MB  2023-01-26  20230126_131009.jpg
+    4.0 MB  2023-01-26  20230126_131105.jpg
+    3.6 MB  2023-01-26  20230126_131107.jpg
+    3.8 MB  2023-01-26  20230126_131120(0).jpg
+    3.8 MB  2023-01-26  20230126_131120.jpg
+    3.9 MB  2023-01-26  20230126_131121.jpg
+    3.8 MB  2023-01-26  20230126_131122.jpg
+    3.8 MB  2023-01-26  20230126_131134.jpg
+    3.7 MB  2023-01-26  20230126_131136.jpg
+    3.9 MB  2023-01-26  20230126_131137.jpg
+    4.7 MB  2023-01-26  20230126_131145.jpg
+    3.6 MB  2023-01-26  20230126_131157.jpg
+    3.6 MB  2023-01-26  20230126_131159.jpg
+    3.8 MB  2023-01-26  20230126_142242.jpg
+    4.0 MB  2023-01-26  20230126_142301.jpg
+    3.3 MB  2023-01-26  20230126_142354.jpg
+    4.2 MB  2023-01-26  20230126_142407.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Hulltaking mellom 1 etg og kjeller 17.02.26':
+    4.6 MB  2026-02-17  20260217_122809.jpg
+    4.8 MB  2026-02-17  20260217_122811.jpg
+   65.9 MB  2026-02-17  20260217_122822.mp4
+    4.5 MB  2026-02-17  20260217_123611.jpg
+    4.5 MB  2026-02-17  20260217_123612.jpg
+    5.5 MB  2026-02-17  20260217_123615(0).jpg
+    5.6 MB  2026-02-17  20260217_123615.jpg
+    5.1 MB  2026-02-17  20260217_124624(0).jpg
+    4.9 MB  2026-02-17  20260217_124624.jpg
+    5.2 MB  2026-02-17  20260217_124626.jpg
+    5.1 MB  2026-02-17  20260217_125906.jpg
+    5.1 MB  2026-02-17  20260217_125907.jpg
+    4.9 MB  2026-02-17  20260217_125935.jpg
+    5.1 MB  2026-02-17  20260217_125936.jpg
+    5.5 MB  2026-02-17  20260217_125940.jpg
+    5.6 MB  2026-02-17  20260217_125941.jpg
+    4.4 MB  2026-02-17  20260217_135054(0).jpg
+    4.5 MB  2026-02-17  20260217_135054.jpg
+    4.6 MB  2026-02-17  20260217_135056.jpg
+    4.6 MB  2026-02-17  20260217_135057.jpg
+
+'./Minilager/98 Bilder/Ole Morten 2026 minilager/Kjeller':
+    3.9 MB  2025-01-29  20250129_131458.jpg
+    3.8 MB  2025-01-29  20250129_131500.jpg
+    3.7 MB  2025-01-29  20250129_131504.jpg
+    4.3 MB  2025-03-21  20250321_141030.jpg
+    4.1 MB  2025-03-21  20250321_141031.jpg
+    5.1 MB  2025-03-21  20250321_141035.jpg
+    5.5 MB  2025-03-21  20250321_141036.jpg
+    5.7 MB  2025-03-21  20250321_141042.jpg
+    6.3 MB  2025-03-21  20250321_141043.jpg
+    5.3 MB  2025-03-21  20250321_141045.jpg
+    5.2 MB  2025-03-21  20250321_141050.jpg
+    5.2 MB  2025-03-21  20250321_141055.jpg
+    4.4 MB  2025-03-21  20250321_141110.jpg
+    4.4 MB  2025-03-21  20250321_141111.jpg
+    4.4 MB  2025-03-21  20250321_141113.jpg
+    4.7 MB  2025-03-21  20250321_141117.jpg
+    5.0 MB  2025-03-21  20250321_141119.jpg
+    4.5 MB  2025-03-21  20250321_141122.jpg
+    4.1 MB  2025-03-21  20250321_141125.jpg
+    3.9 MB  2025-03-21  20250321_141128.jpg
+    4.0 MB  2025-03-21  20250321_141135.jpg
+    6.5 MB  2025-03-21  20250321_141142.jpg
+    5.0 MB  2025-03-21  20250321_141144.jpg
+    6.0 MB  2025-03-21  20250321_141155.jpg
+    5.7 MB  2025-03-21  20250321_141159.jpg
+    5.6 MB  2025-03-21  20250321_141214.jpg
+    4.2 MB  2025-03-21  20250321_141219.jpg
+    5.6 MB  2025-03-21  20250321_141313.jpg
+    6.7 MB  2025-03-21  20250321_141334.jpg
+    5.4 MB  2025-03-21  20250321_141342.jpg
+    5.2 MB  2025-03-21  20250321_141346.jpg
+    5.3 MB  2025-03-21  20250321_141348.jpg
+    5.3 MB  2025-06-19  20250619_122620.jpg
+    5.4 MB  2025-06-19  20250619_122622.jpg
+    5.2 MB  2025-06-19  20250619_122625.jpg
+    5.0 MB  2025-06-19  20250619_122628.jpg
+    4.6 MB  2025-06-19  20250619_122629.jpg
+    4.3 MB  2025-06-19  20250619_122634.jpg
+
+'./Minilager/98 Bilder/Saaha 2026 minilager':
+
+'./Minilager/99 Arbeidsmappe OM':
+   32.8 MB  2026-07-01  Alt fra RiB/
+    5.0 MB  2026-08-11  Entrepriseunderlag/
+   41.5 kB  2026-04-15  Grovkalkyle total/
+    2.3 MB  2026-04-16  Notater, utkast/
+  160.4 kB  2026-02-24  Prising tidligfase/
+   20.2 MB  2023-02-17  Tilstandsanalyse 2023/
+
+'./Minilager/99 Arbeidsmappe OM/Alt fra RiB':
+    1.3 MB  2026-07-01  260123_Fjordgata 30_minilager.pdf
+   17.3 kB  2026-04-16  Areal og mengder.xlsx
+  789.0 kB  2026-04-27  Haucon FUGE BEVEGELSESFUGE DFI L.docx
+   16.9 MB  2025-06-03  Kodeverket_enkeltsider1.pdf
+    1.1 MB  2026-06-05  Notat Fjordgata 30 13.06.2025.pdf
+  490.8 kB  2026-02-10  Notat_RiB 10.02.2026.pdf
+   28.9 kB  2026-03-09  Prosjektering av vanntette konstruksjoner under grunnvannstand.docx
+  145.3 kB  2026-04-29  Skisser HL 26.04.2024.pdf
+  900.6 kB  2026-06-05  Tegninger for beregninger_HL 27.05.2025.pdf
+    4.7 MB  2026-07-01  Til Søbstad/
+    6.4 MB  2025-06-17  X/
+
+'./Minilager/99 Arbeidsmappe OM/Alt fra RiB/Til Søbstad':
+    1.3 MB  2026-07-01  260123_Fjordgata 30_minilager.pdf
+  789.0 kB  2026-04-27  Haucon FUGE BEVEGELSESFUGE DFI L.docx
+    1.1 MB  2026-06-05  Notat Fjordgata 30 13.06.2025.pdf
+  490.8 kB  2026-02-10  Notat_RiB 10.02.2026.pdf
+  145.3 kB  2026-04-29  Skisser HL 26.04.2024.pdf
+  900.6 kB  2026-06-05  Tegninger for beregninger_HL 27.05.2025.pdf
+
+'./Minilager/99 Arbeidsmappe OM/Alt fra RiB/X':
+    2.2 MB  2025-06-03  25-01-13_Samlet eksi tegninger.pdf
+    1.3 MB  2025-06-03  250409_A20-12 Plan 1. etasje.pdf
+   26.6 kB  2025-05-30  Kommenterer til rapport.docx
+    1.1 MB  2025-06-17  Notat Fjordgata 30 130625.pdf
+  987.5 kB  2025-05-30  Notat HL Fjordgata 30.pdf
+  900.6 kB  2025-05-30  Skisser HL Fjordgt 30.pdf
+
+'./Minilager/99 Arbeidsmappe OM/Entrepriseunderlag':
+    1.6 MB  2026-04-08  Beskrivelse av arbeid med kjeller-001.pdf
+    2.6 MB  2025-06-26  enterpriseunderlag. 26.06.25.docx
+   35.3 kB  2026-02-19  Fjordgata 30, entreprenørens forbehold.docx
+  512.3 kB  2026-08-06  Kjeller, betong_utkast_ISY_pdf
+  112.1 kB  2026-04-07  Kjellernivå FG-vest.pdf
+  111.1 kB  2026-04-07  Kjellernivå FG30-øst.pdf
+   74.8 kB  2026-08-06  Mal for prising B&B.xlsx
+   55.3 kB  2026-08-11  Pris fra B&S, uttrekk fra entreprise_OML.xlsx
+
+'./Minilager/99 Arbeidsmappe OM/Grovkalkyle total':
+   41.5 kB  2026-04-15  Grovkalkyle, OML.xlsx
+
+'./Minilager/99 Arbeidsmappe OM/Notater, utkast':
+   24.9 kB  2026-04-16  Arbeider som er utført på brygga.docx
+    2.3 MB  2026-04-16  Fjordgata 30, sammenkobling gamle og nye fundamenter.docx
+
+'./Minilager/99 Arbeidsmappe OM/Prising tidligfase':
+   18.6 kB  2026-02-19  Byggekost forskjell.xlsx
+   48.7 kB  2026-02-24  FG30, grovkalkyle OML.xlsx
+   33.8 kB  2026-02-19  Fjordgata 30, entreprenørens forbehold.docx
+   18.0 kB  2026-02-05  Kostnadsoverslag 05.02.2026.xlsx
+   41.3 kB  2026-02-11  Mal for kalkyle – til Astra.xlsx
+
+'./Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023':
+  539.7 kB  2023-02-16  Tilstandsanalyse Fjordgata 30 etter NS3451.xlsx
+  518.4 kB  2023-02-17  Tilstandsanalyse Fjordgata 30 etter NS3451_ink_RiB.xlsx
+  520.5 kB  2023-02-17  Tilstandsanalyse Fjordgata 30 etter NS3451_ink_RiB_og delsummer.xlsx
+    6.2 MB  2023-02-16  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.docx
+    2.9 MB  2023-02-16  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP.pdf
+    6.2 MB  2023-02-17  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_ink RiB.docx
+    2.9 MB  2023-02-17  Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_rev_001_17.02.23.pdf
+  259.1 kB  2023-02-16  Vedlegg 01 Vindusskjema, fasader.pdf
+  115.2 kB  2023-02-16  Vedlegg 02 Vinduskjema oppsett tilstand.pdf
+
+'./Minilager/Bank':
+   16.7 kB  2026-07-01  00_bankhenvendelse.docx
+  111.1 kB  2026-07-01  00_bankhenvendelse.pdf
+   32.7 kB  2026-07-01  01_forretningsplan.docx
+  176.4 kB  2026-07-01  01_forretningsplan.pdf
+   24.1 kB  2026-07-01  02_finansieringsplan.docx
+  135.2 kB  2026-07-01  02_finansieringsplan.pdf
+   20.5 kB  2026-07-01  03_mva_strategi.docx
+  128.5 kB  2026-07-01  03_mva_strategi.pdf
+   20.2 kB  2026-07-01  04_konkurrentanalyse_og_markedsdata.docx
+  133.4 kB  2026-07-01  04_konkurrentanalyse_og_markedsdata.pdf
+   18.7 kB  2026-07-01  05_stoetteoversikt.docx
+  126.6 kB  2026-07-01  05_stoetteoversikt.pdf
+   18.1 kB  2026-07-01  06_tilskudd_som_egenkapital.docx
+  113.4 kB  2026-07-01  06_tilskudd_som_egenkapital.pdf
+   19.8 kB  2026-07-01  07_groent_laan.docx
+  129.4 kB  2026-07-01  07_groent_laan.pdf
+    2.3 MB  2026-07-01  08_energikartleggingsrapport.pdf
+
+'./Minilager/Brå og Sørvåg, rammeavtale':
+   22.9 kB  2026-10-19  FORBEHOLD FJORDGATA 30.docx
+   57.0 kB  2026-10-19  Rammeavtale  - 2026.xlsx
+
+'./Minilager/Entreprenør':
+    2.5 MB  2026-02-01  01 Tegninger/
+   21.8 MB  2026-03-13  02 Myndigheter/
+   38.2 MB  2026-04-08  03 RiB/
+    7.7 MB  2026-02-26  04 RiBr/
+    1.6 MB  2026-02-10  05 RiE/
+       0 B  2026-03-13  06 RiEn/
+  897.2 kB  2026-02-05  07 RiG/
+  198.8 kB  2025-09-01  08 RiM/
+  236.5 kB  2026-03-02  09 RiV sprinkler/
+  428.3 kB  2026-02-10  10 RiVent/
+  812.5 kB  2026-02-09  11 RiV va/
+       0 B  2026-03-13  12 RiBfy/
+    7.3 MB  2026-02-19  13 Slokkevann og VA fra kommunen/
+
+'./Minilager/Entreprenør/01 Tegninger':
+    1.3 MB  2026-02-01  260123_Fjordgata 30.pdf
+    1.2 MB  2026-01-16  Utgått/
+
+'./Minilager/Entreprenør/01 Tegninger/Utgått':
+    1.2 MB  2026-01-16  250114_Fjordgata_30_Tegninger_med kjeller.pdf
+
+'./Minilager/Entreprenør/02 Myndigheter':
+    1.7 MB  2026-03-02  BYA/
+       0 B  2026-03-02  Byggesak/
+   15.3 MB  2026-01-14  Historiske dok/
+    4.6 MB  2023-06-09  RA/
+   10.5 kB  2026-01-23  Rammesøknad/
+   66.5 kB  2026-03-13  Trondheim kommune/
+
+'./Minilager/Entreprenør/02 Myndigheter/BYA':
+  147.6 kB  2025-10-06  2025-10-01 Fjordgata 30 - Byantikvarens tilbakemeldning til forespørsel om demontering av de øve.pdf
+    1.3 MB  2026-03-02  260123_Fjordgata 30, forslag til plassering kjellervegg.pdf
+  231.8 kB  2026-02-26  Skjermbilde 2026-02-26 102727.jpg
+
+'./Minilager/Entreprenør/02 Myndigheter/Byggesak':
+
+'./Minilager/Entreprenør/02 Myndigheter/Historiske dok':
+  451.7 kB  2026-01-14  B-02_Dispssøknad.pdf
+    8.2 MB  2026-01-14  E-30_Eksisterende godkjente tegninger.pdf
+  480.3 kB  2026-01-14  F-09_Følgebrev komplettering av søknad.pdf
+  615.5 kB  2026-01-14  I-04_Uttalelse Trondheim havn.pdf
+  688.7 kB  2026-01-14  I-05_Uttalelse Byantikvaren.pdf
+    4.9 MB  2025-12-22  Rammasøknad FG30 2023.pdf
+
+'./Minilager/Entreprenør/02 Myndigheter/RA':
+    4.6 MB  2023-06-09  Disp søknad 2023/
+
+'./Minilager/Entreprenør/02 Myndigheter/RA/Disp søknad 2023':
+    4.6 MB  2023-06-09  Fjordgata 30 - søknad om dispensasjon kml_kommentarer_OML.docx
+
+'./Minilager/Entreprenør/02 Myndigheter/Rammesøknad':
+   10.5 kB  2026-01-23  Oversikt fag og ansvarlige.xlsx
+
+'./Minilager/Entreprenør/02 Myndigheter/Trondheim kommune':
+   66.5 kB  2026-03-13  Svar - Forespørsel om eiendomsdokumentasjon - Fjordgata 30 gbnr. 401_149 - lastesoner utenfor bygg.pdf
+
+'./Minilager/Entreprenør/03 RiB':
+    8.0 MB  2026-04-08  Enkel ytelsesbeskrivelse til RiB/
+   23.3 MB  2025-06-17  Historiske dok/
+  490.8 kB  2026-02-10  Notat_RiB 10022026.pdf
+    6.4 MB  2025-06-17  X/
+
+'./Minilager/Entreprenør/03 RiB/Enkel ytelsesbeskrivelse til RiB':
+    3.6 MB  2026-04-08  Beskrivelse av arbeid med kjeller-001.docx
+    1.6 MB  2026-04-08  Beskrivelse av arbeid med kjeller-001.pdf
+    2.8 MB  2026-04-07  Beskrivelse av arbeid med kjeller_utkast.docx
+
+'./Minilager/Entreprenør/03 RiB/Historiske dok':
+    2.2 MB  2025-06-03  25-01-13_Samlet eksi tegninger.pdf
+    1.3 MB  2025-06-03  250409_A20-12 Plan 1. etasje.pdf
+   16.9 MB  2025-06-03  Kodeverket_enkeltsider1.pdf
+   15.3 kB  2025-05-30  Kommenterer til rapport.docx
+    1.1 MB  2025-06-17  Notat Fjordgata 30 130625.pdf
+  987.5 kB  2025-05-30  Notat HL Fjordgata 30.pdf
+  900.6 kB  2025-05-30  Skisser HL Fjordgt 30.pdf
+
+'./Minilager/Entreprenør/03 RiB/X':
+    2.2 MB  2025-06-03  25-01-13_Samlet eksi tegninger.pdf
+    1.3 MB  2025-06-03  250409_A20-12 Plan 1. etasje.pdf
+   22.4 kB  2025-05-30  Kommenterer til rapport.docx
+    1.1 MB  2025-06-17  Notat Fjordgata 30 130625.pdf
+  987.5 kB  2025-05-30  Notat HL Fjordgata 30.pdf
+  900.6 kB  2025-05-30  Skisser HL Fjordgt 30.pdf
+
+'./Minilager/Entreprenør/04 RiBr':
+    7.7 MB  2026-02-26  Brannkonsept/
+       0 B  2026-02-01  Slukkeanlegg/
+
+'./Minilager/Entreprenør/04 RiBr/Brannkonsept':
+  174.2 kB  2026-02-26  2612200 FG30 Notat brannsikring i gjennomføringsfasen.pdf
+  925.5 kB  2026-02-25  2612200 Sjekkliste Fjordgata 30_RIBr_Sign.pdf
+  665.8 kB  2026-02-25  2612200.1 Fjordgata 30_Brannkonsept bkl3 TEK17_16.02.26.pdf
+  295.3 kB  2026-02-25  2612200.1 Vedlegg A.pdf
+    5.5 MB  2026-02-25  2612200_BR.Fjordgata 30 - minilager_FIN.pdf
+  105.7 kB  2026-02-26  Redegjørelse til TBRT.pdf
+
+'./Minilager/Entreprenør/04 RiBr/Slukkeanlegg':
+
+'./Minilager/Entreprenør/05 RiE':
+  222.2 kB  2026-02-10  El-kraft notat Fjordgata 30 - fagkontroll.pdf
+  176.0 kB  2026-02-10  El-kraft notat Fjordgata 30.docx
+  208.0 kB  2026-02-10  F-06_Notat El-kraft 10022026.pdf
+  141.5 kB  2026-02-09  F-06_Notat-El-kraft.docx
+  772.5 kB  2026-02-05  F-06_Notat-El-kraft.pdf
+  127.9 kB  2026-02-09  Fjordgata 30 Elektrisk anlegg_rev_09.02.2026.docx
+
+'./Minilager/Entreprenør/06 RiEn':
+
+'./Minilager/Entreprenør/07 RiG':
+  897.2 kB  2026-02-05  F-04_Skred- og flomfare 05072023.pdf
+
+'./Minilager/Entreprenør/08 RiM':
+  168.8 kB  2025-09-01  KTR skjema_FG30_miljøkartlegging.pdf
+   30.0 kB  2025-09-01  KTR skjema_FG30_miljøkartlegging.xlsx
+
+'./Minilager/Entreprenør/09 RiV sprinkler':
+  216.4 kB  2026-02-18  AXCJXZ. Tilbakemelding, slokkevannsuttak Fjordgata 30.pdf
+   20.1 kB  2026-03-02  Kostnadsoverslag, slokkeanlegg. K.Lund.docx
+
+'./Minilager/Entreprenør/10 RiVent':
+   36.2 kB  2026-02-10  F-07_Notat-Ventilasjon - 001.docx
+  178.0 kB  2026-02-10  F-07_Notat-Ventilasjon 10022026.pdf
+   35.3 kB  2026-02-09  F-07_Notat-Ventilasjon.docx
+  178.7 kB  2026-02-05  X/
+
+'./Minilager/Entreprenør/10 RiVent/X':
+  178.7 kB  2026-02-05  F-07_Notat-Ventilasjon.pdf
+
+'./Minilager/Entreprenør/11 RiV va':
+  149.0 kB  2026-02-09  F-05_Notat-VA-06022026.pdf
+   52.3 kB  2026-02-06  F-05_Notat-VA-2026.docx
+  611.2 kB  2026-02-05  X/
+
+'./Minilager/Entreprenør/11 RiV va/X':
+  611.2 kB  2026-02-05  F-05_Notat-VA-2024.pdf
+
+'./Minilager/Entreprenør/12 RiBfy':
+
+'./Minilager/Entreprenør/13 Slokkevann og VA fra kommunen':
+    6.1 MB  2026-02-19  (FJORDGATA 30) - Fjordgata 30 (7010 TRONDHEIM) - Kart og tegninger.pdf
+  216.4 kB  2026-02-19  AXCJXZ. Tilbakemelding, slokkevannsuttak Fjordgata 30.pdf
+    1.0 MB  2026-02-19  Kum for slokkevann.docx
+
+'./Minilager/Notat bæresystem i kjellergulv':
+    2.6 MB  2026-08-17  Notat bæresystem i kjellergulv.docx
+    2.6 MB  2026-08-17  Notat bæresystem i kjellergulv.docx
+
+'./Minilager/Rammesøknad':
+  142.5 kB  2026-01-26  B-01 Dispensasjonssøknad.pdf
+  558.3 kB  2026-01-22  D-01 Situasjonskart.pdf
+   76.3 kB  2026-01-23  D-02 Situasjonsplan.pdf
+    1.3 MB  2026-05-12  Erklæring om ansvarsrett/
+  133.8 kB  2026-01-26  F-01 Følgebrev_Nabovarsel.pdf
+  158.5 kB  2026-05-12  F-02 Følgebrev.pdf
+  897.2 kB  2023-07-05  F-04_Skred- og flomfare.pdf
+  149.0 kB  2026-02-09  F-05_Notat-VA-06022026.pdf
+  208.0 kB  2026-02-11  F-06_Notat El-kraft 10022026.pdf
+  178.0 kB  2026-02-11  F-07_Notat-Ventilasjon 10022026.pdf
+  490.8 kB  2026-02-10  F-08 Notat_RiB 10022026.pdf
+  102.8 kB  2023-06-28  I-01_Uttalelse riksantikvaren graving.pdf
+  604.8 kB  2023-06-29  I-02_Tilgjengelig slokkevann.pdf
+  283.8 kB  2026-01-23  I-03 Fjordgata 30 - Byantikvarens tilbake melding til endring av godkjent rammesøknad.pdf
+  243.6 kB  2026-05-12  Nabovarsel/
+    5.1 MB  2026-09-24  Tilleggsdokumentasjon (24.09.2026)/
+    4.0 MB  2026-06-28  Vedlegg E (tegninger)/
+
+'./Minilager/Rammesøknad/Erklæring om ansvarsrett':
+  335.4 kB  2026-05-12  Ansvarsrett signert 09.02.2026.pdf
+  333.7 kB  2026-05-12  Ansvarsrett signert 11.02.2026-2.pdf
+  335.0 kB  2026-05-12  Ansvarsrett signert 11.02.2026.pdf
+  335.7 kB  2026-05-12  Ansvarsrett signert 11.05.2026.pdf
+
+'./Minilager/Rammesøknad/Nabovarsel':
+   84.4 kB  2026-05-12  Kvittering for Nabovarsel.pdf
+  159.3 kB  2026-05-12  Nabovarsel.pdf
+
+'./Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)':
+  116.6 kB  2026-09-24  B-01 Dispensasjonssøknad.pdf
+  558.4 kB  2026-09-24  D-01 Situasjonskart.pdf
+   76.2 kB  2026-09-24  D-02 Situasjonsplan.pdf
+  874.4 kB  2026-09-24  E-16 - E-22_ Planer planlagt.pdf
+  772.1 kB  2026-08-14  E-25 - E-26_ Snitt planlagt.pdf
+   37.4 kB  2026-08-14  E-27 Prinsipp løftet drager.pdf
+  337.1 kB  2026-09-24  E-5 - E-8_ Fasade planlagt.pdf
+  904.8 kB  2026-08-13  E-9 - E-15_ Planer eksisterende.pdf
+  166.5 kB  2026-09-24  F-02 Følgebrev.pdf
+    1.2 MB  2026-08-14  Nabovarsel/
+
+'./Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/Nabovarsel':
+  118.7 kB  2026-08-14  B-01 Dispensasjonssøknad.pdf
+  559.1 kB  2026-08-14  D-01 Situasjonskart.pdf
+   76.6 kB  2026-08-14  D-02 Situasjonsplan.pdf
+  338.5 kB  2026-08-14  E-5 - E-8_ Fasade planlagt.pdf
+  137.3 kB  2026-08-14  F-01 Følgebrev_Nabovarsel.pdf
+
+'./Minilager/Rammesøknad/Vedlegg E (tegninger)':
+  370.0 kB  2026-05-19  E-1 - E-4_ Fasade eksisterende.pdf
+  869.1 kB  2026-06-28  E-16 - E-22_Planer planlagt.pdf
+  727.8 kB  2026-02-06  E-23 - E-24_ Snitt eksisterende.pdf
+  764.4 kB  2026-05-19  E-25 - E-26_ Snitt planlagt.pdf
+  338.7 kB  2026-05-19  E-5 - E-8_ Fasade planlagt.pdf
+  904.2 kB  2026-02-06  E-9 - E-15_Planer-eksisterende.pdf
+
+'./Minilager/Referater':
+   12.5 kB  2026-06-27  2026-03-02_statusmote_01.docx
+   13.2 kB  2026-06-27  2026-03-06_statusmote_02.docx
+   12.6 kB  2026-06-27  2026-03-13_statusmote_03.docx
+   13.5 kB  2026-06-27  2026-04-14_statusmote_04.docx
+   13.2 kB  2026-06-27  2026-04-17_statusmote_05.docx
+    4.8 kB  2026-06-11  2026-06-11 TBRT statusmøte
+   13.9 kB  2026-06-17  2026-06-11_referat_statusmote_tbrt.docx
+   14.3 kB  2026-06-23  2026-06-23_hrp_brev_stoetteordninger_ek.docx
+   14.9 kB  2026-06-27  2026-06-27_statusmote_06.docx
+  334.3 kB  2026-06-29  2026-06-29_statusmote_07.docx
+  333.9 kB  2026-07-02  2026-07-01_statusmote_08.docx
+   17.2 kB  2026-08-25  2026-08-11_statusmote_09.docx
+   16.0 kB  2026-08-25  2026-08-12_befaring_byantikvaren_kmf.docx
+   17.3 kB  2026-08-25  2026-08-14_statusmote_10.docx
+  355.5 kB  2026-04-21  2026_04_20_fg30_arbeidsrapport.docx
+   36.0 MB  2026-11-24  Fg3012.m4a
+   31.3 MB  2026-10-20  fg3014.m4a
+   20.0 MB  2026-10-23  Fg3015.m4a
+  183.7 kB  2026-01-23  Planleggingsmøte ny rammesøknad/
+       0 B  2026-02-01  Prosjekteringsmøtereferater/
+    2.3 MB  2026-04-20  Statusmøter planleggingsfasen/
+   50.0 MB  2026-10-07  Voice 261006_110416.m4a
+
+'./Minilager/Referater/Planleggingsmøte ny rammesøknad':
+  183.7 kB  2026-01-23  FG30. Planleggingsmøte, ny rammesøknad.pdf
+
+'./Minilager/Referater/Prosjekteringsmøtereferater':
+
+'./Minilager/Referater/Statusmøter planleggingsfasen':
+  210.7 kB  2026-03-02  Statusmøte 01.docx
+  322.2 kB  2026-03-04  Statusmøte 01.pdf
+   76.4 kB  2026-03-09  Statusmøte 02.docx
+  333.8 kB  2026-03-09  Statusmøte 02.pdf
+   81.7 kB  2026-03-13  Statusmøte 03.docx
+  348.8 kB  2026-03-13  Statusmøte 03.pdf
+   83.4 kB  2026-04-17  Statusmøte 04.docx
+  351.4 kB  2026-04-17  Statusmøte 04.pdf
+   85.0 kB  2026-04-20  Statusmøte 05.docx
+  361.7 kB  2026-04-20  Statusmøte 05.pdf
+       0 B  2026-03-06  Utgått/
+
+'./Minilager/Referater/Statusmøter planleggingsfasen/Utgått':
+       0 B  2026-03-06  Statusmøte 01.docx
+
+'./Minilager/Ytelsesbeskrivelse kjeller':
+  456.3 kB  2026-10-19  FG30. Beskrivelse for kjeller. 19.10.2026.pdf
+  385.5 kB  2026-08-28  Kjeller. Løsning mot yttervegg-klimaskille.pdf
+  206.5 kB  2026-08-28  Kjeller. Løsning mot yttervegg.pdf
+    1.1 MB  2026-06-05  Notat Fjordgata 30 13.06.2025.pdf
+  490.8 kB  2026-02-10  Notat_RiB 10.02.2026.pdf
+  145.3 kB  2026-04-29  Skisser HL 26.04.2024.pdf
+   97.3 kB  2026-08-28  Snitt vegg_gulv_FG30.pdf
+  900.6 kB  2026-06-05  Tegninger for beregninger_HL 27.05.2025.pdf
+
+'./Søknader':
+       0 B  2023-06-21  Arbeidtilsynet/
+    1.5 MB  2023-11-28  Rammesøknad/
+  150.8 MB  2026-08-26  Støtte/
+
+'./Søknader/Arbeidtilsynet':
+
+'./Søknader/Rammesøknad':
+    1.5 MB  2023-11-28  Fjordgata 30, rammetillatelse for hovedombygging.PDF
+
+'./Søknader/Støtte':
+    1.0 MB  2024-03-18  2024-03-06 Fjordgata 30 - anbefaling av søknad om tilskudd.pdf
+   21.3 kB  2026-08-26  2026-08-25_fg30_utbetalingsanmodning_vedlegg.docx
+   13.3 MB  2023-12-13  210204-prosjektplan-huitfeltbrygga.pdf
+   12.9 MB  2024-03-24  Arkiv/
+  294.1 kB  2024-04-29  Behov for brannsikring av Fjordgata 30.docx
+    2.6 kB  2026-01-12  Byanktikvar Kulturminnefondet UNI samlet/
+   15.1 MB  2026-06-26  Byantikvaren/
+    5.4 MB  2026-01-21  Enova/
+   95.5 MB  2026-06-25  Kulturminnefondet/
+    5.5 kB  2026-06-26  Støtteordninger Fjordgata 30
+    7.3 MB  2025-04-16  UNI/
+
+'./Søknader/Støtte/Arkiv':
+   41.4 kB  2024-03-24  Kavlifondet/
+   12.8 MB  2024-03-23  Sparebank 1 Midtnorge - Samfunnsutbytte/
+   38.5 kB  2024-03-24  Øienfondet/
+
+'./Søknader/Støtte/Arkiv/Kavlifondet':
+   20.4 kB  2024-03-24  chatgpt_input
+    2.4 kB  2024-03-24  intromail_kavlifondet
+   18.7 kB  2024-03-24  Om Kavlifondet
+
+'./Søknader/Støtte/Arkiv/Sparebank 1 Midtnorge - Samfunnsutbytte':
+    1.2 kB  2024-03-23  Budsjett Finansiering
+    1.0 MB  2024-03-06  byantikvaren_anbefaling.pdf
+    6.6 MB  2024-02-13  byantikvaren_presentasjon.pdf
+    9.6 kB  2024-03-23  chatgpt input
+  205.6 kB  2024-01-17  Fjordgata_30_estimat_rehab_1etg.pdf
+  205.8 kB  2024-01-17  Fjordgata_30_estimat_rehab_fund.pdf
+    8.9 kB  2024-03-23  fremdriftsplan.xlsx
+  261.2 kB  2024-03-23  kulturminnefondet1_tilsagnsbrev.pdf
+    4.5 kB  2024-03-23  mal
+    1.5 MB  2023-12-03  rammetillatelse.pdf
+   48.4 kB  2024-03-23  samfunnsutbytte_minsoknad_vcs6at-62hxrnvpjhefviq.pdf
+    3.7 kB  2024-03-23  søknad sparebank1 smn
+    2.9 MB  2023-12-02  tilstandsvurdering.pdf
+
+'./Søknader/Støtte/Arkiv/Øienfondet':
+    1.0 kB  2024-03-19  Budsjett Finansiering
+    8.6 kB  2024-03-19  chatgpt_input
+   12.1 kB  2024-03-19  chatgpt_output
+    3.1 kB  2024-03-24  intromail
+   13.7 kB  2024-03-19  Søknad Øienfondet
+
+'./Søknader/Støtte/Byanktikvar Kulturminnefondet UNI samlet':
+    2.6 kB  2026-01-12  Fakturagrunnlag
+
+'./Søknader/Støtte/Byantikvaren':
+   16.1 kB  2026-06-26  2026-06-25_bya_endringsmelding.docx
+    5.8 MB  2026-06-26  2026-06-25_bya_framdriftsrapport.docx
+    1.3 MB  2025-04-16  250409_A20-12 Plan 1. etasje.pdf
+  493.3 kB  2025-04-16  ALT1 Kotsnitt_ 3 etasje fjernes.pdf
+    2.1 MB  2025-04-16  ALT2 Lengdesnitt .pdf
+  180.6 kB  2025-12-09  Fjordgata 30 - Søknad om tilskudd rehabilitering av bærekonstruksjon(ref. CS0495805).pdf
+  261.2 kB  2025-04-16  kulturminnefondet.pdf
+    1.5 MB  2025-04-16  rammetillatelse.pdf
+  214.3 kB  2025-04-16  søknad_byantikvaren
+    2.9 MB  2025-04-16  tilstandsvurdering.pdf
+  232.3 kB  2025-04-16  trbt.pdf
+   14.3 kB  2025-04-16  uni.pdf
+    2.4 kB  2025-05-23  Vedlegg 1 Akseptskjema tilskudd brygger
+   72.1 kB  2025-05-23  Vedlegg 1 Akseptskjema tilskudd brygger.pdf
+   90.2 kB  2025-12-09  Vedlegg 2 Anmodning om utbetaling av tilskudd bryggene (1).pdf
+
+'./Søknader/Støtte/Enova':
+    2.2 kB  2026-01-20  Energikartlegging i Yrkesbygg/
+    5.4 MB  2026-01-21  Mulighetsstudie ombruk og Fleksibilitet/
+
+'./Søknader/Støtte/Enova/Energikartlegging i Yrkesbygg':
+    2.2 kB  2026-01-20  webskjema
+
+'./Søknader/Støtte/Enova/Mulighetsstudie ombruk og Fleksibilitet':
+   12.3 kB  2026-01-21  Budsjett ombruk.xlsx
+    5.2 MB  2026-01-20  Mulighetsstudie for ombruk og fleksibilitet _ Enova.pdf
+  113.0 kB  2026-01-20  Vilkår for støtte til Mulighetsstudie.docx
+    4.4 kB  2026-01-20  webskjema
+
+'./Søknader/Støtte/Kulturminnefondet':
+   95.5 MB  2026-06-25  Kulturminnefondet 1/
+
+'./Søknader/Støtte/Kulturminnefondet/Kulturminnefondet 1':
+    4.9 MB  2026-06-25  2026-06-24_kmf_framdriftsrapport.docx
+   16.1 kB  2026-06-25  2026-06-25_kmf_endringsmelding.docx
+   12.2 kB  2026-06-25  2026-06-25_kmf_omdisponering_finansiering.docx
+   11.7 kB  2026-06-25  2026-06-25_kmf_omdisponering_vedlegg.docx
+   16.9 MB  2023-11-27  annonse.pdf
+    1.2 MB  2023-12-04  Arkiv/
+    1.0 kB  2024-02-14  Budsjett Finansiering
+   20.4 MB  2023-12-03  byantikvaren_presentasjon.pdf
+  688.7 kB  2023-12-03  byantikvaren_uttalelse.pdf
+  205.6 kB  2024-01-17  Fjordgata_30_estimat_rehab_1etg.pdf
+  205.8 kB  2024-01-17  Fjordgata_30_estimat_rehab_fund.pdf
+   37.3 MB  2023-12-03  forhandskonferanse.pdf
+  242.6 kB  2026-02-11  Kulturminnefondet 1
+   63.3 kB  2024-01-22  kulturminnefondet.pdf
+  261.2 kB  2024-03-19  kulturminnefondet1_tilsagnsbrev.pdf
+    1.5 MB  2024-01-11  rammesoknad.pdf
+    8.2 MB  2023-12-03  tegninger.pdf
+    2.9 MB  2023-12-02  tilstandsvurdering.pdf
+  357.5 kB  2024-02-14  Tilsvar 1/
+
+'./Søknader/Støtte/Kulturminnefondet/Kulturminnefondet 1/Arkiv':
+    1.0 MB  2023-11-29  Søknadstekst KMF, fase 1, utkast_OML.pdf
+  205.1 kB  2023-12-04  Søknadstekst KMF, fase 1, utkast_uten bilder_OML.docx
+
+'./Søknader/Støtte/Kulturminnefondet/Kulturminnefondet 1/Tilsvar 1':
+    4.2 kB  2024-02-06  2024.02.06 Tilsvar
+   76.4 kB  2024-02-14  kulturminnefondet_2.pdf
+  276.9 kB  2024-02-06  tilbakemelding_kulturminnefondet.pdf
+
+'./Søknader/Støtte/UNI':
+  786.6 kB  2024-02-14  UNI 1/
+    6.6 MB  2025-04-16  UNI 2/
+
+'./Søknader/Støtte/UNI/UNI 1':
+    1.0 kB  2024-02-14  Budsjett
+  784.5 kB  2024-02-13  Kodeworks Eiendom AS beretning 2022.pdf
+    1.0 kB  2024-02-14  Mal
+
+'./Søknader/Støtte/UNI/UNI 2':
+    1.0 kB  2024-06-30  Budsjett
+    1.0 MB  2024-06-30  Fjordgata+30+-+anbefaling+av+søknad+om+tilskudd.pdf
+  784.5 kB  2024-06-30  Kodeworks Eiendom AS beretning 2022.pdf
+    1.8 kB  2024-06-30  Mal
+    1.5 MB  2024-06-30  rammetillatelse.pdf
+   14.3 kB  2025-04-16  Tildeling etter styremøte i Stiftelsen UNI.pdf
+  261.2 kB  2024-06-30  TilsagnsbrevFastKulturminne (6) (2).pdf
+    2.9 MB  2024-06-30  tilstandsvurdering.pdf

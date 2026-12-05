@@ -8,6 +8,8 @@ tema: ISY-beskrivelse for kjellerarbeider (NS 3420)
 standard: NS 3420
 antall_sider: 28
 status_i_pdf: utkast med alternative tekstforslag og tomme felt
+drive: "Fjordgata 30/Minilager/Ytelsesbeskrivelse kjeller/FG30. Beskrivelse for kjeller. 19.10.2026.pdf"
+drive_url: "https://drive.google.com/file/d/1k7cwZBK003crh_-r6NyUsiU4U7fpWF_y/view"
 ---
 
 # Beskrivelse kjeller — Fjordgata 30 Minilager
@@ -16,6 +18,8 @@ status_i_pdf: utkast med alternative tekstforslag og tomme felt
 **Byggherre:** Kodeworks Eiendom AS
 
 Teknisk beskrivelse basert på NS 3420 (4. utgave) for arbeidene i kjelleren.
+
+> **Rettet 2026-12-02:** Postene 05.9–05.13 og 05.17–05.26 er hentet på nytt fra PDF-en med `pdftotext -raw`. Den første konverteringen hadde forskjøvet tekst og mengder mellom postene, f.eks. forskaling i vann under 05.25 i stedet for 05.24.
 
 > **Status i PDF-en:** Dokumentet er levert som utkast fra HRP. Flere seksjoner inneholder HRP sine egne arbeidsnotater («Dette er å betrakte som alternative forslag til tekst samt ulike sideoppsett .... bearbeid derfor selv innholdet og fjern det du ikke trenger!») og duplikater av «Teknisk beskrivelse». Innbydelsen og flere felt i Kapittel 00 er tomme («<dato>», «<antall>», «............................»). Innholdet er tatt verbatim med fra PDF-en.
 
@@ -747,119 +751,109 @@ c) Utførelse
 ### 05.9 — `LB1.4112A`
 
 ```
-05.10      FORSKALING AV VEGG
+FORSKALING AV VEGG
+Areal forskaling m2 90,00
+Forskalingsoverflate: Glatt
+Forskalingstype: Plan, vertikal forskaling
+Utførelse og kontroll: Utførelsesklasse 2
+Lokalisering: Kjeller, delevegger til bæring
+Tykkelse vegg: 250mm
+Andre krav:
+a) Omfang og prisgrunnlag
+Det skal prises tosidig forskaling for alle vegger.
+Posten skal ivareta alle kostnader med materialer og
+utførelse for en godkjent forskaling til formålet.
+Gjelder langvegger mot nord og sør.
+b) Materialer
+Betong: C25/30
+Konsistensklasse: S3
+Eksponeringsklasse: XC1 (innvendig tørt miljø)
+Armering: B500NC.
+c) Utførelse
+Utførelse i henhold til NS-EN 13670
+d) Toleranser
+NS-EN 13670 Utførelse av betongkonstruksjoner
+x) Mengderegler
+Postens mengde er regulerbar
+```
 
-           Areal forskaling                                            kg 17250,00
+### 05.10 — `LC1.2393A`
 
-           Forskalingsoverflate: Glatt
-           Forskalingstype: Plan, vertikal forskaling
-           Utførelse og kontroll: Utførelsesklasse 2
-           Lokalisering: Kjeller, delevegger til bæring
-           Tykkelse vegg: 250mm
-
-           Andre krav:
-
-           a) Omfang og prisgrunnlag
-                 Det skal prises tosidig forskaling for alle vegger.
-                 Posten skal ivareta alle kostnader med materialer og
-                 utførelse for en godkjent forskaling til formålet.
-                 Gjelder langvegger mot nord og sør.
-
-           b) Materialer
-                 Betong: C25/30
-                 Konsistensklasse: S3
-                 Eksponeringsklasse: XC1 (innvendig tørt miljø)
-                 Armering: B500NC.
-
-           c) Utførelse
-                 Utførelse i henhold til NS-EN 13670
-
-           d) Toleranser
-                 NS-EN 13670 Utførelse av betongkonstruksjoner
-
-           x) Mengderegler
-                 Postens mengde er regulerbar
-
-           LC1.2393A
-           ARMERING MED KAMSTENGER I VANN
-
-           Masse
-
-           Armeringsklasse: B500NC
-           Diameter: 150 kg/m3
-           Utførelse og kontroll: Utførelsesklasse 3
-           Lokalisering: Kjeller, ny betongplate på grunn
-           Vanndyp: Tidevann, springflo
-
-           Andre krav:
-
-           c) Utførelse.
-                 Eksponeringsklasse XS3.
-                 Utførelse iht. NS-EN 13670.
-                 Armering B500NC iht. konstruksjonstegninger.
-                 Overdekning iht. krav for eksponeringsklasse XS3.
-
-           x) Mengderegler
-                 Postens megde er regulerbar
+```
+ARMERING MED KAMSTENGER I VANN
+Masse kg 17250,00
+Armeringsklasse: B500NC
+Diameter: 150 kg/m3
+Utførelse og kontroll: Utførelsesklasse 3
+Lokalisering: Kjeller, ny betongplate på grunn
+Vanndyp: Tidevann, springflo
+Andre krav:
+c) Utførelse.
+Eksponeringsklasse XS3.
+Utførelse iht. NS-EN 13670.
+Armering B500NC iht. konstruksjonstegninger.
+Overdekning iht. krav for eksponeringsklasse XS3.
+x) Mengderegler
+Postens megde er regulerbar
 ```
 
 ### 05.11 — `LC1.2393A`
 
 ```
-05.12      ARMERING MED KAMSTENGER I VANN
-05.13      Masse                                                    m2  90,00
-           Armeringsklasse: B500NC
-           Diameter: 150 kg/m3                                      m 2 205,00
-           Utførelse og kontroll: Utførelsesklasse 3
-           Lokalisering: Kjeller, fundamenter under ny betongplate
-           for gulv
-           Vanndyp: Tidevann, springflo
-           Andre krav:
+ARMERING MED KAMSTENGER I VANN
+Masse kg 6000,00
+Armeringsklasse: B500NC
+Diameter: 150 kg/m3
+Utførelse og kontroll: Utførelsesklasse 3
+Lokalisering: Kjeller, fundamenter under ny betongplate
+for gulv
+Vanndyp: Tidevann, springflo
+Andre krav:
+c) Utførelse.
+Eksponeringsklasse XS3.
+Utførelse iht. NS-EN 13670.
+Armering B500NC iht. konstruksjonstegninger.
+Overdekning iht. krav for eksponeringsklasse XS3.
+x) Mengderegler
+Postens megde er regulerbar
+```
 
-           c) Utførelse.
-                 Eksponeringsklasse XS3.
-                 Utførelse iht. NS-EN 13670.
-                 Armering B500NC iht. konstruksjonstegninger.
-                 Overdekning iht. krav for eksponeringsklasse XS3.
+### 05.12 — `LC1.2353A`
 
-           x) Mengderegler
-                 Postens megde er regulerbar
+```
+ARMERING MED KAMSTENGER I VANN
+Masse m2 90,00
+Armeringsklasse: B500NC
+Diameter: 16 mm
+Utførelse og kontroll: Utførelsesklasse 3
+Lokalisering: Kjeller, delevegg
+Vanndyp: Tidevann, stormflo
+Andre krav:
+c) Utførelse.
+Eksponeringsklasse XS3.
+Utførelse iht. NS-EN 13670.
+Overdekning iht. krav for eksponeringsklasse XS3.
+x) Mengderegler
+Postens mengde er regulerbar
+```
 
-           LC1.2353A
-           ARMERING MED KAMSTENGER I VANN
-           Masse
-           Armeringsklasse: B500NC
-           Diameter: 16 mm
-           Utførelse og kontroll: Utførelsesklasse 3
-           Lokalisering: Kjeller, delevegg
-           Vanndyp: Tidevann, stormflo
-           Andre krav:
+### 05.13 — `LC1.2353A`
 
-           c) Utførelse.
-                 Eksponeringsklasse XS3.
-                 Utførelse iht. NS-EN 13670.
-                 Overdekning iht. krav for eksponeringsklasse XS3.
-
-           x) Mengderegler
-                 Postens mengde er regulerbar
-
-           LC1.2353A
-           ARMERING MED KAMSTENGER I VANN
-           Masse
-           Armeringsklasse: B500NC
-           Diameter: 16 mm
-           Utførelse og kontroll: Utførelsesklasse 3
-           Lokalisering: Kjeller, yttervegger
-           Vanndyp: Tidevann, stormflo
-           Andre krav:
-
-           c) Utførelse.
-                 Eksponeringsklasse XS3.
-                 Utførelse iht. NS-EN 13670.
-                 Overdekning iht. krav for eksponeringsklasse XS3.
-
-           x) Mengderegler
-                 Postens mengde er regulerbar
+```
+ARMERING MED KAMSTENGER I VANN
+Masse m2 205,00
+Armeringsklasse: B500NC
+Diameter: 16 mm
+Utførelse og kontroll: Utførelsesklasse 3
+Lokalisering: Kjeller, yttervegger
+Vanndyp: Tidevann, stormflo
+Andre krav:
+c) Utførelse.
+Eksponeringsklasse XS3.
+Utførelse iht. NS-EN 13670.
+Overdekning iht. krav for eksponeringsklasse XS3.
+x) Mengderegler
+Postens mengde er regulerbar
 ```
 
 ### 05.14 — `LG2.1256120A`
@@ -1006,9 +1000,7 @@ x) Mengderegler
 
 ```
 PLASSTØPT BETONG MED TUNGE TILSLAG
-
-Volum                                                        m3   9,00
-                                                                 20,00
+Volum m3 9,00
 Konstruksjonsdel: Vegg
 Fasthetsklasse: B45
 Bestandighetsklasse: M40
@@ -1017,29 +1009,21 @@ Utførelse og kontroll: Utførelsesklasse 2
 Lokalisering: Kjeller, delevegg lengderetning
 Betongens densitet: Valgfritt
 Type tilslag: Valgfritt
-
 Andre krav:
-
 a) Omfang og prisgrunnlag
-      Det kan påkomme behov for å støpe flere delevegger
-      i kjeller. Derfor er postens megde regulerbar
-
+Det kan påkomme behov for å støpe flere delevegger
+i kjeller. Derfor er postens megde regulerbar
 d) Toleranser
-      NS-EN 13670 Utførelse av betongkonstruksjoner
-
+NS-EN 13670 Utførelse av betongkonstruksjoner
 x) Mengderegler
-      Postens mengde er regulerbar
+Postens mengde er regulerbar
 ```
 
 ### 05.18 — `LG5.1117613A`
 
 ```
-LG5.1117613A
-
 PLASSTØPT BETONG I VANN
-
-Volum                                                        m3
-
+Volum m3 20,00
 Konstruksjonsdel: Fundament
 Fasthetsklasse: AUV-betong B45
 Bestandighetsklasse: MF40
@@ -1048,25 +1032,19 @@ Utførelse og kontroll: Utførelsesklasse 3
 Lokalisering: Fundamenter ut mot kanalen, eksponert.
 Vanndyp: Tidevann, stormflo
 Toleransekrav: Valgfritt
-
 Andre krav:
-
 a) Omfang og prisgrunnlag
-      Reparasjon og suplering av eksisterende
-      fundamenter. Se vedlegg xx skisse fra RiB
-
+Reparasjon og suplering av eksisterende
+fundamenter. Se vedlegg xx skisse fra RiB
 c) Utførelse
-      Det vil være vann rundt konstruksjonene i henhold til
-      flo og fjære. Det må påregnes å tilpasse støpingen
-      etter tidevannsrytmen.
-
+Det vil være vann rundt konstruksjonene i henhold til
+flo og fjære. Det må påregnes å tilpasse støpingen
+etter tidevannsrytmen.
 Utførelsesspesifikasjon (NS-EN 13670):
 produksjonsunderlag må angi særskilte krav som
 gjelder for konstruksjonen
-
 d) Toleranser
-      NS-EN 13670
-
+NS-EN 13670
 x) Mengderegler
 Postens mengde er regulerbar
 ```
@@ -1074,60 +1052,51 @@ Postens mengde er regulerbar
 ### 05.19 — `SF1.72123A`
 
 ```
-05.20      RADONSPERRE
+RADONSPERRE
+Areal - utbrettet flate m2 350,00
+Materiale: Plastbasert belegg
+Plassering: Bruksgruppe A2
+Skjøtemetode: Teiping
+Lokalisering: Som sperresjikt under ny støpt plate
+innenfor eksisterende natursteinsmur
+Underlag: Fylte masser av grus
+Andre krav:
+a) Omfang og prisgrunnlag
+Levering og montering av radonsperre under
+betongplate på grunn.
+Montering skal utføres i henhold til produsentens
+monteringsanvisning.
+Alle skjøter, oppkanter og gjennomføringer skal
+tapes/tettes med systemgodkjente produkter.
+c) Utførelse
+Radonsperren skal tilfredsstille kravene i TEK17 og
+være dokumentert egnet til formålet. Det skal være
+godkjent kombinert radon og fuktsperresjikt
+x) Mengderegler
+Postens mengde er regulerbar
+```
 
-           Areal - utbrettet flate
+### 05.20 — `LG8.5232`
 
-           Materiale: Plastbasert belegg
-           Plassering: Bruksgruppe A2
-           Skjøtemetode: Teiping
-           Lokalisering: Som sperresjikt under ny støpt plate
-           innenfor eksisterende natursteinsmur
-           Underlag: Fylte masser av grus
-
-           Andre krav:
-
-           a) Omfang og prisgrunnlag
-                 Levering og montering av radonsperre under
-                 betongplate på grunn.
-
-           Montering skal utføres i henhold til produsentens
-           monteringsanvisning.
-
-                 Alle skjøter, oppkanter og gjennomføringer skal
-                 tapes/tettes med systemgodkjente produkter.
-           c) Utførelse
-                 Radonsperren skal tilfredsstille kravene i TEK17 og
-                 være dokumentert egnet til formålet. Det skal være
-                 godkjent kombinert radon og fuktsperresjikt
-           x) Mengderegler
-                 Postens mengde er regulerbar
-
-           LG8.5232                                                   m2  0,00
-           OVERFLATEBEARBEIDING
-
-           Areal
-
-           Konstruksjonsdel: Gulv på grunnen
-           Overflatebearbeiding: Stålglatting
-           Utførelse og kontroll: Utførelsesklasse 2
-           Lokalisering:
-
-           Andre krav: Nei
+```
+OVERFLATEBEARBEIDING
+Areal m2 0,00
+Konstruksjonsdel: Gulv på grunnen
+Overflatebearbeiding: Stålglatting
+Utførelse og kontroll: Utførelsesklasse 2
+Lokalisering:
+Andre krav: Nei
 ```
 
 ### 05.21 — `LG8.5302`
 
 ```
 OVERFLATEBEARBEIDING
-                                                           m2  0,00
-Areal
-
+Areal m2 0,00
 Konstruksjonsdel: Søyle
 Overflatebearbeiding: Valgfri
 Utførelse og kontroll: Utførelsesklasse 2
 Lokalisering:
-
 Andre krav: Nei
 ```
 
@@ -1135,14 +1104,11 @@ Andre krav: Nei
 
 ```
 OVERFLATEBEARBEIDING
-                                                             m2   0,00
-Areal
-
+Areal m2 0,00
 Konstruksjonsdel: Vegg
 Overflatebearbeiding: Glatt flate etter forskalingsplater
 Utførelse og kontroll: Utførelsesklasse 2
 Lokalisering:
-
 Andre krav: Nei
 ```
 
@@ -1150,61 +1116,47 @@ Andre krav: Nei
 
 ```
 OVERFLATEBEARBEIDING
-```
-
-### 05.24
-
-### 05.25 — `LB8.5133A`
-
-```
-Areal                                                        m2      0,00
-                                                                   20
+Areal m2 0,00
 Konstruksjonsdel: Vegg
-Overflatebearbeiding: Glatt flate etter forskalingsplater         115,00
+Overflatebearbeiding: Glatt flate etter forskalingsplater
 Utførelse og kontroll: Utførelsesklasse 2
 Lokalisering:
-
 Andre krav: Nei
+```
 
-LB8.5133A
+### 05.24 — `LB8.5133A`
+
+```
 FORSKALING I VANN
-
-Areal                                                        stk
-
+Areal stk 20
 Forskalingstype: Glatt forskaling
 Utførelse og kontroll: Utførelsesklasse 3
 Lokalisering: Ved eksisterende fundamenter ut mot
 Nidelven
 Vanndyp: Tidevann og springflo
 Type konstruksjon: Fundamenter
-
 Andre krav:
-
 a) Omfang og prisgrunnlag
-      Flere av de eksisterende fundamentene skal
-      forsterkes, utvides og supleres. Det skal medtas alle
-      kostnader ifbm forskalling av disse.
-      Det kan legges til grunn at hvert fundament skal ha
-      ensidig forskalling. Størrelse H=500mm L=1000mm
-      B=1000mm
-
+Flere av de eksisterende fundamentene skal
+forsterkes, utvides og supleres. Det skal medtas alle
+kostnader ifbm forskalling av disse.
+Det kan legges til grunn at hvert fundament skal ha
+ensidig forskalling. Størrelse H=500mm L=1000mm
+B=1000mm
 b) Materialer
-      Valgfritt
-
+Valgfritt
 c) Utførelse
-      Tilpasses eksisterende fundamenter
-
+Tilpasses eksisterende fundamenter
 x) Mengderegler
-      Postens mengde er regulerbar
+Postens mengde er regulerbar
+```
 
-LP2.1
+### 05.25 — `LP2.1`
 
+```
 SYREVASKING AV BETONG
-
-Areal                                                        m2
-
+Areal m2 115,00
 Lokalisering: Gulv på grunn
-
 Andre krav: Nei
 ```
 
@@ -1212,7 +1164,7 @@ Andre krav: Nei
 
 ```
 SYREVASKING AV BETONG
-Areal                                                         m 2 295,00
+Areal m2 295,00
 Lokalisering: Innvendige vegger i kjeller
 Andre krav: Nei
 ```

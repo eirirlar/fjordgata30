@@ -4,6 +4,8 @@ dokumenttype: tegning
 dato: 2026-08-28
 tema: kjellerløsning mot yttervegg med klimaskille
 antall_sider: 1
+drive: "Fjordgata 30/Minilager/Ytelsesbeskrivelse kjeller/Kjeller. Løsning mot yttervegg-klimaskille.pdf"
+drive_url: "https://drive.google.com/file/d/1-Rav4A_XirOrZp_tYyfvcW_fJXIbTqZV/view"
 ---
 
 # Kjeller — løsning mot yttervegg med klimaskille

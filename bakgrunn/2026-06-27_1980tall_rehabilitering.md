@@ -74,7 +74,7 @@ RiB Harboe & Leganger bekreftet etter befaring 14.04.2026 at disse elementene er
 ## Kilder
 
 - `bakgrunn/2023-11-01_tilstandsanalyse_nivaa1.txt` – tilstandsanalyse nivå 1, 2022–2023
-- `bakgrunn/2026-02-10_notat_rib.txt` – RiB-notat om bærekonstruksjon, 10.02.2026
+- `bakgrunn/kjeller/2026-02-10_notat_rib.md` – RiB-notat om bærekonstruksjon, 10.02.2026
 - `bakgrunn/2023-07-06_rammesoknad_kontor_beskrivelse.txt` – seksjon 216–222, tilstandsbeskrivelse
 - `bakgrunn/brann/2018-09-14_tekøk_brannteknisk_vurdering_rev_c.md` og `_rev_d.md`
 - `bakgrunn/2026-04-16_arbeid_kristian.txt` og `bakgrunn/2026-04-16_arbeid_ole_morten.txt`

@@ -9,6 +9,8 @@ malestokk: "1:100"
 format: A3
 dato: 2026-02-06
 kilde: "E-23 - E-24_ Snitt eksisterende.pdf"
+drive: "Fjordgata 30/Minilager/Rammesøknad/Vedlegg E (tegninger)/E-23 - E-24_ Snitt eksisterende.pdf"
+drive_url: "https://drive.google.com/file/d/1a7y3SPEpIrmD089gUkis4JgIGu3p-7l8/view"
 ---
 
 # E-23 – E-24 Snitt eksisterende

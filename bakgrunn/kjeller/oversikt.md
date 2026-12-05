@@ -77,7 +77,7 @@ Innholdsfortegnelse med klikkbare lenker til slutt i dokumentet.
 - **Skader:** Betydelige råte- og brannskader særlig i det treverket som har ligget nedpakket, i opplagringsbukken, og i kavlegulv ved yttervegg (fukteksponert).
 - **Nye fundamenter (1983) er delvis ugunstig plassert** — støpt oppå eldre fundamenter og natursteinsmur, flere uten ordentlig forskaling.
 - **Masse-observasjon:** Jordmassene bak natursteinsmuren er omrørt flere ganger med etterlatenskaper (kopper, blikkbokser, stål-/plastrør, søppel). Omrørte masser = færre antikvariske restriksjoner enn uomrørte masser.
-- **Redaktørkommentar i originalen:** «Trigger mtp. riksantikvar?» — ved fjerning av bolverket.
+- **Masser:** Drive-versjonen 17.08 slår fast: «Det er tydelig at dette er omrørte masser». Den tidligere avskriften hadde en redaksjonell fotnote her, som ikke står i originalen; den er fjernet 2026-12-03.
 - **Dekker ikke:** forslag til ny bæring. Dokumentet er beskrivende, ikke prosjekterende. Ingen tallfestede dimensjoner eller sten-/stokk-tegninger.
 
 ### 2.6 [2026-08-28_kjeller_losning_mot_yttervegg.md](2026-08-28_kjeller_losning_mot_yttervegg.md)
@@ -123,12 +123,12 @@ Innholdsfortegnelse med klikkbare lenker til slutt i dokumentet.
   - **Yttervegger — tosidig forskaling oppover (post 05.3):** 95 m², tykkelse 250 mm, fortsettelse av ensidig forskaling fra topp av natursteinsmur og opp til bjelkelag mot 1. etg.
   - **Yttervegger — vanntett betong (post 05.16):** B45, MF40, Cl 0,10, 52 m³. Natursteinsmuren fungerer som den ene siden av forskalingen i nedre del.
   - **Delevegger (post 05.9):** betong C25/30, konsistensklasse S3, eksponeringsklasse XC1 (innvendig tørt miljø), armering B500NC, utførelsesklasse 2, tykkelse 250 mm. Postnavnet er «FORSKALING AV VEGG, delevegger til bæring».
-  - **Delevegger med tunge tilslag (post 05.17):** B45, M40, Cl 1,0, utførelsesklasse 2, lengderetning. Mengde regulerbar.
+  - **Delevegger med tunge tilslag (post 05.17):** B45, M40, Cl 1,0, utførelsesklasse 2, lengderetning. 9 m³, mengde regulerbar.
   - **Fundamenter i søndre del av kjeller (post 05.15):** AUV-betong B45, MF40, Cl 0,10, utførelsesklasse 3, 40 m³, 400 mm tykkelse. Tidevann/stormflo.
   - **Nye søylefundamenter (post 05.1):** 25 stk, minimumsmål **200 × 200 cm, 40 cm tykkelse**, overkant tangerer underkant av nytt dekke (dekkes av platestøpen). Søyler skal stå på samme sted som dagens søyler, men etableres dypere.
-  - **Fundamenter ut mot Nidelva (post 05.18):** AUV-betong B45, MF40, Cl 0,10, utførelsesklasse 3. Reparasjon/supplering av eksisterende, tilpasset tidevannsrytme.
-  - **Fundamentforsterkning i vann (post 05.25):** Fjerning, enkeltstående ensidige forskalinger H=500, L=1000, B=1000 mm på flere eksisterende fundamenter ut mot Nidelva.
-  - **Armering (postene 05.9/05.11/05.14 med flere):** B500NC, utførelsesklasse 2 eller 3, overdekning iht. krav for **XS3** (bunnplate, fundamenter under grunnvann, yttervegger, delevegger). Angitt 150 kg/m³ for bunnplate og fundamenter under grunnvann; ø16 mm for delevegger og yttervegger.
+  - **Fundamenter ut mot Nidelva (post 05.18):** AUV-betong B45, MF40, Cl 0,10, utførelsesklasse 3, 20 m³. Reparasjon/supplering av eksisterende, tilpasset tidevannsrytme.
+  - **Forskaling i vann (post 05.24):** 20 stk enkeltstående ensidige forskalinger H=500, L=1000, B=1000 mm på flere eksisterende fundamenter ut mot Nidelva.
+  - **Armering (postene 05.10–05.13):** B500NC, utførelsesklasse 3, overdekning iht. krav for **XS3**. 05.10 bunnplate 17 250 kg og 05.11 fundamenter under ny plate 6 000 kg (begge «150 kg/m3»); 05.12 delevegg 90 og 05.13 yttervegger 205, ø16 mm (enheten står som m² i PDF-en).
   - **Vanntetting:** Svelleprofil av polymerer (SikaSwell® P type H eller tilsvarende) i alle støpeskjøter dekke/vegg, 65 m. Beskyttelse mot utvasking med fugeblikk (Master VB2 160 eller tilsvarende), 65 m. Svelletetting rundt søylegjennomføringer: hydrofilt polymerbasert svellebånd (SikaSwell® P Ring 24 NO) for 25 stk ø150–200 mm stålsøyler. Bruksmiljø saltvann.
   - **Radonsperre (post 05.19):** plastbasert belegg, bruksgruppe A2, teiping av skjøter, under ny plate innenfor natursteinsmur. Må være kombinert radon- og fuktsperre. (Jf. §6 — statusmøte 22.10 har besluttet å søke dispensasjon likevel.)
   - **Overflatebearbeiding:** stålglatting av gulv, glatt flate etter forskalingsplater for vegger, syrevasking av innvendige vegger (295 m²).
@@ -166,7 +166,7 @@ Minilager gir ca. **50 % mer last** enn kontor. Dette er den styrende endringen 
 - **Punktfundament akse B** utvides 150 mm. Fundamenter under tregulv mot Fjordgata må være 2,1 × 2,1 m sentrisk under søyle (2025-06-13).
 - **Ny bunnplate for kjeller:** 450 mm tykkelse, vanntett betong B45 / MF40 / Cl 0,10 / utførelsesklasse 2, 115 m³, armert B500NC 150 kg/m³, eksponeringsklasse XS3, toleranse klasse PB (2026-10-19 post 05.14). **Støypes som helhetlig plate** (ikke seksjonert med glidebolter) — besluttet av Ole Morten + RIB, statusmøte 22.10 Post 02.
 - **Nye søylefundamenter i søndre del av kjeller:** 25 stk, 200 × 200 × 40 cm (merk motsetning mot 05.29 som sier 3000 × 3000 mm). Overkant tangerer underkant dekke (post 05.1). AUV-betong, 40 m³ totalt, utførelsesklasse 3 (post 05.15).
-- **Reparasjon av eksisterende fundamenter ut mot Nidelva** gjøres tilpasset tidevann med AUV-betong (post 05.18) og ensidig forskaling i vann (post 05.25).
+- **Reparasjon av eksisterende fundamenter ut mot Nidelva** gjøres tilpasset tidevann med AUV-betong (post 05.18) og ensidig forskaling i vann (post 05.24).
 - **Bæresystem i kjellergulv (gammelt bolverk):** Deler bevares foreløpig for mulig forskningsprosjekt — tjukke tømmerstokker på tvers av bygget bevares, alt annet trevirke fjernes (statusmøte 25.10 Post 02).
 
 ### 3.3 Betongvegger
@@ -251,14 +251,18 @@ Tabellen samler det som er numerisk forpliktet i dokumentene. Mengder er fra ISY
 | Yttervegg tosidig forskaling (oppe) | 95 m², 250 mm tykkelse | 05.3 |
 | Yttervegg vanntett betong | 52 m³, B45, MF40, Cl 0,10 | 05.16 |
 | Delevegg | 250 mm, C25/30, S3, XC1, B500NC, utførelsesklasse 2 | 05.9 |
-| Delevegg med tunge tilslag (lengderetning) | B45, M40, Cl 1,0, 9 + 20 m³ regulerbar | 05.17 |
+| Delevegg med tunge tilslag (lengderetning) | B45, M40, Cl 1,0, 9 m³ regulerbar | 05.17 |
+| Fundamenter ut mot kanalen, betong i vann | AUV-betong B45, MF40, Cl 0,10, utførelsesklasse 3, 20 m³ | 05.18 |
+| Forskaling i vann ved eksisterende fundamenter | 20 stk, H=500, L=1000, B=1000 mm | 05.24 |
 | Steng mellom en- og tosidig forskaling | 65 lm | 05.4 |
-| Armering bunnplate + fundamenter under grunnvann | B500NC, 150 kg/m³, utførelsesklasse 3, XS3 | 05.11 |
-| Armering delevegg + yttervegger | B500NC, ø16 mm, utførelsesklasse 3, XS3 | 05.11 |
+| Armering bunnplate | B500NC, 17 250 kg («150 kg/m3»), utførelsesklasse 3, XS3 | 05.10 |
+| Armering fundamenter under ny plate | B500NC, 6 000 kg («150 kg/m3»), utførelsesklasse 3, XS3 | 05.11 |
+| Armering delevegg / yttervegger | B500NC, ø16 mm, 90 / 205 (enhet m² i PDF-en), utførelsesklasse 3, XS3 | 05.12 / 05.13 |
 | Svelleprofil polymer dekke/vegg (SikaSwell P type H el. tilsv.) | 65 m, saltvann | 05.6 |
 | Fugeblikk (Master VB2 160 el. tilsv.) | 65 m | 05.7 |
 | Svellebånd rundt søyle (SikaSwell P Ring 24 NO el. tilsv.) | 25 stk, ø150–200 mm stål | 05.8 |
 | Radonsperre | plastbasert, bruksgruppe A2, kombinert radon+fukt | 05.19 (søkes dispensasjon) |
+| Syrevasking gulv | 115 m² | 05.25 |
 | Syrevasking vegger | 295 m² | 05.26 |
 | Katodisk korrosjonsbeskyttelse | offeranodeanlegg, marint miljø, kjeller gulv + vegger (rund sum) | 40.2 |
 

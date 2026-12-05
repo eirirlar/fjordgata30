@@ -531,7 +531,7 @@ Følgende hendelser er omtalt i bakgrunnsmaterialet uten tilstrekkelig dato elle
 
 [^47]: `bakgrunn/2026-02-10_notat_el-kraft.txt` – RiE, notat el-kraft, 10.02.2026.
 
-[^48]: `bakgrunn/2026-02-10_notat_rib.txt` – RiB (konstruksjon), notat, 10.02.2026.
+[^48]: `bakgrunn/kjeller/2026-02-10_notat_rib.md` – RiB (konstruksjon), notat, 10.02.2026.
 
 [^49]: `bakgrunn/brann/2026-02-16_brannkonsept_bkl3_tek17.txt` – RiBr, brannkonsept BKL3 TEK17 for minilager, 16.02.2026.
 

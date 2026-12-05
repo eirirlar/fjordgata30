@@ -99,7 +99,7 @@ Disse ble **ikke** konvertert. Tekstlikhet 90–100 %.
 | `F-05_Notat-VA-06022026.pdf` | `bakgrunn/2026-02-06_notat_va.txt` |
 | `F-06_Notat El-kraft 10022026.pdf` | `bakgrunn/2026-02-10_notat_el-kraft.txt` |
 | `F-07_Notat-Ventilasjon 10022026.pdf` | `bakgrunn/2026-02-09_notat_ventilasjon.txt` |
-| `F-08 Notat_RiB 10022026.pdf` | `bakgrunn/2026-02-10_notat_rib.txt` |
+| `F-08 Notat_RiB 10022026.pdf` | `bakgrunn/kjeller/2026-02-10_notat_rib.md` |
 | `I-01_Uttalelse riksantikvaren graving.pdf` | `bakgrunn/2023-06-28_uttalelse_riksantikvaren_graving.txt` |
 | `I-02_Tilgjengelig slokkevann.pdf` | `bakgrunn/2023-06-15_notat_slokkevann.txt` |
 | `I-03 ... Byantikvarens tilbake melding ....pdf` | `bakgrunn/2026-01-23_byantikvaren_tilbakemelding_endring_rammesoeknad.md` |

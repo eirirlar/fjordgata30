@@ -1,0 +1,1219 @@
+{
+  "1_oppdrift": {
+    "A": {
+      "egenvekt_plate_kN": 3908,
+      "egenvekt_vegger_kN": 1539,
+      "egenvekt_bygg_over_kN": 2390,
+      "egenvekt_bygg_2_etasjer_kN": 1094,
+      "vannstander": {
+        "hoyeste_astronomiske": {
+          "z": 1.71,
+          "vanntrykk_uk_plate_kPa": 4.6,
+          "byggefase_plate_vegg_til_murtopp": 0.38,
+          "ferdig_5_etasjer": 0.23,
+          "ferdig_2_etasjer": 0.27
+        },
+        "aarlig_hoyvann": {
+          "z": 1.87,
+          "vanntrykk_uk_plate_kPa": 6.2,
+          "byggefase_plate_vegg_til_murtopp": 0.52,
+          "ferdig_5_etasjer": 0.31,
+          "ferdig_2_etasjer": 0.37
+        },
+        "overlop_byggefase": {
+          "z": 2.3,
+          "vanntrykk_uk_plate_kPa": 10.5,
+          "byggefase_plate_vegg_til_murtopp": 0.87,
+          "ferdig_5_etasjer": 0.52,
+          "ferdig_2_etasjer": 0.62
+        },
+        "stormflo_200_i_dag": {
+          "z": 2.32,
+          "vanntrykk_uk_plate_kPa": 10.7,
+          "byggefase_plate_vegg_til_murtopp": 0.89,
+          "ferdig_5_etasjer": 0.53,
+          "ferdig_2_etasjer": 0.63
+        },
+        "stormflo_200_klima": {
+          "z": 2.86,
+          "vanntrykk_uk_plate_kPa": 16.1,
+          "byggefase_plate_vegg_til_murtopp": 1.34,
+          "ferdig_5_etasjer": 0.79,
+          "ferdig_2_etasjer": 0.95
+        },
+        "dim_vannstand": {
+          "z": 3.2,
+          "vanntrykk_uk_plate_kPa": 19.5,
+          "byggefase_plate_vegg_til_murtopp": 1.62,
+          "ferdig_5_etasjer": 0.96,
+          "ferdig_2_etasjer": 1.15
+        },
+        "hoyt_estimat": {
+          "z": 3.349,
+          "vanntrykk_uk_plate_kPa": 21.0,
+          "byggefase_plate_vegg_til_murtopp": 1.75,
+          "ferdig_5_etasjer": 1.03,
+          "ferdig_2_etasjer": 1.24
+        }
+      },
+      "loftes_plate_og_vegg_til_murtopp_ved_kote": 2.58,
+      "loftes_ferdig_kar_uten_bygg_ved_kote": 2.82
+    },
+    "B": {
+      "egenvekt_plate_kN": 6080,
+      "egenvekt_vegger_kN": 1539,
+      "egenvekt_bygg_over_kN": 2390,
+      "egenvekt_bygg_2_etasjer_kN": 1094,
+      "vannstander": {
+        "hoyeste_astronomiske": {
+          "z": 1.71,
+          "vanntrykk_uk_plate_kPa": 7.1,
+          "byggefase_plate_vegg_til_murtopp": 0.4,
+          "ferdig_5_etasjer": 0.27,
+          "ferdig_2_etasjer": 0.31
+        },
+        "aarlig_hoyvann": {
+          "z": 1.87,
+          "vanntrykk_uk_plate_kPa": 8.7,
+          "byggefase_plate_vegg_til_murtopp": 0.49,
+          "ferdig_5_etasjer": 0.34,
+          "ferdig_2_etasjer": 0.39
+        },
+        "overlop_byggefase": {
+          "z": 2.3,
+          "vanntrykk_uk_plate_kPa": 13.0,
+          "byggefase_plate_vegg_til_murtopp": 0.74,
+          "ferdig_5_etasjer": 0.5,
+          "ferdig_2_etasjer": 0.58
+        },
+        "stormflo_200_i_dag": {
+          "z": 2.32,
+          "vanntrykk_uk_plate_kPa": 13.2,
+          "byggefase_plate_vegg_til_murtopp": 0.75,
+          "ferdig_5_etasjer": 0.51,
+          "ferdig_2_etasjer": 0.58
+        },
+        "stormflo_200_klima": {
+          "z": 2.86,
+          "vanntrykk_uk_plate_kPa": 18.6,
+          "byggefase_plate_vegg_til_murtopp": 1.05,
+          "ferdig_5_etasjer": 0.72,
+          "ferdig_2_etasjer": 0.82
+        },
+        "dim_vannstand": {
+          "z": 3.2,
+          "vanntrykk_uk_plate_kPa": 22.0,
+          "byggefase_plate_vegg_til_murtopp": 1.25,
+          "ferdig_5_etasjer": 0.85,
+          "ferdig_2_etasjer": 0.97
+        },
+        "hoyt_estimat": {
+          "z": 3.349,
+          "vanntrykk_uk_plate_kPa": 23.5,
+          "byggefase_plate_vegg_til_murtopp": 1.33,
+          "ferdig_5_etasjer": 0.91,
+          "ferdig_2_etasjer": 1.04
+        }
+      },
+      "loftes_plate_og_vegg_til_murtopp_ved_kote": 2.96,
+      "loftes_ferdig_kar_uten_bygg_ved_kote": 3.19
+    }
+  },
+  "2_fundamenter": {
+    "last_pr_m2_bruddgrense_kPa": 54.1,
+    "last_pr_m2_bruks_kPa": 38.6,
+    "soylelast_middel_kN": 623,
+    "soylelast_storste_kN": 758,
+    "vange_linjelast_storste_kN_m": 173,
+    "baereevne": {
+      "80": {
+        "punkt_isy_2x2_grunntrykk_kPa": 190,
+        "punkt_isy_2x2_utnyttelse": 2.37,
+        "punkt_bredde_nodvendig_m": 3.08,
+        "punkt_betong_m3": 94.8,
+        "vange_bredde_nodvendig_m": 2.17,
+        "vange_betong_m3": 82.3,
+        "plate_0.45_som_saale_kPa": 58,
+        "plate_0.45_utnyttelse": 0.73,
+        "plate_0.70_som_saale_kPa": 66,
+        "plate_0.70_utnyttelse": 0.82
+      },
+      "130": {
+        "punkt_isy_2x2_grunntrykk_kPa": 190,
+        "punkt_isy_2x2_utnyttelse": 1.46,
+        "punkt_bredde_nodvendig_m": 2.41,
+        "punkt_betong_m3": 58.3,
+        "vange_bredde_nodvendig_m": 1.33,
+        "vange_betong_m3": 50.7,
+        "plate_0.45_som_saale_kPa": 58,
+        "plate_0.45_utnyttelse": 0.45,
+        "plate_0.70_som_saale_kPa": 66,
+        "plate_0.70_utnyttelse": 0.51
+      }
+    },
+    "_merknad": "Plate som såle: lasten fra søylene i kjelleren (25 × 11,5 m²) og plata over hele platearealet. Lokale topper under søylene tas av platas stivhet (gjennomlokking og bøyning kontrolleres av RIB)."
+  },
+  "3_tidevann": {
+    "periode": "2027-04-01 – 2027-10-01",
+    "antall_punkter": 26353,
+    "min": -1.71,
+    "maks": 1.63,
+    "nivaaer": {
+      "A_bunn_heisgrube": {
+        "kote": -0.1,
+        "andel_tid_under_kote": 0.525,
+        "vinduer": 354,
+        "median_vindu_t": 6.5,
+        "korteste_vindu_t": 4.2,
+        "vinduer_over_12t": 0,
+        "vinduer_over_48t": 0,
+        "andel_tid_under_kote_med_vaertillegg": 0.364
+      },
+      "B_bunn_heisgrube": {
+        "kote": 0.35,
+        "andel_tid_under_kote": 0.696,
+        "vinduer": 351,
+        "median_vindu_t": 8.3,
+        "korteste_vindu_t": 7.2,
+        "vinduer_over_12t": 4,
+        "vinduer_over_48t": 0,
+        "andel_tid_under_kote_med_vaertillegg": 0.543
+      },
+      "A_bunn_fundament": {
+        "kote": 0.7,
+        "andel_tid_under_kote": 0.853,
+        "vinduer": 246,
+        "median_vindu_t": 9.5,
+        "korteste_vindu_t": 8.2,
+        "vinduer_over_12t": 19,
+        "vinduer_over_48t": 13,
+        "andel_tid_under_kote_med_vaertillegg": 0.675
+      },
+      "B_bunn_fundament": {
+        "kote": 0.85,
+        "andel_tid_under_kote": 0.905,
+        "vinduer": 193,
+        "median_vindu_t": 10.2,
+        "korteste_vindu_t": 8.7,
+        "vinduer_over_12t": 27,
+        "vinduer_over_48t": 13,
+        "andel_tid_under_kote_med_vaertillegg": 0.742
+      },
+      "B_bunn_grop": {
+        "kote": 0.85,
+        "andel_tid_under_kote": 0.905,
+        "vinduer": 193,
+        "median_vindu_t": 10.2,
+        "korteste_vindu_t": 8.7,
+        "vinduer_over_12t": 27,
+        "vinduer_over_48t": 13,
+        "andel_tid_under_kote_med_vaertillegg": 0.742
+      },
+      "B_uk_plate": {
+        "kote": 1.0,
+        "andel_tid_under_kote": 0.946,
+        "vinduer": 135,
+        "median_vindu_t": 10.5,
+        "korteste_vindu_t": 9.2,
+        "vinduer_over_12t": 27,
+        "vinduer_over_48t": 13,
+        "andel_tid_under_kote_med_vaertillegg": 0.812
+      },
+      "A_bunn_grop": {
+        "kote": 1.1,
+        "andel_tid_under_kote": 0.968,
+        "vinduer": 94,
+        "median_vindu_t": 10.9,
+        "korteste_vindu_t": 9.5,
+        "vinduer_over_12t": 18,
+        "vinduer_over_48t": 11,
+        "andel_tid_under_kote_med_vaertillegg": 0.853
+      },
+      "A_uk_plate": {
+        "kote": 1.25,
+        "andel_tid_under_kote": 0.989,
+        "vinduer": 34,
+        "median_vindu_t": 11.1,
+        "korteste_vindu_t": 10.0,
+        "vinduer_over_12t": 14,
+        "vinduer_over_48t": 8,
+        "andel_tid_under_kote_med_vaertillegg": 0.905
+      },
+      "A_gulv": {
+        "kote": 1.7,
+        "andel_tid_under_kote": 1.0,
+        "vinduer": 1,
+        "median_vindu_t": 4392.0,
+        "korteste_vindu_t": 4392.0,
+        "vinduer_over_12t": 1,
+        "vinduer_over_48t": 1,
+        "andel_tid_under_kote_med_vaertillegg": 0.992
+      },
+      "B_gulv": {
+        "kote": 1.7,
+        "andel_tid_under_kote": 1.0,
+        "vinduer": 1,
+        "median_vindu_t": 4392.0,
+        "korteste_vindu_t": 4392.0,
+        "vinduer_over_12t": 1,
+        "vinduer_over_48t": 1,
+        "andel_tid_under_kote_med_vaertillegg": 0.992
+      }
+    }
+  },
+  "4_stopetrykk_mot_mur": {
+    "A": {
+      "hoyde_ensidig_m": 1.2,
+      "trykk_bunn_kPa": 30.0,
+      "kraft_kN_m": 18.0,
+      "moment_om_fot_kNm_m": 18.0,
+      "fri_murhoyde_m": 1.8,
+      "bredder": {
+        "0.6": {
+          "egenvekt_kN_m": 21.6,
+          "sikkerhet_velting": 0.36,
+          "sikkerhet_glidning": 0.72
+        },
+        "1.2": {
+          "egenvekt_kN_m": 43.2,
+          "sikkerhet_velting": 1.44,
+          "sikkerhet_glidning": 1.44
+        },
+        "2.1": {
+          "egenvekt_kN_m": 75.6,
+          "sikkerhet_velting": 4.41,
+          "sikkerhet_glidning": 2.52
+        }
+      },
+      "minste_bredde_velting_1_5_m": 1.22,
+      "etappe_0_5m_kraft_kN_m": 3.1
+    },
+    "B": {
+      "hoyde_ensidig_m": 1.2,
+      "trykk_bunn_kPa": 30.0,
+      "kraft_kN_m": 18.0,
+      "moment_om_fot_kNm_m": 22.5,
+      "fri_murhoyde_m": 2.05,
+      "bredder": {
+        "0.6": {
+          "egenvekt_kN_m": 24.6,
+          "sikkerhet_velting": 0.33,
+          "sikkerhet_glidning": 0.82
+        },
+        "1.2": {
+          "egenvekt_kN_m": 49.2,
+          "sikkerhet_velting": 1.31,
+          "sikkerhet_glidning": 1.64
+        },
+        "2.1": {
+          "egenvekt_kN_m": 86.1,
+          "sikkerhet_velting": 4.02,
+          "sikkerhet_glidning": 2.87
+        }
+      },
+      "minste_bredde_velting_1_5_m": 1.28,
+      "etappe_0_5m_kraft_kN_m": 3.1
+    }
+  },
+  "5_innstromning": {
+    "A": {
+      "middel_hoyvann": {
+        "hode_m": -0.24,
+        "Q_l_s": [
+          0,
+          0
+        ]
+      },
+      "hoyeste_astronomiske": {
+        "hode_m": 0.61,
+        "Q_l_s": [
+          59,
+          591
+        ]
+      },
+      "aarlig_hoyvann": {
+        "hode_m": 0.77,
+        "Q_l_s": [
+          78,
+          779
+        ]
+      }
+    },
+    "B": {
+      "middel_hoyvann": {
+        "hode_m": 0.01,
+        "Q_l_s": [
+          1,
+          8
+        ]
+      },
+      "hoyeste_astronomiske": {
+        "hode_m": 0.86,
+        "Q_l_s": [
+          89,
+          890
+        ]
+      },
+      "aarlig_hoyvann": {
+        "hode_m": 1.02,
+        "Q_l_s": [
+          110,
+          1098
+        ]
+      }
+    },
+    "_metode": "Darcy Q = k·i·A for to strømningsveier langs hele omkretsen (81 m): gjennom og under murene (strømningslengde 3,1 m) og opp gjennom bunnen i en 5 m bred sone langs murene (5 m). Hode = vannstand − bunn grop. Grovt anslag (AN29, AN33)."
+  },
+  "7_glidning": {
+    "vekt_W_kN": 10009,
+    "H_m": 3.75,
+    "Ka": 0.333,
+    "K0": 0.5,
+    "tilstander": [
+      {
+        "tilstand": "Normal vannstand (under bunnen)",
+        "sjo": 0.0,
+        "land": 0.0,
+        "oppdrift_kN": 0,
+        "N_kN": 10009,
+        "vann_netto_kN": 0,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 932,
+            "jordtrykk_hvile_kN": 1399,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 3003,
+                "FS_aktivt": 3.22,
+                "FS_hvile": 2.15,
+                "FSd_aktivt": 2.58
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 4104,
+                "FS_aktivt": 4.4,
+                "FS_hvile": 2.93,
+                "FSd_aktivt": 3.52
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 6005,
+                "FS_aktivt": 6.44,
+                "FS_hvile": 4.29,
+                "FSd_aktivt": 5.15
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 5775,
+                "FS_aktivt": 6.19,
+                "FS_hvile": 4.13,
+                "FSd_aktivt": 4.96
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 6.2,
+                "FS_hvile": 4.13,
+                "FSd_aktivt": 4.96
+              },
+              "dk=0.5": {
+                "FS_aktivt": 5.55,
+                "FS_hvile": 3.72,
+                "FSd_aktivt": 4.44
+              },
+              "dk=1": {
+                "FS_aktivt": 4.89,
+                "FS_hvile": 3.33,
+                "FSd_aktivt": 3.92
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 1146,
+            "jordtrykk_hvile_kN": 1718,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 3003,
+                "FS_aktivt": 2.62,
+                "FS_hvile": 1.75,
+                "FSd_aktivt": 2.1
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 4104,
+                "FS_aktivt": 3.58,
+                "FS_hvile": 2.39,
+                "FSd_aktivt": 2.87
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 6005,
+                "FS_aktivt": 5.24,
+                "FS_hvile": 3.49,
+                "FSd_aktivt": 4.19
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 5775,
+                "FS_aktivt": 5.04,
+                "FS_hvile": 3.36,
+                "FSd_aktivt": 4.03
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 5.04,
+                "FS_hvile": 3.36,
+                "FSd_aktivt": 4.04
+              },
+              "dk=0.5": {
+                "FS_aktivt": 4.61,
+                "FS_hvile": 3.09,
+                "FSd_aktivt": 3.69
+              },
+              "dk=1": {
+                "FS_aktivt": 4.15,
+                "FS_hvile": 2.81,
+                "FSd_aktivt": 3.32
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Middel høyvann",
+        "sjo": 0.86,
+        "land": 0.86,
+        "oppdrift_kN": 0,
+        "N_kN": 10009,
+        "vann_netto_kN": 0,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 932,
+            "jordtrykk_hvile_kN": 1399,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 3003,
+                "FS_aktivt": 3.22,
+                "FS_hvile": 2.15,
+                "FSd_aktivt": 2.58
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 4104,
+                "FS_aktivt": 4.4,
+                "FS_hvile": 2.93,
+                "FSd_aktivt": 3.52
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 6005,
+                "FS_aktivt": 6.44,
+                "FS_hvile": 4.29,
+                "FSd_aktivt": 5.15
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 5775,
+                "FS_aktivt": 6.19,
+                "FS_hvile": 4.13,
+                "FSd_aktivt": 4.96
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 6.2,
+                "FS_hvile": 4.13,
+                "FSd_aktivt": 4.96
+              },
+              "dk=0.5": {
+                "FS_aktivt": 5.68,
+                "FS_hvile": 3.79,
+                "FSd_aktivt": 4.55
+              },
+              "dk=1": {
+                "FS_aktivt": 5.29,
+                "FS_hvile": 3.53,
+                "FSd_aktivt": 4.23
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 1146,
+            "jordtrykk_hvile_kN": 1718,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 3003,
+                "FS_aktivt": 2.62,
+                "FS_hvile": 1.75,
+                "FSd_aktivt": 2.1
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 4104,
+                "FS_aktivt": 3.58,
+                "FS_hvile": 2.39,
+                "FSd_aktivt": 2.87
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 6005,
+                "FS_aktivt": 5.24,
+                "FS_hvile": 3.49,
+                "FSd_aktivt": 4.19
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 5775,
+                "FS_aktivt": 5.04,
+                "FS_hvile": 3.36,
+                "FSd_aktivt": 4.03
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 5.04,
+                "FS_hvile": 3.36,
+                "FSd_aktivt": 4.04
+              },
+              "dk=0.5": {
+                "FS_aktivt": 4.7,
+                "FS_hvile": 3.13,
+                "FSd_aktivt": 3.76
+              },
+              "dk=1": {
+                "FS_aktivt": 4.43,
+                "FS_hvile": 2.96,
+                "FSd_aktivt": 3.55
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Flomåpninger byggefase",
+        "sjo": 2.3,
+        "land": 2.3,
+        "oppdrift_kN": 4516,
+        "N_kN": 5493,
+        "vann_netto_kN": 0,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 873,
+            "jordtrykk_hvile_kN": 1309,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1648,
+                "FS_aktivt": 1.89,
+                "FS_hvile": 1.26,
+                "FSd_aktivt": 1.51
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 2252,
+                "FS_aktivt": 2.58,
+                "FS_hvile": 1.72,
+                "FSd_aktivt": 2.06
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 3296,
+                "FS_aktivt": 3.78,
+                "FS_hvile": 2.52,
+                "FSd_aktivt": 3.02
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 3169,
+                "FS_aktivt": 3.63,
+                "FS_hvile": 2.42,
+                "FSd_aktivt": 2.91
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 3.63,
+                "FS_hvile": 2.42,
+                "FSd_aktivt": 2.91
+              },
+              "dk=0.5": {
+                "FS_aktivt": 3.76,
+                "FS_hvile": 2.51,
+                "FSd_aktivt": 3.01
+              },
+              "dk=1": {
+                "FS_aktivt": 3.81,
+                "FS_hvile": 2.54,
+                "FSd_aktivt": 3.05
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 1086,
+            "jordtrykk_hvile_kN": 1629,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1648,
+                "FS_aktivt": 1.52,
+                "FS_hvile": 1.01,
+                "FSd_aktivt": 1.21
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 2252,
+                "FS_aktivt": 2.07,
+                "FS_hvile": 1.38,
+                "FSd_aktivt": 1.66
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 3296,
+                "FS_aktivt": 3.04,
+                "FS_hvile": 2.02,
+                "FSd_aktivt": 2.43
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 3169,
+                "FS_aktivt": 2.92,
+                "FS_hvile": 1.95,
+                "FSd_aktivt": 2.34
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.92,
+                "FS_hvile": 1.95,
+                "FSd_aktivt": 2.34
+              },
+              "dk=0.5": {
+                "FS_aktivt": 3.06,
+                "FS_hvile": 2.04,
+                "FSd_aktivt": 2.45
+              },
+              "dk=1": {
+                "FS_aktivt": 3.13,
+                "FS_hvile": 2.09,
+                "FSd_aktivt": 2.51
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "200-års stormflo med klima 2100",
+        "sjo": 2.8,
+        "land": 2.8,
+        "oppdrift_kN": 6253,
+        "N_kN": 3756,
+        "vann_netto_kN": 0,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 824,
+            "jordtrykk_hvile_kN": 1237,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1127,
+                "FS_aktivt": 1.37,
+                "FS_hvile": 0.91,
+                "FSd_aktivt": 1.09
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1540,
+                "FS_aktivt": 1.87,
+                "FS_hvile": 1.25,
+                "FSd_aktivt": 1.49
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2253,
+                "FS_aktivt": 2.73,
+                "FS_hvile": 1.82,
+                "FSd_aktivt": 2.19
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2167,
+                "FS_aktivt": 2.63,
+                "FS_hvile": 1.75,
+                "FSd_aktivt": 2.1
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.63,
+                "FS_hvile": 1.75,
+                "FSd_aktivt": 2.1
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.99,
+                "FS_hvile": 1.99,
+                "FSd_aktivt": 2.39
+              },
+              "dk=1": {
+                "FS_aktivt": 3.21,
+                "FS_hvile": 2.14,
+                "FSd_aktivt": 2.57
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 1037,
+            "jordtrykk_hvile_kN": 1556,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1127,
+                "FS_aktivt": 1.09,
+                "FS_hvile": 0.72,
+                "FSd_aktivt": 0.87
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1540,
+                "FS_aktivt": 1.48,
+                "FS_hvile": 0.99,
+                "FSd_aktivt": 1.19
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2253,
+                "FS_aktivt": 2.17,
+                "FS_hvile": 1.45,
+                "FSd_aktivt": 1.74
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2167,
+                "FS_aktivt": 2.09,
+                "FS_hvile": 1.39,
+                "FSd_aktivt": 1.67
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.09,
+                "FS_hvile": 1.39,
+                "FSd_aktivt": 1.67
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.4,
+                "FS_hvile": 1.6,
+                "FSd_aktivt": 1.92
+              },
+              "dk=1": {
+                "FS_aktivt": 2.61,
+                "FS_hvile": 1.74,
+                "FSd_aktivt": 2.09
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Dimensjonerende vannstand",
+        "sjo": 3.2,
+        "land": 3.2,
+        "oppdrift_kN": 7643,
+        "N_kN": 2366,
+        "vann_netto_kN": 0,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 775,
+            "jordtrykk_hvile_kN": 1163,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 710,
+                "FS_aktivt": 0.92,
+                "FS_hvile": 0.61,
+                "FSd_aktivt": 0.73
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 970,
+                "FS_aktivt": 1.25,
+                "FS_hvile": 0.83,
+                "FSd_aktivt": 1.0
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 1420,
+                "FS_aktivt": 1.83,
+                "FS_hvile": 1.22,
+                "FSd_aktivt": 1.46
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 1365,
+                "FS_aktivt": 1.76,
+                "FS_hvile": 1.17,
+                "FSd_aktivt": 1.41
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 1.76,
+                "FS_hvile": 1.17,
+                "FSd_aktivt": 1.41
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.32,
+                "FS_hvile": 1.55,
+                "FSd_aktivt": 1.86
+              },
+              "dk=1": {
+                "FS_aktivt": 2.69,
+                "FS_hvile": 1.79,
+                "FSd_aktivt": 2.15
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 989,
+            "jordtrykk_hvile_kN": 1483,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 710,
+                "FS_aktivt": 0.72,
+                "FS_hvile": 0.48,
+                "FSd_aktivt": 0.57
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 970,
+                "FS_aktivt": 0.98,
+                "FS_hvile": 0.65,
+                "FSd_aktivt": 0.79
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 1420,
+                "FS_aktivt": 1.44,
+                "FS_hvile": 0.96,
+                "FSd_aktivt": 1.15
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 1365,
+                "FS_aktivt": 1.38,
+                "FS_hvile": 0.92,
+                "FSd_aktivt": 1.1
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 1.38,
+                "FS_hvile": 0.92,
+                "FSd_aktivt": 1.11
+              },
+              "dk=0.5": {
+                "FS_aktivt": 1.84,
+                "FS_hvile": 1.23,
+                "FSd_aktivt": 1.47
+              },
+              "dk=1": {
+                "FS_aktivt": 2.16,
+                "FS_hvile": 1.44,
+                "FSd_aktivt": 1.73
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Fallende tidevann, 0,5 m etterslep",
+        "sjo": 2.7,
+        "land": 3.2,
+        "oppdrift_kN": 6774,
+        "N_kN": 3235,
+        "vann_netto_kN": 179,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 775,
+            "jordtrykk_hvile_kN": 1163,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 970,
+                "FS_aktivt": 1.02,
+                "FS_hvile": 0.72,
+                "FSd_aktivt": 0.81
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1326,
+                "FS_aktivt": 1.39,
+                "FS_hvile": 0.99,
+                "FSd_aktivt": 1.11
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 1941,
+                "FS_aktivt": 2.03,
+                "FS_hvile": 1.45,
+                "FSd_aktivt": 1.63
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 1866,
+                "FS_aktivt": 1.96,
+                "FS_hvile": 1.39,
+                "FSd_aktivt": 1.56
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 1.96,
+                "FS_hvile": 1.39,
+                "FSd_aktivt": 1.57
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.31,
+                "FS_hvile": 1.64,
+                "FSd_aktivt": 1.85
+              },
+              "dk=1": {
+                "FS_aktivt": 2.54,
+                "FS_hvile": 1.81,
+                "FSd_aktivt": 2.03
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 989,
+            "jordtrykk_hvile_kN": 1483,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 970,
+                "FS_aktivt": 0.83,
+                "FS_hvile": 0.58,
+                "FSd_aktivt": 0.66
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1326,
+                "FS_aktivt": 1.14,
+                "FS_hvile": 0.8,
+                "FSd_aktivt": 0.91
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 1941,
+                "FS_aktivt": 1.66,
+                "FS_hvile": 1.17,
+                "FSd_aktivt": 1.33
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 1866,
+                "FS_aktivt": 1.6,
+                "FS_hvile": 1.12,
+                "FSd_aktivt": 1.28
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 1.6,
+                "FS_hvile": 1.12,
+                "FSd_aktivt": 1.28
+              },
+              "dk=0.5": {
+                "FS_aktivt": 1.91,
+                "FS_hvile": 1.34,
+                "FSd_aktivt": 1.53
+              },
+              "dk=1": {
+                "FS_aktivt": 2.12,
+                "FS_hvile": 1.49,
+                "FSd_aktivt": 1.69
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Fallende tidevann, 1,0 m etterslep",
+        "sjo": 2.2,
+        "land": 3.2,
+        "oppdrift_kN": 5906,
+        "N_kN": 4103,
+        "vann_netto_kN": 315,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 775,
+            "jordtrykk_hvile_kN": 1163,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1231,
+                "FS_aktivt": 1.13,
+                "FS_hvile": 0.83,
+                "FSd_aktivt": 0.9
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1682,
+                "FS_aktivt": 1.54,
+                "FS_hvile": 1.14,
+                "FSd_aktivt": 1.23
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2462,
+                "FS_aktivt": 2.26,
+                "FS_hvile": 1.66,
+                "FSd_aktivt": 1.81
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2368,
+                "FS_aktivt": 2.17,
+                "FS_hvile": 1.6,
+                "FSd_aktivt": 1.74
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.17,
+                "FS_hvile": 1.6,
+                "FSd_aktivt": 1.74
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.37,
+                "FS_hvile": 1.76,
+                "FSd_aktivt": 1.9
+              },
+              "dk=1": {
+                "FS_aktivt": 2.5,
+                "FS_hvile": 1.85,
+                "FSd_aktivt": 2.0
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 989,
+            "jordtrykk_hvile_kN": 1483,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1231,
+                "FS_aktivt": 0.94,
+                "FS_hvile": 0.68,
+                "FSd_aktivt": 0.76
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 1682,
+                "FS_aktivt": 1.29,
+                "FS_hvile": 0.94,
+                "FSd_aktivt": 1.03
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2462,
+                "FS_aktivt": 1.89,
+                "FS_hvile": 1.37,
+                "FSd_aktivt": 1.51
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2368,
+                "FS_aktivt": 1.82,
+                "FS_hvile": 1.32,
+                "FSd_aktivt": 1.45
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 1.82,
+                "FS_hvile": 1.32,
+                "FSd_aktivt": 1.45
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.01,
+                "FS_hvile": 1.46,
+                "FSd_aktivt": 1.61
+              },
+              "dk=1": {
+                "FS_aktivt": 2.14,
+                "FS_hvile": 1.56,
+                "FSd_aktivt": 1.71
+              }
+            }
+          }
+        }
+      },
+      {
+        "tilstand": "Fallende tidevann, 1,5 m etterslep",
+        "sjo": 1.7,
+        "land": 3.2,
+        "oppdrift_kN": 5037,
+        "N_kN": 4972,
+        "vann_netto_kN": 409,
+        "per_trafikklast": {
+          "q=10": {
+            "jordtrykk_aktivt_kN": 775,
+            "jordtrykk_hvile_kN": 1163,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1492,
+                "FS_aktivt": 1.26,
+                "FS_hvile": 0.95,
+                "FSd_aktivt": 1.01
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 2038,
+                "FS_aktivt": 1.72,
+                "FS_hvile": 1.3,
+                "FSd_aktivt": 1.38
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2983,
+                "FS_aktivt": 2.52,
+                "FS_hvile": 1.9,
+                "FSd_aktivt": 2.01
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2869,
+                "FS_aktivt": 2.42,
+                "FS_hvile": 1.82,
+                "FSd_aktivt": 1.94
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.42,
+                "FS_hvile": 1.83,
+                "FSd_aktivt": 1.94
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.5,
+                "FS_hvile": 1.89,
+                "FSd_aktivt": 2.0
+              },
+              "dk=1": {
+                "FS_aktivt": 2.53,
+                "FS_hvile": 1.93,
+                "FSd_aktivt": 2.02
+              }
+            }
+          },
+          "q=20": {
+            "jordtrykk_aktivt_kN": 989,
+            "jordtrykk_hvile_kN": 1483,
+            "friksjon": {
+              "membran mot betong, konservativt": {
+                "R_k_kN": 1492,
+                "FS_aktivt": 1.07,
+                "FS_hvile": 0.79,
+                "FSd_aktivt": 0.85
+              },
+              "XPS med PE-folie": {
+                "R_k_kN": 2038,
+                "FS_aktivt": 1.46,
+                "FS_hvile": 1.08,
+                "FSd_aktivt": 1.17
+              },
+              "XPS rett på renseskikt": {
+                "R_k_kN": 2983,
+                "FS_aktivt": 2.13,
+                "FS_hvile": 1.58,
+                "FSd_aktivt": 1.71
+              },
+              "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": {
+                "R_k_kN": 2869,
+                "FS_aktivt": 2.05,
+                "FS_hvile": 1.52,
+                "FSd_aktivt": 1.64
+              }
+            },
+            "nokler_glideplan_i_jord": {
+              "dk=0": {
+                "FS_aktivt": 2.05,
+                "FS_hvile": 1.52,
+                "FSd_aktivt": 1.64
+              },
+              "dk=0.5": {
+                "FS_aktivt": 2.14,
+                "FS_hvile": 1.6,
+                "FSd_aktivt": 1.71
+              },
+              "dk=1": {
+                "FS_aktivt": 2.19,
+                "FS_hvile": 1.64,
+                "FSd_aktivt": 1.75
+              }
+            }
+          }
+        }
+      }
+    ],
+    "byggefase_flomaapninger": {
+      "W_kN": 6809,
+      "N_kN": 2293,
+      "jordtrykk_aktivt_kN": 873,
+      "FS_aktivt": {
+        "membran mot betong, konservativt": 0.79,
+        "XPS med PE-folie": 1.08,
+        "XPS rett på renseskikt": 1.58,
+        "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": 1.52
+      }
+    },
+    "_metode": "Skyvende: jordtrykk (aktivt Ka og i hvile K0) med trafikklast mot sydveggen fra terreng i Fjordgata til bunn grop, med grunnvannet på landsiden, pluss netto vanntrykk når landsiden står høyere enn sjøen. Holdende: friksjon μ·N, der N er egenvekten av plate, vegger og bygg minus oppdriften (middel av hodet på land- og sjøsiden mot underkant plate). FS = holdende/skyvende, karakteristisk. FSd: tan δ delt på γM. Natursteinsmuren, sidefriksjon og mottrykk er ikke regnet med. Bygget som last er bare egenvekt."
+  }
+}

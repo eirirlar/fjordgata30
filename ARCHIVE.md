@@ -368,7 +368,7 @@ Tekniske notater (fra minilager-rammesøknad):
 - `2026-02-06_notat_va.txt`
 - `2026-02-09_notat_ventilasjon.txt`
 - `2026-02-10_notat_el-kraft.txt`
-- `2026-02-10_notat_rib.txt`
+- `2026-02-10_notat_rib.txt` (slettet 2026-12-03 som duplikat; se `bakgrunn/kjeller/2026-02-10_notat_rib.md`)
 - `2026-02-02_sjekkliste_ribr.txt`
 - `2026-02-16_brannkonsept_bkl3_tek17.txt`
 - `2026-02-16_brannkonsept_vedlegg_a.txt`

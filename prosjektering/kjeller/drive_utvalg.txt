@@ -96,13 +96,25 @@ Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 
 Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_ink RiB.docx
 Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Tilstandsvurdering Fjordgata 30_TA nivå 1_HRP_rev_001_17.02.23.pdf
 
+# --- Rammesøknad: følgebrev, dispensasjon, fasader, ventilasjon (lagt til 2026-12-03) ---
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/F-02 Følgebrev.pdf
+Minilager/Rammesøknad/F-02 Følgebrev.pdf
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/B-01 Dispensasjonssøknad.pdf
+Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-5 - E-8_ Fasade planlagt.pdf
+Minilager/Rammesøknad/F-07_Notat-Ventilasjon 10022026.pdf
+
 # --- Referater og prosjektorganisering (lagt til etter review) --------------------------
 Minilager/Referater/Statusmøter planleggingsfasen/
 Minilager/Entreprenør/02 Myndigheter/Rammesøknad/Oversikt fag og ansvarlige.xlsx
 Arkiv/Dokumentasjon/Tilstandsvurdering Fjordgata 30 - Nivå 1.pdf
-# Lydopptak med kjellerinnhold – behandles med motereferat-prosedyren, ikke her (ca. 36–50 MB hver):
-# Minilager/Referater/Fg3012.m4a
-# Minilager/Referater/Voice 261006_110416.m4a
+# Lydopptak – behandles med motereferat-prosedyren, ikke her:
+# Minilager/Referater/Fg3012.m4a   (statusmøte 14, 24.11.2026 – referat/2026-11-24_statusmote_14.md)
+# Minilager/Referater/Voice 261006_110416.m4a   (gjelder ikke Fjordgata 30 – utenfor)
+
+# --- IFC-modeller fra SAAHA som brukes i prosjekteringen (før og etter ombygging, 29.08.2023) ---
+# Ca. 14 + 57 MB. Leses med: uv run scripts/ifc_inspect.py <fil> --storey "-1. etasje"
+Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_20230929-Fjordgata eksisterende.ifc
+Arkiv/Modell/20230929-Fjordgata standard.ifc
 
 # --- Bare metadata (navn, dato, størrelse): lastes ikke ned som standard ----------------
 # Fjern «# » foran en linje for å laste den ned. Oppført i kilder.md under «Modeller og bilder».
@@ -113,7 +125,8 @@ Arkiv/Dokumentasjon/Tilstandsvurdering Fjordgata 30 - Nivå 1.pdf
 # Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A20-11 Plan -1. etasje fase 2.dwg
 # Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A30-12 Snitt A.dwg
 # Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_dwg-filer/Vedlegg5_A30-13 Snitt B.dwg
-# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_250812_IFC fase 1.ifc
+# Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_250812_IFC fase 2 .ifc
 # Arkiv/Fjordgata_30.ifc
 # Arkiv/v2 modell.ifc
 # Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57
