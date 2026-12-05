@@ -25,12 +25,12 @@ Alle er kopiert uendret fra `leveranser/brann/2026-10-06_sivilombudet_klage/`. D
 | Nr. | Fil | Innhold | Kopiert fra (nr. i Sivilombudet-mappen) |
 |---|---|---|---|
 | 01 | `01_tilsynsrapport_2024-01-24.pdf` | Tilsynsrapport, TBRT 24.01.2024 | — (lagt til 09.10.2026) |
-| 02 | `02_paalegg_brannsikring_2024-11-08.pdf` | Pålegg om brannsikring, TBRT 08.11.2024 (sak 24/1007-27) | 01 |
-| 03 | `03_vedtak_tvangsmulkt_2025-05-07.pdf` | Vedtak om løpende tvangsmulkt, TBRT 07.05.2025 (sak 24/1007-28) | 02 |
+| 02 | `02_paalegg_brannsikring_2024-11-08.pdf` | Pålegg om brannsikring, TBRT 08.11.2024 (sak 24/1007-27) ([original på Drive](https://drive.google.com/file/d/1P8j57FEs1VkK5cxFSid_5GXItlz9q1vP/view)) | 01 |
+| 03 | `03_vedtak_tvangsmulkt_2025-05-07.pdf` | Vedtak om løpende tvangsmulkt, TBRT 07.05.2025 (sak 24/1007-28) ([original på Drive](https://drive.google.com/file/d/1cU48DIutGy5KzaHBaTxUH7LMrqa5FHW2/view)) | 02 |
 | 04 | `04_saksfremlegg_klageorgan_2025-09-16.pdf` | TBRTs saksfremlegg til klageorganet 16.09.2025 | 03 |
 | 07 | `07_1gangs_innkreving_2026-03-19.pdf` | 1. gangs innkreving, TBRT 19.03.2026 | 04 |
 | 08 | `08_2gangs_innkreving_2026-04-17.pdf` | 2. gangs innkreving, TBRT 17.04.2026 | 05 |
-| 09 | `09_3gangs_innkreving_2026-06-03.pdf` | 3. gangs innkreving, TBRT 03.06.2026 | 06 |
+| 09 | `09_3gangs_innkreving_2026-06-03.pdf` | 3. gangs innkreving, TBRT 03.06.2026 ([original på Drive](https://drive.google.com/file/d/10-lO-hIrzDtRwtFfZHhbxWcmxvWcT2j_/view)) | 06 |
 | 10 | `10_klage_innkrevinger_2026-06-18.pdf` | Klage på innkrevingene, Kodeworks Eiendom AS 18.06.2026 | 07 |
 | 11 | `11_bero_beslutning_2026-06-25.pdf` | Bero-beslutningen, TBRT 25.06.2026 (sak 24/1007-63) | 08 |
 | 12 | `12_saksfremlegg_klageorgan_2026-06-26.pdf` | Saksfremlegg til klageorganet, TBRT 26.06.2026 | 10 |
@@ -39,8 +39,8 @@ Alle er kopiert uendret fra `leveranser/brann/2026-10-06_sivilombudet_klage/`. D
 | 15 | `15_rammesoknad_sammendrag_2026-05-12.pdf` | Rammesøknad BYGG-26/81377 — sammendrag (F-02 Følgebrev + D-01 Situasjonskart + D-02 Situasjonsplan + B-01 Dispensasjonssøknad) | — (sammenstilt 09.10.2026) |
 | 16 | `16_byggesak_forelopig_tilbakemelding_2026-07-16.pdf` | Byggesakskontorets foreløpige tilbakemelding, 16.07.2026 | — (lagt til 09.10.2026) |
 | 17 | `17_byantikvaren_hovedkonstruksjoner_2026-09-04.pdf` | Byantikvarens uttalelse om hovedkonstruksjoner i underetasje, 04.09.2026 | — (lagt til 09.10.2026) |
-| 19 | `19_brannkonsept_ferdig_bygg_2026-02-16.pdf` | Brannkonsept for ferdig bygg, 16.02.2026 | 14 |
-| 20 | `20_brannsikring_byggefasen_2026-02-26.pdf` | Brannsikringsplan for byggefasen, HRP AS 26.02.2026 | 13 |
+| 19 | `19_brannkonsept_ferdig_bygg_2026-02-16.pdf` | Brannkonsept for ferdig bygg, 16.02.2026 ([original på Drive](https://drive.google.com/file/d/1RvMEjo79DwqV9sqOLVT52sFDId9Uvex1/view)) | 14 |
+| 20 | `20_brannsikring_byggefasen_2026-02-26.pdf` | Brannsikringsplan for byggefasen, HRP AS 26.02.2026 ([original på Drive](https://drive.google.com/file/d/1NxzL7haNQjfGk6jSWlhUxoHc7KXFbIbS/view)) | 13 |
 | 21 | `21_autronica_aarskontroll_2026-05-12.pdf` | Autronica, årskontroll av brannalarmanlegg, 12.05.2026 | — (lagt til 09.10.2026) |
 | 22 | `22_tensio_tilsynsrapport_2026-09-20.pdf` | Tensio, rapport fra tilsyn med elektrisk anlegg, 20.09.2026 | — (lagt til 09.10.2026) |
 | 25 | `25_firmaattest_keas.pdf` | Firmaattest for Kodeworks Eiendom AS | 15 (renummerert 09.10.2026 fra 26→25) |

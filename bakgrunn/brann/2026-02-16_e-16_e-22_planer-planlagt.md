@@ -9,6 +9,7 @@ malestokk: "1:100"
 format: A3
 dato: 2026-02-16
 kilde: "E-16 - E-22_Planer-planlagt.pdf"
+erstattet_av: bakgrunn/kjeller/2026-08-14_e-16_e-22_planer_planlagt.md (nyere versjon sendt som tilleggsdokumentasjon 24.09.2026)
 ---
 
 # E-16 – E-22 Planer planlagt (minilager)

@@ -9,6 +9,9 @@ malestokk: "1:100"
 format: A3
 dato: 2026-02-06
 kilde: "E-25 - E-26_ Snitt planlagt.pdf"
+drive: "Fjordgata 30/Minilager/Rammesøknad/Vedlegg E (tegninger)/E-25 - E-26_ Snitt planlagt.pdf"
+drive_url: "https://drive.google.com/file/d/1_0gsT_bMui-aS18A5bUiaYh6oIxeLYZM/view"
+erstattet_av: bakgrunn/kjeller/2026-08-14_e-25_e-26_snitt_planlagt.md (nyere versjon sendt som tilleggsdokumentasjon 24.09.2026)
 ---
 
 # E-25 – E-26 Snitt planlagt

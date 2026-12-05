@@ -1,0 +1,1102 @@
+[
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "før",
+  "min": {
+   "FS": 1.09,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  },
+  "tank": {
+   "FS": 1.09,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "etter",
+  "min": {
+   "FS": 0.98,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  },
+  "tank": {
+   "FS": 0.98,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.89,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  },
+  "tank": {
+   "FS": 1.89,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.71,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  },
+  "tank": {
+   "FS": 1.71,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "før",
+  "min": {
+   "FS": 2.24,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  },
+  "tank": {
+   "FS": 2.24,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "etter",
+  "min": {
+   "FS": 2.3,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  },
+  "tank": {
+   "FS": 2.3,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "før",
+  "min": {
+   "FS": 1.04,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  },
+  "tank": {
+   "FS": 1.04,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "etter",
+  "min": {
+   "FS": 0.91,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  },
+  "tank": {
+   "FS": 0.91,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.61,
+   "vc": 26.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -4.14,
+   "v_ut": 49.44
+  },
+  "tank": {
+   "FS": 1.61,
+   "vc": 26.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -4.14,
+   "v_ut": 49.44
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "før",
+  "min": {
+   "FS": 2.31,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  },
+  "tank": {
+   "FS": 2.31,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "etter",
+  "min": {
+   "FS": 2.29,
+   "vc": 26.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -4.14,
+   "v_ut": 49.44
+  },
+  "tank": {
+   "FS": 2.29,
+   "vc": 26.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -4.14,
+   "v_ut": 49.44
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "før",
+  "min": {
+   "FS": 1.32,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  },
+  "tank": {
+   "FS": 1.32,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "etter",
+  "min": {
+   "FS": 1.18,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  },
+  "tank": {
+   "FS": 1.18,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "før",
+  "min": {
+   "FS": 1.25,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  },
+  "tank": {
+   "FS": 1.25,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "etter",
+  "min": {
+   "FS": 1.14,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  },
+  "tank": {
+   "FS": 1.14,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "før",
+  "min": {
+   "FS": 1.06,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  },
+  "tank": {
+   "FS": 1.06,
+   "vc": 20.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -10.14,
+   "v_ut": 43.89
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "bløt",
+  "kar": "etter",
+  "min": {
+   "FS": 0.95,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  },
+  "tank": {
+   "FS": 0.95,
+   "vc": 29.0,
+   "zc": 17.0,
+   "R": 26.5,
+   "v_inn": 8.17,
+   "v_ut": 46.17
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.66,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.68,
+   "vc": 23.0,
+   "zc": 23.0,
+   "R": 35.5,
+   "v_inn": -7.14,
+   "v_ut": 46.89
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "før",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.66,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -1.5,
+  "leire": "fast",
+  "kar": "etter",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.7,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.97,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  },
+  "tank": {
+   "FS": 1.97,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.75,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 40.0,
+   "v_inn": -8.45,
+   "v_ut": 46.4
+  },
+  "tank": {
+   "FS": 1.75,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 40.0,
+   "v_inn": -8.45,
+   "v_ut": 46.4
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.83,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  },
+  "tank": {
+   "FS": 1.83,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  }
+ },
+ {
+  "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.63,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 38.5,
+   "v_inn": -8.72,
+   "v_ut": 47.94
+  },
+  "tank": {
+   "FS": 1.63,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 38.5,
+   "v_inn": -8.72,
+   "v_ut": 47.94
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.85,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  },
+  "tank": {
+   "FS": 1.85,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 40.0,
+   "v_inn": -10.46,
+   "v_ut": 49.92
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 26.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -7.15,
+   "v_ut": 51.84
+  },
+  "tank": {
+   "FS": 1.65,
+   "vc": 26.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -7.15,
+   "v_ut": 51.84
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.74,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  },
+  "tank": {
+   "FS": 1.74,
+   "vc": 23.0,
+   "zc": 29.0,
+   "R": 41.5,
+   "v_inn": -10.15,
+   "v_ut": 48.84
+  }
+ },
+ {
+  "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.55,
+   "vc": 29.0,
+   "zc": 26.0,
+   "R": 38.5,
+   "v_inn": -2.72,
+   "v_ut": 53.46
+  },
+  "tank": {
+   "FS": 1.55,
+   "vc": 29.0,
+   "zc": 26.0,
+   "R": 38.5,
+   "v_inn": -2.72,
+   "v_ut": 53.46
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Middel høyvann",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.78,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.65,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.82,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.66,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -0.5,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.7,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.44,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "før",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.66,
+   "vc": 23.0,
+   "zc": 5.0,
+   "R": 5.5,
+   "v_inn": 19.37,
+   "v_ut": 26.01
+  }
+ },
+ {
+  "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+  "fyll_bunn": -3.0,
+  "leire": "middels",
+  "kar": "etter",
+  "min": {
+   "FS": 1.56,
+   "vc": 23.0,
+   "zc": 2.0,
+   "R": 2.5,
+   "v_inn": 20.85,
+   "v_ut": 25.0
+  },
+  "tank": {
+   "FS": 1.58,
+   "vc": 23.0,
+   "zc": 26.0,
+   "R": 38.5,
+   "v_inn": -8.72,
+   "v_ut": 47.94
+  }
+ }
+]

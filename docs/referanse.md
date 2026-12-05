@@ -137,6 +137,14 @@ fjordgata30/
 │   ├── score_all.py        – kjør hele pipelinen i sekvens
 │   ├── fetch_images.py        – hent nye/endrede bilder fra Google Drive
 │   ├── drive_fetch.py         – ls -R-liste og nedlasting av et utvalg fra Drive-mappa «Fjordgata 30» (til temp/)
+│   ├── ifc_inspect.py         – etasjer og elementer (mål, materialer, plassering) fra en IFC-modell
+│   ├── xlsx_to_md.py          – regneark til Markdown-tabeller
+│   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
+│   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren
+│   ├── kjeller_skraaning.py   – snitt Fjordgata–kanalen og global stabilitet (Bishop) for kjelleren
+│   ├── pdf_inventory.py       – oversikt over PDF-er i git: kan lages på nytt, finnes på Drive, eller må lastes opp
+│   ├── pdf_drive_match.py     – PDF-er mot Drive med MD5: hvor originalen ligger, med Drive-ID (krever tillatelse til Drive)
+│   ├── kjeller_tegninger.py   – tegningene K-100–K-500 for kjelleren (plan, snitt, detaljer, føringer)
 │   ├── process_images.py      – bildeprosessering (originaler → JPEG)
 │   ├── score_auto.py          – råscoring, skriver scores_auto.csv
 │   ├── score_ram.py           – RAM-tagging, skriver scores_ram.csv
@@ -228,6 +236,27 @@ uv run scripts/drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt [-
 - **Rotmappe:** to mapper på den delte disken heter «Fjordgata 30». Standard er prosjektmappa (ID i scriptet). `--root` tar navn, ID eller URL.
 - **Eksporterte Google-filer:** md5 varierer mellom nedlastinger (zip-tidsstempler), selv om innholdet er likt.
 - Alt havner i `temp/`, som ikke er i git.
+
+### Kildegrunnlaget for kjelleren på en ny maskin
+
+Konverteringene ligger i repoet: `bakgrunn/kjeller/` og andre `bakgrunn/`-filer som står i `prosjektering/kjeller/kilder.md`, tegninger i `tegninger/`, og fillista for Drive i `bakgrunn/2026-12-01_drive_filliste_fjordgata30.txt`. Originalene (PDF, docx, xlsx, IFC) ligger bare på Drive og i `temp/`, og hentes slik:
+
+1. Legg OAuth-klienten i `secrets/credentials.json` (se `docs/bildescoring.md` om Drive-oppsett). Første kjøring åpner nettleseren og skriver `secrets/token.json`.
+2. `uv run scripts/drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt` henter alt som ikke er kommentert ut i utvalget, ca. 200 MB med IFC-modellene, til `temp/drive_fjordgata30/` med samme mappestruktur som på Drive.
+3. DWG, punktsky (E57), bildemapper og lydopptak står som kommentarer i utvalget og hentes ikke som standard. Fjern `# ` foran en linje for å hente den.
+4. `--list` gir en ny fillist om du vil se hva som er endret siden 2026-12-01.
+
+Bruk av Drive krever brukerens tillatelse i samtalen (se CLAUDE.md).
+
+### Hjelpescripts for kildene
+
+- `uv run scripts/ifc_inspect.py <modell.ifc> [--storey "-1. etasje"] [--type IfcWall] [--detail] [--csv ut.csv]`: etasjer med nivå, og elementene på en etasje med mål, materialer og plassering. Bruker ifcopenshell fra PyPI, ikke FreeCAD.
+- `uv run scripts/xlsx_to_md.py <fil.xlsx> [--filter "regex"] [--out fil.md]`: regneark til Markdown-tabeller per ark, eventuelt bare rader som matcher.
+- `uv run scripts/kjeller_graveplan.py [--data <json>] [--out <mappe>] [--date YYYY-MM-DD]`: tegner graveplanen (K-400) og snittene (K-401, K-402) som SVG og PNG (ingen PDF ennå, S29) og regner koter og gravevolum. Alle inndata står med kilde i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json`, og resultatet skrives til `graveplan_resultat.json` i samme mappe. Endres et tall i datafila, kjøres scriptet på nytt.
+- `uv run scripts/kjeller_tegninger.py [--date YYYY-MM-DD] [--no-underlay]`: tegner K-100, K-101, K-102 (søyle-ID), K-200, K-201, K-300–K-305 og K-500 som SVG og PNG. Inndata står i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json` og `tegninger_grunnlag.json`. Funksjonene for tegneark og nivåer hentes fra `kjeller_graveplan.py`. Arkitektens E-16 legges inn som lys bakgrunn. Bakgrunnen lages med `pdftoppm` fra originalen i `temp/drive_fjordgata30/` og lagres i `temp/kjeller_underlag/`. Tegningslista står i `prosjektering/kjeller/tegninger/tegningsliste.md`.
+- `uv run scripts/kjeller_beregninger.py [--data <json>] [--out <json>]`: beregningene i felles grunnlag for kjelleren: oppdrift, vange eller punktfundamenter, tidevannsvindu, støpetrykk mot natursteinsmuren, innstrømning og glidning av karet (§ 7). Inndata med kilder står i `prosjektering/kjeller/beregninger/inndata.json`, og resultatet skrives til `resultat.json`. Tidevannsprognosen fra Kartverket hentes til `temp/kartverket/` med curl-kommandoen i `beregninger.md`.
+- `uv run scripts/kjeller_skraaning.py [--data <json>] [--no-plot]`: snittet fra Fjordgata til kanalen og et overslag over global stabilitet (Bishops forenklede metode) med antatt leire. Inndata med kilder står i `prosjektering/kjeller/beregninger/skraaning.json`. Resultatet går til `skraaning_resultat.json` og figuren til `skraaning_snitt.svg`/`.png` i samme mappe.
+- PDF til tekst: `pdftotext -layout -enc UTF-8 <fil.pdf> -`. Uten `-enc UTF-8` blir æøå ødelagt på Windows. Vektor-PDF til SVG: `pdftocairo -svg -f N -l N <fil.pdf> <ut.svg>`.
 
 ## Kjente feil og fallbacks
 

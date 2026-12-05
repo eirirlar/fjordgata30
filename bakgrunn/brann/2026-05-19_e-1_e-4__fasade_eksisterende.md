@@ -9,6 +9,8 @@ malestokk: "1:100"
 format: A3
 dato: 2026-05-19
 kilde: "E-1 - E-4_ Fasade eksisterende.pdf"
+drive: "Fjordgata 30/Minilager/Rammesøknad/Vedlegg E (tegninger)/E-1 - E-4_ Fasade eksisterende.pdf"
+drive_url: "https://drive.google.com/file/d/1_pzTW8N6i-pfYE135Iyir0jsaeiwzs7a/view"
 ---
 
 # E-1 – E-4 Fasade eksisterende

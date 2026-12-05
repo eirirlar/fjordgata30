@@ -42,10 +42,10 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K21 | Haucon bevegelsesfuge DFI L-225 | ikke angitt (docx 27.04.2026) | erstattet (fugen er tatt ut i K01) | `2026-04-27_haucon_bevegelsesfuge_dfi_l225.md` |
 | K22 | Prosjektering av vanntette konstruksjoner (arbeidsnotat) | ikke angitt (docx 09.03.2026) | arbeidsnotat | `2026-03-09_notat_vanntette_konstruksjoner.md` |
 | K23 | Areal og mengder (regneark) | ikke angitt (endret 16.04.2026) | erstattet av K01 | `2026-04-16_areal_og_mengder_kjeller.md` |
-| K24 | Notat bæresystem i kjellergulv | 15.08.2026 | gjeldende (Drive-versjon 17.08) | `2026-08-15_notat_baeresystem_kjellergulv_drive_2026-08-17.md` |
+| K24 | Notat bæresystem i kjellergulv | 15.08.2026 | gjeldende (Drive-versjon 17.08) | `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` |
 | K25 | Natursteinsmur – vurdering av tiltak | 01.05.2026 | uklar | `2026-05-01_vedlegg_natursteinsmur_vurdering_tiltak.md` |
 | K26 | Sammenkobling gamle og nye fundamenter | 31.03.2026 | utkast | `2026-03-31_notat_sammenkobling_gamle_nye_fundamenter.md` |
-| K27 | Arbeider som er utført på brygga | ikke angitt (docx 16.04.2026) | utkast | `2026-04-16_notat_arbeider_utfort_brygga.md` |
+| K27 | Arbeider som er utført på brygga | ikke angitt (docx 16.04.2026) | utkast | `bakgrunn/2026-04-16_arbeid_ole_morten.txt` |
 | K28 | Byantikvaren: håndtering av hovedkonstruksjoner i underetasje og kjeller | 04.09.2026 | gjeldende | `2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md` |
 | K29 | E-postkorrespondanse riving og kjeller | 08.10–27.11.2026 | gjeldende | `2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md` |
 | K30 | Tilstandsvurdering TA nivå 1 | 16.02.2023 / 17.02.2023 | historisk | `2023-11-01_tilstandsanalyse_nivaa1.txt` |
@@ -57,7 +57,7 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K36 | Plan -1. etasje, gravning | 08.06.2023 | erstattet | `2023-06-08_plan-1_gravning.md` |
 | K37 | Snitt A, gravning | 08.06.2023 | erstattet | `2023-06-08_snitt_a_gravning.md` |
 | K38 | Byantikvaren: demontering av øverste etasjer | 01.10.2025 | gjeldende (uten kjellerinnhold) | ikke konvertert |
-| K39 | F-04 Skred- og flomfare (Rambøll) | 05.07.2023 | uklar for minilager | `2023-07-05_notat_skred_flomfare.txt` |
+| K39 | F-04 Skred- og flomfare (Rambøll) | 05.07.2023 | gjeldende for flomnivåer | `2023-07-05_notat_skred_flomfare.txt` |
 | K40 | F-05 Notat VA | 06.02.2026 | gjeldende | `2026-02-06_notat_va.txt` |
 | K41 | F-06 Notat El-kraft | 10.02.2026 | gjeldende | `2026-02-10_notat_el-kraft.txt` |
 | K42 | Tilbakemelding slokkevannsuttak (kommunen) | 11.02.2026 | gjeldende | `2026-02-11_kommunen_slokkevannsuttak.md` |
@@ -113,11 +113,11 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K96 | Befaring med Byantikvaren og KMF | 12.08.2026 (estimert) | gjeldende | `referat/2026-08-12_befaring_byantikvaren_kmf.md` |
 | K97 | Statusmøte 10 | 14.08.2026 (estimert) | historisk referat | `referat/2026-08-14_statusmote_10.md` |
 | K98 | Befaring med Byantikvaren | 01.10.2026 | gjeldende | `referat/2026-10-01_befaring_byantikvaren.md` |
-| K99 | Lydopptak «Voice 261006_110416» | 06.10.2026 | ikke behandlet – krever referat | ikke transkribert |
+| K99 | Lydopptak «Voice 261006_110416» | 06.10.2026 | utenfor (ikke Fjordgata 30) | ikke referatført |
 | K100 | Statusmøte 13 | 20.10.2026 | gjeldende | `referat/2026-10-20_statusmote_13.md` |
 | K101 | Statusmøte 11 | 22.10.2026 | gjeldende (helhetlig plate, radonsperre) | `referat/2026-10-22_statusmote_11.md` |
 | K102 | Statusmøte 12 | 25.10.2026 | gjeldende (tverrstokker bevares) | `referat/2026-10-25_statusmote_12.md` |
-| K103 | Lydopptak «Fg3012» | 24.11.2026 (Drive) | ikke behandlet – krever referat | `referat/nye/Fg3012.srt` (transkripsjon) |
+| K103 | Statusmøte 14 (lydopptak «Fg3012») | 24.11.2026 | gjeldende | `referat/2026-11-24_statusmote_14.md` |
 | K104 | Utjevning av fastmerker (oppmåling) | 09.03.2023 | gjeldende | `2023-03-09_utjevning_fastmerker_oppmaaling.md` |
 | K105 | Oversikt fag og ansvarlige | ikke angitt (Drive 23.01.2026) | gjeldende (ingen RIG) | `2026-01-23_oversikt_fag_og_ansvarlige.md` |
 | K106 | Tilstandsvurdering Fjordgata 30 – Nivå 1 (Drive desember 2023) | datofeltet tomt (PDF 21.06.2023) | historisk, tilsvarer HRP-utgaven av K30 | ikke konvertert |
@@ -126,12 +126,36 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K109 | Rehabiliteringen på 1980-/1990-tallet (sammenstilling) | 27.06.2026 | sekundærkilde | `bakgrunn/2026-06-27_1980tall_rehabilitering.md` |
 | K110 | I-04 Uttalelse Trondheim Havn | 05.10.2023 | historisk (flytebrygge, kontorprosjektet) | `bakgrunn/2023-07-06_rammesoknad_kontor_vedlegg_I.txt` |
 | K111 | Presentasjon forhåndskonferanse | 23.06.2023 | historisk | `bakgrunn/2023-06-23_forhandskonferanse_presentasjon.md` |
+| K112 | Byantikvarens tilbakemelding til utnyttelse av underetasjen | 05.03.2026 | gjeldende | `2026-03-05_byantikvaren_tilbakemelding_utnyttelse_underetasjen.md` |
+| K126 | F-02 Følgebrev, supplering av rammesøknad | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_folgebrev_tilleggsdokumentasjon_rammesoknad.md` |
+| K127 | B-01 Dispensasjonssøknad, revidert | 14.08.2026 | gjeldende | `bakgrunn/2026-08-14_dispensasjonssoknad_revidert.md` |
+| K128 | E-5 – E-8 Fasade planlagt | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md` |
+| K129 | Kartverket: vannstandsnivåer for Trondheim (NN2000) | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md` |
+| K130 | Kartverket: havnivåstigning og stormflo med klimapåslag, Trondheim (Se havnivå) | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_kartverket_havnivastigning_trondheim.md` |
+| K131 | NADAG (NGU): borehull innenfor 200 m, og NGUs løsmassekart i punktet | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_nadag_grunnundersokelser_fjordgata30.md` |
+| K132 | Trondheim kommune R1903-01-r00 Vannledninger, borpunkt 1 ved Jernbanebrua, 31 m fra tomta (2024) | 15.03.2024 | gjeldende | `bakgrunn/kjeller/2026-12-03_nadag_r1903_vannledninger_jernbanebrua.md`, `bakgrunn/kjeller/2026-12-03_nadag_r1903_borpunkt1_totalsondering.png` |
+| K133 | Trondheim kommune R.890 Kjøpmannsgata – Ila, utdrag om Fjordgata og bryggerekken (1993) | 15.02.1993 | gjeldende, eldre høydesystem | `bakgrunn/kjeller/2026-12-03_nadag_r0890_kjopmannsgata_ila_utdrag.md` |
+| K134 | Fjordgata 32, byggesak 22/81464 (2022): utdrag om kjeller og grunn | 2022 | gjeldende | `bakgrunn/kjeller/2026-12-03_fjordgata32_byggesak_utdrag.md`, originalene i `temp/drive_fjordgata30/Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/` |
+| K135 | Ole Mortens oppmåling av søylene, håndskrevet på E-16 (trolig 21.10.2026) | mottatt 04.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md` og `.jpg` |
+| K113 | Riksantikvarens svar: dispensasjon og befaring | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` |
+| K114 | Henvendelse til Riksantikvaren: oppstart av dialog om graving | 04.09.2026 | sendt, besvart i K113 | `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` |
+| K115 | Saksoversikt: kjeller og Riksantikvaren (indeks) | per oktober 2026 | indeks | `saker/kjeller-ra/OVERSIKT.md` |
+| K116 | F-01 Følgebrev rammesøknad | 09.02.2026 | uklar (kjelleromfanget eldre enn K112) | `bakgrunn/2026-02-09_folgebrev_rammesoknad.txt` |
+| K117 | Research: flomrisiko Nidelva og havstigning | 30.06.2026 | sekundærkilde | `bakgrunn/2026-06-30_research_flomrisiko_nidelv_fjordgata30.md` |
+| K118 | Svar til Ole Morten etter befaringen med Byantikvaren 01.10 | 02.10.2026 | gjeldende (betong i ytre del) | `leveranser/2026-10-02_svar_om_bya_befaring.md` |
+| K119 | Arbeidet fram til 16. april 2026 (Kristian) | 16.04.2026 | utkast | `bakgrunn/2026-04-16_arbeid_kristian.txt` |
+| K120 | Arbeidsbeskrivelse – rehabilitering 2025–2026 | juni 2026 | sammenstilling | `bakgrunn/2026-06-01_arbeidsbeskrivelse.md` |
+| K121 | Fremdriftssammenstilling sommeren 2026 | 25.08.2026 | sekundærkilde | `bakgrunn/2026-08-25_sammenstilling_fremdrift_sommer_2026.md` |
+| K122 | E-postkorrespondanse – rivearbeid og fremdrift | 28.08–20.09.2026 | historisk | `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md` |
+| K123 | Statusoppdatering fra Kristian 5. oktober | 05.10.2026 | historisk | `bakgrunn/2026-10-05_kristian_statusoppdatering.md` |
+| K124 | Statusoppdatering fra Kristian 16. oktober | 16.10.2026 | historisk | `bakgrunn/2026-10-16_kristian_statusoppdatering.md` |
+| K125 | Driftsbeskrivelse (vedlegg til Skatteetaten) | 05.08.2026 | gjeldende driftsforutsetning | `leveranser/2026-08-05_driftsbeskrivelse_fjordgata30.md` |
 | K90 | DWG-filer (plan -1 og snitt) | 2023 og 2025 | bare metadata | ikke konvertert |
-| K91 | IFC-modeller | 2022–2025 | bare metadata | ikke konvertert |
+| K91 | IFC-modeller | 2022–2025 | «eksisterende» og «standard» (SAAHA 29.08.2023) brukes i prosjekteringen, resten bare metadata | leses med `scripts/ifc_inspect.py` |
 | K92 | Punktsky E57 (under brygga og U.etg) | 06.03.2023 | bare metadata | ikke konvertert |
 | K93 | Bildemapper fra kjelleren | 2023–2026 | bare metadata | ikke konvertert |
 
-Filene i kolonnen «Konvertering» ligger i `bakgrunn/kjeller/` når ikke annet er angitt. Unntak: K24 (også `bakgrunn/`), K27 (også `bakgrunn/`), K28–K30, K34–K35 og K39–K41 ligger i `bakgrunn/`, K79–K80 i `bakgrunn/brann/` og K81 i `leveranser/kjeller/`. Referatene i seksjon J (K83–K89, K94–K103) ligger i `referat/`, K107–K108 i `leveranser/` og K109–K111 i `bakgrunn/`. Full sti står i hver oppføring.
+Filene i kolonnen «Konvertering» ligger i `bakgrunn/kjeller/` når ikke annet er angitt. Unntak: K24 (også `bakgrunn/`), K27 (også `bakgrunn/`), K28–K30, K34–K35 og K39–K41 ligger i `bakgrunn/`, K79–K80 i `bakgrunn/brann/` og K81 i `leveranser/kjeller/`. Referatene i seksjon J (K83–K89, K94–K103) ligger i `referat/`, K107–K108 i `leveranser/` og K109–K111 i `bakgrunn/`. For K113–K125 står full sti fra repoets rot i kolonnen. Full sti står i hver oppføring.
 
 ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra K89 til K94.
 
@@ -158,7 +182,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
   - Katodisk beskyttelse 40.2: «Offeranode», «Kjeller, gulv og vegger», rund sum
   - Henviser til Byggforsk 520.055
 - **Avvik:**
-  - Repoets konvertering og `oversikt.md` har feil postnumre. Forskaling i vann står under 05.25, men er 05.24 (05.25 er syrevasking av gulv, 115 m²). `oversikt.md` fører «9 + 20 m³» på 05.17, men 20 m³ hører til 05.18. Oversikten fører all armering under 05.11, men 05.10 er bunnplate 17 250 kg og 05.11 fundamenter 6 000 kg.
+  - *Rettet 2026-12-02:* Repoets konvertering og `oversikt.md` hadde feil postnumre. Forskaling i vann står under 05.25, men er 05.24 (05.25 er syrevasking av gulv, 115 m²). `oversikt.md` fører «9 + 20 m³» på 05.17, men 20 m³ hører til 05.18. Oversikten fører all armering under 05.11, men 05.10 er bunnplate 17 250 kg og 05.11 fundamenter 6 000 kg.
   - Søylefundament 200 × 200 cm (05.1) mot 3000 × 3000 mm (05.29), 2,1 × 2,1 m i K14 og 1800 × 1800 i K23. K81 sier at 05.29 skal rettes til 2000 × 2000 mm. Se avklaringer.md.
   - Bunnplate 115 m³ ved 450 mm gir ca. 255 m² (regnet ut i notatene), mens XPS og radonsperre er 350 m². K02 hadde 238 m³. Se avklaringer.md.
   - Delevegg XC1 (05.9) mot XS3 for armeringen i samme vegg (05.12); 05.17 har Cl 1,0 mot Cl 0,10 ellers. 05.9 gjelder «Kjeller, delevegger til bæring», mens 05.17 gjelder «Kjeller, delevegg lengderetning». Det fremgår ikke om det er samme vegg.
@@ -215,7 +239,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Status:** uklar. Arbeidsunderlag; den røde streken har ingen kote.
 - **Om kjelleren:** Viser omtrentlig nivå for ferdig kjeller som en rød strek under kotemerket for etasje -1.
 - **Tall og løsninger:** koter «17,5», «4,5» (gate), «1,7 Nivå etg. -1», «0,0» (kanal). Den røde streken har ingen kote.
-- **Avvik:** K13 har dimensjonerende vannstand kote +3,20, og K39 sier gulv ikke lavere enn 3,16 moh. Tegningen oppgir ikke høydesystem. E-9 (K79) og laserskanningsrapporten (K82) oppgir NN2000, og F-04 (K39) oppgir moh, så kotene antas å være NN2000. Se avklaringer.md.
+- **Avvik:** Ingen motstrid om kote: gulvet ligger bevisst under flomnivå i et vanntett kar, og K13s vannstand +3,20 er vannstanden karet dimensjoneres for. K39s 3,16 gjelder gulv som ikke er vanntette. Tegningen oppgir ikke høydesystem. E-9 (K79) og laserskanningsrapporten (K82) oppgir NN2000, og F-04 (K39) oppgir moh, så kotene antas å være NN2000. Se avklaringer.md.
 
 ### K07 Kjellernivå FG-vest
 - **Forfatter/avsender:** SAAHA (A40-22 «Fasade Vest - Planlagt»), påtegning og PDF av Ole Morten Lagmannssveen
@@ -251,7 +275,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Status:** gjeldende.
 - **Om kjelleren:** Kjellergulvet ligger på 1,7, under normal flo. Steinmuren skiller krypkjelleren mot kanalen fra ny kjeller.
 - **Tall og løsninger:** «-1. etasje 1,7», «1. etasje 4,9», «Krypkjeller 3,0», terreng «4,6»; «Normal flo 2,6», «Normal fjære 0,7»; høyde i -1 «2 100» og «2 800» (E-25), «2 815» (E-26); «Eksisterende steinmur» midt mellom akse 3 og 4; kjeller over hele bredden A–G.
-- **Avvik:** K39: gulvet «ikke bør ligge lavere enn på kote 3.16 moh»; K13: vannstand +3,20; K81 og K29 bruker 3 m takhøyde. E-25 oppgir ikke høydesystem. E-9 (K79) oppgir «Benyttet høydegrunnlag NN2000.», og laserskanningsrapporten (K82) oppgir NN2000, så kotene antas å være NN2000. Forsiden har feil dato og tittel (se Dato). Se avklaringer.md.
+- **Avvik:** «Normal flo 2,6» og «Normal fjære 0,7» er oppgitt over sjøkartnull, ikke NN2000 (K129: middel høyvann +0,86 og middel lavvann −0,99 i NN2000). Den røde stiplete terrenglinja har samme form som terrenget i E-23, men ligger 0,1–0,2 m høyere (se `notat_gravedybde_koter.md`). Gulvet 1,7 ligger under stormflonivå. Karet dimensjoneres for vannstand +3,20 (K13). K39s grense 3,16 gjelder gulv som ikke er vanntette. K81 og K29 bruker 3 m takhøyde. E-25 oppgir ikke høydesystem. E-9 (K79) oppgir «Benyttet høydegrunnlag NN2000.», og laserskanningsrapporten (K82) oppgir NN2000, så kotene antas å være NN2000. Forsiden har feil dato og tittel (se Dato). Se avklaringer.md.
 
 ### K11 Beskrivelse av ønsket utvidelse av kjeller (-001) – forespørsel til RIB
 - **Forfatter/avsender:** sist endret av Ole Morten Lagmannssveen (docx opprettet av Ingunn Edvardsen Saga). Ingen signatur. Rettet til RIB.
@@ -275,7 +299,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 
 ### K13 RIB-notat 10.02.2026 – ombygging til minilager
 - **Forfatter/avsender:** Ole Stenmo, Siv Ing Harboe og Leganger AS, til Kodeworks Eiendom AS
-- **Plasseringer:** Drive: `Minilager/99 Arbeidsmappe OM/Alt fra RiB/Notat_RiB 10.02.2026.pdf`, `Minilager/99 Arbeidsmappe OM/Alt fra RiB/Til Søbstad/Notat_RiB 10.02.2026.pdf`, `Minilager/Ytelsesbeskrivelse kjeller/Notat_RiB 10.02.2026.pdf`, `Minilager/Entreprenør/03 RiB/Notat_RiB 10022026.pdf` (alle md5 2f7329d2fd); bakgrunn: `bakgrunn/kjeller/2026-02-10_notat_rib.md` (omskrevet, ikke ordrett; sitatene under er kontrollert mot PDF-en)
+- **Plasseringer:** Drive: `Minilager/99 Arbeidsmappe OM/Alt fra RiB/Notat_RiB 10.02.2026.pdf`, `Minilager/99 Arbeidsmappe OM/Alt fra RiB/Til Søbstad/Notat_RiB 10.02.2026.pdf`, `Minilager/Ytelsesbeskrivelse kjeller/Notat_RiB 10.02.2026.pdf`, `Minilager/Entreprenør/03 RiB/Notat_RiB 10022026.pdf` (alle md5 2f7329d2fd); bakgrunn: `bakgrunn/kjeller/2026-02-10_notat_rib.md` (omskrevet, ikke ordrett; sitatene under er kontrollert mot PDF-en) Konverteringen er omskrevet og ikke ordrett; ordrett tekst finnes i PDF-en i `bakgrunn/nye/kjeller/`. En dobbel konvertering (`bakgrunn/2026-02-10_notat_rib.txt`) ble slettet 2026-12-03.
 - **Dato:** i dokumentet: «Trondheim 10.02.26» · Drive: 2026-02-10
 - **Status:** gjeldende lastgrunnlag. Bygger på K14.
 - **Om kjelleren:** Ny bunnplate og nye kjellervegger skal være vanntette og dimensjoneres for byggets laster og vanntrykk. Eksakte dimensjoner kommer i detaljprosjekteringen.
@@ -376,7 +400,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 
 ### K24 Notat bæresystem i kjellergulv
 - **Forfatter/avsender:** Ole Morten Lagmannssveen, HRP AS, «Prosjektleder antikvarisk istandsetting»
-- **Plasseringer:** Drive: `Minilager/Notat bæresystem i kjellergulv/Notat bæresystem i kjellergulv.docx` (md5 1d3a65d3c5); bakgrunn: `bakgrunn/kjeller/2026-08-15_notat_baeresystem_kjellergulv_drive_2026-08-17.md` (Drive-versjonen) og `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` (eldre versjon med redaktørkommentarer)
+- **Plasseringer:** Drive: `Minilager/Notat bæresystem i kjellergulv/Notat bæresystem i kjellergulv.docx` (md5 1d3a65d3c5); bakgrunn: `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` (Drive-versjonen 17.08; erstattet 2026-12-03 en eldre avskrift med redaksjonelle fotnoter)
 - **Dato:** i dokumentet: 15.08.2026 · Drive: 2026-08-17
 - **Status:** gjeldende er Drive-versjonen (samme dato i dokumentet, nyere Drive-dato). Den har to tekstendringer: «Det er tydelig at dette er omrørte masser.» og «Eldre dører er brukt til forskalling». Fotnotene i repoversjonen finnes ikke i originalen. Ingen tall er endret.
 - **Om kjelleren:** Under gulvbordene bak natursteinsmuren ligger kavlegulv og det opprinnelige bolverket «som bærende konstruksjon», med råte- og brannskader. Innerste del er nedpakket i jord og grus. Fundamentene fra 1983 er støpt oppå eldre fundamenter og natursteinsmuren.
@@ -403,7 +427,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 
 ### K27 Arbeider som er utført på brygga
 - **Forfatter/avsender:** Ole Morten Lagmannssveen (docx-metadata)
-- **Plasseringer:** Drive: `Minilager/99 Arbeidsmappe OM/Notater, utkast/Arbeider som er utført på brygga.docx` (md5 8ffc89cce1); bakgrunn: `bakgrunn/kjeller/2026-04-16_notat_arbeider_utfort_brygga.md` og `bakgrunn/2026-04-16_arbeid_ole_morten.txt` (samme tekst, eldre avskrift uten metadata)
+- **Plasseringer:** Drive: `Minilager/99 Arbeidsmappe OM/Notater, utkast/Arbeider som er utført på brygga.docx` (md5 8ffc89cce1); bakgrunn: `bakgrunn/2026-04-16_arbeid_ole_morten.txt` (samme tekst som Drive-dokumentet; en dobbel konvertering ble slettet 2026-12-03)
 - **Dato:** i dokumentet: ikke angitt; docx 15.–16.04.2026 · Drive: 2026-04-16
 - **Status:** utkast.
 - **Om kjelleren:** Gulvplank og rundtømmerbjelker er demontert for å kartlegge bæringen, og det er håndgravd inntil grunnmuren for å kontrollere massene. Det er tatt hull i etasjeskillet mellom kjeller og 1. etg.
@@ -470,6 +494,60 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Tall og løsninger:** rammesøknaden 2023: «Fundamentering mot kanalen er ombygd, trolig på 1980- og 1990-tallet»; strekkfiskene: «RiB Harboe & Leganger bekreftet etter befaring 14.04.2026 at disse elementene er kritiske for bæreevnen.»
 - **Avvik:** Brannåret er ikke dokumentert («eksakt dato ukjent – mangler dokumentasjon»).
 
+### K119 Arbeidet fram til 16. april 2026 (Kristian)
+- **Forfatter/avsender:** Kristian B. Brandsegg (ifølge filnavnet; teksten er ikke signert)
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-04-16_arbeid_kristian.txt`
+- **Dato:** i dokumentet: «16. april 2026» · Drive: –
+- **Status:** utkast (en setning er ufullstendig). Parallell til K27.
+- **Om kjelleren:** Rundtømmer og plank er sortert, og deler av kjellergulvet er fjernet for å avdekke fundamentering, bæring og grunnforhold.
+- **Tall og løsninger:** «Vi har fått avdekket at opprettingen av brygga i 1980 tallet er fortsatt meget bra. Dette gjelder særlig fundamenteringen av begge langveggene med langsgående betongmur fra Fjordgata og bæringspunktene sentralt i brygga. Videre så har vi fått avdekket grunnforholdene.»; «Mye av rundtømmer er brannskadd etter brannen som var på brygge på 1980 tallet».
+- **Avvik:** Vurderingen av fundamentene samsvarer med K69 («overraskende god»), men står mot RIB 13.06.2025 (K14: delvis undervasket, akse C/D ikke OK) og nytt fundament i nordøst (K69, K48–K52). Se avklaringer.md (B4).
+
+### K120 Arbeidsbeskrivelse – Fjordgata 30, rehabilitering 2025–2026
+- **Forfatter/avsender:** KodeWorks Eiendom AS (eier)
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-06-01_arbeidsbeskrivelse.md`
+- **Dato:** i dokumentet: «Juni 2026» · Drive: –
+- **Status:** sammenstilling av utført arbeid. Framdriften i dokumentet (IG-søknad «Ca. 1. september 2026») er passert.
+- **Om kjelleren:** Oppsummerer rydding, avdekking og kartlegging i kjelleren. Kjellerkonseptet var ikke avklart i juni.
+- **Tall og løsninger:** «massene består av grus og sand i øvre sjikt (ca. 80–90 cm dybde) iblandet mindre stein»; «den langsgående betongmuren fra 1980-tallets oppretting av begge langveggene er bekreftet intakt og fungerende»; «Geoteknisk gjennomgang av eksisterende rapporter, supplert med håndgraving og massekartlegging i kjeller»; «avklart med Byantikvaren at stripefundamentene ikke er støpt gjennom muren, og at den kan innglattes og eksponeres som en integrert del av konstruksjonen»; «Avklaring av kjellerkonsept (støpt betongkjeller som ekstra etasje)».
+- **Avvik:** Fundamentene: som K119 mot K14. «Geoteknisk gjennomgang» er gjort uten RIG (K105). 80–90 cm grus og sand gjelder massene inntil grunnmuren (som K27), ikke fyllet med koks og kull i de øverste 2,5 m (K29). Se avklaringer.md (B4, B7, F4).
+
+### K121 Fremdriftssammenstilling – sommeren 2026
+- **Forfatter/avsender:** prosjektets egen sammenstilling
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-08-25_sammenstilling_fremdrift_sommer_2026.md`
+- **Dato:** i dokumentet: «25.08.2026»; dekker juni–august 2026 · Drive: –
+- **Status:** sekundærkilde. Bygger på e-postloggen, statusmøte 09 og 10 (K95, K97), befaringen 12.08 (K96) og bæresystemnotatet (K24).
+- **Om kjelleren:** Befaringen 12.08 avdekket bolverk og kavlegulv bak natursteinsmuren, og Riksantikvaren må kontaktes før graving. Lister hva RIB må levere for kjelleren.
+- **Tall og løsninger:** «Riksantikvar-kontakt kreves før gravearbeid i kjeller (0,5–1 m)»; «Søpstad – pris på kjeller inkl. grunnarbeid ca. 6,5 MNOK»; «Målsatt graveplan (PDF): stripe-for-stripe med kubikk, armering, betongtype»; «Prosjektering mot naboeiendom (spunting)»; «Alternativ: muring innvendig i stedet for graving utvendig (kan spare ~400 000 kr, mister noen kvadrat)»; «Kloakk fra kjeller demontert (dokumentert)».
+- **Avvik:** 0,5–1 m mot «3 m, og 3,45 m ned på søylepunkt» (K29) og ca. 3,5 m (K103). 6,5 MNOK mot 1,9 + 4,5 MNOK for Søbstad via B&S (K49). Spunt mot naboen er ikke med i K01. Se avklaringer.md (A2, A8, D4).
+
+### K122 E-postkorrespondanse – status rivearbeid og fremdrift (28.08–20.09.2026)
+- **Forfatter/avsender:** prosjektleder, Kristian B. Brandsegg og Ole Morten Lagmannssveen
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`
+- **Dato:** i dokumentet: 28.08–20.09.2026 · Drive: –
+- **Status:** historisk. Forløper til K29.
+- **Om kjelleren:** Arbeidsinstruksen (K107) skal henges opp. Kjellerarbeidet venter på svar om tømmerstokkene og om avgrensningen mot tørrmuren.
+- **Tall og løsninger:** Ole Morten 06.09: «Jeg kan printe ut og henge opp kjellerinstruksen.»; Kristian 20.09: «Jobben i kjeller så har ikke Ain fått skikkelig retningføring ennå.»; «Hvor mye/mange av de store tømmerstokkene kan vi demontere uten av det går på bekostning av stabiliteten i bygget?»; «Vi fjerner alt tømmer fram til steintørrmuren mot kanalen ja?»; lyslenker «2×25 m» i kjellertaket.
+- **Avvik:** RIB svarte for tverrbjelkene 05.11 (K29). De langsgående stokkene er fortsatt åpne (B3). Byantikvaren har sagt at alt trevirke fram til tørrmuren kan fjernes (K101). Se avklaringer.md.
+
+### K123 Statusoppdatering fra Kristian, 5. oktober 2026
+- **Forfatter/avsender:** Kristian B. Brandsegg (KMTE) til prosjektleder
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-10-05_kristian_statusoppdatering.md`
+- **Dato:** i dokumentet: 05.10.2026 · Drive: –
+- **Status:** historisk statusrapport.
+- **Om kjelleren:** Omfattende tømmerfjerning mot gata og fram til tørrmurene mot kanalen. Prøvegraving i hjørnet mot Fjordgata 28 er markert for å avklare ringmuren.
+- **Tall og løsninger:** «Det er nå igangsatt omfattende fjerning av tømmer i kjelleren (i området mot gata) og til tørrmurer mot kanalen.»; «Hjørnet mot Fjordgata 28 og gata er markert for å prøvegrave med hensikt for å forstå byggingens ringmur i området som fortsatt ikke er helt avklart. Denne prøvegravingen er avklart med BYA og er ledd i før-analyser før arkeolog kan befare massene under kjellergulvet.»; ny nedgang fra 1. etasje «der hvor det var kjøkken».
+- **Avvik:** Riksantikvaren ba 24.09 om at det ikke graves «ned i faste masser» (K113). Kilden sier ikke om prøvegravingen er avklart med Riksantikvaren eller om den er utført. Ny informasjon til A5 (ringmuren) og F5 (prøvegroper): se avklaringer.md.
+
+### K124 Statusoppdatering fra Kristian, 16. oktober 2026
+- **Forfatter/avsender:** Kristian B. Brandsegg (KMTE) til prosjektleder og Ole Morten
+- **Plasseringer:** Drive: ikke oppgitt; bakgrunn: `bakgrunn/2026-10-16_kristian_statusoppdatering.md`
+- **Dato:** i dokumentet: fredag 16.10.2026 (e-post mottatt 20.10.2026) · Drive: –
+- **Status:** historisk statusrapport.
+- **Om kjelleren:** Kjellerframdriften venter på avklaringer. Kjellertrappa skal flyttes til ny nedgang før kjellerarbeidet starter, og dugnadsfolk står klare.
+- **Tall og løsninger:** «vi er i avklaring med kjeller framdrift (arkeolog ++)»; «får flyttet eksisterende trapp ned til kjelleren (v. sikringsskapet) til ny nedgang fra der kjøkkenet i 1. etg er. Dette har ikke prioritet akkurat nå, men må på plass før vi starter i kjelleren.»; «pusher jeg avklaring ang. steinene mot gateplan Fjordgata. Det er perfekt dugnadsarbeid for studenter.»; russegruppa «kan ikke fjerne stein, men grave (når det er avklart) og flytte masser»; «start oppbygging av kjeller».
+- **Avvik:** Russegruppa gravde på dugnad 13. og 22.11 (K66). Hvilke steiner «mot gateplan» det gjelder, går ikke fram (jf. steiner som stabiliserer tørrmuren, K100). Tilkomsten er ny informasjon til D13: se avklaringer.md.
+
 ## D. Graving, kulturminner og myndigheter
 
 ### K32 Søknad om dispensasjon etter kulturminneloven (2023), med kommentarer
@@ -524,7 +602,47 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Status:** erstattet.
 - **Om kjelleren:** Lengdesnitt med gravevolum under kjellerdelen mot Fjordgata og skråning ut i gata.
 - **Tall og løsninger:** kjellergulv «1,73», bunn utgraving «1,33», terreng «4,53» / «4,33»; gravedybde «3 000», skråning «2 000», romhøyde «2700»; krypkjeller «2,95», 1. etasje «4,73».
-- **Avvik:** Gulvet 1,73 tilsvarer 1,7 i K10. Begge ligger under 3,16 i K39.
+- **Avvik:** Gulvet 1,73 tilsvarer 1,7 i K10.
+
+### K112 Byantikvarens tilbakemelding til utnyttelse av underetasjen
+- **Forfatter/avsender:** Byantikvaren ved Silje Taftø Petersen og Roy Åge Håpnes
+- **Plasseringer:** Drive: ikke funnet (levert av brukeren som `temp/2026-03-05 Fjordgata 30 - Byantikvarens tilbakemelding til utnyttelse av underetasjen (1).pdf`); bakgrunn: `bakgrunn/kjeller/2026-03-05_byantikvaren_tilbakemelding_utnyttelse_underetasjen.md` (skannet, transkribert)
+- **Dato:** i dokumentet: 05-03-2026
+- **Status:** gjeldende. Dette er avslaget som K08 og murflyttingen i K11 er forkastet etter, og som K25 bygger på («datert 05.03.2026»). Statusmøtet 06.03 omtaler svaret som kommet «06.03» (K84).
+- **Om kjelleren:** Svar etter befaring på forespørselen om å utvide underetasjen med en betongmur nærmere elva enn natursteinsmuren. Nei til utvidelse utenfor muren, ja til å arbeide videre med arealet innenfor.
+- **Tall og løsninger:**
+  - «Byantikvaren vurderer det som uaktuelt at det etableres en betongmur utenfor den opprinnelige natursteinsmuren. Dette vil gi en visuell forringelse av bryggerekka og ytterligere svekke den opprinnelige konstruksjonen.»
+  - «Når det gjelder arealet innenfor natursteinsmuren vurderer vi at man kan arbeide videre med et konsept som øker høyden og gir rom for en bruk av dette arealet. Det er viktig at dette arealet konstrueres slik at det vil tåle fremtidig stormflo og havstigning.»
+  - «Byantikvaren anbefaler at man arbeider videre med den opprinnelige konstruksjonen som utgangspunkt og i størst mulig grad tilbakefører konstruksjonene»
+  - Bevaringsregulert siden 1981, videreføres i ny områdeplan for nordøstre del av Midtbyen.
+- **Avvik:** ingen mot K01 og K09/K10 (kjeller innenfor muren). Kravet om å tåle stormflo og havstigning er nettopp konseptet med et vanntett kar under flomnivå (gulv 1,7 i K10), dimensjonert for vannstand +3,20 (K13). Om +3,20 dekker havstigning i hele levetiden, er ført i avklaringer.md.
+
+### K126 F-02 Følgebrev, supplering av rammesøknad (24.09.2026)
+- **Forfatter/avsender:** SAAHA AS ved Adnan Harambasic (ansvarlig søker) til Trondheim kommune, BYGG-26/81377
+- **Plasseringer:** Drive: `Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/F-02 Følgebrev.pdf`; bakgrunn: `bakgrunn/2026-09-24_folgebrev_tilleggsdokumentasjon_rammesoknad.md`
+- **Dato:** i dokumentet: 24.09.2026 · Drive: 2026-09-24
+- **Status:** gjeldende. Svarer på kommunens foreløpige tilbakemelding 17.06.2026.
+- **Om kjelleren:** Nevner ikke kjelleren direkte. Brevet bekrefter at søknaden behandles som ny rammesøknad, at rampene løses innvendig, og at dispensasjon fra TEK17 erstattes med unntak etter pbl. § 31-4 for romhøyde (2.–4. etasje), dørhøyde og rampe til flytebrygga. Vedlagt: B-01 (revidert), D-01, D-02, E-5–E-8, E-9–E-15, E-25–E-26 (oppdatert) og E-27.
+- **Tall og løsninger:** «Både TEK17 og Arbeidsplassforskriften anbefaler imidlertid at romhøyden ikke bør være under 2,2 meter.» Romhøyde 2,12 m, stedvis 1,95 m i 2.–4. etasje. «Relevante erklæringer om ansvarsrett vil bli innsendt før søknad om igangsettingstillatelse.»
+- **Avvik:** E-16 (K09) står ikke i vedleggslista, selv om Drive har en versjon i tilleggsmappa. Anbefalingen om 2,2 m er relevant for fri høyde i kjelleren, se avklaringer.md.
+
+### K127 B-01 Dispensasjonssøknad, revidert (14.08.2026)
+- **Forfatter/avsender:** SAAHA AS ved Adnan Harambasic
+- **Plasseringer:** Drive: `Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/B-01 Dispensasjonssøknad.pdf`; bakgrunn: `bakgrunn/2026-08-14_dispensasjonssoknad_revidert.md`
+- **Dato:** i dokumentet: 14.08.2026 · Drive: 2026-09-24
+- **Status:** gjeldende. Erstatter `bakgrunn/2026-01-26_dispensasjonssoknad.txt`.
+- **Om kjelleren:** Søker nå bare dispensasjon fra kulturminneloven, fordi eiendommen ligger på fredet bygrunn. Dispensasjonene fra TEK17 er trukket og erstattet av unntak (K126).
+- **Tall og løsninger:** «Eiendommen ligger på fredet bygrunn, som automatisk utløser krav til dispensasjon fra kulturminneloven.»
+- **Avvik:** Riksantikvaren krever en egen søknad med målsatte tegninger av graveomfanget (K113). Denne B-01 er søknaden til kommunen, ikke søknaden til Riksantikvaren. Se avklaringer.md (F2).
+
+### K128 E-5 – E-8 Fasade planlagt (tilleggsdokumentasjon)
+- **Forfatter/avsender:** SAAHA AS
+- **Plasseringer:** Drive: `Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-5 - E-8_ Fasade planlagt.pdf`; bakgrunn: `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md`
+- **Dato:** omslag og E-7 24.09.2026, E-5, E-6 og E-8 19.05.2026 · Drive: 2026-09-24
+- **Status:** gjeldende.
+- **Om kjelleren:** Fasadene øst og vest viser nivået for -1. etasje på 1,7 og «Eksisterende mur» (E-6). Høydegrunnlaget er oppgitt.
+- **Tall og løsninger:** «1,7 Nivå -1. etg.», «0,0», «4,5», «17,5»; E-8 (nord) har i tillegg «1,4» og «0,4». «Benyttet høydegrunnlag NN2000.» på alle ark.
+- **Avvik:** Bekrefter at 1,7 er en kote i NN2000 (K10 oppgir ikke høydegrunnlag). Skissene for kjellernivå (K06, K07) er tegnet på A40-21/A40-22 i versjonen fra 23.01.2026.
 
 ### K38 Byantikvarens tilbakemelding om demontering av de to øverste etasjene
 - **Forfatter/avsender:** Byantikvaren ved Silje Taftø Petersen og Roy Åge Håpnes
@@ -539,10 +657,10 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Forfatter/avsender:** Rambøll Norge AS, Per Ludvig Bjerke (PLUB), kontrollert av GV
 - **Plasseringer:** Drive: `Minilager/Entreprenør/07 RiG/F-04_Skred- og flomfare 05072023.pdf` (md5 3012be904f); bakgrunn: `bakgrunn/2023-07-05_notat_skred_flomfare.txt` (bedre tekst enn PDF-ens tekstlag)
 - **Dato:** i dokumentet: 05.07.2023 · Drive: 2026-02-05
-- **Status:** uklar for minilager. Skrevet for kontorprosjektet, men brukt som rammesøknadsvedlegg F-04.
+- **Status:** gjeldende for flomnivåene (stormflo, havstigning). Skrevet for kontorprosjektet, men brukt som rammesøknadsvedlegg F-04. Grensen 3,16 gjelder gulv som ikke er vanntette, ikke et vanntett kar.
 - **Om kjelleren:** Forutsetter vanntett kjeller med to nivåer, der det nederste tåler flom. Anbefaler at gulvet ikke legges lavere enn 3,16.
 - **Tall og løsninger:** «det planlegges å lage kjeller med vanntett konstruksjon. Det nedre plan (plan 1/kjeller) vil få 2 nivåer og det nederste planlegges slik at det skal tåle å bli utsatt for flom»; «200 år stormflo er 2.86 og for 20 års stormflo er den 2.69 moh»; «gulvet i Fjord gt. 30 ikke bør ligge lavere enn på kote 3.16 moh»; «F2 … 200 års flom»; «Det forutsettes at pilarer/fundament sjekkes/kontrolleres i forbindelse med ombygging».
-- **Avvik:** K10 har kjellergulv 1,7 og ett nivå. K13 har vannstand +3,20, ikke 3,16. Se avklaringer.md.
+- **Avvik:** Ingen motstrid om gulvkoten. Notatet beskriver selv et vanntett nedre plan som tåler flom, og K10s gulv på 1,7 i et vanntett kar er samme prinsipp. Flomnivåene herfra (200-års stormflo 2,86) brukes til å kontrollere at karets dimensjonerende vannstand (+3,20, K13) har nok margin.
 
 ### K105 Oversikt fag og ansvarlige (rammesøknad 2026)
 - **Forfatter/avsender:** ikke angitt
@@ -579,6 +697,60 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Om kjelleren:** Ingenting direkte. Trondheim Havn forvalter det kommunale sjøområdet etter havne- og farvannsloven, så uttalelsen er relevant for arbeid i sjøområdet mot kanalen.
 - **Tall og løsninger:** Trondheim Havn har ingen innsigelser mot plasseringen av flytebrygga. Før igangsettingstillatelse for flytebrygga må det foreligge en godkjent søknad etter «havne- og sjøfartsloven» (kildens ord), sendt til Trondheim Havn.
 - **Avvik:** ingen kjente.
+
+### K113 Riksantikvarens svar: dispensasjon etter § 8 og tilbud om befaring
+- **Forfatter/avsender:** Riksantikvaren, seksjon for arkeologiske kulturminner (Sissel Ramstad Skoglund; råfila har ingen signatur, avsender er utledet) til byggherre
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` (avskrift med kommentarer; råfil `bakgrunn/nye/mail_riks.txt`)
+- **Dato:** i dokumentet: mottatt 24.09.2026 · Drive: –
+- **Status:** gjeldende. Svar på K114. Avskriften gjengir svaret punktvis; bare tekst i «» er ordrett fra e-posten.
+- **Om kjelleren:** Fjordgata 30 ligger innenfor middelalderbyen, og ethvert inngrep i grunnen er søknadspliktig. Dispensasjon etter kulturminneloven § 8 kreves før igangsettingstillatelse. Riksantikvaren deltar på befaring når løst materiale er ryddet.
+- **Tall og løsninger:** «Viktig at dere ikke graver noe ned i faste masser i forbindelse med arbeidet dere gjør nå.»; «En kommunal rammetillatelse er jo ikke det samme som et løfte om tillatelse etter annet lovverk.»; søknaden må ha målsatte tegninger av graveomfanget i plan og snitt, en beskrivelse av gravearbeidet og framgangsmåten, og helst foto; saksbehandlingstid fire uker regnet fra saken er tilstrekkelig opplyst; Trøndelag fylkeskommune (skipsfunn, § 14) og NIKU (tilrådning, og prosjektplan og budsjett ved arkeologiske undersøkelser) kobles inn; omfang og kostnad for gransking etter § 10 kan ikke anslås før graveomfanget er kjent.
+- **Avvik:** «faste masser» her mot «grav ikke i uomrørte masser» (K101). Avskriften kaller RIB «(HRP)»; RIB er Harboe og Leganger (K105). Avskriften sier at utsendelsesdatoen for henvendelsen ikke er dokumentert, men K118 oppgir «sendt 4. september». Vilkåret, kravene til underlaget og kostnadsrisikoen etter § 10 er ny informasjon til F2, A8 og D8: se avklaringer.md.
+
+### K114 Henvendelse til Riksantikvaren: oppstart av dialog om graving i grunn
+- **Forfatter/avsender:** byggherre (KodeWorks Eiendom AS) til Sissel Ramstad Skoglund, Riksantikvaren
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md`
+- **Dato:** i dokumentet: «4. september 2026» · Drive: –
+- **Status:** sendt 4. september (K118), besvart i K113.
+- **Om kjelleren:** Beskriver bolverket og kavlegulvet bak natursteinsmuren, at det ikke gjøres inngrep i grunnen, og at alle bærekonseptene krever nye søylefundamenter og dermed graving. Ber om tidlig dialog og om at befaringen legges fram i tid.
+- **Tall og løsninger:** «Den ble ikke fjernet under ombyggingen i 1983»; «Dagens bæring i den ytre delen av bryggen ligger i betongsøyler på stripefundamenter fra 1983; tømmerstolpene der bærer i praksis ingenting.»; «Jordmassene bak muren er omrørt i flere omganger og inneholder nyere avfall.»; «Felles for alle konseptene er likevel at det må etableres nye søylefundamenter. Det krever graving.»; «Omfang og dybde er ikke fastsatt.»; rammetillatelsen fra 2023 «løper ut rundt 1. desember 2026».
+- **Avvik:** Alternativet med hevet kjellergulv i K108 (tre dager før) er ikke nevnt. «omrørt» gjelder massene bak muren; grensen mot uomrørte masser er ikke fastsatt (B7). Se avklaringer.md.
+
+### K115 Saksoversikt: kjeller-arbeidsavgrensning og Riksantikvar-dialog (indeks)
+- **Forfatter/avsender:** prosjektets egen saksindeks
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `saker/kjeller-ra/OVERSIKT.md`
+- **Dato:** i dokumentet: «Status (per oktober 2026)» · Drive: –
+- **Status:** indeks, ikke primærkilde. Ved motstrid gjelder primærkildene (K28, K107, K108, K113, K114, K118, K122).
+- **Om kjelleren:** Filkart over dialogen med Byantikvaren og Riksantikvaren om kjelleren, med lovtekstene i `bakgrunn/lovverk/` (blant annet kulturminneloven § 8).
+- **Tall og løsninger:** «RIB-avklaring av demontering mot steintørrmur og dispensasjonssøknad etter kml § 8 gjenstår.»
+- **Avvik:** Statusen er eldre enn RIB-svaret om tverrbjelkene 05.11 og befaringen med Riksantikvaren 14.12 (K29).
+
+### K116 F-01 Følgebrev rammesøknad
+- **Forfatter/avsender:** SAAHA AS (ansvarlig søker) for KodeWorks Eiendom AS, til Byggesakskontoret, Trondheim kommune
+- **Plasseringer:** Drive: `Minilager/Rammesøknad/F-02 Følgebrev.pdf` (sendt versjon); bakgrunn: `bakgrunn/2026-02-09_folgebrev_rammesoknad.txt`
+- **Dato:** i dokumentet: 09.02.2026 · Drive: –
+- **Status:** gjeldende som følgebrevet til rammesøknaden 12.05.2026. Datert før Byantikvarens svar 05.03.2026 (K112), så beskrivelsen av kjellerens omfang er utdatert. Den sendte versjonen på Drive (`Minilager/Rammesøknad/F-02 Følgebrev.pdf`, Drive 2026-05-12) har samme tekst; bare rekkefølgen i brevhodet er forskjellig (kontrollert 2026-12-03).
+- **Om kjelleren:** Søker om å senke gulvet i deler av bygget. Behovet for graving skal avklares før igangsettingstillatelse, og det skal søkes dispensasjon for graving på fredet grunn.
+- **Tall og løsninger:** «Kjeller: Det søkes om å senke gulvet i deler av bygningen for å oppnå funksjonell takhøyde i kjelleretasjen.»; «Byantikvaren er positiv til omsøkt størrelse, der kjelleren strekker seg inntil eksisterende mur i akse 4 (mellom akse A og E) og helt ut mot elven mellom akse E og G.»; «Ettersom flom- og rasfareforholdene er uendret vurderes notatet relevant også for denne søknaden.» (F-04, K39); «vil det søkes dispensasjon for graving på fredet grunn før igangsettingstillatelse.»
+- **Avvik:** «helt ut mot elven mellom akse E og G» står mot K112, der Byantikvaren avviser betongmur utenfor natursteinsmuren, og mot K09/K10, der muren er kjellergrensen. «mur i akse 4» støtter E-16 (K09) mot E-25 (K10). Se avklaringer.md (A5).
+
+### K117 Research: flomrisiko Nidelva og havnivåstigning i Trondheimsfjorden
+- **Forfatter/avsender:** prosjektets egen research (websøk), laget som grunnlag for risikovurderingen i forretningsplanen
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `bakgrunn/2026-06-30_research_flomrisiko_nidelv_fjordgata30.md` (lenker til NVE, Norsk klimaservicesenter, Kartverket og Trondheim kommune)
+- **Dato:** i dokumentet: 30.06.2026 · Drive: –
+- **Status:** sekundærkilde. Opplysningene er ikke kontrollert mot de lenkede kildene. Ingen koter.
+- **Om kjelleren:** Vurderer flom i Nidelva og havstigning. Hovedrisikoen er hyppigere stormflo, ikke havstigning alene.
+- **Tall og løsninger:** «Havnivåstigning i Trondheimsfjorden er begrenset frem mot 2100»; «Et stormflod-nivå som tidligere skjedde hvert 200. år vil skje vesentlig oftere mot 2100»; NVE-kartet fra 2001 «baserer seg på daværende havnivå – forventet effekt av havnivåstigning er ikke inkludert» og oppdateres (startet 2023); «Bryggerekken er innenfor 100-årsflom-sone for Nidelva (per NVE 2001-kart)»; flommen 14. juni 1944 «Vurdert til et returperiode-nivå på ca. 200 år».
+- **Avvik:** Notatet har ingen tall for havstigning og ingen koter, så det avgjør ikke om +3,20 (K13) har nok margin over 200-års stormflo 2,86 (K39). Det omtaler en «planlagt krypkjeller med Nidelv-aksess», ikke det vanntette karet i K01/K10. Ny informasjon til A1: se avklaringer.md.
+
+### K118 Svar til Ole Morten etter befaringen med Byantikvaren 01.10.2026
+- **Forfatter/avsender:** byggherre til Ole Morten Lagmannssveen (HRP), kopi Kristian B. Brandsegg (KMTE)
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `leveranser/2026-10-02_svar_om_bya_befaring.md`
+- **Dato:** i dokumentet: «2. oktober 2026» · Drive: –
+- **Status:** gjeldende beslutning fra byggherren om betongløsning i ytre del.
+- **Om kjelleren:** Byggherren avviser rundtømmer i stedet for betongsøyler i ytre del, foreslår å droppe RIB-møtet, og ber om en helhetlig kjellerplan med tegninger, sekvens og utførelse før beslutningene meldes til Byantikvaren.
+- **Tall og løsninger:** «Brevet til Riksantikvaren ble sendt 4. september.»; «Dette er avklart: vi går videre med betongløsning i ytre del»; «Harboe & Legangers notat av 10.02.2026 har tegnet og beregnet videreføring av betongløsningen med ny vanntett bunnplate og forsterkede stripefundamenter.»; «Vi beholder gjerne tømmer som synlige elementer der det gir mening, men ikke som bærende.»; «I lys av det over foreslår jeg at vi dropper møtet med RIB mandag.»; «Ingen ny prosjektering, ingen nye spor åpne.»
+- **Avvik:** Står mot Byantikvarens ønske om rundtømmer på granittfot (K98) og primæranbefalingen i K28. Byantikvaren tok opp en mer reversibel kjellerløsning igjen 27.10 (K29). At RIB-notatet dekker fundamenteringen, står mot at armerings- og fundamenttegninger mangler (F1). Ny informasjon til B13: se avklaringer.md.
 
 ## E. Rør, el og vann
 
@@ -881,6 +1053,15 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Tall og løsninger:** «Dersom en skal grave i middelalderbyen kan det utløse krav om arkeologiske utgravinger. Der byggherren er profesjonell og byggeaktivitet er til næringsformål, kan byggherre bli forpliktet til å bære kostnaden av de arkeologiske undersøkelsene.» (med forbeholdet «her er jeg ikke helt sikker, men tror det bør undersøkes»)
 - **Avvik:** som K71. Se avklaringer.md.
 
+### K125 Driftsbeskrivelse – planlagt lagrings- og oppbevaringsvirksomhet
+- **Forfatter/avsender:** KodeWorks Eiendom AS (byggherre), vedlegg til henvendelse til Skatteetaten om MVA
+- **Plasseringer:** Drive: ikke på Drive; bakgrunn: `leveranser/2026-08-05_driftsbeskrivelse_fjordgata30.md`
+- **Dato:** i dokumentet: «2026-08-05» · Drive: –
+- **Status:** gjeldende driftsforutsetning.
+- **Om kjelleren:** Kjelleren har boder og en krypkjeller for spesiallagring av båt- og padleutstyr, med tilgang fra elva.
+- **Tall og løsninger:** «478 individuelle boder, fordelt på kjeller og 1.–5. etasje»; «Krypkjeller (spesiallagring) | ~152 | I kjeller.»; «Eiendommen har direkte tilgang fra Nidelven, hvilket gjør denne delen særlig relevant for båt- og padlesegmentet i Trondheim.»; «Driftsstart forventes september–november 2027.»
+- **Avvik:** ~152 stemmer med 151.6 i K67 og krypkjelleren i K09. Antall boder og bodareal i kjelleren er ikke oppgitt, så tallet kan ikke avstemmes mot 322 m² minilager i K48. Se avklaringer.md (A3).
+
 ## G. Eldre planer og historikk
 
 ### K73 v2 Plan kjeller areal (2022)
@@ -1118,8 +1299,8 @@ Referatene som omtaler kjelleren. Statusmøte 06 (27.06.2026) omtaler ikke kjell
 ### K99 Lydopptak «Voice 261006_110416» (06.10.2026)
 - **Plasseringer:** Drive: `Minilager/Referater/Voice 261006_110416.m4a` (50.0 MB, Drive 2026-10-07); repo: finnes ikke
 - **Dato:** 06.10.2026 (filnavn)
-- **Status:** ikke behandlet – krever referat. Ikke transkribert, og innholdet er ukjent. Opptaket er fra fem dager etter befaringen 01.10.
-- **Om kjelleren:** ukjent.
+- **Status:** utenfor avgrensningen. Gjelder ikke Fjordgata 30. Lokal kopi og transkripsjon er slettet 2026-12-03, og det er ikke laget referat.
+- **Om kjelleren:** ingenting.
 
 ### K100 Statusmøte 13 (20.10.2026)
 - **Plasseringer:** repo: `referat/2026-10-20_statusmote_13.md`; Drive: ikke funnet (Drive har lydopptaket `Minilager/Referater/fg3014.m4a`, 2026-10-20; sammenhengen er ikke kontrollert)
@@ -1130,7 +1311,7 @@ Referatene som omtaler kjelleren. Statusmøte 06 (27.06.2026) omtaler ikke kjell
   - post 04 (søylemåling): «Innerste søylerad mot Fjordgata er dessuten av stål, resten varierer.» Ole Morten måler opp søyleposisjonene 21.10 «med lasermåler fra kjent referansepunkt. Toleranse opp til 10 cm er akseptabelt.»
   - post 05: «tverrgående tømmerstokker i det alt vesentlige er borte»; langsgående stokker krever RIB-bekreftelse før kutting.
   - post 12: etter avklaring fra arkeolog: «Studenter/russ fjerner jordlag for å etablere 3 m takhøyde i kjeller»
-- **Avvik:** Post 02 skriver «Adnan (HRP)», men Adnan er i SAAHA (deltakerlistene i K83–K85). Oppmålingen av søylene finnes ikke som egen kilde (se seksjon I).
+- **Avvik:** Post 02 skrev «Adnan (HRP)», men Adnan er i SAAHA (deltakerlistene i K83–K85). Rettet i referatet 2026-12-02. Oppmålingen av søylene finnes ikke som egen kilde (se seksjon I).
 
 ### K101 Statusmøte 11 (22.10.2026)
 - **Plasseringer:** repo: `referat/2026-10-22_statusmote_11.md`; Drive: ikke funnet (Drive har lydopptaket `Minilager/Referater/Fg3015.m4a`, 2026-10-23; sammenhengen er ikke kontrollert)
@@ -1154,13 +1335,16 @@ Referatene som omtaler kjelleren. Statusmøte 06 (27.06.2026) omtaler ikke kjell
 - **Avvik:** K29: RIB skrev 05.11 at tverrbjelkene kan fjernes, og Byantikvaren reagerte 27.11 på at tverrstokker var fjernet. Forholdet til beslutningen om å bevare de tjukke tverrstokkene er ikke dokumentert. Se avklaringer.md.
 
 ### K103 Lydopptak «Fg3012» (Drive 24.11.2026)
-- **Plasseringer:** Drive: `Minilager/Referater/Fg3012.m4a` (36.0 MB, Drive 2026-11-24); repo: `referat/nye/Fg3012.m4a` og transkripsjonen `referat/nye/Fg3012.srt`
-- **Dato:** Drive 2026-11-24 (møtedato ikke angitt)
-- **Status:** ikke behandlet – krever referat. Transkripsjonen har talere som SPEAKER_00..N uten navn.
-- **Om kjelleren (ubekreftet transkripsjon):**
-  - SPEAKER_01: «Ja, vi må tre og en halv meter ned, cirka, for å bygge.»
-  - SPEAKER_01: «For å etablere fundamenta, de skal være 40 cm tjukke, de fundamenta.»
-  - SPEAKER_02: «at det er bedre at vi i stedet for å støype søylepunkter, så støyper vi egentlig en vange.» / «En vange, en betongvange, på samme måte som de støypt ytterst mot kanalen.» (Ole Morten-reviewen tilskriver forslaget Kristian.)
+- **Plasseringer:** Drive: `Minilager/Referater/Fg3012.m4a` (36.0 MB, Drive 2026-11-24); repo: `referat/2026-11-24_statusmote_14.md` (referat). Lydfil og transkripsjon er slettet lokalt 2026-12-03.
+- **Dato:** 24.11.2026 (statusmøte 14)
+- **Status:** gjeldende. Referatet er skrevet 2026-12-03 med talerne identifisert: SPEAKER_00 Eirik, SPEAKER_01 Ole Morten, SPEAKER_02 Kristian.
+- **Om kjelleren:**
+  - Masse er fjernet til ca. 2,5 m under eksisterende tak og ligger i en dunge, så Riksantikvaren kan etterprøve den. Det er funnet tegl.
+  - Ole Morten: «vi må tre og en halv meter ned, cirka, for å bygge». Fundamentene er 40 cm, sålen 45 cm, og fri høyde 2,45 m er ønsket. Han finregner dette.
+  - Kristian foreslår en betongvange (stripe) i stedet for punktfundamenter, støpt i ett med gulvet. Halvparten av de eksisterende søylene går dypere enn 3,5 m.
+  - Sluk med tilbakeslagsventil og lensepumpe som sikkerhet i et vanntett kar.
+  - En prøvesjakt før befaringen med Riksantikvaren ble foreslått, men ikke besluttet.
+  - Fjernvarme: prosjektet er pliktig til å koble seg på, og føringen må inn i kjellerplanleggingen.
 - **Avvik:** «tre og en halv meter» mot «3 m, og 3,45 m ned på søylepunkt» (K29). Ingen av tallene er knyttet til kote.
 
 ## H. Modeller og bilder (bare metadata)
@@ -1179,6 +1363,7 @@ Filene lastes ikke ned som standard (kommentert ut i `drive_utvalg.txt`). Bruk o
 | K91 | `Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_20230929-Fjordgata eksisterende.ifc` | 14.0 MB | 2025-08-11 | IFC2X3; -1. etasje +3 100 mm over «Hav», 48 søyler |
 | K91 | `Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_250812_IFC fase 1.ifc` | 37.4 MB | 2025-08-15 | kontorkonseptet |
 | K91 | `Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_250812_IFC fase 2 .ifc` | 46.0 MB | 2025-08-15 | testet: -1. etasje +3 100 mm, 48 søyler; viser ikke ny betongkjeller |
+| K91 | `Arkiv/Modell/20230929-Fjordgata standard.ifc` (også i `Arkiv/Entreprenør Datarom/01_Tegninger_Modell/IFC-modell/`) | 56.6 MB | 2023-08-29 | SAAHA, Archicad 26, eksportert 29.08.2023 kl. 14:00 (datoen i filnavnet er feil). Modell etter ombygging (kontorprosjektet 2023). «Eksisterende» er modellen før ombygging. Bygger på skanning fra utsiden (S8). |
 | K91 | `Arkiv/Fjordgata_30.ifc` | 11.8 MB | 2022-02-12 | eldre konseptmodell, ikke undersøkt |
 | K91 | `Arkiv/v2 modell.ifc` | 13.3 MB | 2022-09-21 | eldre konseptmodell, ikke undersøkt |
 | K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57` | 282.4 MB | 2023-03-06 | punktsky 10 mm, «UB» antakelig under brygga (K82) |
@@ -1220,6 +1405,9 @@ Det er ikke avklart om «Hav» = 0 i IFC-modellen er kote 0 i NN2000. Se avklari
 | `Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Vedlegg 01 Vindusskjema, fasader.pdf` | Vindusskjema til tilstandsanalysen; ikke lastet ned |
 | `Minilager/99 Arbeidsmappe OM/Tilstandsanalyse 2023/Vedlegg 02 Vinduskjema oppsett tilstand.pdf` | Som over |
 | `Minilager/99 Arbeidsmappe OM/Prising tidligfase/Byggekost forskjell.xlsx` | Byggekost og leie per bruksformål for «203 kvm tilgjengelig» (minilager 12 000 kr/kvm); arealet er ikke knyttet til kjelleren |
+| repo: `bakgrunn/2026-09-14_bygg_dokumentasjon_arbeidsplass.md` | Foto 14.09.2026 av oppslag på arbeidsplassen (brann og HMS). Kjelleren nevnes bare ved at arbeidsinstruksen (K107) er hengt opp; ingen ny transkripsjon av den |
+| repo: `leveranser/2026-09-03_bya_henvendelse_innvendig_rampe.md` | Ramper mot Fjordgata. Gjelder bjelkelaget mellom kjeller og 1. etasje: en innvendig rampe krever senket gulv og kutt i en bærende bjelke. Høyden i kjelleren er ikke vurdert. Nevner i forbifarten at kjellerarbeidet er stanset foran natursteinsmuren og de gamle massene |
+| repo: `bakgrunn/2026-09-02_svar_nabovarsel_rampe_trondheim_kommune.md` | Eierskapsenhetens avslag på ramper på kommunal gategrunn (gnr. 401 bnr. 380); ingen kjellerinnhold |
 
 ### Mangler – hentes fra e-post eller fra den som har dokumentet
 
@@ -1227,7 +1415,6 @@ Disse kildene er omtalt i andre kilder, men finnes verken på Drive eller i repo
 
 | Kilde | Omtalt i | Merknad |
 |---|---|---|
-| Byantikvarens svar 05./06.03.2026 på utvidelse av kjelleren | K25 («datert 05.03.2026»), K84 | Avslaget som K08 og murflyttingen i K11 er forkastet etter. Hentes fra e-post. |
 | Kjellernotatet med sikringsplan (bæring, kapperekkefølge, helhetlig plate, radonsperre) | K101 post 01.01 | Skulle være ferdig rundt 26.10.2026. RIB-svaret 05.11 («Disse tverrbjelkene kan fjernes», K29) er trolig svar på dette. Hentes fra e-posttråden. |
 | Målsatt graveplan | K95 post 07.02 | Ole Morten skulle levere utkast. Ikke funnet. |
 | Framdriftsplan for kjelleren | K98 post 05.02 | Ole Morten skulle lage den. Ikke funnet. |

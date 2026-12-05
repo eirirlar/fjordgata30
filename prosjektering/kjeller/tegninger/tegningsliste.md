@@ -1,0 +1,52 @@
+# Tegningsliste – kjelleren i Fjordgata 30
+
+Tegninger til felles grunnlag, versjon 2 (2026-12-03, revidert etter review: prosjekteringsleder, RIB og entreprenør). Alle tegningene er utkast til kontroll av prosjekteringsleder og RIB. Det er ikke målt noe på stedet (S26).
+
+**Format:**
+
+- Tegningene er A3 og lagres som SVG og PNG. PDF lages ikke før byggherren ber om det (S29).
+- Nye bygningsdeler er tegnet i egne lag med samme ID som i `../beskrivelse/` (P-01, V-01 osv.), så de kan flyttes over til CAD eller IFC senere uten at beskrivelsene må skrives om.
+- Planene har arkitektens E-16 (SAAHA, 14.08.2026) som låst, lys bakgrunn i 1:100.
+- Koter i NN2000. Gulvet er +1,70 (S28).
+
+**Slik lages tegningene:**
+
+- `uv run scripts/kjeller_graveplan.py` lager K-400–K-402, med inndata i `graveplan_grunnlag.json`.
+- `uv run scripts/kjeller_tegninger.py` lager K-100–K-500 (også K-102), med inndata i `graveplan_grunnlag.json` og `tegninger_grunnlag.json`.
+
+Hvert tall i datafilene har kilde eller antakelse (AN-nummer i `../antakelser.md`).
+
+| Nr. | Tegning | Målestokk | Formål | Underlag | Bygger på | Status |
+|---|---|---|---|---|---|---|
+| K-100 | Plan −1, oversikt | 1:100 | Akser, natursteinsmur, søyler, nye yttervegger og delevegger, rom og trapperom | E-16, IFC «eksisterende» | AN11, AN13, AN53, AN54; A5, A9 | utkast |
+| K-101 | Plan bunnplate og fundamentering | 1:100 | Plate som såle, heisgrube, pumpekum, søyler, flomåpninger, banketter mot kanalen, målkjeder fra aksene, snittmarkører. Punktfundament og vange vist som alternativer, og konflikten mellom søyle og heisgrube er merket. | E-16, beregninger § 1–2 | AN10, AN44, AN45, AN49, AN54, AN58; B1, B11, B12, B14, D11 | utkast. Fundamenteringen avklares i egen oppgave. |
+| K-102 | Plan −1, søyle-ID | 1:100 | Søylene innenfor den nye kjelleren med ID (rekke – tverrakse, a/b/c fra Fjordgata), felt for søyler som ikke står på planen (N1 …), fotoretninger. Til merking og fotografering på stedet. | IFC «eksisterende», kryssjekket mot E-9 og E-16 | AN24, AN66 | utkast (fotoinstruks 2026-12-04) |
+| K-200 | Snitt tvers, ferdig konstruksjon | 1:50 | Plate, vegger mot muren, heisgrube, søyler, bjelker og fri høyde (2,80 / ca. 2,40), vannstander | E-25/E-26, IFC, beregninger | AN1, AN10, AN12, AN13, AN44, AN45; S28 | utkast |
+| K-201 | Snitt langs, ferdig konstruksjon | 1:100 | Plate, vegg mot elva (V-01/V-02) og mot Fjordgata, natursteinsmur, flomåpning, vannstander | E-23, E-25 | AN1, AN11, AN12, AN14, AN45, AN58 | utkast |
+| K-300 | Detalj: vegg og plate mot natursteinsmuren | 1:25 | Veggen mot elva i akse A–E: tapt bakforskaling med XPS fra renseskiktet, vegg i én høyde til dekket med støpehull, membran med oppbrett, flomåpning med hylse og rist, mur ca. 2,1 m med antatt fot | Ole Mortens snitt 28.08.2026 (K03–K05), ISY 05.2–05.7, 05.27/05.28 | AN11, AN12, AN35, AN44, AN48–AN50; beregninger § 4; B2, B12 | utkast |
+| K-301 | Detalj: søyler mot bunnplata | 1:10 | A: søyle på fotplate med ankerbolter. B: eksisterende betongsøyle støpt inn med dybler, svellering og injeksjonsslange. Lastvei inn i plata. | ISY 05.8, statusmøte 13 (stålsøyler) | AN37, AN45, AN46; B1, B12 | utkast |
+| K-302 | Detalj: støpeskjøt plate/vegg | 1:10 | Fugeblikk, svelleprofil og injeksjonsslange, langs hele omkretsen og i vertikale skjøter | ISY 05.6, 05.7 | AN37, AN41; B12 | utkast |
+| K-303 | Detalj: fundament mot kanalen | 1:20 | Utvidelse av bankett fra 1983, AUV-betong, forskaling i vann, tidevann | RIB 13.06.2025 (K14), ISY 05.18/05.24, IFC | AN59; S20; B4 | utkast |
+| K-304 | Detalj: topp vegg mot bjelkelaget, langvegg | 1:25 | Ny vegg til etasjeskillet, kappede bjelker, vektergang, klimaskille og jernstag | Prosjekteringslederens snitt 28.08.2026 (K03, K04), befaring 01.10.2026 (RIB om jernstag) | AN60; V-02 | prinsipp |
+| K-305 | Detalj: sydveggen mot Fjordgata | 1:25 | Understøping i seksjoner fra foten (ca. +2,7) til bunn grop, V-01 ensidig mot understøpingen | G-02 | AN14, AN61; F4, D13 | prinsipp |
+| K-400 | Graveplan med graveomfang | 1:100 | Graveomfang og gravedybde, natursteinsmur, utvidelse i E–G, trapperom | E-16, E-23, E-25, IFC | AN1–AN22, AN44, AN45; A2, A5, A6, A8 | utkast (befaring 14.12) |
+| K-401 | Snitt langs med graveomfang | 1:100 / 1:50 | Terreng før graving, gravd høsten 2026, bunn grop, mur | E-23, E-25 | AN2–AN6, AN22 | utkast (befaring 14.12) |
+| K-402 | Snitt tvers med graveomfang | 1:50 | Graveomfang på tvers (terreng antatt vannrett) | E-23, IFC | AN5, AN10 | utkast (befaring 14.12) |
+| K-500 | Føringer: sluk, pumpekum og gjennomføringer | 1:100 | Skjematisk plassering av sluk, pumpekum og gjennomføringer for avløp, vann, sprinkler, fjernvarme og el | VA-notat (K40), el-notat (K41), kart 1994 (K44), statusmøte 24.11 | AN42, AN57; C1–C4, C7 | skjematisk. Plasseringene avventer VVS og elektro. |
+
+**Endret i forhold til planen for tegningene:**
+
+- Snittene med graveomfang heter K-401 og K-402 og hører til graveplanen (K-4xx).
+- K-200 og K-201 er snitt av den ferdige konstruksjonen.
+- K-200 er tegnet i 1:50 for å vise oppbyggingen.
+
+**Ikke tegnet ennå:**
+
+- K-306 heisgrube: grubeplate, skjøter under vann, kobling til plata
+- K-307 endepartiet av natursteinsmuren ved akse E, der muren demonteres i E–G
+- K-308 trapperommet (V-04): utstøping, plate på bankettene fra 1983, overgang til karet
+- K-600 rigg- og rekkefølgeplan: stempler og fundamentene deres, seksjoner for understøping, tilkomståpning, trasé for pumpeledning og transportbånd, containerplass i Fjordgata
+- plassering av de vertikale støpeskjøtene og utsparingene for sluk (K-101)
+- armeringstegninger, som lages av RIB
+
+Disse står igjen fordi de enten bygger på avklaringer som ikke er tatt (fundamentering, heistype, A9), eller hører til anbudsgrunnlaget (rigg og rekkefølge).

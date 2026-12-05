@@ -25,7 +25,12 @@ fjordgata30/
 │   └── kjeller-ra/OVERSIKT.md    – kjellerarbeid + Riksantikvar-dialog
 ├── referat/                   – møtereferater (Statusmøte 01–05)
 ├── prosjektering/             – felles prosjekteringsgrunnlag (tegninger og beskrivelser) som leveranser lages fra
-│   └── kjeller/               – kjelleren: kilder.md, avklaringer.md, verktoy.md, drive_utvalg.txt (senere tegninger/, beskrivelse/, mengder.md, leveranser/)
+│   └── kjeller/               – kjelleren: kilder.md, avklaringer.md, verktoy.md, drive_utvalg.txt, antakelser.md (register AN1 …), notat_natursteinsmur.md, notat_gravedybde_koter.md
+│       ├── beskrivelse/       – teknisk beskrivelse per bygningsdel (G-01 … N-01), README.md med oversikt
+│       ├── beregninger/       – beregninger.md, inndata.json og resultat.json (lages med scripts/kjeller_beregninger.py)
+│       ├── mengder.md         – mengder per bygningsdel med formel og kilde
+│       ├── tegninger/         – tegningsliste.md, K-100–K-500 (SVG og PNG), graveplan_grunnlag.json og tegninger_grunnlag.json (inndata med kilder), graveplan_resultat.json; lages med scripts/kjeller_graveplan.py og scripts/kjeller_tegninger.py
+│       └── leveranser/        – utdrag til eksterne parter, f.eks. graveomfang til befaringen med Riksantikvaren 14.12.2026 (senere også beskrivelse/, mengder.md)
 ├── bakgrunn/                  – søknader, prosjektbeskrivelse, bakgrunnsdokumenter, arbeidslogger
 │   ├── arbeid_kristian.txt    – arbeidslogg, Kristian Brandsegg
 │   ├── arbeid_ole_morten.txt  – arbeidslogg, Ole Morten Lagmannssveen

@@ -1,10 +1,11 @@
 ---
 kilde: "E-16 - E-22_ Planer planlagt.pdf"
-drive: "Fjordgata 30/Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-16 - E-22_ Planer planlagt.pdf"
 drive_endret: 2026-09-24
 dato: 2026-08-14
 tidligere_konvertering: bakgrunn/brann/2026-02-16_e-16_e-22_planer-planlagt.md (eldre versjon)
 konvertert: 2026-12-01
+drive: "Fjordgata 30/Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-16 - E-22_ Planer planlagt.pdf"
+drive_url: "https://drive.google.com/file/d/1dxOZ3uUxgsTsZPGm18Qp5Yl8MUW9FgS4/view"
 ---
 
 # E-16 – E-22 Planer planlagt (tilleggsdokumentasjon til rammesøknaden)
@@ -328,7 +329,7 @@ Gnr . 401 - Bnr . 14 9  Fjor dgata 30  KodeWor ks Eiendom AS R ammesøk nad     
 # E-16 Plan -1. etasje Planlagt (A20-021, SAAHA, 1:100 A3, 14.08.2026)
 
 - Skravert felt akse 1 → like vest for akse 4, akse A–E: «151,6 m² Uklimatisert / krypkjeller».
-- Langs østkanten av krypkjellerfeltet (like vest for akse 4, fra akse A til ca. akse E) en rød stiplet linje med påskrift «eksisterende steinmur» og pil.
+- Langs østkanten av krypkjellerfeltet (like vest for akse 4) en rød dobbel stiplet linje med påskrift «eksisterende steinmur» og pil. Linja går over hele bredden A–G, ca. 0,5–0,9 m nord for akse 4 (kontrollert mot vektor-PDF-en 2026-12-03).
 - «Teknisk rom 32,1 m²» (akse 4–6 / A–C), «Gang 19,1 m²» (akse 6–8 / A–B), «Sjakt 1,6 m²», «Heis 6,1 m²», «Trapp 13,1 m²», «Trapp 28,2 m²», «Sjakt 1,9 m²».
 - Lagerceller: rad G 2,0 m² ×11 + 2,2 m²; rad E–F 2,8 / 3,0 / 1,7 m²; rad C–D 2,0 m² og 1,9 m²; 2,6 m² ×2 ved akse 8–9 / B–C.
 - Snitt A (lengdesnitt) mellom akse C og D; snitt B ved akse 4. Nordpil: nord mot akse 1.

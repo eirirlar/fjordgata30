@@ -1,0 +1,75 @@
+{
+  "nivaaer": {
+    "gulv": 1.7,
+    "uk_plate": 1.0,
+    "bunn_generelt": 0.85,
+    "bunn_fundament": 0.85,
+    "bunn_heisgrube": 0.35,
+    "fundamenter": false
+  },
+  "nivaaer_A": {
+    "gulv": 1.7,
+    "uk_plate": 1.25,
+    "bunn_generelt": 1.1,
+    "bunn_fundament": 0.7,
+    "bunn_heisgrube": -0.1,
+    "fundamenter": true
+  },
+  "volum_E23": {
+    "hovedareal_m2": 323.9,
+    "areal_med_graving_m2": 323.9,
+    "hovedareal_m3": 446.5,
+    "utvidelse_EG_m3": 0.1,
+    "fundamenter_m3": 0.0,
+    "heisgrube_m3": 3.2,
+    "sum_m3": 449.8,
+    "kan_vaere_fjernet_maks_m3": 196.9,
+    "gjenstaaende_dybde_under_dagens_nivaa_m": 1.5,
+    "storste_gravedybde_m": 3.3
+  },
+  "volum_E25": {
+    "hovedareal_m2": 323.9,
+    "areal_med_graving_m2": 323.9,
+    "hovedareal_m3": 499.3,
+    "utvidelse_EG_m3": 0.6,
+    "fundamenter_m3": 0.0,
+    "heisgrube_m3": 3.2,
+    "sum_m3": 503.1,
+    "kan_vaere_fjernet_maks_m3": 235.8,
+    "gjenstaaende_dybde_under_dagens_nivaa_m": 1.5,
+    "storste_gravedybde_m": 3.51
+  },
+  "volum_A_E23": {
+    "hovedareal_m2": 323.9,
+    "areal_med_graving_m2": 295.8,
+    "hovedareal_m3": 368.4,
+    "utvidelse_EG_m3": 0.0,
+    "fundamenter_m3": 40.0,
+    "heisgrube_m3": 7.8,
+    "sum_m3": 416.2,
+    "kan_vaere_fjernet_maks_m3": 196.9,
+    "gjenstaaende_dybde_under_dagens_nivaa_m": 1.25,
+    "storste_gravedybde_m": 3.05
+  },
+  "dybde_under_tak": {
+    "gulv": 2.4,
+    "bunn_generelt": 3.25,
+    "bunn_fundament": 3.25,
+    "bunn_heisgrube": 3.75
+  },
+  "dybde_under_tak_A": {
+    "gulv": 2.4,
+    "bunn_generelt": 3.0,
+    "bunn_fundament": 3.4,
+    "bunn_heisgrube": 4.2
+  },
+  "terreng_E23_ved_akser": {
+    "9": 4.5,
+    "8": 2.88,
+    "7": 2.48,
+    "6": 1.79,
+    "5": 1.37,
+    "4": 0.96,
+    "3": 0.59
+  }
+}

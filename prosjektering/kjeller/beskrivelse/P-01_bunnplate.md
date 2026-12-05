@@ -1,0 +1,44 @@
+# P-01 Bunnplate med XPS og radon-/fuktsperre
+
+Del av felles grunnlag for kjelleren, versjon 3 (2026-12-03, revidert etter review og S28). Kilde-ID-ene (K…) står i `../kilder.md`, antakelsene (AN…) i `../antakelser.md`, beregningene i `../beregninger/beregninger.md` og mengdene i `../mengder.md`. Gulvet er +1,70 (E-25). **B** er plate 0,70 m som såle (anbefalt), og **A** er ISY-løsningen (prosjekteringslederen) med plate 0,45 m og punktfundamenter. Valget av fundamentering er ikke tatt (B1). Koter i NN2000.
+
+## Omfang
+
+Vanntett bunnplate som også er såle for søylene. Den støpes som én helhetlig plate (347 m², med utvidelsen i E–G).
+
+## Løsning og krav
+
+- **Oppbygging** (fra toppen):
+  - plate 0,70 m (B) eller 0,45 m (A)
+  - radon- og fuktsperre
+  - XPS 500, 50 mm (AN49, `notat_xps.md`). Ballasteres eller festes i gropa.
+  - renseskikt av betong 0,10 m (AN44)
+
+  Kilder: ISY 05.14, 05.19 og 03.10.
+- **Betong:** B45 M40 Cl 0,10 MF40, toleranse PB (ISY 05.14). Eksponeringsklasse XS3, og lavvarmebetong for den tykke plata (beregninger § 6).
+- **Armering:** ca. 200 kg/m³ for å begrense riss (AN40). Nominell overdekning ca. 60 mm (AN50). RIB dimensjonerer.
+- **Tetthet:** tetthetsklasse 1 og rissvidde ca. 0,2 mm (AN37). For tørre lagerceller og teknisk rom vurderes tetthetsklasse 2 eller en utvendig membran (B12).
+- **Helhetlig plate:** ingen dilatasjonsfuger (beslutningsloggen 22.10.2026).
+- **Oppdrift:**
+  - I byggefasen sikres karet med flomåpninger på ca. +2,30 (G-02, AN48).
+  - Ferdig tilstand er OK med 5 etasjer over og karet koblet til søylene (utnyttelse 0,85 ved +3,20).
+  - Tas 3.–5. etasje ned, blir det marginalt (beregninger § 1).
+- **Støp:** én etappe på ca. 243 m³ (B), 10–12 t med to pumper (AN31), i en nippperiode. XPS, membran og armering legges i samme nippperiode, og XPS-en festes eller ballasteres så den ikke flyter opp hvis gropa fylles. Vannet skal ikke komme over overkant plate mens betongen er fersk, og ved stormflovarsel utsettes støpen (beregninger § 3).
+- **Overflate:** stålglatting og syrevask (ISY 05.20 og 05.25), 347 m².
+- **Radonsperre:** tegnes inn. Det søkes dispensasjon fra kravet (B14, statusmøte 22.10).
+- **Heisgrube:**
+  - Lav grube på 0,5 m i B, som er den dypeste delen (+0,35). Den står under vann ca. 30 % av tiden.
+  - Den støpes for seg i fjæra eller med tett kassett, og kobles til plata med fugeprofil og injeksjonsslange (AN10).
+- **Lensing** i byggefasen skjer fra pumpekummen (K-101), som senere blir permanent.
+- **Søylene** står på plata med fotplate, eller støpes inn med dybler hvis de går dypere (K-301). Søylelasten skal inn i plata (AN45, AN46).
+- **Kanten mot muren** støpes mot den tapte bakforskalingen med XPS fra renseskiktet, så betongen ikke renner inn i tørrmuren (K-300).
+
+## Endringer mot ISY
+
+- Volum 243 m³ (B) eller 156 m³ (A) mot 115 m³ (05.14), fordi plata er 347 m², og 0,70 m i B.
+- Plata er såle (F-01).
+- Drenslag og sand er erstattet av renseskikt.
+
+## Åpne punkter
+
+B11, B12, B14, D11 (heistypen) og AN49.

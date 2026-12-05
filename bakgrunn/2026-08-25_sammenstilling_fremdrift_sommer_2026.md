@@ -107,7 +107,7 @@ Enighet: månedlig møtekadens.
 
 **14.08** – **Statusmøte 10** (`referat/2026-08-14_statusmote_10.md`). 10 poster. Ain-arbeidsavtale bekreftet. Marco-D-nummer prioriteres. Lukas-timepris 700 kr → sannsynligvis ute. Søpstad-møte utsatt til mandag. RIB-planlegging for kjeller – sidemannskontroll. Muring innvendig som alternativ til graving utvendig. Rampe-dispensasjon til 1A-seksjonen. Kristian får ansvaret for el + brann. Gunhild-Teams-møte tirsdag.
 
-**15.08** – Ole Morten sender ferdig **notat om bæresystem i kjellergulv** til byantikvaren (`bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`). Dokumenterer råteskader, brannskader, komprimering – underbygger at fjernet materiale er dårlig.
+**15.08** – Ole Morten ferdigstiller **notat om bæresystem i kjellergulv** (*rettet 2026-12-03: notatet ble ikke sendt til Byantikvaren*) (`bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`). Dokumenterer råteskader, brannskader, komprimering – underbygger at fjernet materiale er dårlig.
 
 **17.08** – Liza (SAAHA) til Matilde: nabovarsel sendt. Tiltakshaver jobber med Eierskapsenhet-avtale. Ber om å ettersende avtale når den kommer, eller vente med hele suppleringen?
 

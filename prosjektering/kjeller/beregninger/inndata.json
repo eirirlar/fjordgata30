@@ -1,0 +1,333 @@
+{
+  "_om": "Inndata til beregningene i felles grunnlag for kjelleren. Hver verdi har kilde eller antakelse (AN-nummer i ../antakelser.md). Kjøres med: uv run scripts/kjeller_beregninger.py. Koter i NN2000, laster i kN og m.",
+  "alternativer": {
+    "A": {
+      "gulv": 1.7,
+      "plate_t": 0.45,
+      "uk_plate": 1.25,
+      "bunn_grop": 1.1,
+      "bunn_fundament": 0.7,
+      "bunn_heisgrube": -0.1,
+      "kilde": "ISY-løsningen (prosjekteringsleder): gulv +1,70, plate 0,45 m med punktfundamenter, heisgrube 1,2 m"
+    },
+    "B": {
+      "gulv": 1.7,
+      "plate_t": 0.7,
+      "uk_plate": 1.0,
+      "bunn_grop": 0.85,
+      "bunn_fundament": 0.85,
+      "bunn_heisgrube": 0.35,
+      "kilde": "Plate som såle: gulv +1,70, plate 0,70 m (AN45), heis med lav grube (AN10)"
+    }
+  },
+  "geometri": {
+    "areal_plate_m2": {
+      "v": 347.4,
+      "kilde": "324,0 (u 0,30–17,35 × v 0,45–19,45) + 23,5 (akse E–G forbi murlinja, 5,26 × 4,47) (mengder.md)"
+    },
+    "omkrets_m": {
+      "v": 81.0,
+      "kilde": "72,1 + 2 × 4,47 (utvidelsen i E–G) (mengder.md)"
+    },
+    "vegg_ensidig_t": {
+      "v": 0.3,
+      "kilde": "ISY 05.2 «Antatt gjennomsnitt 30cm»"
+    },
+    "vegg_ensidig_h": {
+      "v": 1.7,
+      "kilde": "ISY 05.2 «Høyde ca. 1,7m»"
+    },
+    "vegg_tosidig_t": {
+      "v": 0.25,
+      "kilde": "ISY 05.3 «250 mm»"
+    },
+    "uk_dekke": {
+      "v": 4.5,
+      "kilde": "E-25/E-26"
+    },
+    "mur_topp": {
+      "v": 2.9,
+      "kilde": "AN12"
+    },
+    "mur_bredde_m": {
+      "v": [
+        0.6,
+        1.2,
+        2.1
+      ],
+      "kilde": "AN11: smal (E-16-linjene), middels, bred (tolkning i notat om natursteinsmuren)"
+    },
+    "terreng_utenfor_mur": {
+      "v": 0.7,
+      "kilde": "E-23 ved murens ytterside (graveplan_grunnlag.json)"
+    },
+    "akseavstand_u_m": {
+      "v": [
+        2.7,
+        2.7,
+        3.2,
+        3.2,
+        2.9,
+        2.7
+      ],
+      "kilde": "E-16 akse A–G"
+    },
+    "akseavstand_v_m": {
+      "v": [
+        4.5,
+        3.5,
+        4.8,
+        3.2,
+        2.0,
+        5.2,
+        3.5,
+        5.0
+      ],
+      "kilde": "E-16 akse 1–9"
+    },
+    "soylerader_i_kjeller": {
+      "v": 5,
+      "kilde": "IFC «eksisterende»: søylerekker ved u ≈ 2,3 / 5,5 / 9,1 / 12,5 / 15,1 (AN24)"
+    },
+    "soyler_antall": {
+      "v": 25,
+      "kilde": "ISY 05.1"
+    },
+    "soylefelt_maks_m2": {
+      "v": 14.0,
+      "kilde": "3,2 × 4,35 m, største felt (review RIB 2026-12-03)"
+    },
+    "soylefelt_kjeller_m2": {
+      "v": 288.0,
+      "kilde": "25 søyler × 11,5 m²: last fra bygget som går ned i kjellerplata; resten går i langveggene (review RIB, AN46)"
+    }
+  },
+  "laster": {
+    "egenvekt_etasjeskiller": {
+      "v": 1.5,
+      "kilde": "RIB-notat 10.02.2026"
+    },
+    "egenvekt_tak": {
+      "v": 0.8,
+      "kilde": "RIB-notat 10.02.2026"
+    },
+    "sno": {
+      "v": 2.8,
+      "kilde": "RIB-notat 10.02.2026"
+    },
+    "nyttelast_plan_1": {
+      "v": 7.5,
+      "kilde": "RIB-notat 10.02.2026 (plan −1 og 1)"
+    },
+    "nyttelast_plan_2_5": {
+      "v": 5.0,
+      "kilde": "RIB-notat 10.02.2026 (plan 2, 3, 4 og 5)"
+    },
+    "etasjeskillere_over_kjeller": {
+      "v": 5,
+      "kilde": "Plan 1–5 (E-25), AN25"
+    },
+    "gamma_betong": {
+      "v": 25.0,
+      "kilde": "vanlig verdi for armert betong"
+    },
+    "gamma_vann": {
+      "v": 10.0,
+      "kilde": "sjøvann ≈ 10,1 kN/m³, avrundet"
+    },
+    "gamma_tormur": {
+      "v": 20.0,
+      "kilde": "AN26: tørrmur av skifer med ca. 20 % hulrom"
+    },
+    "gamma_fersk_betong": {
+      "v": 25.0,
+      "kilde": "full hydrostatisk forskalingstrykk"
+    }
+  },
+  "partialfaktorer": {
+    "uls_G": {
+      "v": 1.2,
+      "kilde": "NS-EN 1990 lastkombinasjon 6.10b (vanlig verdi), AN27"
+    },
+    "uls_Q": {
+      "v": 1.5,
+      "kilde": "NS-EN 1990, AN27"
+    },
+    "psi0_sno": {
+      "v": 0.7,
+      "kilde": "NS-EN 1990, AN27"
+    },
+    "upl_G_stb": {
+      "v": 0.9,
+      "kilde": "NS-EN 1997-1 UPL, AN27"
+    },
+    "upl_G_dst": {
+      "v": 1.0,
+      "kilde": "NS-EN 1997-1 UPL, AN27"
+    }
+  },
+  "grunn": {
+    "baereevne_kPa": {
+      "v": [
+        80,
+        130
+      ],
+      "kilde": "130 kPa: RIB 13.06.2025 (løs sand, terrengnivå, γ 17). 80 kPa: konservativt under vannspeilet med γ' ≈ 9 (review RIB). AN28 revidert."
+    },
+    "k_m_per_s": {
+      "v": [
+        0.001,
+        0.01
+      ],
+      "kilde": "AN29 revidert: tørrmur med hulrom og fyll av stein, tegl og koks (review RIB)"
+    },
+    "friksjon_mur_grunn": {
+      "v": 0.6,
+      "kilde": "AN30"
+    }
+  },
+  "vannstander": {
+    "middel_lavvann": {
+      "v": -0.99,
+      "kilde": "Kartverket TRD"
+    },
+    "middel_hoyvann": {
+      "v": 0.86,
+      "kilde": "Kartverket TRD"
+    },
+    "hoyeste_astronomiske": {
+      "v": 1.71,
+      "kilde": "Kartverket TRD"
+    },
+    "aarlig_hoyvann": {
+      "v": 1.87,
+      "kilde": "Kartverket TRD"
+    },
+    "stormflo_200_i_dag": {
+      "v": 2.32,
+      "kilde": "Kartverket TRD"
+    },
+    "stormflo_200_klima": {
+      "v": 2.86,
+      "kilde": "F-04 (Rambøll 2023)"
+    },
+    "dim_vannstand": {
+      "v": 3.2,
+      "kilde": "RIB-notat 10.02.2026"
+    },
+    "prognose_fil": {
+      "v": "temp/kartverket/tide_TRD_2027-04_2027-09_nn2000.xml",
+      "kilde": "Kartverket tideapi, datatype=PRE, refcode=nn2000, interval=10 min, 2027-04-01 til 2027-10-01. Hentes på nytt med curl, se beregninger.md"
+    },
+    "vaertillegg_m": {
+      "v": 0.4,
+      "kilde": "Værbetinget tillegg til astronomisk prognose, 0,3–0,5 m (review RIB, AN47)"
+    },
+    "overlop_byggefase": {
+      "v": 2.3,
+      "kilde": "Passive flomåpninger i veggene i byggefasen (review RIB, AN48)"
+    },
+    "hoyt_estimat": {
+      "v": 3.349,
+      "kilde": "Kartverket TRD «Øvre estimat vannstand» (HIGHENDWL), K129"
+    }
+  },
+  "stop": {
+    "pumpekapasitet_m3_per_t": {
+      "v": 25,
+      "kilde": "AN31 (revidert): 20–25 m³/t gjennom 30–50 m rørledning"
+    },
+    "herdetid_for_vann_t": {
+      "v": 6,
+      "kilde": "AN32: tid fra endt støp til betongen kan oversvømmes rolig (vanntett betong, beskyttet mot strømning)"
+    }
+  },
+  "glidning": {
+    "_om": "Inndata til glidning og horisontal stabilitet av karet (§ 7). T197.46.",
+    "terreng_fjordgata": {
+      "v": 4.6,
+      "kilde": "E-25: terreng ved akse 9 «4,6»"
+    },
+    "bredde_sydvegg_m": {
+      "v": 17.05,
+      "kilde": "graveplan_grunnlag.json: sidevegg A innside u 0,30 til sidevegg G innside u 17,35"
+    },
+    "gamma_jord": {
+      "v": 18.0,
+      "kilde": "fyllmasse over grunnvann, antatt (AN73)"
+    },
+    "gamma_jord_neddykket": {
+      "v": 8.0,
+      "kilde": "AN65"
+    },
+    "phi_grader": {
+      "v": 30.0,
+      "kilde": "AN65 (fyll, middels)"
+    },
+    "trafikklast_kPa": {
+      "v": [
+        10.0,
+        20.0
+      ],
+      "kilde": "vanlig antatt last fra gatetrafikk, antatt (AN73)"
+    },
+    "friksjon": {
+      "v": {
+        "membran mot betong, konservativt": 0.3,
+        "XPS med PE-folie": 0.41,
+        "XPS rett på renseskikt": 0.6,
+        "plate støpt på ru renseskikt, glideplanet i jorda (tan φ)": 0.577
+      },
+      "kilde": "Koren, Kilar og Azinović 2016 (IntechOpen, tabell 3: μs 0,41–0,60 for XPS-sett på avrettingsbetong, ca. 0,3 for XPS mot membranark), Holschemacher og Löber 2019 (PE-folie 0,5–0,9), forumpraksis (≈ 0 mot membran). AN73."
+    },
+    "gamma_M_friksjon": {
+      "v": 1.25,
+      "kilde": "materialfaktor på tan φ, vanlig i norsk praksis (Eurokode 7). Kontrolleres av RIB."
+    },
+    "tilstander": {
+      "v": [
+        {
+          "navn": "Normal vannstand (under bunnen)",
+          "sjo": 0.0,
+          "land": 0.0
+        },
+        {
+          "navn": "Middel høyvann",
+          "sjo": 0.86,
+          "land": 0.86
+        },
+        {
+          "navn": "Flomåpninger byggefase",
+          "sjo": 2.3,
+          "land": 2.3
+        },
+        {
+          "navn": "200-års stormflo med klima 2100",
+          "sjo": 2.8,
+          "land": 2.8
+        },
+        {
+          "navn": "Dimensjonerende vannstand",
+          "sjo": 3.2,
+          "land": 3.2
+        },
+        {
+          "navn": "Fallende tidevann, 0,5 m etterslep",
+          "sjo": 2.7,
+          "land": 3.2
+        },
+        {
+          "navn": "Fallende tidevann, 1,0 m etterslep",
+          "sjo": 2.2,
+          "land": 3.2
+        },
+        {
+          "navn": "Fallende tidevann, 1,5 m etterslep",
+          "sjo": 1.7,
+          "land": 3.2
+        }
+      ],
+      "kilde": "Vannstander fra § 1. Etterslepet for grunnvannet på landsiden er ukjent (permeabiliteten er ikke avklart). Antatt 0–1,5 m (AN73)."
+    }
+  }
+}

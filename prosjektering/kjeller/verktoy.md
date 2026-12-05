@@ -74,7 +74,24 @@ Alle krever brukerens godkjenning før installasjon.
 
 Anbefalt rekkefølge: ODA File Converter først, CloudCompare bare hvis punktskyen faktisk skal brukes.
 
-## 6. Forbehold
+## 6. Avklart med byggherren 2026-12-03
+
+- **Punktskyen:** brukes ikke. SAAHA har analysert punktskyen og laget IFC-modeller før («eksisterende») og etter ombygging («standard»), begge eksportert fra Archicad 26 den 29.08.2023. Datoen 20230929 i filnavnene er feil.
+- **Skanningen:** ble trolig gjort fra utsiden. Innsiden av natursteinsmuren og området bak den var utilgjengelig, så geometrien der i IFC er ikke målt.
+- **CloudCompare:** installeres ikke.
+
+## 7. Formater (byggherren 2026-12-03)
+
+- **På sikt:** CAD er det beste formatet, sannsynligvis først et verktøyspesifikt CAD-format, med mulighet for eksport til STEP, STL og lignende.
+- **SVG:** et praktisk første steg for å få en plan det går an å resonnere rundt, ikke et sluttformat.
+- **Rapporter:** Markdown som lenker til tegninger. Om tegningene er SVG eller PNG spiller liten rolle, for alt rendres til PDF til slutt.
+- **Videre:** formatene avklares etter hvert som deloppgavene løses.
+
+## 8. IFC uten FreeCAD
+
+IFC-modellene leses med `uv run scripts/ifc_inspect.py`. Scriptet bruker ifcopenshell fra PyPI via uv, så FreeCAD trengs ikke for å lese modellene. Testet 2026-12-03 på «eksisterende»-modellen: veggene i -1. etasje med lengde, bredde, høyde, volum og plassering.
+
+## 9. Forbehold
 
 - Hva rasterbildene i Word-PDF-ene (snitt og kjellernivåer) viser, står i kildelista (`kilder.md`). Målestokk mangler, så de kan bare brukes som prinsippskisser.
 - Høydereferansen i IFC og i tegningene (kote eller relativ ±0) er ført i avklaringslista (`avklaringer.md`).

@@ -9,6 +9,8 @@ malestokk: "1:100"
 format: A3
 dato: 2026-02-06
 kilde: "E-9 - E-15_Planer-eksisterende.pdf"
+drive: "Fjordgata 30/Minilager/Rammesøknad/Vedlegg E (tegninger)/E-9 - E-15_Planer-eksisterende.pdf"
+drive_url: "https://drive.google.com/file/d/1AIEaFw9EIOT_OS2P5bSwVWHOIVMETCsY/view"
 ---
 
 # E-9 – E-15 Planer eksisterende

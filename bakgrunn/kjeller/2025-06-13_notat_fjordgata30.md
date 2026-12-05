@@ -6,6 +6,8 @@ avsender: Harboe og Leganger AS (Ole Stenmo)
 mottaker: Kodeworks Eiendom AS
 tema: Vurdering av bærende konstruksjoner (opprinnelig for kontorombygging)
 antall_sider: 12
+drive: "Fjordgata 30/Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg7_RiB Notat Fjordgata 30 130625.pdf"
+drive_url: "https://drive.google.com/file/d/1xyCdQoaKQNazFmq4vzLP2DLO8ncaJnDu/view"
 ---
 
 # Fjordgata 30 — Vurdering av bærende konstruksjoner

@@ -5,6 +5,8 @@ dato: 2025-05-27
 avsender: Harboe og Leganger AS (RIB)
 tema: tegninger som underlag for beregninger
 antall_sider: 5
+drive: "Fjordgata 30/Minilager/99 Arbeidsmappe OM/Alt fra RiB/Tegninger for beregninger_HL 27.05.2025.pdf"
+drive_url: "https://drive.google.com/file/d/1O2NA6_N5-YttuPnAxm98Q23zHktPAwkW/view"
 ---
 
 # Tegninger for beregninger — Harboe og Leganger, 27.05.2025

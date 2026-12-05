@@ -95,11 +95,14 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T196 [ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
 - `T197 [ ]` Kjeller – felles grunnlag med tegninger og beskrivelser, og tre leveranser
   - `T197.01 [x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
-  - `T197.02 [ ]` Felles grunnlag og avklaringsliste
-  - `T197.03 [ ]` Tegningsliste og tegninger
-  - `T197.04 [ ]` Anbudsgrunnlag til entreprenør
-  - `T197.05 [ ]` Arbeidsbeskrivelse for eget team
-  - `T197.06 [ ]` Beskrivelse av den ferdige kjelleren til myndighetene
+  - `T197.02 [x]` Last ned og konverter manglende rammesøknadsdokumenter fra Drive
+  - `T197.03 [x]` Avklaringsrunde med byggherren – ett spørsmål om gangen
+  - `T197.04 [ ]` Graveplan og snitt med graveomfang til befaringen 14.12
+  - `T197.05 [ ]` Felles grunnlag og beregninger
+  - `T197.06 [ ]` Tegningsliste og tegninger
+  - `T197.07 [ ]` Anbudsgrunnlag
+  - `T197.08 [ ]` Arbeidsbeskrivelse for eget team
+  - `T197.09 [ ]` Beskrivelse av den ferdige kjelleren til myndighetene
 
 ## Nye oppgaver
 
@@ -1099,7 +1102,7 @@ Formuleringen «overraskende funn for FG30-siden» stammer fra BYAs egen forklar
 **Bevisst ikke rettet — andres dokumenter:**
 
 - `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md` — BYAs eget brev. Skal aldri endres.
-- `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` — HRPs signerte notat. Formuleringen «trodde man» er passiv og tilskriver ikke oss noe direkte. **Beslutning (EL, 04.09.2026): notatet står urørt, uten redaktørkommentar.** Notatet er allerede oversendt Byantikvaren. En endring nå ville skapt to versjoner ute, og gevinsten er liten når formuleringen uansett er passiv. Å redigere et signert fagnotat i etterkant ødelegger dessuten bevisverdien.
+- `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` — HRPs signerte notat. Formuleringen «trodde man» er passiv og tilskriver ikke oss noe direkte. **Beslutning (EL, 04.09.2026): notatet står urørt, uten redaktørkommentar.** Gevinsten er liten når formuleringen uansett er passiv. *(Rettet 2026-12-03: det stod her at notatet var oversendt Byantikvaren. Det er feil; notatet er ikke sendt til Byantikvaren.)* Å redigere et signert fagnotat i etterkant ødelegger dessuten bevisverdien.
 
 **Ikke gjort:**
 
@@ -5527,7 +5530,30 @@ Brukeren vil kjøre alt med bilder i én operasjon fra WSL2 Ubuntu, uten aktiver
 
 Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et krav nå, men grunnlaget skal kunne overføres til det senere uten at beskrivelsene må skrives om.
 
-**Rekkefølge:** Kildekartleggingen gjøres først og leverer et revidert, detaljert forslag til de andre deloppgavene. Brukeren godkjenner forslaget før noen av dem startes. Til da står de bare med mål.
+**Løsningsrekkefølge** (oppdatert 2026-12-03). Deloppgavene er nummerert i den rekkefølgen de løses:
+
+1. T197.01 Kildekartlegging – ferdig.
+2. T197.02 Manglende rammesøknadsdokumenter – ferdig.
+3. T197.03 Avklaringsrunde med byggherren – ferdig (S1–S25 i `avklaringer.md`).
+4. T197.04 Graveplan og snitt til befaringen 14.12 – ferdig som utkast 2026-12-03. Kontroll av Ole Morten og RIB gjenstår.
+5. T197.05 Felles grunnlag og beregninger – ferdig 2026-12-03. Review-runde 2 tas samlet etter T197.06.
+6. **T197.06 Tegningsliste og tegninger** – neste.
+7. T197.07 Anbudsgrunnlag og T197.08 Arbeidsbeskrivelse for eget team, parallelt.
+8. T197.09 Beskrivelse til myndighetene.
+9. T197.10 Avklare fundamentering av søylene – ferdig 2026-12-03 (beslutningsnotat).
+10. T197.11–T197.47 Oppfølgingsoppgaver. Prosjektet løser dem selv der det går, i rekkefølgen i avhengighetstabellen under.
+
+**Omfang nå (S27, 2026-12-03):** bare grunnlaget lages (T197.05 og T197.06). Arbeidet stopper før sluttleveransene (T197.07–T197.09), som lages først når byggherren ber om det.
+
+**Ingen mål på stedet (S26, 2026-12-03):** det blir ikke gjort mål, kontroller eller fysisk arbeid i kjelleren før hele grunnlaget er ferdig. Det som ikke står i kildene, estimeres fra dataene som finnes, og alle antakelser føres i `prosjektering/kjeller/antakelser.md`.
+
+Deloppgavene ble nummerert om 2026-12-03 for å følge løsningsrekkefølgen. Gammelt → nytt: .07→.03, .08→.02, .09→.04, .02→.05, .03→.06, .04→.07, .05→.08, .06→.09.
+
+Hver deloppgave startes bare på eksplisitt instruksjon.
+
+**Formater:** CAD er målet på sikt (verktøyspesifikt format med eksport til STEP/STL). SVG er et første steg. Rapporter er Markdown som lenker til tegninger (SVG eller PNG), og alt rendres til PDF til slutt. Formatene avklares underveis i deloppgavene. **Ingen PDF lages før byggherren ber om det (S29, 2026-12-03).**
+
+**Data på en annen maskin:** konverteringene ligger i repoet. Originalene hentes fra Drive med `drive_utvalg.txt`, se `docs/referanse.md` (avsnittet om kildegrunnlaget for kjelleren på en ny maskin). Gjenbrukbare hjelpescripts ligger i `scripts/` (`drive_fetch.py`, `ifc_inspect.py`, `xlsx_to_md.py`).
 
 **Planlagt struktur i `prosjektering/kjeller/`:**
 
@@ -5544,11 +5570,48 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
 3. Filer som heter «Utgått» eller ligger i en mappe med det navnet, regnes som erstattet.
 4. Det som fortsatt er uklart, avgjøres ikke av Claude, men føres i avklaringslisten.
 
-**Forutsetninger som ikke kan lages i prosjektet:** RIB må levere armerings- og fundamenttegninger før anbudsgrunnlaget kan prises uten påslag. Dispensasjon etter kulturminneloven for graving blokkerer deler av arbeidet. Begge føres som forutsetninger i avklaringslisten.
+**Forutsetninger:** Prosjektet regner og tegner selv, og RIB eller en innleid fagperson kvalitetssikrer (S14b). Dispensasjon etter kulturminneloven for graving avgjøres av Riksantikvaren, og graveplanen til befaringen 14.12 er prosjektets del av det.
 
 **Arbeidsmåte, «review, iterativt»:** Opus-agenter med hver sin rolle leser resultatet og gir bare tilbakemelding, de endrer ingenting. Hovedsesjonen vurderer tilbakemeldingene, tar inn det som er riktig og avviser resten med begrunnelse, og logger det i oppgaven. Runden gjentas til resultatet er godt nok, eller i maks ca. 20 minutter per runde-serie. Påstander fra prosjektets egne folk (Ole Morten, Kristian, RIB, HRP) skal ikke svekkes eller strykes uten å spørre brukeren.
 
-**Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.03. Arbeidsmåten er den samme som i T193.
+**Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.47), 2026-12-03:**
+
+- Svarene hentes ikke fra RIB, prosjekteringslederen eller andre. Prosjektet finner dem selv med beregning og kilder der det går. Fagpersonene kontrollerer etterpå.
+- Bare deloppgaver merket «Krever andre» venter på andre: T197.15, T197.16, T197.17, T197.20 og T197.36.
+- Antakelsene i grunnlaget er midlertidige. Deloppgaver som bygger på et resultat som ennå ikke er funnet, startes ikke og foreslås ikke før det er funnet.
+
+**Avhengigheter** (pil betyr «må løses før»):
+
+| Deloppgave | Avhenger av |
+|---|---|
+| T197.40 Grunnforhold fra eksisterende kilder, T197.41 Arbeidsinstruks for prøvehullet, T197.42 Gjennomgang av bildene, T197.43 Søyle-ID-plan og fotoinstruks, T197.13 XPS, T197.18 Dype søyler, T197.25 Langsgående stokker, T197.27 Permeabilitet, T197.31–T197.35 VVS og el, T197.37 Radonsperre, T197.39 Havstigning | ingen, kan startes nå |
+| T197.11 Bæreevne under vann | – (bruker det estimerte resultatet fra prøvehullet, AN71) |
+| T197.14 Dype søyler, lastvei | T197.18, T197.42, T197.43 |
+| T197.26 Fundamentenes tilstand | T197.42, T197.43 |
+| T197.28 Murfot | T197.41, T197.42 |
+| T197.44 Tømmeret som er igjen (til CAD-modellen) | T197.43 |
+| T197.12 Gjennomlokking og bøyning | T197.11, T197.14, T197.39 |
+| T197.13 XPS under plata (gjenåpnet) | T197.46 |
+| T197.47 Geometri for skråningen mot kanalen | – |
+| T197.46 Glidning og horisontal stabilitet (gjenåpnet) | T197.47 |
+| T197.19 Fundamentløsning (lukker B1) | T197.11, T197.12, T197.13, T197.14, T197.46 |
+| T197.21 Heistype og trappegang | T197.26, T197.28 |
+| T197.22 Oppstempling | T197.18, T197.19 |
+| T197.23 Understøping | T197.11, T197.28 |
+| T197.24 Delevegger bærende | T197.19 |
+| T197.29 Grunnbrudd og grunnvannssenking | T197.27, T197.28, T197.40 |
+| T197.30 Påslipp av lensevann | T197.27 |
+| T197.38 Rettinger i ISY | T197.19 |
+| T197.06, resten: K-306 heisgrube | T197.19, T197.21 |
+| T197.06, resten: K-307 endeparti av muren | T197.28 |
+| T197.06, resten: K-308 trapperom | T197.21, T197.26, T197.28 |
+| T197.06, resten: K-600 rigg og rekkefølge | T197.22, T197.23 |
+| T197.07–T197.09 sluttleveransene | alle over (og S27) |
+| T197.16 og T197.20 Kontroll av graveplanen (RIB, prosjekteringslederen) | T197.06 (graveplanen og tegningene må være ferdige) |
+| T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
+| Krever andre: T197.15 (lav prioritet) | – |
+
+**Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
 ---
 
@@ -5641,7 +5704,7 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
 - **`prosjektering/kjeller/kilder.md`:**
   - 107 oppføringer: K01–K111, der K90–K93 er modeller og bilder (bare metadata)
   - ny seksjon J med referatene i `referat/` og to lydopptak uten referat
-  - tabell over filer utenfor avgrensningen og filer som mangler på Drive (Byantikvarens svar 05./06.03.2026 og kjellernotatet med sikringsplan må hentes fra e-post)
+  - tabell over filer utenfor avgrensningen og filer som mangler på Drive (kjellernotatet med sikringsplan må hentes fra e-post; Byantikvarens brev 05.03.2026 ble levert av brukeren 2026-12-02 og er transkribert til `bakgrunn/kjeller/2026-03-05_byantikvaren_tilbakemelding_utnyttelse_underetasjen.md`, K112)
 - **`prosjektering/kjeller/avklaringer.md`:**
   - forutsetninger F1–F5: RIB-tegninger, dispensasjon, tillatelser i elva, ingen RIG engasjert, forberedende fase
   - 38 åpne punkter fordelt på nivåer/omfang, konstruksjon, vann/rør/el og entreprise
@@ -5685,23 +5748,199 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
   - mangler i ISY: rigg og drift, utførelsesklasse, drenslag
   - anbefalingen om NS 8405 med enhetspriser og ett ansvar for karet står som innspill under D1, ikke som beslutning
 - **Kontroll:** alle påstander fra reviewene som ble ført som avklart, er kontrollert mot referatene i `referat/` før de ble flyttet til beslutningsloggen. Ingen påstander fra prosjektets folk er svekket.
-- **Gjenstår, venter på brukerens ja:**
-  - R1: feil postnumre i den gamle ISY-konverteringen og `oversikt.md`
-  - R5: rolle i statusmøte 13
+- **Rettet 2026-12-02 etter brukerens ja:**
+  - R1: postene 05.9–05.13 og 05.17–05.26 i `bakgrunn/kjeller/2026-10-19_fg30_beskrivelse_kjeller.md` er hentet på nytt fra PDF-en (`pdftotext -raw`), og `bakgrunn/kjeller/oversikt.md` er rettet
+  - R5: Adnan står nå som SAAHA i `referat/2026-10-20_statusmote_13.md`
+  - forslagene til de andre deloppgavene er godkjent og står som plan
+  - lydopptakene (2026-12-03): opptaket 24.11 er referatført som `referat/2026-11-24_statusmote_14.md`, og kilde- og avklaringslista er oppdatert; opptaket 06.10 gjelder ikke Fjordgata 30 og er ikke referatført
 - **Gamle filer i `leveranser/kjeller/`** (ikke slettet): `plan_v01.md`, `plan_v02.md`, `utkast/agent-A/plan.md`, `utkast/agent-B/plan.md`, `utkast/agent-C/plan.md`, `review_v01/` (adnan, ain, kristian, ole_morten, ole_stenmo, sobstad). `plan_v02.md` er tatt med som kilde i `kilder.md`.
 
 ---
 
-### T197.02 `[ ]` Felles grunnlag og avklaringsliste
+### T197.02 `[x]` Last ned og konverter manglende rammesøknadsdokumenter fra Drive
 
-**Mål:** Teknisk beskrivelse per bygningsdel, mengder, og avklaringslisten ført videre med beslutninger. Detaljeres etter kildekartleggingen.
+**Mål:** Få inn i kildegrunnlaget de dokumentene i Drive-mappa «Rammesøknad» som er relevante for kjelleren, men som ikke er lastet ned. Fillista fra 03.12.2026 ligger i `bakgrunn/2026-12-03_rammesoknad_drive_filliste.md`.
 
+**Krever:** brukerens eksplisitte tillatelse til Drive-tilgang i samtalen der oppgaven utføres (se arbeidsreglene i CLAUDE.md).
 
-**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+**Dokumenter (stier relativt til `Fjordgata 30/Minilager/Rammesøknad/`):**
 
-- **Før start:** avklaringslisten (`prosjektering/kjeller/avklaringer.md`) sendes til Ole Morten og RIB. De punktene som styrer alt annet: gulvkote og høydesystem (A1), kjellerareal (A3), plassering av kjellervegg (A4), natursteinsmurens rolle (B2), fundamentmål (B1) og fuger/seksjonering (B6). Er de ikke avklart ved start, skrives grunnlaget med alternativene side om side og tydelig merket, og ingenting velges på egen hånd.
-- **Avgrensning:** én fil per bygningsdel i `prosjektering/kjeller/beskrivelse/`, med faste ID-er som går igjen i tegninger, mengder og leveranser. Forslag:
-  - G-01 graving og masser
+1. `Tilleggsdokumentasjon (24.09.2026)/F-02 Følgebrev.pdf`: forklarer trolig endringene i tilleggsdokumentasjonen, også at krypkjelleren økte fra 121,8 til 151,6 m². Viktigst.
+2. `F-02 Følgebrev.pdf` (12.05.2026): følgebrevet slik rammesøknaden ble sendt. Repoet har bare utkastet fra 09.02.2026.
+3. `Tilleggsdokumentasjon (24.09.2026)/B-01 Dispensasjonssøknad.pdf`: nyere enn versjonen fra 26.01.2026 i repoet.
+4. `Tilleggsdokumentasjon (24.09.2026)/E-5 - E-8_ Fasade planlagt.pdf`: fasadene viser kjellernivået.
+5. `F-07_Notat-Ventilasjon 10022026.pdf`: lav prioritet, repoet har versjonen fra 09.02.
+6. **Tegninger til `tegninger/`:** versjonene fra 14.08.2026 av `E-16 - E-22_ Planer planlagt.pdf` og `E-25 - E-26_ Snitt planlagt.pdf` fra `Tilleggsdokumentasjon (24.09.2026)/`. I dag ligger bare mai-versjonene der.
+
+**Fremgangsmåte:**
+
+- Legg stiene til i `prosjektering/kjeller/drive_utvalg.txt` og last ned med `uv run scripts/drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt`.
+- Konverter med `pdftotext -layout -enc UTF-8` til `bakgrunn/kjeller/` (eller `bakgrunn/` for dokumenter som gjelder hele rammesøknaden), med `kilde:`, `drive:` og `drive_endret:` i frontmatter.
+- Skannede sider transkriberes fra bilde.
+- Før dokumentene inn i `prosjektering/kjeller/kilder.md`. Oppdater `avklaringer.md` hvis de avklarer noe, f.eks. økningen av krypkjelleren.
+
+**Ferdig når:** dokumentene er lastet ned, konvertert og ført i kildelista, og tegningene ligger i `tegninger/`.
+
+**Estimat:** 10–20 minutter.
+
+**Kobling:** Følger opp T197.01. Utføres før T197.05.
+
+**Berørte filer:**
+
+- Endres: `prosjektering/kjeller/drive_utvalg.txt`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/avklaringer.md`, `TASKS.md`
+- Opprettes: konverteringer i `bakgrunn/kjeller/` eller `bakgrunn/`, PDF-er i `tegninger/`
+
+**Løsning (2026-12-03):**
+
+- **Nedlasting:** fem dokumenter er lagt til i `prosjektering/kjeller/drive_utvalg.txt` og lastet ned med `drive_fetch.py`. Drive-tilgangen ble gitt av brukeren for denne oppgaven.
+- **Konvertert:**
+  - `bakgrunn/2026-09-24_folgebrev_tilleggsdokumentasjon_rammesoknad.md` (F-02, 24.09.2026)
+  - `bakgrunn/2026-08-14_dispensasjonssoknad_revidert.md` (B-01, 14.08.2026)
+  - `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md` (fasadene oppgir NN2000 og «1,7 Nivå -1. etg.»)
+- **Ikke konvertert på nytt:** det sendte følgebrevet fra mai og ventilasjonsnotatet (F-07) har samme tekst som `bakgrunn/2026-02-09_folgebrev_rammesoknad.txt` og `bakgrunn/2026-02-09_notat_ventilasjon.txt`. Bare rekkefølgen i brevhodet er forskjellig.
+- **Tegninger:** `tegninger/2026-08-14_E-16 - E-22_Planer planlagt.pdf` og `tegninger/2026-08-14_E-25 - E-26_Snitt planlagt.pdf` ligger nå ved siden av mai-versjonene. PNG-er av 14.08-versjonene er ikke laget.
+- **Kildelista:** K126–K128 er lagt til, og K116 er oppdatert (den sendte versjonen er lik utkastet). I samme runde ble 13 kjellerrelevante repofiler som manglet, lagt inn som K113–K125.
+- **Avklaringslista:**
+  - Riksantikvarens krav fra 24.09: målsatte tegninger, fire ukers saksbehandling, fylkeskommunen og NIKU (F2).
+  - Kjelleren er bekreftet i NN2000 (A1), og TEK17-anbefalingen om 2,2 m romhøyde er tatt med (A2).
+  - A3, A5, B4, D4 og D13 er supplert.
+  - Valget av betong i ytre søylerekker 02.10.2026 er ført i beslutningsloggen. Byantikvarens spørsmål om en mer reversibel løsning (27.11) står igjen i B13.
+
+---
+
+### T197.03 `[x]` Avklaringsrunde med byggherren – ett spørsmål om gangen
+
+**Mål:** Få avklart det byggherren må ta stilling til, før grunnlaget skrives.
+
+**Arbeidsmåte:** ett konkret spørsmål om gangen. Neste spørsmål bygger på svaret, og byggherren kan be om mer kontekst. Spørsmålene skal handle om prosjekteringen (S15), og det som kan finnes i kildene eller regnes ut, skal ikke spørres om (S19). Svarene føres i «Svar fra byggherre» i `avklaringer.md`.
+
+**Løsning (2026-12-03):**
+
+- **Svar:** S1–S25 er ført i `avklaringer.md`. Svar som avgjorde punkter, står i beslutningsloggen.
+- **Sortering:** alle åpne punkter er sortert i «Sortering av åpne punkter» i `avklaringer.md`. Ingen punkter som byggherren må avgjøre, står igjen.
+- **Oppgaver som oppsto underveis,** og hvor de er flyttet:
+
+| Nr. | Oppgave | Flyttet til |
+|---|---|---|
+| O1, O2, O3, O9 | Graveplan og snitt, terreng mot bunn, gravedybde og koter, fri høyde | T197.04 |
+| O4, O5 | Natursteinsmurens posisjon og bredde, snitt av Fjordgata 32 ved behov | T197.04 |
+| O6 | Rettinger i ISY | T197.05 |
+| O10, O12, O13 | Geotekniske beregninger, vange eller punktfundamenter, tidevannsvindu og støpeetapper | T197.05 |
+| O11 | Byantikvarens spørsmål om reversibel løsning | T197.09 |
+| O14 | Sortering av åpne punkter | utført |
+| O7, O8 | Regel i CLAUDE.md om programmer på maskinen, og «standard»-IFC i utvalget | utført 2026-12-03 (Tillatelser i CLAUDE.md; IFC-modellene står i `drive_utvalg.txt`) |
+
+**Kobling:** Bygger på avklaringslisten fra T197.01.
+
+**Berørte filer:**
+
+- Endres: `prosjektering/kjeller/avklaringer.md`, `TASKS.md`
+
+---
+
+### T197.04 `[x]` Graveplan og snitt med graveomfang til befaringen 14.12
+
+**Mål:** Målsatt graveplan og snitt som viser graveomfanget, klare til befaringen med Riksantikvaren 14.12.2026 (S2, S3). Riksantikvaren krever målsatte tegninger i plan og snitt (svar 24.09.2026).
+
+**Frist:** 14.12.2026.
+
+**Steg:**
+
+1. **Natursteinsmurens posisjon og bredde** (A5) fra dataene, før noen bes om å måle på stedet (S9):
+   - IFC «eksisterende» og «standard» (SAAHA, 29.08.2023)
+   - E-9 og E-16 (plan -1), E-23–E-26 (snitt), fasadene øst og vest (E-1/E-2 og E-5/E-6, mot Fjordgata 28 og 32)
+   - bilder
+   - SAAHAs modell bygger på skanning fra utsiden, så innsiden og bredden kan være antatt (S8). Usikkerheten vises.
+   - snittene av Fjordgata 32 på Drive (`Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/22_81464-1 snitt, nytt.pdf` og `22_81464-6 Snitt.pdf`) lastes ned bare hvis bredden ikke kan bestemmes ellers. Krever ja til Drive.
+2. **Fri høyde** fra ferdig gulv til underkant bjelkelag leses av E-25/E-26 (14.08.2026) og IFC (S13). Tallene 2,20, 2,45 og 3,0 m kontrolleres mot dette.
+3. **Gravedybde og koter** regnes ut fra tallene som finnes: fri høyde, gulv 1,7 (NN2000), såle 45 cm, fundament 40 cm, gulvoppbygging og underkant bjelkelag (S4). Utregningen vises, slik at Ole Morten kan kontrollere den.
+4. **Eksisterende terreng mot planlagt bunn:** det graves bare der terrenget ligger over planlagt bunn. Den ytre delen mot Nidelva trenger lite eller ingen graving (S5). Terrenget hentes fra snittene, IFC og graveplanen fra 2023, og fra dybdene som er målt under gravingen høsten 2026 (statusmøte 14).
+5. **Graveplan** (K-400): utstrekning innenfor natursteinsmuren på E-16 (S5), soner med gravedybde, områder som allerede er gravd ut, og volum regnet fra forskjellen mellom terreng og bunn.
+6. **Snitt** tvers og langs med terreng, planlagt bunn, mur, fundamenter og koter.
+
+**Verktøy og format:** IFC leses med `uv run scripts/ifc_inspect.py`. Tegningene lages som SVG over SAAHAs vektor-PDF (eller PNG), og lenkes fra et Markdown-notat. Alt rendres til PDF til slutt. Formatet kan endres underveis (se `verktoy.md` § 7).
+
+**Ferdig når:** graveplan og snitt er målsatt, med koter i NN2000, viser utstrekning og dybde for gravingen, oppgir volum, og viser kildene og usikkerheten for natursteinsmuren.
+
+**Review:** Ole Morten (stemmer det med originalene og det som er gjort på stedet?), RIB.
+
+**Estimat:** 2–3 timer.
+
+**Kobling:** Første steg i prosjekteringen. Leverer til T197.05 (gravedybde, koter, mur), T197.06 (K-200, K-201, K-400), T197.08 og T197.09. Oppgaven kom fra T197.03 (O1–O5, O9).
+
+**Berørte filer:**
+
+- Opprettes: `prosjektering/kjeller/tegninger/` (K-400 og snitt), notat med utregning av gravedybde og koter, og notat om natursteinsmuren
+- Endres: `prosjektering/kjeller/avklaringer.md`, `prosjektering/kjeller/kilder.md`, `TASKS.md`
+
+**Løsning (2026-12-03):**
+
+- **Tegninger** i `prosjektering/kjeller/tegninger/`, som SVG og PNG (A3):
+  - K-400 graveplan 1:100
+  - K-401 snitt langs 1:100 med detalj ved muren 1:50
+  - K-402 snitt tvers 1:50
+  - Alle lages av `scripts/kjeller_graveplan.py` fra `graveplan_grunnlag.json`, der alle inndata står med kilde. Koter og volum skrives til `graveplan_resultat.json`.
+- **Notater:**
+  - `prosjektering/kjeller/notat_gravedybde_koter.md`: alternativ A og B, oppbygging, vannstander, terreng, volum, usikkerhet og risiko
+  - `prosjektering/kjeller/notat_natursteinsmur.md`: kildene, to tolkninger og hva som må måles
+- **Til befaringen:** `prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`. Ikke docx. PDF-en som ble laget, er slettet etter S29.
+- **Ny kilde:** Kartverkets vannstandsnivåer for Trondheim, hentet ordrett med curl: `bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md` (K129).
+- **Resultater:**
+  - *Gulvnivå:* to alternativer. A følger prosjekteringslederen: fri høyde 2,45 m fra dagens tak og bunn grop/fundament 3,05/3,45 m under tak (+1,35/+0,95). B følger rammesøknaden: gulv +1,70 og oppbygging etter ISY med drenslag, som gir +0,90/+0,50. Tegningene viser B, den største dybden. Valget er ikke tatt.
+  - *Volum:* ca. 350 m³ (A) til 480–530 m³ (B) fast masse på 324 m², fra terrenget før høsten 2026. Det er 3–7 ganger mer enn ISY (130 m³) og B&S-malen (65 m³).
+  - *Terreng:* E-23 (NN2000) brukes som hovedkilde. Den røde stiplete linja i E-25 har samme form, men ligger 0,1–0,2 m høyere.
+  - *Natursteinsmuren:* E-16 og Ole Mortens punktskylinje ligger ca. 0,5–0,9 m nord for akse 4. Skanningen, E-25 og tegningene fra 2023 ligger ca. 2,7 m nord for akse 4. Det mest sannsynlige er en mur på ca. 2 m ved foten. Gravingen går fram til innsiden (E-16).
+  - *Vannstand:* «Normal flo 2,6 / fjære 0,7» i E-25 er over sjøkartnull. I NN2000 er middel høyvann +0,86, så bunnen av gropa ligger i tidevannssonen. A1 er supplert.
+  - *Funn i E-16:* kjelleren i akse E–G krysser murlinja, og heisgruben kolliderer med søylefundamentet i akse C.
+- **Avklaringer:** A1, A2, A5, A6 og A8 er supplert. Feilen i beskrivelsen av E-16-murlinja («A til ca. E») er rettet i to konverteringer i `bakgrunn/kjeller/`.
+- **Docs:** `docs/referanse.md` (scriptet) og `docs/mappestruktur.md` (tegninger/, leveranser/).
+
+**Review-runde 1 (2026-12-03)** med to Opus-agenter i rollene prosjekteringsleder og RIB:
+
+- *Tatt inn:*
+  - Drenslaget inngår i ISY-oppbyggingen (03.8 «Underlag: Drenslag»), så bunnen i B ble +0,90.
+  - Vannstandene er kontrollert mot Kartverket og rettet til NN2000.
+  - Prosjekteringslederens tall står som alternativ A, med samme referanse (dagens tak) som B.
+  - Gravenivået mot Fjordgata (+2,65) er vist i K-401. Retningen i K-402 er rettet til «mot Nidelva», og teksten «terreng før gravingen» i K-400.
+  - Langveggene er beskrevet som natursteinsmur. Søylene i akse 4 kan stå på muren.
+  - Det står nå at Ole Morten mener det er «steinmur helt inn mot gata», og at S8 er byggherrens antakelse.
+  - Dokumentet til Riksantikvaren beskriver graving utenfor og under muren (ISY 03.3, S20, E–G, akse 4), sikringstiltak, det som er gjort høsten 2026 og restdybden. Bastante formuleringer er tonet ned («planlegges bevart»).
+  - Risiko i notatet: midlertidig oppstempling, sikring av sydveggen og langveggene, grunnbrudd og utvasking, oppdrift og arbeidsrom (+130 m³).
+- *Justert:* RIB-reviewerens oppdriftstall bygget på vannstandene over sjøkartnull. De er regnet på nytt i NN2000: heisgruben løftes ved springflo, og plata ved ca. +2,4.
+- *Ikke tatt inn:* at søylene i akse 4 på muren svekker tolkningen om 2 m bredde. De tyder heller på at muren finnes ved v ≈ 19, og det er ført som observasjon og målepunkt.
+
+**Gjenstår (utenfor oppgaven):**
+
+- Ole Morten og RIB må kontrollere utkastet.
+- Byggherren må velge mellom alternativ A og B.
+
+**Endret 2026-12-03 etter S26:** målepunktene i utkastet er erstattet av estimater. Antakelsene AN1–AN21 er ført i `prosjektering/kjeller/antakelser.md`, og utkastet og notatene er oppdatert.
+
+**Endret 2026-12-03 i T197.05:**
+
+- Graveplanen er regnet om etter review av felles grunnlag. Plata på 0,70 m er såle, og bunnen er flat på +0,85.
+- Etter S28 er det bare ett gulvnivå, +1,70. Alternativet med gulv +1,95 kom av en feil antakelse om taket (AN1) og er strøket.
+- Dagens gravenivå er rettet til ca. +1,60.
+- PDF-ene er slettet (S29).
+
+---
+
+### T197.05 `[x]` Felles grunnlag og beregninger
+
+**Mål:** Teknisk beskrivelse per bygningsdel, beregningene som trengs for å bestemme løsningene, og mengder. Grunnlaget er den eneste fasiten som T197.06–T197.09 lages ut fra.
+
+**Grunnlag:**
+
+- Kildelista (`prosjektering/kjeller/kilder.md`) og avklaringslista med byggherrens svar S1–S25 (`prosjektering/kjeller/avklaringer.md`). Sorteringen av åpne punkter der viser hva som skal finnes i kildene og hva som skal regnes ut.
+- Graveplan, gravedybde, koter og natursteinsmuren fra T197.04.
+- ISY-beskrivelsen 19.10.2026 er skjelettet. NS 3420-postene beholdes som referanse.
+
+**Avgrensning:**
+
+- **Hele jobben beskrives,** uavhengig av hvem som utfører hva (S21), og uten kontraktsform eller ansvarsrett (S23, S25).
+- **Fundamentene ut mot kanalen er med** (S20).
+- **Én fil per bygningsdel** i `prosjektering/kjeller/beskrivelse/`, med faste ID-er som går igjen i tegninger, mengder og leveranser:
+  - G-01 graving og masser (inkl. miljøprøver i forarbeidet, S22)
   - G-02 midlertidig sikring og jekking
   - F-01 søylefundamenter
   - F-02 fundamenter mot kanalen
@@ -5711,153 +5950,1700 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
   - V-03 delevegger
   - T-01 fuger, svelleprofil og gjennomføringer
   - K-01 katodisk beskyttelse
-  - R-01 rør
+  - R-01 rør, sluk, tilbakeslag og lensepumpe, fjernvarme
   - E-01 el
   - N-01 natursteinsmur, tømmerkasse og bolverk (det som bevares)
+- **`mengder.md`** regner hver mengde fra tegningsmål med formel og kilde-ID.
 
-  ISY-beskrivelsen 19.10.2026 er skjelettet. NS 3420-postene beholdes som referanse, og feilene som er kjent (avklaringslisten B5, B8, R1) rettes eller merkes. `mengder.md` regner hver mengde fra tegningsmål med formel og kilde-ID.
-- **Ferdig når:**
-  - hvert krav i beskrivelsen har kilde-ID fra `kilder.md` eller viser til et avklaringspunkt
-  - mengdene er avstemt mot ISY, og avvik er forklart
-  - ingen motstrid i kildene er løst uten en logget beslutning
-- **Review:**
-  - faktasjekker (mot `kilder.md` og konverteringene)
-  - RIB (konstruksjon, vanntetthet)
-  - Ole Morten (prosjekteringsleder: versjonsvalg, ingen påstander fra prosjektets folk svekket)
-  - betongentreprenør (kan dette prises?)
-- **Format:** Markdown. Ingen docx før brukeren ber om det.
-- **Estimat:** 60–90 minutter, pluss ventetid på avklaringene.
+**Beregninger** (hver med inndata, kilde og utregning, slik at RIB eller en innleid geotekniker kan kvalitetssikre uten å regne på nytt, S14b):
 
----
+1. **Oppdrift og vanntrykk** på karet ved dimensjonerende vannstand +3,20, og margin for havnivå og stormflo fram mot 2100 (A1, B11). Fra O10.
+2. **Vange eller punktfundamenter:** laster, grunntrykk mot bæreevne, mengder, gravevolum, samvirke med platen mot oppdrift, utførelse i tidevann og gjenbruk av eksisterende fundamenter. Anbefaling (B1, S16). Fra O12.
+3. **Tidevannsvindu og støpeetapper:** tidevann for Trondheim i NN2000 mot kote for underkant plate og fundament, støpetid per etappe, tid før betongen tåler vann, og om plate og vegger støpes samlet eller hver for seg (C5, S17, S18). Fra O13.
+4. **Støpetrykk mot natursteinsmuren** ved ensidig forskaling, ut fra murens bredde og fundamentering fra T197.04 (B2).
+5. **Grovt anslag for innstrømning** i gropa, med forutsetningene oppgitt. Det som trenger inndata fra stedet, listes som konkrete spørsmål, hvert med hvor dataene hentes fra (S14b). Fra O10.
+6. **Eksponerings- og kloridklasse og tetthetskrav** ut fra bruken på E-16 (B5, B12).
 
-### T197.03 `[ ]` Tegningsliste og tegninger
+**Rettinger i ISY som grunnlaget tar hensyn til** (selve ISY rettes av Ole Morten): himmelretninger (langvegger mot øst og vest, S11) og postene og enhetene i B8. Fra O6.
 
-**Mål:** Nummerert tegningsliste med beskrivelse av hver tegning, og de viktigste tegningene laget, slik at de kan erstattes av CAD eller IFC senere. Detaljeres etter kildekartleggingen og verktøyvurderingen.
+**Ferdig når:**
 
+- hvert krav i beskrivelsen har kilde-ID fra `kilder.md`, en beregning, eller viser til et avklaringspunkt
+- hver beregning viser inndata, kilde, metode og resultat
+- mengdene er avstemt mot ISY, og avvik er forklart
+- ingen motstrid i kildene er løst uten en logget beslutning
 
-**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+**Review:** faktasjekker (mot kildene), RIB (konstruksjon, vanntetthet, beregninger), Ole Morten (versjonsvalg, ingen påstander fra prosjektets folk svekket), betongentreprenør (kan dette bygges og prises?).
 
-- **Verktøy** (se `prosjektering/kjeller/verktoy.md`):
-  - SVG med arkitektens vektor-PDF som låst underlag, i målestokk 1:100, laget med `pdftocairo -svg`. Det krever ingen installasjon.
-  - Nye bygningsdeler tegnes i egne lag med samme ID som i beskrivelsen.
-  - IFC brukes bare til å kontrollere nivåer og søyleantall.
-  - DWG og punktsky utsettes. Installasjon av ODA File Converter eller CloudCompare krever brukerens ja.
-- **Tegningsliste** (forslag):
+**Format:** Markdown. Ingen docx før brukeren ber om det.
 
-  | Nr. | Tegning | Underlag |
-  |---|---|---|
-  | K-100 | Plan kjeller, oversikt: akser, natursteinsmur, ny kjellervegg, søyler | E-16 14.08.2026 |
-  | K-101 | Plan fundamenter og bunnplate | E-16, ISY |
-  | K-200 | Snitt tvers | E-25 |
-  | K-201 | Snitt langs | E-26 |
-  | K-300 | Detalj yttervegg og plate mot natursteinsmur | Snittene 28.08.2026 |
-  | K-301 | Søylegjennomføring med svellebånd | ISY |
-  | K-302 | Støpeskjøt, svelleprofil og fugeblikk | ISY |
-  | K-400 | Graveplan med masser og arkeologiske soner | Plan -1 gravning 2023, ISY |
-  | K-500 | Føringer for rør og el i kjelleren | VA- og el-notat |
+**Estimat:** 2–3 timer, fordelt på flere økter.
 
-- **Håndskissen som var planlagt gjort om til SVG:** dekkes av K-300.
-- **Ferdig når:**
-  - tegningslisten er skrevet med formål, underlag og status for hver tegning
-  - K-100, K-200 og K-300 er laget
-  - hver tegning viser hvilken kote, akse og avklaring den bygger på
-- **Avhengigheter:** A1, A4 og A5 i avklaringslisten. Er de ikke avklart, tegnes alternativene på separate lag.
-- **Review:**
-  - Ole Morten (stemmer tegningene med originalene?)
-  - RIB
-  - entreprenør (kan dette bygges og prises?)
-- **Estimat:** 90–120 minutter.
+**Kobling:** Bygger på T197.01, T197.03 og T197.04. T197.06–T197.09 lages ut fra denne.
 
----
+**Berørte filer:**
 
-### T197.04 `[ ]` Anbudsgrunnlag til entreprenør
+- Opprettes: `prosjektering/kjeller/beskrivelse/` (17 filer), `prosjektering/kjeller/mengder.md`, `prosjektering/kjeller/beregninger/` (`beregninger.md`, `inndata.json`, `resultat.json`), `prosjektering/kjeller/antakelser.md`, `scripts/kjeller_beregninger.py`
+- Endres: `prosjektering/kjeller/tegninger/` (graveplan og snitt etter ny løsning), `notat_gravedybde_koter.md`, `notat_natursteinsmur.md`, graveplanen til befaringen (md og pdf), `avklaringer.md`, `docs/referanse.md`, `docs/mappestruktur.md`, `TASKS.md`
 
-**Mål:** Poster med mengder, grensesnitt mot det prosjektet gjør selv, kvalitetskrav, kontrollpunkter, prisskjema og svar på entreprenørenes forbehold. Detaljeres etter kildekartleggingen.
+**Status (2026-12-03): versjon 2 ferdig, review-runde 1 innarbeidet.**
 
+- **Arbeidsmåte etter S26 og S27:**
+  - Ingen mål på stedet. Det som mangler, er estimert fra e-post, referater, bilder og tegninger.
+  - Alle antakelser står i `antakelser.md` (AN1–AN52), med de viktigste først.
+  - Estimatene er ikke egne oppgaver.
+- **Estimater:**
+  - Dagens gravenivå er ca. +1,90 fra v ≈ 3–4 og ca. +2,65 nærmest Fjordgata, som gir ca. 130 m³ fjernet. Massene ligger i en dunge og skal kjøres bort (AN22).
+  - Murens bredde kan ikke bestemmes bedre fra bildene (AN11).
+  - Kartverkets tidevannsprognose for 2027 er hentet til `temp/kartverket/`.
+- **Beregninger** (`beregninger/beregninger.md`, `scripts/kjeller_beregninger.py`):
+  - **Oppdrift:** passive flomåpninger på +2,30 i byggefasen. Ferdig tilstand er OK med 5 etasjer, men marginal hvis 3.–5. etasje tas ned.
+  - **Fundamentering:** punktfundamentene i ISY er for små (utnyttelse 1,46, og 2,37 under vann). Plata som såle holder (58–66 kPa). Anbefalt: plate 0,45 m i A og 0,70 m i B, uten egne fundamenter. Ikke besluttet (B1).
+  - **Tidevann og byggemetode:** bunnen i B ligger på middel høyvann. Arbeid i nippperioder, og gropa kan fylles ved springflo.
+  - **Støpetrykk:** muren belastes ikke. Tapt bakforskaling med XPS-glidesjikt, stagt til innerforskalingen.
+  - **Innstrømning:** 0,1–1 m³/s ved springflo, med spørsmål G1–G9 som trenger data fra stedet.
+  - **Eksponering og tetthet:** XS3, B45 M40, ca. 200 kg/m³ armering, tetthetsklasse 1 eller 2.
+- **Gulvnivå (rettet etter S28):** det er ett gulvnivå, +1,70.
+  - 2,80 m i E-25 går til underkant etasjeskiller. Ole Morten måler fra underkant av bjelkene («taket», ca. +4,10), som gir ca. 2,45 m fri høyde og hans 3,0 og 3,45 m.
+  - Alternativet med gulv +1,95 kom av en feil antakelse (AN1, tak +4,40) og er strøket.
+  - To fundamentløsninger på samme gulv er regnet:
+    - A: ISY-løsningen (prosjekteringslederen), plate 0,45 m og punktfundamenter, bunn +1,10 og fundament +0,70, ca. 430 m³. Plata er for tynn mot oppdrift.
+    - B: plate 0,70 m som såle, flat bunn +0,85, ca. 460–510 m³.
+  - Dagens gravenivå er rettet til ca. +1,60, og ca. 200 m³ er fjernet (AN22).
 
-**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+  Drenslag og sand er erstattet av renseskikt av betong (AN44).
+- **Beskrivelse** per bygningsdel: A-01, G-01–G-03, F-01, F-02, P-01, V-01–V-04, T-01, K-01, R-01, E-01, N-01, med kilder og avvik mot ISY. `mengder.md` har formel og kilde per post.
+- **Graveplanen** (tegninger, notat og utkast til befaringen) er regnet om etter løsningen. Bunnen er flat (+0,85 i B) uten fundamentgroper. PDF-ene er slettet (S29).
 
-- **Innhold:**
-  - orientering og omfang
-  - grensesnittabell mot eget team (hva entreprenøren gjør, hva prosjektet gjør selv)
-  - kontraktsform: byggherren må avgjøre avklaringspunkt D1 først
-  - postliste etter NS 3420 med mengder fra `mengder.md`
-  - regulerbare poster der mengden avhenger av dispensasjon eller arkeologi (graving, arbeid i vann)
-  - opsjoner, f.eks. heisgrube
-  - timepriser og satser for maskiner, som rammeavtalen med B&S mangler
-  - kvalitetskrav og kontrollplan (betongkontroll, armeringskontroll før støp, tetthet)
-  - HMS og koordinering
-  - framdrift tilpasset tidevann
-  - svar på forbeholdene fra B&S
-- **Prisskjema:** Markdown-tabell. xlsx lages bare hvis brukeren ber om det.
-- **Forutsetninger:** RIB-tegninger og dispensasjon (F1 og F2) står som forbehold i grunnlaget. Postene de påvirker merkes regulerbare. Søbstad bes om enhetspriser i stedet for rundsummer.
-- **Ferdig når:**
-  - alle poster har mengde (eller er merket regulerbar) og viser til en bygningsdel-ID
-  - alle kjente forbehold er besvart
-  - et kalkulatør-review finner ingen post som krever påslag for usikkerhet, uten at posten er merket som forutsetning
-- **Review:**
-  - entreprenør/kalkulatør (grunn og betong)
-  - totalentreprenør (B&S, koordinering)
-  - Ole Morten
-  - byggherre (kontrakt og risiko)
-- **Estimat:** 90–120 minutter.
+**Review-runde 1 (2026-12-03)** med fire Opus-agenter som bare ga tilbakemelding: faktasjekker, RIB, prosjekteringsleder og betongentreprenør.
 
----
+- *Tatt inn, faktasjekker:*
+  - ISY 05.15 hører til søylefundamentene og var telt dobbelt i F-02.
+  - Utvidelsen i akse E–G (23,5 m²) manglet i platearealet.
+  - Antall gjennomføringer og flere datoer og kilder var feil (03.1/05.2, 05.27, e-post 07.11, 13.11, 27.10/29.10, K40, K11, K14).
+  - Kartverkets øvre estimat +3,35 er tatt med.
+  - ISY 05.26 og 05.12 er tatt med.
+- *Tatt inn, RIB:*
+  - Bæreevnen er satt til 80 kPa under vann, og største søylefelt er 14 m².
+  - Oppdriften er regnet med byggets last bare gjennom søylefeltene (288 m²), med flomåpninger og med Kartverkets øvre estimat.
+  - Permeabiliteten er satt til 10⁻³–10⁻² langs hele omkretsen.
+  - G7–G9 er lagt til.
+  - Gradienten i veggen, ca. 200 kg/m³ armering, lavvarmebetong og trykkfast XPS er tatt med.
+  - Alle støpeskjøter, også ved +2,90, tettes.
+  - Vanntette stag og plugging av åpninger er lagt til.
+  - Støpetrykket er løst uten å belaste muren.
+- *Tatt inn, prosjekteringsleder:*
+  - Drenslag er erstattet av renseskikt.
+  - Vangen er for smal. Fundamenteringen er beregnet på nytt, og F-01 sier nå at valget ikke er tatt, med begge alternativene beskrevet.
+  - Veggene er delt per strekning (mot elva, langvegger, Fjordgata ensidig i full høyde, frie vegger i E–G).
+  - Steinene langs muren er en beslutning som tas med RIB.
+  - Grensen for gravingen høsten 2026 er satt til v 3–4, og dungen skal transporteres.
+  - Lagt til: støttene nærmest Fjordgata, stålsøylene, gulvåsen, trappegangen (V-04), riving (G-03), prøvesjakt og oppdrift med bare 2 etasjer.
+  - Statusen for antakelsene er ajourført, og de viktigste står først.
+- *Tatt inn, entreprenør:*
+  - Rigg og drift er lagt til (A-01): tilkomst, transport, stasjonær pumpe, billass, lensing, vinter og kontroll.
+  - Armeringen er oppgitt i kg.
+  - Transport er oppgitt i løs m³ og tonn.
+  - Manglende poster er lagt til, og arbeidsrom står som opsjon.
+  - Tykk plate i stedet for vange, drenslag og sand er tatt med i alternativ B.
+  - Heis med lav grube og understøping eller berm mot Fjordgata er lagt til.
+- *Ikke tatt inn:*
+  - To ekstra kolonner i antakelsesregisteret («kontrolleres av» og «hvordan»). En liste over de viktigste antakelsene dekker behovet nå.
+  - Ansvarsdeling mellom byggherre og entreprenør ligger utenfor grunnlaget (S23).
 
-### T197.05 `[ ]` Arbeidsbeskrivelse for eget team
+**Avsluttet 2026-12-03:**
 
-**Mål:** Steg for steg per fase, med sjekklister, stoppunkter for kontroll og bestilling av betong og utstyr, skrevet for folk som ikke er betongfagfolk. Detaljeres etter kildekartleggingen.
-
-
-**Forslag fra kildekartleggingen** (ikke godkjent ennå):
-
-- **Faser:**
-  - 0 forberedelse og HMS
-  - 1 rydding og kapping. Bærende tømmer kappes ikke uten en sikringsplan signert av RIB.
-  - 2 graving og masser, med arkeolog der det kreves
-  - 3 fundamenter
-  - 4 drenslag, XPS og radon-/fuktsperre
-  - 5 armering, sammen med innleid betongekspert
-  - 6 støp av bunnplate
-  - 7 vegger
-  - 8 rør og el
-- **Hver fase har:**
-  - sjekkliste
-  - stoppunkter med hvem som godkjenner
-  - bestillinger med ledetid (betong, pumpe, armering, utstyrsleie)
-  - tidevannsvindu
-- **Erfaringer:** fra dugnadsloggen høsten 2026 (rydding, kapping, masseuttak med russegrupper) tas med.
-- **Skrives for** folk som ikke er betongfagfolk.
-- **Ferdig når:**
-  - hver fase kan utføres med beskrivelsen og tegningene alene
-  - alle stoppunkter har en navngitt rolle
-  - grensesnittet mot anbudsgrunnlaget er det samme som i grensesnittabellen der
-- **Review:**
-  - utførende i eget team
-  - betongekspert
-  - HMS
-  - Ole Morten
-- **Estimat:** 60–90 minutter.
+- **Deleveggene** er lest av E-16 (vektor-PDF): ca. 50 m svarte vegger på 0,20 m inne i kjelleren, 141 m² ved 2,80 m høyde (mot ca. 126 m² i ISY 05.9 og 05.17). Lagercellene er lettvegger (AN53). Mengdene er oppdatert i `mengder.md` V-03, og beskrivelsen i V-03.
+- **Trappegangen:** trapperommet er 27,8 m² (E-16: 28,2 m²) og har dør inn til kjelleren på +1,70. Det må være en del av karet (AN54).
+  - Stripefundamentene fra 1983 under rommet (topp ca. +1,05–1,35) kan trolig bære plata. RIB avklarer det.
+  - Rommet mot akse 1 er antatt å ligge over flomnivå (AN55).
+  - Mengdene står i `mengder.md` V-04 og beskrivelsen i V-04. Merkingen i K-400 er oppdatert. A9 er supplert.
+- **Ferdigkriteriene:**
+  - Hvert krav i beskrivelsen har kilde-ID, beregning, antakelse (AN1–AN56) eller avklaringspunkt.
+  - Hver beregning viser inndata, kilde, metode og resultat.
+  - Mengdene er avstemt mot ISY, og avvik er forklart i `mengder.md`.
+  - Motstrid er løst med logget beslutning (S28) eller ført som avklaringspunkt.
+- **Etter byggherrens ønske** tas review-runde 2 samlet når T197.06 er ferdig. Fundamenteringen avklares i T197.10, og grunnlaget bruker plate som såle som antakelse (AN45).
 
 ---
 
-### T197.06 `[ ]` Beskrivelse av den ferdige kjelleren til myndighetene
+### T197.06 `[ ]` Tegningsliste og tegninger
 
-**Mål:** Kort beskrivelse til brannvesen, Byantikvaren og Riksantikvaren av hva som bevares, hva som er nytt, og egenskaper for brann og fukt. Detaljeres etter kildekartleggingen.
+**Mål:** Nummerert tegningsliste med formål, underlag og status for hver tegning, og tegningene laget slik at de kan erstattes av CAD eller IFC senere. Graveplan og snitt med graveomfang lages i T197.04.
 
-**Forslag fra kildekartleggingen** (ikke godkjent ennå):
+**Verktøy** (se `prosjektering/kjeller/verktoy.md`):
 
-- **Form:** 2–4 sider til brannvesen, Byantikvaren og Riksantikvaren.
-- **Innhold:**
-  - hva som bevares: natursteinsmur, tverrgående tømmerstokker og bolverk, etter avgjørelsen i B2 og B3
-  - hva som er nytt: vanntett betongkjeller, fundamenter og plate
-  - graveomfang sammenlignet med dispensasjonen (A6)
-  - brann: ubrennbar betongkonstruksjon, mot brannkonseptet
-  - fukt: vanntett betong, radon- og fuktsperre, flomnivå (A1)
-- **Avhenger av** A1, A4, A6, B2 og B3 i avklaringslisten og av det felles grunnlaget.
-- **Ferdig når:** hver påstand viser til grunnlaget og ingen åpen avklaring er framstilt som avgjort.
-- **Review:**
-  - Byantikvaren
-  - Riksantikvaren
-  - brannrådgiver
-- **Estimat:** 30–45 minutter.
+- SVG med arkitektens vektor-PDF som låst underlag i målestokk 1:100, laget med `pdftocairo -svg`. Ingen installasjon.
+- Nye bygningsdeler tegnes i egne lag med samme ID som i beskrivelsen (T197.05).
+- IFC brukes til å kontrollere nivåer, mål og søyleantall. Punktskyen brukes ikke (S7).
+
+**Tegningsliste:**
+
+| Nr. | Tegning | Underlag |
+|---|---|---|
+| K-100 | Plan kjeller, oversikt: akser, natursteinsmur, søyler, rom | E-16 14.08.2026 |
+| K-101 | Plan fundamenter og bunnplate | E-16, T197.05 |
+| K-200 | Snitt tvers | E-25, T197.04 |
+| K-201 | Snitt langs | E-26, T197.04 |
+| K-300 | Detalj yttervegg og plate mot natursteinsmur | Snittene 28.08.2026 |
+| K-301 | Søylegjennomføring med svellebånd | ISY |
+| K-302 | Støpeskjøt, svelleprofil og fugeblikk | ISY |
+| K-303 | Fundament mot kanalen | ISY 05.18/05.24, T197.05 |
+| K-400 | Graveplan med graveomfang og masser | Lages i T197.04 |
+| K-500 | Føringer for rør, el og fjernvarme, sluk og pumpekum | VA- og el-notat, T197.05 |
+
+**Ferdig når:** tegningslisten er komplett, alle tegningene er laget, og hver tegning viser kote, akse og hvilke avklaringer og beregninger den bygger på.
+
+**Review:** Ole Morten (stemmer tegningene med originalene?), RIB, entreprenør (kan dette bygges og prises?).
+
+**Estimat:** 90–120 minutter.
+
+**Kobling:** Bygger på T197.05 og T197.04.
+
+**Berørte filer:**
+
+- Opprettes: `prosjektering/kjeller/tegninger/tegningsliste.md`, `tegninger_grunnlag.json`, K-100, K-101, K-200, K-201, K-300–K-305 og K-500 (SVG og PNG), `scripts/kjeller_tegninger.py`
+- Endres: `prosjektering/kjeller/beskrivelse/` (A-01, F-01, G-01, G-02, N-01, P-01, T-01, V-01, V-02, V-04), `mengder.md`, `antakelser.md` (AN57–AN61), `beregninger/beregninger.md` og `inndata.json`, `scripts/kjeller_graveplan.py` (K-400: trapperom), `docs/referanse.md`, `docs/mappestruktur.md`, `TASKS.md`
+
+**Status (2026-12-03): versjon 2 av tegningene ferdig, review-runde innarbeidet. Fire detaljer og riggplanen gjenstår.**
+
+- **Tegningene:**
+  - Laget med `scripts/kjeller_tegninger.py`, med samme metode som graveplanen.
+  - Datafil med kilder (`tegninger_grunnlag.json`). E-16 ligger som låst, lys bakgrunn i 1:100. Bygningsdelene er i egne lag med ID som i beskrivelsen.
+  - SVG og PNG, ingen PDF (S29).
+- **Tegningslista** har nummer, formål, underlag, antakelser og avklaringer per tegning.
+- **Endringer mot planen:**
+  - Snittene med graveomfang heter K-401 og K-402.
+  - K-200 og K-201 er snitt av den ferdige konstruksjonen.
+  - K-304 (topp vegg mot bjelkelaget, etter K03/K04) og K-305 (sydveggen mot Fjordgata) er nye.
+- **Review** (2026-12-03) med tre Opus-agenter i rollene prosjekteringsleder, RIB og entreprenør. Den dekket både tegningene og grunnlaget, og var samtidig den review-runden for felles grunnlag som ble utsatt.
+  - *Tatt inn:*
+    - K-301 viser lastveien inn i plata: søyle på fotplate, eller innstøpt med dybler. Tresøyler skiftes.
+    - XPS og bakforskaling går fra renseskiktet, så plata ikke støpes mot tørrmuren. Membranen har oppbrett.
+    - Veggene støpes i én høyde til dekket, uten skjøt ved +2,90 under +3,20. Spalten mot dekket fylles via støpehull eller injeksjon.
+    - Flomåpningen har hylse og rist.
+    - Muren i K-300 er ca. 2,1 m med fot +0,3 (AN11, AN12).
+    - Nye detaljer: sydveggen (K-305, AN61) og topp vegg mot bjelkelaget med vektergang, kappede bjelker, klimaskille og jernstag (K-304). Jernstagene er RIBs utsagn på befaringen 01.10.2026.
+    - På K-101: målkjeder, pumpekum, banketter mot kanalen, vangen som tredje alternativ, merket konflikt mellom søyle og heisgrube, og task-ID fjernet fra tegningsteksten.
+    - K-200: bunnen av heisgruben, betongveggen fra 1983 i vest og overlappende påskrifter.
+    - K-500: gjennomføringer over +3,20 der det går.
+    - Pumpekapasitet 20–25 m³/t med to pumper, og XPS festes i gropa som kan fylles (AN31, P-01).
+    - Antall billass er rettet til ca. 60. Dungen er 200 m³ overalt.
+    - Trapperommet fylles gjennom døra i byggefasen, og utstøpingen gjøres under vann.
+    - Endepartiet av muren er nevnt i N-01.
+    - AN37 og AN41 er rettet.
+  - *Ikke tatt inn:*
+    - Ensidig forskaling av V-02 langs langveggene. Vektergangen mellom ny vegg og laftevegg gir plass til tosidig forskaling (AN60, K03).
+    - Plassering av vertikale skjøter og utsparinger for sluk. Det venter til fundamenteringen og rørføringene er avklart.
+    - Rigg- og rekkefølgeplan. Den er ført som K-600 i lista og hører til anbudsgrunnlaget.
+- **Gjenstår for at tegningene er komplette** (tegningslista): K-306 heisgrube, K-307 endeparti av muren, K-308 trapperom og K-600 rigg og rekkefølge. De tegnes først når deloppgavene de avhenger av, er løst (avhengighetstabellen under T197).
+
+---
+
+### T197.07 `[ ]` Anbudsgrunnlag
+
+**Mål:** Underlag som en utførende kan prise grunn- og betongarbeidet etter uten mange avklaringsspørsmål og uten påslag for usikkerhet. Kontraktsform og forhandling ligger utenfor (S23).
+
+**Innhold:**
+
+- orientering og omfang (hele jobben, inkl. fundamentene mot kanalen)
+- postliste etter NS 3420 med mengder fra `mengder.md`, hver post med bygningsdel-ID
+- regulerbare poster der mengden avhenger av dispensasjon eller funn (graving, arbeid i vann)
+- opsjoner, f.eks. heisgrube og pumpekum
+- kvalitetskrav og kontrollplan (betongkontroll, armeringskontroll før støp, tetthet)
+- framdrift tilpasset tidevann og støpeetapper (T197.05)
+- prisskjema som Markdown-tabell (xlsx bare hvis brukeren ber om det)
+- grensesnittabell mot eget team: lages til slutt, når byggherren har tatt stilling til grensesnittet (S21)
+
+**Ferdig når:** alle poster har mengde eller er merket regulerbar, og et review fra en kalkulatør finner ingen post som krever påslag for usikkerhet uten at den er merket som forutsetning.
+
+**Review:** entreprenør/kalkulatør (grunn og betong), Ole Morten.
+
+**Estimat:** 90–120 minutter.
+
+**Kobling:** Lages ut fra T197.05 og T197.06. Kan lages parallelt med T197.08.
+
+---
+
+### T197.08 `[ ]` Arbeidsbeskrivelse for eget team
+
+**Mål:** Steg for steg per fase, med sjekklister, stoppunkter for kontroll og bestilling av betong og utstyr, skrevet for folk som ikke er betongfagfolk.
+
+**Faser:**
+
+- 0 forberedelse, HMS og miljøprøver av massene (S22)
+- 1 rydding og kapping. Bærende tømmer kappes ikke uten RIB-godkjenning.
+- 2 graving og masser etter graveplanen (T197.04), med stopp ved funn
+- 3 fundamenter, også mot kanalen
+- 4 drenslag, XPS og radon-/fuktsperre
+- 5 armering, sammen med innleid betongekspert
+- 6 støp av bunnplate i tidevannsvinduet
+- 7 vegger
+- 8 rør, el og fjernvarme
+
+**Hver fase har:** sjekkliste, stoppunkter med hvilken rolle som godkjenner, bestillinger med ledetid (betong, pumpe, armering, utstyrsleie), tidevannsvindu og mannskapsbehov (antall og kompetanse). Byggeplasskoordinatoren har ansvaret for koordinering og HMS (S24).
+
+**Erfaringer:** fra dugnadsloggen og statusmøtene høsten 2026 (rydding, kapping, masseuttak med russegrupper) tas med.
+
+**Ferdig når:** hver fase kan utføres med beskrivelsen og tegningene alene, og alle stoppunkter har en rolle.
+
+**Review:** utførende i eget team, betongekspert, HMS, Ole Morten.
+
+**Estimat:** 60–90 minutter.
+
+**Kobling:** Lages ut fra T197.05, T197.06 og T197.04. Kan lages parallelt med T197.07.
+
+---
+
+### T197.09 `[ ]` Beskrivelse av den ferdige kjelleren til myndighetene
+
+**Mål:** Kort beskrivelse til brannvesen, Byantikvaren og Riksantikvaren av hva som bevares, hva som er nytt, og egenskaper for brann og fukt.
+
+**Innhold:**
+
+- hva som bevares: natursteinsmur, tømmerkasse og bolverk (N-01)
+- hva som er nytt: vanntett betongkjeller, fundamenter (også mot kanalen) og plate
+- graveomfang fra T197.04
+- brann: ubrennbar betongkonstruksjon, mot brannkonseptet
+- fukt og flom: vanntett kar under flomnivå, dimensjonert for vannstand +3,20, med margin for havstigning (T197.05)
+- svar på Byantikvarens spørsmål 27.11 om en mer reversibel kjellerløsning (S15, fra O11)
+
+**Ferdig når:** hver påstand viser til grunnlaget, og ingen åpen avklaring er framstilt som avgjort.
+
+**Review:** Byantikvaren, Riksantikvaren, brannrådgiver.
+
+**Estimat:** 30–45 minutter.
+
+**Kobling:** Lages til slutt, ut fra T197.05, T197.06 og T197.04.
+
+
+---
+
+### T197.10 `[x]` Avklare fundamentering av søylene i kjelleren
+
+**Mål:** Et beslutningsnotat om hvordan søylelastene skal føres ned i grunnen, som RIB og prosjekteringslederen kan kontrollere og byggherren kan godkjenne (B1). Byggherren har ingen forutsetning for å mene noe om valget (2026-12-03). Det skal derfor utredes til en anbefaling som fagfolk har kontrollert.
+
+**Alternativer:**
+
+1. Bunnplate som stiv såle, 0,70 m (anbefalt i beregningene)
+2. Punktfundamenter, eller forsterkning under hver søyle, med plate 0,45 m (ISY og prosjekteringslederen)
+3. Vange, en stripe under søylerekkene i ett med gulvet, «slik det er gjort ytterst mot kanalen» (Kristian, statusmøte 14)
+
+**Grunnlag:** beregningene i felles grunnlag (`prosjektering/kjeller/beregninger/beregninger.md` § 1 og 2) og antakelsene AN28 (bæreevne under vann), AN45 (platetykkelse), AN46 (byggets last) og AN25 (antall etasjer). RIB-notatene 13.06.2025 og 10.02.2026. Hvilke søyler går dypere enn bunnen (G4), og hvor står søylene i akse 4 mot muren (AN11)?
+
+**Steg:**
+
+1. **Sammenstille de tre alternativene** med:
+   - bæreevne
+   - oppdrift
+   - gjennomlokking og bøyning (grovt)
+   - gravevolum og graving under middel høyvann
+   - utførelse i tidevann
+   - betong- og armeringsmengder
+   - gjenbruk av søyler og fundamenter som finnes
+2. **Spørsmål til prosjekteringslederen og RIB:** bare det som ikke kan finnes i kildene eller regnes ut (S19), som bæreevne under vann og kravet til kontroll.
+3. **Anbefaling** med begrunnelse.
+
+**Ferdig når:** notatet er skrevet, og spørsmålene til RIB og prosjekteringslederen er formulert. Selve kontrollen gjøres av RIB etter byggherrens bestilling (S14b).
+
+**Avgrensning:** ingen mål på stedet (S26). Blokkerer ikke tegningene i T197.06, som bruker plate som såle som antakelse (AN45).
+
+**Estimat:** 30–45 minutter.
+
+**Kobling:** Bygger på T197.05. Oppstod i T197.05 etter byggherrens svar 2026-12-03.
+
+**Berørte filer:**
+
+- Opprettes: `prosjektering/kjeller/notat_fundamentering.md`
+- Endres: `prosjektering/kjeller/avklaringer.md` (B1), `prosjektering/kjeller/antakelser.md`, `TASKS.md`
+
+**Løsning (2026-12-03):**
+
+- **`prosjektering/kjeller/notat_fundamentering.md`** sammenligner tre alternativer:
+  - plate 0,70 m som såle
+  - punktfundamenter etter ISY med plate 0,45 m
+  - vange med plate 0,45 m
+
+  Sammenligningen dekker bæreevne (80 og 130 kPa), følsomhet for bæreevnen, gjennomlokking og bøyning (overslag), oppdrift (5 og 2 etasjer, +3,20 og +3,35), betong, graving, graving under middel høyvann, støpeetapper, gjenbruk av dype søyler, konflikt med heisgruben og gravedybde.
+- **Funn:**
+  - Alle tre kan gjennomføres, og mengdene er like innenfor ±10 %.
+  - Punktfundamentene i ISY er for små.
+  - Plata på 0,45 m holder mot oppdrift bare sammen med fundamenter eller vange. Det er rettet i beregningene, F-01, notatet om gravedybde og AN45.
+- **Anbefaling:** plate 0,70 m som såle. Den er minst følsom for bæreevne under vann, krever ingen graving under middel høyvann, kan støpes i én etappe og kolliderer ikke med heisgruben. Vange holdes åpent hvis RIB eller Riksantikvaren vil begrense gravedybden.
+- **Spørsmål:** fem til RIB (bæreevne under vann, gjennomlokking og bøyning, XPS, dype søyler, kontroll) og tre til prosjekteringslederen (søyleoppmålingen 21.10, dype søyler, erstatning av ISY 05.1, 05.11, 05.15 og 05.29).
+- **B1** står som åpen med anbefaling, og venter på svar. Byggherren godkjenner etterpå.
+
+
+---
+
+### T197.11 `[x]` Bæreevne under vannspeilet
+
+**Spørsmål:** Hvilken bæreevne gjelder under vannspeilet på bunn grop (+0,85), i fyllmasser og løs sand? Er 80 kPa konservativt nok for en stiv plate?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): 60–100 kPa. Med RIBs jordparametre (løs sand, φ 33°, γ 17 kN/m³, RIB 13.06.2025) og neddykket tyngde (γ' ca. 9) blir bæreevnen omtrent halvert, mot 101–132 kPa over vann. RIB vil trolig skrive at grunnen bør verifiseres av en geotekniker (G5). Sikkerhet: middels.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN28 (80 kPa under vann). Jordparametrene fra grunnforholdene (AN65) og det estimerte resultatet fra prøvehullet (AN71).
+
+**Hvis resultatet blir et annet:** Plate som såle (66 kPa) holder ned til ca. 70 kPa. Ved lavere bæreevne trengs tykkere plate eller fortykkelser under søylene. Punktfundamenter og vange (alternativ 2 og 3) blir større.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 20–30 minutter (gitt i chatten).
+
+**Status:** ferdig 2026-12-04. RIB og geotekniker kontrollerer.
+
+**Kobling:** Avhenger av: T197.40. Bygger på T197.10, T197.40 og det estimerte resultatet fra prøvehullet (AN71), som byggherren besluttet 2026-12-04. Prøvehullet (T197.41) venter vi ikke på. Det kontrollerer estimatet etterpå. Leverer til T197.12 og T197.19.
+
+**Berørte filer:** `prosjektering/kjeller/antakelser.md` (AN28), `beregninger/beregninger.md` § 2, `notat_fundamentering.md`
+
+**Tidsbruk:** ca. 2 minutter etter klokka, 11:51–11:53.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_baereevne.md`.
+
+- **RIBs 101–132 kPa** er regnet med Janbus effektivspenningsmetode med grunnvann 2 m over fundamentet. Tallene gjelder allerede under vann, og halveringen til 80 kPa (AN28) var dobbelttelling. Metoden her reproduserer RIBs 124 kPa innenfor 2 %.
+- **Plata som såle** har ca. 180–650 kPa for hele plata, og minst ca. 250 kPa lokalt under søylene med plata rundt som last. Det er regnet med fire parametersett for fyllet (friksjonsvinkel 28–33°, attraksjon 0–5 kPa, neddykket tyngde 5–8). Utnyttelsen er 0,10–0,37, og bæreevnen er ikke dimensjonerende. Lokale topper under søylene er ca. 10–20 kPa (plate på elastisk underlag).
+- **Punktfundamenter og vange** på +0,85 har bare 18–50 kPa i fyllmasse uten attraksjon. Det styrker valget av plate som såle.
+- **Leirlaget** 1–4 m under bunnen er det som er usikkert. Nettolasten øker med ca. 15–25 kPa, og det gir grovt 20–70 mm setning over tid. En totalsondering med CPTU i kjelleren anbefales.
+- **Oppdatert:** `antakelser.md` (AN28 erstattet, ny AN72), `beregninger/beregninger.md` (§ 2 og G5) og `notat_fundamentering.md` (bæreevnen og spørsmål 1).
+
+
+---
+
+### T197.12 `[ ]` Gjennomlokking og bøyning i plata som såle
+
+**Spørsmål:** Godtar RIB plate 0,70 m som såle med de grove kontrollene for gjennomlokking og bøyning, eller trengs lokale fortykkelser under de største søylene (758 kN)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Godtatt. Gjennomlokking har utnyttelse ca. 0,3, og bøyningen (ca. 500 mm²/m) dekkes av rissarmeringen (`notat_fundamentering.md` § 2). RIB vil trolig be om en beregning av plata på elastisk underlag og lokal tilleggsarmering ved søylene. Sikkerhet: høy.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN45. Ekstra armering ved søylene er ikke regnet inn i mengdene.
+
+**Hvis resultatet blir et annet:** Fortykkelser under søylene gir groper under +0,85 (graving under middel høyvann) og endrer K-101, K-301 og mengdene.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.11, T197.14, T197.39. Bygger på T197.10 og T197.11.
+
+**Berørte filer:** `notat_fundamentering.md`, `mengder.md` (P-01), K-101, K-301
+
+---
+
+### T197.13 `[~]` XPS under plata
+
+**Spørsmål:** Skal XPS ligge under en plate som er såle? Hvis ja: hvilken trykkfasthet, og hvordan håndteres kryp?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): XPS sløyfes, eller XPS 500 med kontroll av kryp. RIB vil trolig foretrekke å sløyfe den. Kjelleren er uklimatisert krypkjeller og lager, isolasjonen gir liten nytte, og den kompliserer bæringen og arbeidet i tidevann. Sikkerhet: middels. Det avhenger av energikrav og om rommene skal varmes opp.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN49 (XPS 500/700 beholdes). AN62 er forventningen om at den sløyfes.
+
+**Hvis resultatet blir et annet:** Sløyfes XPS-en, hever bunn grop seg til +0,90 (ca. −15 m³ graving), mengden XPS faller bort (P-01), og K-101, K-200, K-300 og K-301 justeres. Kantisolasjon mot veggene beholdes.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 10–15 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** gjenåpnet 2026-12-04 (andre gang). 50 mm XPS er vurdert bare på energi, Enova, trykk og kryp. Glidning er ikke vurdert. XPS og membran under plata gir en glideflate med lav friksjon (grovt 0,2–0,4 mot 0,6–0,7 rett på renseskikt), og karet kan gli ved stormflo. Avgjøres etter glidningsvurderingen.
+
+**Kobling:** Avhenger av: T197.46. Bygger på T197.10. Glidningen avgjør om XPS og membran kan ligge under plata, eller må flyttes over den.
+
+**Berørte filer:** `antakelser.md` (AN49, AN62), `mengder.md` (P-01), `beskrivelse/P-01_bunnplate.md`, tegningene
+
+**Tidsbruk:** ca. 2 minutter etter klokka, 09:59–10:01. Inkluderer nedlasting av TEK17 § 14-1 og § 14-3.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_xps.md`.
+
+- **TEK17 lastet ned ordrett:** `bakgrunn/lovverk/tek17_14-1_energi_generelle_krav.md` og `tek17_14-3_minimumsniva_energieffektivitet.md`. § 14-1 fjerde ledd unntar deler av en bygning med lav innetemperatur når energibehovet er forsvarlig. § 14-3 har U ≤ 0,18 for gulv på grunn.
+- **Kjelleren holder ca. 10 °C** ifølge energikartleggingen (AN68).
+- **Overslag (NS-EN ISO 13370):** gulvet har U ca. 0,53 uten XPS og ca. 0,28 med 50 mm. Varmetapet er ca. 7 000 og 3 800 kWh/år. 50 mm oppfyller ikke 0,18, som krever ca. 110 mm. Trykk og kryp er uproblematisk (66 kPa mot ca. 180 kPa langtid).
+- **Anbefaling: XPS under plata sløyfes.** Kantisolasjonen og den tapte bakforskalingen mot muren beholdes.
+- **Følger:** bunn grop kan heves til ca. +0,90 (ca. −15 m³). Tegningene og graveplanen beholder +0,85 til fundamentløsningen er besluttet. Energikartleggingen forutsetter TEK17-minstekrav for kjelleren og bør rettes (Enova-sporet).
+- **Oppdatert:** `antakelser.md` (AN49 erstattet, AN62 bekreftet, ny AN68), `mengder.md` (P-01) og `beskrivelse/P-01`.
+
+**Gjenåpnet 2026-12-04:** byggherren pekte på at overslaget viser at XPS lønner seg i et 30-årsperspektiv, og at det kan påvirke Enova-støtten. Det stemmer, og notatet tok ikke hensyn til det.
+
+- Besparelsen er ca. 3 000–3 500 kWh/år. Med ca. 1 kr/kWh blir det ca. 90 000–100 000 kr over 30 år, mot en investering på ca. 50 000–90 000 kr, og kjelleren skal stå i ca. 100 år (AN63). «Tilbakebetalingstiden er lang» var feil vurdert.
+- Grunnvannsstrøm øker varmetapet og gjør isolasjonen mer verdt. Det er ikke regnet med.
+- Energikartleggingen til Enova forutsetter at kjelleren isoleres etter minstekravene i TEK17. Uten isolasjon blir energiberegningen dårligere, og det kan påvirke støtten.
+- Ny vurdering: 50 mm mot ca. 100–150 mm (minimumsnivået), med kostnad, energi over levetiden, Enova og utførelse i tidevann. Grunnlaget beholder XPS (AN49) til den er gjort.
+
+**Ny vurdering, estimat:** 20–30 minutter. **Tidsbruk:** ca. 1 minutter etter klokka, 10:59–11:00.
+
+**Løsning etter ny vurdering (2026-12-04):** `prosjektering/kjeller/notat_xps.md` er skrevet om.
+
+- **Regnet for 0, 50, 100, 150 og 200 mm** og for kantisolasjon alene (NS-EN ISO 13370), med energi, investering, ekstra graving og nåverdi over 30 og 100 år (AN70).
+- **50 mm** gir ca. 3 400 kWh/år og er omtrent i balanse over 100 år (−6 000 kr). Med grunnvannsstrøm eller pris over 1,0 kr/kWh blir den lønnsom. 100–150 mm har klart negativ nåverdi og gjør gropa dypere under middel høyvann.
+- **Enova:** referansebygget forutsetter U ≤ 0,18 for kjellergulvet. 50 mm gir ca. 1 100 kWh/år mer, ca. 1 % av Enova-målet på 108 796 kWh/år. Uten XPS ville avviket vært ca. 4 %. Kjelleren er ikke et energitiltak, så mer isolasjon gir ikke mer støtte.
+- **Anbefaling: 50 mm XPS 500 beholdes.** Minimumsnivået (ca. 115 mm) trengs ikke ved lav innetemperatur (AN68). Teknisk rom kan få 100 mm hvis det skal holde 15–20 °C, og det avgjøres med energirådgiveren.
+- **Oppdatert:** `antakelser.md` (AN49 bekreftet, AN62 erstattet, ny AN70), `mengder.md` (P-01), `beskrivelse/P-01`. Grunnlaget er ellers uendret (bunn grop +0,85).
+
+
+---
+
+### T197.14 `[ ]` Dype eksisterende søyler: egen bæring eller lasten inn i plata
+
+**Spørsmål:** Kan søyler som går dypere enn bunnen, bære på sine eksisterende fundamenter, eller skal lasten føres inn i plata?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Søylene kan ikke regnes som bærende uten at fundamentene er kjent. Lasten føres inn i plata, og søylene støpes inn (K-301 B). Sikkerhet: høy.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN45, AN46, K-301.
+
+**Hvis resultatet blir et annet:** Kan søylene bære selv, blir lasten på plata mindre (lavere grunntrykk), men oppdriftskontrollen må regnes på nytt uten bygget som motvekt gjennom disse søylene.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.18, T197.42, T197.43. Bygger på T197.18 (hvilke søyler), gjennomgangen av bildene og bildene av hver søyle.
+
+**Berørte filer:** K-301, `beregninger/beregninger.md` § 1–2
+
+---
+
+### T197.15 `[ ]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
+
+**Spørsmål:** Hvilken utførelsesklasse og hvilket krav til uavhengig kontroll gjelder? Kan prosjektets beregninger brukes som underlag for RIBs kontroll og dimensjonering (S14b)?
+
+**Løses av:** Byggherren avtaler med RIB eller en innleid fagperson Krever andre, kan ikke regnes ut av prosjektet.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Tiltaksklasse 2 med uavhengig kontroll for konstruksjon og geoteknikk, slik «Oversikt fag og ansvarlige» viser (K105). Prosjektets beregninger kan brukes som underlag, men RIB kontrollerer og signerer dimensjoneringen.
+
+**Grunnlaget bruker til deloppgaven er løst:** Ingen. Dette er en avtale, ikke en prosjekteringsantakelse (F4, D12).
+
+**Hvis resultatet blir et annet:** Kreves det mer enn kontroll (full prosjektering hos RIB), øker kostnaden (S14b).
+
+**Ferdig når:** svaret er mottatt og ført i «Svar fra byggherre» eller beslutningsloggen i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
+
+**Status:** venter på andre. Lav prioritet (byggherren 2026-12-04).
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Uavhengig av de andre.
+
+**Berørte filer:** `avklaringer.md` (F4)
+
+---
+
+### T197.16 `[ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
+
+**Spørsmål:** Er graveplan, snitt og utkastet til Riksantikvaren (`prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, K-400–K-402) riktige når det gjelder stabilitet og sikring?
+
+**Løses av:** RIB Krever andre, kan ikke regnes ut av prosjektet.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB vil peke på stabiliteten mot Fjordgata og langveggene, og kreve at understøpingen er avklart før graving (G-02, K-305). Graveomfanget har RIB lite å si om.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN12–AN14, AN61.
+
+**Hvis resultatet blir et annet:** Krav om spunt eller annen sikring må med i underlaget til Riksantikvaren, fordi sikringen kan berøre masser utenfor gravegrensa.
+
+**Ferdig når:** svaret er mottatt og ført i «Svar fra byggherre» eller beslutningsloggen i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
+
+**Status:** venter. Graveplanen er ikke ferdig, den er en del av kjellergrunnlaget som utarbeides nå. Kontrollen gjøres når grunnlaget er ferdig. Ole Mortens dokumenter er input til grunnlaget, ikke en kontroll av det (byggherren 2026-12-04).
+
+**Kobling:** Avhenger av: T197.06. Bygger på T197.04. Fristen 10.12 er strøket (byggherren 2026-12-04).
+
+**Berørte filer:** Underlaget til befaringen, K-400–K-402, K-305
+
+---
+
+### T197.17 `[x]` Søyleoppmålingen 21.10 (spørsmål til prosjekteringslederen)
+
+**Spørsmål:** Hva ble resultatet av oppmålingen av søyleposisjonene innerst mot Fjordgata 21.10 (statusmøte 13, post 04)? Materiale og type per søyle.
+
+**Løses av:** Ole Morten. Posisjonene kan delvis estimeres fra IFC og E-16, men resultatet av oppmålingen og materialet per søyle finnes bare hos ham. Krever andre, kan ikke regnes ut av prosjektet.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Kan bare han svare. Resultatet finnes ikke i kildene. Posisjonene kan estimeres ut fra aksene og IFC, men ikke materialet. Den innerste raden er av stål (statusmøte 13).
+
+**Grunnlaget bruker til deloppgaven er løst:** AN24 (fem søylerekker fra IFC), søylene innerst mot Fjordgata mangler (S8).
+
+**Hvis resultatet blir et annet:** Posisjonene oppdateres i `tegninger/graveplan_grunnlag.json` (søyler) og i K-100, K-101 og K-200. Materialet styrer K-301 (A eller B).
+
+**Ferdig når:** svaret er mottatt og ført i «Svar fra byggherre» eller beslutningsloggen i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
+
+**Status:** besvart 2026-12-04 for posisjonene. Materialet per søyle kommer fra fotorunden med søyle-ID.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Uavhengig. Leverer til T197.14 og T197.18.
+
+**Berørte filer:** `graveplan_grunnlag.json`, K-100, K-101, K-301
+
+**Tidsbruk:** ca. 3 minutter etter klokka, 09:50–09:53, for å tolke tegningen og oppdatere grunnlaget.
+
+**Løsning (2026-12-04):** byggherren la Ole Mortens håndskrevne oppmåling på E-16 i `temp/ole_morten_kjeller.jpg`.
+
+- **Kilde:** kopiert til `bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.jpg`, med avskrift i `.md` (K135).
+- **Tolkning (AN67):** målene langs bygget er fra en referanselinje ved murlinja (v ≈ 19,1, tilpasset 8 søyler som også er i IFC), og målene på tvers er fra langveggen på A-siden (u ≈ 0,25). Rekke B–D stemmer med IFC innenfor 3 cm.
+- **Resultat:** 4 søyler i hver rekke B–F mellom murlinja og Fjordgata, til sammen 20. 12 av dem manglet i IFC, blant annet hele rekke D og den innerste raden.
+- **Avvik:** rekke F ligger ca. 0,7 m nærmere akse A enn i IFC. B-5 (IFC, E-9, E-16) er ikke med i oppmålingen.
+- **Oppdatert:** K-102 rev. A (PNG, SVG og PDF) med de 12 søylene i blått, søyle-IDene i `tegninger/tegninger_grunnlag.json`, fotoinstruksen (henvisning til rev. A, PDF laget på nytt), `notat_soyler_dybde.md`, `antakelser.md` (AN24, AN66, AN67), `kilder.md` (K135), `beregninger/beregninger.md` (G4), `notat_fundamentering.md` (spørsmål 6) og `mengder.md` (oppstempling ca. 30–35).
+- **Må gjøres av byggherren:** K-102 rev. A og den oppdaterte instruksen sendes til Kristian før fotorunden.
+
+
+---
+
+### T197.18 `[x]` Søyler som går dypere enn ca. +0,6
+
+**Spørsmål:** Hvilke søyler går dypere enn ca. +0,6 (statusmøte 14: «halvparten av de eksisterende søylene går dypere enn 3,5 m»)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Ole Morten og Kristian. Grunnlag: IFC «eksisterende» har underkant av søylene på +0,70, +1,52, +1,73 og +2,95 (modellert), og Kristians utsagn i statusmøte 14.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Kristian vet det, men det står ikke skriftlig noe sted. Uten svar antar grunnlaget at søylene mot kanalen og i de ytre rekkene går dypt, og at de i den indre delen står på fundamenter på terrengnivå (RIB 13.06.2025). Det har liten betydning når plata er såle.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN9 (antall), AN46.
+
+**Hvis resultatet blir et annet:** Påvirker hvilke søyler som får detalj A eller B i K-301, og gjenbruk ved punktfundamenter eller vange.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 15–25 minutter (gitt i chatten før start). Bilder er holdt utenfor og vurderes som egen deloppgave.
+
+**Status:** ferdig 2026-12-03.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.14.
+
+**Berørte filer:** K-301, `mengder.md` (G-03)
+
+**Tidsbruk:** ca. 3 minutter etter klokka, 23:32–23:35. Ingen avbrudd.
+
+**Løsning (2026-12-03):** `prosjektering/kjeller/notat_soyler_dybde.md`.
+
+- **IFC «eksisterende»:** de 44 søylene i −1. etasje er plassert i aksesystemet med `ifc_inspect.py` og IFC-gridet. 19 av dem står i kjelleren (v < 20).
+- **9 er sannsynlig dype** (modellert underkant +0,70, ca. 3,5 m under taket): de ytre rekkene (u ≈ 2,3 og 15,1) og langs murlinja (v ≈ 19), betong 250–300 mm.
+- **10 er sannsynlig grunne** (underkant +1,52 til +2,95): de midtre rekkene (u ≈ 5,5 og 12,3), betong 132–149 × 176–240 mm, og tre eikestolper på murlinja.
+- **Ukjent:** den innerste raden av stål og søylene i akse D og F som mangler i modellen. De behandles som grunne.
+- **Andelen stemmer med Kristians «halvparten»** (statusmøte 14), men underkantene er modellerte. Klassene er derfor «sannsynlig» (AN66).
+- **Rettet:** forventningen over sa at søylene i den indre delen står på fundamenter på terrengnivå (RIB 13.06.2025). RIB-notatet sier det bare om nordre halvdel mot elva, og skriver at fundamentene i bakre del «er skjult og følgelig ikke vurdert».
+- **Følger:** de grunne søylene blir undergravd og må stemples opp og få ny bæring ned i plata. De dype kan støpes inn (K-301 B). K-301 tegnes ikke om før lastveien for de dype søylene er avklart.
+- **Bilder** fra gravingen er ikke brukt. Om de skal gjennomgås, vurderes som egen deloppgave.
+- **Oppdatert:** `antakelser.md` (AN66), `mengder.md` (G-02, G-03).
+
+
+---
+
+### T197.19 `[ ]` Plate som såle i stedet for punktfundamentene i ISY
+
+**Spørsmål:** Har prosjekteringslederen innvendinger mot å erstatte punktfundamentene i ISY (05.1, 05.11, 05.15, 05.29) med plate 0,70 m som såle?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Ole Morten. Byggherren godkjenner etterpå.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Han godtar det. Han har selv regnet med «3,45 m ned på søylepunkt» og har ikke låst seg til punktfundamenter. Han vil trolig spørre om den dypere graveflaten (0,25 m mer over hele arealet) blir et problem overfor Riksantikvaren. Graveomfanget er nesten det samme (`notat_fundamentering.md`).
+
+**Grunnlaget bruker til deloppgaven er løst:** AN45.
+
+**Hvis resultatet blir et annet:** Vil han ha vange, gjelder alternativ 3 i `notat_fundamentering.md`: plate 0,45 m, bunn +1,10 og grøfter til +0,70.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.11, T197.12, T197.13, T197.14, T197.46. Bygger på T197.11 og T197.12. Når den er besvart, kan byggherren godkjenne fundamentløsningen og lukke B1.
+
+**Berørte filer:** `avklaringer.md` (B1), `notat_fundamentering.md`
+
+---
+
+### T197.20 `[ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
+
+**Spørsmål:** Stemmer graveplan, snitt og utkastet til Riksantikvaren med det som er gjort på stedet: murens plassering og bredde, dagens gravenivå, steinene lagt langs muren i høst, og prøvesjakten (statusmøte 14, oppfølgingspunkt 02)?
+
+**Løses av:** Ole Morten Krever andre, kan ikke regnes ut av prosjektet.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Han vil kommentere murens plassering og bredde (AN11), dagens gravenivå (estimert +1,60, AN22) og steinene langs muren (AN23), og ville ha prøvesjakten med.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN11, AN22, AN23.
+
+**Hvis resultatet blir et annet:** Rettinger føres i `tegninger/graveplan_grunnlag.json`, og graveplan, snitt og utkastet lages på nytt med `scripts/kjeller_graveplan.py`.
+
+**Ferdig når:** svaret er mottatt og ført i «Svar fra byggherre» eller beslutningsloggen i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
+
+**Status:** venter. Graveplanen er ikke ferdig, den er en del av kjellergrunnlaget som utarbeides nå. Kontrollen gjøres når grunnlaget er ferdig. Ole Mortens dokumenter er input til grunnlaget, ikke en kontroll av det (byggherren 2026-12-04).
+
+**Kobling:** Avhenger av: T197.06. Bygger på T197.04. Fristen 10.12 er strøket (byggherren 2026-12-04).
+
+**Berørte filer:** Underlaget til befaringen, K-400–K-402, `notat_natursteinsmur.md`, `notat_gravedybde_koter.md`
+
+---
+
+### T197.21 `[ ]` Heistype og fundamentering av trappegangen
+
+**Spørsmål:** Hvilken heistype og grubedybde skal legges til grunn (D11)? Hvordan fundamenteres trappegangen mot nordøst (A9), og hvilket nivå har rommet mot akse 1?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Byggherren velger heistype etter prosjektets vurdering. RIB og SAAHA kontrollerer trappegangen.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Heistypen er ikke valgt. Han vil trolig foreslå en heis med lav grube (0,3–0,5 m), slik grunnlaget antar. For trappegangen viser han til SAAHA og RIB. Bankettene fra 1983 under rommet kan trolig bære plata.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN10 (lav grube 0,5 m), AN54–AN56.
+
+**Hvis resultatet blir et annet:** En dypere grube gir bunn ca. −0,3, mer oppdrift og konflikt med søylen i akse C. Et annet nivå på rommet mot akse 1 kan trekke det inn i karet.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.26, T197.28. Leverer til detaljene av heisgruben (K-306) og trapperommet (K-308) i T197.06.
+
+**Berørte filer:** `beskrivelse/V-04_trappegang.md`, `mengder.md` (V-04, P-01), K-101
+
+---
+
+### T197.22 `[ ]` Plan for midlertidig oppstempling og rekkefølge
+
+**Spørsmål:** Hvordan stemples bygget opp mens det graves 1–3 m under dagens fundamenter? Plan for stempler, stempelfundamenter på bunnen av gropa, eventuell utveksling på dekket, og rekkefølgen for graving og støp.
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB lager en plan med stempel ved hver søyle (ca. 450 kN i bruksgrense), fundament for stempelet på bunnen av gropa i mettet løs sand, og graving og støp i seksjoner. Gjennomføringer i plata for stemplene, eller utveksling på dekket, avgjøres av RIB.
+
+**Grunnlaget bruker til deloppgaven er løst:** G-02: stempel ved hver søyle med eget fundament og gjennomføring i plata.
+
+**Hvis resultatet blir et annet:** Utveksling på dekket gir færre gjennomføringer i plata, men mer arbeid i 1. etasje.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.18, T197.19. Bygger på T197.05. Leverer til T197.07 og K-600 i T197.06.
+
+**Berørte filer:** `beskrivelse/G-02_midlertidig_sikring.md`, `mengder.md` (G-02)
+
+---
+
+### T197.23 `[ ]` Dimensjonering av understøpingen av sydveggen og langveggene
+
+**Spørsmål:** Hvordan skal sydveggen mot Fjordgata og langveggene mot nabobyggene understøpes eller avstives når det graves ned til +0,85? Bredde, seksjonslengde, rekkefølge, og om spunt eller berm er bedre.
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Understøping i seksjoner på 1,0–1,2 m, annenhver seksjon, ca. 0,6 m bred, over vann. Spunt innenfor fasaden er vanskelig med lav takhøyde. RIB vil kreve setningsmåling hos naboene.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN14 (fot sydvegg +2,7), AN61 (understøping 0,6 m), K-305.
+
+**Hvis resultatet blir et annet:** Krav om spunt eller jetinjeksjon endrer metode, kostnad og forholdet til Riksantikvaren (masser utenfor gravegrensa).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.11, T197.28. Bygger på T197.05. Leverer til T197.16.
+
+**Berørte filer:** K-305, `beskrivelse/G-02_midlertidig_sikring.md`, `mengder.md` (G-02)
+
+---
+
+### T197.24 `[ ]` Skal deleveggene regnes som bærende?
+
+**Spørsmål:** Skal deleveggene (ca. 50 m, 141 m², V-03) være bærende og avstive karet, eller kan de være lettere vegger når søylene bærer dekket?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Deler av veggene (langs akse C og rundt heis og trapp) kan avstive karet og bære. Endeveggene på lagerblokkene kan trolig være lettvegger.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN53: alle de svarte veggene i E-16 er betong, 250 mm.
+
+**Hvis resultatet blir et annet:** Er endeveggene lettvegger, faller ca. 45 m² betongvegg bort.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.19. Bygger på T197.05.
+
+**Berørte filer:** `beskrivelse/V-03_delevegger.md`, `mengder.md` (V-03), K-100
+
+---
+
+### T197.25 `[x]` Langsgående tømmerstokker
+
+**Spørsmål:** Har noen av de langsgående stokkene i kjelleren bærende funksjon, og kan de kappes (B3, statusmøte 20.10, post 05)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB har bekreftet at de tverrgående bjelkene kan fjernes (e-post 05.11). De langsgående er trolig også uten bærende funksjon når det nye rammeverket i 1. og 2. etasje bærer, men det må bekreftes.
+
+**Grunnlaget bruker til deloppgaven er løst:** Ingen egen antakelse. B3 står åpen.
+
+**Hvis resultatet blir et annet:** Har de bærende funksjon, må de erstattes før riving (G-03).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 10 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04 (overtatt av arbeidet på stedet).
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** `avklaringer.md` (B3), `beskrivelse/G-03_riving.md`
+
+**Tidsbruk:** ca. 1 minutter etter klokka, 10:01–10:02.
+
+**Løsning (2026-12-04):**
+
+- **Spørsmålet er overtatt av arbeidet:** alt tømmer i den nye kjelleren ble fjernet mellom 13.11 og 27.11 (e-postene 13.11, 23.11 og 27.11 i `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`). RIB skrev 05.11: «Disse tverrbjelkene kan fjernes.»
+- **Bygget står på søylene og bjelkelaget.** Ingen setninger eller deformasjoner er meldt i e-postene, men det er heller ikke målt.
+- **Uklart:** om RIBs svar 05.11 også dekket de langsgående stokkene, som statusmøte 13 skilte ut som mulig bærende. Spørsmålet bør stilles til Ole Morten, men har ingen praktisk betydning for grunnlaget lenger.
+- **Ikke rørt:** stokkene på toppen av natursteinsmuren og bærekonstruksjonen i landkaret. Ole Morten skrev 27.10 at de tverrgående stokkene der skal ligge til Riksantikvaren har vært på befaring.
+- **Oppfølging:** bilde 6 (toppen) i fotorunden med søyle-ID viser om bjelkelaget henger riktig på søylene.
+- **Oppdatert:** `avklaringer.md` (B3) og `beskrivelse/G-03_riving.md`.
+
+
+---
+
+### T197.26 `[ ]` Tilstanden til fundamentene
+
+**Spørsmål:** Hvilken tilstand har fundamentene fra 1983 under krypkjelleren og mot kanalen, og hvilke må forsterkes (B4)? Kildene spriker: «ingen avvik» (2023), delvis undervasket og eksentrisk belastet (RIB 2025), «meget bra» (Kristian 2026).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB 13.06.2025 gjelder: skjevt belastede banketter utvides med minimum 0,4 m, og nye fundamenter under tresøylene uten betongfundament (F-02, K-303).
+
+**Grunnlaget bruker til deloppgaven er løst:** F-02 og K-303 etter RIB 13.06.2025. AN59.
+
+**Hvis resultatet blir et annet:** Er tilstanden dårligere, øker omfanget av F-02 (AUV-betong og forskaling i vann).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.42, T197.43. Bygger på T197.05, gjennomgangen av bildene og bildene av hver søyle.
+
+**Berørte filer:** `beskrivelse/F-02_fundamenter_mot_kanalen.md`, K-303, `avklaringer.md` (B4)
+
+---
+
+### T197.27 `[ ]` Permeabilitet og grunnvann i gropa
+
+**Spørsmål:** Hvor permeable er murene og massene (G1)? Følger grunnvannet i gropa sjøen, og med hvor stor forsinkelse (G2)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Geotekniker eller RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): k = 10⁻³–10⁻² m/s (tørrmur og fyll av stein, tegl og koks). Grunnvannet følger sjøen med liten forsinkelse. Gropa kan ikke holdes tørr ved springflo.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN18, AN29, AN33. Beregninger § 3 og 5: arbeid i nipp, og gropa kan fylles ved springflo.
+
+**Hvis resultatet blir et annet:** Lavere permeabilitet gjør lensing mulig og gir lengre arbeidsvinduer. Høyere kan kreve tetting av murene.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** `beregninger/beregninger.md` § 5, `antakelser.md`
+
+---
+
+### T197.28 `[ ]` Fot på natursteinsmuren og langveggene
+
+**Spørsmål:** Hvor dypt står natursteinsmuren mot elva og langveggene, og på hva (G3)? Tåler de graving ned til +0,85 langs foten?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Geotekniker eller RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Muren mot elva står trolig på ca. +0,3 eller dypere (Ole Morten: «går like dypt innover»). Langveggene har ukjent fot. Graving langs foten skjer i seksjoner.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN12 (fot +0,3), AN13, AN14, beregninger § 4.
+
+**Hvis resultatet blir et annet:** Står foten høyere, må murene understøpes (mengder G-02, opsjon ca. 54 m³ langs langveggene).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.41, T197.42. Bygger på T197.05, gjennomgangen av bildene og prøvehullet. Prøvehullet ligger mot langveggen ved Fjordgata 28 og sydveggen og kan vise foten der (vurdert 2026-12-04).
+
+**Berørte filer:** `notat_natursteinsmur.md`, `antakelser.md` (AN12–AN14), K-300, K-305
+
+---
+
+### T197.29 `[ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
+
+**Spørsmål:** Er det fare for hydraulisk grunnbrudd eller utvasking av finstoff under murene og nabofundamentene ved lensing (G7)? Kan grunnvannet senkes mot tømmerfundamentene til nabobryggene (G8)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Geotekniker eller RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Faren er liten når arbeidet skjer i nipp og gropa får fylles ved springflo, uten lensing mot flo. Lokalt kan gradienten bli ca. 1 i fundamentgroper eller heisgrube.
+
+**Grunnlaget bruker til deloppgaven er løst:** Beregninger § 3 og 5: ingen lensing mot springflo.
+
+**Hvis resultatet blir et annet:** Krav om tetting av murene eller tett spunt endrer metode og kostnad.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.27, T197.28, T197.40. Bygger på T197.05.
+
+**Berørte filer:** `beregninger/beregninger.md` § 5
+
+---
+
+### T197.30 `[ ]` Påslipp av lensevann
+
+**Spørsmål:** Krever lensevannet fra fyllmasser med koks og kull sedimentering eller rensing, og trengs det påslippstillatelse (G9)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Kommunen (påslippstillatelse)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Det trengs sedimentering og en påslippsavklaring med kommunen. Miljøprøvene av massene (S22) avgjør om det må renses.
+
+**Grunnlaget bruker til deloppgaven er løst:** A-01: sedimentering og påslipp etter miljøprøvene.
+
+**Hvis resultatet blir et annet:** Krav om rensing gir egen renseenhet i riggen.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.27. Bygger på T197.05. Henger sammen med miljøprøvene (S22).
+
+**Berørte filer:** `beskrivelse/A-01_rigg_og_drift.md`, `beskrivelse/G-01_graving_og_masser.md`
+
+---
+
+### T197.31 `[x]` Sprinklerledningen inn til bygget
+
+**Spørsmål:** Hvor kommer sprinklerledningen inn (C1)? Innlegget fra 1994 har UK +1,28, under det nye gulvet. Ledningen er ikke funnet i kjelleren.
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** VVS (K. Lund)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Ledningen må påvises fra Fjordgata og legges om slik at den går inn over +3,20, eller gjennom veggen med trykktett mansjett.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN57 (gjennomføring i sydveggen ved u ≈ 7,5).
+
+**Hvis resultatet blir et annet:** Ligger ledningen der det skal graves, må den legges om før graving mot Fjordgata.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 5 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04. Kontrolleres av VVS eller elektro.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** K-500, `beskrivelse/R-01_ror_sluk_lensing_fjernvarme.md`
+
+**Tidsbruk:** de fem føringsoppgavene (T197.31–T197.35) ble løst samlet i ett notat, ca. 2 minutter etter klokka, 10:02–10:04.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_foringer.md`. Prinsippet er at alle føringer gjennom sydveggen legges over +3,20 i én felles grøft i Fjordgata, som fjernvarmen krever uansett (AN69).
+
+- Sprinkleren påvises fra Fjordgata og kobles om i den felles grøfta, så den går inn gjennom sydveggen over +3,20, med frostsikring. Alternativ: trykktett gjennomføring med fast flens ved ca. +1,3.
+- **Oppdatert:** `antakelser.md` (AN57, AN69), `avklaringer.md` (C1–C4, C7), `beskrivelse/R-01`, `T-01` og `E-01`. K-500 er ikke tegnet om, fordi plasseringen i plan står og kotene ikke vises på planen.
+
+
+---
+
+### T197.32 `[x]` Avløp, sluk og tilbakeslag
+
+**Spørsmål:** Hvordan føres avløp og sluk ut fra et gulv på +1,70 med tilbakeslagssikring og lensepumpe (C2)? Ingen toalett i kjelleren (statusmøte 24.11).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** VVS (K. Lund)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Avløp med selvfall til kum 47706 (oppgitt 0,24 moh., K32) med tilbakeslagsventil, og pumpekum med lensepumpe og alarm som sikkerhet.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN42 (3 sluk), AN57 (plassering).
+
+**Hvis resultatet blir et annet:** Er selvfall ikke mulig, må alt avløp pumpes.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 10 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04. Kontrolleres av VVS eller elektro.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** K-500, `beskrivelse/R-01_ror_sluk_lensing_fjernvarme.md`, `mengder.md` (R-01)
+
+**Tidsbruk:** de fem føringsoppgavene (T197.31–T197.35) ble løst samlet i ett notat, ca. 2 minutter etter klokka, 10:02–10:04.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_foringer.md`. Prinsippet er at alle føringer gjennom sydveggen legges over +3,20 i én felles grøft i Fjordgata, som fjernvarmen krever uansett (AN69).
+
+- Sluk går med selvfall til pumpekummen. Den pumper over gatenivå inne i bygget og ut i avløpet. Ingen tilbakeslagsventil i gulvet trengs, og pumpekummen er også lensepumpe. Utløpet til kum 47706 legges om i grøfta, over +3,20.
+- **Oppdatert:** `antakelser.md` (AN57, AN69), `avklaringer.md` (C1–C4, C7), `beskrivelse/R-01`, `T-01` og `E-01`. K-500 er ikke tegnet om, fordi plasseringen i plan står og kotene ikke vises på planen.
+
+
+---
+
+### T197.33 `[x]` El-inntak
+
+**Spørsmål:** Hvor ligger el-inntaket, og går kabler gjennom den nye kjellerveggen eller plata (C3)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Elektro (HRP)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Inntaket ligger mot Fjordgata og kan føres inn over +3,20 i vektergangen, uten trykkvann.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN57 (gjennomføring ved u ≈ 15,5).
+
+**Hvis resultatet blir et annet:** Gjennomføring under +3,20 krever trykktett mansjett.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 5 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04. Kontrolleres av VVS eller elektro.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** K-500, `beskrivelse/E-01_el.md`
+
+**Tidsbruk:** de fem føringsoppgavene (T197.31–T197.35) ble løst samlet i ett notat, ca. 2 minutter etter klokka, 10:02–10:04.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_foringer.md`. Prinsippet er at alle føringer gjennom sydveggen legges over +3,20 i én felles grøft i Fjordgata, som fjernvarmen krever uansett (AN69).
+
+- El-inntaket kommer fra den utvendige koblingskassen til 1. etasje (K41). Kjelleren forsynes ovenfra. Ingen kabler gjennom karet. AN57 (gjennomføring ved u ≈ 15,5) er erstattet.
+- **Oppdatert:** `antakelser.md` (AN57, AN69), `avklaringer.md` (C1–C4, C7), `beskrivelse/R-01`, `T-01` og `E-01`. K-500 er ikke tegnet om, fordi plasseringen i plan står og kotene ikke vises på planen.
+
+
+---
+
+### T197.34 `[x]` Vann inn til bygget
+
+**Spørsmål:** Brukes eksisterende vannledning, eller legges ny (C4)? Kapasiteten på vann inn er avklart (statusmøte 24.11).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** VVS (K. Lund)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Ny ledning, ført inn sammen med sprinkler over +3,20 der det går.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN57.
+
+**Hvis resultatet blir et annet:** Graving i Fjordgata for ny ledning (Ruta advarte om det).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 5 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04. Kontrolleres av VVS eller elektro.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** K-500, `beskrivelse/R-01_ror_sluk_lensing_fjernvarme.md`
+
+**Tidsbruk:** de fem føringsoppgavene (T197.31–T197.35) ble løst samlet i ett notat, ca. 2 minutter etter klokka, 10:02–10:04.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_foringer.md`. Prinsippet er at alle føringer gjennom sydveggen legges over +3,20 i én felles grøft i Fjordgata, som fjernvarmen krever uansett (AN69).
+
+- Den eksisterende ledningen på 1¼" brukes og legges om sammen med sprinkleren over +3,20. Ny ledning bare hvis påvisningen viser dårlig stand.
+- **Oppdatert:** `antakelser.md` (AN57, AN69), `avklaringer.md` (C1–C4, C7), `beskrivelse/R-01`, `T-01` og `E-01`. K-500 er ikke tegnet om, fordi plasseringen i plan står og kotene ikke vises på planen.
+
+
+---
+
+### T197.35 `[x]` Fjernvarme
+
+**Spørsmål:** Hvor føres fjernvarmen inn, og hvordan tettes gjennomføringen i karet (C7)? Prosjektet er pliktig til å koble seg på, og det finnes en støtteordning (statusmøte 24.11).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** VVS (K. Lund)
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Inn der kloakken går ut, nær grunnmuren mot Fjordgata (Kristian), med trykktett gjennomføring hvis den ligger under +3,20.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN57 (gjennomføring ved u ≈ 3,5).
+
+**Hvis resultatet blir et annet:** Annen plassering endrer K-500 og gjennomføringene i T-01.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Estimat:** 5 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
+
+**Status:** ferdig 2026-12-04. Kontrolleres av VVS eller elektro.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** K-500, `beskrivelse/R-01_ror_sluk_lensing_fjernvarme.md`, `beskrivelse/T-01_fuger_og_gjennomforinger.md`
+
+**Tidsbruk:** de fem føringsoppgavene (T197.31–T197.35) ble løst samlet i ett notat, ca. 2 minutter etter klokka, 10:02–10:04.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_foringer.md`. Prinsippet er at alle føringer gjennom sydveggen legges over +3,20 i én felles grøft i Fjordgata, som fjernvarmen krever uansett (AN69).
+
+- Ny tilknytning i den felles grøfta, inn gjennom sydveggen ved u ≈ 3,5 og ca. +3,3–3,6 (over +3,20), høyt inne til teknisk rom. Ingen trykktett gjennomføring.
+- **Oppdatert:** `antakelser.md` (AN57, AN69), `avklaringer.md` (C1–C4, C7), `beskrivelse/R-01`, `T-01` og `E-01`. K-500 er ikke tegnet om, fordi plasseringen i plan står og kotene ikke vises på planen.
+
+
+---
+
+### T197.36 `[ ]` Byantikvarens skriftlige tilbakemelding om de tverrgående stokkene
+
+**Spørsmål:** Byantikvaren reagerte på befaringen 27.11 på at de tverrgående stokkene er fjernet. Skriftlig tilbakemelding er ikke mottatt (e-post 27.11).
+
+**Løses av:** Byantikvaren. Byggherren følger opp. Krever andre, kan ikke regnes ut av prosjektet.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Trolig en misforståelse (Kristian). RIB bekreftet 05.11 at stokkene kan fjernes, og tømmeret er kappet for gjenbruk som stolper, slik Byantikvaren ønsket.
+
+**Grunnlaget bruker til deloppgaven er løst:** N-01: stokkene er fjernet og tømmeret gjenbrukt.
+
+**Hvis resultatet blir et annet:** Krav om tilbakeføring påvirker N-01 og kan påvirke kjellerløsningen (B13).
+
+**Ferdig når:** svaret er mottatt og ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
+
+**Status:** venter. Tas opp når planen for kjelleren til Byantikvaren er laget (byggherren 2026-12-04).
+
+**Kobling:** Avhenger av: T197.09. Planen for kjelleren til Byantikvaren må være laget først.
+
+**Berørte filer:** `beskrivelse/N-01_natursteinsmur_tommerkasse_bolverk.md`, `avklaringer.md`
+
+---
+
+### T197.37 `[ ]` Søknad om dispensasjon fra kravet om radonsperre
+
+**Spørsmål:** Søknad om dispensasjon fra kravet om radonsperre med henvisning til grunnforholdene (B14, statusmøte 22.10, post 03).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Ole Morten. Byggherren søker.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Det søkes som besluttet. Radonsperren tegnes inn som reserveløsning til dispensasjonen er gitt.
+
+**Grunnlaget bruker til deloppgaven er løst:** P-01 og mengder: radon- og fuktsperre 388 m² er med.
+
+**Hvis resultatet blir et annet:** Får prosjektet dispensasjon, kan radonsperren tas ut (fuktsperren vurderes særskilt).
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
+
+**Berørte filer:** `beskrivelse/P-01_bunnplate.md`, `mengder.md` (P-01), `avklaringer.md` (B14)
+
+---
+
+### T197.38 `[ ]` Rettinger i ISY-beskrivelsen
+
+**Spørsmål:** ISY-beskrivelsen 19.10.2026 skal rettes: himmelretninger (A7), feil enheter og poster med 0,00, «Se vedlegg xx» og manglende kapittel 01 (B8), og postene som faller bort med plate som såle (05.1, 05.11, 05.15, 05.29).
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** Ole Morten
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Ole Morten retter ISY etter felles grunnlag, eller ISY erstattes av anbudsgrunnlaget.
+
+**Grunnlaget bruker til deloppgaven er løst:** Felles grunnlag tar hensyn til rettingene (beskrivelse og mengder).
+
+**Hvis resultatet blir et annet:** Ingen. Grunnlaget er fasiten.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.19. Bygger på T197.05. Henger sammen med T197.07 og T197.19.
+
+**Berørte filer:** `bakgrunn/kjeller/2026-10-19_fg30_beskrivelse_kjeller.md` (bare referanse), `avklaringer.md` (A7, B8)
+
+---
+
+### T197.39 `[x]` Margin for havstigning fram mot 2100
+
+**Spørsmål:** Har dimensjonerende vannstand +3,20 nok margin for havstigning gjennom levetiden (A1)?
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Kartverkets øvre estimat er +3,35 (K129), og F-04 har +2,86 med klimafremskriving. Kartverkets havnivåprojeksjoner for Trondheim (curl, som K129) vil trolig vise at +3,20 er i underkant for høye utslippsscenarier mot 2100.
+
+**Grunnlaget bruker til deloppgaven er løst:** Dimensjonerende vannstand +3,20 (RIB). Beregninger § 1 viser også +3,35.
+
+**Hvis resultatet blir et annet:** En høyere dimensjonerende vannstand gir mer oppdrift (plate 0,70 m holder til +3,35 med 5 etasjer) og høyere krav til vanntette vegger og gjennomføringer.
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+
+**Status:** ferdig 2026-12-03.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05. Kan løses av prosjektet uten svar fra andre.
+
+**Berørte filer:** `beregninger/beregninger.md` § 1, `avklaringer.md` (A1)
+
+**Estimat:** 10–20 minutter (gitt før start).
+
+**Tidsbruk:** ca. 4 minutter, 22:18–22:22. Ingen avbrudd. Planen ble beskrevet i chatten før start.
+
+**Løsning (2026-12-03):**
+
+- **Kilde:** Kartverkets vannstands-API har ikke lenger havnivåprojeksjoner (`tide_request=searise`: «no longer supported»). Tallene er derfor hentet ordrett med curl fra API-et som Kartverkets «Se havnivå» selv bruker. Lagret som `bakgrunn/kjeller/2026-12-03_kartverket_havnivastigning_trondheim.md` (K130).
+- **Kartverkets metode,** lest av sidens script: klimapåslaget er den øvre grensen for SSP3-7.0 i 2100, for Trondheim +48 cm. Det legges til returnivåene, og summen rundes opp til nærmeste 10 cm. Kartverkets «HIGHENDWL» er «Øvre estimat stormflo».
+- **Resultat:**
+  - 200-års stormflo med klimapåslag er +2,80, og 1000-års +2,90.
+  - +3,20 har 0,3–0,4 m margin og dekker 200-års stormflo til ca. 2130 i SSP3-7.0. Ved SSP5-8.5, øvre grense, ligger nivået omtrent på +3,20.
+  - +3,20 beholdes som dimensjonerende vannstand.
+  - «Øvre estimat» +3,90 dekkes ikke. Ved det nivået løftes karet (utnyttelse ca. 1,12). Forslaget er kontrollert oversvømmelse over ca. +3,3 (AN64).
+- **Oppdatert:** `beregninger/beregninger.md` § 1, `kilder.md` (K130), `antakelser.md` (AN63, AN64) og `avklaringer.md` (A1).
+
+
+### T197.40 `[x]` Grunnforhold fra eksisterende kilder
+
+**Spørsmål:** Finnes det målte grunnforhold på eller nær tomta (boringer, sonderinger, prøver, geotekniske rapporter) som kan erstatte RIBs antatte jordparametre (løs sand, φ 33°, γ 17 kN/m³, RIB 13.06.2025)?
+
+**Bakgrunn:** Det finnes ingen geoteknisk rapport eller grunnundersøkelse for Fjordgata 30, verken fra rammesøknaden 2026 eller fra rammesøknaden for kontor 2023 (søkt i repoet og i Drive-fillista fra 01.12). F-04 (Rambøll 2023) handler om skred og flom og har ingen jordparametre. RIB skriver selv at parametrene «bør verifiseres av geotekniker». Ingen geotekniker er engasjert.
+
+**Løses av:** prosjektet selv, med kilder. Kildene som skal sjekkes:
+
+1. **NADAG** (Nasjonal database for grunnundersøkelser, NGU): boringer og sonderinger innenfor ca. 200 m, hentet med curl fra NGUs åpne tjeneste.
+2. **NGUs løsmassekart** for tomta, hentet med curl: løsmassetype (elveavsetning, fylling e.l.).
+3. **Byggesaken for Fjordgata 32** (sak 22/81464), hentet fra kommunens innsyn med curl, ikke fra Drive. Mappa «Fjordgata 32 søknader» på Drive (`Arkiv/Forprosjekt_2025/`) har ifølge fillista fra 01.12 ingen geoteknisk rapport. Den har derimot uttalelsen fra kulturminnemyndigheten, «Plan Kjeller» og snittene, som kan vise lagdeling, arkeologi og nabobryggas kjellerløsning.
+4. **Byggesaker for nabobryggene og nærområdet** i Trondheim kommunes innsyn, hvis de kan hentes med curl.
+
+Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `kilder.md`. WebFetch brukes ikke.
+
+**Kontrolleres av:** RIB, eventuelt geotekniker.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): NGUs løsmassekart viser trolig elveavsetning eller fylling langs Nidelva. NADAG kan ha boringer fra større byggesaker i Midtbyen eller langs elva, men neppe på selve tomta. Massebeskrivelsen fra høsten 2026 (fyllittskifer, koks, kull og tegl) tyder på fylling over naturlige masser. Sikkerhet: lav.
+
+**Grunnlaget bruker til deloppgaven er løst:** RIBs antatte jordparametre og AN28 (80 kPa under vann).
+
+**Hvis resultatet blir et annet:** Målte parametre brukes i stedet for RIBs i bæreevnen under vann. Finnes det leire eller kvikkleire under sanden, må det vurderes om geotekniker trengs før grunnlaget ferdigstilles. Gir kildene ingenting, dokumenteres det at det er sett etter, og bæreevnen regnes med RIBs parametre og en svakere variant.
+
+**Ferdig når:** kildene er sjekket, funnene (eller at det ikke er funnet noe) er lagret og ført i `kilder.md` og `avklaringer.md` (G5), og jordparametrene for bæreevnen er bestemt med kilde eller antakelse.
+
+**Estimat:** 10–20 minutter (gitt i chatten før start).
+
+**Status:** ferdig 2026-12-03. Gjenåpnet samme kveld fordi dokumentene for Fjordgata 32 ikke var hentet, og lukket igjen etter at de var hentet fra Drive.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.10. Leverer til T197.11, og til T197.23 og T197.29 (understøping og grunnbrudd).
+
+**Berørte filer:** `bakgrunn/kjeller/` (nye kildefiler), `prosjektering/kjeller/kilder.md`, `avklaringer.md` (G5), `antakelser.md`
+
+**Tidsbruk:** ca. 4 minutter etter klokka, 23:06–23:10. Ingen avbrudd. Gjenåpnet 23:16–23:18 for å hente dokumentene for Fjordgata 32 fra Drive.
+
+**Løsning (2026-12-03):**
+
+- **NADAG** har et åpent API (OGC API Features). Det er 92 borehull innenfor 200 m, men ingen på tomta. Det nærmeste ligger 31 m unna. Oversikten er lagret i K131.
+- **Nærmeste boring** er Trondheim kommunes R1903, borpunkt 1 ved Jernbanebrua (2024, K132). Terrenget er +4,13. Prøvene viser sandig, grusig fyllmasse med teglbiter og trerester ned til 4 m (+0,13) uten at bunnen av fyllet er nådd. Totalsonderingen går til 19,8 m uten berg. Rapporten sier at massene utenfor borpunktet «i prinsippet [er] ukjente».
+- **R.890 Kjøpmannsgata – Ila** (1993, K133) beskriver Fjordgata og bryggerekken. Langs bryggene ligger 2–3 m fylling og kulturlag, friksjonsmasser ned til kote 0 til −3, og under dem silt med overgang til leire. Grunnvannet går opp mot kote 3 ved høyvann. Høydesystemet er eldre og ikke kontrollert mot NN2000.
+- **NGUs løsmassekart** viser fyllmasse, og kartet over marin leire sier «stor» mulighet for marin leire (K131).
+- **Byggesaken for Fjordgata 32:** kommunens innsynsportal er en JavaScript-app og kan ikke leses med curl. Dokumentene (26 PDF-er) er derfor hentet fra Drive med tillatelse fra byggherren (mappa er lagt til i `drive_utvalg.txt`). Utdrag i K134.
+  - Ingen grunnundersøkelser eller geoteknisk vurdering.
+  - Fjordgata 32 søkte i 2022 om å senke kjellergulvet ca. 1,5 m, med en frittstående ny mur innenfor de opprinnelige grunnmurene, som ikke skulle røres. Det er samme prinsipp som i Fjordgata 30.
+  - Byantikvaren var «kritisk til å grave seg nedover for å oppnå en full kjelleretasje», og tiltakshaver svarte i det reviderte forslaget at «Gulv i kjeller skal ikke senkes». Bygningsrådets vedtak 06.10.2022 omfatter likevel «delvis senkning av dekke i 1. etasje samt kjeller». Hva som til slutt ble godkjent for kjellergulvet, går ikke klart fram av dokumentene.
+  - Dette er relevant for dispensasjonen og befaringen med Riksantikvaren, ikke for bæreevnen.
+- **Ikke lest:** bilagene i R.890 (profiler, laboratoriedata), R.1143 Brattørgata 10 og Statens vegvesens rapporter for Nordre avlastningsveg (139–200 m unna). Kummeneje 01507 Fjordgata 13 (48 m) og Rambøll 640050A (32–34 m) har ingen dokumenter i NADAG.
+- **Jordparametre for bæreevnen (AN65):** bunn grop ligger i sandig, grusig fyllmasse. Det regnes med friksjonsvinkel 33° (RIB) og 30°, uten kohesjon. RIBs antakelse om friksjonsmasse er dermed støttet. Det nye er laget av silt og leire fra ca. kote 0 til −3, 1–4 m under bunn grop. Bæreevne under vann må derfor også vurdere setninger og gjennomlokking ned i leira, ikke bare bæreevnen i sanden.
+- **Oppdatert:** `kilder.md` (K131–K134), `antakelser.md` (AN65), `beregninger/beregninger.md` (G5), `drive_utvalg.txt`.
+
+---
+
+
+### T197.41 `[~]` Arbeidsinstruks for prøvehullet ved Fjordgata/Fjordgata 28 (engelsk, til Ain og Marko)
+
+**Bakgrunn:** Kristian styrer graving av et hull på ca. 1,5 × 1,5 m i hjørnet av kjelleren nærmest Fjordgata og Fjordgata 28. Hullet skal gi Riksantikvaren bedre innsyn ved befaringen 14.12, og graves så dypt som resten av kjelleren forventes gravd (bunn grop ca. +0,85). Hullet er samtidig den eneste muligheten før grunnlaget er ferdig til å se lagdelingen, massene og vannet på tomta. Ain Hansumäe og Marko Kiivet graver, og trenger instruksen på engelsk.
+
+**Leveranse:** Arbeidsinstruks på engelsk, i samme form som den gjeldende arbeidsinstruksen for kjelleren (`leveranser/2026-09-01_arbeidsinstruks_kjeller.md`): kontaktperson, kort om hvorfor, hva som skal gjøres og hva som ikke skal gjøres, og når arbeidet skal stanses. Én til to sider, egnet til å henges opp.
+
+**Instruksen skal dekke:**
+
+1. **Arkeologisk ivaretakelse:**
+   - Grav i tynne lag, for hånd, og stans ved funn (tre, bearbeidet stein, keramikk, bein, lær, skipsdeler, kulturlag). Funn blir liggende, fotograferes og meldes.
+   - Hva som regnes som løse masser (allerede omrørt fyll) og faste masser.
+   - Masser fra hvert lag holdes adskilt.
+   - Ingen graving inntil murer eller fundamenter utover det instruksen tillater.
+2. **Geoteknisk undersøkelse:**
+   - Fast høydereferanse (kjent kote på gulv, bjelke eller merke) og dybde på hvert lagskille målt fra den.
+   - Bilder av alle fire sider med målestokk, per lag.
+   - En prøvepose (2–5 kg) per lag, merket med dybde og dato, til kornfordeling og eventuelt miljøprøve.
+   - Fasthet i bunnen (armeringsjern eller spyd slått ned, dybde og motstand).
+   - Vannstand i hullet med klokkeslett, og eventuelt pumpeforsøk med logget stigning.
+   - Om sidene står eller raser ut, og i hvilken vinkel.
+   - Fot og underlag for sydveggen og nabomuren hvis de blir synlige.
+3. **Sikkerhet:** avstand til sydveggen og nabomuren (Fjordgata 28), avstivning av sidene, vann i hullet ved flo, og sikring av hullet når ingen er der.
+4. **Skjema** for å notere observasjonene, så de kan føres rett inn i grunnforhold fra eksisterende kilder.
+
+**Må avklares før instruksen tas i bruk:**
+
+- **Riksantikvaren** skrev 24.09.2026: «Viktig at dere ikke graver noe ned i faste masser i forbindelse med arbeidet dere gjør nå» (`bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md`). Dispensasjon etter kulturminneloven for graving er ikke gitt. Et hull ned mot +0,85 går trolig ned i faste masser. Hvor dypt det kan graves, og om arkeolog skal være til stede, må avklares med Riksantikvaren før gravingen går under dagens gravenivå (ca. +1,60). Instruksen skal si dette tydelig.
+- **Fundamentene:** sydveggen antas å stå på ca. +2,7 (AN14). Hullet skal ha avstand fra sydveggen og nabomuren minst lik dybden under foten, eller sidene mot veggene må stives av. Prosjekteringslederen bør godkjenne avstanden.
+- Kontaktperson for spørsmål underveis (prosjekteringslederen, som i den gjeldende instruksen, eller Kristian).
+
+**Løses av:** prosjektet selv.
+
+**Kontrolleres av:** prosjekteringslederen (fundamenter og sikkerhet), Riksantikvaren (arkeologisk del).
+
+**Grunnlaget bruker til deloppgaven er løst:** RIBs antatte jordparametre og AN28 (80 kPa under vann).
+
+**Ferdig når:** instruksen er skrevet på engelsk, avklaringene over er ført i `avklaringer.md`, og instruksen er klar til å henges opp. Resultatene fra hullet føres inn i deloppgaven om grunnforhold fra eksisterende kilder.
+
+**Status:** under arbeid. Instruksen er skrevet og sendt til Kristian 2026-12-03, som går gjennom den med Ain og Marko. Gjenstår: hullet graves, og resultatene (bilder, lagskjema, prøver, vannlogg) føres inn i deloppgaven om grunnforhold fra eksisterende kilder. Skjemaene i PDF-en har lave rader og egner seg dårlig til håndskrift.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.40 og T197.11, og til T197.27 (permeabilitet), T197.29 (grunnbrudd) og T197.23 (understøping). Henger sammen med befaringen med Riksantikvaren (T154) og miljøprøvene (S22).
+
+**Berørte filer:** `leveranser/` (ny instruks), `prosjektering/kjeller/avklaringer.md`, `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` (mal)
+
+**Estimat:** ca. 10 minutter (gitt i chatten før start, ca. 5 minutter for en kortere instruks til Kristian).
+
+**Tidsbruk:** ca. 1–2 minutter etter klokka (22:44–22:45). Oppgaven ble opprettet 22:35 og avbrutt i chatten (først «løs den», så «ikke løs den»). Byggherren avklarte stoppkriteriet før start. Gjenåpnet 22:48–22:51: avstandsregelen ble rettet og PDF laget på bestilling, ca. 3 minutter.
+
+**Løsning (2026-12-03):** `leveranser/2026-12-03_work_instruction_test_pit.md`, engelsk, i samme form som den stående arbeidsinstruksen for kjelleren.
+
+- **Byggherrens beslutning (S30):** hullet stopper ved faste masser. Det skal vise Riksantikvaren lagdelingen og ikke bryte det som er avtalt. Den stående instruksen (01.09.2026) gjelder fortsatt, og instruksen for hullet kommer i tillegg.
+- **Stoppkriteriet** bygger på Kristians kriterium fra gravingen i november: bare ungt fyll (koks, kull, tegl, fyllittskifer, sagflis, moderne avfall). Hele hullet stanses ved naturlige masser, mørke eller organiske lag, tre som ikke hører til bygget, stein i mønster, fast pakket grunn, eller ved tvil. Bunnen renses ikke.
+- **Høydereferanse:** underkant av en merket bjelke over hullet, samme referanse som Kristian bruker. Underkant bjelker er ca. +4,10 (AN1), så maks 3,3 m tilsvarer ca. +0,8, bunn grop med plate som såle. Gravenivået ved Fjordgata er ca. +2,35 (AN22). Hullet blir altså høyst ca. 1,5 m dypt herfra.
+- **Fjernet fra forslaget i chatten:** spyd eller armeringsjern i bunnen (går inn i faste masser) og pumpeforsøk (påslipp av lensevann er ikke avklart). Vannet observeres bare.
+- **Fundamentene:** avstanden til veggen mot Fjordgata og veggen mot Fjordgata 28, og eventuell avstivning, bestemmes av prosjekteringslederen eller Kristian før det graves. Graverne får bare den absolutte regelen: ingen graving under vegger eller fundamenter, og stans og ring hvis en veggfot blir synlig. Foten av sydveggen er antatt +2,7 (AN14), uten kilde, og ingenting er kjent om fundamentet mot Fjordgata 28.
+- **Rettet 2026-12-03:** det første utkastet hadde en fast regel om minst 1 m fra veggene. Den hadde ingen kilde og strider mot at hullet skal ligge i hjørnet, så den er fjernet.
+- **Leveransene fra graverne:** bilder (før, per lag, stoppunkt, dunger, vegger) med loddrett målestokk og lapp, et lagskjema, én prøvepose per lag, en vannlogg (minst fire målinger i ett døgn), sidenes stabilitet og eventuell veggfot, og dagslogg på e-post.
+- **Grunnlag:** Riksantikvarens svar 24.09.2026, den stående instruksen 01.09.2026, befaringen 14.12.2026 og e-postene om gravingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`). Ingen standard er brukt.
+- **Ikke avklart:** avstanden til veggene bestemmes på stedet før graving. Den stående instruksen sier «Ikke grav» om all jord og grus. Den er strengere enn praksisen etter Riksantikvarens svar (løse masser fjernes, faste masser røres ikke) og er ikke oppdatert.
+
+---
+
+
+### T197.42 `[x]` Gjennomgang av bildene fra gravingen: søylefundamenter, sydveggen og natursteinsmuren
+
+**Spørsmål:** Hva viser bildene fra rivingen og gravingen i kjelleren høsten 2026 om (1) fundamentene under hver søyle, (2) foten av sydveggen mot Fjordgata og (3) natursteinsmuren (fot, bredde og tilstand)?
+
+**Bakgrunn:** Det er ikke målt noe på stedet (S26), og flere antakelser i grunnlaget bygger på modellerte eller anslåtte verdier: søylenes klasse (AN66, modellert underkant i IFC), foten av sydveggen (AN14, ingen kilde), murens bredde og fot (AN11, AN12) og gravenivået (AN22). Bildene er det eneste visuelle grunnlaget fra gravingen. Bildene fra prøvehullet er ikke med, de kommer gjennom arbeidsinstruksen for prøvehullet.
+
+**Materiale:**
+
+- Bildene er lastet ned til `temp/bilder/` (prosessert i `temp/bilder/processed/`, filnavn med dato). Ca. 220 bilder er fra oktober–november 2026, fordelt på 20 dager (flest 07.10, 13.11, 22.11 og 23.11).
+- Bildescoringen (`data/scores_ram.csv` m.fl.) har emneord, blant annet «basement», som kan brukes til et første utvalg.
+- E-postene om gravingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`) gir dato og hva som ble gjort hver dag.
+
+**Løses av:** prosjektet selv.
+
+**Fremgangsmåte:**
+
+1. Utvalg: bilder fra 01.10–30.11.2026 med emneordet «basement» eller fra dager da e-postene beskriver graving eller riving i kjelleren. Utvalget lages med et script før bildene ses på.
+2. Bildene ses på i lav oppløsning, og bare de som viser søyler, sydveggen eller muren, tas videre.
+3. For hvert relevant bilde: dato, hva det viser, hvilken søyle eller veggdel (akse), og hva som kan leses av (fundamenttype, dybde i forhold til gravenivået, tilstand). Usikre tolkninger merkes.
+4. Resultatet er en tabell per søyle (dyp, grunn eller ukjent, med bildereferanse) og et kort notat om sydveggen og muren.
+
+**Kontrolleres av:** Kristian og Ole Morten.
+
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): bildene viser trolig søylene og massene rundt dem, men sjelden fundamentenes underkant, fordi gravingen stoppet på ca. +1,60. Klassen for de grunne søylene (sokler over gravenivået) kan trolig bekreftes. Dybden på de dype kan ikke leses av. Foten av sydveggen er trolig synlig ved Fjordgata, der gravenivået er høyest. Sikkerhet: lav til middels.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN11, AN12, AN14, AN22 og AN66.
+
+**Hvis resultatet blir et annet:** søyleklassene (AN66), K-301 og oppstemplingen rettes. Ligger foten av sydveggen lavere eller høyere enn +2,7, endres understøpingen (K-305) og sikringen mot Fjordgata.
+
+**Ferdig når:** utvalget og tabellen per søyle er laget, notatet om sydveggen og muren er skrevet, og antakelsene har fått status «bekreftet», «erstattet» eller «uendret, ikke synlig på bildene».
+
+**Estimat:** 30–45 minutter for ca. 100 bilder (gitt ved start). Utvalget (trinn 1) ca. 3 minutter.
+
+**Status:** ferdig 2026-12-04.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.18. Leverer til T197.14, T197.26 og T197.28, og til understøpingen (T197.23).
+
+**Berørte filer:** `prosjektering/kjeller/notat_soyler_dybde.md`, `antakelser.md` (AN11, AN12, AN14, AN22, AN66), nytt notat i `prosjektering/kjeller/`, eventuelt et utvalgsscript i `scripts/`.
+
+**Tidsbruk:** ca. 3 minutter etter klokka, 08:24–08:27. Avbrutt etter utvalget for å spørre byggherren om omfanget (utvalget ga 206 av 220 bilder). Byggherren godtok kontaktark for alle 220.
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_bilder_graving.md`.
+
+- **Utvalg:** emneordene skilte ikke ut noe (206 av 220 hadde relevante emneord). Alle 220 bilder fra 06.10–27.11 er derfor sett på som 11 kontaktark, og 30 i større format. Scriptene for kontaktark er engangsscript i scratchpad og ikke lagt i `scripts/`.
+- **Betongsokler med trestolpe:** det er gravd fritt rundt dem, og de går under dagens gravenivå. Underkanten er ikke synlig. Det stemmer med «sannsynlig dyp», men bekrefter det ikke.
+- **Stålsøylene i enden mot Fjordgata (innerste rad):** står på grunne underlag ved gravenivået (steinheller, blokker, tømmerrost). AN66 er endret fra ukjent til grunn.
+- **Stolper på steinhelle eller jordhaug:** grunne.
+- **Murene:** foten er ikke synlig, verken på natursteinsmuren eller muren mot Fjordgata. AN11, AN12 og AN14 er uendret, med merknad. Det er ikke gravd under murene på noen av bildene.
+- **Begrensning:** bildene har ingen akse eller retning. Hvilken IFC-søyle hver sokkel er, kan ikke bestemmes uten Kristian eller Ole Morten.
+- **Utenfor omfanget:** en rund oppmurt teglkonstruksjon er trolig brønnen eller kummen Byantikvaren spurte om 27.11. Den bør vises Riksantikvaren 14.12.
+- **Oppdatert:** `notat_soyler_dybde.md`, `antakelser.md` (AN11, AN12, AN14, AN66).
+
+---
+
+
+### T197.43 `[x]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren
+
+**Spørsmål:** Hvordan får vi et bilde av hver søyle som kan knyttes til en bestemt posisjon i aksesystemet, så søyleklassene kan settes søyle for søyle?
+
+**Bakgrunn:** Gjennomgangen av bildene fra gravingen viste hva søylene står på (betongsokler, steinheller, blokker, tømmerrost), men bildene har ingen akse eller retning. Hvilken IFC-søyle hver sokkel tilhører, kan derfor ikke bestemmes (`notat_bilder_graving.md`). IFC mangler dessuten søylene innerst mot Fjordgata og deler av akse D og F (S8).
+
+**Leveranse:**
+
+1. **Søyle-ID-plan:** en skisse av kjelleren med bare aksene, murene og søylene, der hver søyle har en ID. IDen bestemmes i deloppgaven. Forslag: nærmeste akse for søylerekka og et løpenummer fra Fjordgata (f.eks. «C-3»). Søyler som mangler i IFC, får tomme felt som fylles ut på stedet. Skissen lages med tegningsscriptet som en ny tegning (K-102), A3, SVG og PNG, og skrives ut i A3 til bruk på stedet.
+2. **Fotoinstruks på engelsk** til Kristian, Ain og Marko, i samme form som arbeidsinstruksen for prøvehullet:
+   - **Merking:** IDen males eller tapes på hver søyle før fotograferingen. Søyler som ikke står på planen, får neste ledige ID og tegnes inn på utskriften.
+   - **Fire sider:** hver søyle fotograferes fra alle fire sider, mot Fjordgata, mot elva, mot akse A og mot akse G, alltid i den rekkefølgen. Både bakken og taket skal være med (vidvinkel 0,5×, ca. 2 m avstand).
+   - **I hvert bilde:** IDen synlig, og en lapp med retningen.
+   - **Nærbilder:** ett av foten og ett av toppen (overgangen til bjelken).
+   - **Filnavn eller mappe per søyle,** og opplasting til Drive.
+   - **Ingen graving og ingen inngrep.** Den stående arbeidsinstruksen for kjelleren gjelder.
+3. **Avklaring med byggherren før instruksen sendes:** om en målestav skal stå loddrett fra bakken ved søylen, så høyden fra bakken til bjelken kan leses av. Det er nær et mål, og byggherren avgjør om det er innenfor S26.
+
+**Løses av:** prosjektet selv. Fotograferingen gjøres av Kristian, Ain eller Marko, gjerne samme dag som prøvehullet.
+
+**Kontrolleres av:** Kristian (at alle søyler er med og IDene er riktige).
+
+**Forventet resultat** (vurdert 2026-12-04, ikke bekreftet): ca. 25–30 søyler og 150–180 bilder, ca. 2 timer på stedet. Gjennomgangen av bildene gjøres i en egen deloppgave når de er tatt.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN24, AN66, søyleposisjonene i `tegninger/graveplan_grunnlag.json` (IFC).
+
+**Hvis resultatet blir et annet:** finnes det flere eller færre søyler enn i IFC, rettes søyleposisjonene, K-100, K-101 og oppstemplingen.
+
+**Ferdig når:** søyle-ID-planen og fotoinstruksen er laget, avklaringen om målestaven er tatt, og instruksen er klar til å sendes. Fotograferingen og gjennomgangen kommer etterpå.
+
+**Estimat:** ca. 15–25 minutter (ikke gitt i chatten før start, ført i ettertid).
+
+**Status:** ferdig 2026-12-04. Instruksen er klar til å sendes.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.18 og T197.42. Leverer til T197.14 og T197.26.
+
+**Berørte filer:** `scripts/kjeller_tegninger.py` (ny tegning K-102), `tegninger/tegningsliste.md`, `leveranser/` (ny instruks), `tegninger/graveplan_grunnlag.json` (søyle-IDer)
+
+**Tidsbruk:** ca. 2 minutter etter klokka, 08:58–09:00. Ingen avbrudd. Tre runder med retting av etikettene på K-102.
+
+**Løsning (2026-12-04):**
+
+- **Søyle-ID:** rekke (nærmeste akse B–F) og nærmeste tverrakse, med a/b/c fra Fjordgata der flere står ved samme tverrakse, f.eks. «C-6» og «E-4a». Søyler som ikke står på planen, får N1, N2 … på stedet. IDene og koordinatene er lagret i `tegninger/tegninger_grunnlag.json` (`soyle_id`).
+- **23 søyler fra IFC** innenfor den nye kjelleren: de 19 fra søylenotatet og 4 i utvidelsen i E–G (E-3a/b, F-3a/b), som ikke var med der.
+- **Kryssjekk mot arkitekten:** de runde søylene i E-16 (planlagt) er B-4b, B-4c, B-5, B-6, E-4a/b, F-4a og F-6, altså de sannsynlig dype søylene. E-9 (eksisterende) har B-5, B-6 og F-6. Ingen av tegningene har de grunne søylene i rekke C og E, eller den innerste raden mot Fjordgata. Begge bygger trolig på den samme laserskanningen som IFC.
+- **K-102** `tegninger/K-102_plan_soyle_id.svg/.png`: bare akser, eksisterende murer, kjellerens omriss, søylene med ID, felt for N1–N10 og fotoretninger. Ny funksjon `k102` i `scripts/kjeller_tegninger.py`. Tegningslista er oppdatert.
+- **Instruks:** `leveranser/2026-12-04_photo_instruction_columns.md`, engelsk. Merking, seks bilder per søyle (fire sider med bakke og tak, fot og topp), ID og retningslapp i hvert bilde, én mappe per søyle, opplasting til Drive. Ingen graving.
+- **Målestav (S31):** byggherren svarte at prosjektet avgjør selv. Målestaven trengs for høyden fra bakken til bjelken og er tatt med i bilde 1–4.
+- **PDF på bestilling fra byggherren (2026-12-04):** `leveranser/2026-12-04_photo_instruction_columns.pdf` (pandoc/xelatex, 2 sider) og `tegninger/K-102_plan_soyle_id.pdf` (A3, laget med en engangskjøring, tegningsscriptet lager fortsatt ikke PDF, S29).
+- **Merknad til deleveggene:** lagercellene i E-16 dekker hele kjelleren uten hensyn til søylene i rekke C, D og E. Det tas med i deloppgaven om deleveggene er bærende.
+
+---
+
+
+### T197.44 `[ ]` Kartlegging og modellering av tømmeret som er igjen i bygget
+
+**Spørsmål:** Hvilke tømmerstokker, bjelker og stolper er igjen i bygget etter rivingen høsten 2026, hvor ligger de, hva bærer de, og hvordan skal de inn i CAD-modellen?
+
+**Bakgrunn:** Alt tømmer i den nye kjelleren ble fjernet 13.–27.11.2026. Det som er igjen, er ikke kartlagt. Kildene beskriver bare deler av det:
+
+- Stokkene og bjelkeendene på toppen av natursteinsmuren (synlige på bildene fra gravingen).
+- Bærekonstruksjonen i landkaret mot elva. Ole Morten skrev 27.10 at de tverrgående grove stokkene skal ligge til Riksantikvaren har vært på befaring.
+- Bjelkelaget under 1. etasje med limtre, rundåser og stålbjelker (HEA 280), og stolpene i de ytre stolperekkene. En del er nytt tømmer, kappet til 2,60 m for gjenbruk som stolper (e-post 27.11).
+- Laftveggene over natursteinsmuren og langveggene.
+
+IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som står i dag. Det finnes ingen oversikt etter rivingen.
+
+**Mål:** en oversikt over det gjenværende tømmeret, med posisjon, dimensjon, materiale, tilstand og funksjon (bærende eller ikke), som kan legges i CAD-modellen som eget lag.
+
+**Kilder å bruke:**
+
+- IFC «eksisterende» (K91): bjelker, stolper og stokker, renset for det e-postene og bildene viser er fjernet.
+- Punktskyen fra 2023 (K92, «under brygga» og «U.etg», ca. 800 MB på Drive). Den krever tillatelse til Drive i samtalen der deloppgaven løses.
+- Bildene fra gravingen (`notat_bilder_graving.md`) og bilde 6 (toppen) av hver søyle fra fotorunden med søyle-ID.
+- Notatet om bæresystemet i kjellergulvet (`bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`), RIBs notater 2025 om plan 0 og plan 1–4, tilstandsanalysen og 1980-tallets rehabilitering.
+- E-postene om rivingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`).
+
+**Løses av:** prosjektet selv. Det som ikke kan avgjøres fra kildene, avklares med Kristian eller Ole Morten, eller ved en egen fotorunde.
+
+**Kontrolleres av:** Ole Morten og RIB (bærende funksjon).
+
+**Forventet resultat** (vurdert 2026-12-04, ikke bekreftet): de fleste elementene kan identifiseres fra IFC og bildene. Hva som er bærende, og hvordan bjelkelaget er koblet til søylene og muren, krever fotorunden og trolig en befaring. Sikkerhet: lav.
+
+**Grunnlaget bruker til deloppgaven er løst:** IFC «eksisterende» (2023). AN60 (vektergang over murtoppen).
+
+**Hvis resultatet blir et annet:** endrer detaljen for toppen av veggen mot bjelkelaget (K-304), oppstemplingen og hva som må avklares med Riksantikvaren og Byantikvaren.
+
+**Ferdig når:** oversikten over det gjenværende tømmeret er laget med kilde per element, usikre elementer er merket, og formatet for CAD-laget er bestemt.
+
+**Status:** ikke startet. Trenger ikke løses før kjellergrunnlaget, men før CAD-modellen av bygget lages.
+
+**Kobling:** Avhenger av: T197.43 (bildene av toppen av hver søyle). Bygger på T197.25 og T197.42. Henger sammen med Byantikvarens tilbakemelding om de tverrgående stokkene (T197.36).
+
+**Berørte filer:** ny oversikt i `prosjektering/kjeller/`, `tegninger/` (eget lag), `antakelser.md`
+
+---
+
+### T197.45 `[~]` Trykksondering (CPTU) i kjelleren
+
+**Spørsmål:** Hvor tykk og hvor bløt er leira under fyllet, og er den sprø eller kvikk? Det trengs for å regne setningene under plata som såle.
+
+**Bakgrunn:** Bæreevnen under vann er ikke dimensjonerende. Leirlaget ca. 1–4 m under bunn grop kan gi grovt 20–70 mm setning over tid (`notat_baereevne.md`, AN72). Ingen kilde gir tykkelsen eller stivheten.
+
+**Ny begrunnelse (2026-12-04):** global stabilitet mot kanalen (`notat_glidning.md`). Med bløt leire blir FS for glideflater under karet 0,91–1,18. Med middels leire blir den 1,55–1,82. Trykksonderingen avgjør om karet kan bygges som planlagt. Den bør gå ned til ca. −15, minst 10–12 m under bunn grop.
+
+**Omfang:** ett punkt i kjelleren, totalsondering og CPTU ca. 10–12 m under bunn grop, med forboring gjennom fyllet. Liten rigg (adkomst og ca. 2,5 m til bjelkene). Hullet må klareres med Riksantikvaren først (befaringen 14.12).
+
+**Løses av:** Kristian har dialogen med NTNU (2026-12-04). Alternativer: Geofield, Multiconsult eller Rambøll.
+
+**Kontrolleres av:** RIB og geotekniker.
+
+**Status:** under arbeid. Kristian har ballen (2026-12-04). Begrunnelsen er formidlet til ham.
+
+**Kobling:** Bygger på T197.11 og T197.40. Leverer til setningsvurderingen, T197.23 og T197.29. Henger sammen med T197.15 (geotekniker og kontrollkrav).
+
+**Berørte filer:** `notat_baereevne.md`, `antakelser.md` (AN72)
+
+---
+
+### T197.46 `[x]` Glidning og horisontal stabilitet av karet
+
+**Spørsmål:** Kan karet (plata som såle med veggene) forskyve seg horisontalt mot elva, særlig ved stormflo og fallende tidevann, og hva trengs for å hindre det? Skal undersøkes grundig (byggherren 2026-12-04).
+
+**Bakgrunn:** Glidning av karet er ikke vurdert i grunnlaget. Bare glidning av natursteinsmuren under støpetrykket er regnet (beregninger § 4). Et grovt overslag i chatten 2026-12-04 viste at friksjonen under plata ved stormflo kan bli mindre enn skyvekraften:
+
+- Skyvekraften er jord- og trafikktrykk mot veggen mot Fjordgata (ca. 3,75 m høydeforskjell), grovt 800–1 200 kN.
+- Ved +3,20 tar oppdriften ca. 80 % av vekten, så det er ca. 2 000 kN igjen.
+- Med XPS og membran under plata er friksjonen grovt 0,2–0,4.
+- Da kan lasten gå inn i natursteinsmuren, som grunnlaget forutsetter at ikke belastes.
+
+**Det som skal regnes og vurderes:**
+
+1. **Laster horisontalt:**
+   - jordtrykk i hvile og aktivt mot veggen mot Fjordgata, med trafikklast i gata
+   - jordtrykk og mottrykk fra massene og muren på elvesiden
+   - vanntrykk ved stormflo, og ved fallende tidevann når grunnvannet på landsiden henger etter (bruk tidevannsdata og permeabiliteten)
+   - eventuell last fra bygget over gjennom søylene
+2. **Vertikal last:** egenvekt av plate, vegger og bygg, minus oppdrift ved flere vannstander: middelvann, middel høyvann, +3,20 og «øvre estimat» +3,90 (AN64).
+3. **Glideflater:** betong på XPS, betong på membran, PE-folie, XPS på renseskikt, og betong rett på et ru renseskikt. Friksjonsverdiene hentes fra litteraturen (Eurokode 7, forsøk med XPS under fundamenter, Holschemacher og Löber 2019), med følsomhet.
+4. **Motstand:** friksjon, mottrykk fra massene foran (redusert, som i praksis), og muren. Kan muren ta noe, og hva skjer med den i så fall?
+5. **Tiltak, med effekt og kostnad:**
+   - tann langs elvesiden
+   - vange
+   - plate uten glidesjikt under
+   - membran og isolasjon over plata
+   - forankring i langveggene eller bygget
+   - mer vekt
+6. **Krav:** sikkerhetsfaktor mot glidning (praksis ca. 1,5) og lastkombinasjonene etter Eurokode 7. Paragrafer siteres bare etter nedlasting.
+7. **Byggefasen:** glidning og stabilitet før karet er ferdig og bygget er koblet til.
+8. **Global stabilitet mot kanalen** (glideflate gjennom leira) beskrives som et eget geoteknisk spørsmål og kobles til trykksonderingen.
+
+**Løses av:** prosjektet selv, med beregning og kilder.
+
+**Kontrolleres av:** RIB og geotekniker.
+
+**Forventet resultat** (vurdert 2026-12-04, ikke bekreftet): Ren plate på XPS og membran har for lav sikkerhet ved stormflo. Det trengs tann eller vange langs elvesiden, eller en plate uten glidesjikt under. Sikkerhet: lav.
+
+**Grunnlaget bruker til deloppgaven er løst:** AN45 (plate som såle), AN49 (XPS under plata). Glidning er ikke kontrollert.
+
+**Hvis resultatet blir et annet:** Endrer fundamentløsningen (vange eller tann kan bli nødvendig), XPS og membran under plata, K-101, K-200, K-201, K-300 og mengdene.
+
+**Ferdig når:** lastene, glideflatene og tiltakene er regnet og dokumentert i et notat, med anbefaling, og grunnlaget er rettet.
+
+**Estimat:** 45–60 minutter (gitt i chatten).
+
+**Status:** ferdig 2026-12-04 etter gjenåpning, med forbehold: global stabilitet kan ikke godkjennes før trykksonderingen foreligger.
+
+**Kobling:** Avhenger av: T197.11, T197.47. Bygger på T197.05, T197.11, T197.39 og geometrien for skråningen. Leverer til T197.13, T197.19 og T197.23. Henger sammen med T197.27 (grunnvann) og T197.45 (leira).
+
+**Berørte filer:** nytt notat i `prosjektering/kjeller/`, `beregninger/beregninger.md`, `antakelser.md`, `notat_fundamentering.md`, `notat_xps.md`
+
+**Tidsbruk:** ca. 5 minutter etter klokka, 13:30–13:35, med litteratursøk (to søk og én innhenting med web-fetch-agent).
+
+**Løsning (2026-12-04):** `prosjektering/kjeller/notat_glidning.md` og `beregninger/beregninger.md` § 7 (ny funksjon `sliding` i `scripts/kjeller_beregninger.py`, inndata `glidning`, resultat `7_glidning`).
+
+- **Friksjon fra litteraturen:** XPS-sett på avrettingsbetong 0,49–0,60 uten PE og 0,41–0,52 med PE, og ca. 0,3 mot membranark (Koren mfl. 2016). To lag PE-folie 0,5–0,9 (Holschemacher og Löber 2019, bare fragmenter). Praksis er «svært liten» friksjon mot membran. Mot jord eller ru renseskikt gjelder tan φ.
+- **Resultat ved +3,20:** FS 0,9 (0,6 i hvile) på membran, 1,3 (0,8) på XPS med PE, 1,8 (1,2) uten glidesjikt, og 2,3 (1,6) med tverrgående tenner 0,5 m. Byggefasen ved +2,30 gir 0,8 på membran og 1,5 uten glidesjikt. Ved normal vannstand er FS over 2 for alle glideflater.
+- **Anbefaling:**
+  - ingen glidesjikt under plata (ingen membran eller PE)
+  - tverrgående tenner ca. 0,5 m, parallelt med Fjordgata og med ca. 3–4 m avstand
+  - sikringen mot Fjordgata beholdes til karet er koblet til bygget
+  - en vange langs søylerekkene hjelper ikke mot glidning
+- **Usikkert:** fyllet under Fjordgata og trafikklasten, jordtrykk aktivt eller i hvile, etterslepet for grunnvannet, og global stabilitet (trykksondering).
+- **Oppdatert:** `antakelser.md` (AN73), `notat_fundamentering.md` (tillegg til anbefalingen) og `notat_xps.md`. Tegninger og mengder er ikke rettet. Det gjøres når fundamentløsningen og XPS er avgjort.
+
+**Tidsbruk etter gjenåpning:** ca. 22 minutter etter klokka, 13:45–14:07, inkludert geometrien. Tre runder med retting av modellen: vann over kanalskråningen, grunnvann over terreng, og ytelse.
+
+**Løsning etter gjenåpning (2026-12-04):** `notat_glidning.md`, avsnittet «Global stabilitet», og `scripts/kjeller_skraaning.py` (Bishops forenklede metode, resultat i `beregninger/skraaning_resultat.json`).
+
+- **Glideflater som går under karet:**
+  - middels leire: FS 1,55–1,82 (i dag 1,66–1,97)
+  - fast leire: 1,66–2,30
+  - bløt leire: 0,91–1,18 (i dag 1,04–1,32)
+- **Karet senker FS med ca. 10 %** for dype glideflater, når nyttelasten for lager tas med.
+- **Den kritiske glideflaten** går ca. 12 m ned i leira og ut i kanalbunnen ca. 15–20 m utenfor bygget.
+- **Trykksonderingen avgjør** su og om leira er sprø. Tiltak hvis leira er bløt: mindre last, motfylling i kanalen, eller grunnforsterkning.
+- **Glidning på vannrett plan under plata** står som før: ingen glidesjikt, og tverrgående tenner ca. 0,5 m.
+- **Oppdatert:** `antakelser.md` (AN74).
+
+---
+
+### T197.47 `[x]` Geometri for grunnen og skråningen mot kanalen
+
+**Spørsmål:** Hvordan ser grunnen ut i et snitt fra Fjordgata til kanalbunnen: terreng, natursteinsmuren, stripefundamentene fra 1983, skråningen mot kanalen (fall 1,4° og 19,6° i E-25), kanalbunnen og lagene i grunnen?
+
+**Bakgrunn:** Glidningsvurderingen regnet bare på et vannrett plan under plata. Global stabilitet med glideflater gjennom skråningen mot kanalen krever geometrien, som ikke er samlet noe sted.
+
+**Kilder:** E-23 og E-25 (snitt A eksisterende og planlagt), IFC «eksisterende» (stripefundamenter og elvebunn), graveplanens terrengprofiler, kommunens rapport om bryggerekken (R.890, profiler og bunnforhold i kanalen), Kartverkets vannstander. Punktskyen under brygga (K92) krever tillatelse til Drive og brukes ikke uten den.
+
+**Løses av:** prosjektet selv.
+
+**Kontrolleres av:** Ole Morten (geometrien på stedet), geotekniker.
+
+**Ferdig når:** et snitt med koordinater og kilde per punkt er lagret som data (til glideflateberegningen) og tegnet, og usikre deler er merket.
+
+**Estimat:** 20–30 minutter.
+
+**Status:** ferdig 2026-12-04.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.46.
+
+**Berørte filer:** `beregninger/inndata.json` eller egen datafil, `notat_glidning.md`
+
+**Tidsbruk:** del av samme økt som gjenåpningen av glidningen, ca. 19 minutter etter klokka, 13:48–14:07.
+
+**Løsning (2026-12-04):** `beregninger/skraaning.json` (data med kilde per punkt) og `beregninger/skraaning_snitt.png`/`.svg` (laget med `scripts/kjeller_skraaning.py`). Beskrevet i `notat_glidning.md`, avsnittet «Geometri».
+
+- **Viktig retting:** vinklene 1,4° og 19,6° i E-25 er helningen på en landgang til en flytebrygge, ikke helningen på grunnen.
+- **Terrenget** er lest av E-23 (NN2000): Fjordgata +4,6, under bygget fra ca. +2,9 til +1,0, under krypkjelleren ca. +0,7 til 0,0 (ca. 2–3° fall), og skråningen ut i kanalen ca. 16° de første 4 m til ca. −1,5.
+- **Antatt (AN74):** kanalbunnen lenger ut (ca. −3 og −4), lagene (fyll til ca. −1,5, leire under) og leirstyrken.
+- **Ikke brukt:** punktskyen (krever Drive). IFC har bare en grov plate rundt kote 0.
+
+---
+
+### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
+
+**Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, som er flyttet hit fra `../stotte` og oversatt til norsk. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
+
+**Mål:** Den økonomiske delen av hver sluttrapport skal forklare kostnadene ut fra ordningens formål på en måte som er overbevisende og lett å forstå. Kostnadene skal vurderes kritisk. Hovedregelen er at svake poster heller tas ut enn at forklaringene strekkes, så lenge dekningen holder uten dem.
+
+**Omfang:** Først sluttrapportene til Kulturminnefondet, Byantikvaren og Stiftelsen UNI. Enova (energikartlegging og ombrukskartlegging) rapporteres etterpå etter Enovas egne krav. SkatteFUNN er bare søkt og er ikke med.
+
+**Arbeidsdeling:** Beslutninger om hvilke poster som tas med, dokumenteres her. Ny fordeling kjøres i `../stotte` av brukeren. Det skrives ikke til `../stotte` uten eksplisitt tillatelse.
+
+**Plan:**
+
+1. **Krav per ordning.** Les tilsagnsbrev og vilkår i `bakgrunn/stotte/<ordning>/` og noter:
+   - formålet slik tilsagnet formulerer det
+   - godkjent budsjett og kostnadsposter, inkludert endringsmeldinger og omdisponeringer
+   - krav til regnskapsdokumentasjon: oppstilling mot budsjett, revisorattest, fakturakopier, timelister
+   - regler for egeninnsats og prising av den
+   - krav om opplysninger om annen offentlig støtte
+2. **Vurderingsmatrise.** Lag en tabell med kostnadsgruppe mot ordning. Hver celle får en vurdering (sterk, forsvarlig eller svak) og én setning om hvorfor posten tjener ordningens formål. Sjekk om dekningen holder når de svake postene tas ut.
+3. **Avklaringer** (faktiske forhold som må på plass før teksten skrives):
+   - [ ] SAAHA-fakturaene 1822 og 1823 merket «Minilager» (88 720): er dette prosjektnavnet, altså prosjektering, eller lagerleie slik `../stotte` har tolket det? Sjekk fakturakopiene.
+   - [ ] Brannrådgivning for UNI: ligger den i HRP-faktura 146510 (72 556 er ført på UNI)? Sjekk fakturaen eller spør HRP.
+   - [ ] HRP-faktura 140366 (400 000) er datert før Enovas startdato. Hva går avtalen om å godta den ut på, og finnes den skriftlig?
+   - [ ] To kommunale fakturaer fra 2024 (71 480 i mai og 8 950 i juni): hva gjelder de? Ved byggesaksgebyr er de relevante, ellers tas de ut.
+   - [ ] Retura (fast avfallsabonnement), strøm/nettleie og vann/avløp: dette er ordinær drift, og leietakerne bruker også strøm. Finn et forsvarlig skille mellom byggearbeid og drift, eller ta postene ut. Gjelder særlig Kulturminnefondet.
+   - [ ] KMTE: fakturaen på 40 000 har ingen beskrivelse. Desember-fakturaen som skal dekke Byantikvaren, må beskrive arbeidet godt nok.
+   - [ ] Dugnadstimene til Kulturminnefondet: rundt 1 500 av 2 631,5 timer er rekonstruert i etterkant. Skriv en kort og ærlig forklaring på hvordan timelistene ble til.
+   - [ ] Stabling: kostnader som er ført på flere ordninger, skal opplyses åpent i hver rapport, med annen støtte og samlet finansiering.
+4. **Ny fordeling.** Gi beslutningene fra punkt 2 og 3 videre til `../stotte` for ny beregning. Oppdater forklaringsfila med de endelige tallene.
+5. **Rapporttekst per ordning,** med samme oppbygning i alle:
+   - budsjett mot regnskap i ordningens egne budsjettposter
+   - et kort avsnitt per kostnadsgruppe: hva pengene gikk til, og hvorfor det tjener formålet
+   - egeninnsats/timer: sats og hvordan timene er ført
+   - annen offentlig støtte og stabling
+   - vedleggsliste: fakturakopier og timelister
+
+**Arbeidsdokument:** `stotte/2026-12-03_okonomigjennomgang.md`. Det inneholder vurderingsmatrisen, avklaringsstatus og beslutninger.
+
+**Status 2026-12-03, steg 1–4 utført (krav, matrise, avklaringer og arbeidsdokument):**
+
+- Kravene for de tre ordningene er hentet fra tilsagn, omdisponerings- og utsettelsesvedtak og omdisponeringssøknaden til UNI av 02.12.2026.
+- Matrisen er laget med beløp fra vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md`.
+- Løst:
+  - «Minilager» på SAAHA-fakturaene er SAAHAs prosjektnavn.
+  - Brannrådgivningen for UNI ligger i HRP-faktura 140366 (RIBr-timer januar–februar), ikke i 146510.
+  - Innholdet i 140366 er kartlagt mot HRPs timeliste.
+- Viktigste nye funn:
+  - Omdisponeringssøknaden til UNI er selvmotsigende om HRPs brannarbeid.
+  - 653 dugnadstimer mangler beskrivelse.
+  - Enova energikartlegging bruker langt flere HRP-kroner enn HRPs energitimer, og må løses før Enova-rapporten.
+- Steg 4 (ny fordeling) og 5 (rapporttekst) venter på at brukeren tar beslutningene i kapittel 6 i arbeidsdokumentet.
+
+**Ny gjennomgang 2026-12-04 mot den rettede fordelingen i `../stotte`:**
+
+- Endringene er noen hundre kroner per ordning (MVA på vanngebyrer og reisefaktura). Ingen vurderinger er endret.
+- Tallene i arbeidsdokumentet er oppdatert.
+- `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` er erstattet med den nye versjonen fra `../stotte`.
+- Den nye forklaringsfila har fortsatt to feil: SAAHA 1822/1823 beskrives som lagerleie, og brannrådgivningen for UNI ligger fortsatt på HRP 146510.
+- Estimat: ca. 5 min. Tidsbruk: ca. 2 min (11:57–11:59).
+- Steg 1–4 i første runde (03.12) ble ikke tidtatt. Arbeidet ble avbrutt av statusmeldinger i chatten.
+
+**Berørte filer:** `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md`, `bakgrunn/stotte/`, `stotte/README.md`
+
+**Kobling:** T193 (Byantikvaren), T194 (Kulturminnefondet), T195 (UNI)
+
+### T199 `[x]` PDF-er ut av git
+
+**Bakgrunn:** Det er committet mange PDF-er i repoet, og det kommer stadig nye. Det ønsker ikke byggherren. PDF-er skal lages fra `.md`, `.csv`, `.svg` og bilder, og bare committes unntaksvis når ingen annen løsning finnes (2026-12-04). Ingen pre-commit-hook (byggherren 2026-12-04).
+
+**Status per 2026-12-04:**
+
+- 108 PDF-er er sporet, 44 MB. Historikken har 94 PDF-versjoner, ca. 38 MB. Repoet er ca. 25 MB pakket.
+- Tre PDF-er er staget nå: `prosjektering/kjeller/tegninger/K-102_plan_soyle_id.pdf` og to tegninger i `tegninger/`.
+- `.gitignore` stopper bare PDF-er rett i `leveranser/` og `bank/`.
+- Oversikten per fil står i `docs/pdf_opprydding.md`, laget med `scripts/pdf_inventory.py` (bare lesing, inkludert `git ls-files` og `git hash-object`):
+
+| Forslag | Antall | Størrelse |
+|---|---|---|
+| fjernes, kan lages på nytt fra kilden | 4 | 0,3 MB |
+| fjernes, original på Drive | 14 | 7,8 MB |
+| fjernes, identisk kopi av annen PDF i repoet | 15 | 4,6 MB |
+| sjekk, trolig på Drive under annet navn | 15 | 10,1 MB |
+| last opp til Drive først, konvertering finnes i repoet | 37 | 7,0 MB |
+| last opp til Drive først, ingen kopi funnet | 23 | 3,9 MB |
+
+**Plan:**
+
+1. **Regel og `.gitignore`:**
+   - `*.pdf` og `*.PDF` ignoreres globalt, med `!`-linjer for unntak.
+   - Regelen skrives i CLAUDE.md.
+   - Unntak føres med begrunnelse.
+2. **Bekrefte Drive-treffene** med sjekksum (md5) fra Drive-API-et. Krever tillatelse til Drive.
+3. **Last opp** det som ikke finnes på Drive (60 filer), særlig vedleggspakkene til Sivilombudet og DSB og DSB-arkivet i `bakgrunn/brann/nye/`. Byggherren gjør dette, siden Drive-tilgangen er bare lesing.
+4. **Fjern fra sporing** med `git rm --cached` gruppe for gruppe, etter byggherrens godkjenning. Krever tillatelse til å skrive med git.
+5. **Historikken** endres ikke (anbefalt), med mindre PDF-ene inneholder opplysninger som ikke skal ligge der.
+6. **Etterpå:** vurdere andre binærfiler (ca. 260 docx, xlsx, jpg, png).
+
+**Løst så langt:** oversikten (punktet før planen). Ingen filer er fjernet eller endret i git.
+
+**Sjekk mot Drive (2026-12-05, med tillatelse til Drive):** `scripts/pdf_drive_match.py` sammenligner MD5 for alle PDF-er i git med MD5 for de 3 644 filene i Drive-mappa. Listingen tok 24 sekunder. Resultatet er lagt til i `docs/pdf_opprydding.md`.
+
+- **Identisk kopi på Drive: 26 PDF-er, 12,7 MB:**
+  - `tegninger/` (8)
+  - `bakgrunn/nye/kjeller/` (8)
+  - 10 vedlegg i pakkene til Sivilombudet og DSB (pålegg, vedtak, 3. gangs innkreving, brannkonsept, notat om byggefasen)
+- **Kan lages på nytt fra kilden i repoet:** 4 (K-102, de to følgebrevene, merknaden til DSB).
+- **Verken på Drive eller med kilde: 78 PDF-er, ca. 20 MB:**
+  - DSB-arkivet for andre saker i `bakgrunn/brann/nye/` (43). Tekstkonverteringen finnes i repoet.
+  - resten av vedleggene i pakkene til Sivilombudet og DSB (ca. 30, hvorav mange er like i begge pakkene)
+  - DSB-brevene i `bakgrunn/nye/dsb/` (2)
+  - timeoversikten fra SAAHA (1)
+
+**Beslutning (byggherren 2026-12-05):** det som mangler på Drive, er ikke til hinder for å fjerne det fra git. Det som ligger på Drive, skal det lenkes til fra `.md`-filene.
+
+**Lenker til originalene på Drive (2026-12-05):** `drive:` (sti) og `drive_url:` er lagt i forsiden av 16 konverteringer (`bakgrunn/kjeller/`, `bakgrunn/brann/`, `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md`). I vedleggstabellene i `README.md` for pakkene til Sivilombudet og DSB er det lagt inn en lenke «original på Drive» for 10 vedlegg. Konverteringene av eldre versjoner av E-tegningene er kontrollert, så de lenker til riktig versjon: februarversjonen i «Vedlegg E (tegninger)», og augustversjonen i «Tilleggsdokumentasjon (24.09.2026)». `scripts/pdf_drive_match.py --json` skriver Drive-ID-ene.
+
+**Berørte filer:** `scripts/pdf_inventory.py` (ny), `docs/pdf_opprydding.md` (ny), `.gitignore`, `CLAUDE.md`, `docs/referanse.md`
+
+**Utført 2026-12-05:**
+
+- Alle 108 PDF-er er fjernet fra sporing med `git rm --cached`. 105 står som slettet i indeksen, og de 3 som var staget, er tatt ut. Filene ligger fortsatt på disken. Ingen commit er gjort.
+- `.gitignore`: `*.pdf` og `*.PDF` ignoreres globalt, med kommentar om unntak. De gamle linjene `bank/*.pdf` og `leveranser/*.pdf` er fjernet, siden de dekkes av den nye.
+- `CLAUDE.md`: ny regel om at PDF ikke committes, og at originaler hentes fra Drive via `drive:`/`drive_url:`.
+- Konverteringene av februar-, mai- og augustversjonene av E-tegningene er beholdt. De eldste har fått `erstattet_av:` som peker til den nyere versjonen.
+- `docs/referanse.md` og `docs/pdf_opprydding.md` er oppdatert.
+- **Ikke gjort:** historikken er ikke skrevet om. `git gc` er ikke kjørt (ca. 55 MB rester etter en avbrutt pakking i `.git`). Det kan gjøres på bestilling.
+
+**Tidsbruk:** ikke målt samlet. Arbeidet gikk over flere økter med spørsmål og avklaringer i chatten (2026-12-04 og 2026-12-05). Siste økt 15:05–15:06.
+

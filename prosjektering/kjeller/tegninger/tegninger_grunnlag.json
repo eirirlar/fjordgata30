@@ -1,0 +1,713 @@
+{
+  "_om": "Tilleggsdata for tegningene K-100–K-500. Grunnmål, nivåer, murer, terreng og søyler står i graveplan_grunnlag.json. Koordinater i meter: u langs akse A→G, v fra akse 9 mot akse 1. Koter i NN2000. Lages med: uv run scripts/kjeller_tegninger.py",
+  "underlag": {
+    "pdf": "temp/drive_fjordgata30/Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-16 - E-22_ Planer planlagt.pdf",
+    "side": 2,
+    "png": "temp/kjeller_underlag/e16_side2.png",
+    "dpi": 150,
+    "akse9_x96": 1359.7,
+    "akseA_y96": 918.7,
+    "px96_pr_m": 37.78,
+    "kilde": "E-16 Plan -1. etasje planlagt (SAAHA, 14.08.2026), 1:100. Aksene er lest av vektor-PDF-en (green.py, 2026-12-03)."
+  },
+  "delevegger": {
+    "kilde": "E-16 (vektor-PDF): svarte vegger på 0,20 m inne i kjelleren (AN53)",
+    "uv": [
+      [
+        [
+          2.69,
+          5.65
+        ],
+        [
+          1.88,
+          2.08
+        ]
+      ],
+      [
+        [
+          6.94,
+          9.93
+        ],
+        [
+          1.92,
+          2.12
+        ]
+      ],
+      [
+        [
+          11.23,
+          14.64
+        ],
+        [
+          1.95,
+          2.15
+        ]
+      ],
+      [
+        [
+          11.23,
+          14.64
+        ],
+        [
+          17.55,
+          17.75
+        ]
+      ],
+      [
+        [
+          6.94,
+          9.93
+        ],
+        [
+          17.55,
+          17.75
+        ]
+      ],
+      [
+        [
+          0.3,
+          0.81
+        ],
+        [
+          4.19,
+          4.39
+        ]
+      ],
+      [
+        [
+          1.71,
+          5.64
+        ],
+        [
+          4.19,
+          4.39
+        ]
+      ],
+      [
+        [
+          5.44,
+          5.64
+        ],
+        [
+          4.39,
+          12.83
+        ]
+      ],
+      [
+        [
+          5.44,
+          5.64
+        ],
+        [
+          13.03,
+          17.71
+        ]
+      ],
+      [
+        [
+          5.44,
+          5.64
+        ],
+        [
+          18.61,
+          19.25
+        ]
+      ],
+      [
+        [
+          2.65,
+          2.85
+        ],
+        [
+          5.4,
+          10.12
+        ]
+      ],
+      [
+        [
+          2.65,
+          2.85
+        ],
+        [
+          11.72,
+          12.83
+        ]
+      ],
+      [
+        [
+          2.85,
+          5.44
+        ],
+        [
+          12.03,
+          12.23
+        ]
+      ],
+      [
+        [
+          0.3,
+          0.89
+        ],
+        [
+          12.83,
+          13.03
+        ]
+      ],
+      [
+        [
+          1.79,
+          5.64
+        ],
+        [
+          12.83,
+          13.03
+        ]
+      ],
+      [
+        [
+          12.09,
+          13.19
+        ],
+        [
+          21.59,
+          21.79
+        ]
+      ],
+      [
+        [
+          12.99,
+          13.19
+        ],
+        [
+          21.79,
+          23.92
+        ]
+      ]
+    ]
+  },
+  "utvidelse_vegger": {
+    "kilde": "E-16: vegger rundt utvidelsen i akse E–G og trapperommet (V-02, V-04)",
+    "uv": [
+      [
+        [
+          11.89,
+          12.09
+        ],
+        [
+          19.45,
+          23.92
+        ]
+      ],
+      [
+        [
+          12.07,
+          13.68
+        ],
+        [
+          23.92,
+          24.12
+        ]
+      ],
+      [
+        [
+          14.64,
+          17.35
+        ],
+        [
+          23.92,
+          24.12
+        ]
+      ],
+      [
+        [
+          11.89,
+          12.09
+        ],
+        [
+          24.12,
+          29.4
+        ]
+      ],
+      [
+        [
+          12.09,
+          13.34
+        ],
+        [
+          29.4,
+          29.6
+        ]
+      ],
+      [
+        [
+          14.44,
+          17.35
+        ],
+        [
+          29.4,
+          29.6
+        ]
+      ]
+    ]
+  },
+  "rom": {
+    "kilde": "E-16 (romnavn og arealer, posisjon lest av planen ±0,5 m)",
+    "liste": [
+      [
+        "Teknisk rom 32,1 m²",
+        3.6,
+        17.0
+      ],
+      [
+        "Gang 19,1 m²",
+        1.3,
+        8.4
+      ],
+      [
+        "Heis 6,1 m²",
+        4.1,
+        10.9
+      ],
+      [
+        "Trapp 13,1 m²",
+        4.1,
+        5.6
+      ],
+      [
+        "Sjakt 1,6 m²",
+        4.0,
+        12.5
+      ],
+      [
+        "Lagerceller",
+        10.4,
+        9.9
+      ],
+      [
+        "Trapperom 28,2 m² (V-04)",
+        14.7,
+        26.7
+      ],
+      [
+        "Sjakt 1,9 m²",
+        12.6,
+        22.9
+      ],
+      [
+        "Krypkjeller 151,6 m²",
+        6.0,
+        28.0
+      ]
+    ]
+  },
+  "flomaapninger": {
+    "kilde": "AN58: fire passive åpninger med terskel +2,30, to i veggen mot elva og én i hver langvegg nær elvesiden",
+    "uv": [
+      [
+        3.5,
+        19.35
+      ],
+      [
+        9.0,
+        19.35
+      ],
+      [
+        0.3,
+        16.0
+      ],
+      [
+        17.35,
+        16.0
+      ]
+    ],
+    "terskel": 2.3
+  },
+  "sluk": {
+    "kilde": "AN42 og AN57: i teknisk rom, i gangen og i lagerdelen (plassering antatt)",
+    "uv": [
+      [
+        2.0,
+        16.0
+      ],
+      [
+        1.3,
+        9.5
+      ],
+      [
+        10.4,
+        10.0
+      ]
+    ]
+  },
+  "pumpekum": {
+    "uv": [
+      1.0,
+      18.3
+    ],
+    "kilde": "AN57: i hjørnet av teknisk rom mot muren, lavest i kjelleren (plassering antatt)"
+  },
+  "gjennomforinger": {
+    "kilde": "AN57: alle føringer inn fra Fjordgata gjennom sydveggen. Plasseringen langs veggen er antatt (C1–C4, C7).",
+    "liste": [
+      [
+        "Avløp 125 (C2)",
+        2.0
+      ],
+      [
+        "Fjernvarme (C7)",
+        3.5
+      ],
+      [
+        "Vann og sprinkler (C1, C4)",
+        7.5
+      ],
+      [
+        "El-inntak (C3)",
+        15.5
+      ]
+    ]
+  },
+  "bjelker": {
+    "uk_i_dag": 4.1,
+    "hoyde": 0.4,
+    "kilde": "AN1: underkant bjelker og dragere under 1. etasje ca. +4,10. Dragerne er tegnet som 0,40 m høye under etasjeskillet (+4,50)."
+  },
+  "kanalfundament": {
+    "kilde": "RIB 13.06.2025 (K14): banketter utvides minimum 0,4 m, forankres med innboret armering. ISY 05.18 og 05.24: AUV-betong og forskaling i vann 1,0 × 1,0 × 0,5 m. IFC: stripefundamenter fra 1983 med topp ca. +1,05–1,35 og underkant ca. −0,3 til −0,5 (AN59).",
+    "bankett_bredde": 1.4,
+    "bankett_topp": 1.2,
+    "bankett_uk": -0.4,
+    "utvidelse": 0.4,
+    "terreng": 0.0
+  },
+  "soyle_id": {
+    "kilde": "IFC «eksisterende» (SAAHA 2023), søyler i −1. etasje innenfor den nye kjelleren (v < 20, og utvidelsen i E–G til v ≈ 23,9). ID = nærmeste akse for søylerekka og nærmeste tverrakse, med a/b/c der flere står ved samme tverrakse (fra Fjordgata mot elva). Søyler som ikke er i IFC, får ID N1, N2 … på stedet. Kryssjekket mot E-9 og E-16: de runde søylene der er B-4b, B-4c, B-5, B-6, E-4a/b, F-4a og F-6. T197.43. Rev. A 2026-12-04: Ole Mortens oppmåling (bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md) gir 4 søyler i hver rekke B–F mellom murlinja og Fjordgata. Søylene som bare finnes i oppmålingen, har u fra oppmålingen (målt fra langveggen på A-siden, AN67) og v = 19,1 minus målet langs bygget. Tverrakse 9 = innerste rad mot Fjordgata.",
+    "liste": [
+      {
+        "id": "B-4c",
+        "u": 3.03,
+        "v": 19.79,
+        "ifc": "betong 270×270",
+        "kilde": "IFC"
+      },
+      {
+        "id": "B-4b",
+        "u": 2.58,
+        "v": 19.19,
+        "ifc": "betong 250×250",
+        "kilde": "IFC"
+      },
+      {
+        "id": "B-4a",
+        "u": 2.21,
+        "v": 19.0,
+        "ifc": "eik 281×400 på betong",
+        "kilde": "IFC"
+      },
+      {
+        "id": "B-5",
+        "u": 2.27,
+        "v": 16.05,
+        "ifc": "betong 250×250",
+        "kilde": "IFC"
+      },
+      {
+        "id": "B-6",
+        "u": 2.27,
+        "v": 13.96,
+        "ifc": "betong 250×250",
+        "om_uv": [
+          2.29,
+          13.93
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "B-7",
+        "u": 2.29,
+        "v": 10.55,
+        "ifc": null,
+        "om_uv": [
+          2.29,
+          10.55
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "B-8",
+        "u": 2.29,
+        "v": 6.77,
+        "ifc": null,
+        "om_uv": [
+          2.29,
+          6.77
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "B-9",
+        "u": 2.29,
+        "v": 3.25,
+        "ifc": null,
+        "om_uv": [
+          2.29,
+          3.25
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "C-4b",
+        "u": 5.38,
+        "v": 19.2,
+        "ifc": "eik 265×266 på betong",
+        "kilde": "IFC"
+      },
+      {
+        "id": "C-4a",
+        "u": 5.55,
+        "v": 18.95,
+        "ifc": "betong 149×240",
+        "kilde": "IFC"
+      },
+      {
+        "id": "C-6",
+        "u": 5.56,
+        "v": 13.98,
+        "ifc": "betong 132×240",
+        "om_uv": [
+          5.58,
+          13.92
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "C-7",
+        "u": 5.57,
+        "v": 10.39,
+        "ifc": "betong 132×240",
+        "om_uv": [
+          5.58,
+          10.37
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "C-8",
+        "u": 5.57,
+        "v": 6.4,
+        "ifc": "betong 132×176",
+        "om_uv": [
+          5.58,
+          6.42
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "C-9",
+        "u": 5.58,
+        "v": 3.54,
+        "ifc": null,
+        "om_uv": [
+          5.58,
+          3.54
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "D-4",
+        "u": 9.1,
+        "v": 19.28,
+        "ifc": "eik 265×266 på betong",
+        "kilde": "IFC"
+      },
+      {
+        "id": "D-6",
+        "u": 9.07,
+        "v": 14.13,
+        "ifc": null,
+        "om_uv": [
+          9.07,
+          14.13
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "D-7",
+        "u": 9.07,
+        "v": 10.28,
+        "ifc": null,
+        "om_uv": [
+          9.07,
+          10.28
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "D-8",
+        "u": 9.07,
+        "v": 6.27,
+        "ifc": null,
+        "om_uv": [
+          9.07,
+          6.27
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "D-9",
+        "u": 9.07,
+        "v": 3.58,
+        "ifc": null,
+        "om_uv": [
+          9.07,
+          3.58
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "E-3b",
+        "u": 12.66,
+        "v": 23.84,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "E-3a",
+        "u": 12.64,
+        "v": 21.34,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "E-4b",
+        "u": 12.72,
+        "v": 19.3,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "E-4a",
+        "u": 12.72,
+        "v": 18.89,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "E-6",
+        "u": 12.25,
+        "v": 14.16,
+        "ifc": "betong 132×176",
+        "om_uv": [
+          12.08,
+          14.26
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "E-7",
+        "u": 12.28,
+        "v": 10.5,
+        "ifc": "betong 132×176",
+        "om_uv": [
+          12.08,
+          10.61
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "E-8",
+        "u": 12.32,
+        "v": 6.27,
+        "ifc": "betong 132×176",
+        "om_uv": [
+          12.08,
+          6.39
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "E-9",
+        "u": 12.08,
+        "v": 3.35,
+        "ifc": null,
+        "om_uv": [
+          12.08,
+          3.35
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "F-3b",
+        "u": 14.96,
+        "v": 23.95,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "F-3a",
+        "u": 14.97,
+        "v": 21.36,
+        "ifc": "betong 250×250",
+        "kilde": "IFC"
+      },
+      {
+        "id": "F-4b",
+        "u": 15.0,
+        "v": 19.43,
+        "ifc": "betong 300×300",
+        "kilde": "IFC"
+      },
+      {
+        "id": "F-4a",
+        "u": 15.06,
+        "v": 18.94,
+        "ifc": "betong 270×270",
+        "kilde": "IFC"
+      },
+      {
+        "id": "F-6",
+        "u": 15.19,
+        "v": 14.63,
+        "ifc": "betong 250×250",
+        "om_uv": [
+          14.44,
+          14.38
+        ],
+        "kilde": "IFC og Ole Mortens oppmåling"
+      },
+      {
+        "id": "F-7",
+        "u": 14.44,
+        "v": 10.71,
+        "ifc": null,
+        "om_uv": [
+          14.44,
+          10.71
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "F-8",
+        "u": 14.44,
+        "v": 7.45,
+        "ifc": null,
+        "om_uv": [
+          14.44,
+          7.45
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      },
+      {
+        "id": "F-9",
+        "u": 14.44,
+        "v": 3.57,
+        "ifc": null,
+        "om_uv": [
+          14.44,
+          3.57
+        ],
+        "kilde": "Ole Mortens oppmåling"
+      }
+    ]
+  }
+}
