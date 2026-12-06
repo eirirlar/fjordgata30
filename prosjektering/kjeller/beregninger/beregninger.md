@@ -251,3 +251,121 @@ Beregnet 2026-12-04 med `sliding` i `scripts/kjeller_beregninger.py`. Inndata st
 - **Ved normal vannstand:** FS 2,2–6,4 for alle glideflater.
 - **Konklusjon:** ingen glidesjikt under plata, og tverrgående tenner ca. 0,5 m (AN73).
 
+## 8. Laster fra bygget før, etter og i drift
+
+Beregnet 2026-12-05 med `scripts/kjeller_laster.py`. Inndata med kilde per post står i `laster_bygg.json`, og resultatet i `laster_resultat.json`. Lastene er per m² grunnflate i to soner: kjelleren (karet, 347 m²) og landkaret mot kanalen (ca. 213 m²). Massene som graves ut, er ikke med her. De ligger i terrenget i stabilitetsmodellen, og tilsvarer ca. 21–24 kPa i kjellersonen (ca. 1,3 m fyll i snitt).
+
+### Faktisk last i minilageret, regnet nedenfra
+
+**Formelen:** last per etasje = celleareal × utleiegrad × høyde i cellene × fyllingsgrad × densitet.
+
+| Grunnlag | Verdi | Kilde |
+|---|---|---|
+| Celleareal | kjeller 107,6 m², 1. etasje 86,5 m² (pluss butikk 193,4 m²), 2.–5. etasje 208,5 m² hver | summert fra E-16 til E-22 (SAAHA, 14.08.2026) |
+| Høyde i cellene | 2,1 m i kjelleren og 1. etasje, 1,9 m i 2.–5. etasje | E-25 |
+| Densitet, pakket husholdningsgods | 1,12 kN/m³ (7 lb/ft³) | flyttebransjens standard, brukt som beregnet vekt i amerikansk regelverk (41 CFR 302-7.13) |
+| Densitet, tungt gods (arkiv, bøker, verktøy) | 5,5 kN/m³ | arkivesker: 25–30 kg per 0,035–0,065 m³ |
+| Utleiegrad | 85–95 % | Self Storage Group, 85,6–88,8 % for modne anlegg (2022) |
+| Fyllingsgrad og andel tungt gods | se scenariene | antatt (AN75), ingen kilde funnet |
+
+| Scenario | Fylling | Andel tungt | Densitet blanding | Last i cellen | Sum alle etasjer, fordelt på kjellersonen | Sum over landkaret |
+|---|---|---|---|---|---|---|
+| Lett | 40 % | 0 % | 1,12 kN/m³ | 0,9 kPa | 2,0 kPa | 1,7 kPa |
+| **Typisk** | **60 %** | **10 %** | **1,56 kN/m³** | **1,8–2,0 kPa** | **3,7 kPa** | **3,2 kPa** |
+| Tungt | 80 % | 25 % | 2,21 kN/m³ | 3,4–3,7 kPa | 7,0 kPa | 5,9 kPa |
+
+- **Lasten fordeles slik:** cellene i kjelleren fordeles på kjellersonen. Cellene i 1.–5. etasje og butikken (1,5 kPa) fordeles på hele grunnflaten, 551,6 m².
+- **Lokalt:** én celle full av arkivesker (1,9–2,1 m høyde, 80 % fylling, 5,5 kN/m³) gir ca. 9 kPa på cellens gulv. Det er mer enn dimensjonerende last for etasjene (5,0 kPa i 2.–5. etasje, 7,5 kPa i kjelleren og 1. etasje). Det er et spørsmål om bjelkelaget og om driften, f.eks. en vektgrense per celle, ikke om grunnen. RIB må vurdere det.
+
+### Laster per sone
+
+**Merk (2026-12-06):** raden «Før» er erstattet av opptellingen fra IFC i § 9. Radene for etter ombyggingen og drift skal regnes på nytt på samme måte (gjenåpnet).
+
+| kPa per m² grunnflate | Kjelleren | Landkaret |
+|---|---|---|
+| **Før, sum:** egenvekt av bygget, tømmer eller gulv i krypkjelleren, og lett bruk | 12,4 | 12,2 |
+| **Etter, egenvekt:** bygget, lagerceller, installasjoner, og karet (24,5) i kjelleren | 37,1 | 12,8 |
+| **Drift, faktisk nyttelast** (typisk, spenn lett–tungt) | **3,7** (2,0–7,0) | **3,2** (1,7–5,9) |
+| **Drift, vedvarende etter Eurokode** (0,8 × dimensjonerende) | 28,0 | 22,0 |
+| **Drift, dimensjonerende** | 35,0 | 27,5 |
+
+**Netto endring mot grunnen i kjellersonen** (etter og i drift minus før, minus massene som er gravd ut, ca. 22 kPa):
+- med faktisk last: 37,1 + 3,7 − 12,4 − 22 ≈ **+6 kPa** (spenn ca. +4 til +10)
+- med vedvarende last etter Eurokode: 37,1 + 28,0 − 12,4 − 22 ≈ **+31 kPa**
+
+**I landkaret:** +4 kPa med faktisk last, og +23 kPa etter Eurokode.
+
+**Vurdering:**
+- **Faktisk minilagerlast er ca. en åttendedel av Eurokode-lasten.** Et minilager er for det meste luft og lett husholdningsgods. Eurokode-lasten er dimensjoneringsgrunnlag med stor margin, og overvurderer belastningen på grunnen i drift.
+- **Med faktisk last er karet og minilageret nesten vektnøytralt mot grunnen:** ca. +6 kPa i kjellersonen og +4 kPa i landkaret. Det støtter Kristians poeng.
+- **Hva som brukes:** for setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
+- **Historisk last** (pakkhus, trolig kull) er ukjent. Den kan ha forbelastet grunnen mer enn minilageret vil belaste den.
+- **Ikke med:** ytterveggene (laft), som går ned i langveggene, og snø.
+
+## 9. Egenvekt av bygget før ombyggingen, telt opp fra IFC
+
+Beregnet 2026-12-06 med to script:
+
+- `scripts/ifc_egenvekt.py` henter volum per element fra IFC «eksisterende» (SAAHA 2023), fordelt på etasje, sone og materiale. Lange elementer deles mellom sonene etter lengde. Resultatet står i `egenvekt_ifc_resultat.json`.
+- `scripts/kjeller_egenvekt_for.py` legger inn korreksjonene. Resultatet står i `egenvekt_for_resultat.json`.
+
+Densiteter, korreksjoner og kilder står i `egenvekt_ifc.json`. Vekten er i tonn. Trykk mot grunnen regnes bare i siste steg.
+
+**Tømmeret i IFC, løpemeter og tverrsnitt:**
+
+| Etasje | Bjelker og dragere | Løpemeter | Ekv. diameter | Stolper | Løpemeter |
+|---|---|---|---|---|---|
+| Kjeller og krypkjeller | 74 | 465 m | ca. 185 mm | 3 (eik) | 7 m |
+| 1. etasje | 14 | 171 m | ca. 220 mm | 20 | 46 m |
+| 2. etasje | 237 | 687 m | ca. 175 mm | 16 | 34 m |
+| 3. etasje | 248 | 721 m | ca. 180 mm | 87 | 164 m |
+| 4. etasje | 311 | 1 074 m | ca. 170 mm | 128 | 261 m |
+| 5. etasje | 242 | 1 043 m | ca. 135 mm | 146 | 309 m |
+| Under brygga | 6 | 105 m | ca. 240 mm | 58 | 128 m |
+
+**Korreksjoner:**
+
+- **Massive skiver:** bjelkelagene i 1. og 2. etasje og i krypkjelleren er modellert som massive skiver. Tilstandsanalysen (HRP 2023, pkt. 223.1–223.2) sier at de er kledd på begge sider og ikke inspisert, og at gulvet over underetasjen har asfaltplater. Skivene er erstattet med et ekvivalent bjelkelag fra 3. og 4. etasje (0,107 m³ tre per m², ca. 0,53 kPa), pluss 0,15 kPa asfaltplater i 1. etasje.
+- **Tømmeret i kjelleren** er satt til 30 m³, fordi IFC bare har 12 m³ og e-postene har «20 m³ tømmer bort» på én dag (AN76).
+- **Grunnflata under landkaret** (−0,7 til −0,2) er ikke med, fordi den er grunn og ikke bygning.
+- **Små skiver ved labankene,** ca. 57 m³ merket «Dekke», er uavklart. De kan være fundamentene under labankene, eller dobbeltmodellering. De er holdt utenfor summen.
+
+**Vekt før ombyggingen, tonn:**
+
+| Del | Kjellersonen | Landkaret | Sum |
+|---|---|---|---|
+| Laftvegger og svill (står på langveggene og gavlene) | 121 | 87 | 208 |
+| Gulv, bjelkelag og tak | 84 | 58 | 142 |
+| Bjelker og dragere | 34 | 24 | 58 |
+| Stolper og søyler | 6 | 6 | 11 |
+| Betong (sokler i kjelleren, labanker fra 1983 og pilarer fra 1994 under brygga) | 6 | 175 | 181 |
+| Stål, vinduer, dører og annet | 3 | 4 | 7 |
+| **Sum** | **255** | **353** | **608** |
+| Uavklart: små skiver ved labankene | – | 28 (ca. 140 hvis betong) | |
+
+**Etter etasje, uten de uavklarte skivene,** i tonn for kjellersonen / landkaret:
+- kjeller 26 / 31
+- 1. etasje 68 / 64
+- 2. etasje 70 / 42
+- 3. etasje 41 / 23
+- 4. etasje 22 / 15
+- 5. etasje 18 / 12
+- tak 9 / 6
+- under brygga 0 / 190
+
+**Trykk mot grunnen, uten laftveggene:**
+- **Kjellersonen:** ca. 134 t over 347 m², det vil si **3,8 kPa**.
+- **Landkaret:** ca. 263 t over 213 m², det vil si **12,2 kPa**. Det meste er labankene og pilarene ved kanalen.
+
+**Vurdering:**
+
+- **IFC har bare den bærende konstruksjonen.** Innervegger, himlinger, isolasjon, gulvbelegg, installasjoner og innbo er ikke modellert. Det gjelder også det gamle minilageret i 2. etasje som ble revet høsten 2026. Med ca. 0,8 kPa per innredet etasje (1.–2.) og ca. 0,1 kPa per uinnredet etasje (3.–5.) blir kjellersonen ca. **5,7 kPa** (spenn ca. 4,5–7).
+- **RIBs generelle verdi** (1,5 kPa per etasjeskiller, til sammen 8,3–9,2 kPa) er en dimensjoneringsverdi med lettvegger og margin. Den er ca. 50–100 % høyere enn opptellingen.
+- **For sammenligningen før og etter** brukes opptellingen, så begge tilstandene telles opp på samme måte.
+- **Landkaret** bærer mye betong, ca. 175 t. Det ligger ved foten av skråningen mot kanalen og virker som motvekt i stabiliteten.
+- **Usikkert:**
+  - de små skivene ved labankene (28–140 t)
+  - tømmeret i kjelleren (20–45 m³)
+  - densiteten i gammelt tømmer (4,5–6 kN/m³)
+  - om laserskanningen fant alt innenfor natursteinsmuren
+

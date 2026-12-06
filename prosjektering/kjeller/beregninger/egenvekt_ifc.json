@@ -1,0 +1,114 @@
+{
+  "_om": "Densiteter og soner for egenvekt fra IFC «eksisterende» (SAAHA 2023), brukt av scripts/ifc_egenvekt.py (T197.48). Kilde per verdi i «kilde».",
+  "densitet_kN_m3": {
+    "Konstruksjonsvirke - Gulv": 5.0,
+    "Tre": 5.0,
+    "Massivtre": 5.0,
+    "Svill": 5.0,
+    "Gulvplanker": 5.0,
+    "Limtre": 5.0,
+    "Eik - vertikal": 7.0,
+    "Yttervegg": 5.0,
+    "Tak": 5.0,
+    "Dekke": 5.0,
+    "Betong": 25.0,
+    "Stål": 78.5,
+    "Stål - Overflatebehandlet": 78.5,
+    "Dampsperre": 0.0,
+    "Ukjent": 5.0,
+    "": 5.0,
+    "_ukjent": 5.0
+  },
+  "kilde": "Tre: furu og gran, eldre og lufttørt, ca. 5 kN/m³ med tillegg for fukt og spiker. Eik ca. 7 kN/m³. Betong 25 kN/m³ og stål 78,5 kN/m³ (Eurokode 1-1). «Yttervegg» er laft (tilstandsanalysen, HRP 2023). «Dekke» og «Tak» er modellert som massive skiver og må vurderes mot hvordan bjelkelagene faktisk er bygget opp.",
+  "soner": [
+    {
+      "navn": "kjeller",
+      "u": [
+        -0.6,
+        18.0
+      ],
+      "v": [
+        -0.6,
+        19.45
+      ]
+    },
+    {
+      "navn": "landkar",
+      "u": [
+        -0.6,
+        18.0
+      ],
+      "v": [
+        19.45,
+        32.6
+      ]
+    }
+  ],
+  "ekskluder_typer": [
+    "IfcOpeningElement"
+  ],
+  "ekskluder_global_id": {
+    "1H0BgXmosRIAUGoeCfznyA": "Skive «Dekke» på «Hav», 193,4 m², z −0,70 til −0,20 under landkaret: grunnen/elvebunnen, ikke en bygningsdel."
+  },
+  "korreksjoner": {
+    "_om": "Korreksjoner til IFC-uttrekket for egenvekt før ombyggingen (scripts/kjeller_egenvekt_for.py).",
+    "grunnflate_m2": 551.6,
+    "referanse_etasjer": [
+      "3. etasje",
+      "4. etasje"
+    ],
+    "massive_gulv_materialer": [
+      "Dekke",
+      "Konstruksjonsvirke - Gulv"
+    ],
+    "massive_gulv_etasjer": [
+      "1. etasje",
+      "2. etasje"
+    ],
+    "_massive_gulv_kilde": "1. og 2. etasje har bjelkelag modellert som massive skiver (1. etasje «Dekke» 0,30 m, krypkjelleren 0,15 m, 2. etasje «Konstruksjonsvirke – Gulv» ca. 0,34 m). Tilstandsanalysen (HRP 2023, pkt. 223.1–223.2): bjelkelagene er kledd på begge sider og ikke inspisert, med stål-, limtredragere og originaltømmer, og asfaltplater på gulvet over underetasjen. Erstattes med et ekvivalent bjelkelag fra 3. og 4. etasje, der bjelkene og gulvplankene er modellert.",
+    "ekvivalente_gulv": [
+      {
+        "etasje": "1. etasje",
+        "sone": "kjeller",
+        "areal_m2": 347.4,
+        "tillegg_kPa": 0.15,
+        "kilde": "gulvet over kjelleren, med asfaltplater (ca. 0,15 kPa, antatt)"
+      },
+      {
+        "etasje": "1. etasje",
+        "sone": "landkar",
+        "areal_m2": 213.2,
+        "tillegg_kPa": 0.15,
+        "kilde": "gulvet i 1. etasje over landkaret"
+      },
+      {
+        "etasje": "1. etasje",
+        "sone": "landkar",
+        "areal_m2": 187.6,
+        "kilde": "gulvet i krypkjelleren på kote 3,0 (IFC-skive 187,6 m²)"
+      },
+      {
+        "etasje": "2. etasje",
+        "sone": "kjeller",
+        "areal_m2": 347.4
+      },
+      {
+        "etasje": "2. etasje",
+        "sone": "landkar",
+        "areal_m2": 213.2
+      }
+    ],
+    "tommer_kjeller_fjernet_m3": {
+      "v": 30.0,
+      "spenn": [
+        20.0,
+        45.0
+      ],
+      "kilde": "E-postene: «Godt å få 20 m³ tømmer bort i dag» (23.11.2026), i tillegg til kavlegulv og stokker fjernet i oktober og november. IFC har bare ca. 12 m³ bjelker i −1. etasje. Laserskanningen dekket trolig ikke innsiden av natursteinsmuren godt (S8). Antatt 30 m³ (AN76)."
+    },
+    "sone_areal_m2": {
+      "kjeller": 347.4,
+      "landkar": 213.2
+    }
+  }
+}
