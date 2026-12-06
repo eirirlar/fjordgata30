@@ -5541,7 +5541,7 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
 7. T197.07 Anbudsgrunnlag og T197.08 Arbeidsbeskrivelse for eget team, parallelt.
 8. T197.09 Beskrivelse til myndighetene.
 9. T197.10 Avklare fundamentering av søylene – ferdig 2026-12-03 (beslutningsnotat).
-10. T197.11–T197.47 Oppfølgingsoppgaver. Prosjektet løser dem selv der det går, i rekkefølgen i avhengighetstabellen under.
+10. T197.11–T197.52 Oppfølgingsoppgaver. Prosjektet løser dem selv der det går, i rekkefølgen i avhengighetstabellen under.
 
 **Omfang nå (S27, 2026-12-03):** bare grunnlaget lages (T197.05 og T197.06). Arbeidet stopper før sluttleveransene (T197.07–T197.09), som lages først når byggherren ber om det.
 
@@ -5574,7 +5574,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Arbeidsmåte, «review, iterativt»:** Opus-agenter med hver sin rolle leser resultatet og gir bare tilbakemelding, de endrer ingenting. Hovedsesjonen vurderer tilbakemeldingene, tar inn det som er riktig og avviser resten med begrunnelse, og logger det i oppgaven. Runden gjentas til resultatet er godt nok, eller i maks ca. 20 minutter per runde-serie. Påstander fra prosjektets egne folk (Ole Morten, Kristian, RIB, HRP) skal ikke svekkes eller strykes uten å spørre brukeren.
 
-**Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.47), 2026-12-03:**
+**Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.52), 2026-12-03:**
 
 - Svarene hentes ikke fra RIB, prosjekteringslederen eller andre. Prosjektet finner dem selv med beregning og kilder der det går. Fagpersonene kontrollerer etterpå.
 - Bare deloppgaver merket «Krever andre» venter på andre: T197.15, T197.16, T197.17, T197.20 og T197.36.
@@ -5593,6 +5593,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.12 Gjennomlokking og bøyning | T197.11, T197.14, T197.39 |
 | T197.13 XPS under plata (gjenåpnet) | T197.46 |
 | T197.47 Geometri for skråningen mot kanalen | – |
+| T197.48 Egenvekt før, T197.49 Egenvekt etter, T197.50 Last under drift | – |
+| T197.52 Global stabilitet og setninger på nytt | T197.48, T197.49, T197.50, T197.51 |
 | T197.46 Glidning og horisontal stabilitet (gjenåpnet) | T197.47 |
 | T197.19 Fundamentløsning (lukker B1) | T197.11, T197.12, T197.13, T197.14, T197.46 |
 | T197.21 Heistype og trappegang | T197.26, T197.28 |
@@ -5609,7 +5611,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.16 og T197.20 Kontroll av graveplanen (RIB, prosjekteringslederen) | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
-| Krever andre: T197.15 (lav prioritet) | – |
+| Krever andre: T197.15 (lav prioritet), T197.51 (Kristian) | – |
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
@@ -7483,6 +7485,8 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 - **Glidning på vannrett plan under plata** står som før: ingen glidesjikt, og tverrgående tenner ca. 0,5 m.
 - **Oppdatert:** `antakelser.md` (AN74).
 
+**Svakheter funnet 2026-12-05:** «før» manglet egenvekten av bygget og bruken, og nyttelasten i selve kjelleren mangler. Det rettes i den nye stabilitetsberegningen, med egne deloppgaver for lastene.
+
 ---
 
 ### T197.47 `[x]` Geometri for grunnen og skråningen mot kanalen
@@ -7515,6 +7519,157 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 - **Terrenget** er lest av E-23 (NN2000): Fjordgata +4,6, under bygget fra ca. +2,9 til +1,0, under krypkjelleren ca. +0,7 til 0,0 (ca. 2–3° fall), og skråningen ut i kanalen ca. 16° de første 4 m til ca. −1,5.
 - **Antatt (AN74):** kanalbunnen lenger ut (ca. −3 og −4), lagene (fyll til ca. −1,5, leire under) og leirstyrken.
 - **Ikke brukt:** punktskyen (krever Drive). IFC har bare en grov plate rundt kote 0.
+
+---
+
+### T197.48 `[x]` Egenvekt av bygget før ombyggingen
+
+**Spørsmål:** Hvor stor er egenvekten av bygget før ombyggingen (tilstanden før rivingen høsten 2026), fordelt på kjelleren, landkaret og langveggene, og hvordan føres den ned i grunnen?
+
+**Bakgrunn:** Stabilitets- og setningsberegningene sammenligner før og etter. Den første globale stabilitetsberegningen tok ikke med bygget i «før»-tilstanden (2026-12-05). Hva grunnen har båret, avgjør hvor stor tilleggslasten egentlig er.
+
+**Løses av:** prosjektet selv, med kilder: IFC «eksisterende» (volum og materialer), RIBs laster (2025 og 10.02.2026), tilstandsanalysen og 1980-tallets rehabilitering. Tømmeret som er fjernet, og massene i kjelleren tas med.
+
+**Kontrolleres av:** RIB
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, med kilde eller antakelse per post, og ført i `beregninger/`. Kontrollen fra fagpersonen kommer senere.
+
+**Estimat:** 20–30 minutter (løses sammen med de to andre lastoppgavene, 2026-12-05).
+
+**Status:** ferdig 2026-12-06 etter gjenåpning. RIB kontrollerer.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.52.
+
+**Berørte filer:** `beregninger/` (ny lastoppstilling)
+
+**Tidsbruk:** de tre lastoppgavene ble løst samlet, ca. 2 minutter etter klokka, 15:43–15:45.
+
+**Løsning (2026-12-05):** `beregninger/beregninger.md` § 8, med `scripts/kjeller_laster.py`, `beregninger/laster_bygg.json` (kilde per post) og `beregninger/laster_resultat.json`.
+
+- **Før:** 12,4 kPa i kjellersonen (egenvekt av bygget 9,2 inkludert tømmeret i kjelleren, og bruk 3,2) og 12,2 kPa i landkaret. Massene i kjelleren (ca. 21–24 kPa) ligger i terrenget i stabilitetsmodellen.
+- **Oppdatert:** `antakelser.md` (AN75).
+
+**Tidsbruk etter gjenåpning:** 2026-12-05 20:03–20:12 og 2026-12-06 11:13–11:23 etter klokka. Avbrutt av spørsmål i chatten om tømmeret og om hvorfor vekt måles i kPa. Selve arbeidet tok anslagsvis 40–50 minutter.
+
+**Løsning etter gjenåpning (2026-12-06):** `beregninger/beregninger.md` § 9.
+
+- **Nye script:** `scripts/ifc_egenvekt.py` (volum fra IFC per etasje, sone og materiale, med lange elementer delt mellom sonene) og `scripts/kjeller_egenvekt_for.py` (korreksjoner og tonn per del).
+- **Data:** `beregninger/egenvekt_ifc.json` (densiteter, eksklusjoner og korreksjoner med kilde), `egenvekt_ifc_resultat.json` og `egenvekt_for_resultat.json`.
+- **Tømmeret:** ca. 4 300 m bjelker og dragere og ca. 950 m stolper, med ekvivalent diameter 135–240 mm, telt per etasje.
+- **Vekt:** ca. 608 t, hvorav laftvegger 208 t, gulv og bjelkelag 142 t, bjelker og dragere 58 t, stolper 11 t og betong 181 t (labanker og pilarer under brygga). I tillegg er ca. 28–140 t uavklart (små skiver ved labankene).
+- **Tilstandsanalysen** er brukt for oppbygningen. Den sier at bjelkelagene i 1. og 2. etasje er kledd og ikke inspisert, og at det er asfaltplater over underetasjen, labanker fra 1983 og pilarer fra 1994.
+- **Trykk mot grunnen uten laftveggene:** 3,8 kPa i kjellersonen, ca. 5,7 kPa med innredning som ikke er modellert, og 12,2 kPa i landkaret. RIB-verdiene ga 9,2 kPa.
+- **Oppdatert:** `antakelser.md` (AN76).
+
+
+---
+
+### T197.49 `[~]` Egenvekt av bygget etter ombyggingen
+
+**Spørsmål:** Hvor stor er egenvekten etter ombyggingen: karet (plate, vegger, delevegger, heisgrube), nye dekker og vegger, lagercellene og installasjonene, minus tømmeret og massene som er fjernet?
+
+**Bakgrunn:** Som for egenvekten før ombyggingen. Beregningene har til nå brukt plate, vegger og 8,3 kPa egenvekt over søylefeltene (beregninger § 1).
+
+**Løses av:** prosjektet selv, med mengdene i `mengder.md`, E-16 til E-22 og RIBs laster.
+
+**Kontrolleres av:** RIB
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, med kilde eller antakelse per post, og ført i `beregninger/`. Kontrollen fra fagpersonen kommer senere.
+
+**Estimat:** 15–20 minutter (løses sammen med de to andre lastoppgavene, 2026-12-05).
+
+**Status:** gjenåpnet 2026-12-05 kl. 20:03. Egenvekten bygger på generelle RIB-verdier, ikke på en opptelling av tømmeret og konstruksjonene i bygget. Tilstandsanalysen fra HRP (2023) og IFC-modellen er ikke brukt. Løses etter egenvekten før ombyggingen, på bestilling.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05. Leverer til T197.52.
+
+**Berørte filer:** `beregninger/` (ny lastoppstilling)
+
+**Tidsbruk:** de tre lastoppgavene ble løst samlet, ca. 2 minutter etter klokka, 15:43–15:45.
+
+**Løsning (2026-12-05):** `beregninger/beregninger.md` § 8, med `scripts/kjeller_laster.py`, `beregninger/laster_bygg.json` (kilde per post) og `beregninger/laster_resultat.json`.
+
+- **Etter, egenvekt:** 37,1 kPa i kjellersonen, hvorav karet 24,5 (plate, vegger, delevegger, heisgrube og kum), og 12,8 kPa i landkaret. Karet veier omtrent like mye som massene som graves ut.
+- **Oppdatert:** `antakelser.md` (AN75).
+
+
+---
+
+### T197.50 `[~]` Last under drift av minilageret
+
+**Spørsmål:** Hvor stor last vil minilageret faktisk gi i drift, per etasje og i kjelleren, både dimensjonerende (NS-EN 1991, RIB 10.02.2026: 7,5 kPa i kjelleren og 1. etasje, 5,0 kPa i 2.–5. etasje) og vedvarende (det som står over tid)? Hva var historisk last i bygget (lager og kull) til sammenligning?
+
+**Bakgrunn:** Den første stabilitetsberegningen manglet nyttelasten i selve kjelleren, og brukte 0,8 × dimensjonerende last som vedvarende last. Om grunnen tidligere har båret tung lagerlast, er den forbelastet.
+
+**Løses av:** prosjektet selv, med kilder (bransjetall for minilager, historisk bruk av brygga). Historisk bruk avklares med Kristian, Byantikvaren eller byggesakene.
+
+**Kontrolleres av:** RIB
+
+**Ferdig når:** resultatet er regnet ut eller funnet i kildene, med kilde eller antakelse per post, og ført i `beregninger/`. Kontrollen fra fagpersonen kommer senere.
+
+**Estimat:** 15–20 minutter (løses sammen med de to andre lastoppgavene, 2026-12-05).
+
+**Status:** gjenåpnet 2026-12-05 kl. 20:03. Egenvekten bygger på generelle RIB-verdier, ikke på en opptelling av tømmeret og konstruksjonene i bygget. Tilstandsanalysen fra HRP (2023) og IFC-modellen er ikke brukt. Løses etter egenvekten før ombyggingen, på bestilling.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.52.
+
+**Berørte filer:** `beregninger/` (ny lastoppstilling)
+
+**Tidsbruk:** de tre lastoppgavene ble løst samlet, ca. 2 minutter etter klokka, 15:43–15:45.
+
+**Løsning (2026-12-05):** `beregninger/beregninger.md` § 8, med `scripts/kjeller_laster.py`, `beregninger/laster_bygg.json` (kilde per post) og `beregninger/laster_resultat.json`.
+
+- **Drift:** nyttelasten er 35,0 kPa dimensjonerende og 28,0 kPa vedvarende etter Eurokode (0,8). Anslått faktisk last er 8,0 kPa i kjellersonen (1,2–1,6 kPa per etasje, regnet nedenfra). Netto økning mot grunnen i kjellersonen er +11 kPa med faktisk og +31 kPa med Eurokode-last. Historisk lagerlast er ukjent (scenario 3–10 kPa per etasje) og spørres Kristian og Byantikvaren om.
+- **Oppdatert:** `antakelser.md` (AN75).
+
+**Tidsbruk etter gjenåpning:** 15:50–19:44 etter klokka, men arbeidet sto stille i flere timer under en ny innlogging (`/login`). Selve arbeidet tok anslagsvis 20–30 minutter, inkludert tre nettsøk. Målingen er upålitelig.
+
+**Løsning etter gjenåpning (2026-12-05):** den faktiske lasten er regnet nedenfra, i `beregninger/beregninger.md` § 8 og `scripts/kjeller_laster.py` (funksjonen `storage_loads`, inndata `minilager` i `laster_bygg.json`).
+
+- **Grunnlag:** celleareal per etasje fra E-16 til E-22 (kjeller 107,6 m², 1. etasje 86,5 m² og butikk 193,4 m², 2.–5. etasje 208,5 m²), høyde 2,1 og 1,9 m (E-25), husholdningsgods 1,12 kN/m³ (7 lb/ft³, 41 CFR 302-7.13), tungt gods 5,5 kN/m³ (arkivesker) og utleiegrad 85–95 % (Self Storage Group).
+- **Resultat:** sum over alle etasjer, fordelt på kjellersonen, er 3,7 kPa typisk (lett 2,0, tungt 7,0), mot 28 kPa vedvarende etter Eurokode. I cellen er det 1,8–2,0 kPa typisk. En celle full av arkiv gir ca. 9 kPa, over dimensjonerende 5,0/7,5 kPa. Det må RIB se på for bjelkelaget, og eventuelt løses med en vektgrense i driften.
+- **Netto mot grunnen i kjellersonen:** ca. +6 kPa (4–10) med faktisk last, mot +31 kPa etter Eurokode. Karet og minilageret er nesten vektnøytralt mot grunnen.
+- **Rettet:** første versjon brukte et anslag med 2,0 kN/m³, som var for høyt.
+
+
+---
+
+### T197.51 `[ ]` Dimensjonene på betongvangene mot kanalen (spørsmål til Kristian)
+
+**Spørsmål:** Hvor brede og høye er betongvangene fra 1983 som går fra natursteinsmuren og ut mot kanalen, og hvor mange er det?
+
+**Bakgrunn:** Kristian oppgir ca. 1 m bredde og 0,6 m høyde (e-post 04.12.2026). IFC og AN59 gir ca. 1,4 m bredde og ca. 1,6 m høyde (topp ca. +1,2, underkant ca. −0,4). Det finnes bare én fasit. Vangene ligger ved foten av skråningen og virker som motvekt i stabiliteten. Spørsmålet er sendt til Kristian, og kan tas i et møte. Er det fortsatt uklart, måles de.
+
+**Løses av:** Kristian, eventuelt måling. Krever andre.
+
+**Kontrolleres av:** Ole Morten
+
+**Ferdig når:** dimensjonene er bekreftet og ført i `antakelser.md` (AN59).
+
+**Status:** venter på andre.
+
+**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.52.
+
+**Berørte filer:** `antakelser.md` (AN59), `beregninger/skraaning.json`
+
+---
+
+### T197.52 `[ ]` Global stabilitet og setninger på nytt med riktige laster
+
+**Spørsmål:** Hva blir sikkerheten mot glidning gjennom leira og setningene når lastene før, etter og under drift er riktige, og vangene mot kanalen er med?
+
+**Bakgrunn:** Den første beregningen (`notat_glidning.md`) hadde to svakheter: «før» uten bygget, og uten nyttelast i kjelleren. Laggrensen mellom grus og leire skal vises som antatt, med spenn (Kristian, 04.12.2026).
+
+**Løses av:** prosjektet selv, med `scripts/kjeller_skraaning.py`. Leirparametrene oppdateres når trykksonderingen foreligger.
+
+**Kontrolleres av:** geotekniker
+
+**Ferdig når:** beregningen er kjørt med de nye lastene, figuren viser laggrensen som antatt, og `notat_glidning.md` er rettet.
+
+**Status:** ikke startet.
+
+**Kobling:** Avhenger av: T197.48, T197.49, T197.50, T197.51. Bygger på T197.46 og T197.47. Bruker T197.45 når den foreligger.
+
+**Berørte filer:** `beregninger/skraaning.json`, `scripts/kjeller_skraaning.py`, `notat_glidning.md`
 
 ---
 

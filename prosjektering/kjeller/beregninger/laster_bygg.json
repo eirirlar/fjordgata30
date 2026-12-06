@@ -1,0 +1,171 @@
+{
+  "_om": "Laster fra bygget før ombyggingen, etter ombyggingen og i drift som minilager (T197.48–T197.50). Fordelt per m² grunnflate i to soner: kjelleren (det nye karet, v 0,45–19,45 og utvidelsen i E–G) og landkaret/krypkjelleren (v 19,45–31,7). Brukes av scripts/kjeller_laster.py. Hver verdi har kilde eller antakelse (AN75).",
+  "soner": {
+    "kjeller": {
+      "areal_m2": 347.4,
+      "kilde": "beregninger § 1 (plateareal)"
+    },
+    "landkar": {
+      "areal_m2": 213.2,
+      "kilde": "akse 1–4 (31,7 − 19,45 = 12,25 m) × 17,4 m"
+    }
+  },
+  "etasjer_over": {
+    "v": [
+      "1. etasje",
+      "2. etasje",
+      "3. etasje",
+      "4. etasje",
+      "5. etasje"
+    ],
+    "kilde": "E-23/E-25: 1. etasje +4,9 til 5. etasje +14,2, tak over"
+  },
+  "egenvekt": {
+    "etasjeskiller_kPa": {
+      "v": 1.5,
+      "kilde": "RIB 10.02.2026: egenvekt etasjeskillere inkl. konstruksjon og lettvegger"
+    },
+    "tak_kPa": {
+      "v": 0.8,
+      "kilde": "RIB 10.02.2026"
+    },
+    "krypkjeller_gulv_kPa": {
+      "v": 1.0,
+      "kilde": "Antatt (AN75): bjelkelag og gulv i krypkjelleren på kote 3,0 (E-25)"
+    },
+    "tommer_kjeller_for_kPa": {
+      "v": 0.9,
+      "kilde": "Antatt (AN75): tømmer, kavlegulv og stokker i kjelleren fjernet høsten 2026. E-postene: «20 m³ tømmer bort i dag» (23.11), 61,8 tonn levert Franzefoss totalt (27.11), anslått ca. 30 tonn fra kjelleren over 347 m²."
+    },
+    "lagerceller_kPa_per_etasje": {
+      "v": 0.4,
+      "kilde": "Antatt (AN75): lette stål- eller trevegger i minilagerceller, ca. 0,3–0,5 kPa fordelt"
+    },
+    "installasjoner_kPa_per_etasje": {
+      "v": 0.3,
+      "kilde": "Antatt (AN75): sprinkler med vann, ventilasjon, el, belysning"
+    },
+    "kar_kN": {
+      "v": {
+        "plate": 6080,
+        "vegger": 1539,
+        "delevegger": 881,
+        "heisgrube_og_kum": 60
+      },
+      "kilde": "Plate og vegger: beregninger § 1 (resultat.json). Delevegger V-03: 141 m² × 0,25 m × 25 kN/m³ (mengder.md). Heisgrube og pumpekum: antatt."
+    },
+    "nytt_dekke_over_kjeller_kPa": {
+      "v": 1.5,
+      "kilde": "Antatt lik dagens etasjeskiller (AN75). Om etasjeskilleren over kjelleren blir betong, øker egenvekten."
+    }
+  },
+  "nyttelast": {
+    "dimensjonerende_kPa": {
+      "v": {
+        "kjeller": 7.5,
+        "1. etasje": 7.5,
+        "2. etasje": 5.0,
+        "3. etasje": 5.0,
+        "4. etasje": 5.0,
+        "5. etasje": 5.0
+      },
+      "kilde": "RIB 10.02.2026: 7,5 kN/m² for plan −1 og 1, 5,0 kN/m² for plan 2–5 (NS-EN 1991, redusert pga. lav takhøyde)"
+    },
+    "psi2_lager": {
+      "v": 0.8,
+      "kilde": "Kombinasjonsfaktor for vedvarende last i lagerarealer (kategori E) i Eurokode 0. Brukt i beregninger § 1 og i den første stabilitetsberegningen."
+    },
+    "bruk_for_ombygging_kPa": {
+      "v": {
+        "kjeller": 0.3,
+        "1. etasje": 1.0,
+        "2. etasje": 1.0,
+        "3. etasje": 0.3,
+        "4. etasje": 0.3,
+        "5. etasje": 0.3
+      },
+      "kilde": "Antatt (AN75): de siste årene kontor, kurslokaler, butikk med lager og båtforening i kjelleren, bare 1. og 2. etasje i aktiv bruk (energikartleggingen, TekØk 2018). RIB regnet kontorlast 3,0 kPa (2025) som dimensjonerende."
+    },
+    "historisk_lager_kPa": {
+      "v": null,
+      "spenn_per_etasje": [
+        3.0,
+        10.0
+      ],
+      "kilde": "Ukjent. Brygga var pakkhus. For Fjordgata 32 skriver arkitekten at bygningen «i sin tid [er] dimensjonert for lager, spesielt kull» (byggesak 22/81464). Spennet er et scenario, ikke en kilde. Spørsmål til Kristian og Byantikvaren."
+    },
+    "_merknad_faktisk": "Faktisk minilagerlast regnes nedenfra fra cellene, se «minilager». Første versjon (2026-12-05) brukte et grovt anslag med 2,0 kN/m³, som var for høyt for husholdningsgods."
+  },
+  "snø": {
+    "v": 2.8,
+    "kilde": "RIB 10.02.2026. Ikke med i vedvarende last."
+  },
+  "minilager": {
+    "_om": "Faktisk last i minilageret regnet nedenfra (T197.50, revidert 2026-12-05): celleareal per etasje × utleiegrad × høyde i cellene × fyllingsgrad × densitet på det som lagres, fordelt på grunnflaten.",
+    "grunnflate_m2": {
+      "v": 551.6,
+      "kilde": "akse A–G × akse 9–1: 17,4 × 31,7 m"
+    },
+    "celleareal_m2": {
+      "v": {
+        "kjeller": 107.6,
+        "1. etasje": 86.5,
+        "2. etasje": 208.5,
+        "3. etasje": 208.5,
+        "4. etasje": 208.5,
+        "5. etasje": 208.5
+      },
+      "kilde": "Summert fra E-16 til E-22 (SAAHA 14.08.2026, tilleggsdokumentasjon 24.09.2026), alle rom ≤ 4 m² minus sjakter (pdftotext per side): kjeller 50 rom = 111,1 m², 1. etasje 38 rom = 89,5 m², 2.–5. etasje 102–104 rom = 211–212 m² per etasje."
+    },
+    "butikk_1_etasje": {
+      "v": {
+        "areal_m2": 193.4,
+        "faktisk_kPa": 1.5
+      },
+      "kilde": "E-17: 193,4 m² i 1. etasje (dagligvare/næring). Faktisk last antatt 1,5 kPa (hyller og varer)."
+    },
+    "hoyde_m": {
+      "v": {
+        "kjeller": 2.1,
+        "1. etasje": 2.1,
+        "2. etasje": 1.9,
+        "3. etasje": 1.9,
+        "4. etasje": 1.9,
+        "5. etasje": 1.9
+      },
+      "kilde": "E-25 (snitt A, 14.08.2026): cellehøyde 2 100 i kjelleren og 1. etasje, 1 900–1 950 netto i 2.–4. etasje. 5. etasje har skrått tak og regnes som 1,9 m."
+    },
+    "densitet_husholdning_kN_m3": {
+      "v": 1.12,
+      "kilde": "Flyttebransjens standard 7 lb/ft³ (ca. 112 kg/m³) for pakket husholdningsgods i en lastet flyttebil, brukt som beregnet vekt i amerikansk regelverk (41 CFR 302-7.13). Bransjens snitt er 6–7 lb/ft³."
+    },
+    "densitet_tungt_kN_m3": {
+      "v": 5.5,
+      "kilde": "Arkivesker (Bankers Box): maks 25–30 kg på ca. 0,035–0,065 m³, altså ca. 460–700 kg/m³. Brukt for arkiv, bøker, verktøy og varelager. Antatt 550 kg/m³."
+    },
+    "utleiegrad": {
+      "v": 0.88,
+      "kilde": "Self Storage Group (City Self-Storage og OK Minilager): 85,6–88,8 % for anlegg i drift over 12 måneder, mål 90 % (kvartalsrapporter 2022)."
+    },
+    "scenarier": {
+      "v": {
+        "lett": {
+          "fylling": 0.4,
+          "andel_tungt": 0.0,
+          "utleiegrad": 0.85
+        },
+        "typisk": {
+          "fylling": 0.6,
+          "andel_tungt": 0.1,
+          "utleiegrad": 0.88
+        },
+        "tungt": {
+          "fylling": 0.8,
+          "andel_tungt": 0.25,
+          "utleiegrad": 0.95
+        }
+      },
+      "kilde": "Antatt (AN75): hvor fulle cellene er (fyllingsgrad av cellevolumet) og hvor stor andel av innholdet som er tungt (arkiv, bøker, verktøy). Ingen kilde funnet for fyllingsgrad."
+    }
+  }
+}

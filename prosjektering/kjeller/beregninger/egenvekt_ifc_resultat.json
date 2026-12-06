@@ -1,0 +1,1042 @@
+{
+ "elementer": [
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Stål",
+   "antall": 0.07,
+   "volum_m3": 0.0,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 14.99,
+   "volum_m3": 3.26,
+   "vekt_kN": 16
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Betong",
+   "antall": 18.0,
+   "volum_m3": 2.36,
+   "vekt_kN": 59
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Dampsperre",
+   "antall": 2.0,
+   "volum_m3": 0.03,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Eik - vertikal",
+   "antall": 3.0,
+   "volum_m3": 0.62,
+   "vekt_kN": 4
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 2.13,
+   "volum_m3": 1.03,
+   "vekt_kN": 5
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 3.35,
+   "volum_m3": 8.73,
+   "vekt_kN": 44
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Innervegg",
+   "antall": 1.0,
+   "volum_m3": 0.32,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 5.0,
+   "volum_m3": 7.68,
+   "vekt_kN": 38
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Stål",
+   "antall": 3.93,
+   "volum_m3": 0.08,
+   "vekt_kN": 6
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 41.01,
+   "volum_m3": 8.99,
+   "vekt_kN": 45
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Betong",
+   "antall": 23.0,
+   "volum_m3": 7.16,
+   "vekt_kN": 179
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Dampsperre",
+   "antall": 2.0,
+   "volum_m3": 0.04,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 0.87,
+   "volum_m3": 0.46,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 3.65,
+   "volum_m3": 6.9,
+   "vekt_kN": 35
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 4.0,
+   "volum_m3": 6.95,
+   "vekt_kN": 35
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "utenfor",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 18.0,
+   "volum_m3": 0.09,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "-1. etasje",
+   "sone": "utenfor",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 1.0,
+   "volum_m3": 5.07,
+   "vekt_kN": 25
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 6.98,
+   "volum_m3": 3.18,
+   "vekt_kN": 16
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Gulvplanker",
+   "antall": 12.0,
+   "volum_m3": 0.2,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Tre",
+   "antall": 17.0,
+   "volum_m3": 0.21,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 7.0,
+   "volum_m3": 0.39,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Stål",
+   "antall": 1.0,
+   "volum_m3": 0.02,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Stål - Overflatebehandlet",
+   "antall": 1.0,
+   "volum_m3": 0.07,
+   "vekt_kN": 5
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcDoor",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.38,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 12.72,
+   "volum_m3": 154.43,
+   "vekt_kN": 772
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 1.32,
+   "volum_m3": 2.64,
+   "vekt_kN": 13
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Svill",
+   "antall": 1.6,
+   "volum_m3": 8.73,
+   "vekt_kN": 44
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 49.02,
+   "volum_m3": 68.75,
+   "vekt_kN": 344
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "kjeller",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.41,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 7.02,
+   "volum_m3": 3.18,
+   "vekt_kN": 16
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 13.0,
+   "volum_m3": 0.77,
+   "vekt_kN": 4
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcDoor",
+   "materiale": "",
+   "antall": 1.0,
+   "volum_m3": 0.06,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 3.07,
+   "volum_m3": 84.02,
+   "vekt_kN": 420
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 2.68,
+   "volum_m3": 17.76,
+   "vekt_kN": 89
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Svill",
+   "antall": 1.4,
+   "volum_m3": 6.06,
+   "vekt_kN": 30
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 39.98,
+   "volum_m3": 48.25,
+   "vekt_kN": 241
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "landkar",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 13.0,
+   "volum_m3": 1.09,
+   "vekt_kN": 5
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "utenfor",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 4.21,
+   "volum_m3": 2.05,
+   "vekt_kN": 10
+  },
+  {
+   "etasje": "1. etasje",
+   "sone": "utenfor",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 1.0,
+   "volum_m3": 0.29,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Stål",
+   "antall": 0.12,
+   "volum_m3": 0.0,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 118.92,
+   "volum_m3": 8.44,
+   "vekt_kN": 42
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Tre",
+   "antall": 23.0,
+   "volum_m3": 0.23,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 5.0,
+   "volum_m3": 0.37,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 2.0,
+   "volum_m3": 0.0,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 22.21,
+   "volum_m3": 113.98,
+   "vekt_kN": 570
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 11.4,
+   "volum_m3": 27.94,
+   "vekt_kN": 140
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 58.64,
+   "volum_m3": 63.06,
+   "vekt_kN": 315
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "kjeller",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 6.0,
+   "volum_m3": 0.57,
+   "vekt_kN": 3
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Stål",
+   "antall": 7.88,
+   "volum_m3": 0.15,
+   "vekt_kN": 12
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 118.08,
+   "volum_m3": 8.0,
+   "vekt_kN": 40
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 11.0,
+   "volum_m3": 0.71,
+   "vekt_kN": 4
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 9.79,
+   "volum_m3": 72.35,
+   "vekt_kN": 362
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 0.6,
+   "volum_m3": 3.76,
+   "vekt_kN": 19
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 30.35,
+   "volum_m3": 43.44,
+   "vekt_kN": 217
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "landkar",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 5.0,
+   "volum_m3": 0.37,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "2. etasje",
+   "sone": "utenfor",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 0.0,
+   "volum_m3": 0.02,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 145.19,
+   "volum_m3": 10.52,
+   "vekt_kN": 53
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Tre",
+   "antall": 23.0,
+   "volum_m3": 0.22,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 56.25,
+   "volum_m3": 2.54,
+   "vekt_kN": 13
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 3.0,
+   "volum_m3": 19.17,
+   "vekt_kN": 96
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 19.57,
+   "volum_m3": 22.52,
+   "vekt_kN": 113
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 2.89,
+   "volum_m3": 6.98,
+   "vekt_kN": 35
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 6.0,
+   "volum_m3": 17.39,
+   "vekt_kN": 87
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "kjeller",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.33,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 102.81,
+   "volum_m3": 7.63,
+   "vekt_kN": 38
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 30.75,
+   "volum_m3": 1.6,
+   "vekt_kN": 8
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 14.43,
+   "volum_m3": 17.53,
+   "vekt_kN": 88
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 1.11,
+   "volum_m3": 7.04,
+   "vekt_kN": 35
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 5.0,
+   "volum_m3": 10.08,
+   "vekt_kN": 50
+  },
+  {
+   "etasje": "3. etasje",
+   "sone": "landkar",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.31,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 197.18,
+   "volum_m3": 14.98,
+   "vekt_kN": 75
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Tre",
+   "antall": 12.0,
+   "volum_m3": 0.11,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 82.0,
+   "volum_m3": 4.25,
+   "vekt_kN": 21
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 22.35,
+   "volum_m3": 9.81,
+   "vekt_kN": 49
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 20.24,
+   "volum_m3": 13.63,
+   "vekt_kN": 68
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "kjeller",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 8.0,
+   "volum_m3": 0.66,
+   "vekt_kN": 3
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 110.82,
+   "volum_m3": 8.83,
+   "vekt_kN": 44
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 46.0,
+   "volum_m3": 2.38,
+   "vekt_kN": 12
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 12.65,
+   "volum_m3": 6.68,
+   "vekt_kN": 33
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "landkar",
+   "type": "IfcWallStandardCase",
+   "materiale": "Yttervegg",
+   "antall": 11.76,
+   "volum_m3": 10.62,
+   "vekt_kN": 53
+  },
+  {
+   "etasje": "4. etasje",
+   "sone": "landkar",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.32,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Dampsperre",
+   "antall": 4.46,
+   "volum_m3": 0.04,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 148.43,
+   "volum_m3": 9.22,
+   "vekt_kN": 46
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementPart",
+   "materiale": "Massivtre",
+   "antall": 2.0,
+   "volum_m3": 0.07,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementProxy",
+   "materiale": "Ukjent",
+   "antall": 1.0,
+   "volum_m3": 0.6,
+   "vekt_kN": 3
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 90.0,
+   "volum_m3": 3.32,
+   "vekt_kN": 17
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 30.57,
+   "volum_m3": 10.05,
+   "vekt_kN": 50
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Stål",
+   "antall": 1.0,
+   "volum_m3": 0.04,
+   "vekt_kN": 3
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 21.64,
+   "volum_m3": 11.92,
+   "vekt_kN": 60
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "kjeller",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.35,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Dampsperre",
+   "antall": 3.54,
+   "volum_m3": 0.03,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 93.57,
+   "volum_m3": 5.34,
+   "vekt_kN": 27
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Limtre",
+   "antall": 1.0,
+   "volum_m3": 0.07,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 55.0,
+   "volum_m3": 1.84,
+   "vekt_kN": 9
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Konstruksjonsvirke - Gulv",
+   "antall": 14.43,
+   "volum_m3": 6.65,
+   "vekt_kN": 33
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcWall",
+   "materiale": "Yttervegg",
+   "antall": 19.36,
+   "volum_m3": 9.73,
+   "vekt_kN": 49
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "landkar",
+   "type": "IfcWindow",
+   "materiale": "",
+   "antall": 4.0,
+   "volum_m3": 0.26,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "5. etasje",
+   "sone": "utenfor",
+   "type": "IfcBeam",
+   "materiale": "Dampsperre",
+   "antall": 0.0,
+   "volum_m3": 0.0,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "Hav",
+   "sone": "kjeller",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 1.0,
+   "volum_m3": 0.02,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Stål",
+   "antall": 1.0,
+   "volum_m3": 0.08,
+   "vekt_kN": 6
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 6.0,
+   "volum_m3": 4.77,
+   "vekt_kN": 24
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Betong",
+   "antall": 22.0,
+   "volum_m3": 12.24,
+   "vekt_kN": 306
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Massivtre",
+   "antall": 57.0,
+   "volum_m3": 3.55,
+   "vekt_kN": 18
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcColumn",
+   "materiale": "Stål",
+   "antall": 1.0,
+   "volum_m3": 0.01,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Betong",
+   "antall": 3.99,
+   "volum_m3": 49.11,
+   "vekt_kN": 1228
+  },
+  {
+   "etasje": "Hav",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 6.96,
+   "volum_m3": 55.84,
+   "vekt_kN": 279
+  },
+  {
+   "etasje": "Hav",
+   "sone": "utenfor",
+   "type": "IfcSlab",
+   "materiale": "Betong",
+   "antall": 0.01,
+   "volum_m3": 0.13,
+   "vekt_kN": 3
+  },
+  {
+   "etasje": "Hav",
+   "sone": "utenfor",
+   "type": "IfcSlab",
+   "materiale": "Dekke",
+   "antall": 23.04,
+   "volum_m3": 321.78,
+   "vekt_kN": 1609
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "kjeller",
+   "type": "IfcBeam",
+   "materiale": "Tre",
+   "antall": 1.0,
+   "volum_m3": 0.03,
+   "vekt_kN": 0
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "kjeller",
+   "type": "IfcBuildingElementProxy",
+   "materiale": "Ukjent",
+   "antall": 3.0,
+   "volum_m3": 0.33,
+   "vekt_kN": 2
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "kjeller",
+   "type": "IfcSlab",
+   "materiale": "Tak",
+   "antall": 3.76,
+   "volum_m3": 16.69,
+   "vekt_kN": 83
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "landkar",
+   "type": "IfcBuildingElementProxy",
+   "materiale": "Ukjent",
+   "antall": 2.0,
+   "volum_m3": 0.1,
+   "vekt_kN": 1
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "landkar",
+   "type": "IfcSlab",
+   "materiale": "Tak",
+   "antall": 2.24,
+   "volum_m3": 10.74,
+   "vekt_kN": 54
+  },
+  {
+   "etasje": "Takplan",
+   "sone": "utenfor",
+   "type": "IfcBuildingElementProxy",
+   "materiale": "Ukjent",
+   "antall": 2.0,
+   "volum_m3": 0.21,
+   "vekt_kN": 1
+  }
+ ],
+ "materialer_uten_densitet_m3": {
+  "Innervegg": 0.3
+ }
+}

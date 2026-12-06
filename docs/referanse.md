@@ -142,6 +142,9 @@ fjordgata30/
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
 │   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren
 │   ├── kjeller_skraaning.py   – snitt Fjordgata–kanalen og global stabilitet (Bishop) for kjelleren
+│   ├── kjeller_laster.py      – laster fra bygget før, etter og i drift som minilager, per sone
+│   ├── ifc_egenvekt.py        – volum og egenvekt fra IFC per etasje, sone og materiale
+│   ├── kjeller_egenvekt_for.py – egenvekt før ombyggingen i tonn, med korreksjoner av IFC-uttrekket
 │   ├── pdf_inventory.py       – oversikt over PDF-er i git: kan lages på nytt, finnes på Drive, eller må lastes opp
 │   ├── pdf_drive_match.py     – PDF-er mot Drive med MD5: hvor originalen ligger, med Drive-ID (krever tillatelse til Drive)
 │   ├── kjeller_tegninger.py   – tegningene K-100–K-500 for kjelleren (plan, snitt, detaljer, føringer)
