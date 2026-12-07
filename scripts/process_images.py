@@ -22,7 +22,11 @@ lenger ligger i extracted/, og som lastes ned på nytt, kan bli dobbelt hvis det
 har løpenummer eller mangler dato.
 
 Kjøres fra prosjektmappen (uv lager eget miljø med Pillow):
-    uv run scripts/process_images.py [--dry-run]
+    uv run scripts/process_images.py [--dry-run] [--verbose]
+--verbose viser én SKIP-linje per original som er behandlet før.
+
+Sjekksummen til hver original caches på størrelse og endringstid, og dato
+leses bare for originaler som ikke er kjent fra før.
 ImageMagick må være installert (magick på Windows, convert på Linux).
 """
 
@@ -46,6 +50,7 @@ except ImportError:
     sys.exit(1)
 
 import config as _cfg
+import scoring_state
 BILDER_DIR    = _cfg.BILDER_DIR
 EXTRACTED_DIR = _cfg.EXTRACTED_DIR
 PROCESSED_DIR = _cfg.PROCESSED_DIR
@@ -188,6 +193,14 @@ def _save_source_hashes(data: dict) -> None:
     SOURCE_HASHES.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
+PROGRESS_EVERY = 250
+
+
+def _progress(label: str, i: int, total: int) -> None:
+    if i % PROGRESS_EVERY == 0 or i == total:
+        print(f"  {label}: {i}/{total}", flush=True)
+
+
 def _cached_sha256(path: Path, by_path: dict) -> str:
     """SHA256 of a file, cached on (size, mtime) so unchanged originals are not read again."""
     st = path.stat()
@@ -240,8 +253,22 @@ def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
     unparsable_numbers = [int(m.group(1)) for n in existing | claimed if (m := UNPARSABLE.match(n))]
     next_unparsable = max(unparsable_numbers, default=0) + 1
 
-    dates = {p: get_image_datetime(p, fallback_dates) for p in images}
-    images_sorted = sorted(images, key=lambda p: dates[p] or datetime.min, reverse=True)
+    # Checksums first (cached on size and mtime). Originals with a known checksum
+    # keep their name and need no date, so dates are read only for the rest.
+    # Known originals never change the state below, so the result is the same as
+    # when all originals were processed in date order.
+    hashes: dict[Path, str] = {}
+    for i, path in enumerate(images, 1):
+        hashes[path] = _cached_sha256(path, by_path)
+        _progress("Sjekksum", i, len(images))
+    plan: list[tuple[Path, str, bool]] = [(p, by_hash[hashes[p]], False) for p in images if hashes[p] in by_hash]
+    unknown = [p for p in images if hashes[p] not in by_hash]
+
+    dates: dict[Path, datetime | None] = {}
+    for i, path in enumerate(unknown, 1):
+        dates[path] = get_image_datetime(path, fallback_dates)
+        _progress("Dato for nye originaler", i, len(unknown))
+    images_sorted = sorted(unknown, key=lambda p: dates[p] or datetime.min, reverse=True)
     legacy: dict[Path, str] = {}
     if bootstrap:
         # The old naming read EXIF with Pillow only (no HEIC), then the zip date.
@@ -249,10 +276,9 @@ def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
         legacy = legacy_filename_map(sorted(images, key=lambda p: old_dates[p] or datetime.min, reverse=True),
                                      old_dates)
 
-    plan: list[tuple[Path, str, bool]] = []
     for path in images_sorted:
-        h = _cached_sha256(path, by_path)
-        if h in by_hash:
+        h = hashes[path]
+        if h in by_hash:  # same original seen earlier in this run
             plan.append((path, by_hash[h], False))
             continue
         dt = dates[path]
@@ -307,6 +333,7 @@ def convert_to_jpeg(src: Path, dst: Path) -> bool:
 
 def main() -> None:
     dry_run = "--dry-run" in sys.argv[1:]
+    verbose = "--verbose" in sys.argv[1:]
     if not BILDER_DIR.exists():
         print(f"FEIL: Mappen finnes ikke: {BILDER_DIR}")
         print("Hent bilder med scripts/fetch_images.py, eller legg .zip-filer i bilder_dir (config.json).")
@@ -332,21 +359,33 @@ def main() -> None:
     print(f"  {len(images)} bilde(r) funnet.")
     print()
 
-    print("=== Steg 3: Konverter til JPEG (~500kB) ===")
+    print("=== Steg 3: Finn ut hvilke bilder som er nye ===")
+    print("  Ingenting konverteres i dette steget.")
     state = _load_source_hashes()
     bootstrap = state is None
     if bootstrap:
         print(f"  Sjekksum-registeret finnes ikke; bygges fra originalene i extracted/.")
         state = {"by_hash": {}, "by_path": {}}
     plan = plan_filenames(images, fallback_dates, state, bootstrap)
+    to_convert = [(src, dst_name) for src, dst_name, convert in plan if convert]
+    skipped = len(plan) - len(to_convert)
+    duplicates = len(plan) - len({dst_name for _src, dst_name, _c in plan})
+    print(f"  {len(plan)} originaler: {skipped} behandlet før, {len(to_convert)} nye skal konverteres.")
+    if duplicates:
+        print(f"  ({duplicates} originaler er kopier av en annen original og gir ikke eget bilde.)")
+    if verbose:
+        for src, dst_name, convert in plan:
+            if not convert:
+                print(f"  SKIP  {dst_name}  ({src.relative_to(EXTRACTED_DIR).as_posix()})")
+    print()
+
+    print("=== Steg 4: Konverter nye bilder til JPEG (~500kB) ===")
+    if not to_convert:
+        print("  Ingen nye bilder.")
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-    ok = skipped = fail = 0
-    for src, dst_name, convert in plan:
-        if not convert:
-            print(f"  SKIP  {dst_name}")
-            skipped += 1
-            continue
-        print(f"  {src.name}  →  {dst_name}")
+    ok = fail = 0
+    for n, (src, dst_name) in enumerate(to_convert, 1):
+        print(f"  ({n}/{len(to_convert)})  {src.name}  →  {dst_name}", flush=True)
         if dry_run:
             ok += 1
             continue
@@ -369,6 +408,9 @@ def main() -> None:
     if fail:
         print(f"  Feilet:       {fail}")
     print(f"\nOriginaler i extracted/ beholdes for manuell verifisering.")
+    if not dry_run:
+        text = f"behandling: {ok} nye bilder konvertert, {skipped} behandlet før"
+        scoring_state.summary(text + (f", {fail} feilet" if fail else ""))
 
 
 if __name__ == "__main__":

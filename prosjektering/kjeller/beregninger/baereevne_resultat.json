@@ -1,0 +1,34 @@
+{
+ "kontroll_rib_kPa": 123,
+ "rib_kPa": 124,
+ "tabell_kPa": {
+  "RIB": {
+   "Punktfundament 1,7 m": 117,
+   "Vange 2,2 m": 134,
+   "Plata, lokalt (B ≈ 8 m)": 335,
+   "Plata, lokalt, med plata rundt som last": 586,
+   "Hele plata (B ≈ 17 m)": 647
+  },
+  "Fyll, middels": {
+   "Punktfundament 1,7 m": 39,
+   "Vange 2,2 m": 50,
+   "Plata, lokalt (B ≈ 8 m)": 182,
+   "Plata, lokalt, med plata rundt som last": 373,
+   "Hele plata (B ≈ 17 m)": 387
+  },
+  "Fyll, svak": {
+   "Punktfundament 1,7 m": 29,
+   "Vange 2,2 m": 38,
+   "Plata, lokalt (B ≈ 8 m)": 138,
+   "Plata, lokalt, med plata rundt som last": 298,
+   "Hele plata (B ≈ 17 m)": 293
+  },
+  "Fyll, svak og lett (mye koks)": {
+   "Punktfundament 1,7 m": 18,
+   "Vange 2,2 m": 24,
+   "Plata, lokalt (B ≈ 8 m)": 86,
+   "Plata, lokalt, med plata rundt som last": 246,
+   "Hele plata (B ≈ 17 m)": 183
+  }
+ }
+}

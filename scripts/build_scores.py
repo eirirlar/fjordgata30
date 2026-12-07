@@ -10,17 +10,26 @@ Valgfrie kildefiler (brukes automatisk hvis de finnes):
   scores_clip.csv       – CLIP-scorer per tag per bilde (T46)
   weights_tags.json     – regresjonskoeffisienter per tag (T47)
 
+Hoppes over når kildefilene og scores_total.csv er uendret siden forrige
+kjøring (sjekksummer i data/scoring_state.json).
+
 Bruk:
     python scripts/build_scores.py
+    python scripts/build_scores.py --force   # bygg selv om ingenting er endret
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import scoring_state
 
 DATA_DIR     = Path(__file__).resolve().parents[1] / "data"
 SCORES_AUTO  = DATA_DIR / "scores_auto.csv"
@@ -30,6 +39,10 @@ SCORES_TOTAL  = DATA_DIR / "scores_total.csv"
 WEIGHTS_JSON     = DATA_DIR / "weights_auto.json"
 TAG_WEIGHTS_JSON = DATA_DIR / "weights_tags.json"
 WEIGHTS_COMBINED = DATA_DIR / "weights_combined.json"
+
+STEP = "build_scores"
+TRACKED = [SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL, WEIGHTS_JSON, TAG_WEIGHTS_JSON,
+           WEIGHTS_COMBINED, SCORES_TOTAL]
 
 P_LOW, P_HIGH = 5, 95
 
@@ -77,6 +90,24 @@ def _read_clip() -> dict[str, dict[str, float]]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Bygg scores_total.csv (T48)")
+    parser.add_argument("--force", action="store_true",
+                        help="Bygg selv om ingen kildefiler er endret")
+    args = parser.parse_args()
+
+    print("Sjekker om kildefilene er endret siden forrige kjøring …", flush=True)
+    fp = scoring_state.fingerprint(TRACKED)
+    if not args.force:
+        if scoring_state.is_unchanged(STEP, fp):
+            print(f"Uendret – {SCORES_TOTAL.name} er oppdatert.")
+            scoring_state.summary("totalscore: uendret, hoppet over")
+            return
+        changed = scoring_state.changed_files(STEP, fp)
+        if changed:
+            print(f"Endret siden forrige kjøring: {', '.join(changed)}")
+        else:
+            print("Ingen lagret sjekksum fra før – bygger og lagrer sjekksummen.")
+
     print(f"Leser {SCORES_AUTO.name} …")
     rows = _read_auto()
     print(f"  {len(rows)} bilder")
@@ -175,7 +206,9 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(out_rows)
 
+    scoring_state.save(STEP, scoring_state.fingerprint(TRACKED))
     print(f"\nFerdig. {SCORES_TOTAL.name}: {len(out_rows)} rader.")
+    scoring_state.summary(f"totalscore: oppdatert, {len(out_rows)} bilder")
 
 
 if __name__ == "__main__":

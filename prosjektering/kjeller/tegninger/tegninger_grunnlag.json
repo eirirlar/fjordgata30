@@ -1,5 +1,12 @@
 {
   "_om": "Tilleggsdata for tegningene K-100–K-500. Grunnmål, nivåer, murer, terreng og søyler står i graveplan_grunnlag.json. Koordinater i meter: u langs akse A→G, v fra akse 9 mot akse 1. Koter i NN2000. Lages med: uv run scripts/kjeller_tegninger.py",
+  "tegningsdato": {
+    "v": {
+      "standard": "2026-12-03",
+      "K-102": "2026-12-04"
+    },
+    "kilde": "Datoen i tittelfeltet per tegning, som tegningene sist ble utgitt med. Endres her når en tegning revideres, så tegningen kan lages på nytt likt (scripts/build_figures.py). --date overstyrer."
+  },
   "underlag": {
     "pdf": "temp/drive_fjordgata30/Minilager/Rammesøknad/Tilleggsdokumentasjon (24.09.2026)/E-16 - E-22_ Planer planlagt.pdf",
     "side": 2,
@@ -709,5 +716,27 @@
         "kilde": "Ole Mortens oppmåling"
       }
     ]
+  },
+  "tenner": {
+    "antall": 11,
+    "bredde_m": 0.5,
+    "under_bunn_grop_m": 0.5,
+    "u": [
+      0.3,
+      17.35
+    ],
+    "v_forste": 0.7,
+    "v_siste": 19.2,
+    "plate_t": 0.7,
+    "xps_t": 0.05,
+    "renseskikt_t": 0.1,
+    "gulv": 1.7,
+    "alternativ": {
+      "antall": 8,
+      "under_bunn_grop_m": 1.0
+    },
+    "kilde": "notat_glidning.md (avsnittet «Avstanden mellom tennene», rettet 2026-12-06): 11 tenner à 0,5 m under bunn grop, ca. 1,9 m senteravstand, tvers over plata (u 0,30–17,35) fra veggen mot Fjordgata til veggen mot muren. Alternativ: 8 tenner à 1,0 m. Oppbygging fra P-01 og notat_xps.md: plate 0,70 m rett på 50 mm XPS uten PE-folie, renseskikt 0,10 m, ingen membran. Første og siste tann ligger rett innenfor veggene (senter 0,25 m fra veggen). Revidert 2026-12-06 (byggherren): sagtenner, loddrett side mot kanalen, 45° side mot Fjordgata og spiss nederst. Bredden under plata er 0,65 m (høyden fra underkant plate til spissen), 0,5 m ved bunn grop og ca. 0,625 m midt i XPS-laget. I praksis får spissen en liten avrunding eller flat bunn, som ikke er tegnet. Endret 2026-12-06 (byggherren, etter vurderingen av tannformer): tann A, rektangulær 0,5 m med loddrette sider og bunn på +0,35. Alternativ B (sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata) hvis grøfta ikke står.",
+    "form": "rektangulær",
+    "bredde_ved_xps_m": 0.5
   }
 }

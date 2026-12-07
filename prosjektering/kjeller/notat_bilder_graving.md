@@ -5,6 +5,7 @@ Notat 2026-12-04. Gjennomgang av bildene fra kjelleren i oktober og november 202
 ## Materiale og metode
 
 - 220 bilder datert 06.10–27.11.2026 i `temp/bilder/processed/` (ikke i git). Bildene fra prøvehullet er ikke med.
+- Emneordene i bildescoringen skilte ikke ut noe (206 av 220 hadde relevante emneord), så alle ble sett på. Kontaktarkene ble laget med engangsscript som ikke er lagt i `scripts/`.
 - Alle 220 er sett på som kontaktark (20 per ark). 30 bilder som viser søyler, sokler eller murer, er sett på i større format.
 - Bildene har ingen målestokk, retning eller akse. Hvilken søyle et bilde viser, kan derfor sjelden bestemmes. Funnene er ordnet etter type, ikke etter akse.
 - Bildene viser tilstanden ved ca. dagens gravenivå (ca. +1,60, AN22). Ingenting under det nivået er synlig.

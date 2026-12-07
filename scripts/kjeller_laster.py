@@ -6,7 +6,9 @@ Loads from the building in Fjordgata 30 before the conversion, after the convers
 and in operation as a self-storage (T197.48-T197.50), per m2 of footprint in two zones:
 the basement (the new tank) and the crawl space/abutment towards the canal.
 
-Inputs with sources: prosjektering/kjeller/beregninger/laster_bygg.json.
+Inputs with sources: prosjektering/kjeller/beregninger/laster_bygg.json. Dead loads before and
+after the conversion are read from egenvekt_for_resultat.json and egenvekt_etter_resultat.json
+(scripts/kjeller_egenvekt_for.py and scripts/kjeller_egenvekt_etter.py); run those first.
 Results: prosjektering/kjeller/beregninger/laster_resultat.json, also printed.
 The weight of the soil removed is not included here; it is in the terrain of the stability model.
 
@@ -60,13 +62,11 @@ def storage_loads(d):
     return details["typisk"]["kPa_fordelt_per_etasje"], details
 
 
-def compute(d):
+def compute(d, before=None, after=None):
+    """Zone loads per m2. Dead loads before and after come from the counts in
+    egenvekt_for_resultat.json and egenvekt_etter_resultat.json (T197.48/T197.49)."""
     floors = v(d, "etasjer_over")                       # 1.-5. etasje
-    n = len(floors)
-    G_floors = n * v(d, "egenvekt", "etasjeskiller_kPa") + v(d, "egenvekt", "tak_kPa")
     A = {z: v(d, "soner", z, "areal_m2") for z in ("kjeller", "landkar")}
-    kar = sum(v(d, "egenvekt", "kar_kN").values()) / A["kjeller"]
-    part, inst = v(d, "egenvekt", "lagerceller_kPa_per_etasje"), v(d, "egenvekt", "installasjoner_kPa_per_etasje")
     dim = v(d, "nyttelast", "dimensjonerende_kPa")
     act, storage = storage_loads(d)                       # bottom-up, scenario "typisk"
     use_before = v(d, "nyttelast", "bruk_for_ombygging_kPa")
@@ -74,10 +74,8 @@ def compute(d):
     out = {}
     for zone in ("kjeller", "landkar"):
         levels = (["kjeller"] if zone == "kjeller" else []) + floors     # storage levels above the zone
-        before_dead = G_floors + (v(d, "egenvekt", "tommer_kjeller_for_kPa") if zone == "kjeller"
-                                  else v(d, "egenvekt", "krypkjeller_gulv_kPa"))
-        after_dead = G_floors + len(levels) * (part + inst) + (kar if zone == "kjeller"
-                                                               else v(d, "egenvekt", "krypkjeller_gulv_kPa"))
+        before_dead = before["trykk_mot_grunnen_kPa_uten_vegger"][zone]
+        after_dead = after["etter_kPa"][zone]
         q_dim = sum(dim[l] for l in levels)
         q_act = sum(act[l] for l in levels)
         q_before = sum(use_before[l] for l in (["kjeller"] if zone == "kjeller" else []) + floors)
@@ -97,7 +95,8 @@ def compute(d):
         res["kN"] = {k.replace("_kPa", ""): round(val * A[zone]) for k, val in res.items() if k.endswith("_kPa")}
         out[zone] = res
     out["minilager_nedenfra"] = storage
-    out["_merknad"] = ("Per m² grunnflate. Kjellersonen: karet (plate, vegger, delevegger) er fordelt på 347 m². "
+    out["_merknad"] = ("Per m² grunnflate. Egenvekt før og etter er telt opp (egenvekt_for_resultat.json og "
+                       "egenvekt_etter_resultat.json). Kjellersonen: karet (plate, vegger, delevegger) er fordelt på 347 m². "
                        "Massene som er gravd ut (ca. 1,3 m fyll i snitt, ca. 21–24 kPa), er ikke med; de ligger i terrenget "
                        "i stabilitetsmodellen. Egenvekten av ytterveggene (laft) går ned i langveggene og er ikke med.")
     return out
@@ -108,7 +107,9 @@ def main(argv=None) -> int:
     ap.add_argument("--data", default=str(DATA))
     args = ap.parse_args(argv)
     p = Path(args.data)
-    res = compute(json.loads(p.read_text(encoding="utf-8")))
+    before = json.loads(p.with_name("egenvekt_for_resultat.json").read_text(encoding="utf-8"))
+    after = json.loads(p.with_name("egenvekt_etter_resultat.json").read_text(encoding="utf-8"))
+    res = compute(json.loads(p.read_text(encoding="utf-8")), before, after)
     out = p.with_name("laster_resultat.json")
     out.write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(res, indent=2, ensure_ascii=True))

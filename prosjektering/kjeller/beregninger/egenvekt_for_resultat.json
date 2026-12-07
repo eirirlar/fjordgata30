@@ -53,6 +53,10 @@
    "gulv og dekker (ekvivalent bjelkelag)": {
     "kjeller": 24.2,
     "landkar": 25.0
+   },
+   "ikke modellert (innervegger, himling, installasjoner)": {
+    "kjeller": 28.3,
+    "landkar": 17.4
    }
   },
   "2. etasje": {
@@ -82,6 +86,10 @@
    "gulv og dekker (ekvivalent bjelkelag)": {
     "kjeller": 18.9,
     "landkar": 11.6
+   },
+   "ikke modellert (innervegger, himling, installasjoner)": {
+    "kjeller": 28.3,
+    "landkar": 17.4
    }
   },
   "3. etasje": {
@@ -107,6 +115,10 @@
    "vinduer og dører": {
     "kjeller": 0.2,
     "landkar": 0.2
+   },
+   "ikke modellert (innervegger, himling, installasjoner)": {
+    "kjeller": 3.5,
+    "landkar": 2.2
    }
   },
   "4. etasje": {
@@ -132,6 +144,10 @@
    "vinduer og dører": {
     "kjeller": 0.3,
     "landkar": 0.2
+   },
+   "ikke modellert (innervegger, himling, installasjoner)": {
+    "kjeller": 3.5,
+    "landkar": 2.2
    }
   },
   "5. etasje": {
@@ -160,6 +176,10 @@
    "vinduer og dører": {
     "kjeller": 0.2,
     "landkar": 0.1
+   },
+   "ikke modellert (innervegger, himling, installasjoner)": {
+    "kjeller": 3.5,
+    "landkar": 2.2
    }
   },
   "Hav": {
@@ -195,14 +215,14 @@
   }
  },
  "sum_tonn": {
-  "alt": 635.9,
-  "uten_vegger_og_uavklart": 399.2,
+  "alt": 744.4,
+  "uten_vegger_og_uavklart": 507.7,
   "vegger": 208.3,
   "uavklart_hav": 28.4
  },
  "trykk_mot_grunnen_kPa_uten_vegger": {
-  "kjeller": 3.8,
-  "landkar": 12.2
+  "kjeller": 5.7,
+  "landkar": 14.1
  },
  "merknader": [
   "Tømmer i kjelleren satt til 30.0 m³ (IFC har 12.2 m³)."

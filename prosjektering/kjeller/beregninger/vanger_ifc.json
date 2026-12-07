@@ -1,0 +1,323 @@
+{
+ "_om": "Betongvangene fra 1983 mellom natursteinsmuren og kanalen, lest av IFC «eksisterende» med scripts/kjeller_vanger_ifc.py (T197.53). u fra akse A, v fra akse 9, z i modellens høydesystem (nær NN2000, AN20, AN59). Bredde_snitt er volum delt på lengde og middeltykkelse.",
+ "kilde_ifc": "IFC_20230929-Fjordgata eksisterende.ifc",
+ "vanger": [
+  {
+   "global_id": "3BQDuFfwncH8pOaXHpJrYp",
+   "navn": "Tak-",
+   "materiale": [
+    "Betong"
+   ],
+   "u": [
+    4.08,
+    5.8
+   ],
+   "v": [
+    21.83,
+    32.65
+   ],
+   "z_mur": [
+    0.51,
+    1.51
+   ],
+   "z_kanal": [
+    -0.23,
+    0.77
+   ],
+   "volum_m3": 16.65,
+   "bredde_snitt_m": 1.54,
+   "tykkelse_m": 1.0
+  },
+  {
+   "global_id": "2ulpKHPgkyGfBt_0h1$x6x",
+   "navn": "Tak-",
+   "materiale": [
+    "Betong"
+   ],
+   "u": [
+    8.02,
+    9.56
+   ],
+   "v": [
+    21.6,
+    32.64
+   ],
+   "z_mur": [
+    0.59,
+    1.6
+   ],
+   "z_kanal": [
+    -0.3,
+    0.7
+   ],
+   "volum_m3": 14.87,
+   "bredde_snitt_m": 1.34,
+   "tykkelse_m": 1.0
+  },
+  {
+   "global_id": "3hmAqBPI$_JBzebuWq7sxe",
+   "navn": "Tak-",
+   "materiale": [
+    "Betong"
+   ],
+   "u": [
+    11.6,
+    12.99
+   ],
+   "v": [
+    21.59,
+    32.36
+   ],
+   "z_mur": [
+    0.35,
+    1.35
+   ],
+   "z_kanal": [
+    -0.53,
+    0.47
+   ],
+   "volum_m3": 12.94,
+   "bredde_snitt_m": 1.2,
+   "tykkelse_m": 1.0
+  },
+  {
+   "global_id": "0QgbyievwcI8pXD5sT2An2",
+   "navn": "Tak-",
+   "materiale": [
+    "Betong"
+   ],
+   "u": [
+    14.57,
+    16.13
+   ],
+   "v": [
+    22.83,
+    29.44
+   ],
+   "z_mur": [
+    0.54,
+    1.05
+   ],
+   "z_kanal": [
+    0.14,
+    0.64
+   ],
+   "volum_m3": 4.77,
+   "bredde_snitt_m": 1.43,
+   "tykkelse_m": 0.5
+  }
+ ],
+ "antall": 4,
+ "sum_volum_m3": 49.23,
+ "sum_vekt_kN": 1231,
+ "skiver_under_vangene_uavklart": [
+  {
+   "global_id": "2MfyKv$JqZHfDQ3vE0uhGW",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    -0.39,
+    1.11
+   ],
+   "v": [
+    28.19,
+    29.62
+   ],
+   "z_mur": [
+    0.1,
+    0.73
+   ],
+   "z_kanal": [
+    0.1,
+    0.73
+   ],
+   "volum_m3": 1.31,
+   "bredde_snitt_m": 1.45,
+   "tykkelse_m": 0.63
+  },
+  {
+   "global_id": "0xUl_8ubZNJeS7NYU53xvf",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    -0.35,
+    1.26
+   ],
+   "v": [
+    22.44,
+    32.92
+   ],
+   "z_mur": [
+    -0.2,
+    0.12
+   ],
+   "z_kanal": [
+    -0.2,
+    0.12
+   ],
+   "volum_m3": 5.02,
+   "bredde_snitt_m": 1.52,
+   "tykkelse_m": 0.32
+  },
+  {
+   "global_id": "1H0BgXmosRIAUGoeCfznyA",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    -0.22,
+    17.86
+   ],
+   "v": [
+    21.8,
+    32.88
+   ],
+   "z_mur": [
+    -0.7,
+    -0.2
+   ],
+   "z_kanal": [
+    -0.7,
+    -0.2
+   ],
+   "volum_m3": 96.69,
+   "bredde_snitt_m": 17.45,
+   "tykkelse_m": 0.5
+  },
+  {
+   "global_id": "3kNDiTfpJKJQAHTtt1xTUu",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    1.45,
+    2.86
+   ],
+   "v": [
+    21.6,
+    29.57
+   ],
+   "z_mur": [
+    -0.2,
+    0.5
+   ],
+   "z_kanal": [
+    -0.2,
+    0.5
+   ],
+   "volum_m3": 7.12,
+   "bredde_snitt_m": 1.28,
+   "tykkelse_m": 0.7
+  },
+  {
+   "global_id": "1HlmhmbjbJG8KW16Yqauv1",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    4.08,
+    5.72
+   ],
+   "v": [
+    23.28,
+    32.65
+   ],
+   "z_mur": [
+    -0.2,
+    0.77
+   ],
+   "z_kanal": [
+    -0.2,
+    0.77
+   ],
+   "volum_m3": 13.74,
+   "bredde_snitt_m": 1.51,
+   "tykkelse_m": 0.97
+  },
+  {
+   "global_id": "2sbGuRCwCyHh3lC6TNpoRg",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    8.02,
+    9.39
+   ],
+   "v": [
+    23.27,
+    32.64
+   ],
+   "z_mur": [
+    -0.2,
+    0.7
+   ],
+   "z_kanal": [
+    -0.2,
+    0.7
+   ],
+   "volum_m3": 10.77,
+   "bredde_snitt_m": 1.28,
+   "tykkelse_m": 0.9
+  },
+  {
+   "global_id": "1SdhlHi0IaIumb1Jr$2nDV",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    11.6,
+    12.94
+   ],
+   "v": [
+    22.97,
+    32.36
+   ],
+   "z_mur": [
+    -0.2,
+    0.47
+   ],
+   "z_kanal": [
+    -0.2,
+    0.47
+   ],
+   "volum_m3": 7.23,
+   "bredde_snitt_m": 1.14,
+   "tykkelse_m": 0.67
+  },
+  {
+   "global_id": "2i0uxUDhgAJAWOTxW4Meez",
+   "navn": "Dekke-",
+   "materiale": [
+    "Dekke"
+   ],
+   "u": [
+    14.52,
+    16.11
+   ],
+   "v": [
+    23.0,
+    32.33
+   ],
+   "z_mur": [
+    -0.2,
+    0.62
+   ],
+   "z_kanal": [
+    -0.2,
+    0.62
+   ],
+   "volum_m3": 10.92,
+   "bredde_snitt_m": 1.43,
+   "tykkelse_m": 0.82
+  }
+ ]
+}

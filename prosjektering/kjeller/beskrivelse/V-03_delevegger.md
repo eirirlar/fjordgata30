@@ -27,5 +27,7 @@ Bærende delevegger inne i kjelleren (ISY 05.9) og delevegg i lengderetningen (I
 
 ## Åpne punkter
 
+- Lagercellene i E-16 dekker hele kjelleren uten hensyn til søylene i rekke C, D og E (K-102). Det må løses sammen med spørsmålet om deleveggene er bærende.
+
 - B5.
 - Om veggene er bærende: RIB.

@@ -328,6 +328,58 @@
         }
       ],
       "kilde": "Vannstander fra § 1. Etterslepet for grunnvannet på landsiden er ukjent (permeabiliteten er ikke avklart). Antatt 0–1,5 m (AN73)."
+    },
+    "tenner": {
+      "v": {
+        "antall": [
+          5,
+          8,
+          11
+        ],
+        "dybde_m": [
+          0.5,
+          1.0
+        ],
+        "lengde_m": 17.05,
+        "plate_lengde_m": 19.0,
+        "friksjon_under_plata": [
+          0.46,
+          0.6
+        ],
+        "mobilisering_passiv": [
+          0.5,
+          1.0
+        ]
+      },
+      "kilde": "T197.55. Antall og dybde: første anbefaling i notat_glidning.md (5 tenner, 0,5 m, 3–4 m avstand) og tettere eller dypere varianter. Avstand = plate_lengde / (antall − 1), senteravstand med tenner i begge ender. Lengde = bredde_sydvegg_m. Plate_lengde: v 0,45–19,45 (graveplan_grunnlag.json). Friksjon under plata med XPS uten PE-folie: 0,46 glidende og 0,60 statisk (Koren, Kilar og Azinović 2016, tabell 3, notat_xps.md). Passiv motstand krever forskyvning før den er fullt mobilisert; 0,5 er antatt for forskyvningen der friksjonen under plata er mobilisert."
+    },
+    "vekt_opptalt": {
+      "v": {
+        "fil": "prosjektering/kjeller/beregninger/laster_resultat.json",
+        "sti": [
+          "kjeller",
+          "kN",
+          "etter_egenvekt"
+        ],
+        "uten_poster": {
+          "fil": "prosjektering/kjeller/beregninger/egenvekt_etter_resultat.json",
+          "poster": [
+            "Cellevegger",
+            "Installasjoner (sprinkler med vann, ventilasjon, el)"
+          ]
+        },
+        "faktor_stabiliserende": 0.9,
+        "plate_t_opptalt": 0.7,
+        "andel_via_soyler": 0.829,
+        "poster_ikke_bygg": [
+          "Karet: bunnplate",
+          "Karet: yttervegger",
+          "Karet: delevegger V-03",
+          "Karet: heisgrube og pumpekum",
+          "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje"
+        ]
+      },
+      "kilde": "Opptalt egenvekt etter ombyggingen i kjellersonen (beregninger.md § 10–11), uten nyttelast. Brukes som variant for tennene (T197.55) ved siden av W fra § 1 (RIBs generelle egenvekter). Variant uten cellevegger og installasjoner, som kan fjernes eller endres i levetiden (egenvekt_etter_resultat.json, poster). Faktor 0,9 på stabiliserende egenvekt (gunstig permanent last, som for løft og velting i Eurokode 0, EQU/UPL) som variant for usikkerheten i vekten og lastveien (review 2026-12-06). Opptellingen er gjort med plate 0,70 m (plate_t_opptalt). For en annen tykkelse i alternativ B justeres vekten med forskjellen i plata (T197.57). Bare andelen av bygget som går gjennom søylene inn i plata, regnes med (AN46: 288 av 347 m²). Resten går ned i langveggene, som ikke står på karet (review 2026-12-06)."
     }
   }
 }

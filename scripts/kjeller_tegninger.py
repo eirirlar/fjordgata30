@@ -15,7 +15,7 @@ folder. The architect's plan E-16 is used as a light, locked underlay in K-100/K
 rendered once from the original PDF in temp/ with pdftoppm.
 
 Usage (from the project root):
-    uv run scripts/kjeller_tegninger.py [--date YYYY-MM-DD] [--no-underlay]
+    uv run scripts/kjeller_tegninger.py [--date YYYY-MM-DD (default: tegningsdato in tegninger_grunnlag.json)] [--no-underlay]
 """
 from __future__ import annotations
 
@@ -64,7 +64,10 @@ def underlay_png(t) -> Path | None:
         return png
     pdf = Path(u["pdf"])
     if not pdf.exists():
-        return None
+        raise SystemExit(
+            f"Missing underlay for K-100/K-101/K-500: {pdf}. "
+            "Fetch the architect's PDF from Drive (see scripts/build_figures.py --list), "
+            "or run with --no-underlay to draw the plans without it.")
     png.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["pdftoppm", "-png", "-r", str(u["dpi"]), "-f", str(u["side"]), "-l", str(u["side"]),
                     "-gray", "-singlefile", str(pdf), str(png.with_suffix(""))], check=True)
@@ -871,23 +874,28 @@ def k102(g, t, date):
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--date", default="2026-12-03")
+    ap.add_argument("--date", default=None, help="date in the title blocks (default: tegningsdato in tegninger_grunnlag.json)")
     ap.add_argument("--no-underlay", action="store_true")
     args = ap.parse_args(argv)
     g, t = load()
     ul = not args.no_underlay
-    k100(g, t, args.date, ul)
-    k101(g, t, args.date, ul)
-    k102(g, t, args.date)
-    k200(g, t, args.date)
-    k201(g, t, args.date)
-    k300(g, t, args.date)
-    k301(g, t, args.date)
-    k302(g, t, args.date)
-    k303(g, t, args.date)
-    k304(g, t, args.date)
-    k305(g, t, args.date)
-    k500(g, t, args.date, ul)
+    dates = t["tegningsdato"]["v"]
+
+    def date(num):
+        return args.date or dates.get(num, dates["standard"])
+
+    k100(g, t, date("K-100"), ul)
+    k101(g, t, date("K-101"), ul)
+    k102(g, t, date("K-102"))
+    k200(g, t, date("K-200"))
+    k201(g, t, date("K-201"))
+    k300(g, t, date("K-300"))
+    k301(g, t, date("K-301"))
+    k302(g, t, date("K-302"))
+    k303(g, t, date("K-303"))
+    k304(g, t, date("K-304"))
+    k305(g, t, date("K-305"))
+    k500(g, t, date("K-500"), ul)
     return 0
 
 

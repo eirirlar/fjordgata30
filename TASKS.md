@@ -5541,7 +5541,7 @@ Alt skal samsvare med Ole Mortens originaldokumenter. CAD eller IFC er ikke et k
 7. T197.07 Anbudsgrunnlag og T197.08 Arbeidsbeskrivelse for eget team, parallelt.
 8. T197.09 Beskrivelse til myndighetene.
 9. T197.10 Avklare fundamentering av søylene – ferdig 2026-12-03 (beslutningsnotat).
-10. T197.11–T197.52 Oppfølgingsoppgaver. Prosjektet løser dem selv der det går, i rekkefølgen i avhengighetstabellen under.
+10. T197.11–T197.54 Oppfølgingsoppgaver. Prosjektet løser dem selv der det går, i rekkefølgen i avhengighetstabellen under.
 
 **Omfang nå (S27, 2026-12-03):** bare grunnlaget lages (T197.05 og T197.06). Arbeidet stopper før sluttleveransene (T197.07–T197.09), som lages først når byggherren ber om det.
 
@@ -5574,7 +5574,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Arbeidsmåte, «review, iterativt»:** Opus-agenter med hver sin rolle leser resultatet og gir bare tilbakemelding, de endrer ingenting. Hovedsesjonen vurderer tilbakemeldingene, tar inn det som er riktig og avviser resten med begrunnelse, og logger det i oppgaven. Runden gjentas til resultatet er godt nok, eller i maks ca. 20 minutter per runde-serie. Påstander fra prosjektets egne folk (Ole Morten, Kristian, RIB, HRP) skal ikke svekkes eller strykes uten å spørre brukeren.
 
-**Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.52), 2026-12-03:**
+**Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.54), 2026-12-03:**
 
 - Svarene hentes ikke fra RIB, prosjekteringslederen eller andre. Prosjektet finner dem selv med beregning og kilder der det går. Fagpersonene kontrollerer etterpå.
 - Bare deloppgaver merket «Krever andre» venter på andre: T197.15, T197.16, T197.17, T197.20 og T197.36.
@@ -5594,7 +5594,16 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.13 XPS under plata (gjenåpnet) | T197.46 |
 | T197.47 Geometri for skråningen mot kanalen | – |
 | T197.48 Egenvekt før, T197.49 Egenvekt etter, T197.50 Last under drift | – |
-| T197.52 Global stabilitet og setninger på nytt | T197.48, T197.49, T197.50, T197.51 |
+| T197.53 Hvor mye betongvangene betyr for stabiliteten | T197.48, T197.49, T197.50, T197.51 (løst; IFC gjelder for vangene) |
+| T197.55 Avstanden mellom tennene og den passive motstanden | – (T197.46 og T197.13 er løst) |
+| T197.56 Graveomfanget med tennene før befaringen 14.12 | – (T197.55 er løst). Har frist: befaringen 14.12 |
+| T197.57 Platetykkelse med de opptalte lastene | – (T197.19, T197.55 og T197.12 er løst) |
+| T197.58 Figur av bunnplata med tennene | – (T197.55, T197.13 og T197.19 er løst) |
+| T197.59 Antall betongvanger i punktskyen | – (T197.51 og T197.53 er løst) |
+| T197.60 Sagtenner | – (T197.55 og T197.58 er løst) |
+| T197.61 Vurdering av tannformer | – (T197.55 og T197.60 er løst) |
+| T197.62 Tann A i grunnlaget | – (T197.61 er løst) |
+| T197.52 Global stabilitet og setninger på nytt | T197.48, T197.49, T197.50, T197.53 |
 | T197.46 Glidning og horisontal stabilitet (gjenåpnet) | T197.47 |
 | T197.19 Fundamentløsning (lukker B1) | T197.11, T197.12, T197.13, T197.14, T197.46 |
 | T197.21 Heistype og trappegang | T197.26, T197.28 |
@@ -5611,7 +5620,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.16 og T197.20 Kontroll av graveplanen (RIB, prosjekteringslederen) | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
-| Krever andre: T197.15 (lav prioritet), T197.51 (Kristian) | – |
+| Krever andre: T197.15 (lav prioritet) | – |
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
@@ -6315,7 +6324,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.12 `[ ]` Gjennomlokking og bøyning i plata som såle
+### T197.12 `[x]` Gjennomlokking og bøyning i plata som såle
 
 **Spørsmål:** Godtar RIB plate 0,70 m som såle med de grove kontrollene for gjennomlokking og bøyning, eller trengs lokale fortykkelser under de største søylene (758 kN)?
 
@@ -6331,15 +6340,40 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 minutter (satt 2026-12-06 kl. 16:49). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06. RIB kontrollerer.
 
 **Kobling:** Avhenger av: T197.11, T197.14, T197.39. Bygger på T197.10 og T197.11.
 
-**Berørte filer:** `notat_fundamentering.md`, `mengder.md` (P-01), K-101, K-301
+**Berørte filer:** `scripts/kjeller_plate_kontroll.py`, `beregninger/plate_kontroll.json`, `beregninger/plate_kontroll_resultat.json`, `notat_fundamentering.md`, `antakelser.md` (AN40, AN45), `avklaringer.md` (B1), `beregninger/beregninger.md` (vedlegg A.4), `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 16:49–16:53 etter klokka (2026-12-06), inkludert ca. 1 minutt med review-agenten.
+
+**Løsning (2026-12-06):** `notat_fundamentering.md`, avsnittet «Gjennomlokking og bøyning med de opptalte lastene».
+
+- **Lastene:** kontrollen bruker nå de opptalte lastene fra lastveien for søylene: 10,7 kPa egenvekt og 27,5 kPa nyttelast. Den største av 6.10a og 6.10b gir ca. 55,7 kPa per m². Før var det RIBs 758 kN og et rekonstruert opptrykk på 45 kPa (vedlegg A.4).
+- **Gjennomlokking, plate 0,70 m:** utnyttelse 0,36 innvendig (største felt ca. 16,5 m², ca. 919 kN), og 0,41 ved muren og i hjørnene, uten skjærarmering.
+- **Bøyning i søylestripen:** ca. 930 mm²/m, mot ca. 4 460 mm²/m rissarmering per retning og side.
+- **Stormflo** gir ca. 6 kPa netto opptrykk og ca. 100 mm²/m.
+- **Linjelasten** 173 kN/m gir skjærutnyttelse 0,53.
+- **Heissjakta** gir ca. 101 kPa dimensjonerende lokalt, mot 246–586 kPa bæreevne. Kanten av gruben er en detalj for RIB.
+- **Svar:** det trengs ingen lokale fortykkelser. Forventningen er bekreftet. Det som styrer armeringen, er rissvidden i bruksgrensen med tvang. Den regner RIB.
+- **Review (én runde, én agent).** Tatt inn:
+  - heissjakta
+  - søylestripen i bøyningen (faktor 1,5)
+  - større felt
+  - lastkombinasjon 6.10a
+  - stormflo og linjelasten med tall
+  - hjørnesøyle
+  - forbehold om rissvidde og tvang, kantomkretsen ved muren og momentene ved tennene
+  - uklar tekst er rettet
+- **Ikke endret:** mengdene (P-01 har allerede 200 kg/m³), K-101 og K-301.
+- **Antatt uten å spørre:** største felt er 16,5 m², kantsøyler har halvt felt (β 1,4) og hjørnesøyler kvart felt (β 1,5). Søylene er 0,3 × 0,3 m, armeringsforholdet er 0,5 %, og søylestripen har faktor 1,5.
 
 ---
 
-### T197.13 `[~]` XPS under plata
+### T197.13 `[x]` XPS under plata
 
 **Spørsmål:** Skal XPS ligge under en plate som er såle? Hvis ja: hvilken trykkfasthet, og hvordan håndteres kryp?
 
@@ -6357,7 +6391,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Estimat:** 10–15 minutter (satt ved start 2026-12-04, byggherren ba om at deloppgavene løses uten spørsmål).
 
-**Status:** gjenåpnet 2026-12-04 (andre gang). 50 mm XPS er vurdert bare på energi, Enova, trykk og kryp. Glidning er ikke vurdert. XPS og membran under plata gir en glideflate med lav friksjon (grovt 0,2–0,4 mot 0,6–0,7 rett på renseskikt), og karet kan gli ved stormflo. Avgjøres etter glidningsvurderingen.
+**Status:** løst 2026-12-06 (avsluttet mot glidningen, se under). Tidligere: gjenåpnet 2026-12-04 (andre gang). 50 mm XPS er vurdert bare på energi, Enova, trykk og kryp. Glidning er ikke vurdert. XPS og membran under plata gir en glideflate med lav friksjon (grovt 0,2–0,4 mot 0,6–0,7 rett på renseskikt), og karet kan gli ved stormflo. Avgjøres etter glidningsvurderingen.
 
 **Kobling:** Avhenger av: T197.46. Bygger på T197.10. Glidningen avgjør om XPS og membran kan ligge under plata, eller må flyttes over den.
 
@@ -6391,10 +6425,42 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 - **Anbefaling: 50 mm XPS 500 beholdes.** Minimumsnivået (ca. 115 mm) trengs ikke ved lav innetemperatur (AN68). Teknisk rom kan få 100 mm hvis det skal holde 15–20 °C, og det avgjøres med energirådgiveren.
 - **Oppdatert:** `antakelser.md` (AN49 bekreftet, AN62 erstattet, ny AN70), `mengder.md` (P-01), `beskrivelse/P-01`. Grunnlaget er ellers uendret (bunn grop +0,85).
 
+**Revidert 2026-12-06 kl. 12:56–12:57:** overslaget var bare regnet i samtalen og er gjenskapt som `scripts/kjeller_xps.py` med inndata i `beregninger/xps.json`. Scriptet gir de samme tallene. De tomme cellene og raden for 200 mm er fylt inn i `notat_xps.md`, og forklaringen av tabellen er lagt til.
 
+**Avsluttet mot glidningen, estimat:** 20–30 minutter (satt 2026-12-06 kl. 13:45). Byggherren ba om at oppgaven løses autonomt, uten spørsmål. **Tidsbruk:** 13:45–13:48 etter klokka.
+
+**Løsning mot glidningen (2026-12-06):** `notat_xps.md`, avsnittet «Glidning: hvor XPS-en kan ligge».
+
+- **Valgt:** 50 mm XPS 500 under plata, uten PE-folie og membran. Plata støpes rett på XPS-en med tapede skjøter, og de tverrgående tennene mot glidning går gjennom XPS-en.
+- **Hvorfor det er forenlig med glidningen:** det er tennene som gjør karet sikkert mot glidning (FS ca. 2,3 og 1,6 ved +3,20). Glideplanet går da i jorda på tennenes dybde. Friksjonen mot XPS uten PE-folie (0,46–0,60) er en ekstra reserve.
+- **Regnet med `scripts/kjeller_xps.py`** (nytt inndata `glidning` i `xps.json`):
+  - XPS under plata med tenner gjennom gir U 0,31 (tennene er ca. 12 % uisolert), og sparer 3 000 kWh/år. Nåverdien over 100 år er ca. −13 000 kr, og ca. +9 000 kr med grunnvannsstrøm.
+  - XPS over plata med påstøp koster ca. 170 000 kr mer og gir 8 cm dypere grop. Den er ikke valgt.
+  - Ingen XPS er et fullgodt alternativ med omtrent samme nåverdi, men gir ca. 4 % avvik mot Enova-målet mot ca. 1,6 %.
+- **Antatt uten å spørre:** tennene er ca. 0,5 m brede, tape i skjøtene koster ca. 15 kr/m², og påstøpen ca. 400 kr/m² (AN70).
+- **Oppdatert:**
+  - `antakelser.md`: AN49 er aktiv og avsluttet mot glidningen.
+  - `mengder.md`, P-01: XPS 304 m² i B, plateareal minus tennene.
+  - `beskrivelse/P-01_bunnplate.md`: oppbyggingen er uten PE-folie, og et åpent punkt er rettet.
+  - `avklaringer.md`: beslutningsloggen har grunnlagets valg.
+  - `README.md` for kjelleren.
+- **Ikke rettet her:** radon- og fuktsperren under plata og tennene i P-01 og tegningene. De hører til fundamentløsningen.
+- **Review (én runde, én agent).** Tatt inn:
+  - Påstanden om at XPS-friksjonen ikke betyr noe med tenner, er trukket. Den holder bare når tennene står under 1,5–2 m fra hverandre, og anbefalingen er 3–4 m. Begrunnelsen er nå at friksjonen uten PE-folie er omtrent som for et ru renseskikt. Avstanden mellom tennene er skilt ut som egen deloppgave (T197.55).
+  - Følsomhet for fuktig XPS (λ 0,039): nåverdi ca. −17 000 kr.
+  - Kuldebroen i kantsona og utførelsen i tidevann (falsede skjøter, rekkefølgen grøft–XPS–støp).
+
+  Avvist: «underkant plate er +0,90, ikke +1,00». Bunn grop +0,85 + renseskikt 0,10 + XPS 0,05 gir +1,00.
+
+  **Tidsbruk etter reviewen:** inngår i 13:48–13:51, sammen med reviewen av setningene.
+
+
+**Revidert 2026-12-06 kl. 17:14:** tennene er elleve, ikke åtte (avstanden mellom tennene er rettet). XPS-overslaget er kjørt på nytt: U 0,35, besparelse ca. 2 490 kWh/år, nåverdi over 100 år ca. −14 000 kr, og ca. 2,1 % avvik mot Enova-målet. XPS-arealet er 253 m². Valget står. Gjeldende tall står i `notat_xps.md`.
+
+**Revidert 2026-12-06 kl. 18:33:** tennene er sagtenner (T197.60). Bredden der XPS-en ligger er ca. 0,625 m, og XPS-arealet er 230 m². Med U 0,36 er besparelsen ca. 2 260 kWh/år og nåverdien over 100 år ca. −15 000 kr, og ca. +2 000 kr med grunnvannsstrøm. Avviket mot Enova-målet er ca. 2,3 %. Valget står, men nytten er nå liten. Gjeldende tall står i `notat_xps.md`.
 ---
 
-### T197.14 `[ ]` Dype eksisterende søyler: egen bæring eller lasten inn i plata
+### T197.14 `[x]` Dype eksisterende søyler: egen bæring eller lasten inn i plata
 
 **Spørsmål:** Kan søyler som går dypere enn bunnen, bære på sine eksisterende fundamenter, eller skal lasten føres inn i plata?
 
@@ -6410,11 +6476,35 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 minutter (satt ved start 2026-12-06 kl. 16:17). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06. RIB kontrollerer.
 
 **Kobling:** Avhenger av: T197.18, T197.42, T197.43. Bygger på T197.18 (hvilke søyler), gjennomgangen av bildene og bildene av hver søyle.
 
-**Berørte filer:** K-301, `beregninger/beregninger.md` § 1–2
+**Berørte filer:** `scripts/kjeller_soyler_lastvei.py` (ny), `beregninger/soyler_lastvei.json` (ny), `beregninger/soyler_lastvei_resultat.json` (ny), `notat_soyler_dybde.md`, `antakelser.md` (AN46, AN66), `avklaringer.md` (beslutningsloggen), `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 16:17–16:21 etter klokka (2026-12-06), inkludert ca. 1 minutt med review-agenten.
+
+**Løsning (2026-12-06):** `notat_soyler_dybde.md`, avsnittet «Lastveien for de dype søylene».
+
+- **Søylelast:** ca. 620 kN dimensjonerende per søyle (430–810 kN etter lastarealet 8–15 m²). Grunnlaget er egenvekten av bygget gjennom søylene (10,7 kPa) og nyttelasten i 1.–5. etasje (27,5 kPa), med 1,2 G + 1,5 Q.
+- **Kapasiteten til et eksisterende fundament** på +0,70 etter at gropa er gravd: 4–338 kN for bredde 0,5–1,7 m med de fire settene jordparametre. Utnyttelsen er minst ca. 1,8, med RIBs parametre og 1,7 m. Med alt som er mer realistisk, er den langt over 1.
+- **Svar:** de dype søylene kan ikke bære på egne fundamenter. Alle søyler fører lasten inn i plata, og de dype støpes inn (K-301 B). Forventningen fra 2026-12-03 er bekreftet. Plata får ca. 54 kPa under søylefeltet, mot en bæreevne lokalt på 246–586 kPa.
+- **Bekreftet:** AN46 (bygget gir motvekt mot oppdrift gjennom søylene inn i plata). AN66 har fått en merknad.
+- **Byggefasen:** de dype søylene kan heller ikke regnes som sikre på de gamle fundamentene når det er gravd ned til +0,85 rundt dem. Med bygget tømt (ca. 66 kN) er utnyttelsen 0,6–3,6 for et fundament på 1,0 m. Alle søyler stemples derfor opp (G-02 er rettet). Det leveres til oppgaven om midlertidig oppstempling (T197.22).
+- **Det harde punktet:** søylen kappes over det gamle fundamentet, og fundamentet rives ned under renseskiktet (eventuelt et mykt lag). RIB tegner det i K-301.
+- **Review (én runde, én agent).** Tatt inn:
+  - byggefasen
+  - at søylene har stått med ca. 100 kN, som et avvik fra modellen (fundamentene er trolig større eller dypere enn antatt)
+  - riktig sammenligning av lasten gjennom søylene (ca. 100 kN før mot 166 kN faktisk og 440 kN G + Q)
+  - anbefaling for det harde punktet
+  - at kontakttrykket på 54 kPa bare er søylelasten
+  - en assert for postnavnene i scriptet
+
+  Sjekket og i orden: oppdriften i § 1 regner bare med egenvekt.
+- **Oppdatert i tillegg:** `mengder.md` (G-02).
+- **Antatt uten å spørre:** fundamentbredde 0,5–1,7 m, og bæreevnen for 1,7 m brukt også for smalere fundamenter (på den usikre siden for svaret, uten at det endrer det).
 
 ---
 
@@ -6537,7 +6627,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.19 `[ ]` Plate som såle i stedet for punktfundamentene i ISY
+### T197.19 `[x]` Plate som såle i stedet for punktfundamentene i ISY
 
 **Spørsmål:** Har prosjekteringslederen innvendinger mot å erstatte punktfundamentene i ISY (05.1, 05.11, 05.15, 05.29) med plate 0,70 m som såle?
 
@@ -6553,12 +6643,56 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 minutter (satt 2026-12-06 kl. 16:56). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06 for prosjektets del. Prosjekteringslederen svarer, og byggherren godkjenner deretter (B1).
 
 **Kobling:** Avhenger av: T197.11, T197.12, T197.13, T197.14, T197.46. Bygger på T197.11 og T197.12. Når den er besvart, kan byggherren godkjenne fundamentløsningen og lukke B1.
 
-**Berørte filer:** `avklaringer.md` (B1), `notat_fundamentering.md`
+**Berørte filer:** `notat_fundamentering.md`, `beskrivelse/P-01_bunnplate.md`, `beskrivelse/F-01_soylefundamenter.md`, `beskrivelse/README.md`, `mengder.md` (G-01, P-01), `antakelser.md` (AN45), `avklaringer.md` (B1)
 
+**Tidsbruk:** 16:56–17:00 etter klokka (2026-12-06), inkludert ca. 1 minutt med review-agenten.
+
+**Løsning (2026-12-06):** `notat_fundamentering.md`, avsnitt 4 («Samlet fundamentløsning» og «Prosjekteringslederens forventede innvendinger, og svar»).
+
+- **Samlet løsning:**
+  - plate 0,70 m som såle, uten lokale fortykkelser
+  - plata rett på 50 mm XPS uten PE-folie og renseskikt
+  - ingen radon- og fuktsperre under plata (dispensasjon, B14)
+  - åtte tenner på 0,5 m (1,0 m hvis RIB krever det)
+  - all søylelast inn i plata, og de dype søylene kappes og støpes inn
+  - alle søyler stemples opp i byggefasen
+- **Svar på de forventede innvendingene:**
+  - den dypere gropa: prosjekteringslederen regnet selv med «3,45 m ned på søylepunkt», ca. +0,65
+  - punktfundamentene i ISY: for små, og lav bæreevne under vann
+  - vange: hjelper ikke mot glidning
+  - de dype søylene bærer ikke selv
+  - oppdriften: egen deloppgave (T197.57)
+- **Grunnlaget er rettet:**
+  - P-01: tennene inn, sperren under plata ut og prises som reserve
+  - F-01: eksisterende fundamenter regnes ikke som bærende, og alle søyler stemples opp
+  - mengdene: graving for tennene +34 m³ (sum B 494 m³), betong i tennene 44 m³ med 8 900 kg armering, transport og billass, og G-03 (rives også under de dype søylene)
+  - G-01: rekkefølgen er uten membran
+- **Ikke rettet:**
+  - tegningene (K-101, K-200, K-201, K-300, K-301), som hører til tegningene (T197.06)
+  - underlaget til Riksantikvaren, som er egen deloppgave (T197.56)
+- **Ny deloppgave:** kan plata bli tynnere med de opptalte lastene (T197.57)?
+- **Antatt uten å spørre:** at prosjekteringslederens innvendinger er de som står i forventet resultat. Svaret fra ham er ikke innhentet.
+- **Review (én runde, én agent).** Tatt inn:
+  - tennene graves under middel høyvann, rettet i sammenligningen og i svarene
+  - sammenlignbare mengder: graving 494 mot 444–481 m³, betong 287 mot 214–251 m³
+  - betongen i tennene er 44 m³ (0,65 m fra underkant plate), ikke 34
+  - utdatert tekst om membran er rettet i P-01 og G-01
+  - G-03 tar med fundamentene under de dype søylene
+  - byggefasen med flomåpninger og sikringen mot Fjordgata
+  - påstanden om at «tennene trengs uansett» for alternativ 2 og 3 er dempet, fordi den ikke er regnet
+  - forbehold om lastfordelingen på tennene og overlappen i kantisolasjonen
+  - transport og billass er rettet
+
+
+**Revidert 2026-12-06 kl. 17:14:** tennene er elleve på 0,5 m med ca. 1,9 m avstand (rettingen av avstanden mellom tennene). Mengdene er rettet: graving for tennene 47 m³ (sum B 507 m³), betong 61 m³ og armering 12 200 kg. Den samlede løsningen i `notat_fundamentering.md` er oppdatert.
+
+**Revidert 2026-12-06 kl. 18:33:** tennene er sagtenner (T197.60). Betongen i tennene er 40 m³ og armeringen 7 900 kg. Gravingen for tennene er 23 m³, og summen for B er 483 m³, omtrent det samme som punktfundamentene. Gjeldende tall står i `mengder.md` og `notat_fundamentering.md`.
 ---
 
 ### T197.20 `[ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
@@ -6741,7 +6875,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.27 `[ ]` Permeabilitet og grunnvann i gropa
+### T197.27 `[x]` Permeabilitet og grunnvann i gropa
 
 **Spørsmål:** Hvor permeable er murene og massene (G1)? Følger grunnvannet i gropa sjøen, og med hvor stor forsinkelse (G2)?
 
@@ -6757,11 +6891,38 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 minutter (satt 2026-12-07 kl. 06:38). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-07 med modell. Geotekniker eller RIB kontrollerer, og vannloggen fra prøvehullet avgjør.
 
 **Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05.
 
-**Berørte filer:** `beregninger/beregninger.md` § 5, `antakelser.md`
+**Berørte filer:** `scripts/kjeller_grunnvann.py` (ny), `beregninger/grunnvann.json` (ny), `beregninger/grunnvann_resultat.json` (ny), `beregninger/grunnvann.png/svg` (ny), `notat_grunnvann.md` (ny), `beregninger/beregninger.md` (§ 3, § 5, G1, G2), `antakelser.md` (AN18, AN29, AN74, ny AN78), `beregninger/skraaning.json` og `skraaning_resultat.json` (ny vannstand), `avklaringer.md` (beslutningsloggen), `notat_glidning.md`, `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 06:38–06:51 etter klokka (2026-12-07), inkludert ca. 3 minutter med review-agenten og ca. 2,5 minutter med ny kjøring av skråningsberegningen.
+
+**Løsning (2026-12-07):** `notat_grunnvann.md`.
+
+- **Ingen målinger finnes.** Permeabiliteten er fortsatt et anslag (10⁻³–10⁻² m/s, AN29). G1 er ikke løst med data.
+- **Modell:** 1D-forplantning av tidevannet fra kanalkanten inn i fyllet (diffusjon), drevet av Kartverkets prognose for april–september 2027 og en stormflo til +3,20.
+- **G2:** grunnvannet følger sjøen, men avhengig av permeabiliteten og av hvor sjøen møter fyllet. Når floa står inn under brygga til muren, følger grunnvannet ved muren sjøen nesten fullt (83–99 %). Med randen ved kanalkanten er det 30–93 %, forsinket 0,3–2,3 t. Lenger inn er det dempet.
+- **Grøftene for tennene (+0,35)** er tørre med 0,2 m margin 62–90 % av tiden ved muren i vanlig vær, med median tørt vindu ca. 8–10 t. Med værtillegg 0,4 m er det 33–47 %. De kan trolig graves og støpes tørt ved lavvann i rolig vær, de nærmest muren i nipp. Bunnen av gropa er tørr 91–100 % av tiden ved muren, omtrent som i § 3.
+- **Stormflo:** den største netto vannkraften mot karet i modellen er ca. 104 kN, mot 179–409 kN i glidningsberegningen. AN73 er på den sikre siden.
+- **Lavvann:** inntil ca. 1,5 m høyere grunnvann enn sjøen ved Fjordgata. Skråningsberegningen har fått en tilstand med 1,5 m etterslep ved 20-års lavvann. Den endrer FS med høyst 0,01.
+- **§ 3 og § 5** står. § 3 er omtrent riktig nær muren og konservativ inne i gropa.
+- **Review (én runde, én agent).** Tatt inn:
+  - lavvann og etterslepet i den globale stabiliteten
+  - randen ved muren (floa under brygga)
+  - værtillegg og 0,2 m margin
+  - innkjøring av modellen
+  - stormflo med flere varigheter og springtidevann
+  - netto vannkraft Fjordgata–muren
+  - k 3 · 10⁻²
+  - rettede tall og «trolig» i stedet for «kan»
+
+  Numerikken er bekreftet mot den analytiske løsningen.
+- **Kontroll:** vannloggen fra prøvehullet (T197.41) eller et peilerør gjennom ett springflodøgn avgjør. Det bør tas tidlig.
+- **Antatt uten å spørre:** vannførende tykkelse 2 m, Sy 0,1–0,25, strømning i én retning, uten tilsig fra land og elveflom (AN78), stormflo som glatt topp på 6–48 t, 0,2 m margin og 0,4 m værtillegg.
 
 ---
 
@@ -7564,7 +7725,7 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 ---
 
-### T197.49 `[~]` Egenvekt av bygget etter ombyggingen
+### T197.49 `[x]` Egenvekt av bygget etter ombyggingen
 
 **Spørsmål:** Hvor stor er egenvekten etter ombyggingen: karet (plate, vegger, delevegger, heisgrube), nye dekker og vegger, lagercellene og installasjonene, minus tømmeret og massene som er fjernet?
 
@@ -7578,7 +7739,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Estimat:** 15–20 minutter (løses sammen med de to andre lastoppgavene, 2026-12-05).
 
-**Status:** gjenåpnet 2026-12-05 kl. 20:03. Egenvekten bygger på generelle RIB-verdier, ikke på en opptelling av tømmeret og konstruksjonene i bygget. Tilstandsanalysen fra HRP (2023) og IFC-modellen er ikke brukt. Løses etter egenvekten før ombyggingen, på bestilling.
+**Estimat etter gjenåpning:** 30–45 minutter (2026-12-06 kl. 11:55).
+
+**Status:** ferdig 2026-12-06 etter gjenåpning. RIB kontrollerer.
 
 **Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.05. Leverer til T197.52.
 
@@ -7591,10 +7754,22 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 - **Etter, egenvekt:** 37,1 kPa i kjellersonen, hvorav karet 24,5 (plate, vegger, delevegger, heisgrube og kum), og 12,8 kPa i landkaret. Karet veier omtrent like mye som massene som graves ut.
 - **Oppdatert:** `antakelser.md` (AN75).
 
+**Tidsbruk etter gjenåpning:** 11:55–11:58 etter klokka (2026-12-06), løst sammen med driftslasten. Ingen avbrudd.
+
+**Løsning etter gjenåpning (2026-12-06):** `beregninger/beregninger.md` § 10.
+
+- **Nytt script:** `scripts/kjeller_egenvekt_etter.py`. Det regner egenvekten før ombyggingen, minus det som rives, pluss det som bygges, per post og sone.
+- **Data:** `beregninger/egenvekt_etter.json` (postene med kilde) og `egenvekt_etter_resultat.json`.
+- **Resultat:** kjellersonen 200 → 1 263 t (5,7 → 35,7 kPa), landkaret 307 → 542 t (14,1 → 24,9 kPa). Laftveggene er uendret og ikke med.
+- **Karet** står for ca. 870 t. Bygget over blir ca. 190 t tyngre, med cellevegger, installasjoner, nytt bjelkelag og brannbeskyttelse (RIB 10.02.2026) og nytt tak.
+- **Før-opptellingen er justert:** innredning som IFC ikke har (innervegger, himling, installasjoner), ligger nå i scriptet for før. Innbo står i bruk før ombyggingen, så det ikke telles to ganger.
+- **Oppdatert:** `antakelser.md` (AN76 justert, AN77 ny).
+
+**Revidert 2026-12-06 kl. 12:02–12:03:** byggherren avklarte at heissjakten nærmest Fjordgata blir i betong, og at trappa nærmest Nidelva ikke får betongsjakt. Heissjakten er lagt inn med ca. 69 t (674 kN), og trappesjaktene er lette. Kjellersonen etter ombyggingen er 1 322 t og 37,3 kPa (før revisjonen 1 263 t og 35,7 kPa), landkaret 536 t og 24,7 kPa (før 542 t og 24,9 kPa), og bygget over blir ca. 250 t tyngre (før ca. 190 t). Det er ca. 75 kPa lokalt under heissjakten. Gjeldende tall står i `beregninger/beregninger.md` § 10. Driftslasten er regnet på nytt: netto økning mot grunnen er ca. +8 til +11 kPa med faktisk last. Ikke avklart: trappesjakten nærmest Fjordgata, som gir ca. 95 t i tillegg hvis den blir i betong.
 
 ---
 
-### T197.50 `[~]` Last under drift av minilageret
+### T197.50 `[x]` Last under drift av minilageret
 
 **Spørsmål:** Hvor stor last vil minilageret faktisk gi i drift, per etasje og i kjelleren, både dimensjonerende (NS-EN 1991, RIB 10.02.2026: 7,5 kPa i kjelleren og 1. etasje, 5,0 kPa i 2.–5. etasje) og vedvarende (det som står over tid)? Hva var historisk last i bygget (lager og kull) til sammenligning?
 
@@ -7608,7 +7783,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Estimat:** 15–20 minutter (løses sammen med de to andre lastoppgavene, 2026-12-05).
 
-**Status:** gjenåpnet 2026-12-05 kl. 20:03. Egenvekten bygger på generelle RIB-verdier, ikke på en opptelling av tømmeret og konstruksjonene i bygget. Tilstandsanalysen fra HRP (2023) og IFC-modellen er ikke brukt. Løses etter egenvekten før ombyggingen, på bestilling.
+**Estimat etter gjenåpning:** ca. 15 minutter etter egenvekten etter ombyggingen (2026-12-06).
+
+**Status:** ferdig 2026-12-06 etter gjenåpning. RIB kontrollerer.
 
 **Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.52.
 
@@ -7630,30 +7807,34 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 - **Netto mot grunnen i kjellersonen:** ca. +6 kPa (4–10) med faktisk last, mot +31 kPa etter Eurokode. Karet og minilageret er nesten vektnøytralt mot grunnen.
 - **Rettet:** første versjon brukte et anslag med 2,0 kN/m³, som var for høyt.
 
+**Tidsbruk etter andre gjenåpning:** inngår i 11:55–11:58 (2026-12-06), sammen med egenvekten etter ombyggingen. Selve arbeidet tok ca. 10 minutter.
+
+**Løsning etter andre gjenåpning (2026-12-06):** `beregninger/beregninger.md` § 11.
+
+- **Endring:** `scripts/kjeller_laster.py` leser egenvekten før og etter fra opptellingene, ikke fra RIB-verdiene. `laster_bygg.json` har RIB-verdiene bare som kontroll.
+- **Kjellersonen:** før 8,9 kPa (egenvekt 5,7 og bruk 3,2), i drift 39,4 kPa med faktisk last. Økningen er +30,5 kPa, eller ca. +6 til +10 kPa netto mot grunnen når massene som graves ut trekkes fra. Med Eurokode-last er økningen ca. +31 til +34 kPa netto.
+- **Landkaret:** +11 kPa med faktisk last, mest fra trappegangen i betong.
+- **Endret konklusjon:** karet og minilageret er ikke vektnøytralt mot grunnen, slik den forrige versjonen antydet. Netto økning er moderat, og historisk lagerlast er fortsatt ukjent.
+
+**Revidert 2026-12-06 kl. 12:03:** heissjakten i betong er lagt inn i egenvekten etter ombyggingen. Kjellersonen i drift er nå 41,0 kPa med faktisk last, økningen er +32,1 kPa, og netto mot grunnen er ca. +8 til +11 kPa. Gjeldende tall står i `beregninger/beregninger.md` § 11.
 
 ---
 
-### T197.51 `[ ]` Dimensjonene på betongvangene mot kanalen (spørsmål til Kristian)
+### T197.51 `[x]` Dimensjonene på betongvangene mot kanalen
 
 **Spørsmål:** Hvor brede og høye er betongvangene fra 1983 som går fra natursteinsmuren og ut mot kanalen, og hvor mange er det?
 
-**Bakgrunn:** Kristian oppgir ca. 1 m bredde og 0,6 m høyde (e-post 04.12.2026). IFC og AN59 gir ca. 1,4 m bredde og ca. 1,6 m høyde (topp ca. +1,2, underkant ca. −0,4). Det finnes bare én fasit. Vangene ligger ved foten av skråningen og virker som motvekt i stabiliteten. Spørsmålet er sendt til Kristian, og kan tas i et møte. Er det fortsatt uklart, måles de.
+**Bakgrunn:** Kristian anslo ca. 1 m bredde og 0,6 m høyde (e-post 04.12.2026). IFC og AN59 gir ca. 1,4 m bredde og ca. 1,6 m høyde (topp ca. +1,2, underkant ca. −0,4).
 
-**Løses av:** Kristian, eventuelt måling. Krever andre.
+**Status:** avsluttet 2026-12-06 uten spørsmål til andre. IFC-modellen er lasermålt og er fasit for vangene (AN59). Et anslag fra stedet kan ikke bekrefte eller overstyre den. Om vangenes dimensjoner er avgjørende for stabiliteten, regnes ut i en egen deloppgave. Viser den at de er avgjørende og at IFC kan være usikker der (for eksempel underkanten under vann), sier den hva som må måles.
 
-**Kontrolleres av:** Ole Morten
+**Kobling:** Leverer til T197.52 og T197.53.
 
-**Ferdig når:** dimensjonene er bekreftet og ført i `antakelser.md` (AN59).
-
-**Status:** venter på andre.
-
-**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.52.
-
-**Berørte filer:** `antakelser.md` (AN59), `beregninger/skraaning.json`
+**Berørte filer:** `antakelser.md` (AN59)
 
 ---
 
-### T197.52 `[ ]` Global stabilitet og setninger på nytt med riktige laster
+### T197.52 `[x]` Global stabilitet og setninger på nytt med riktige laster
 
 **Spørsmål:** Hva blir sikkerheten mot glidning gjennom leira og setningene når lastene før, etter og under drift er riktige, og vangene mot kanalen er med?
 
@@ -7665,11 +7846,507 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Ferdig når:** beregningen er kjørt med de nye lastene, figuren viser laggrensen som antatt, og `notat_glidning.md` er rettet.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 minutter (satt ved start 2026-12-06 kl. 13:41). Byggherren ba om at oppgaven løses autonomt, uten spørsmål.
 
-**Kobling:** Avhenger av: T197.48, T197.49, T197.50, T197.51. Bygger på T197.46 og T197.47. Bruker T197.45 når den foreligger.
+**Status:** løst 2026-12-06. Geoteknikeren kontrollerer. Leirparametrene oppdateres når trykksonderingen foreligger.
 
-**Berørte filer:** `beregninger/skraaning.json`, `scripts/kjeller_skraaning.py`, `notat_glidning.md`
+**Kobling:** Avhenger av: T197.48, T197.49, T197.50, T197.53. Bygger på T197.46 og T197.47. Bruker T197.45 når den foreligger.
+
+**Tidsbruk:** 13:41–13:45 etter klokka (2026-12-06). Lastene og vangene var allerede lagt inn sammen med oppgaven om vangene (13:24–13:41), så her gjensto figuren og setningene.
+
+**Løsning (2026-12-06):**
+
+- **Global stabilitet med riktige laster:** regnet sammen med oppgaven om vangene. Tallene står i `notat_glidning.md`, avsnittet «Global stabilitet». Med middels leire er FS 1,45–1,92 i drift og 1,21–1,50 med Eurokode-last. Med bløt leire går den under 1,0. Glideflater nær overflaten ved kanalkanten gir lavest FS når leira er fast (1,18–1,45 i drift). Trykksonderingen avgjør.
+- **Laggrensen grus/leire** vises i `beregninger/skraaning_snitt.png/svg` som antatt, med skravert spenn fra −0,5 til −3,0 og et spørsmålstegn ved −1,5. Det følger Kristians e-post 04.12.2026. FS er regnet for alle tre nivåene, og forskjellen er opptil ca. ±0,1.
+- **Setninger:** nytt script `scripts/kjeller_setning.py` (Boussinesq og ødometermodul), med inndata i `beregninger/setning.json`. Tallene står i `notat_baereevne.md`, avsnittet om leirlaget. Med faktisk last er setningen ca. 2–5 cm midt i karet og under landkaret, og 1–2,5 cm ved kantene. Differansesetningen mot nabobyggene er ca. 1–1,5 cm over 3 m. Med Eurokode-last er den 7–17 cm, som øvre grense. Det første anslaget (20–70 mm) er flyttet til vedlegg A.3 i `beregninger.md`, og AN72 er rettet.
+- **Antatt uten å spørre** (byggherren ba om det): fyllet har M 20 MPa, leira M 2–5 MPa ned til −15 (−10 til −20), uten forbelastning. Massene som graves ut, har 18 kN/m³. Tungt gods gir +5 kPa.
+- **Review (én runde, én agent).** Tatt inn:
+  - Påstanden om at det er «på den sikre siden» er rettet. Kryp er ikke med, og det er ikke på den sikre siden.
+  - Følsomhet for nettolasten: 6,2–9,0 kPa med 17–19 kN/m³.
+  - Normalkonsolidert bløt leire (M 1 MPa) gir 58–100 mm midt i karet.
+  - Helningen mot kanalen (1:700–1:1 800).
+  - Oppdriften er kommentert.
+
+  Ikke rettet: lasten på landkaret settes på +0,85 og ikke på terrenget. Det utgjør ca. 1 mm.
+
+**Berørte filer:** `beregninger/skraaning.json`, `scripts/kjeller_skraaning.py` (figuren), `beregninger/skraaning_snitt.svg/png`, `notat_glidning.md`, `scripts/kjeller_setning.py` (ny), `beregninger/setning.json` (ny), `beregninger/setning_resultat.json` (ny), `notat_baereevne.md`, `antakelser.md` (AN72), `beregninger/beregninger.md` (vedlegg A.3), `README.md` (kjelleren), `docs/referanse.md`
+
+---
+
+### T197.53 `[x]` Hvor mye betongvangene mot kanalen betyr for stabiliteten
+
+**Spørsmål:** Hvilke dimensjoner bør betongvangene mot kanalen minst ha for at karet og skråningen skal være stabile? Er stabiliteten følsom for dimensjonene, eller er det likegyldig? Spennet som regnes, går fra ingen vanger, via et lite tverrsnitt (ca. 1 × 0,6 m), til IFC-modellen (ca. 1,4 × 1,6 m).
+
+**Bakgrunn:** Vangene ligger ved foten av skråningen og virker som motvekt mot glidning gjennom leira. Kristian og IFC-modellen oppgir ulike dimensjoner. IFC-modellen er lasermålt og gjelder. Hvis stabiliteten er følsom for dimensjonene og IFC kan være usikker der (for eksempel underkanten under vann), må oppgaven si hva som må måles.
+
+**Løses av:** prosjektet selv, med `scripts/kjeller_skraaning.py`. Sikkerheten regnes med og uten vangene og med dimensjonene i spennet. Lastene er de opptalte (egenvekt før og etter ombyggingen, og drift).
+
+**Kontrolleres av:** geotekniker
+
+**Ferdig når:** sikkerheten er vist som funksjon av vangenes dimensjoner, minstedimensjonen er funnet (eller vist at vangene ikke er avgjørende), eventuelle målebehov er beskrevet, og konklusjonen er ført i `notat_glidning.md` og `antakelser.md` (AN59).
+
+**Estimat:** 30–45 minutter i oppgaven. Revidert før start (2026-12-06) til 60–80 minutter, inkludert uttrekk fra IFC og én review-runde.
+
+**Status:** løst 2026-12-06. Geoteknikeren kontrollerer.
+
+**Kobling:** Bygger på T197.46, T197.47, T197.48, T197.49, T197.50 og T197.51. Leverer til T197.52.
+
+**Tidsbruk:** 13:24–13:41 etter klokka (2026-12-06), inkludert IFC-uttrekket, ca. 3 minutter med review-agenten og en ny kjøring med finsøk etter reviewen. Det er under estimatet, fordi beregningen bare tok 0,5–2 minutter å kjøre.
+
+**Løsning (2026-12-06):** konklusjonen og tallene står i `notat_glidning.md`, avsnittene «Global stabilitet» og «Betongvangene mot kanalen».
+
+- **Vangene i IFC:** det er fire vanger, ikke to. De er ca. 1,2–1,5 m brede og ca. 1,0 m tykke, går fra muren til ca. 1 m utenfor akse 1, og faller ca. 1 m mot kanalen. Til sammen ca. 1 230 kN. «Høyden 1,6 m» i AN59 var høydespennet langs den skrå vangen, ikke tykkelsen. AN59 er rettet.
+- **Svaret:** vangene er ikke avgjørende for stabiliteten. Fra ingen vanger til IFC-målene endres FS med under 0,1, og tyngre vanger senker FS litt. Sentrum i den kritiske glideflaten ligger ca. 2 m utenfor akse 1, så vangene ligger på den drivende siden. Leira er udrenert, så vekten gir ingen ekstra motstand. Det finnes ingen minstedimensjon for stabiliteten, og det trengs ingen måling av dimensjonene. IFC gjelder (S33). Endene av vangene mot kanalen bør derimot inspiseres for undergraving og utvasking. Der går glideflatene nær overflaten gjennom kanalkanten, og med fast leire gir de lavest FS.
+- **Lastene:** stabilitetsberegningen bruker nå de opptalte lastene (før, i drift med faktisk last, og i drift med Eurokode-last) for kjellersonen og landkaret. Scriptet leser dem fra `laster_resultat.json`, så tallene står ett sted. Den første versjonen er flyttet til vedlegg A.2 i `beregninger.md`.
+- **Følgeresultat for den globale stabiliteten:** med middels leire er FS 1,45–1,92 i drift og 1,21–1,50 med Eurokode-last. Med bløt leire går den under 1,0 (0,81–1,08 og 0,67–0,85). Trykksonderingen avgjør fortsatt.
+- **Review (én runde, én agent):** tatt inn:
+  - samme effektive bredde (16,2 m) når vangene trekkes ut og legges inn igjen (feilen var ca. 13 %)
+  - finsøk med 0,5 m rundt minimum (FS ble 0,03–0,06 lavere)
+  - «snitt gjennom én vange» omtales som indikasjon, ikke øvre grense
+  - glideflatene ved kanalkanten er rapportert
+  - forbehold om su, langtidstilfellet, 3D og trafikklast
+  - prosentene er rettet
+
+  Ikke tatt inn: konsentrert søylelast på vangen i det lokale snittet. Det endrer ikke konklusjonen, fordi mer last på den drivende siden bare senker FS mer.
+
+**Avgrensning mot oppgaven om global stabilitet og setninger:** lastene og vangene er lagt inn her. Laggrensen grus/leire som antatt med spenn i figuren, setningene og leirparametrene fra trykksonderingen gjenstår der.
+
+**Berørte filer:** `scripts/kjeller_vanger_ifc.py` (ny), `beregninger/vanger_ifc.json` (ny), `scripts/kjeller_skraaning.py`, `beregninger/skraaning.json`, `beregninger/skraaning_resultat.json`, `beregninger/skraaning_snitt.svg/png`, `notat_glidning.md`, `antakelser.md` (AN59), `beregninger/beregninger.md` (§ 7, vedlegg A.2), `README.md` (kjelleren), `docs/referanse.md`, `bakgrunn/kjeller/2026-12-04_epost_kristian_grus_leire_vanger.md`
+
+---
+
+### T197.54 `[x]` Struktur på dokumentasjonen for kjelleren
+
+**Spørsmål:** Hvordan finner en ny leser fram i dokumentasjonen for kjelleren, og hvordan sikres det at et tall bare står ett sted, slik at en revisjon ikke etterlater gamle tall andre steder?
+
+**Bakgrunn:** Gjennomgangen 2026-12-06 fant syv svakheter:
+1. `prosjektering/kjeller/` mangler en README som inngang.
+2. Erstattede tall står side om side med gjeldende tall (lastene i `beregninger.md`, med RIB-verdiene, er erstattet av opptellingen, men står fortsatt der). Glidningen står både i `beregninger.md` og i `notat_glidning.md`.
+3. De samme tallene står i notatene og beregningene og i løsningsnotatene i `TASKS.md`. Når noe revideres, er det lett å glemme ett av stedene.
+4. Lastkjeden (IFC → egenvekt før → egenvekt etter → laster i drift) er fire script som må kjøres i riktig rekkefølge for hånd.
+5. Inndata til lastene er spredt på tre filer med uklare roller.
+6. Notatene er ikke gruppert. Det er heller ikke synlig hvilke åpne punkter og antakelser hvert notat lukker.
+7. `kilder.md` er stor og vanskelig å slå opp i.
+
+**Tiltak:**
+0. **Gjennomgang av løsningene først.** 27 deloppgaver under hovedoppgaven har løsningsnotat, til sammen ca. 2 200 linjer i `TASKS.md`. Hvert løsningsnotat gås gjennom, og hvert faktum, tall, funn, valg og hver rettelse sjekkes mot dokumentasjonen i `prosjektering/kjeller/`. Det som bare står i `TASKS.md`, føres inn i riktig notat, beregning eller register (`antakelser.md`, `avklaringer.md`, `kilder.md`) før noe kortes ned. Resultatet er en sjekkliste i oppgaven: deloppgave, detalj, hvor den nå står. Ingenting slettes fra `TASKS.md`.
+0b. **Det som bare er kjent fra samtalen.** Beslutninger, presiseringer og arbeidsregler som byggherren har gitt i samtalen 2026-12-03 til 2026-12-06, men som ikke står i noen fil, føres inn i `avklaringer.md` (svar fra byggherren og beslutningsloggen), i oppgavene eller i arbeidsreglene. Neste deloppgave skal kunne løses i en ny samtale uten kunnskap fra denne.
+1. **`prosjektering/kjeller/README.md`** med:
+   - hva mappa inneholder og rekkefølgen den bør leses i
+   - registrene (kilder, antakelser, avklaringer) og hvordan kodene brukes (K, AN, A/B/C/D/F, S)
+   - en notatindeks gruppert på beslutninger, analyser og registreringer, med spørsmål, status, og hvilke åpne punkter og antakelser hvert notat lukker
+   - beregningene med script, inndata og resultat, og kjørerekkefølgen
+   - en «gjeldende tall»-tabell som peker til stedet tallet står (paragraf eller fil), uten å gjenta tallene
+2. **`beregninger.md`:**
+   - lastene med RIB-verdiene flyttes til et vedlegg om erstattede beregninger bakerst, med dato og hva som erstattet dem
+   - glidningen kortes ned til et sammendrag med henvisning til `notat_glidning.md`, så tallene står ett sted
+3. **Lastkjeden:** et script som kjører de fire stegene i rekkefølge, eller et `--all`-valg i `kjeller_laster.py`. Kjørerekkefølgen dokumenteres i README og `docs/referanse.md`.
+4. **Regel for løsningsnotater i `TASKS.md`** (i README og `docs/arbeidsregler/`): løsningsnotatet gir konklusjonen og peker til stedet tallene står. Når et tall revideres, rettes det bare i kilden. De åpne kjelleroppgavene og lastoppgavene ryddes etter regelen, men bare etter at gjennomgangen i punkt 0 har vist at hver detalj står i kilden. Eldre løsningsnotater beholdes som historikk.
+5. **Notatene blir liggende der de er.** De flyttes ikke, fordi flytting bryter henvisninger. Grupperingen skjer i README.
+6. **`kilder.md`** beholdes. README forklarer hvordan den slås opp (K-nummer, søk på emne).
+
+**Løses av:** prosjektet selv.
+
+**Kontrolleres av:** brukeren
+
+**Ferdig når:** dokumentasjonen henger sammen med løsningene i oppgavene, ingenting er kjent bare fra samtalen, alle løsningsnotatene er gjennomgått, og hver detalj står i dokumentasjonen for kjelleren (med sjekklisten som bevis). README finnes, de erstattede tallene er skilt ut, glidningstallene står ett sted, lastkjeden kjøres med én kommando, og regelen for løsningsnotater er dokumentert.
+
+**Estimat:** 60–90 minutter. Gjennomgangen av løsningsnotatene alene er ca. 30–45 minutter.
+
+**Status:** ferdig 2026-12-06. Brukeren kontrollerer.
+
+**Kobling:** Avhenger ikke av andre deloppgaver.
+
+**Berørte filer:** `prosjektering/kjeller/README.md` (ny), `beregninger/beregninger.md`, `scripts/` (lastkjeden), `docs/referanse.md`, `docs/arbeidsregler/`, `TASKS.md`
+
+**Tidsbruk:** 12:44–12:52 etter klokka (2026-12-06). Gjennomgangen av løsningsnotatene ble gjort av en agent som bare leste, parallelt med README, lastkjeden og samtalegjennomgangen (ca. 5 minutter agenttid). Ingen avbrudd.
+
+**Løsning (2026-12-06):**
+
+- **Inngang:** `prosjektering/kjeller/README.md` med:
+  - lesrekkefølge og registrene med kodene
+  - notatindeks gruppert på beslutning, analyse, registrering og verktøy, med hva hvert notat lukker
+  - beregningene med script, inndata og resultat, og kjøringen av lastkjeden
+  - tabell over hvor de gjeldende tallene står
+  - arbeidsmåte og regler for dokumentasjonen
+- **Regelen «et tall står ett sted»:** `docs/arbeidsregler/tall-ett-sted.md`. CLAUDE.md har fått pekere til den og til README.
+- **`beregninger.md`:**
+  - § 7 er kortet ned til en henvisning, fordi tallene står i `notat_glidning.md`.
+  - Lastene med RIB-verdiene er flyttet til vedlegg A (erstattede beregninger), med den aller første versjonen (2,0 kN/m³) beskrevet.
+  - Vurderingen av faktisk last mot Eurokode-last står nå i § 11.
+  - § 1 har fått en merknad om at oppdriften med 8,3 kPa er på den sikre siden (opptellingen gir ca. 13 kPa).
+- **Lastkjeden:** `scripts/kjeller_lastkjede.py` (testet med `--skip-ifc`), dokumentert i `docs/referanse.md`.
+- **Det som bare var kjent fra samtalen:**
+  - Kristians e-post 04.12 er lagret som `bakgrunn/kjeller/2026-12-04_epost_kristian_grus_leire_vanger.md` (K136).
+  - Byggherrens svar er ført som S33–S38 i `avklaringer.md`: IFC er fasit og det finnes bare ett sett mål, laster regnes nedenfra, egenvekt telles opp i tonn, prosjektet avgjør tekniske valg selv, prioriteringene 04.12, og sjaktene.
+
+**Sjekkliste fra gjennomgangen av løsningsnotatene.** Ca. 175 detaljer fantes i dokumentasjonen, 37 manglet og 17 var i strid med den. Rettet eller ført inn:
+
+| Fra deloppgave | Detalj | Står nå i |
+|---|---|---|
+| Bæreevne under vann | Nettolast og setning bygger på lastene fra før opptellingen | `notat_baereevne.md` (merknad), AN72 |
+| Bæreevne under vann | 80 kPa under vann er erstattet av plate som såle, minst 150 kPa | B1 i `avklaringer.md`, toppen av `antakelser.md` |
+| XPS | 200 mm og de tomme cellene regnet med `scripts/kjeller_xps.py`, fordi overslaget bare var regnet i samtalen. U ≤ 0,18 krever 115 mm, ikke 110 mm. | `notat_xps.md`, `beregninger/xps.json`, AN68 |
+| XPS | Status etter glidningen | AN49 |
+| Søyleoppmålingen | Oppstempling ca. 30–35, oppmålingen foreligger | `notat_soyler_dybde.md` |
+| Søyleoppmålingen og søyle-ID | K-102 rev. A, PDF som unntak, 23 søyler, kryssjekk mot E-9 og E-16 | `tegningsliste.md`, `notat_soyler_dybde.md` |
+| Søyle-ID | Lagercellene tar ikke hensyn til søylene i C, D og E | `beskrivelse/V-03_delevegger.md` |
+| Langsgående stokker | Ikke målt. Bilde 6 viser bjelkelaget. | B3 |
+| Føringer | Hvorfor K-500 ikke er tegnet om | `tegningsliste.md` |
+| Grunnforhold | Fjordgata 32 er hentet, presedensen | `kilder.md`, `notat_natursteinsmur.md`, F2 |
+| Grunnforhold | Grunnvann opp mot kote 3. R1903: massene er ukjente. Hva som ikke er lest. | AN18, AN65, K131, K133 |
+| Prøvehullet | Den stående instruksen er strengere enn praksisen | F6 (nytt åpent punkt) |
+| Prøvehullet | Avstanden bestemmes på stedet. Spyd, pumpeforsøk og 1 m-regelen er fjernet. | S30 |
+| Bildene | 206 av 220 hadde relevante emneord. Kontaktarkene laget med engangsscript. | `notat_bilder_graving.md` |
+| Trykksondering | Dybde, omfang, rigg, NTNU og alternativer | F4 |
+| Glidning | Svakhetene fra 05.12, utdaterte karlaster, linjen om at karet er lettere | `notat_glidning.md` |
+| Glidning | Ingen glidesjikt, tverrgående tenner | B1, `beskrivelse/P-01_bunnplate.md` |
+| Egenvekt etter og drift | Revisjonslinjer med gjeldende tall | `TASKS.md` (egenvekt etter og drift), § 10–11 |
+| Drift | AN75 rettet. Historisk lagerlast er spørsmål til Kristian og Byantikvaren. | AN75, B10 |
+| Hovedoppgaven | Review-arbeidsmåten og regelen om «Krever andre» | README, Arbeidsmåte |
+
+**Ikke flyttet, og blir i `TASKS.md`:**
+- byggherrens egne gjøremål: sende K-102 rev. A til Kristian
+- at skjemaene i prøvehull-PDF-en har lave rader
+- planleggingen av tømmeret til CAD-modellen
+- henvisningen til «G5», som står i `beregninger.md` § 5
+- at det ville blitt 15 m³ mindre graving uten XPS, som er erstattet
+
+**Neste samtale:** start i `prosjektering/kjeller/README.md` og avhengighetstabellen i hovedoppgaven. Neste deloppgave er hvor mye betongvangene betyr for stabiliteten.
+
+**Revidert 2026-12-06 kl. 12:56–12:59: beregninger som bare var gjort i samtalen.** Etter spørsmålet om XPS-tabellen ble det klart at flere overslag var regnet direkte i samtalen, uten script. Det er en del av det som bare var kjent fra samtalen. Gjenskapt som script, med de samme tallene:
+- **XPS:** `scripts/kjeller_xps.py` og `beregninger/xps.json`. De tomme cellene og 200 mm er fylt inn, og tabellen er forklart. Merforbruket mot Enova-referansen er rettet fra ca. 1 100 og 4 600 til 1 300 og 4 800 kWh/år, men det er fortsatt ca. 1 % og 4 %.
+- **Bæreevne:** `scripts/kjeller_baereevne.py` og `beregninger/baereevne.json`. Funn: attraksjonen er ikke delt på materialkoeffisienten. Det gjør RIB-raden ca. 10 % høyere, men endrer ikke konklusjonen. Ført i notatet.
+- **Fundamenteringsnotatet:** `scripts/kjeller_plate_kontroll.py` og `beregninger/plate_kontroll.json`, for gjennomlokking, bøyning og oppdrift med fundamenter. Søyle 0,3 m, 0,5 % armering og M = qL²/10 er rekonstruert og merket slik.
+- **Setningen (20–70 mm)** kan ikke gjenskapes. Formelen og spennet (15–125 mm) er ført i notatet om bæreevne. Setningen regnes på nytt i stabilitetsoppgaven.
+- **Regelen «alle tall som er regnet, har et script»** er lagt til i README og `docs/arbeidsregler/tall-ett-sted.md`.
+
+---
+
+### T197.55 `[x]` Avstanden mellom tennene mot glidning og den passive motstanden
+
+**Spørsmål:** Står de tverrgående tennene under plata tett nok til at jorda mellom dem følger med karet, slik at glideplanet går i jorda? Hvis ikke, hvor stor blir motstanden, regnet som friksjonen under plata pluss den passive motstanden foran hver tann, og hvilken avstand og dybde trengs for FS ≥ 1,5 ved +3,20?
+
+**Bakgrunn:** `notat_glidning.md` sier at jorda mellom tennene følger med bare når avstanden er under 3–4 ganger dybden, altså 1,5–2 m for tenner på 0,5 m. Anbefalingen er likevel 3–4 m (fem tenner). Reviewen av XPS-vurderingen 2026-12-06 fant motsigelsen. Ved +3,20 er overlagringen under plata bare ca. 7 kPa, så den passive motstanden per tann er liten (grovt ca. 200 kN). Den må regnes ut, ikke anslås.
+
+**Løses av:** prosjektet selv, med `scripts/kjeller_beregninger.py` (`sliding`). Mekanismen er minimum av (a) blokkskjær på tennenes dybde og (b) friksjonen under plata (0,46–0,60 med XPS uten PE-folie) pluss passiv motstand per tann.
+
+**Kontrolleres av:** RIB og geotekniker
+
+**Ferdig når:** begge mekanismene er regnet, avstanden og dybden er anbefalt, og `notat_glidning.md`, AN73 og graveomfanget for tennene er rettet.
+
+**Estimat:** 30–45 minutter (satt ved start 2026-12-06 kl. 14:38). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06. RIB og geotekniker kontrollerer.
+
+**Kobling:** Bygger på T197.46 og T197.13. Leverer til T197.19.
+
+**Tidsbruk:** 14:38–14:45 etter klokka (2026-12-06), inkludert ca. 2 minutter med review-agenten.
+
+**Løsning (2026-12-06):** `notat_glidning.md`, avsnittet «Avstanden mellom tennene». Tallene står i `resultat.json` (`7_glidning`, `tenner_to_mekanismer`).
+
+- **To mekanismer, den laveste gjelder:**
+  - (a) blokkskjær på tennenes dybde
+  - (b) friksjon under plata (0,46) pluss passiv motstand foran hver tann, med halv mobilisering
+- **Vekten i fire varianter:** RIBs vekt fra § 1 (10 009 kN), opptalt uten cellevegger og installasjoner × 0,9 (10 351 kN), den samme uten faktor (11 501 kN), og hele den opptalte vekten (12 958 kN). FS er karakteristisk, og FSd har γM 1,25 på tan φ.
+- **Svar:** fem tenner med 3–4 m avstand holder ikke. Mekanisme (b) styrer, og FSd er under 1,0 med vekt × 0,9.
+- **Anbefalt:** åtte tenner på 0,5 m med ca. 2,7 m senteravstand. Det gir FS 1,60 og FSd 1,11 i hvile ved +3,20, med vekt × 0,9 og 10 kPa trafikk.
+- **Hvis RIB krever 20 kPa trafikk samtidig med +3,20,** må tennene være 1,0 m dype, ned til ca. −0,15 (FSd 1,06).
+- **Følger:**
+  - Gravingen for tennene øker til ca. 34 m³, eller ca. 68 m³ med tenner på 1,0 m.
+  - XPS-en under plata går ned til 279 m², og XPS-overslaget er kjørt på nytt med åtte tenner: U 0,33 og nåverdi over 100 år ca. −13 000 kr.
+- **Antatt uten å spørre:** halv mobilisering av den passive motstanden, kravet FS ≥ 1,5 og FSd ≥ 1,0 i hvile med 10 kPa trafikk og vekt × 0,9, og at cellevegger og installasjoner kan fjernes.
+- **Review (én runde, én agent).** Tatt inn:
+  - faktor 0,9 på vekten
+  - FSd med γM
+  - vannkraften rettet (den ga et bidrag når grunnvannet lå under bunnen, også i den eldre tabellen for tenner; tilstandene ved +3,20 er uendret)
+  - avstanden er senteravstand med tenner i begge ender (2,7 og ikke 2,4 m)
+  - forbehold om lastveien og om at lasten konsentreres på tennene
+  - kildeteksten er rettet
+
+  Avvist: «blandet dybdereferanse». Tennene er definert under bunn grop (+0,85 → +0,35), som H.
+- **Ikke rettet her:** tennene på tegningene og i P-01 (fundamentløsningen) og byggefasen. Byggefasen regnes fortsatt uten tenner og med stempling mot Fjordgata.
+
+**Berørte filer:** `beregninger/inndata.json` (`glidning`: `tenner`, `vekt_opptalt`), `scripts/kjeller_beregninger.py`, `beregninger/resultat.json`, `notat_glidning.md`, `antakelser.md` (AN73, AN49), `beregninger/beregninger.md` (§ 7), `beregninger/xps.json`, `beregninger/xps_resultat.json`, `notat_xps.md`, `mengder.md` (P-01)
+
+
+**Revidert 2026-12-06 kl. 17:14** (review i oppgaven om platetykkelsen, T197.57): glidningen regnet hele bygget over kjelleren inn i normalkraften. Ca. 17 % går ned i langveggene, som ikke står på karet (AN46), og er nå trukket fra. Med vekt × 0,9 gir åtte tenner på 0,5 m bare FS 1,41 og FSd 0,98. **Anbefalingen er endret til elleve tenner på 0,5 m med ca. 1,9 m avstand** (FS 1,54, FSd 1,06), eller åtte tenner på 1,0 m hvis RIB krever 20 kPa trafikk. Gjeldende tall står i `notat_glidning.md`. Følgefeil er rettet i XPS-overslaget (11 tenner), `mengder.md`, P-01, `notat_fundamentering.md`, AN45, AN49, AN73 og B1.
+---
+
+### T197.56 `[x]` Graveomfanget oppdatert med tennene mot glidning før befaringen 14.12
+
+**Spørsmål:** Hvilket graveomfang skal Riksantikvaren se på befaringen 14.12, nå som plata får tverrgående tenner mot glidning? Hvor går grøftene, hvor dype er de, hvor mye masse er det, og hvordan endrer det underlaget til befaringen?
+
+**Bakgrunn:** Underlaget til befaringen (`prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, utkast 2026-12-03) viser gropa til +0,85 og heisgruben til +0,35, men ikke tennene. Etter regningen av avstanden mellom tennene (rettet 2026-12-06) får plata elleve grøfter på tvers av gropa for tenner (tann A, rektangulær 0,5 m), 0,5 m dype (til ca. +0,35) med ca. 1,9 m senteravstand, ca. 47 m³. Krever RIB 20 kPa trafikk samtidig med +3,20, blir det åtte grøfter 1,0 m dype (til ca. −0,15), ca. 68 m³, under middelvann. Det er graving under bunnen av gropa på tvers av hele arealet, ned i lag som Riksantikvaren skal ta stilling til. Graving er egen oppgave, utenom tegningene (byggherren, 2026-12-06).
+
+**Løses av:** prosjektet selv. Omfanget regnes fra `notat_glidning.md` (avsnittet «Avstanden mellom tennene»), graveplanen (`graveplan_grunnlag.json`) og `mengder.md`. Hvis graveplanfiguren til befaringen viser gropa, får den grøftene for tennene.
+
+**Kontrolleres av:** prosjekteringslederen og RIB, sammen med kontrollen av graveplanen før befaringen.
+
+**Ferdig når:**
+- underlaget til befaringen viser grøftene for tennene (plassering, elleve à 0,5 m eller åtte à 1,0 m, volum) og det samlede graveomfanget
+- mengden for graving (G-01) er rettet
+- endringen er ført i deloppgaven
+
+**Estimat:** 20–30 minutter (satt 2026-12-06 kl. 21:58, med graveplanen og snittene). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06. Prosjekteringslederen og RIB kontrollerer sammen med graveplanen før befaringen.
+
+**Kobling:** Bygger på T197.04, T197.55 og T197.13. Leverer til T197.16 og T197.20 (kontroll av graveplanen) og til befaringen med Riksantikvaren (T154).
+
+**Berørte filer:** `prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, `scripts/kjeller_graveplan.py`, `tegninger/graveplan_resultat.json`, `tegninger/K-400_graveplan.svg/png`, `tegninger/K-401_snitt_langs.svg/png`, `tegninger/K-402_snitt_tvers.svg/png` (ny dato), `tegninger/tegningsliste.md`
+
+**Tidsbruk:** 21:58–21:59 etter klokka (2026-12-06).
+
+**Løsning (2026-12-06):**
+
+- **Graveplanscriptet:** `kjeller_graveplan.py` leser tennene fra `tegninger_grunnlag.json` (tann A: elleve, 0,5 m brede, 0,5 m under bunn grop). Det regner volumet (`tenner_m3` i `graveplan_resultat.json`, 47 m³) og tegner grøftene.
+- **Tegningene:**
+  - K-400 viser grøftene som mørke striper på tvers av gropa, med tekst og tegnforklaring. Volumet er 497 m³ med terrenget fra E-23 og 550 m³ med E-25.
+  - K-401 viser grøftene under bunnen av gropa, ned til +0,35.
+  - K-402 ligger mellom to tenner og viser ingen grøft.
+- **Underlaget til Riksantikvaren**, revidert 2026-12-06:
+  - Tabellen har en ny rad for grøftene, og graveomfanget for B er ca. 510–560 m³, av det ca. 47 m³ i grøftene.
+  - Et nytt avsnitt forklarer hvorfor tennene trengs, hvor og hvor dypt grøftene går, at de graves ved lavvann, og alternativet med åtte grøfter ned til −0,15 (ca. 68 m³).
+  - Gjenstående dybde ved grøftene er ca. 1,25 m.
+  - K-103 er lagt til blant tegningene, og forbeholdet nevner tennene.
+- **Mengden G-01** var allerede rettet (47 m³, sum 507 m³).
+- **Ikke gjort:** PDF eller docx av underlaget. Det lages bare på bestilling.
+
+---
+
+### T197.57 `[x]` Kan plata bli tynnere med de opptalte lastene?
+
+**Spørsmål:** Hvor tykk må plata være mot oppdrift når bygget regnes med den opptalte egenvekten i stedet for RIBs generelle egenvekter, og tennene gir betongvekt? Kan den bli tynnere enn 0,70 m, slik at gropa blir grunnere?
+
+**Bakgrunn:** Oppdriften i `beregninger.md` § 1 regner bygget over med RIBs generelle egenvekter (2 390 kN), og plata på 0,70 m er valgt etter den. Den opptalte egenvekten etter ombyggingen er høyere (§ 10–11), og de åtte tennene gir også vekt. En tynnere plate gir grunnere grop over hele flaten. Det er det prosjekteringslederen og Riksantikvaren trolig vil spørre om (`notat_fundamentering.md`, avsnitt 4).
+
+**Løses av:** prosjektet selv, med `scripts/kjeller_beregninger.py` (`uplift`). Bare den permanente egenvekten som går gjennom søylene inn i plata, regnes med, med gunstig faktor, også i tilfellet der 3.–5. etasje er tatt ned og i byggefasen. Glidningen ved +3,20 (N), gjennomlokkingen og bøyningen kontrolleres for den nye tykkelsen.
+
+**Kontrolleres av:** RIB
+
+**Ferdig når:** nødvendig tykkelse er regnet ut med de opptalte lastene, konsekvensene for glidning, gjennomlokking og graving er vist, og AN45 og grunnlaget er rettet hvis tykkelsen endres.
+
+**Estimat:** 30–45 minutter (gitt 2026-12-06 kl. 17:03, bekreftet av byggherren).
+
+**Status:** løst 2026-12-06. RIB kontrollerer.
+
+**Kobling:** Bygger på T197.19, T197.55 og T197.12. Kan endre T197.56 (graveomfanget) og tegningene (T197.06).
+
+**Berørte filer:** `scripts/kjeller_oppdrift_tykkelse.py` (ny), `beregninger/oppdrift_tykkelse.json` (ny), `beregninger/oppdrift_tykkelse_resultat.json` (ny), `scripts/kjeller_beregninger.py` (den opptalte vekten justeres for platetykkelsen), `beregninger/inndata.json` (`plate_t_opptalt`), `beregninger/beregninger.md` § 1, `notat_fundamentering.md`, `antakelser.md` (AN45), `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 17:06–17:14 etter klokka (2026-12-06), inkludert ca. 1 minutt med review-agenten og rettingen av følgefeilene i tennene, XPS-overslaget og mengdene.
+
+**Løsning (2026-12-06):** `notat_fundamentering.md`, avsnittet «Platetykkelsen med de opptalte lastene».
+
+- **Oppdriften styrer ikke lenger.** Med deleveggene, heissjakta, tennene og den opptalte egenvekten av bygget (uten cellevegger og installasjoner) er utnyttelsen høyst 0,87 for 0,70 m og 0,94 for 0,50 m (+3,35, 2 etasjer). Etter § 1 var den 0,97–1,04.
+- **Glidningen styrer.** Med elleve tenner på 0,5 m holder bare 0,70 m kravet (FS 1,54, FSd 1,06). Med åtte tenner på 1,0 m holder 0,50–0,55 m med 10 kPa trafikk.
+- **Gevinsten er liten:** 0,55 m med åtte tenner på 1,0 m sparer netto ca. 25 m³ graving, men grøftene går til ca. 0,00.
+- **Anbefaling:** grunnlaget beholder 0,70 m med elleve tenner på 0,5 m.
+- **Review (én runde, én agent).** Tatt inn:
+  - Glidningen regnet hele bygget over inn i N. Nå regnes bare andelen gjennom søylene (83 %). **Det endret anbefalingen for tennene fra åtte til elleve** (revisjonen er ført på avstanden mellom tennene, T197.55).
+  - Heissjakta skaleres når 3.–5. etasje tas ned.
+  - Oppdriften på tennene får faktor 1,0.
+  - Teksten om grøftedybden er rettet.
+  - Bøyning, rissvidde og byggefasen er ført som forbehold.
+- **Antatt uten å spørre:**
+  - Med 2 etasjer regnes bygget og heissjakta som 3,8/8,3 av 5 etasjer (RIBs forhold, kontrollregnet av reviewen).
+  - 83 % av bygget går gjennom søylene (AN46).
+  - Deleveggene og heissjakta regnes som permanente.
+  - Gravingen er interpolert lineært mellom +0,85 og +1,10.
+---
+
+### T197.58 `[x]` Figur av bunnplata med tennene mot glidning
+
+**Spørsmål:** Hvordan ser støpet ut slik grunnlaget nå beskriver det: plata som såle med tennene, lagene under og nivåene?
+
+**Bakgrunn:** Byggherren ville se en figur av støpet med tennene før graveomfanget til befaringen 14.12 oppdateres (2026-12-06). Tennene er bare beskrevet i tekst og tabeller (`notat_glidning.md`, P-01), og de er ikke tegnet på K-101, K-200 eller K-201 ennå.
+
+**Løses av:** prosjektet selv, med et script som lager figuren fra geometrien i tegningsgrunnlaget.
+
+**Kontrolleres av:** byggherren (at figuren viser det som er tenkt), deretter RIB.
+
+**Ferdig når:** figuren er laget som SVG og PNG, er ført i tegningslista, og geometrien til tennene står i tegningsgrunnlaget.
+
+**Estimat:** 20–30 minutter (satt 2026-12-06 kl. 17:21). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06.
+
+**Kobling:** Bygger på T197.55, T197.13 og T197.19. Leverer til T197.56 (graveomfanget) og T197.06 (tegningene).
+
+**Berørte filer:** `scripts/kjeller_tenner_figur.py` (ny), `tegninger/tegninger_grunnlag.json` (`tenner`), `tegninger/K-103_plan_snitt_tenner.svg/png` (ny), `tegninger/tegningsliste.md`, `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 17:21–17:24 etter klokka (2026-12-06), med tre runder med retting av oppsettet.
+
+**Løsning (2026-12-06):** skissen K-103 `tegninger/K-103_plan_snitt_tenner.png`/`.svg`, laget med `uv run scripts/kjeller_tenner_figur.py`.
+
+- **Plan:**
+  - elleve tenner tvers over plata (u 0,30–17,35) med ca. 1,85 m senteravstand, fra veggen mot Fjordgata til veggen mot muren
+  - søylene fra K-102 og heisgruben, der tann 6 og 7 går gjennom gruben (samme bunn, +0,35)
+  - utvidelsen i E–G uten tenner, med muren stiplet der den demonteres
+  - glideretningen og snitt A
+- **Snitt A:** plata 0,70 m på XPS og renseskikt, tennene ned til +0,35, veggene, natursteinsmuren, terrenget før graving, middel høyvann, middelvann og dimensjonerende vannstand. Alternativet med åtte tenner til −0,15 er vist stiplet.
+- **Detalj av én tann:** nivåene (+1,70, +1,00, +0,85, +0,35), XPS uten PE-folie, renseskikt, at tannen går gjennom begge lagene og er støpt mot jorda, og at det ikke er membran under plata.
+- **Ikke med:** armering, kantisolasjon og detaljen ved veggene. Figuren er en skisse og ikke til bygging.
+
+
+**Revidert 2026-12-06 kl. 17:47 (feil oppdaget av byggherren):** K-103 var tegnet med Nidelva til høyre og akse G øverst. Det er et speilvendt bilde (sett nedenfra), og trappehuset og utvidelsen i E–G havnet mot Fjordgata 32 i stedet for mot nordøst. Figuren er snudd, slik at Nidelva er til venstre, Fjordgata 28 øverst og Fjordgata 32 nederst, som arkitekttegningene. Snittet er sett fra Fjordgata 32. Fjordgata 28, Fjordgata 32, Nidelva, Fjordgata og trappehuset er satt inn på figuren. Figuren av skråningen mot kanalen (`beregninger/skraaning_snitt.png`, `scripts/kjeller_skraaning.py`) var snudd på samme måte og er rettet. K-100–K-402 var riktig orientert. Orienteringen står nå som regel i `tegninger/tegningsliste.md`. Tidsbruk for rettingen: 17:44–17:47 etter klokka.
+---
+
+### T197.59 `[x]` Antall betongvanger i punktskyen fra laserskanningen
+
+**Spørsmål:** Hvor mange betongvanger fra 1983 er det mellom natursteinsmuren og kanalen, og hva er de to stripene under rekke B og langs akse A som IFC har med materialet «Dekke»?
+
+**Bakgrunn:** IFC «eksisterende» har fire vanger med materialet betong og to striper til med materialet «Dekke». Materialet i modellen er en tolkning fra den som laget den. Punktskyen er lasermålt, georeferert i UTM32/NN2000 og har millimeters nøyaktighet (K82), og den kan avgjøre spørsmålet. Byggherren ba om dette 2026-12-06.
+
+**Løses av:** prosjektet selv, med et script som leser punktskyen «UB», knytter den til aksesystemet med søylene, og lager høydekart og tverrsnitt.
+
+**Kontrolleres av:** Kristian eller Ole Morten (ved å se på stedet), RIB for K-303.
+
+**Ferdig når:** antallet og målene er funnet i skyen, sammenlignet med IFC, og ført i AN59 og `notat_glidning.md`.
+
+**Estimat:** 20–40 minutter (satt 2026-12-06 kl. 17:55). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06.
+
+**Kobling:** Bygger på T197.51 og T197.53. Leverer til K-303 og fundamentene mot kanalen.
+
+**Berørte filer:** `scripts/kjeller_vanger_punktsky.py` (ny), `beregninger/vanger_punktsky.json` (ny), `beregninger/vanger_punktsky_resultat.json` (ny), `beregninger/vanger_punktsky.png/svg` (ny), `antakelser.md` (AN59), `notat_glidning.md`, `verktoy.md`, `kilder.md` (K82), `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 17:55–18:00 etter klokka (2026-12-06).
+
+**Løsning (2026-12-06):** `beregninger/vanger_punktsky.png` (høydekart og tverrsnitt) og `beregninger/vanger_punktsky_resultat.json`.
+
+- **Koblingen til aksene:** skyen (14,8 millioner punkter, UTM32/NN2000) er knyttet til aksesystemet ved å pare 50 søyler i skyen med søylene i IFC. Restavviket er 7 cm (rms).
+- **Svar: det er fire vanger.** De ligger under søylerekkene C, D, E og F, er 1,3–1,6 m brede, og har topp ca. +1,3 til +1,7 ved muren og ca. +0,7 til +1,0 ved kanalen. De står ca. 0,5–1,0 m over terrenget.
+- **Alle fire går fra muren til forbi akse 1.** Det gjelder også vangen under rekke F, som er kortere i IFC (v 22,8–29,4).
+- **Under rekke B og langs akse A** er det ingen vanger. Det står kvadratiske punktfundamenter under søylene, ca. 1,5 m (avlest av høydekartet). «Dekke»-stripene i IFC er altså ikke vanger.
+- **Inntil langveggen mot Fjordgata 28** (u ca. 16,7–17,3) er det en smal, høy stripe. Det er trolig fundamentet til veggen, og den er ikke regnet som vange.
+- **Ikke synlig:** underkanten av vangene. Laseren går ikke gjennom vann eller jord.
+- **Følge:** AN59 er bekreftet og supplert. For stabiliteten endrer den lengre vangen under rekke F ingenting, fordi vangene ikke er avgjørende.
+
+---
+
+### T197.60 `[x]` Sagtenner i stedet for rektangulære tenner
+
+**Spørsmål:** Kan tennene mot glidning utformes som sagtenner, med loddrett side mot kanalen, 45° side mot Fjordgata og spiss nederst, og hva endrer det?
+
+**Bakgrunn:** Byggherren foreslo formen 2026-12-06 etter å ha sett skissen av bunnplata med tennene (K-103). Rektangulære tenner har to loddrette grøftesider, som kan rase under vann i løs sand.
+
+**Løses av:** prosjektet selv. Formen vurderes mot glidningsberegningen, og figuren, mengdene, XPS-overslaget og oppdriften regnes på nytt.
+
+**Kontrolleres av:** RIB (formen og armeringen av spissen).
+
+**Ferdig når:** K-103, P-01, mengdene, XPS-overslaget, oppdriften og notatene er rettet.
+
+**Estimat:** 15–20 minutter (satt 2026-12-06 kl. 18:32).
+
+**Status:** løst 2026-12-06.
+
+**Kobling:** Bygger på T197.55, T197.58 og T197.57. Leverer til T197.56 (graveomfanget).
+
+**Berørte filer:** `tegninger/tegninger_grunnlag.json` (`tenner`), `scripts/kjeller_tenner_figur.py`, `tegninger/K-103_plan_snitt_tenner.svg/png`, `beregninger/oppdrift_tykkelse.json`, `scripts/kjeller_oppdrift_tykkelse.py`, `beregninger/oppdrift_tykkelse_resultat.json`, `beregninger/xps.json`, `beregninger/xps_resultat.json`, `mengder.md`, `beskrivelse/P-01_bunnplate.md`, `notat_glidning.md`, `notat_xps.md`, `notat_fundamentering.md`, `antakelser.md` (AN49, AN73)
+
+**Tidsbruk:** 18:32–18:33 etter klokka (2026-12-06).
+
+**Løsning (2026-12-06):**
+
+- **Formen virker som beregnet.** Glidningsberegningen bruker dybden (blokken går gjennom spissene) og den loddrette siden mot kanalen (passiv motstand). Begge er de samme. Den skrå siden belastes ikke når karet glir mot kanalen. Den loddrette siden må vende mot kanalen.
+- **Mengdene for elleve sagtenner:**
+  - graving under bunn grop ca. 23 m³ (før 47), og summen for B 483 m³
+  - betong ca. 40 m³ (før 61), armering 7 900 kg
+  - XPS 230 m² (før 253), fordi tanna er ca. 0,625 m bred der XPS-en ligger
+- **XPS:** U 0,36, nåverdi over 100 år ca. −15 000 kr. Nytten av XPS-en under plata er nå liten (`notat_xps.md`).
+- **Oppdriften:** litt mindre tannvekt gir høyst 0,89 for 0,70 m. Konklusjonen om tykkelsen står. En tynnere plate med dypere sagtenner gir netto omtrent samme graving, så den har ingen gevinst.
+- **K-103** viser sagtennene i snitt og detalj.
+- **Ikke vurdert:** armeringen av spissen. I praksis får spissen en liten avrunding eller flat bunn. Det avgjør RIB.
+
+---
+
+### T197.61 `[x]` Vurdering av tannformer mot glidning og løft
+
+**Spørsmål:** Hvilken form bør tennene under plata ha, både for å hindre glidning og for å hindre at karet løsner fra bakken ved flo?
+
+**Bakgrunn:** Tennene var rektangulære uten at formen var vurdert. Etter diskusjonen 2026-12-06 ble de endret til sagtenner (T197.60). Byggherren ba om en ordentlig vurdering av formene, både for friksjon og for løft.
+
+**Løses av:** prosjektet selv, med et script som sammenligner formene på glidning, løft, volumer og bredde ved XPS.
+
+**Kontrolleres av:** RIB og geotekniker.
+
+**Ferdig når:** formene er sammenlignet med script, og vurderingen er ført i `notat_glidning.md`. Om grunnlaget skal endres, avgjør byggherren.
+
+**Estimat:** 30–45 minutter (satt 2026-12-06 kl. 18:37). Byggherren ba om at oppgaven løses autonomt.
+
+**Status:** løst 2026-12-06. RIB og geotekniker kontrollerer.
+
+**Kobling:** Bygger på T197.55 og T197.60.
+
+**Berørte filer:** `scripts/kjeller_tannformer.py` (ny), `beregninger/tannformer.json` (ny), `beregninger/tannformer_resultat.json` (ny), `beregninger/tannformer.png/svg` (ny), `notat_glidning.md` (avsnittet «Tannform»), `README.md` (kjelleren), `docs/referanse.md`
+
+**Tidsbruk:** 18:37–18:46 etter klokka (2026-12-06), inkludert ca. 5 minutter med review-agenten.
+
+**Løsning (2026-12-06):** `notat_glidning.md`, avsnittet «Tannform».
+
+- **Sju former er sammenlignet:** rektangulær, symmetrisk V, trapes, sagtann med spiss, sagtann med flat bunn på 0,2 m (45° og 60°) og svalehale.
+- **Glidning:** alle formene gir samme sikkerhet (FS 1,54, FSd 1,06 ved +3,20), fordi blokken gjennom spissene styrer. V-formen når full motstand bare ved at plata løftes av sidene, og den er derfor uegnet.
+- **Løft:** ingen form holder karet nede i praksis. Svalehalen holder 2,7 % av vanntrykket, de andre under 1 %. Det er vekten som hindrer løft.
+- **Glidning mot Fjordgata** (stigende stormflo) er ikke kritisk, fordi fyllet under gata gir stor passiv motstand mot sydveggen. Dette er vurdert, ikke regnet.
+- **Utførelse:** spissen kan ikke armeres, så sagtanna må ha flat bunn, ca. 0,2 m. Med 45° blir volumene omtrent som for den rektangulære (64 m³ betong, 42 m³ graving). Svalehalen kan ikke graves. Grøftene graves og støpes ved lavvann i nipp.
+- **Svar:** sagtann med flat bunn og 45° mot Fjordgata er en god form, og den rektangulære er mekanisk like god. V-formen og svalehalen er uegnet.
+- **Grunnlaget er ikke rettet.** Det viser sagtann med spiss (40 m³, 23 m³). Om det skal endres til flat bunn, avgjøres med byggherren.
+- **Review (én runde, én agent).** Tatt inn:
+  - Fortegnet for helningen var byttet om for V-formen og svalehalen. Det ga V-formen feilaktig FS 1,02. Vinkelen regnes nå ut fra formen.
+  - Motstanden er begrenset når plata klatrer opp en skrå side.
+  - FSd per form.
+  - Den skyvende kraften hentes direkte fra glidningsberegningen.
+  - Sagtann med flat bunn er lagt til.
+  - Vurdering av glidning mot Fjordgata.
+  - Ras i grøfta og kuldebroen.
+
+  Ikke tatt inn: krav om symmetriske tenner. Glidning mot Fjordgata hindres av fyllet under gata.
+- **Antatt uten å spørre:** Coulomb passiv motstand uten veggfriksjon. Når plata løftes, regnes jorda rundt tannen bare med sin egen neddykkede tyngde, med K0 0,5 og δ 20° på loddrette sider. Flat bunn på 0,2 m.
+
+**Revidert 2026-12-06 kl. 19:25 (byggherren: bare former som kan lages på stedet):** sammenligningen er gjort om med krav om at formen kan lages:
+- grøft gravd med skuff og støpt rett mot jorda
+- bunn minst 0,3 m (75 mm overdekning mot jord)
+- sider loddrett eller 1:1 i tørr masse, og 1:1,5 under vann
+
+Spiss tann, V med spiss og svalehale er tatt ut. Fem former er sammenlignet: rektangulær 0,5 m, sagtann med bunn 0,3 m og 1:1, 60° eller 1:1,5 mot Fjordgata, og trapes med 1:1 på begge sider.
+- **Glidning:** alle gir FS 1,54 (FSd 1,06).
+- **Trapesen** overfører ca. 59 % av normalkraften som løft ved arbeidslast og frarådes.
+- **Anbefaling:** rektangulær 0,5 m, med sagtann med bunn 0,3 m og 1:1 som alternativ.
+- **Grøfta:** den loddrette siden mot kanalen krever tørr grøft ved lavvann. Om det går, avhenger av grunnvannet, som er uavklart.
+- **Grunnlaget** viser sagtann med spiss, som ikke kan lages. Det er ikke rettet, og byggherren avgjør.
+
+Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden er upålitelig. Anslagsvis ca. 5 minutter.
+---
+
+### T197.62 `[x]` Tann A i grunnlaget
+
+**Spørsmål:** Rett grunnlaget til tannformen byggherren valgte: A, rektangulær 0,5 m, med B som alternativ.
+
+**Bakgrunn:** Grunnlaget viste sagtann med spiss, som ikke kan lages (vurderingen av tannformer). Byggherren valgte A 2026-12-06.
+
+**Løses av:** prosjektet selv.
+
+**Ferdig når:** K-103, P-01, mengdene, XPS-overslaget, oppdriften, notatene og registrene viser tann A.
+
+**Estimat:** ca. 10 minutter (gitt 2026-12-06 kl. 21:57).
+
+**Status:** løst 2026-12-06.
+
+**Kobling:** Bygger på T197.61. Leverer til T197.56.
+
+**Berørte filer:** `tegninger/tegninger_grunnlag.json` (`tenner`), `scripts/kjeller_tenner_figur.py`, `tegninger/K-103_plan_snitt_tenner.svg/png`, `beregninger/oppdrift_tykkelse.json`, `beregninger/oppdrift_tykkelse_resultat.json`, `beregninger/xps.json`, `beregninger/xps_resultat.json`, `mengder.md`, `beskrivelse/P-01_bunnplate.md`, `notat_glidning.md`, `notat_xps.md`, `notat_fundamentering.md`, `antakelser.md` (AN49, AN73), `avklaringer.md` (beslutningsloggen)
+
+**Tidsbruk:** 21:57–21:58 etter klokka (2026-12-06).
+
+**Løsning (2026-12-06):** tennene er rektangulære, 0,5 m brede, med bunn på +0,35, elleve stk. med ca. 1,9 m avstand. Alternativ B er sagtann med bunn 0,3 m og 1:1 mot Fjordgata.
+- **Mengder:** graving for tennene 47 m³, sum for B 507 m³, betong 61 m³, armering 12 200 kg, XPS 253 m².
+- **XPS:** U 0,35, nåverdi over 100 år ca. −14 000 kr.
+- **Oppdrift:** høyst 0,87 for 0,70 m.
+- **K-103** viser rektangulære tenner.
+- **Beslutningsloggen** har valget.
 
 ---
 
@@ -7802,3 +8479,136 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Tidsbruk:** ikke målt samlet. Arbeidet gikk over flere økter med spørsmål og avklaringer i chatten (2026-12-04 og 2026-12-05). Siste økt 15:05–15:06.
 
+---
+
+### T200 `[x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
+
+**Kontekst:** Ved kjøring av `score_all.py` uten nye bilder (07.12.2026) var utskriften misvisende og kjøringen unødvendig treg. `process_images.py` skrev «2884 bilde(r) funnet» og «Steg 3: Konverter til JPEG», og ble så stående stille lenge. Det så ut som alle 2884 bildene skulle konverteres, men scriptet leste dato fra alle originalene (også ImageMagick for bilder uten dato), og skrev deretter én `SKIP`-linje per bilde. Etterpå brukte `score_ram.py` og `score_clip.py` tid på å laste PyTorch og modellene før de fant ut at det ikke var noe nytt, og `calibrate_combined.py` og `build_scores.py` regnet alt på nytt uansett.
+
+**Krav:**
+
+- **K1 – Fremdrift i behandlingen.** Steg 3 i `process_images.py` deles i en sjekk av hvilke bilder som er nye (med fremdrift) og en konvertering. Før konverteringen skrives antall kjente og antall nye. `SKIP`-linje per bilde vises bare med `--verbose`. Hver konvertering viser `(n/N)`.
+- **K2 – Raskere sjekk.** Dato leses bare for bilder som ikke er kjent fra før (sjekksummen er cachet på størrelse og endringstid). Navn og hvilke bilder som konverteres, blir som før.
+- **K3 – Tunge steg avslutter tidlig.** `score_ram.py` og `score_clip.py` teller nye bilder før PyTorch og modellen lastes.
+- **K4 – Kalibrering og totalscore kjøres bare ved endret grunnlag.** `calibrate_combined.py` og `build_scores.py` lagrer sjekksummen av filene de leser (og av resultatfilen), og hopper over kjøringen når ingenting er endret. Nye manuelle vurderinger i `scores_manual.csv` fanges opp automatisk. `--force` kjører uansett.
+- **K5 – Bakoverkompatibelt.** Ingen bilder som allerede er behandlet, tagget eller scoret, skal behandles på nytt fordi sjekksummene mangler.
+- **K6 – Oppsummering.** `score_all.py` skriver til slutt én linje per steg om hva som ble gjort.
+- **K7 – Dokumentasjon:** `docs/bildescoring.md`.
+
+**Estimat:** 10–15 minutter inkludert test med tørrkjøring.
+
+**Berørte filer:**
+
+- Endres: `scripts/process_images.py`, `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/build_scores.py`, `scripts/score_all.py`, `docs/bildescoring.md`
+- Opprettes: `data/scoring_state.json`
+
+**Løsning (2026-12-07):**
+
+- `scripts/scoring_state.py` (ny): sjekksum (SHA256) per fil og parametere per steg i `data/scoring_state.json`, og en felles `OPPSUMMERING:`-linje som `score_all.py` samler opp.
+- `scripts/process_images.py`: steg 3 «Finn ut hvilke bilder som er nye» med fremdrift for hver 250. original, og antall kjente, nye og kopier før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)`. `SKIP` per bilde bare med `--verbose`. Sjekksummene regnes først, og dato leses bare for ukjente originaler. Det var datolesingen (også ImageMagick for bilder uten EXIF) som gjorde at steget sto stille. Navngivingen er uendret: en test med 40 originaler gjort ukjente ga identisk plan med gammel og ny kode.
+- `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`: teller nye bilder før scoringsmodulene, PyTorch og modellene lastes.
+- `scripts/calibrate_combined.py` og `scripts/build_scores.py`: hopper over kjøringen når filene de leser og skriver er uendret, og sier hvilke filer som er endret når de kjører. `--force` kjører uansett. Endringer i `scores_manual.csv` fanges opp automatisk.
+- `scripts/score_all.py`: viser stegenes utskrift fortløpende og skriver til slutt én linje per steg.
+- Dokumentasjon: `docs/bildescoring.md`, `docs/referanse.md` (`scoring_state.py` og `scoring_state.json`).
+- **Bakoverkompatibilitet:** behandling, råscore, RAM og CLIP brukte fra før sjekksum-registeret og filnavnene i CSV-ene, så ingen bilder behandles eller scores på nytt. Kalibreringen og totalscoren har ingen lagret sjekksum første gang og kjører derfor én gang (sekunder) og lagrer den. Ved testen ble `scores_total.csv` byte-identisk, mens `weights_combined.json` fikk en annen sjekksum, trolig avrundingsforskjeller fordi testmiljøet (`uv run --with numpy --with scikit-learn`) har andre versjoner enn Linux-venv-en. Totalscoren ble likevel identisk.
+- **Test:** hele `score_all.py` uten nye bilder tok ca. 4 sekunder på Windows. Andre kjøring av kalibrering og totalscore hoppet over begge. Endringsdeteksjonen er testet mot kopier i en midlertidig mappe (endret fil, ny fil, endret `alpha`).
+
+**Tidsbruk:** 08:36–08:42, ca. 6 minutter.
+
+**Kobling:** T192 (henting fra Drive og sjekksum-registeret i behandlingen).
+
+---
+
+### T201 `[x]` Figurer og tegninger fra scriptene ut av git, og lages likt hver gang
+
+**Kontekst:** Scriptene for kjelleren lager figurer og tegninger som PNG og SVG, og de ligger i git. De kan lages på nytt fra kilden, slik som PDF-ene som ble tatt ut av git tidligere. SVG-ene ble i tillegg ulike for hver kjøring (tidsstempel og tilfeldige ID-er), så en kjøring uten endringer ga diff i git. Byggherren (2026-12-07): PNG, SVG og PDF skal ikke ligge i repoet hvis det kan unngås. Et script skal ikke lage ulike versjoner av samme fil. Det skal være dokumentert og enkelt å lage innholdet på nytt, og script som mangler, skal lages. Bilder som er trukket ut av en PDF og tatt med i `.md`-avskriften av den, blir liggende i git.
+
+**Plan:**
+
+1. Kartlegge sporede PNG-, SVG- og PDF-filer og dele dem i (A) laget av script fra kilder i git, (B) laget av script med inndata fra Drive eller `temp/`, og (C) originaler og bilder i PDF-avskrifter, som blir liggende.
+2. Felles lagringsfunksjon som gir like filer hver gang.
+3. `scripts/build_figures.py` lager alle figurene i riktig rekkefølge og sjekker inndata utenfor git først. Tegningene som trenger underlaget fra E-16, feiler med melding i stedet for å lages uten underlag.
+4. `.gitignore` per mappe, og `git rm --cached` på gruppe A og B (tillatelse til git gitt 2026-12-07 for `ls-files`, `check-ignore`, `rm --cached` og `status`, ingen commit).
+5. Dokumentasjon og kontroll (to kjøringer gir like sjekksummer, bildelenkene i `.md` finnes etter en kjøring).
+
+**Estimat:** 30–45 minutter.
+
+**Utført 2026-12-07:**
+
+- **Kartlegging** (`git ls-files`): 40 figurer fra scriptene er sporet, i `prosjektering/kjeller/tegninger/` (32) og `prosjektering/kjeller/beregninger/` (8). Resten av de sporede PNG- og SVG-filene blir liggende: bildene i PDF-avskriftene i `bakgrunn/`, skjermbildene i `timer/` og arkitektarkene i `tegninger/` (spørsmål til byggherren, se under).
+- **Samme fil hver gang:** ny `scripts/figure_io.py` med `save_figure()`, som fjerner tidsstempel og versjonsstrenger og bruker fast salt for ID-ene i SVG. De sju figurscriptene lagrer gjennom den (`kjeller_graveplan.py`, og dermed `kjeller_tegninger.py`, `kjeller_tenner_figur.py`, `kjeller_skraaning.py`, `kjeller_tannformer.py`, `kjeller_grunnvann.py` og `kjeller_vanger_punktsky.py`).
+- **Datoen i tittelfeltet** var et argument (`--date`) som ikke sto noe sted. K-400–K-402 var laget med 2026-12-06 og K-102 med 2026-12-04, mens standarden var 2026-12-03. Datoen står nå i `tegningsdato` i `graveplan_grunnlag.json` og `tegninger_grunnlag.json`, og `--date` overstyrer bare.
+- **Underlaget:** `kjeller_tegninger.py` stopper med melding når E-16 mangler, i stedet for å tegne planene uten underlag. `--no-underlay` gjør det med vilje.
+- **`scripts/build_figures.py`** (ny): kjører de sju scriptene, sjekker inndata utenfor git først (E-16, punktskyen og IFC fra Drive, tidevannsprognosen fra Kartverket) og sier hvordan de hentes. `--list`, `--only`, `--no-underlay` og `--check-links` (lenker i `.md` til figurer som ikke finnes).
+- **Kontroll:** alle 20 figurene ble laget på nytt og er like de forrige piksel for piksel, og alle resultat-JSON-er er uendret. To kjøringer etter hverandre gir byte-identiske filer, også SVG. Hele bygget tar ca. 3 minutter. Lenkesjekken finner en figur som er flyttet bort, og gir 0 når alt er bygget. Bygget er ikke testet i en ren klone, siden det ville krevd `git clone`.
+- **`.gitignore`:** de to mappene ignoreres for `*.png` og `*.svg`. `git check-ignore --no-index` viser at reglene treffer figurene og ikke bildene i `bakgrunn/`, `tegninger/` eller `timer/`.
+- **Dokumentasjon:** ny regel i `CLAUDE.md`, nytt avsnitt «Figurer og tegninger» i `docs/referanse.md` med lenke fra `README.md`, og oppdatert `tegningsliste.md`, README for kjelleren og beslutningsloggen i `avklaringer.md`.
+
+- **Ut av git:** første `git rm --cached` stoppet uten å endre noe. 16 av filene hadde en staget versjon som var ulik både filen og HEAD, og git krever da `-f`. Det var ikke flagget som en usikkerhet før kommandoen ble lagt fram (ny regel i `CLAUDE.md` om å flagge usikkerhet). Etter byggherrens godkjenning ble det gjort slik:
+  1. sjekksum av de 40 filene på disk og kopi av `.git/index`
+  2. kontroll av at `GIT_INDEX_FILE` styrer git til kopien
+  3. `git rm --cached -f` mot kopien, og `git ls-files -s` og `git status` mot kopien sammenlignet med den ekte indeksen
+  4. den ekte kjøringen, etter at `cmp` viste at indeksen var uendret siden kopien
+  5. kontroll av at den ekte indeksen og statusen er identiske med prøvekjøringen
+- **Resultat:** de 40 filene er tatt ut av indeksen (1411 → 1371 sporede filer). 32 står som slettet og forsvinner fra git ved neste commit. 8 var nye filer som aldri var committet (grunnvann, tannformer, vanger_punktsky og K-103), og de er nå bare ignorert. Alt annet som var staget, er urørt, og filene på disk er uendret. Ingen commit er gjort. Kontrollpunktet i prøvekjøringen sa feilaktig at alle 40 skulle stå som slettet. De 8 nye kan ikke stå som slettet, fordi de ikke finnes i HEAD. Avviket ble rapportert før den ekte kjøringen.
+
+**Åpent:** skal arkitektarkene i `tegninger/` (32 PNG fra `extract_tegninger.py`, ingen `.md`-avskrift tar dem med) ut av git? Venter på byggherren.
+
+**Tidsbruk:** 10:02–10:13 for arbeidet til første stopp i git. Deretter avklaringer i chatten om git og usikkerhet, og den ekte kjøringen 10:20–10:51, der det meste var venting på svar. Selve kjøringene og kontrollene tok noen minutter.
+
+**Berørte filer:** `scripts/figure_io.py` (ny), `scripts/build_figures.py` (ny), `scripts/kjeller_graveplan.py`, `scripts/kjeller_tegninger.py`, `scripts/kjeller_tenner_figur.py`, `scripts/kjeller_skraaning.py`, `scripts/kjeller_tannformer.py`, `scripts/kjeller_grunnvann.py`, `scripts/kjeller_vanger_punktsky.py`, `prosjektering/kjeller/tegninger/graveplan_grunnlag.json`, `prosjektering/kjeller/tegninger/tegninger_grunnlag.json`, `.gitignore`, `CLAUDE.md`, `README.md`, `docs/referanse.md`, `prosjektering/kjeller/tegninger/tegningsliste.md`, `prosjektering/kjeller/README.md`, `prosjektering/kjeller/avklaringer.md`
+
+**Kobling:** T199 (PDF-er ut av git), T197 (kjellergrunnlaget).
+
+---
+
+### T202 `[x]` Nyeste arkitekttegninger som bilder i git, i stedet for mai-versjonene
+
+**Kontekst:** `tegninger/` har 32 PNG-er laget med `scripts/extract_tegninger.py` fra arkitektens PDF-er fra mai 2026 (laget 19.05, prefiks `2026-05-12`). Arbeidet bruker de nyere versjonene fra tilleggsdokumentasjonen til rammesøknaden (24.09.2026). Byggherren (2026-12-07): versjonene fra august skal ligge i git og erstatte mai-versjonene, uten flere versjoner av samme ark. Begrunnelse: tegningene er svært viktige for prosjektet, og de er trukket ut av en PDF på samme måte som bildene i en PDF-avskrift. Det er tungvint å hente PDF-ene og trekke ut bildene på nytt.
+
+**Avklart med byggherren:** nyeste versjon av hvert ark:
+- E-5–E-8: 24.09
+- E-9–E-15: 13.08
+- E-16–E-22: 24.09
+- E-25–E-26: 14.08
+- E-27 (ny): 14.08
+- E-1–E-4 og E-23–E-24 har ingen nyere versjon og beholdes.
+
+Prefikset er datoen settet ble sendt inn (`2026-09-24` for tilleggsdokumentasjonen). Git-kommandoene og slettingen av mai-PNG-ene er godkjent: kontroll, prøvekjøring mot en kopi av indeksen, så `git rm` og `git add`, uten commit.
+
+**Estimat:** 15–20 minutter.
+
+**Utført 2026-12-07:**
+
+- **`scripts/extract_tegninger.py`:** leser nå PDF-ene fra Drive-speilet i `temp/drive_fjordgata30/` etter tabellen `SOURCES` (kilde, prefiks, E-område, kategori og om settet har omslag), i stedet for alle PDF-er i `tegninger/` med fast prefiks. Nye valg: `--list` og `--only`. Mangler en PDF, sier scriptet fra og gir exit 1.
+- **25 nye PNG-er** med prefiks `2026-09-24`: E-5–E-8, E-9–E-15, E-16–E-22 og E-25–E-26 med omslag, og E-27. Navnene er de samme som før bortsett fra prefikset. Tittelfeltene er kontrollert på E-16 og E-27 (14.08.2026).
+- **Git**, med samme metode som for figurene fra scriptene:
+  - kontroll av at de 24 mai-PNG-ene var sporet uten endringer, så `git rm` virker uten `-f`
+  - kontroll av at de nye ikke er ignorert
+  - prøvekjøring med `git rm --cached` og `git add` mot en kopi av indeksen
+  - den ekte kjøringen med `git rm` (sletter fra disk og indeks) og `git add`, og kontroll av at indeksen er lik prøvekjøringen
+  - 1371 → 1372 sporede filer (−24, +25). Ingen commit.
+- **Beholdt:** E-1–E-4 og E-23–E-24 med omslag (prefiks `2026-05-12`), som ikke har nyere versjon. Kilden for E-1–E-4 er lagt til i `prosjektering/kjeller/drive_utvalg.txt`. PDF-en er ikke lastet ned, så de PNG-ene er ikke laget på nytt.
+- **Rettet:** to rader i `docs/pdf_opprydding.md` (E-5–E-8 og E-25–E-26) sa at mai-PDF-en var identisk med filen i tilleggsdokumentasjonen. Sjekksummene er ulike.
+- **Dokumentasjon:** `docs/analyseverktoy.md` (kilder, prefiks og hvordan en ny versjon byttes inn), `docs/referanse.md` (mappetreet), og unntaket i `CLAUDE.md` om at arkitekttegningene i `tegninger/` skal ligge i git.
+- **Ikke gjort:** PDF-ene i `tegninger/` (mai-versjonene og to fra august) ligger fortsatt lokalt. De er ikke i git, brukes ikke av scriptet og er ikke slettet. K-100, K-101 og K-500 bruker fortsatt E-16 fra `temp/` som underlag, ikke PNG-en i git.
+
+**Tidsbruk:** 11:12–11:14 etter klokka (`date`), ca. 2–3 minutter.
+
+**Kontroll mot Drive og tillegg (2026-12-07, med tillatelse til Drive):**
+
+- **Kontrollen:** ny fillist fra Drive (`temp/drive_fjordgata30_ls-R_2026-12-07.txt`) viser ingen nye eller endrede tegningsfiler siden 01.12. MD5 for hver E- og D-fil i «Minilager/Rammesøknad» er sammenlignet med de lokale kopiene. Alle E-tegningene i tilleggsdokumentasjonen er identiske med kildene til PNG-ene i git.
+- **Manglet:** D-01 situasjonskart og D-02 situasjonsplan (24.09). Byggherren ville ha dem inn.
+- **Utført:**
+  - lastet ned med `drive_fetch.py --select` (utvalg med bare de to filene)
+  - lagt til i `SOURCES` med arknummer og beskrivelse, siden de ikke har E-nummer
+  - laget som `tegninger/2026-09-24_D-01_situasjonskart.png` og `2026-09-24_D-02_situasjonsplan.png`
+  - lagt til i git med prøvekjøring mot en kopi av indeksen først (1372 → 1374)
+  - D-01 og D-02 lagt til i `drive_utvalg.txt`
+- **Avklart samtidig:** mai-versjonene av E-5–E-8 og E-25–E-26 ligger i «Vedlegg E (tegninger)» (ført inn i `docs/pdf_opprydding.md`). Alle de 8 PDF-ene i `tegninger/` har en identisk kopi på Drive.
+- **Tidsbruk:** 11:25–11:26 for nedlasting, uttrekk og git, etter kontrollen mot Drive.
+- **Lokale PDF-er slettet (byggherren 2026-12-07):** de 8 PDF-ene i `tegninger/` (ikke i git, alle med identisk kopi på Drive) er slettet fra disk etter kopi og sjekksum. Henvisningene i avskriftene av E-16–E-22 og E-25–E-26 i `bakgrunn/kjeller/` peker nå til Drive.
+
+**Berørte filer:** `scripts/extract_tegninger.py`, `tegninger/2026-09-24_*.png` (25 nye), `tegninger/2026-05-12_*.png` (24 slettet), `prosjektering/kjeller/drive_utvalg.txt`, `docs/analyseverktoy.md`, `docs/referanse.md`, `docs/pdf_opprydding.md`, `CLAUDE.md`
+
+**Kobling:** T201 (figurer ut av git), T199 (PDF-er ut av git).

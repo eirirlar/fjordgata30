@@ -10,7 +10,7 @@ Teknisk beskrivelse per bygningsdel, versjon 3 (2026-12-03, revidert etter revie
 | G-03 | Riving | `G-03_riving.md` |
 | F-01 | Fundamentering av søyler | `F-01_soylefundamenter.md` |
 | F-02 | Fundamenter mot kanalen | `F-02_fundamenter_mot_kanalen.md` |
-| P-01 | Bunnplate med XPS og radon-/fuktsperre | `P-01_bunnplate.md` |
+| P-01 | Bunnplate med XPS og tenner | `P-01_bunnplate.md` |
 | V-01 | Yttervegg mot natursteinsmur (ensidig) | `V-01_yttervegg_mot_natursteinsmur.md` |
 | V-02 | Yttervegg over muren (tosidig) | `V-02_yttervegg_over_muren.md` |
 | V-03 | Delevegger | `V-03_delevegger.md` |

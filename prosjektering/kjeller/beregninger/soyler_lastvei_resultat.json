@@ -1,0 +1,165 @@
+{
+ "egenvekt_bygg_via_soyler_kPa": 10.7,
+ "nyttelast_etasjer_over_kPa": 27.5,
+ "soylelast_per_lastareal": {
+  "8.0": {
+   "G_kN": 86,
+   "Q_kN": 220,
+   "Ed_kN": 433
+  },
+  "11.5": {
+   "G_kN": 124,
+   "Q_kN": 316,
+   "Ed_kN": 623
+  },
+  "15.0": {
+   "G_kN": 161,
+   "Q_kN": 412,
+   "Ed_kN": 812
+  }
+ },
+ "kapasitet_fundament_kN_per_bredde": {
+  "0.5": {
+   "RIB": 29,
+   "Fyll, middels": 10,
+   "Fyll, svak": 7,
+   "Fyll, svak og lett (mye koks)": 4
+  },
+  "1.0": {
+   "RIB": 117,
+   "Fyll, middels": 39,
+   "Fyll, svak": 29,
+   "Fyll, svak og lett (mye koks)": 18
+  },
+  "1.7": {
+   "RIB": 338,
+   "Fyll, middels": 113,
+   "Fyll, svak": 84,
+   "Fyll, svak og lett (mye koks)": 52
+  }
+ },
+ "utnyttelse_ved_lastareal_11.5": {
+  "0.5": {
+   "RIB": 21.5,
+   "Fyll, middels": 62.3,
+   "Fyll, svak": 89.0,
+   "Fyll, svak og lett (mye koks)": 155.8
+  },
+  "1.0": {
+   "RIB": 5.3,
+   "Fyll, middels": 16.0,
+   "Fyll, svak": 21.5,
+   "Fyll, svak og lett (mye koks)": 34.6
+  },
+  "1.7": {
+   "RIB": 1.8,
+   "Fyll, middels": 5.5,
+   "Fyll, svak": 7.4,
+   "Fyll, svak og lett (mye koks)": 12.0
+  }
+ },
+ "karakteristisk_last_per_fase": {
+  "for_ombyggingen_med_bruk": {
+   "last_kN": 102,
+   "utnyttelse_mot_fundament": {
+    "0.5": {
+     "RIB": 3.5,
+     "Fyll, middels": 10.2,
+     "Fyll, svak": 14.6,
+     "Fyll, svak og lett (mye koks)": 25.6
+    },
+    "1.0": {
+     "RIB": 0.9,
+     "Fyll, middels": 2.6,
+     "Fyll, svak": 3.5,
+     "Fyll, svak og lett (mye koks)": 5.7
+    },
+    "1.7": {
+     "RIB": 0.3,
+     "Fyll, middels": 0.9,
+     "Fyll, svak": 1.2,
+     "Fyll, svak og lett (mye koks)": 2.0
+    }
+   }
+  },
+  "byggefase_tomt_bygg": {
+   "last_kN": 66,
+   "utnyttelse_mot_fundament": {
+    "0.5": {
+     "RIB": 2.3,
+     "Fyll, middels": 6.6,
+     "Fyll, svak": 9.4,
+     "Fyll, svak og lett (mye koks)": 16.4
+    },
+    "1.0": {
+     "RIB": 0.6,
+     "Fyll, middels": 1.7,
+     "Fyll, svak": 2.3,
+     "Fyll, svak og lett (mye koks)": 3.6
+    },
+    "1.7": {
+     "RIB": 0.2,
+     "Fyll, middels": 0.6,
+     "Fyll, svak": 0.8,
+     "Fyll, svak og lett (mye koks)": 1.3
+    }
+   }
+  },
+  "i_drift_faktisk": {
+   "last_kN": 166,
+   "utnyttelse_mot_fundament": {
+    "0.5": {
+     "RIB": 5.7,
+     "Fyll, middels": 16.6,
+     "Fyll, svak": 23.7,
+     "Fyll, svak og lett (mye koks)": 41.5
+    },
+    "1.0": {
+     "RIB": 1.4,
+     "Fyll, middels": 4.3,
+     "Fyll, svak": 5.7,
+     "Fyll, svak og lett (mye koks)": 9.2
+    },
+    "1.7": {
+     "RIB": 0.5,
+     "Fyll, middels": 1.5,
+     "Fyll, svak": 2.0,
+     "Fyll, svak og lett (mye koks)": 3.2
+    }
+   }
+  },
+  "i_drift_karakteristisk_G_pluss_Q": {
+   "last_kN": 440,
+   "utnyttelse_mot_fundament": {
+    "0.5": {
+     "RIB": 15.2,
+     "Fyll, middels": 44.0,
+     "Fyll, svak": 62.8,
+     "Fyll, svak og lett (mye koks)": 110.0
+    },
+    "1.0": {
+     "RIB": 3.8,
+     "Fyll, middels": 11.3,
+     "Fyll, svak": 15.2,
+     "Fyll, svak og lett (mye koks)": 24.4
+    },
+    "1.7": {
+     "RIB": 1.3,
+     "Fyll, middels": 3.9,
+     "Fyll, svak": 5.2,
+     "Fyll, svak og lett (mye koks)": 8.5
+    }
+   }
+  }
+ },
+ "kontakttrykk_plata_kPa": {
+  "_om": "Bare søylelasten fordelt av plata 0,70 m til et felt på ca. 3,4 × 3,4 m (lastarealet), mot bæreevnen for plata lokalt. Plata, veggene og nyttelasten i kjelleren kommer i tillegg.",
+  "Ed_per_m2": 54.2,
+  "baereevne_plata_lokalt_kPa": {
+   "RIB": 586,
+   "Fyll, middels": 373,
+   "Fyll, svak": 298,
+   "Fyll, svak og lett (mye koks)": 246
+  }
+ }
+}

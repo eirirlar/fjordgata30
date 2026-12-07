@@ -57,7 +57,7 @@ Disse forholdene bør måles når det blir aktuelt å revidere:
 2. om søylene i akse 4 står på muren
 3. høyden fra murtopp til fot på innsiden
 
-Snittene av Fjordgata 32 på Drive er ikke lastet ned. De viser nabomuren og gir neppe bredden på den tverrgående muren i Fjordgata 30.
+Snittene av Fjordgata 32 ble lastet ned fra Drive 2026-12-03 (K134), etter at dette notatet ble skrevet. De viser nabomuren og gir ikke bredden på den tverrgående muren i Fjordgata 30.
 
 ## Følger for prosjekteringen
 

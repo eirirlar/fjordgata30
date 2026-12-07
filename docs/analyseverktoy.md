@@ -31,9 +31,30 @@ Parametere (Gaussisk bredde, volum-korreksjonsfaktorer) justeres i `data/comp_we
 > **Kjør i:** Vilkårlig skall (Windows PowerShell/Git Bash eller Linux/WSL2 bash)
 
 ```bash
-uv run --with pymupdf python scripts/extract_tegninger.py
+uv run --with pymupdf python scripts/extract_tegninger.py --list     # settene, og om PDF-en finnes
+uv run --with pymupdf python scripts/extract_tegninger.py            # alle sett der PDF-en finnes
+uv run --with pymupdf python scripts/extract_tegninger.py --only E-16-E-22
 ```
 
-Renderer hver side i PDF-ene i `tegninger/` til PNG (200 DPI) og navngir filene etter mønsteret `YYYY-MM-DD_E-XX_<beskrivelse>.png`. E-nummeret og tittelteksten leses direkte fra PDF-en. Side 1 i hver PDF behandles som omslag og navngis med E-rekkevidde (`E-01-E-04_omslag_<kategori>`). Datoprefix er rammesøknadsdato (12.05.2026).
+Gjør hver side i arkitektens PDF-er om til PNG (200 DPI) i `tegninger/`. Filnavnet følger mønsteret `<prefiks>_E-XX_<beskrivelse>.png`. E-nummeret og tittelteksten leses fra PDF-en. Side 1 i hvert sett er omslaget og navngis med E-området (`E-01-E-04_omslag_<kategori>`). E-27, D-01 og D-02 er enkeltark uten omslag. D-01 og D-02 har ikke E-nummer, så arknummer og beskrivelse står i tabellen i scriptet (`sheet`, `desc`).
+
+- **PNG-ene ligger i git** og er grunnlaget i repoet. De er trukket ut av PDF-ene på samme måte som bildene i en PDF-avskrift, og det er tungvint å hente PDF-ene og trekke dem ut på nytt (byggherren 2026-12-07).
+- **Bare nyeste versjon av hvert ark ligger i git.** Tabellen `SOURCES` i scriptet sier hvilken PDF hvert sett kommer fra, og hvilket prefiks det får:
+
+  | Sett | Kilde (Drive, «Minilager/Rammesøknad/») | Prefiks |
+  |---|---|---|
+  | E-1–E-4 fasader eksisterende | Vedlegg E (tegninger) | 2026-05-12 |
+  | E-5–E-8 fasader planlagt | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | E-9–E-15 planer eksisterende | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | E-16–E-22 planer planlagt | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | E-23–E-24 snitt eksisterende | Vedlegg E (tegninger) | 2026-05-12 |
+  | E-25–E-26 snitt planlagt | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | E-27 prinsipp løftet drager | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | D-01 situasjonskart | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+  | D-02 situasjonsplan | Tilleggsdokumentasjon (24.09.2026) | 2026-09-24 |
+
+  Prefikset er datoen settet ble sendt inn med rammesøknaden. Datoen i tittelfeltet kan være eldre (14.08.2026 for E-16).
+- **Kilde-PDF-ene** leses fra Drive-speilet i `temp/drive_fjordgata30/` og hentes med `drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt`, som krever tillatelse til Drive. Det ligger ingen PDF-er i `tegninger/` (slettet 2026-12-07, alle med kopi på Drive).
+- **Kommer det en ny versjon av et sett:** endre kilden og prefikset i `SOURCES`, kjør med `--only`, og bytt ut de gamle PNG-ene i git, så det bare ligger én versjon av hvert ark.
 
 PyMuPDF hentes som engangs-avhengighet av `uv run --with pymupdf` – ingen installasjon nødvendig på forhånd. Skriptet er idempotent: re-kjøring overskriver eksisterende PNG-er.

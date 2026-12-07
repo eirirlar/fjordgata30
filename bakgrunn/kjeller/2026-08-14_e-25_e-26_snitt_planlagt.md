@@ -80,7 +80,7 @@ Gnr . 401 - Bnr . 14 9  Fjor dgata 30  KodeWor ks Eiendom AS R ammesøk nad     
 - Snitt A (lengdesnitt) mellom akse C og D; snitt B ved akse 4. Nordpil: nord mot akse 1.
 - Ingen koter eller kjellervegg-tykkelse angitt på planen.
 
-Endring mot E-16 19.05.2026 (tegninger/E-16 - E-22_Planer planlagt.pdf, tekstuttrekk): bare cellene i rad F ved akse 4–5 endret fra «3,0 m2» til «2,8 m2». Arealene 151,6 m² og 32,1 m² og påskriften «eksisterende steinmur» står også i 19.05-versjonen.
+Endring mot E-16 19.05.2026 (Drive: «Minilager/Rammesøknad/Vedlegg E (tegninger)/E-16 - E-22_Planer planlagt.pdf», tekstuttrekk. Den lokale kopien i `tegninger/` er slettet 2026-12-07.): bare cellene i rad F ved akse 4–5 endret fra «3,0 m2» til «2,8 m2». Arealene 151,6 m² og 32,1 m² og påskriften «eksisterende steinmur» står også i 19.05-versjonen.
 Endring mot plan -1 23.01.2026 (A20-21): krypkjellerfeltet var «121,8 m²», teknisk rom «44,1 m²», og grensen gikk ca. midt i feltet akse 3–4 (ikke ved akse 4).
 
 # E-25 Snitt A (A30-021, 14.08.2026)
@@ -102,5 +102,5 @@ Endring mot E-25 19.05.2026: 19.05-versjonen hadde de samme kotene (1,7 / 3,0 / 
 
 # E-9 Plan -1. etasje Eksisterende (A20-011, 06.02.2026)
 
-- Samme tekst som 06.02.2026-versjonen i `tegninger/`. «Hevet himling» (akse 1–4 / E–G), søyle-/fundamentrekker, «Benyttet høydegrunnlag NN2000.»
+- Samme tekst som 06.02.2026-versjonen som lå i `tegninger/` (slettet 2026-12-07, kopi i «Vedlegg E (tegninger)» på Drive). «Hevet himling» (akse 1–4 / E–G), søyle-/fundamentrekker, «Benyttet høydegrunnlag NN2000.»
 - Ingen tverrgående mur er tegnet ved akse 4 (der E-16 viser «eksisterende steinmur»).

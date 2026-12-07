@@ -1,0 +1,98 @@
+{
+  "_om": "Inndata til overslaget for XPS under bunnplata (notat_xps.md), brukt av scripts/kjeller_xps.py. Metoden er gulv på grunn etter NS-EN ISO 13370. Overslaget ble først regnet direkte i samtalen 2026-12-04 og er gjenskapt som script 2026-12-06 med de samme forutsetningene (kontrollert mot tabellen i notatet).",
+  "plateareal_m2": {
+    "v": 347,
+    "kilde": "beregninger § 1"
+  },
+  "omkrets_m": {
+    "v": 81,
+    "kilde": "beregninger § 1"
+  },
+  "lambda_grunn_W_mK": {
+    "v": 2.0,
+    "kilde": "NS-EN ISO 13370, sand og grus"
+  },
+  "lambda_xps_W_mK": {
+    "v": 0.034,
+    "kilde": "typisk deklarert verdi for XPS"
+  },
+  "veggtykkelse_m": {
+    "v": 0.3,
+    "kilde": "NS-EN ISO 13370: w = tykkelsen av ytterveggen. Antatt ca. 0,3 m (V-01/V-02 er 250 mm pluss forskaling og membran). Gjenskaper U-verdiene i notatet."
+  },
+  "Rsi_m2K_W": {
+    "v": 0.17,
+    "kilde": "NS-EN ISO 6946, varmestrøm nedover"
+  },
+  "Rse_m2K_W": {
+    "v": 0.04,
+    "kilde": "NS-EN ISO 13370"
+  },
+  "temperatur_inne_C": {
+    "v": 10.0,
+    "kilde": "AN68"
+  },
+  "temperatur_ute_aarsmiddel_C": {
+    "v": 5.5,
+    "kilde": "AN68, årsmiddel Trondheim"
+  },
+  "energipris_kr_kWh": {
+    "v": 1.0,
+    "spenn": [
+      0.8,
+      1.2
+    ],
+    "kilde": "AN70"
+  },
+  "xps_kr_m2_forste_50mm": {
+    "v": 200,
+    "kilde": "AN70: XPS lagt i gropa"
+  },
+  "xps_kr_m2_per_ekstra_50mm": {
+    "v": 130,
+    "kilde": "AN70"
+  },
+  "graving_kr_m3": {
+    "v": 1200,
+    "kilde": "AN70: graving for de ekstra centimeterne"
+  },
+  "realrente": {
+    "v": 0.04,
+    "kilde": "AN70"
+  },
+  "tykkelser_mm": {
+    "v": [
+      0,
+      50,
+      100,
+      115,
+      150,
+      200
+    ]
+  },
+  "kantisolasjon": {
+    "v": {
+      "tykkelse_mm": 50,
+      "bredde_m": 1.0,
+      "kr_m": 260
+    },
+    "kilde": "NS-EN ISO 13370, tillegg om kantisolasjon (horisontal). Pris: 1 m bred stripe 50 mm XPS, 200 kr/m², pluss grøft, ca. 260 kr per meter omkrets (antatt, AN70)."
+  },
+  "glidning": {
+    "v": {
+      "tenner": {
+        "antall": 11,
+        "lengde_m": 17.05,
+        "bredde_m": 0.5
+      },
+      "skjoeter_tape_kr_m2": 15,
+      "paastoep_tykkelse_m": 0.08,
+      "paastoep_kr_m2": 400
+    },
+    "kilde": "notat_glidning.md: ingen glidesjikt under plata, tverrgående tenner ca. 0,5 m dype med ca. 1,9 m avstand (11 stk., revidert 2026-12-06 etter at bare bygget gjennom søylene regnes med i glidningen;, bredde 17,05 m), etter regningen av avstanden 2026-12-06 (opprinnelig 5 stk. med 3–4 m avstand). Bredden av tennene, tape i skjøtene i stedet for PE-folie, og prisen for en armert påstøp på 80 mm over XPS (lagt, inkludert armeringsnett) er antatt (AN70). Sagtenner (2026-12-06): bredden der XPS-en ligger (+0,95 til +1,00) er ca. 0,625 m. Endret til rektangulær tann 0,5 m (tann A, byggherren 2026-12-06)."
+  },
+  "lambda_xps_fuktig_W_mK": {
+    "v": 0.039,
+    "kilde": "XPS permanent i vannmettet grunn tar opp noe fukt. Typisk 0,038–0,040 for fuktig miljø (review 2026-12-06). Brukt som følsomhet for valgt løsning."
+  }
+}

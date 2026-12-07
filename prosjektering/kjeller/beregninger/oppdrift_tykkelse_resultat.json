@@ -1,0 +1,201 @@
+{
+ "vegger_til_murtopp_kN": 729,
+ "vegger_kN": 1539,
+ "tenner_betong_kN": 1524,
+ "tenner_oppdrift_kN": 610,
+ "betong_paa_plata_kN": 1613,
+ "bygg_via_soyler_5_etasjer_kN": 1888,
+ "bygg_via_soyler_2_etasjer_kN": 865,
+ "rader": [
+  {
+   "tykkelse_m": 0.5,
+   "uk_plate": 1.2,
+   "bunn_grop": 1.05,
+   "plate_kN": 4342,
+   "utnyttelse": {
+    "byggefase (+2.30), plate, vegg til murtopp og tenner": 0.75,
+    "dimensjonerende (+3.20), 5 etasjer": 0.77,
+    "dimensjonerende (+3.20), 2 etasjer": 0.88,
+    "øvre estimat (+3.35), 5 etasjer": 0.82,
+    "øvre estimat (+3.35), 2 etasjer": 0.94
+   },
+   "glidning_3_20": {
+    "q=10, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.2,
+     "FSd_hvile": 0.84,
+     "N_kN": 1489
+    },
+    "q=10, 8 tenner à 1 m": {
+     "FS_hvile": 1.53,
+     "FSd_hvile": 1.07,
+     "N_kN": 1489
+    },
+    "q=20, 11 tenner à 0.5 m": {
+     "FS_hvile": 0.95,
+     "FSd_hvile": 0.66,
+     "N_kN": 1489
+    },
+    "q=20, 8 tenner à 1 m": {
+     "FS_hvile": 1.23,
+     "FSd_hvile": 0.86,
+     "N_kN": 1489
+    }
+   },
+   "gjennomlokking_innvendig": 0.68,
+   "graving_hovedareal_m3": 384,
+   "betong_plate_m3": 174
+  },
+  {
+   "tykkelse_m": 0.55,
+   "uk_plate": 1.15,
+   "bunn_grop": 1.0,
+   "plate_kN": 4777,
+   "utnyttelse": {
+    "byggefase (+2.30), plate, vegg til murtopp og tenner": 0.73,
+    "dimensjonerende (+3.20), 5 etasjer": 0.76,
+    "dimensjonerende (+3.20), 2 etasjer": 0.86,
+    "øvre estimat (+3.35), 5 etasjer": 0.81,
+    "øvre estimat (+3.35), 2 etasjer": 0.92
+   },
+   "glidning_3_20": {
+    "q=10, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.32,
+     "FSd_hvile": 0.92,
+     "N_kN": 1706
+    },
+    "q=10, 8 tenner à 1 m": {
+     "FS_hvile": 1.64,
+     "FSd_hvile": 1.13,
+     "N_kN": 1706
+    },
+    "q=20, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.05,
+     "FSd_hvile": 0.73,
+     "N_kN": 1706
+    },
+    "q=20, 8 tenner à 1 m": {
+     "FS_hvile": 1.31,
+     "FSd_hvile": 0.9,
+     "N_kN": 1706
+    }
+   },
+   "gjennomlokking_innvendig": 0.57,
+   "graving_hovedareal_m3": 400,
+   "betong_plate_m3": 191
+  },
+  {
+   "tykkelse_m": 0.6,
+   "uk_plate": 1.1,
+   "bunn_grop": 0.95,
+   "plate_kN": 5211,
+   "utnyttelse": {
+    "byggefase (+2.30), plate, vegg til murtopp og tenner": 0.71,
+    "dimensjonerende (+3.20), 5 etasjer": 0.75,
+    "dimensjonerende (+3.20), 2 etasjer": 0.85,
+    "øvre estimat (+3.35), 5 etasjer": 0.79,
+    "øvre estimat (+3.35), 2 etasjer": 0.9
+   },
+   "glidning_3_20": {
+    "q=10, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.41,
+     "FSd_hvile": 0.97,
+     "N_kN": 1923
+    },
+    "q=10, 8 tenner à 1 m": {
+     "FS_hvile": 1.69,
+     "FSd_hvile": 1.17,
+     "N_kN": 1923
+    },
+    "q=20, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.12,
+     "FSd_hvile": 0.77,
+     "N_kN": 1923
+    },
+    "q=20, 8 tenner à 1 m": {
+     "FS_hvile": 1.36,
+     "FSd_hvile": 0.93,
+     "N_kN": 1923
+    }
+   },
+   "gjennomlokking_innvendig": 0.48,
+   "graving_hovedareal_m3": 415,
+   "betong_plate_m3": 208
+  },
+  {
+   "tykkelse_m": 0.65,
+   "uk_plate": 1.05,
+   "bunn_grop": 0.9,
+   "plate_kN": 5645,
+   "utnyttelse": {
+    "byggefase (+2.30), plate, vegg til murtopp og tenner": 0.7,
+    "dimensjonerende (+3.20), 5 etasjer": 0.74,
+    "dimensjonerende (+3.20), 2 etasjer": 0.83,
+    "øvre estimat (+3.35), 5 etasjer": 0.78,
+    "øvre estimat (+3.35), 2 etasjer": 0.88
+   },
+   "glidning_3_20": {
+    "q=10, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.48,
+     "FSd_hvile": 1.02,
+     "N_kN": 2140
+    },
+    "q=10, 8 tenner à 1 m": {
+     "FS_hvile": 1.74,
+     "FSd_hvile": 1.2,
+     "N_kN": 2140
+    },
+    "q=20, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.17,
+     "FSd_hvile": 0.81,
+     "N_kN": 2140
+    },
+    "q=20, 8 tenner à 1 m": {
+     "FS_hvile": 1.4,
+     "FSd_hvile": 0.96,
+     "N_kN": 2140
+    }
+   },
+   "gjennomlokking_innvendig": 0.41,
+   "graving_hovedareal_m3": 431,
+   "betong_plate_m3": 226
+  },
+  {
+   "tykkelse_m": 0.7,
+   "uk_plate": 1.0,
+   "bunn_grop": 0.85,
+   "plate_kN": 6080,
+   "utnyttelse": {
+    "byggefase (+2.30), plate, vegg til murtopp og tenner": 0.68,
+    "dimensjonerende (+3.20), 5 etasjer": 0.73,
+    "dimensjonerende (+3.20), 2 etasjer": 0.81,
+    "øvre estimat (+3.35), 5 etasjer": 0.77,
+    "øvre estimat (+3.35), 2 etasjer": 0.87
+   },
+   "glidning_3_20": {
+    "q=10, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.54,
+     "FSd_hvile": 1.06,
+     "N_kN": 2358
+    },
+    "q=10, 8 tenner à 1 m": {
+     "FS_hvile": 1.79,
+     "FSd_hvile": 1.23,
+     "N_kN": 2358
+    },
+    "q=20, 11 tenner à 0.5 m": {
+     "FS_hvile": 1.23,
+     "FSd_hvile": 0.84,
+     "N_kN": 2358
+    },
+    "q=20, 8 tenner à 1 m": {
+     "FS_hvile": 1.44,
+     "FSd_hvile": 0.99,
+     "N_kN": 2358
+    }
+   },
+   "gjennomlokking_innvendig": 0.36,
+   "graving_hovedareal_m3": 446,
+   "betong_plate_m3": 243
+  }
+ ]
+}

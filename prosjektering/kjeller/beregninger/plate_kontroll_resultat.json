@@ -1,0 +1,92 @@
+{
+ "last_per_m2_kPa": 55.7,
+ "moment_snitt_kNm_per_m": 150.6,
+ "moment_soylestripe_kNm_per_m": 225.9,
+ "plater": {
+  "Plate som såle, 0,70 m": {
+   "armering_mm2_per_m": 930.0,
+   "rissarmering_per_retning_og_side_mm2_per_m": 4460.0,
+   "stormflo_netto_opptrykk_kPa": 6.3,
+   "stormflo_armering_mm2_per_m": 100.0,
+   "linjelast_skjaer_utnyttelse": 0.53,
+   "gjennomlokking": {
+    "innvendig, største felt ca. 3,5 × 4,7 m": {
+     "V_Ed_kN": 919,
+     "vEd_MPa": 0.19,
+     "vRdc_MPa": 0.531,
+     "utnyttelse": 0.36
+    },
+    "ved muren eller veggen, halvt felt": {
+     "V_Ed_kN": 459,
+     "vEd_MPa": 0.216,
+     "vRdc_MPa": 0.531,
+     "utnyttelse": 0.41
+    },
+    "hjørne, kvart felt": {
+     "V_Ed_kN": 230,
+     "vEd_MPa": 0.218,
+     "vRdc_MPa": 0.531,
+     "utnyttelse": 0.41
+    }
+   }
+  },
+  "ISY-plata, 0,45 m": {
+   "armering_mm2_per_m": 1560.0,
+   "rissarmering_per_retning_og_side_mm2_per_m": 2870.0,
+   "stormflo_netto_opptrykk_kPa": 11.9,
+   "stormflo_armering_mm2_per_m": 330.0,
+   "linjelast_skjaer_utnyttelse": 0.8,
+   "gjennomlokking": {
+    "innvendig, største felt ca. 3,5 × 4,7 m": {
+     "V_Ed_kN": 919,
+     "vEd_MPa": 0.488,
+     "vRdc_MPa": 0.588,
+     "utnyttelse": 0.83
+    },
+    "ved muren eller veggen, halvt felt": {
+     "V_Ed_kN": 459,
+     "vEd_MPa": 0.539,
+     "vRdc_MPa": 0.588,
+     "utnyttelse": 0.92
+    },
+    "hjørne, kvart felt": {
+     "V_Ed_kN": 230,
+     "vEd_MPa": 0.529,
+     "vRdc_MPa": 0.588,
+     "utnyttelse": 0.9
+    }
+   }
+  }
+ },
+ "heissjakt": {
+  "vekt_kN": 673,
+  "kontakttrykk_kPa": 74.8,
+  "dimensjonerende_kPa": 101.0
+ },
+ "oppdrift_med_fundamenter": {
+  "Punktfundamenter, +3,20, 5 etasjer": [
+   0.74,
+   0.81
+  ],
+  "Vange, +3,20, 5 etasjer": [
+   0.76,
+   0.83
+  ],
+  "Punktfundamenter, +3,35, 5 etasjer": [
+   0.79,
+   0.87
+  ],
+  "Vange, +3,35, 5 etasjer": [
+   0.81,
+   0.89
+  ],
+  "Punktfundamenter, +3,20, 2 etasjer": [
+   0.84,
+   0.94
+  ],
+  "Vange, +3,20, 2 etasjer": [
+   0.87,
+   0.97
+  ]
+ }
+}

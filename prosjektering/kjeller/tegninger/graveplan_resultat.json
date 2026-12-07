@@ -22,7 +22,8 @@
     "utvidelse_EG_m3": 0.1,
     "fundamenter_m3": 0.0,
     "heisgrube_m3": 3.2,
-    "sum_m3": 449.8,
+    "tenner_m3": 46.9,
+    "sum_m3": 496.7,
     "kan_vaere_fjernet_maks_m3": 196.9,
     "gjenstaaende_dybde_under_dagens_nivaa_m": 1.5,
     "storste_gravedybde_m": 3.3
@@ -34,7 +35,8 @@
     "utvidelse_EG_m3": 0.6,
     "fundamenter_m3": 0.0,
     "heisgrube_m3": 3.2,
-    "sum_m3": 503.1,
+    "tenner_m3": 46.9,
+    "sum_m3": 550.0,
     "kan_vaere_fjernet_maks_m3": 235.8,
     "gjenstaaende_dybde_under_dagens_nivaa_m": 1.5,
     "storste_gravedybde_m": 3.51
@@ -46,6 +48,7 @@
     "utvidelse_EG_m3": 0.0,
     "fundamenter_m3": 40.0,
     "heisgrube_m3": 7.8,
+    "tenner_m3": 0.0,
     "sum_m3": 416.2,
     "kan_vaere_fjernet_maks_m3": 196.9,
     "gjenstaaende_dybde_under_dagens_nivaa_m": 1.25,

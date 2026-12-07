@@ -27,6 +27,9 @@ Begge har XPS 0,05 m og renseskikt av betong 0,10 m (AN44). Plateareal 347 m² (
 - **plata**
 - **veggene:** i byggefasen bare den ensidige delen opp til murtoppen +2,90, i ferdig tilstand også den tosidige delen til +4,50
 - **bygget over** (bare ferdig tilstand): 8,3 kPa egenvekt over 25 søylefelt à 11,5 m² = 288 m². Lasten i ytterfeltene går ned i langveggene (AN46). Den beregnes for 5 etasjer, og for 2 etasjer hvis 3.–5. etasje tas ned (statusmøte 14, AN25).
+  **Merk (2026-12-06):** 8,3 kPa er RIBs generelle egenvekt. Opptellingen i § 10 gir bygget over kjelleren etter ombyggingen ca. 450 t (egenvekt etter ombyggingen minus karet), altså ca. 13 kPa fordelt på kjellersonen. Det er mer enn 8,3 kPa. Oppdriftsberegningen med 8,3 kPa er derfor på den sikre siden og er ikke regnet på nytt.
+
+**Med de opptalte lastene (2026-12-06):** når deleveggene, heissjakta, tennene og den opptalte egenvekten av bygget regnes med, er utnyttelsen for 0,70 m høyst 0,87 (+3,35, 2 etasjer). Da styrer ikke oppdriften lenger tykkelsen, men glidningen gjør det (`notat_fundamentering.md`, avsnittet «Platetykkelsen», `scripts/kjeller_oppdrift_tykkelse.py`). Tabellen under er regnet med RIBs generelle egenvekter og er konservativ.
 
 **Utnyttelse** (destabiliserende delt på stabiliserende last; over 1,0 betyr at karet løftes):
 
@@ -148,6 +151,8 @@ For plate som såle er lasten fra søylene i kjelleren og plata fordelt over hel
 
 «Under vann» er andelen av tiden vannstanden står over koten. Høyeste predikerte vannstand i perioden er +1,63.
 
+**Grunnvannet (2026-12-07, `notat_grunnvann.md`):** tabellen antar at grunnvannet i gropa følger sjøen uten forsinkelse. Modellen for grunnvannet gir demping og forsinkelse inne i gropa, men nær muren følger grunnvannet sjøen nesten fullt når floa står inn under brygga. Bunnen av gropa ved muren er da tørr 91–100 % av tiden, omtrent som i tabellen. Grøftene for tennene (+0,35) er tørre med 0,2 m margin 62–90 % av tiden ved muren i vanlig vær, og oftere lenger inn. Tabellen er omtrent riktig nær muren og konservativ inne i gropa. Vannloggen fra prøvehullet avgjør.
+
 **Vurdering:**
 
 - **Gravingen, renseskiktet, membranen og armeringen tar uker.** Bunnen i B (+0,85) står under vann ca. 10 % av tiden, og opptil 26 % med vær. Det skjer ved springflo, i perioder på noen timer. I A står fundamentgropene (+0,70) under vann 15–33 % av tiden.
@@ -195,6 +200,7 @@ Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻
 
 **Vurdering:**
 
+- **Grunnvannet (2026-12-07, `notat_grunnvann.md`):** innstrømningen er regnet med vannstanden i sjøen mot bunnen av gropa. Modellen for grunnvannet viser at grunnvannet i gropa er dempet og forsinket, så innstrømningen er trolig mindre. Med høy permeabilitet følger grunnvannet sjøen nær muren, og konklusjonen under står.
 - Gropa kan ikke holdes tørr ved springflo med vanlig lensing, siden innstrømningen er 0,1–1 m³/s.
 - Grunnlaget forutsetter derfor arbeid i nippperioder og at gropa kan fylles ved springflo (§ 3).
 - Lensepumpene dimensjoneres for å tømme gropa etter flo (ca. 30–50 l/s, slik at det tar noen timer) og for restvann, ikke for å holde gropa tørr mot springflo.
@@ -205,8 +211,8 @@ Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻
 
 | Nr. | Spørsmål | Datakilde |
 |---|---|---|
-| G1 | Hvor permeable er fyllmassene og massene under? | Kornfordeling av prøver fra dungen (fyllittskifer, koks, kull, tegl: e-post 14.11, statusmøte 24.11). Senere: prøvegrop og infiltrasjonsforsøk. |
-| G2 | Følger grunnvannet i gropa sjøen, og med hvor stor forsinkelse? | Bilder av vann under brygga ved flo (e-post 27.10 og 29.10, og Ole Mortens bilder ved stormflo, e-post 05.11). Senere: peilerør gjennom ett springflodøgn. |
+| G1 | Hvor permeable er fyllmassene og massene under? | Ingen nye data. Modellen for grunnvannet bruker k 10⁻³–10⁻² m/s (AN29), og resultatet er følsomt for k (`notat_grunnvann.md`). Kornfordeling av prøver fra dungen (fyllittskifer, koks, kull, tegl: e-post 14.11, statusmøte 24.11). Senere: prøvegrop og infiltrasjonsforsøk. |
+| G2 | Følger grunnvannet i gropa sjøen, og med hvor stor forsinkelse? | **Regnet 2026-12-07 (`notat_grunnvann.md`):** dempet og forsinket, 30–77 % av tidevannet ved muren, 0,5–2,3 t forsinket. Bilder av vann under brygga ved flo (e-post 27.10 og 29.10, og Ole Mortens bilder ved stormflo, e-post 05.11). Kontroll: vannloggen fra prøvehullet eller peilerør gjennom ett springflodøgn. |
 | G3 | Hvor dypt står natursteinsmuren og langveggene, og på hva? | Bilder (`bilder/202611*`), kontrollmål når arbeidet er tillatt (S26) |
 | G4 | Hvilke søyler går dypere enn bunnen? | Kristian (statusmøte 24.11, ikke skriftlig). Posisjonene er nå kjent fra Ole Mortens oppmåling (K135, AN67), dybden ikke. Fotorunden med søyle-ID skal gi hva hver søyle står på. |
 | G5 | Lagdeling og bæreevne under +1,0 | Delvis avklart 2026-12-03 fra kilder (K131–K133, AN65): sandig, grusig fyllmasse med tegl og trerester til minst +0,1 ved Jernbanebrua (31 m unna), friksjonsmasser ned til ca. kote 0 til −3 langs bryggerekken, deretter silt med overgang til leire. Ingen berg til −15,7. Bæreevnen er regnet 2026-12-04 (`notat_baereevne.md`, AN72): plata har minst ca. 150 kPa. Setning i leirlaget (grovt 20–70 mm) er det som er usikkert. |
@@ -232,26 +238,13 @@ Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻
 
 ## 7. Glidning av karet mot elva (B1)
 
-Beregnet 2026-12-04 med `sliding` i `scripts/kjeller_beregninger.py`. Inndata står i `inndata.json` (`glidning`) og resultatene i `resultat.json` (`7_glidning`). Vurderingen står i `notat_glidning.md`.
+Beregnet 2026-12-04 med `sliding` i `scripts/kjeller_beregninger.py`. Inndata står i `inndata.json` (`glidning`), og resultatene i `resultat.json` (`7_glidning`). Den globale stabiliteten (glideflater gjennom leira) er regnet med `scripts/kjeller_skraaning.py`, med inndata i `skraaning.json` og resultat i `skraaning_resultat.json`. Scriptet leser lastene fra `laster_resultat.json` (§ 11) og sonene fra `egenvekt_ifc.json`. Det leser betongvangene mot kanalen fra `vanger_ifc.json`, laget av `scripts/kjeller_vanger_ifc.py` fra IFC «eksisterende» (revidert 2026-12-06).
 
-- **Skyvende:** jordtrykk med trafikklast 10/20 kPa mot veggen mot Fjordgata (17,05 m, fra +4,6 til +0,85), aktivt (Ka 0,33) og i hvile (K0 0,50). I tillegg kommer netto vanntrykk når grunnvannet på landsiden henger 0,5–1,5 m etter sjøen.
-- **Holdende:** friksjon μ · N, der N = 10 009 kN egenvekt minus oppdrift.
-- **Resultat ved +3,20** (FS med aktivt jordtrykk, i parentes i hvile):
+**Tallene, vurderingen og konklusjonen står i `notat_glidning.md`.** De gjentas ikke her, så de bare står ett sted. Kort sagt: ingen glidesjikt under plata, og elleve tverrgående tenner på ca. 0,5 m med ca. 1,9 m avstand (AN73, avstanden regnet 2026-12-06 med to mekanismer, den opptalte egenvekten gjennom søylene × 0,9 og FSd). Med 20 kPa trafikk samtidig med +3,20 blir det åtte tenner på 1,0 m.. Den globale stabiliteten er regnet på nytt med lastene i § 9–11, og betongvangene mot kanalen er ikke avgjørende for den (2026-12-06). Den første versjonen står i vedlegg A.2.
 
-  | Glideflate | FS |
-  |---|---|
-  | membran (μ 0,30) | 0,9 (0,6) |
-  | XPS med PE (0,41) | 1,3 (0,8) |
-  | XPS på renseskikt (0,60) | 1,8 (1,2) |
-  | ru renseskikt, glideplan i jorda (0,58) | 1,8 (1,2) |
-  | tverrgående tenner 0,5 m | 2,3 (1,6) |
-  | tverrgående tenner 1,0 m | 2,7 (1,8) |
+## 8. Laster fra bygget før, etter og i drift: lagerlasten
 
-- **Byggefasen** (+2,30, uten bygget): 0,8 på membran og 1,5 uten glidesjikt.
-- **Ved normal vannstand:** FS 2,2–6,4 for alle glideflater.
-- **Konklusjon:** ingen glidesjikt under plata, og tverrgående tenner ca. 0,5 m (AN73).
-
-## 8. Laster fra bygget før, etter og i drift
+Lagerlasten nedenfor gjelder. Egenvekten før og etter ombyggingen står i § 9 og § 10, og summen per sone i § 11.
 
 Beregnet 2026-12-05 med `scripts/kjeller_laster.py`. Inndata med kilde per post står i `laster_bygg.json`, og resultatet i `laster_resultat.json`. Lastene er per m² grunnflate i to soner: kjelleren (karet, 347 m²) og landkaret mot kanalen (ca. 213 m²). Massene som graves ut, er ikke med her. De ligger i terrenget i stabilitetsmodellen, og tilsvarer ca. 21–24 kPa i kjellersonen (ca. 1,3 m fyll i snitt).
 
@@ -279,28 +272,7 @@ Beregnet 2026-12-05 med `scripts/kjeller_laster.py`. Inndata med kilde per post 
 
 ### Laster per sone
 
-**Merk (2026-12-06):** raden «Før» er erstattet av opptellingen fra IFC i § 9. Radene for etter ombyggingen og drift skal regnes på nytt på samme måte (gjenåpnet).
-
-| kPa per m² grunnflate | Kjelleren | Landkaret |
-|---|---|---|
-| **Før, sum:** egenvekt av bygget, tømmer eller gulv i krypkjelleren, og lett bruk | 12,4 | 12,2 |
-| **Etter, egenvekt:** bygget, lagerceller, installasjoner, og karet (24,5) i kjelleren | 37,1 | 12,8 |
-| **Drift, faktisk nyttelast** (typisk, spenn lett–tungt) | **3,7** (2,0–7,0) | **3,2** (1,7–5,9) |
-| **Drift, vedvarende etter Eurokode** (0,8 × dimensjonerende) | 28,0 | 22,0 |
-| **Drift, dimensjonerende** | 35,0 | 27,5 |
-
-**Netto endring mot grunnen i kjellersonen** (etter og i drift minus før, minus massene som er gravd ut, ca. 22 kPa):
-- med faktisk last: 37,1 + 3,7 − 12,4 − 22 ≈ **+6 kPa** (spenn ca. +4 til +10)
-- med vedvarende last etter Eurokode: 37,1 + 28,0 − 12,4 − 22 ≈ **+31 kPa**
-
-**I landkaret:** +4 kPa med faktisk last, og +23 kPa etter Eurokode.
-
-**Vurdering:**
-- **Faktisk minilagerlast er ca. en åttendedel av Eurokode-lasten.** Et minilager er for det meste luft og lett husholdningsgods. Eurokode-lasten er dimensjoneringsgrunnlag med stor margin, og overvurderer belastningen på grunnen i drift.
-- **Med faktisk last er karet og minilageret nesten vektnøytralt mot grunnen:** ca. +6 kPa i kjellersonen og +4 kPa i landkaret. Det støtter Kristians poeng.
-- **Hva som brukes:** for setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
-- **Historisk last** (pakkhus, trolig kull) er ukjent. Den kan ha forbelastet grunnen mer enn minilageret vil belaste den.
-- **Ikke med:** ytterveggene (laft), som går ned i langveggene, og snø.
+Erstattet 2026-12-06 av § 9–11. Den første versjonen med RIBs generelle egenvekter står i vedlegg A.
 
 ## 9. Egenvekt av bygget før ombyggingen, telt opp fra IFC
 
@@ -359,7 +331,7 @@ Densiteter, korreksjoner og kilder står i `egenvekt_ifc.json`. Vekten er i tonn
 
 **Vurdering:**
 
-- **IFC har bare den bærende konstruksjonen.** Innervegger, himlinger, isolasjon, gulvbelegg, installasjoner og innbo er ikke modellert. Det gjelder også det gamle minilageret i 2. etasje som ble revet høsten 2026. Med ca. 0,8 kPa per innredet etasje (1.–2.) og ca. 0,1 kPa per uinnredet etasje (3.–5.) blir kjellersonen ca. **5,7 kPa** (spenn ca. 4,5–7).
+- **IFC har bare den bærende konstruksjonen.** Innervegger, himlinger, gulvbelegg og installasjoner er ikke modellert. Det gjelder også det gamle minilageret i 2. etasje som ble revet høsten 2026. Scriptet legger til ca. 0,8 kPa per innredet etasje (1.–2.) og ca. 0,1 kPa per uinnredet etasje (3.–5.). Da blir kjellersonen **5,7 kPa** (spenn ca. 4,5–7) og landkaret 14,1 kPa. Innbo og bruk før ombyggingen (3,2 kPa i kjellersonen) er ikke med i dette. De står som nyttelast før i § 11.
 - **RIBs generelle verdi** (1,5 kPa per etasjeskiller, til sammen 8,3–9,2 kPa) er en dimensjoneringsverdi med lettvegger og margin. Den er ca. 50–100 % høyere enn opptellingen.
 - **For sammenligningen før og etter** brukes opptellingen, så begge tilstandene telles opp på samme måte.
 - **Landkaret** bærer mye betong, ca. 175 t. Det ligger ved foten av skråningen mot kanalen og virker som motvekt i stabiliteten.
@@ -368,4 +340,123 @@ Densiteter, korreksjoner og kilder står i `egenvekt_ifc.json`. Vekten er i tonn
   - tømmeret i kjelleren (20–45 m³)
   - densiteten i gammelt tømmer (4,5–6 kN/m³)
   - om laserskanningen fant alt innenfor natursteinsmuren
+
+## 10. Egenvekt av bygget etter ombyggingen
+
+Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekten før ombyggingen (§ 9), minus det som rives, pluss det som bygges. Postene og kildene står i `egenvekt_etter.json`, og resultatet står i `egenvekt_etter_resultat.json`. Laftveggene er uendret og holdes utenfor, som i § 9.
+
+| Post | Kjellersonen, t | Landkaret, t | Kilde |
+|---|---|---|---|
+| **Før ombyggingen** (§ 9, uten laftvegger) | **200** | **307** | IFC og tilstandsanalysen |
+| Tømmer, stolper og gulv i kjelleren, fjernet | −12 | – | Rivingen høsten 2026 |
+| Innredning før (innervegger, himling, installasjoner), fjernet | −67 | −41 | AN76 |
+| Eksisterende tak, fjernet | −9 | −6 | RIB 10.02.2026: nytt tak |
+| Karet: bunnplate | +620 | – | § 1 |
+| Karet: yttervegger | +157 | – | § 1 |
+| Karet: delevegger | +90 | – | mengder.md |
+| Karet: heisgrube og pumpekum | +6 | – | antatt |
+| Trappegangen mot nordøst (betong) | – | +121 | mengder.md V-04 |
+| Nye betongsøyler under brygga | – | +5 | RIB og tilstandsanalysen, antatt 5 stk. |
+| Cellevegger, 0,4 kPa per lagerplan | +85 | +44 | AN75 |
+| Installasjoner, 0,3 kPa per lagerplan | +64 | +33 | AN75 |
+| Nytt bjelkelag i 2.–5. etasje, 0,27 kPa | +38 | +24 | RIB 10.02.2026, AN77 |
+| Brannbeskyttelse av etasjeskillerne, 0,25 kPa | +44 | +27 | RIB 10.02.2026, AN77 |
+| Heissjakt i betong nærmest Fjordgata, 1. etasje til ca. +17,5 | +69 | – | Byggherren 06.12.2026, AN77 |
+| Trappesjakter, lette, 0,05 kPa per etasje | +9 | +5 | Byggherren 06.12.2026, AN77 |
+| Nytt tak, 0,8 kPa | +28 | +17 | RIB 10.02.2026 |
+| **Etter ombyggingen** | **1 322** | **536** | |
+| **Trykk mot grunnen** | **37,3 kPa** (før 5,7) | **24,7 kPa** (før 14,1) | |
+
+**Vurdering:**
+
+- **Karet dominerer.** Plata, ytterveggene og deleveggene er ca. 870 t av økningen på ca. 1 120 t i kjellersonen. Bygget over blir ca. 250 t tyngre: cellevegger, installasjoner, bjelkelag, brannbeskyttelse, heissjakten i betong og nytt tak, minus innredningen som rives.
+- **Heissjakten** (ca. 69 t, 674 kN) står samlet på et fotavtrykk på ca. 3 × 3 m. Det gir ca. 75 kPa lokalt på plata, i tillegg til plata selv. Det må med i dimensjoneringen av plata og i kontrollen av bæreevnen lokalt.
+- **Massene som graves ut** (ca. 21–24 kPa, § 8) er ikke med. Mot grunnen øker egenvekten i kjellersonen netto med ca. 8–11 kPa.
+- **RIB-verdiene ga 37,1 kPa** for etter ombyggingen. Det er nesten det samme som opptellingen (37,3 kPa). Forskjellen før og etter er likevel mye større med opptellingen, fordi før-tallet er lavere (5,7 mot 9,2 kPa).
+- **Det mest usikre:**
+  - om trappesjakten nærmest Fjordgata blir i betong. Blir den det, kommer det ca. 95 t i tillegg (ca. 2,7 kPa i kjellersonen).
+  - veggtykkelsen i heissjakten. Med 250 mm i stedet for 200 mm kommer det ca. 17 t i tillegg.
+  - hvor mye nytt bjelkelag som trengs
+  - om de langsgående stokkene i kjelleren står igjen. Det endrer lite, under 10 t.
+
+## 11. Last i drift som minilager, oppdatert med opptalt egenvekt
+
+`scripts/kjeller_laster.py` leser nå egenvekten før og etter fra § 9 og § 10. Lagerlasten er regnet nedenfra som i § 8, uendret. Resultatet står i `laster_resultat.json`.
+
+| | Kjellersonen | Landkaret |
+|---|---|---|
+| Egenvekt før ombyggingen | 5,7 kPa | 14,1 kPa |
+| Bruk før ombyggingen (antatt, AN75) | 3,2 kPa | 2,9 kPa |
+| **Sum før** | **8,9 kPa** | **17,0 kPa** |
+| Egenvekt etter ombyggingen | 37,3 kPa | 24,7 kPa |
+| Lagergods, faktisk, typisk (lett–tungt) | 3,7 (2,0–7,0) kPa | 3,2 (1,7–5,9) kPa |
+| **Sum i drift, faktisk** | **41,0 kPa** | **27,9 kPa** |
+| Sum i drift med Eurokode (0,8 × dimensjonerende) | 65,3 kPa | 46,7 kPa |
+| **Økning, faktisk** | **+32,1 kPa** | **+10,9 kPa** |
+| Økning med Eurokode | +56,4 kPa | +29,7 kPa |
+
+**Netto mot grunnen i kjellersonen,** når massene som graves ut (ca. 21–24 kPa) trekkes fra:
+- **med faktisk last:** ca. **+8 til +11 kPa** (typisk ca. +9,5). Med tungt gods blir det ca. +13 til +16 kPa.
+- **med Eurokode-last:** ca. **+32 til +35 kPa**
+
+**Landkaret** graves ikke ut. Der øker lasten med ca. +11 kPa med faktisk last. Mesteparten er trappegangen i betong, ca. 121 t over 213 m², som gir ca. 5,6 kPa i snitt, men lasten står samlet i hjørnet mot nordøst.
+
+**Faktisk last mot Eurokode-last:** faktisk minilagerlast er ca. en åttendedel av den vedvarende Eurokode-lasten. Et minilager er mest luft og lett husholdningsgods, og Eurokode-lasten er et dimensjoneringsgrunnlag med stor margin. For setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
+
+**Konsekvens for argumentet om betongvangene** (40 år uten bevegelse): grunnen får mer last i drift enn den har båret før ombyggingen, ca. +9,5 kPa i snitt i kjellersonen, og ca. 75 kPa lokalt under heissjakten. Det er en moderat økning. Den er ikke vektnøytral, slik § 8 antydet med RIB-verdiene. Om økningen er innenfor marginen, avhenger av hvor stor historisk lagerlast grunnen har båret. Det er fortsatt ukjent (scenario 3–10 kPa per etasje).
+
+## Vedlegg A. Erstattede beregninger
+
+Beregningene her gjelder ikke lenger. De står som historikk, slik at eldre løsningsnotater i TASKS.md og eldre tall i e-poster kan spores.
+
+### A.1 Laster per sone med RIBs generelle egenvekter (2026-12-05)
+
+Den aller første versjonen samme dag brukte et grovt anslag med 2,0 kN/m³ for lagergodset, som ga 8,0 kPa faktisk last i kjellersonen. Den ble rettet til lagerlasten regnet nedenfra (§ 8), fordi 2,0 kN/m³ var for høyt for husholdningsgods.
+
+Erstattet 2026-12-06 av opptellingen i § 9–11. Den første versjonen brukte 1,5 kPa per etasjeskiller og 0,8 kPa tak (RIB 10.02.2026), og et anslag for tømmeret i kjelleren. Med opptellingen er egenvekten før ombyggingen lavere (5,7 mot ca. 9,2 kPa i kjellersonen), og konklusjonen om at karet og minilageret er nesten vektnøytralt mot grunnen gjelder ikke lenger.
+
+| kPa per m² grunnflate | Kjelleren | Landkaret |
+|---|---|---|
+| **Før, sum:** egenvekt av bygget, tømmer eller gulv i krypkjelleren, og lett bruk | 12,4 | 12,2 |
+| **Etter, egenvekt:** bygget, lagerceller, installasjoner, og karet (24,5) i kjelleren | 37,1 | 12,8 |
+| **Drift, faktisk nyttelast** (typisk, spenn lett–tungt) | **3,7** (2,0–7,0) | **3,2** (1,7–5,9) |
+| **Drift, vedvarende etter Eurokode** (0,8 × dimensjonerende) | 28,0 | 22,0 |
+| **Drift, dimensjonerende** | 35,0 | 27,5 |
+
+**Netto endring mot grunnen i kjellersonen** (etter og i drift minus før, minus massene som er gravd ut, ca. 22 kPa):
+- med faktisk last: 37,1 + 3,7 − 12,4 − 22 ≈ **+6 kPa** (spenn ca. +4 til +10)
+- med vedvarende last etter Eurokode: 37,1 + 28,0 − 12,4 − 22 ≈ **+31 kPa**
+
+**I landkaret:** +4 kPa med faktisk last, og +23 kPa etter Eurokode.
+
+**Vurdering:**
+- **Faktisk minilagerlast er ca. en åttendedel av Eurokode-lasten.** Et minilager er for det meste luft og lett husholdningsgods. Eurokode-lasten er dimensjoneringsgrunnlag med stor margin, og overvurderer belastningen på grunnen i drift.
+- **Med faktisk last er karet og minilageret nesten vektnøytralt mot grunnen:** ca. +6 kPa i kjellersonen og +4 kPa i landkaret. Det støtter Kristians poeng.
+- **Hva som brukes:** for setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
+- **Historisk last** (pakkhus, trolig kull) er ukjent. Den kan ha forbelastet grunnen mer enn minilageret vil belaste den.
+- **Ikke med:** ytterveggene (laft), som går ned i langveggene, og snø.
+
+### A.2 Global stabilitet med RIBs generelle egenvekter (2026-12-04)
+
+Erstattet 2026-12-06 av beregningen med de opptalte lastene og betongvangene (`notat_glidning.md`, avsnittet «Global stabilitet»). Den første versjonen hadde karet som en last med egenvekt 28,8 kPa og vedvarende nyttelast 18,3 kPa på +0,85. Før ombyggingen ble det regnet uten bygget og bruken, og landkaret og vangene var ikke med. Scriptet kan ikke lenger gjenskape tallene, fordi inndataene er byttet ut.
+
+Laveste FS for glideflater under karet (før → etter, fyll ned til −1,5):
+
+| Vannstand | Bløt leire | Middels leire | Fast leire |
+|---|---|---|---|
+| Middel lavvann −0,99 | 1,09 → 0,98 | 1,89 → 1,71 | 2,24 → 2,30 |
+| 20-års lavvann −2,05, grunnvann 1 m høyere | 1,04 → 0,91 | 1,78 → 1,61 | 2,31 → 2,29 |
+| Middel høyvann +0,86 | 1,32 → 1,18 | 1,78 → 1,82 | 1,78 → 1,82 |
+| Fallende fra +3,20 til middel lavvann, grunnvann igjen på +2,0 | 1,06 → 0,95 | 1,66 → 1,68 | 1,66 → 1,70 |
+
+### A.3 Setning i leirlaget, første anslag (2026-12-04)
+
+Erstattet 2026-12-06 av `scripts/kjeller_setning.py` med de opptalte lastene (`notat_baereevne.md`, avsnittet om leirlaget). Det første anslaget sto i `notat_baereevne.md`:
+
+- **Nettolast mot leira:** vedvarende last (egenvekt pluss 0,8 × nyttelasten for lager) ga ca. 45 kPa under plata. Gravingen fjernet ca. 21 kPa (snitt 1,3 m fyll), og bygget sto der allerede med egenvekten (ca. 7 kPa fordelt). Økningen ned mot leira ble anslått til ca. 15–25 kPa, nesten uten spredning fordi plata er så bred.
+- **Setning:** med 5–10 m leire med stivhetsmodul 2–5 MPa ble setningen grovt anslått til 20–70 mm. Anslaget ble gjort i samtalen uten at formelen ble skrevet ned. Med s = Δσ · H / M og spennene over blir spennet 15–125 mm.
+
+### A.4 Gjennomlokking og bøyning med RIBs generelle laster (2026-12-03)
+
+Erstattet 2026-12-06 av kontrollen med de opptalte lastene (`notat_fundamentering.md`, avsnittet «Gjennomlokking og bøyning med de opptalte lastene»). Den første versjonen brukte største søyle 758 kN og et netto opptrykk på 45 kPa (forutsetningene ble rekonstruert 2026-12-06). Resultatet var gjennomlokking ca. 0,29 (0,70 m) og 0,69 (0,45 m), og bøyningsarmering ca. 500 og 840 mm²/m.
 

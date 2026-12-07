@@ -1,0 +1,237 @@
+{
+  "_om": "Endringer fra egenvekten før ombyggingen (egenvekt_for_resultat.json) til egenvekten etter ombyggingen. Brukes av scripts/kjeller_egenvekt_etter.py. Hver post har kilde eller antakelse (AN77). «fra_for» fjerner deler fra opptellingen før. «kN» er en vekt per sone. «kPa» ganges med arealet av sonen for hver etasje i «etasjer».",
+  "sone_areal_m2": {
+    "kjeller": 347.4,
+    "landkar": 213.2
+  },
+  "poster": [
+    {
+      "post": "Tømmer, stolper og gulv i kjelleren",
+      "handling": "fjern",
+      "fra_for": {
+        "etasje": "-1. etasje",
+        "deler": [
+          "bjelker og dragere",
+          "stolper og søyler",
+          "gulv og dekker"
+        ],
+        "soner": [
+          "kjeller"
+        ]
+      },
+      "kilde": "Revet høsten 2026 for karet (e-postene om rivingen, okt.–nov. 2026). RIB bekreftet 05.11 at tverrbjelkene kan fjernes. De langsgående stokkene er ikke avklart (B3), og regnes som fjernet."
+    },
+    {
+      "post": "Innredning før (ikke modellert)",
+      "handling": "fjern",
+      "fra_for": {
+        "etasje": "*",
+        "deler": [
+          "ikke modellert (innervegger, himling, installasjoner)"
+        ],
+        "soner": [
+          "kjeller",
+          "landkar"
+        ]
+      },
+      "kilde": "Etasjene tømmes og bygges om til minilager. Lagergodset i drift regnes i driftslasten."
+    },
+    {
+      "post": "Eksisterende tak",
+      "handling": "fjern",
+      "fra_for": {
+        "etasje": "Takplan",
+        "deler": [
+          "gulv og dekker",
+          "bjelker og dragere",
+          "annet"
+        ],
+        "soner": [
+          "kjeller",
+          "landkar"
+        ]
+      },
+      "kilde": "RIB 10.02.2026: takkonstruksjonen er underdimensjonert og bygges opp på nytt. Sperrer og åser i 5. etasje i IFC står igjen i tellingen (på den sikre siden for etter)."
+    },
+    {
+      "post": "Karet: bunnplate",
+      "handling": "legg_til",
+      "kN": {
+        "kjeller": 6080
+      },
+      "kilde": "beregninger § 1"
+    },
+    {
+      "post": "Karet: yttervegger",
+      "handling": "legg_til",
+      "kN": {
+        "kjeller": 1539
+      },
+      "kilde": "beregninger § 1"
+    },
+    {
+      "post": "Karet: delevegger V-03",
+      "handling": "legg_til",
+      "kN": {
+        "kjeller": 881
+      },
+      "kilde": "141 m² × 0,25 m × 25 kN/m³ (mengder.md)"
+    },
+    {
+      "post": "Karet: heisgrube og pumpekum",
+      "handling": "legg_til",
+      "kN": {
+        "kjeller": 60
+      },
+      "kilde": "Antatt (AN75)"
+    },
+    {
+      "post": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+      "handling": "legg_til",
+      "kN": {
+        "landkar": 1188
+      },
+      "kilde": "mengder.md V-04: plate 19,5 + utstøping ca. 15 + vegger 11 m³ betong = 45,5 m³ × 25 kN/m³ = 1 138 kN, pluss trapp ca. 50 kN (antatt)."
+    },
+    {
+      "post": "Nye betongsøyler under brygga",
+      "handling": "legg_til",
+      "kN": {
+        "landkar": 50
+      },
+      "kilde": "RIB 10.02.2026: råteskadede søyler under brygga skiftes ut. Tilstandsanalysen regnet 5 stolper. Betong i ytre søylerekker (avgjort 02.10.2026). Antatt 5 × 0,4 × 0,4 × 2,5 m × 25 kN/m³ ≈ 50 kN."
+    },
+    {
+      "post": "Cellevegger",
+      "handling": "legg_til",
+      "kPa": 0.4,
+      "etasjer": {
+        "kjeller": [
+          "kjeller",
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ],
+        "landkar": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ]
+      },
+      "kilde": "Antatt (AN75): lette stål- eller trevegger i lagerceller, 0,3–0,5 kPa fordelt."
+    },
+    {
+      "post": "Installasjoner (sprinkler med vann, ventilasjon, el)",
+      "handling": "legg_til",
+      "kPa": 0.3,
+      "etasjer": {
+        "kjeller": [
+          "kjeller",
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ],
+        "landkar": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ]
+      },
+      "kilde": "Antatt (AN75)."
+    },
+    {
+      "post": "Nytt bjelkelag i tillegg til rundåsene",
+      "handling": "legg_til",
+      "kPa": 0.27,
+      "etasjer": {
+        "kjeller": [
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ],
+        "landkar": [
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ]
+      },
+      "kilde": "RIB 10.02.2026: bare rundåser ø220 på 2,7 m spenn har nok styrke, «det må derfor legges inn en god del nytt bjelkelag». Antatt halvparten av dagens bjelkelag i tillegg: 0,5 × 0,107 m³/m² × 5 kN/m³ ≈ 0,27 kPa (AN77)."
+    },
+    {
+      "post": "Brannbeskyttelse av etasjeskillerne (2 lag gips med lekter)",
+      "handling": "legg_til",
+      "kPa": 0.25,
+      "etasjer": {
+        "kjeller": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ],
+        "landkar": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ]
+      },
+      "kilde": "RIB 10.02.2026: «brannbeskytte hele etasjeskillet», og bjelker og søyler brannbeskyttes. Antatt 2 × 12,5 mm gips (ca. 10 kg/m² per lag) med lekter ≈ 0,25 kPa (AN77)."
+    },
+    {
+      "post": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje",
+      "handling": "legg_til",
+      "kN": {
+        "kjeller": 674
+      },
+      "kilde": "Byggherren 2026-12-06: heissjakten nærmest Fjordgata blir i betong. Heis 6,1 m² (E-16), antatt innvendig ca. 2,5 × 2,45 m, vegg 200 mm, senterlinje ca. 10,7 m. Fra 1. etasje (+4,9) til ca. +17,5 (møne, E-25; heisen trenger topphøyde over 5. etasje +14,2). 10,7 × 0,2 × 12,6 m × 25 kN/m³ ≈ 674 kN. Veggene i kjelleren er med i deleveggene. Med 250 mm vegg blir det 25 % mer (AN77)."
+    },
+    {
+      "post": "Trappesjakter, lette (tre eller stål)",
+      "handling": "legg_til",
+      "kPa": 0.05,
+      "etasjer": {
+        "kjeller": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ],
+        "landkar": [
+          "1. etasje",
+          "2. etasje",
+          "3. etasje",
+          "4. etasje",
+          "5. etasje"
+        ]
+      },
+      "kilde": "Byggherren 2026-12-06: trappa nærmest Nidelva får ikke betongsjakt. Det er ikke avklart om trappa nærmest Fjordgata får det. Begge regnes som lette, ca. 0,05 kPa fordelt (AN77)."
+    },
+    {
+      "post": "Nytt tak",
+      "handling": "legg_til",
+      "kPa": 0.8,
+      "etasjer": {
+        "kjeller": [
+          "tak"
+        ],
+        "landkar": [
+          "tak"
+        ]
+      },
+      "kilde": "RIB 10.02.2026: egenvekt tak 0,8 kN/m² (trekonstruksjon, lett taktekking)."
+    }
+  ]
+}

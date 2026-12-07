@@ -1,5 +1,11 @@
 {
   "_om": "Grunnlag for graveplan K-400 og snitt K-401/K-402. Koordinater i meter i aksesystemet: u langs akse A->G (A=0), v langs akse 9->1 (akse 9 = 0, mot Fjordgata; akse 1 = 31,7, mot Nidelva). Koter i NN2000. Hver verdi har kilde i feltet 'kilde'. Lest av vektor-PDF (1:100) eller IFC 2026-12-03. Kjøres med: uv run scripts/kjeller_graveplan.py",
+  "tegningsdato": {
+    "v": {
+      "standard": "2026-12-06"
+    },
+    "kilde": "Datoen i tittelfeltet på K-400–K-402, som tegningene sist ble utgitt med (tennene mot glidning lagt inn 2026-12-06). Endres her når tegningene revideres. --date overstyrer."
+  },
   "akser_u": {
     "A": 0.0,
     "B": 2.7,

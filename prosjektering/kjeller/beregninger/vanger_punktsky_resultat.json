@@ -1,0 +1,103 @@
+{
+ "punkter_i_skyen": 14796503,
+ "punkter_i_utsnittet": 4941850,
+ "soyler_i_skyen": 147,
+ "soyler_i_ifc": 97,
+ "transformasjon": {
+  "rotasjon_grader": -2.42,
+  "translasjon": [
+   -866420.2,
+   -7004468.704
+  ],
+  "parede_soyler": 50,
+  "rms_m": 0.073
+ },
+ "striper": [
+  {
+   "type": "vange",
+   "u": [
+    4.05,
+    5.65
+   ],
+   "bredde_m": 1.6,
+   "andel_hevet": 0.95,
+   "v_hevet": [
+    22.02,
+    32.48
+   ],
+   "topp_ved_muren": 1.71,
+   "topp_ved_kanalen": 0.96,
+   "over_terreng_ved_muren_m": 0.82,
+   "over_terreng_ved_kanalen_m": 1.02
+  },
+  {
+   "type": "vange",
+   "u": [
+    8.0,
+    9.4
+   ],
+   "bredde_m": 1.4,
+   "andel_hevet": 0.95,
+   "v_hevet": [
+    22.02,
+    32.48
+   ],
+   "topp_ved_muren": 1.42,
+   "topp_ved_kanalen": 0.92,
+   "over_terreng_ved_muren_m": 0.68,
+   "over_terreng_ved_kanalen_m": 1.0
+  },
+  {
+   "type": "vange",
+   "u": [
+    11.65,
+    12.95
+   ],
+   "bredde_m": 1.3,
+   "andel_hevet": 0.96,
+   "v_hevet": [
+    22.02,
+    32.48
+   ],
+   "topp_ved_muren": 1.36,
+   "topp_ved_kanalen": 0.76,
+   "over_terreng_ved_muren_m": 0.56,
+   "over_terreng_ved_kanalen_m": 1.08
+  },
+  {
+   "type": "vange",
+   "u": [
+    14.55,
+    15.85
+   ],
+   "bredde_m": 1.3,
+   "andel_hevet": 0.69,
+   "v_hevet": [
+    22.02,
+    32.48
+   ],
+   "topp_ved_muren": 1.3,
+   "topp_ved_kanalen": 0.69,
+   "over_terreng_ved_muren_m": 0.45,
+   "over_terreng_ved_kanalen_m": 1.03
+  },
+  {
+   "type": "veggfundament ved langveggen",
+   "u": [
+    16.65,
+    17.25
+   ],
+   "bredde_m": 0.6,
+   "andel_hevet": 0.69,
+   "v_hevet": [
+    22.02,
+    32.48
+   ],
+   "topp_ved_muren": 1.08,
+   "topp_ved_kanalen": 1.68,
+   "over_terreng_ved_muren_m": 0.26,
+   "over_terreng_ved_kanalen_m": 2.03
+  }
+ ],
+ "antall_vanger": 4
+}

@@ -21,42 +21,11 @@
     "kilde": "E-23/E-25: 1. etasje +4,9 til 5. etasje +14,2, tak over"
   },
   "egenvekt": {
-    "etasjeskiller_kPa": {
-      "v": 1.5,
-      "kilde": "RIB 10.02.2026: egenvekt etasjeskillere inkl. konstruksjon og lettvegger"
-    },
-    "tak_kPa": {
-      "v": 0.8,
+    "_merknad": "Erstattet 2026-12-06. Egenvekten før og etter ombyggingen telles opp i egenvekt_for_resultat.json og egenvekt_etter_resultat.json (AN76, AN77). De generelle RIB-verdiene (1,5 kPa per etasjeskiller, 0,8 kPa tak) brukes bare som kontroll.",
+    "rib_kontroll": {
+      "etasjeskiller_kPa": 1.5,
+      "tak_kPa": 0.8,
       "kilde": "RIB 10.02.2026"
-    },
-    "krypkjeller_gulv_kPa": {
-      "v": 1.0,
-      "kilde": "Antatt (AN75): bjelkelag og gulv i krypkjelleren på kote 3,0 (E-25)"
-    },
-    "tommer_kjeller_for_kPa": {
-      "v": 0.9,
-      "kilde": "Antatt (AN75): tømmer, kavlegulv og stokker i kjelleren fjernet høsten 2026. E-postene: «20 m³ tømmer bort i dag» (23.11), 61,8 tonn levert Franzefoss totalt (27.11), anslått ca. 30 tonn fra kjelleren over 347 m²."
-    },
-    "lagerceller_kPa_per_etasje": {
-      "v": 0.4,
-      "kilde": "Antatt (AN75): lette stål- eller trevegger i minilagerceller, ca. 0,3–0,5 kPa fordelt"
-    },
-    "installasjoner_kPa_per_etasje": {
-      "v": 0.3,
-      "kilde": "Antatt (AN75): sprinkler med vann, ventilasjon, el, belysning"
-    },
-    "kar_kN": {
-      "v": {
-        "plate": 6080,
-        "vegger": 1539,
-        "delevegger": 881,
-        "heisgrube_og_kum": 60
-      },
-      "kilde": "Plate og vegger: beregninger § 1 (resultat.json). Delevegger V-03: 141 m² × 0,25 m × 25 kN/m³ (mengder.md). Heisgrube og pumpekum: antatt."
-    },
-    "nytt_dekke_over_kjeller_kPa": {
-      "v": 1.5,
-      "kilde": "Antatt lik dagens etasjeskiller (AN75). Om etasjeskilleren over kjelleren blir betong, øker egenvekten."
     }
   },
   "nyttelast": {

@@ -1,38 +1,147 @@
 {
-  "_om": "Snitt fra Fjordgata til kanalen langs snitt A (u ≈ 6,8 m, mellom akse C og D) for global stabilitet av karet (T197.46, T197.47). Koordinater: v i meter fra akse 9 (Fjordgata, 0) mot akse 1 (kanalen, 31,7), z i NN2000. Hver verdi har kilde. Brukes av scripts/kjeller_skraaning.py.",
+  "_om": "Snitt fra Fjordgata til kanalen langs snitt A (u ≈ 6,8 m, mellom akse C og D) for global stabilitet av karet (T197.46, T197.47, T197.53). Koordinater: v i meter fra akse 9 (Fjordgata, 0) mot akse 1 (kanalen, 31,7), z i NN2000. Hver verdi har kilde. Brukes av scripts/kjeller_skraaning.py.",
   "terreng": {
     "punkter": [[-12.0, 4.6], [0.0, 4.6], [0.32, 4.29], [0.83, 3.74], [1.37, 3.23], [2.05, 2.94], [5.0, 2.88], [8.08, 2.57], [10.11, 2.16], [12.81, 2.0], [14.84, 1.54], [16.87, 1.22], [18.9, 0.96], [21.3, 0.69], [23.1, 0.62], [24.5, 0.55], [27.2, 0.34], [31.7, 0.0], [32.2, -0.18], [35.4, -1.14], [37.8, -1.52], [45.0, -3.0], [60.0, -4.0]],
     "kilde": "v < 0: Fjordgata +4,6 (E-25, E-23 4,5). v 0–24,5: graveplan_grunnlag.json (terreng_e23, E-23 lest av vektor-PDF). v 27,2–37,8: lest av E-23 (bilde 110 dpi, ±0,2 m): +0,34 ved akse 2, 0,0 ved akse 1, −1,14 og −1,52 ved 3,7 og 6,1 m utenfor akse 1. v 45–60: antatt (AN74), kanalbunnen ned mot ca. −4 (R.890: sjøbunnen ned mot kote −5 i Østre kanalhavn, 50 cm slam over siltige masser)."
   },
   "kar": {
-    "v": [0.45, 19.45],
+    "v": [
+      0.45,
+      19.45
+    ],
     "bunn": 0.85,
-    "last_kPa": {"egenvekt": 28.8, "nyttelast_vedvarende": 18.3},
-    "kilde": "Plate som såle (B): bunn grop +0,85, sydvegg innside v 0,45, ny vegg mot muren v 19,45 (graveplan_grunnlag.json). Egenvekt 10 009 kN / 347 m² (beregninger § 1). Nyttelast 0,8 × 27,5 kPa over 288 m² fordelt på 347 m²."
+    "kilde": "Plate som såle (B): bunn grop +0,85, sydvegg innside v 0,45, ny vegg mot muren v 19,45 (graveplan_grunnlag.json). Lastene står under «laster»."
   },
   "mur": {
-    "v": [19.45, 21.6],
+    "v": [
+      19.45,
+      21.6
+    ],
     "topp": 2.9,
     "fot": 0.3,
     "tyngde": 20.0,
     "kilde": "AN11, AN12 (natursteinsmur ca. 2,1 m bred, fot antatt +0,3, topp +2,90)"
   },
+  "laster": {
+    "fil_laster": "laster_resultat.json",
+    "fil_soner": "egenvekt_ifc.json",
+    "faser": {
+      "for": "for_sum_kPa",
+      "drift": "drift_sum_faktisk_kPa",
+      "drift_psi2": "drift_sum_psi2_kPa"
+    },
+    "kilde": "Opptalte laster per m² grunnflate i sonene kjeller og landkar (beregninger.md § 9–11). Scriptet leser tallene fra laster_resultat.json, så de står ett sted. «for»: før ombyggingen, bygget med bruk, på det opprinnelige terrenget. «drift»: etter ombyggingen med faktisk lagerlast. «drift_psi2»: etter ombyggingen med vedvarende nyttelast etter Eurokode. Landkaret har vangene med i egenvekten («labanker»); scriptet trekker dem ut og legger dem inn igjen som varianten som regnes."
+  },
+  "vanger": {
+    "fil": "vanger_ifc.json",
+    "varianter": [
+      {
+        "navn": "ingen vanger",
+        "antall": 0,
+        "bredde": 0.0,
+        "tykkelse": 0.0
+      },
+      {
+        "navn": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+        "antall": 4,
+        "bredde": 1.0,
+        "tykkelse": 0.6
+      },
+      {
+        "navn": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+        "ifc": true
+      },
+      {
+        "navn": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+        "antall": 4,
+        "bredde": 1.4,
+        "tykkelse": 2.0
+      },
+      {
+        "navn": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+        "antall": 4,
+        "bredde": 2.8,
+        "tykkelse": 2.0
+      },
+      {
+        "navn": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+        "lokalt": 1
+      }
+    ],
+    "plot_variant": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+    "kilde": "Geometrien står i vanger_ifc.json (IFC «eksisterende», scripts/kjeller_vanger_ifc.py). Det lille tverrsnittet er anslaget fra stedet (e-post 04.12.2026), med antallet fra IFC. De to største variantene er tenkte, for å vise hvor følsomt resultatet er. Variantene med antall, bredde og tykkelse ligger på en felles bunnlinje (middelet av IFC-vangene) fra muren til kanalen. «Snitt gjennom én vange» regner et snitt der vangen er like bred som snittet, og er en indikasjon på den lokale virkningen. Søylelasten vangen bærer er fortsatt fordelt, og vangen regnes som ubrytelig."
+  },
   "lag": {
-    "fyll_bunn": {"verdier": [-0.5, -1.5, -3.0], "valgt": -1.5,
-      "kilde": "R1903 (K132): fyll til minst +0,13. R.890 (K133): friksjonsmasser ned til kote 0 til −3 langs bryggerekken (eldre høydesystem). AN74."},
-    "fyll": {"phi": 30.0, "c": 0.0, "gamma": 18.0, "gamma_mettet": 19.0, "kilde": "AN65, AN73"},
-    "leire": {"su_topp_kPa": [10.0, 20.0, 30.0], "su_okning_kPa_per_m": [1.0, 1.5, 2.0], "gamma": 18.0,
-      "kilde": "Ingen målinger. Varianter fra bløt til middels fast leire (AN74). Trykksonderingen skal gi su."},
-    "slam_kanal": {"tykkelse": 0.5, "su_kPa": 3.0, "gamma": 15.0, "kilde": "R.890 (K133): 50 cm slam over siltige masser i kanalen. Styrke antatt."}
+    "fyll_bunn": {
+      "verdier": [
+        -0.5,
+        -1.5,
+        -3.0
+      ],
+      "valgt": -1.5,
+      "kilde": "R1903 (K132): fyll til minst +0,13. R.890 (K133): friksjonsmasser ned til kote 0 til −3 langs bryggerekken (eldre høydesystem). AN74."
+    },
+    "fyll": {
+      "phi": 30.0,
+      "c": 0.0,
+      "gamma": 18.0,
+      "gamma_mettet": 19.0,
+      "kilde": "AN65, AN73"
+    },
+    "leire": {
+      "su_topp_kPa": [
+        10.0,
+        20.0,
+        30.0
+      ],
+      "su_okning_kPa_per_m": [
+        1.0,
+        1.5,
+        2.0
+      ],
+      "gamma": 18.0,
+      "kilde": "Ingen målinger. Varianter fra bløt til middels fast leire (AN74). Trykksonderingen skal gi su."
+    },
+    "slam_kanal": {
+      "tykkelse": 0.5,
+      "su_kPa": 3.0,
+      "gamma": 15.0,
+      "kilde": "R.890 (K133): 50 cm slam over siltige masser i kanalen. Styrke antatt."
+    }
   },
   "vann": {
     "tilstander": [
-      {"navn": "Middel lavvann, grunnvann ved middelvann", "kanal": -0.99, "land": 0.0},
-      {"navn": "20-års lavvann, grunnvann 1 m høyere", "kanal": -2.05, "land": -1.05},
-      {"navn": "Middel høyvann", "kanal": 0.86, "land": 0.86},
-      {"navn": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20", "kanal": 0.86, "land": 3.2},
-      {"navn": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0", "kanal": -0.99, "land": 2.0}
+      {
+        "navn": "Middel lavvann, grunnvann ved middelvann",
+        "kanal": -0.99,
+        "land": 0.0
+      },
+      {
+        "navn": "20-års lavvann, grunnvann 1 m høyere",
+        "kanal": -2.05,
+        "land": -1.05
+      },
+      {
+        "navn": "20-års lavvann, grunnvann 1,5 m høyere",
+        "kanal": -2.05,
+        "land": -0.55
+      },
+      {
+        "navn": "Middel høyvann",
+        "kanal": 0.86,
+        "land": 0.86
+      },
+      {
+        "navn": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+        "kanal": 0.86,
+        "land": 3.2
+      },
+      {
+        "navn": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+        "kanal": -0.99,
+        "land": 2.0
+      }
     ],
-    "kilde": "Kartverket (K129): middel lavvann −0,99, middel høyvann +0,86, 20-års lavvann −2,05 (20YMIN −204,6 cm). Etterslepet for grunnvannet er ukjent (AN73, AN74). Grunnvannet på landsiden faller lineært mot kanalnivået mellom v 19,5 og v 32,2."
+    "kilde": "Kartverket (K129): middel lavvann −0,99, middel høyvann +0,86, 20-års lavvann −2,05 (20YMIN −204,6 cm). Etterslepet for grunnvannet er ukjent (AN73, AN74). Grunnvannet på landsiden faller lineært mot kanalnivået mellom v 19,5 og v 32,2. Etterslepet ved lavvann er satt til 1,5 m i tillegg til 1 m etter modellen for grunnvannet (notat_grunnvann.md: inntil ca. 1,5 m over laveste sjø ved Fjordgata, 2026-12-07)."
   }
 }

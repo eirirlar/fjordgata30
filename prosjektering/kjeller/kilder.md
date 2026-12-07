@@ -132,11 +132,12 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K128 | E-5 – E-8 Fasade planlagt | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md` |
 | K129 | Kartverket: vannstandsnivåer for Trondheim (NN2000) | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_kartverket_vannstandsnivaa_trondheim.md` |
 | K130 | Kartverket: havnivåstigning og stormflo med klimapåslag, Trondheim (Se havnivå) | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_kartverket_havnivastigning_trondheim.md` |
-| K131 | NADAG (NGU): borehull innenfor 200 m, og NGUs løsmassekart i punktet | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_nadag_grunnundersokelser_fjordgata30.md` |
+| K131 | NADAG (NGU): borehull innenfor 200 m, og NGUs løsmassekart i punktet. Ikke lest: Kummeneje 01507 Fjordgata 13 (48 m) og Rambøll 640050A (32–34 m) har ingen dokumenter i NADAG. R.1143 Brattørgata 10 og Statens vegvesens rapporter for Nordre avlastningsveg (139–200 m unna) er ikke lest. | hentet 03.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-03_nadag_grunnundersokelser_fjordgata30.md` |
 | K132 | Trondheim kommune R1903-01-r00 Vannledninger, borpunkt 1 ved Jernbanebrua, 31 m fra tomta (2024) | 15.03.2024 | gjeldende | `bakgrunn/kjeller/2026-12-03_nadag_r1903_vannledninger_jernbanebrua.md`, `bakgrunn/kjeller/2026-12-03_nadag_r1903_borpunkt1_totalsondering.png` |
-| K133 | Trondheim kommune R.890 Kjøpmannsgata – Ila, utdrag om Fjordgata og bryggerekken (1993) | 15.02.1993 | gjeldende, eldre høydesystem | `bakgrunn/kjeller/2026-12-03_nadag_r0890_kjopmannsgata_ila_utdrag.md` |
+| K133 | Trondheim kommune R.890 Kjøpmannsgata – Ila, utdrag om Fjordgata og bryggerekken (1993). Bilagene (profiler, laboratoriedata) er ikke lest. | 15.02.1993 | gjeldende, eldre høydesystem | `bakgrunn/kjeller/2026-12-03_nadag_r0890_kjopmannsgata_ila_utdrag.md` |
 | K134 | Fjordgata 32, byggesak 22/81464 (2022): utdrag om kjeller og grunn | 2022 | gjeldende | `bakgrunn/kjeller/2026-12-03_fjordgata32_byggesak_utdrag.md`, originalene i `temp/drive_fjordgata30/Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/` |
 | K135 | Ole Mortens oppmåling av søylene, håndskrevet på E-16 (trolig 21.10.2026) | mottatt 04.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md` og `.jpg` |
+| K136 | E-post fra Kristian: overgangen grus/leire, betongvangene (ca. 1 × 0,6 m, «40 år uten bevegelse»), historiske lag over leira | 04.12.2026 | gjeldende for spørsmålene, ikke for dimensjonene (IFC er fasit, S33) | `bakgrunn/kjeller/2026-12-04_epost_kristian_grus_leire_vanger.md` |
 | K113 | Riksantikvarens svar: dispensasjon og befaring | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` |
 | K114 | Henvendelse til Riksantikvaren: oppstart av dialog om graving | 04.09.2026 | sendt, besvart i K113 | `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` |
 | K115 | Saksoversikt: kjeller og Riksantikvaren (indeks) | per oktober 2026 | indeks | `saker/kjeller-ra/OVERSIKT.md` |
@@ -1150,7 +1151,7 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Plasseringer:** Drive: `Arkiv/Dokumentasjon/Kvalitetsrapport - Laserskanning - Fjordgata 30.pdf` (md5 6712590dce); bakgrunn: `bakgrunn/kjeller/2023-03-06_kvalitetsrapport_laserskanning.md`
 - **Dato:** i dokumentet: «Dato: 06.03.23» · Drive: 2023-03-06
 - **Status:** gjeldende (rapport til punktskyen K92).
-- **Om kjelleren:** Den georefererte punktskyen dekker også området under bygget og U.etg og kan brukes til å avklare hvor steinmuren og terrenget ligger.
+- **Om kjelleren:** Den georefererte punktskyen dekker også området under bygget og U.etg og kan brukes til å avklare hvor steinmuren og terrenget ligger. Brukt 2026-12-06 til å telle betongvangene mot kanalen (`beregninger/vanger_punktsky_resultat.json`).
 - **Tall og løsninger:** «Under bygg: 2 kontrollflater», «U.etg: 1 kontrollflate»; «Euref89 UTM32 med høydereferansemodell NN2000»; «Gjennomsnittlig avvik … 0.001m»; 212 oppstillinger.
 - **Avvik:** Søylene innerst mot Fjordgata mangler i skanningen (K29, `oversikt.md`). Statusmøtet 20.10.2026 besluttet å måle dem opp med lasermåler i stedet for ny skanning (K100).
 
@@ -1389,7 +1390,7 @@ Det er ikke avklart om «Hav» = 0 i IFC-modellen er kote 0 i NN2000. Se avklari
 | `Minilager/Entreprenør/03 RiB/Historiske dok/250409_A20-12 Plan 1. etasje.pdf` | Som over (samme md5) |
 | `Minilager/Entreprenør/03 RiB/X/250409_A20-12 Plan 1. etasje.pdf` | Som over (samme md5) |
 | `Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/22_81464-6 Plan Kjeller.pdf` | Kjellerplan for nabobryggen Fjordgata 32 (JST Arkitekter, 22.04.2022); gjelder ikke Fjordgata 30 |
-| `Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/` (øvrige filer) | Naboens søknader; ikke lastet ned |
+| `Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/` (øvrige filer) | Naboens søknader. Hentet fra Drive 2026-12-03 (26 PDF-er, i `drive_utvalg.txt`), utdrag i K134 |
 | `Minilager/Entreprenør/11 RiV va/X/F-05_Notat-VA-2024.pdf` | VA-notat 15.06.2023 (kontor), erstattet av K40; ikke noe nytt om kjelleren |
 | `Arkiv/Referat/2023.06.21 Consto.docx` | Møtenotat med befaringstider og firmainfo; ingen kjellerinnhold i teksten |
 | `Arkiv/Referat/2023.06.21 Braa og Sørvaag.docx` | Tre linjer («Kan ta hovedenterprise.», befaring 28. juni); ingen kjellerinnhold |

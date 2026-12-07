@@ -76,7 +76,7 @@ Anbefalt rekkefølge: ODA File Converter først, CloudCompare bare hvis punktsky
 
 ## 6. Avklart med byggherren 2026-12-03
 
-- **Punktskyen:** brukes ikke. SAAHA har analysert punktskyen og laget IFC-modeller før («eksisterende») og etter ombygging («standard»), begge eksportert fra Archicad 26 den 29.08.2023. Datoen 20230929 i filnavnene er feil.
+- **Punktskyen:** brukes ikke. SAAHA har analysert punktskyen og laget IFC-modeller før («eksisterende») og etter ombygging («standard»), begge eksportert fra Archicad 26 den 29.08.2023. Datoen 20230929 i filnavnene er feil. **Oppdatert 2026-12-06:** punktskyen «UB» er brukt til å telle betongvangene, med `scripts/kjeller_vanger_punktsky.py` (pye57 via `uv run`, uten installasjon). Skyen knyttes til aksesystemet ved å pare søylene i skyen med søylene i IFC (50 søyler, 7 cm rms).
 - **Skanningen:** ble trolig gjort fra utsiden. Innsiden av natursteinsmuren og området bak den var utilgjengelig, så geometrien der i IFC er ikke målt.
 - **CloudCompare:** installeres ikke.
 

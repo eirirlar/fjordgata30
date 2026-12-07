@@ -6,6 +6,8 @@ Koter i NN2000. Koordinater i aksesystemet: u fra akse A, v fra akse 9 mot elva.
 
 ## Kildene
 
+**Søyle-ID (K-102):** IFC har 23 søyler innenfor den nye kjelleren: de 19 som er klassifisert her, og 4 i utvidelsen i akse E–G (E-3a/b og F-3a/b). Kryssjekk mot arkitekten: de runde søylene i E-16 (planlagt) er B-4b, B-4c, B-5, B-6, E-4a/b, F-4a og F-6, altså de sannsynlig dype. E-9 (eksisterende) har B-5, B-6 og F-6. Ingen av tegningene har de grunne søylene i rekke C og E eller den innerste raden mot Fjordgata. Begge bygger trolig på samme laserskanning som IFC.
+
 | Kilde | Hva den sier |
 |---|---|
 | IFC «eksisterende» (SAAHA 2023, K91) | 44 søyler i −1. etasje, med materiale, tverrsnitt og modellert underkant. Underkantene er modellerte, ikke målte: de samme verdiene går igjen (+0,70, +1,73, +2,95). Søylene innerst mot Fjordgata mangler (S8), og rekkene i akse D og F er ufullstendige i den indre delen. Høydereferansen er bare omtrent NN2000 (AN20). |
@@ -60,14 +62,58 @@ Ole Mortens håndskrevne oppmåling på E-16 (K135, trolig 21.10.2026) gir posis
 - **Mønsteret stemmer med Kristians «halvparten».** 9 av 19 søyler i modellen har underkant +0,70, ca. 3,4–3,6 m under taket. De står i de ytre rekkene (u ≈ 2,3 og u ≈ 15,1) og langs murlinja (v ≈ 19). De 10 andre har underkant +1,52 til +2,95 og står i de midtre rekkene (u ≈ 5,5 og u ≈ 12,3) eller er eikestolper på murlinja.
 - **Klassene bygger på modellerte underkanter.** At modellen og Kristian gir samme andel, tyder på at modelløren kan ha hatt opplysninger om fundamentene. Det er likevel ikke bekreftet. Klassene er derfor «sannsynlig».
 - **De grunne søylene blir undergravd.** Står de på fundamenter som modellert, ligger underkanten over bunn grop (+0,85), og flere over dagens gravenivå (ca. +1,60). De står i dag, så de virkelige fundamentene ligger trolig lavere enn modellert, eller på masser som er latt stå igjen. Uansett må de stemples opp før det graves under dem, og lasten må føres ned i plata.
-- **De dype søylene** kan støpes inn i plata (K-301 B). Om de kan bære på egne fundamenter, avgjøres i neste deloppgave om lastveien for de dype søylene.
+- **De dype søylene** støpes inn i plata (K-301 B), og lasten føres inn i plata. De kan ikke bære på egne fundamenter (avsnittet «Lastveien for de dype søylene» under, 2026-12-06).
 - **Innerste rad av stål:** grunn. Bildene viser stålsøyler på steinheller, blokker og tømmerrost ved gravenivået (`notat_bilder_graving.md`, 2026-12-04).
-- **Ukjent:** søylene i akse D og F som mangler i modellen. De behandles som grunne til søyleoppmålingen foreligger. Det gir mest oppstempling og er derfor på den sikre siden.
+- **Ukjent:** søylene i akse D og F som mangler i modellen. Søyleoppmålingen (K135, AN67) foreligger nå og er brukt i K-102 rev. A. Søyler som ikke er bekreftet dype, behandles som grunne. Det gir mest oppstempling og er derfor på den sikre siden.
 - **Betongsoklene** under trestolpene går under dagens gravenivå (ca. +1,60) på bildene. Dybden er ikke sett.
 
 ## Følger for grunnlaget
 
-- **K-301:** detalj B (eksisterende søyle støpt inn) for de 9 sannsynlig dype søylene. For de grunne og ukjente søylene trengs oppstempling og ny bæring ned i plata. Detalj A (søyle på fotplate) passer for stålsøylene i den innerste raden. For betong- og eikesøylene trengs en forlengelse ned til plata, eller at de erstattes. Det tegnes ikke før lastveien for de dype søylene er avklart.
-- **Oppstempling (mengder, G-02):** minst de 10 grunne søylene og den innerste raden. Tallet ca. 25–30 står.
+- **K-301:** detalj B (eksisterende søyle støpt inn) for de 9 sannsynlig dype søylene. For de grunne og ukjente søylene trengs oppstempling og ny bæring ned i plata. Detalj A (søyle på fotplate) passer for stålsøylene i den innerste raden. For betong- og eikesøylene trengs en forlengelse ned til plata, eller at de erstattes. Lastveien er avklart 2026-12-06: alle søyler fører lasten inn i plata.
+- **Oppstempling (mengder, G-02):** minst de 10 grunne søylene og den innerste raden. `mengder.md` har ca. 30–35 etter søyleoppmålingen (K135, AN67).
 - **Riving (G-03):** de grunne søylenes fundamenter og de 4 ubrukte fundamentene fra 1980 kolliderer trolig med plata.
 - **Kontroll:** Kristian og Ole Morten bekrefter eller retter klassen for hver søyle. Bildene fra gravingen kan også vise det. De vurderes som egen deloppgave.
+
+## Lastveien for de dype søylene (2026-12-06)
+
+**Spørsmålet:** kan søylene som går dypere enn bunn grop (+0,85), bære på sine eksisterende fundamenter, eller skal lasten føres inn i plata?
+
+**Regnet med** `scripts/kjeller_soyler_lastvei.py`, med inndata i `beregninger/soyler_lastvei.json` og resultatet i `beregninger/soyler_lastvei_resultat.json`. Lastene er hentet fra lastkjeden (`beregninger.md` § 10–11) og bæreevnen fra `notat_baereevne.md`.
+
+- **Søylelasten:** lastarealet er ca. 11,5 m² per søyle (AN46), med spenn 8–15 m².
+  - Egenvekten av bygget over gjennom søylene er ca. 10,7 kPa. Det er egenvekten etter ombyggingen, uten karet og heissjakten.
+  - Nyttelasten i 1.–5. etasje er 27,5 kPa (RIB).
+  - Med 1,2 G + 1,5 Q blir den dimensjonerende søylelasten ca. **620 kN** (430–810 kN etter lastarealet).
+- **Kapasiteten til et eksisterende fundament:** fundamentene er ikke sett. Modellen har underkant +0,70, bare 0,15 m under bunn grop. Bæreevnen for et punktfundament på dette nivået er 18–117 kPa dimensjonerende (`notat_baereevne.md`, fire sett jordparametre). Når gropa er gravd ut, er det nesten ingen overlagring igjen rundt fundamentet.
+
+  | Fundamentbredde | Kapasitet | Utnyttelse ved 620 kN |
+  |---|---|---|
+  | 0,5 m (som de løse blokkene på bildene) | 4–29 kN | 22–156 |
+  | 1,0 m | 18–117 kN | 5–35 |
+  | 1,7 m (øvre grense) | 52–338 kN | 1,8–12 |
+
+  Bæreevnen for 1,7 m er brukt også for de smalere fundamentene. Det overvurderer kapasiteten deres.
+- **Plata:** fordelt over lastarealet gir søylelasten alene ca. 54 kPa under plata. Plata, veggene og nyttelasten i kjelleren kommer i tillegg. Summen er grunntrykket for hele plata, som er kontrollert i `notat_baereevne.md` (beregninger § 2) og ligger godt under 246–586 kPa dimensjonerende bæreevne for plata lokalt.
+
+**Svar:** de dype søylene kan ikke bære på egne fundamenter, selv om fundamentene skulle være store. Utnyttelsen er minst ca. 1,8 med RIBs jordparametre og et fundament på 1,7 m, og langt over 1 med alt som er mer realistisk. Også karakteristisk G + Q (ca. 440 kN) er over kapasiteten til et fundament på 1,7 m med RIBs parametre (338 kN).
+
+**Lasten gjennom søylene før og etter** (karakteristisk, per søyle, `soyler_lastvei_resultat.json`, `karakteristisk_last_per_fase`):
+
+| Fase | Last per søyle |
+|---|---|
+| Før ombyggingen, med bruk | ca. 102 kN |
+| Byggefasen, bygget tømt | ca. 66 kN |
+| I drift, faktisk last | ca. 166 kN |
+| I drift, G + Q etter Eurokode | ca. 440 kN |
+
+**At søylene har stått, er et avvik fra modellen.** De har båret ca. 100 kN i mange år. Det passer ikke med et fundament på 0,5 m i fyll, som modellen gir 4–29 kN for. Enten er fundamentene større eller dypere (en brygge kan stå på stein eller peler), eller så er jordparametrene konservative. Det endrer ikke svaret for driften, der lasten blir 1,6–4 ganger større. Men det betyr at fundamentene ikke er kjent, og at byggefasen må vurderes.
+
+**Byggefasen:** når det er gravd ned til +0,85 rundt en dyp søyle og plata ikke er støpt, står søylen på det gamle fundamentet uten overlagring. Med bygget tømt (ca. 66 kN) er utnyttelsen 0,6–3,6 for et fundament på 1,0 m og 2,3–16 for 0,5 m. Bare et fundament på ca. 1,7 m eller mer holder sikkert. **De dype søylene må derfor også stemples opp, eller graves i etapper, før det graves ned til bunn grop rundt dem.** Det må med i oppstemplingen (G-02, oppgaven om midlertidig oppstempling).
+
+**Følger:**
+- **Alle søyler fører lasten inn i plata.** De dype søylene støpes inn (K-301 B) med dybler og svellering. Lasten regnes inn i plata, ikke ned i det gamle fundamentet. Forventningen fra 2026-12-03 er bekreftet.
+- **Oppdriften:** beregningen av oppdrift forutsetter at vekten av bygget går gjennom søylene og inn i plata (AN46). Det er nå bekreftet. Hadde søylene båret selv, ville motvekten mot oppdrift blitt mindre.
+- **Det gamle fundamentet under plata:** med underkant ca. +0,70 stikker det trolig opp i renseskiktet eller plata. Lasten fordeles etter stivhet, ikke etter hva som er tenkt. En søyle som fortsetter ned i et stivt fundament, tar mer last så lenge den er stivere enn plata på grunnen. **Anbefaling:** søylen kappes over fundamentet, og fundamentet rives ned til minst underkant renseskikt (G-03). Alternativt legges et mykt lag over fundamentet. RIB tegner det i K-301.
+- **Gjennomlokking og bøyning** i plata regnes med hele søylelasten inn i plata (oppgaven om gjennomlokking og bøyning).
+- **Ukjent, men uten betydning for svaret:** hvor dypt de dype søylene går, og hvor store fundamentene er. Svaret holder for alle realistiske størrelser, så fotorunden og bildene av søylene trengs ikke for dette spørsmålet. De trengs fortsatt for søyleklassene og oppstemplingen.
+

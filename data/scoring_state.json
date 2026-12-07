@@ -1,0 +1,24 @@
+{
+  "calibrate_combined": {
+    "files": {
+      "scores_auto.csv": "cc2f219e9d81383413234a9dd50265fd8c7f678d20962be1d5470159b4e3b03c",
+      "scores_clip.csv": "6813c263798ce597ddfb81bd940ca380ddfcd146ea44d0e37607a3534e302236",
+      "scores_manual.csv": "4c1a3fd307e930750f65b53f79dcc01c856b358372f2ea04e902ed1f49a8432b",
+      "weights_combined.json": "fdbde74716f80de04900c392e20ab4572dcc4e026e35cfbed3fd1613e873d703"
+    },
+    "params": {
+      "alpha": 100.0
+    }
+  },
+  "build_scores": {
+    "files": {
+      "scores_auto.csv": "cc2f219e9d81383413234a9dd50265fd8c7f678d20962be1d5470159b4e3b03c",
+      "scores_clip.csv": "6813c263798ce597ddfb81bd940ca380ddfcd146ea44d0e37607a3534e302236",
+      "scores_manual.csv": "4c1a3fd307e930750f65b53f79dcc01c856b358372f2ea04e902ed1f49a8432b",
+      "weights_auto.json": "97507721542ee69f12cb6aca8ecbc282fc792ff62671f70d06aa59931150666e",
+      "weights_tags.json": "bef6a5c008466b14e9dc8208d18b1c7be6720f560ddfd00af6680958b33b8cd8",
+      "weights_combined.json": "fdbde74716f80de04900c392e20ab4572dcc4e026e35cfbed3fd1613e873d703",
+      "scores_total.csv": "97a7c628943b5f454e1a67400d251492ab0df897fe13ca86409cc0ac27b60f9b"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "_om": "Inndata til overslaget for setninger under karet og landkaret (notat_baereevne.md, avsnittet om setning), brukt av scripts/kjeller_setning.py (T197.52). Lastene leses fra laster_resultat.json og sonene fra egenvekt_ifc.json, terrenget og laggrensen fra skraaning.json, så tallene står ett sted.",
+  "filer": {
+    "laster": "laster_resultat.json",
+    "soner": "egenvekt_ifc.json",
+    "snitt": "skraaning.json"
+  },
+  "bunn_grop": {
+    "v": 0.85,
+    "kilde": "notat_gravedybde_koter.md, beregninger.md innledningen"
+  },
+  "tyngde_utgravd_kN_m3": {
+    "v": 18.0,
+    "spenn": [
+      17.0,
+      19.0
+    ],
+    "kilde": "AN65, AN73 (fyll over grunnvannet). Massene over bunn grop ligger stort sett over middelvannstand."
+  },
+  "lastfaser": {
+    "v": {
+      "faktisk": "drift_sum_faktisk_kPa",
+      "eurokode_psi2": "drift_sum_psi2_kPa"
+    },
+    "for": "for_sum_kPa",
+    "kilde": "laster_resultat.json (beregninger.md § 11). Netto mot grunnen = i drift − før − massene som graves ut. Setning regnes med faktisk last (varig last, beregninger.md § 11). Eurokode-lasten er tatt med som øvre grense."
+  },
+  "tungt_gods_tillegg_kPa": {
+    "v": 5.0,
+    "kilde": "beregninger.md § 8 og § 11: med tungt gods blir netto ca. +13 til +16 kPa mot +8 til +11 typisk, altså ca. +5 kPa"
+  },
+  "punkter": {
+    "v": {
+      "midt i karet": [
+        8.7,
+        10.0
+      ],
+      "karet ved muren": [
+        8.7,
+        19.0
+      ],
+      "karet ved Fjordgata": [
+        8.7,
+        1.0
+      ],
+      "karet ved nabobygget (langveggen)": [
+        -0.3,
+        10.0
+      ],
+      "nabobygget, 3 m utenfor langveggen": [
+        -3.6,
+        10.0
+      ],
+      "midt i landkaret": [
+        8.7,
+        26.0
+      ],
+      "landkaret ved kanalen": [
+        8.7,
+        32.0
+      ]
+    },
+    "kilde": "u midt i bygget (sonene i egenvekt_ifc.json går fra u −0,6 til 18,0), v langs snitt A. Kantpunktene: u −0,3 ved langveggen mot nabobygget, og u −3,6 inne under nabobygget (3 m utenfor)."
+  },
+  "fyll": {
+    "M_MPa": {
+      "v": 20.0,
+      "kilde": "Antatt for sandig, grusig fyllmasse, middels fast (AN65, AN71). Ødometermodul 10–40 MPa er vanlig for sand; lav verdi fordi fyllet er løst til middels fast lagret."
+    }
+  },
+  "leire": {
+    "M_MPa": {
+      "v": [
+        2.0,
+        3.5,
+        5.0
+      ],
+      "kilde": "Samme spenn som det første anslaget (notat_baereevne.md, AN72): 2–5 MPa for bløt til middels fast leire på jomfruelig gren. Ingen målinger. Trykksonderingen og eventuelt ødometerforsøk gir modulen."
+    },
+    "bunn": {
+      "v": [
+        -10.0,
+        -15.0,
+        -20.0
+      ],
+      "valgt": -15.0,
+      "kilde": "R1903 (K132): ingen berg til −15,7. Hvor dypt leira går, er ukjent. Antatt −15 med −10 og −20 som spenn (AN74)."
+    },
+    "M_folsomhet_MPa": {
+      "v": 1.0,
+      "kilde": "Normalkonsolidert leire: M = m·σ′ med m 10–20 gir ca. 0,5–1 MPa 5–10 m ned (review 2026-12-06). Regnes som følsomhet midt i karet, ikke i hovedtabellen."
+    }
+  },
+  "lagtykkelse_integrasjon_m": {
+    "v": 0.25
+  }
+}
