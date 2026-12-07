@@ -28,9 +28,9 @@ ISY har ikke kapittel 01 (B8). Postene er grunnlag for kapittelet. Mengden følg
 |---|---|---|---|
 | Arbeidsvarsling og leie av gategrunn i Fjordgata | uker | etter framdrift | Container, pumpe og betongbil |
 | Åpning i dekke eller fasade for maskiner, masser og betong, og lukking etterpå | stk | 1–2 | Ny nedgang der kjøkkenet i 1. etasje var (e-post 05.10, 07.11) |
-| Transport av masser fra kjelleren til container (transportbånd, eller dumper og rampe) | m³ løs | B 575, A 535 | G-01 |
+| Transport av masser fra kjelleren til container (transportbånd, eller dumper og rampe) | m³ løs | B 634, A 535 | G-01 |
 | Stasjonær betongpumpe med rørledning 30–50 m, to pumper ved plata | dager | 1 (plate, 10–12 t) + 4–6 (vegger) | Bompumpe når ikke inn under dekket. 20–25 m³/t (AN31). |
-| Betong levert | billass à 7,5 m³ | B ca. 60, A ca. 55 | Plate, renseskikt, yttervegger, delevegger, trapperom, F-02 og understøping (ca. 450 m³ i B) |
+| Betong levert | billass à 7,5 m³ | B ca. 68, A ca. 55 | Plate, renseskikt, tenner, yttervegger, delevegger, trapperom, F-02 og understøping (ca. 511 m³ i B, med tennene 61 m³) |
 | Lensing: pumper 30–50 l/s, sedimentering og påslipp | uker | etter framdrift | Beregninger § 5, G9 |
 | Vintertiltak (tildekking, varme) | RS | 1 | Hvis støp etter oktober |
 | Kontroll: utførelsesklasse 3, uavhengig kontroll, tetthetskontroll av karet | RS | 1 | RIB |
@@ -42,13 +42,14 @@ ISY har ikke kapittel 01 (B8). Postene er grunnlag for kapittelet. Mengden følg
 |---|---|---|---|---|---|---|
 | Graving til bunn grop (+0,85 / +1,10), fra terreng før høsten 2026 | m³ fast | 447 | 368 | `graveplan_resultat.json`, E-23 (AN2, AN5). Med E-25: B 499. | 130 (03.1) | ISY har trolig regnet fra et nivå under det gamle gulvet (`notat_gravedybde_koter.md` § 5) |
 | Graving for punktfundamenter, 25 × 2,0 × 2,0 × 0,40 | m³ fast | – | 40 | AN9. Beregningen krever 2,4–3,1 m bredde, som gir 58–95 m³. | – | Bare i A |
+| Graving for tenner mot glidning, 11 × 17,05 × 0,5 × 0,5 (tann A, rektangulær) | m³ fast | 47 | – | `notat_glidning.md`, AN73, tannform A (byggherren 2026-12-06). Alternativ B (sagtann, bunn 0,3 m, 1:1): 52 m³. | – | Bare i B |
 | Graving for heisgrube | m³ fast | 3 | 8 | 2,7 × 2,4 × 0,5 (B, lav grube) eller × 1,2 (A) (AN10) | – | – |
 | Graving under vann utenfor muren (fundamenter mot kanalen) | m³ fast | 10 | 10 | ISY 03.3 (S20) | 10 | – |
-| **Sum graveomfang** | m³ fast | **460** | **426** | | 140 | |
+| **Sum graveomfang** | m³ fast | **507** | **426** | | 140 | |
 | – herav gravd ut høsten 2026, ligger i dunge i kjelleren (estimat) | m³ fast | ca. 200 | ca. 200 | AN22 (spenn 150–235) | – | Må flyttes på nytt og kjøres bort |
-| – herav gjenstår å grave | m³ fast | ca. 260 | ca. 225 | | | |
-| Transport og deponi av hele graveomfanget (dungen også) | m³ løs | 575 | 535 | × 1,25 (AN17) | 140 m³ (03.5) | – |
-| | tonn | 830–920 | 770–850 | × 1,8–2,0 t/m³ (AN17) | 200 (03.6) | – |
+| – herav gjenstår å grave | m³ fast | ca. 307 | ca. 225 | | | |
+| Transport og deponi av hele graveomfanget (dungen også) | m³ løs | 634 | 535 | × 1,25 (AN17) | 140 m³ (03.5) | – |
+| | tonn | 910–1 010 | 770–850 | × 1,8–2,0 t/m³ (AN17) | 200 (03.6) | – |
 | Opsjon: arbeidsrom 0,5 m langs veggene | m³ fast | ca. 60 | ca. 40 | 81 m × 0,5 m × snittdybde | – | Opsjon |
 | Renseskikt av betong, 0,10 m | m³ | 35 | 35 | 347,4 × 0,10 (AN44) | – | Erstatter drenslag og sand i ISY 03.7 og 03.8 |
 | Utstøping under plata i E–G, der terrenget ligger under bunn grop | m³ | ca. 5 | 0 | 23,5 × ca. 0,2 | – | – |
@@ -62,7 +63,7 @@ Steinene som ble lagt langs foten av muren i høst (AN23, 5–15 m³), er ikke m
 
 | Post | Enhet | Mengde | Formel / kilde |
 |---|---|---|---|
-| Oppstempling av søyler, inkludert fundament for stempel på bunnen av gropa og gjennomføring i plata | stk | ca. 30–35 | ISY 25. Ole Mortens oppmåling (K135): 20 søyler mellom murlinja og Fjordgata, pluss ca. 10 langs murlinja og 4 i E–G (K-102). Ca. 450 kN per søyle i bruksgrense (beregninger § 2). Minst de ca. 10 grunne søylene og den innerste raden (`notat_soyler_dybde.md`, AN66). |
+| Oppstempling av søyler, inkludert fundament for stempel på bunnen av gropa og gjennomføring i plata | stk | ca. 30–35 | ISY 25. Ole Mortens oppmåling (K135): 20 søyler mellom murlinja og Fjordgata, pluss ca. 10 langs murlinja og 4 i E–G (K-102). Ca. 450 kN per søyle i bruksgrense (beregninger § 2). Alle søylene, også de dype, fordi de gamle fundamentene ikke kan regnes som bærende når det er gravd ned til bunn grop rundt dem (`notat_soyler_dybde.md`, lastveien 2026-12-06). |
 | Utskifting av de to radene med støtter nærmest Fjordgata (lavere enn 2 m) | stk | etter oppmåling | E-post 14.11 |
 | Kontroll og avstivning av gulvåsen som er fjernet ved åpningen (2x6-stempling) | stk | 1 | E-post 23.11 |
 | Sikring av sydveggen mot Fjordgata (berm, understøping i seksjoner på 1,0–1,2 m, eller spunt) | m | 17 | AN14. Begge metodene prises (review RIB og entreprenør). Detalj K-305. |
@@ -76,20 +77,22 @@ Steinene som ble lagt langs foten av muren i høst (AN23, 5–15 m³), er ikke m
 
 | Post | Enhet | Mengde | Kilde |
 |---|---|---|---|
-| Eksisterende søyler og fundamenter som kolliderer med plata | stk | etter oppmåling, trolig fundamentene under de ca. 10 grunne søylene | IFC, `notat_soyler_dybde.md` (AN66) |
+| Eksisterende søyler og fundamenter som kolliderer med plata | stk | etter oppmåling: fundamentene under de ca. 10 grunne søylene, og under de ca. 9 dype søylene ned til under renseskiktet (søylene kappes over). Volum ukjent, fundamentene er ikke sett. | IFC, `notat_soyler_dybde.md` (AN66, lastveien 2026-12-06) |
 | Ubrukte søylefundamenter fra 1980, der de ikke kan inngå | stk | 0–4 | E-post 14.11 |
 | Betongrester | m³ | ca. 2 | E-post 23.11 (betonghaug fjernet). Rest antatt. |
 | Oppmurt sirkulær brønn eller kum (dokumenteres først) | stk | 1 | E-post 27.10 og 29.10 |
 
-## P-01 Bunnplate med XPS og radon-/fuktsperre
+## P-01 Bunnplate med XPS og tenner
 
 | Post | Enhet | B (0,70 m) | A (0,45 m) | Formel / kilde | ISY | Avvik |
 |---|---|---|---|---|---|---|
 | Bunnplate B45 M40 Cl 0,10 (lavvarme) | m³ | 243 | 156 | 347,4 × t | 115 (05.14) | ISY tilsvarer 255 m² med 0,45 m. Plata er 347 m², og B er 0,70 m tykk (AN45). |
 | Armering bunnplate | kg | 48 600 | 31 300 | × 200 kg/m³ (AN40) | 17 250 (05.10) | Større volum og mer rissarmering |
 | Kantforskaling av plata | m | 81 | 81 | Omkrets | – | – |
-| XPS 500/700, 50 mm, under plata | m² | 347 | 347 | Plateareal (AN49). 50 mm beholdes etter ny vurdering 2026-12-04 (`notat_xps.md`). | 350 (03.10) | – |
-| Radon- og fuktsperre | m² | 388 | 388 | 347,4 + 81 × 0,5 oppbrett | 350 (05.19) | – |
+| XPS 500, 50 mm, under plata, uten PE-folie, skjøtene tapet | m² | 253 | 347 | B: plateareal minus tennene, 347 − 11 × 17,05 × 0,5 (AN49, `notat_xps.md`, `notat_glidning.md`, 2026-12-06). A: plateareal. | 350 (03.10) | Tennene i B er ikke isolert |
+| Radon- og fuktsperre | m² | – (reserve 388) | 388 | 347,4 + 81 × 0,5 oppbrett. I B ikke under plata, fordi den ville vært et glidesjikt. Det søkes dispensasjon (B14). Prises som reserve. | 350 (05.19) | – |
+| Tenner mot glidning, betong, 11 × 17,05 × 0,5 × 0,65 (fra underkant plate +1,00 til +0,35, tann A) | m³ | 61 | – | `notat_glidning.md`, AN73. Alternativ B: 76 m³. Støpt rett mot jorda. | – | Bare i B |
+| Armering i tennene | kg | 12 200 | – | × 200 kg/m³ (AN40) | – | – |
 | Kantisolasjon XPS mot plata | m² | 57 | 36 | 81 × plate | 30 (05.27) | – |
 | Overflate gulv (stålglatting og syrevask) | m² | 347 | 347 | Plateareal | 115 (05.25) | ISY-arealet passer ikke med plata |
 | Heisgrube, vegger 250 mm og bunn | m³ | ca. 6 | ca. 7 | B: 10,2 × 0,5 × 0,25 + 6,5 × 0,70. A: 10,2 × 1,2 × 0,25 + 6,5 × 0,45. | – | Ikke i ISY (D11) |

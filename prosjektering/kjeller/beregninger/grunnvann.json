@@ -1,0 +1,113 @@
+{
+  "_om": "Inndata til modellen for grunnvannet i gropa (T197.27), brukt av scripts/kjeller_grunnvann.py. Ingen målinger finnes. Modellen er en 1D-forplantning av tidevannet fra kanalen inn i fyllet (lineær diffusjon, Ferris-løsningen numerisk), drevet av Kartverkets prognose og en syntetisk stormflo.",
+  "prognose": {
+    "v": "temp/kartverket/tide_TRD_2027-04_2027-09_nn2000.xml",
+    "kilde": "Kartverket, Trondheim, april–september 2027, NN2000, hvert 10. minutt (beregninger § 3). Ikke i git."
+  },
+  "permeabilitet_m_s": {
+    "v": [
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "kilde": "AN29: 10⁻³–10⁻² m/s for tørrmur med hulrom og fyll av stein, tegl, koks og kull. Ingen målinger. 3 · 10⁻² er tatt med fordi tørrmur med hulrom kan være mer permeabel (review 2026-12-07)."
+  },
+  "magasinkoeffisient": {
+    "v": [
+      0.1,
+      0.25
+    ],
+    "kilde": "Spesifikk avgivelse (Sy) for fri grunnvannsflate i sandig, grusig fyll: vanlig 0,1–0,25 (lærebokverdier). Antatt."
+  },
+  "vannfoerende_tykkelse_m": {
+    "v": 2.0,
+    "kilde": "Fyll og friksjonsmasser fra ca. middelvann (0) ned til leira på ca. −1,5 til −3,0 (AN74), altså ca. 1,5–3 m. Antatt 2,0 m. Leira under regnes som tett."
+  },
+  "kanalkant_v": {
+    "v": [
+      32.2,
+      21.6
+    ],
+    "kilde": "Sjøen møter fyllet ved kanalkanten (v ≈ 32,2) ved lavvann. Ved høyvann står floa inn under brygga (AN36) og kan nå muren (v ≈ 21,6). Begge er regnet. Randen ved muren er den ugunstige for gropa."
+  },
+  "punkter_v": {
+    "v": {
+      "gropa ved muren": 19.45,
+      "midt i gropa": 10.0,
+      "gropa ved Fjordgata": 0.45
+    },
+    "kilde": "Innsiden av den nye veggen mot muren, midten og innsiden av veggen mot Fjordgata (graveplan_grunnlag.json)"
+  },
+  "domene_m": {
+    "v": 80.0,
+    "kilde": "Fra kanalkanten og 80 m innover (under Fjordgata), uten strømning ved enden. Mer innover endrer lite."
+  },
+  "noder": {
+    "v": 161
+  },
+  "nivaaer": {
+    "v": {
+      "bunn grøfter for tenner": 0.35,
+      "bunn grop": 0.85
+    },
+    "kilde": "notat_glidning.md (tann A), P-01"
+  },
+  "arbeidsvindu_t": {
+    "v": [
+      3.0,
+      6.0
+    ],
+    "kilde": "Antatt tid for å grave og støpe én grøft for en tann (ca. 3 t), og for å grave og støpe flere grøfter samme lavvann (ca. 6 t)."
+  },
+  "stormflo": {
+    "v": {
+      "topp": 3.2,
+      "tidevann_amplitude": [
+        0.93,
+        1.5
+      ],
+      "periode_t": 12.42,
+      "varighet_sigma_t": [
+        6.0,
+        12.0,
+        24.0,
+        48.0
+      ]
+    },
+    "kilde": "Dimensjonerende vannstand +3,20 som stormflo (glatt topp, Gauss) på toppen av middels tidevann (amplitude 0,93) og springtidevann (ca. 1,5), med varighet (standardavvik) 6, 12, 24 og 48 t. Toppen faller sammen med et høyvann. 10 døgn innkjøring med tidevann først (review 2026-12-07)."
+  },
+  "vaertillegg_m": {
+    "v": 0.4,
+    "kilde": "Som § 3 (AN47): vind og lufttrykk gir langperiodisk oppstuving som når nesten udempet inn i fyllet. Lagt til grunnvannet i andelene «med vær»."
+  },
+  "margin_m": {
+    "v": 0.2,
+    "kilde": "Grunnvannet skal stå minst ca. 0,2 m under bunnen av grøfta for at den skal kunne graves og støpes tørt (review 2026-12-07). Antatt."
+  },
+  "innkjoring_doegn": {
+    "v": 10,
+    "kilde": "De første døgnene brukes til innkjøring fra middelvann og tas ikke med i statistikken (review 2026-12-07)."
+  },
+  "vannkraft": {
+    "v": {
+      "bunn": 0.85,
+      "bredde_m": 17.05,
+      "glidning_tilstander": {
+        "0,5 m etterslep": [
+          2.7,
+          3.2
+        ],
+        "1,0 m etterslep": [
+          2.2,
+          3.2
+        ],
+        "1,5 m etterslep": [
+          1.7,
+          3.2
+        ]
+      }
+    },
+    "kilde": "Netto vannkraft mot karet regnes som i glidningen (kjeller_beregninger.py, sliding): 0,5 · γw · (h_land² − h_sjø²) · bredde, med høyder over bunn grop. Her er h_land grunnvannet ved Fjordgata og h_sjø grunnvannet ved muren i modellen. Glidningstilstandene (sjø, land) fra inndata.json."
+  }
+}

@@ -22,6 +22,7 @@ Usage (from the project root):
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import re
 from datetime import datetime
@@ -255,7 +256,33 @@ def sliding(d, alt="B"):
     K0 = 1 - np.sin(phi)
     gM = s("gamma_M_friksjon")
     mus = s("friksjon")
-    out = {"vekt_W_kN": round(W), "H_m": round(H, 2), "Ka": round(Ka, 3), "K0": round(K0, 3), "tilstander": []}
+    wsrc = s("vekt_opptalt")
+    counted = json.loads(Path(wsrc["fil"]).read_text(encoding="utf-8"))
+    for k in wsrc["sti"]:
+        counted = counted[k]
+    # variant without the items that can be removed during the service life (cell walls, installations)
+    ex = wsrc["uten_poster"]
+    ev = json.loads(Path(ex["fil"]).read_text(encoding="utf-8"))
+    kn_per_t = float(counted) / ev["etter_tonn"]["kjeller"]
+    removable = sum(pst["tonn"].get("kjeller", 0.0) for pst in ev["poster"] if pst["post"] in ex["poster"]) * kn_per_t
+    # the counted weight was made with the slab thickness in "plate_t_opptalt"; adjust for another slab thickness
+    counted = float(counted) + (a["plate_t"] - wsrc["plate_t_opptalt"]) * val(d, "laster", "gamma_betong") * area
+    gstb = wsrc["faktor_stabiliserende"]
+    # only the share of the building above that goes through the columns into the slab (AN46); the rest goes
+    # down into the old long walls, which do not stand on the tank
+    names = {pst["post"] for pst in ev["poster"]}
+    assert all(n in names for n in wsrc["poster_ikke_bygg"]), "unknown item in poster_ikke_bygg"
+    bygg_full = (ev["etter_tonn"]["kjeller"] - sum(pst["tonn"].get("kjeller", 0.0) for pst in ev["poster"]
+                                                    if pst["post"] in wsrc["poster_ikke_bygg"])) * kn_per_t
+    out_share = 1.0 - wsrc["andel_via_soyler"]
+    outside_full = out_share * bygg_full
+    outside_fixed = out_share * (bygg_full - removable)
+    weights = {"RIB (§ 1)": W,
+               f"opptalt uten cellevegger og installasjoner × {gstb:g}": gstb * (float(counted) - removable - outside_fixed),
+               "opptalt uten cellevegger og installasjoner": float(counted) - removable - outside_fixed,
+               "opptalt (§ 10–11)": float(counted) - outside_full}
+    out = {"vekt_W_kN": round(W), "vekt_opptalt_kN": round(float(counted)), "vekt_uten_flyttbare_kN": round(float(counted) - removable - outside_fixed), "H_m": round(H, 2), "Ka": round(Ka, 3),
+           "K0": round(K0, 3), "tilstander": []}
     for st in s("tilstander"):
         sea, land = st["sjo"], st["land"]
         head = max(0.0, (sea + land) / 2 - uk)           # linear pore pressure under the slab, mean head
@@ -287,13 +314,50 @@ def sliding(d, alt="B"):
                 Rk = np.tan(phi) * Nk
                 Ek = {k: _earth_force(K, H + dk, top - land, s("gamma_jord"), s("gamma_jord_neddykket"), q) * B
                       for k, K in (("aktivt", Ka), ("hvile", K0))}
-                Fw = 0.5 * gw * ((hl + dk) ** 2 - (hs + dk if hs > 0 else 0.0) ** 2) * B
+                Fw = 0.5 * gw * (max(0.0, land - (base - dk)) ** 2 - max(0.0, sea - (base - dk)) ** 2) * B
                 keys[f"dk={dk:g}"] = {"FS_aktivt": round(Rk / (Ek["aktivt"] + Fw), 2),
                                       "FS_hvile": round(Rk / (Ek["hvile"] + Fw), 2),
                                       "FSd_aktivt": round(Rk / gM / (Ek["aktivt"] + Fw), 2)}
+            # Shear keys (T197.55): two mechanisms, the lower governs.
+            #  (a) block: the soil between the keys moves with the tank, slip plane in the soil at key depth
+            #      (tan phi on N + gamma' * A * dk). Valid only when the key spacing is below ca. 3-4 x dk.
+            #  (b) the slab slides on the layer under it (mu * N) and each key pushes a passive wedge in the soil
+            #      in front of it, with the contact stress under the slab (N / A) as surcharge. The passive
+            #      resistance is reduced by a mobilisation factor, since it needs more displacement than friction.
+            tk = s("tenner")
+            Kp = (1 + np.sin(phi)) / (1 - np.sin(phi))
+            phid = np.arctan(np.tan(phi) / gM)                 # design friction angle (gamma_M on tan phi)
+            Kpd = (1 + np.sin(phid)) / (1 - np.sin(phid))
+            K0d = 1 - np.sin(phid)
+            mech = []
+            for (wname, Wv), n_keys, dk, mu_b, mob in itertools.product(weights.items(), tk["antall"], tk["dybde_m"],
+                                                                      tk["friksjon_under_plata"], tk["mobilisering_passiv"]):
+                Nw = max(0.0, Wv - U)
+                q_contact = Nw / area
+                Ek = {k: _earth_force(K, H + dk, top - land, s("gamma_jord"), s("gamma_jord_neddykket"), q) * B
+                      for k, K in (("aktivt", Ka), ("hvile", K0))}
+                Fw = 0.5 * gw * (max(0.0, land - (base - dk)) ** 2 - max(0.0, sea - (base - dk)) ** 2) * B
+                R_a = np.tan(phi) * (Nw + s("gamma_jord_neddykket") * area * dk)
+                Ep = Kp * (q_contact * dk + 0.5 * s("gamma_jord_neddykket") * dk ** 2) * tk["lengde_m"]
+                R_b = mu_b * Nw + mob * n_keys * Ep
+                spacing = tk["plate_lengde_m"] / (n_keys - 1)    # centre distance with keys at both ends
+                R = min(R_a, R_b)
+                # design check: gamma_M on tan phi, on the base friction and in Kp and K0 (earth pressure at rest)
+                Ed = _earth_force(K0d, H + dk, top - land, s("gamma_jord"), s("gamma_jord_neddykket"), q) * B
+                R_ad = np.tan(phid) * (Nw + s("gamma_jord_neddykket") * area * dk)
+                Epd = Kpd * (q_contact * dk + 0.5 * s("gamma_jord_neddykket") * dk ** 2) * tk["lengde_m"]
+                R_bd = (mu_b / gM) * Nw + mob * n_keys * Epd
+                FSd = min(R_ad, R_bd) / (Ed + Fw)
+                mech.append({"vekt": wname, "N_kN": round(Nw), "antall": n_keys, "avstand_m": round(spacing, 2), "dybde_m": dk, "friksjon_plate": mu_b,
+                             "mobilisering": mob, "avstand_over_dybde": round(spacing / dk, 1),
+                             "passiv_per_tann_kN": round(Ep), "R_blokk_kN": round(R_a), "R_friksjon_passiv_kN": round(R_b),
+                             "styrende": "blokk" if R_a <= R_b else "friksjon og passiv",
+                             "FS_aktivt": round(R / (Ek["aktivt"] + Fw), 2), "FS_hvile": round(R / (Ek["hvile"] + Fw), 2),
+                             "FSd_hvile": round(FSd, 2), "skyvende_hvile_kN": round(Ek["hvile"] + Fw, 1),
+                             "skyvende_hvile_d_kN": round(Ed + Fw, 1)})
             row["per_trafikklast"][f"q={q:g}"] = {"jordtrykk_aktivt_kN": round(E["aktivt"]),
                                                  "jordtrykk_hvile_kN": round(E["hvile"]), "friksjon": res,
-                                                 "nokler_glideplan_i_jord": keys}
+                                                 "nokler_glideplan_i_jord": keys, "tenner_to_mekanismer": mech}
         out["tilstander"].append(row)
     # construction phase: slab and walls up to the wall top, no building, flood openings at +2.30
     Wb = up["egenvekt_plate_kN"] + val(d, "geometri", "omkrets_m") * val(d, "geometri", "vegg_ensidig_t") * \

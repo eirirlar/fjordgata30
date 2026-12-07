@@ -12,6 +12,7 @@ Denne README-en er en lenkeindeks til dokumentasjonen under `docs/` + en rask op
 | [`docs/aktivering.md`](docs/aktivering.md) | Aktivering per nytt terminalvindu |
 | [`docs/bildescoring.md`](docs/bildescoring.md) | Bruk av bildescoring-pipelinen, inkl. henting fra Google Drive (`fetch_images.py`) |
 | [`docs/referanse.md § Drive-uttrekk`](docs/referanse.md#drive-uttrekk-drive_fetchpy) | Liste og nedlasting av utvalgte Drive-filer (`drive_fetch.py`), f.eks. kildegrunnlaget for kjelleren |
+| [`docs/referanse.md § Figurer og tegninger`](docs/referanse.md#figurer-og-tegninger-build_figurespy) | Lage figurene og tegningene som ikke ligger i git (`build_figures.py`), og hvilke inndata fra Drive og `temp/` de trenger |
 | [`docs/transkribering.md`](docs/transkribering.md) | Transkribering av lydopptak med WhisperX |
 | [`docs/dokumentkonvertering.md`](docs/dokumentkonvertering.md) | Pandoc → docx/pdf med mermaid-diagrammer, og PDF med KodeWorks-malen (`build_kodeworks_pdf.py`) |
 | [`docs/analyseverktoy.md`](docs/analyseverktoy.md) | Arealoversikt, konkurranseanalyse, PDF-tegninger |

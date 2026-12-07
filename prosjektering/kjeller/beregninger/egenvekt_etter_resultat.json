@@ -1,0 +1,133 @@
+{
+ "for_tonn": {
+  "kjeller": 200.1,
+  "landkar": 307.3
+ },
+ "poster": [
+  {
+   "post": "Tømmer, stolper og gulv i kjelleren",
+   "tonn": {
+    "kjeller": -11.6
+   }
+  },
+  {
+   "post": "Innredning før (ikke modellert)",
+   "tonn": {
+    "kjeller": -67.1,
+    "landkar": -41.4
+   }
+  },
+  {
+   "post": "Eksisterende tak",
+   "tonn": {
+    "kjeller": -8.7,
+    "landkar": -5.6
+   }
+  },
+  {
+   "post": "Karet: bunnplate",
+   "tonn": {
+    "kjeller": 619.8
+   }
+  },
+  {
+   "post": "Karet: yttervegger",
+   "tonn": {
+    "kjeller": 156.9
+   }
+  },
+  {
+   "post": "Karet: delevegger V-03",
+   "tonn": {
+    "kjeller": 89.8
+   }
+  },
+  {
+   "post": "Karet: heisgrube og pumpekum",
+   "tonn": {
+    "kjeller": 6.1
+   }
+  },
+  {
+   "post": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+   "tonn": {
+    "landkar": 121.1
+   }
+  },
+  {
+   "post": "Nye betongsøyler under brygga",
+   "tonn": {
+    "landkar": 5.1
+   }
+  },
+  {
+   "post": "Cellevegger",
+   "tonn": {
+    "kjeller": 85.0,
+    "landkar": 43.5
+   }
+  },
+  {
+   "post": "Installasjoner (sprinkler med vann, ventilasjon, el)",
+   "tonn": {
+    "kjeller": 63.7,
+    "landkar": 32.6
+   }
+  },
+  {
+   "post": "Nytt bjelkelag i tillegg til rundåsene",
+   "tonn": {
+    "kjeller": 38.2,
+    "landkar": 23.5
+   }
+  },
+  {
+   "post": "Brannbeskyttelse av etasjeskillerne (2 lag gips med lekter)",
+   "tonn": {
+    "kjeller": 44.3,
+    "landkar": 27.2
+   }
+  },
+  {
+   "post": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje",
+   "tonn": {
+    "kjeller": 68.7
+   }
+  },
+  {
+   "post": "Trappesjakter, lette (tre eller stål)",
+   "tonn": {
+    "kjeller": 8.9,
+    "landkar": 5.4
+   }
+  },
+  {
+   "post": "Nytt tak",
+   "tonn": {
+    "kjeller": 28.3,
+    "landkar": 17.4
+   }
+  }
+ ],
+ "etter_tonn": {
+  "kjeller": 1322.4,
+  "landkar": 536.0
+ },
+ "endring_tonn": {
+  "kjeller": 1122.3,
+  "landkar": 228.7
+ },
+ "for_kPa": {
+  "kjeller": 5.7,
+  "landkar": 14.1
+ },
+ "etter_kPa": {
+  "kjeller": 37.3,
+  "landkar": 24.7
+ },
+ "endring_kPa": {
+  "kjeller": 31.7,
+  "landkar": 10.5
+ },
+ "_merknad": "Uten laftveggene (de står på langveggene, uendret) og uten de uavklarte skivene ved labankene. Massene som graves ut, er ikke med; de ligger i terrenget i stabilitetsmodellen."
+}

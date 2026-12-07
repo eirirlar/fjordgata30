@@ -1,0 +1,6828 @@
+{
+ "utgravd_dybde_snitt_m": 1.36,
+ "utgravd_kPa": {
+  "18.0": 24.5,
+  "17.0": 23.1,
+  "19.0": 25.9
+ },
+ "netto_kPa": {
+  "faktisk": {
+   "kjeller": 7.6,
+   "landkar": 10.9
+  },
+  "eurokode_psi2": {
+   "kjeller": 31.9,
+   "landkar": 29.7
+  },
+  "faktisk, tungt gods": {
+   "kjeller": 12.6,
+   "landkar": 15.9
+  }
+ },
+ "rader": [
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 33,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 65,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 58,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 41,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 50,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 100,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 47,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 71,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 16,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 77,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 106,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 64,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 37,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 127,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 69,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 49,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 97,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 60,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 119,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 25,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 85,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 106,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 8,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 15,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 64,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 10,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 30,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 59,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 9,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 6,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 13,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 9,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 41,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 52,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 8,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 10,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 49,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 63,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 9,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 6,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 13,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 9,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 57,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 3,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 5,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 10,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 3,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 5,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 10,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 6,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 3,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 5,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 10,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 7,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 33,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 87,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 58,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 33,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 114,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 134,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 23,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 16,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 77,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 104,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 62,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 124,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 19,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 61,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 46,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 109,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 75,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 41,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 12,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 9,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 30,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 18,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 58,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 37,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 22,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 16,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 72,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 135,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 78,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 268,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 182,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 105,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 74,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 363,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 217,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 125,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 431,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 121,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 71,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 51,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 238,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 168,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 98,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 69,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 332,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 202,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 117,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 83,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 401,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 100,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 60,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 194,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 147,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 86,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 62,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 288,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 181,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 106,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 76,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 356,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 134,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 77,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 265,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 182,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 105,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 74,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 362,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 218,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 125,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 434,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 120,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 70,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 50,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 236,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 168,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 98,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 69,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 333,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 204,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 118,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 84,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 405,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 99,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 59,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 192,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 148,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 87,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 63,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 289,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 183,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 107,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 77,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 361,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 48,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 162,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 111,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 64,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 220,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 133,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 77,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 265,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 72,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 42,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 141,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 101,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 59,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 42,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 199,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 123,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 72,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 51,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 244,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 59,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 36,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 114,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 52,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 171,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 110,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 65,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 47,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 216,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 79,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 46,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 33,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 156,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 110,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 64,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 219,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 135,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 78,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 269,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 70,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 41,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 30,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 138,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 101,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 59,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 42,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 200,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 127,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 73,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 52,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 251,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 58,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 113,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 53,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 175,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 114,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 67,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 225,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 49,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 28,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 97,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 68,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 136,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 15,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 28,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 96,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 135,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 14,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 50,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 46,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 92,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 66,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 38,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 131,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 122,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 71,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 50,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 243,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 164,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 94,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 325,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 194,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 112,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 79,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 386,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 109,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 64,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 46,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 215,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 150,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 87,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 62,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 297,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 181,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 105,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 74,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 358,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 90,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 54,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 174,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 131,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 77,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 256,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 161,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 94,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 68,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 317,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 77,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 153,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 105,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 61,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 208,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 126,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 73,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 51,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 251,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 68,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 40,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 133,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 95,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 56,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 188,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 117,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 68,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 231,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 34,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 83,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 49,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 162,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 104,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 61,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 205,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 73,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 42,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 30,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 146,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 50,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 175,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 28,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 95,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 68,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 134,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 48,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 163,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 24,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 78,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 59,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 116,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 74,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 43,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i karet",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 145,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 60,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 120,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 83,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 48,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 164,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 99,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 57,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 197,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 76,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 44,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 151,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 93,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 184,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 132,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 83,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 49,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 164,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 19,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 64,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 87,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 31,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 106,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 23,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 79,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 49,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 97,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 14,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 21,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 68,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved Fjordgata",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 86,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 63,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 88,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 109,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 12,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 41,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 81,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 52,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 30,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 102,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 14,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 21,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 71,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 47,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved nabobygget (langveggen)",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 92,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 6,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 8,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 6,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 8,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 28,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 56,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 10,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 6,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 4,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 8,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 16,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 11,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "nabobygget, 3 m utenfor langveggen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 0
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 64,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 37,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 127,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 85,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 49,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 169,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 100,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 57,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 198,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 57,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 33,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 112,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 78,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 154,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 93,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 38,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 183,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 47,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 28,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 20,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 90,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 67,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 40,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 132,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 48,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 161,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 41,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 81,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 110,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 66,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 38,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 131,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 15,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 71,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 50,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 29,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 21,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 99,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 61,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 121,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 18,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 13,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 57,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 85,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 54,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 2
+  }
+ ]
+}

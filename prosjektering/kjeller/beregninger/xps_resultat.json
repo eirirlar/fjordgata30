@@ -1,0 +1,118 @@
+{
+ "B_m": 8.57,
+ "merforbruk_mot_U018_kWh": {
+  "0": 4760.0,
+  "50": 1340.0,
+  "50 mm under plata uten PE, tenner gjennom": 2270.0
+ },
+ "rader": [
+  {
+   "tykkelse_mm": 0,
+   "U": 0.528,
+   "varmetap_kWh": 7220.0,
+   "spart_kWh": 0.0,
+   "investering_kr": 0.0,
+   "naaverdi_30_kr": null,
+   "naaverdi_100_kr": null,
+   "naaverdi_30_udiskontert_kr": null,
+   "bunn_grop": 0.9
+  },
+  {
+   "tykkelse_mm": 50,
+   "U": 0.278,
+   "varmetap_kWh": 3800.0,
+   "spart_kWh": 3420.0,
+   "investering_kr": 90000.0,
+   "naaverdi_30_kr": -31000.0,
+   "naaverdi_100_kr": -6000.0,
+   "naaverdi_30_udiskontert_kr": 12000.0,
+   "bunn_grop": 0.85
+  },
+  {
+   "tykkelse_mm": 100,
+   "U": 0.194,
+   "varmetap_kWh": 2650.0,
+   "spart_kWh": 4570.0,
+   "investering_kr": 156000.0,
+   "naaverdi_30_kr": -77000.0,
+   "naaverdi_100_kr": -44000.0,
+   "naaverdi_30_udiskontert_kr": -19000.0,
+   "bunn_grop": 0.8
+  },
+  {
+   "tykkelse_mm": 115,
+   "U": 0.177,
+   "varmetap_kWh": 2430.0,
+   "spart_kWh": 4800.0,
+   "investering_kr": 176000.0,
+   "naaverdi_30_kr": -93000.0,
+   "naaverdi_100_kr": -58000.0,
+   "naaverdi_30_udiskontert_kr": -32000.0,
+   "bunn_grop": 0.785
+  },
+  {
+   "tykkelse_mm": 150,
+   "U": 0.149,
+   "varmetap_kWh": 2030.0,
+   "spart_kWh": 5190.0,
+   "investering_kr": 222000.0,
+   "naaverdi_30_kr": -132000.0,
+   "naaverdi_100_kr": -95000.0,
+   "naaverdi_30_udiskontert_kr": -66000.0,
+   "bunn_grop": 0.75
+  },
+  {
+   "tykkelse_mm": 200,
+   "U": 0.122,
+   "varmetap_kWh": 1670.0,
+   "spart_kWh": 5550.0,
+   "investering_kr": 288000.0,
+   "naaverdi_30_kr": -192000.0,
+   "naaverdi_100_kr": -152000.0,
+   "naaverdi_30_udiskontert_kr": -121000.0,
+   "bunn_grop": 0.7
+  },
+  {
+   "tykkelse_mm": "kant",
+   "U": 0.435,
+   "varmetap_kWh": 5950.0,
+   "spart_kWh": 1270.0,
+   "investering_kr": 21000,
+   "naaverdi_30_kr": 1000.0,
+   "naaverdi_100_kr": 10000.0,
+   "naaverdi_30_udiskontert_kr": 17000.0,
+   "bunn_grop": 0.9
+  },
+  {
+   "tykkelse_mm": "50 mm under plata uten PE, tenner gjennom",
+   "U": 0.346,
+   "varmetap_kWh": 4730.0,
+   "spart_kWh": 2490.0,
+   "investering_kr": 75000.0,
+   "naaverdi_30_kr": -32000.0,
+   "naaverdi_100_kr": -14000.0,
+   "naaverdi_30_udiskontert_kr": -0.0,
+   "bunn_grop": 0.85,
+   "uisolert_andel_tenner": 0.27,
+   "naaverdi_100_grunnvann_30pst_kr": 4000.0,
+   "fuktig_xps": {
+    "U": 0.357,
+    "spart_kWh": 2340.0,
+    "naaverdi_100_kr": -18000.0
+   }
+  },
+  {
+   "tykkelse_mm": "50 mm over plata med påstøp",
+   "U": 0.278,
+   "varmetap_kWh": 3800.0,
+   "spart_kWh": 3420.0,
+   "investering_kr": 262000.0,
+   "naaverdi_30_kr": -203000.0,
+   "naaverdi_100_kr": -179000.0,
+   "naaverdi_30_udiskontert_kr": -160000.0,
+   "bunn_grop": 0.77,
+   "uisolert_andel_tenner": null,
+   "naaverdi_100_grunnvann_30pst_kr": -153000.0
+  }
+ ]
+}

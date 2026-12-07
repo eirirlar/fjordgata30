@@ -1,54 +1,54 @@
 {
   "kjeller": {
-    "for_egenvekt_kPa": 9.2,
+    "for_egenvekt_kPa": 5.7,
     "for_bruk_kPa": 3.2,
-    "for_sum_kPa": 12.4,
-    "etter_egenvekt_kPa": 37.1,
+    "for_sum_kPa": 8.9,
+    "etter_egenvekt_kPa": 37.3,
     "drift_nyttelast_dimensjonerende_kPa": 35.0,
     "drift_nyttelast_vedvarende_psi2_kPa": 28.0,
     "drift_nyttelast_faktisk_kPa": 3.7,
-    "drift_sum_faktisk_kPa": 40.8,
-    "drift_sum_psi2_kPa": 65.1,
-    "okning_faktisk_kPa": 28.4,
-    "okning_psi2_kPa": 52.7,
+    "drift_sum_faktisk_kPa": 41.0,
+    "drift_sum_psi2_kPa": 65.3,
+    "okning_faktisk_kPa": 32.1,
+    "okning_psi2_kPa": 56.4,
     "kN": {
-      "for_egenvekt": 3196,
+      "for_egenvekt": 1980,
       "for_bruk": 1112,
-      "for_sum": 4308,
-      "etter_egenvekt": 12889,
+      "for_sum": 3092,
+      "etter_egenvekt": 12958,
       "drift_nyttelast_dimensjonerende": 12159,
       "drift_nyttelast_vedvarende_psi2": 9727,
       "drift_nyttelast_faktisk": 1285,
-      "drift_sum_faktisk": 14174,
-      "drift_sum_psi2": 22616,
-      "okning_faktisk": 9866,
-      "okning_psi2": 18308
+      "drift_sum_faktisk": 14243,
+      "drift_sum_psi2": 22685,
+      "okning_faktisk": 11152,
+      "okning_psi2": 19593
     }
   },
   "landkar": {
-    "for_egenvekt_kPa": 9.3,
+    "for_egenvekt_kPa": 14.1,
     "for_bruk_kPa": 2.9,
-    "for_sum_kPa": 12.2,
-    "etter_egenvekt_kPa": 12.8,
+    "for_sum_kPa": 17.0,
+    "etter_egenvekt_kPa": 24.7,
     "drift_nyttelast_dimensjonerende_kPa": 27.5,
     "drift_nyttelast_vedvarende_psi2_kPa": 22.0,
     "drift_nyttelast_faktisk_kPa": 3.2,
-    "drift_sum_faktisk_kPa": 16.0,
-    "drift_sum_psi2_kPa": 34.8,
-    "okning_faktisk_kPa": 3.8,
-    "okning_psi2_kPa": 22.6,
+    "drift_sum_faktisk_kPa": 27.9,
+    "drift_sum_psi2_kPa": 46.7,
+    "okning_faktisk_kPa": 10.9,
+    "okning_psi2_kPa": 29.7,
     "kN": {
-      "for_egenvekt": 1983,
+      "for_egenvekt": 3006,
       "for_bruk": 618,
-      "for_sum": 2601,
-      "etter_egenvekt": 2729,
+      "for_sum": 3624,
+      "etter_egenvekt": 5266,
       "drift_nyttelast_dimensjonerende": 5863,
       "drift_nyttelast_vedvarende_psi2": 4690,
       "drift_nyttelast_faktisk": 682,
-      "drift_sum_faktisk": 3411,
-      "drift_sum_psi2": 7419,
-      "okning_faktisk": 810,
-      "okning_psi2": 4818
+      "drift_sum_faktisk": 5948,
+      "drift_sum_psi2": 9956,
+      "okning_faktisk": 2324,
+      "okning_psi2": 6332
     }
   },
   "minilager_nedenfra": {
@@ -141,5 +141,5 @@
     },
     "_lokalt_en_celle_full_av_arkiv_kPa": 9.2
   },
-  "_merknad": "Per m² grunnflate. Kjellersonen: karet (plate, vegger, delevegger) er fordelt på 347 m². Massene som er gravd ut (ca. 1,3 m fyll i snitt, ca. 21–24 kPa), er ikke med; de ligger i terrenget i stabilitetsmodellen. Egenvekten av ytterveggene (laft) går ned i langveggene og er ikke med."
+  "_merknad": "Per m² grunnflate. Egenvekt før og etter er telt opp (egenvekt_for_resultat.json og egenvekt_etter_resultat.json). Kjellersonen: karet (plate, vegger, delevegger) er fordelt på 347 m². Massene som er gravd ut (ca. 1,3 m fyll i snitt, ca. 21–24 kPa), er ikke med; de ligger i terrenget i stabilitetsmodellen. Egenvekten av ytterveggene (laft) går ned i langveggene og er ikke med."
 }

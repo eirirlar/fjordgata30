@@ -1,0 +1,98 @@
+{
+  "_om": "Inndata til oppdrift for flere platetykkelser med opptalt egenvekt (T197.57), brukt av scripts/kjeller_oppdrift_tykkelse.py. Geometri, vannstander og partialfaktorer leses fra inndata.json, egenvekten fra egenvekt_etter_resultat.json, så tallene står ett sted.",
+  "filer": {
+    "inndata": "inndata.json",
+    "egenvekt_etter": "egenvekt_etter_resultat.json",
+    "laster": "laster_resultat.json",
+    "graveplan": "../tegninger/graveplan_resultat.json",
+    "plate_kontroll": "plate_kontroll.json"
+  },
+  "tykkelser_m": {
+    "v": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "kilde": "0,70 m er grunnlaget (AN45). De tynnere er varianter."
+  },
+  "lag_under_plata_m": {
+    "v": 0.15,
+    "kilde": "XPS 0,05 m og renseskikt 0,10 m (P-01): bunn grop = underkant plate − 0,15"
+  },
+  "poster_paa_plata": {
+    "v": [
+      "Karet: delevegger V-03",
+      "Karet: heisgrube og pumpekum",
+      "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje"
+    ],
+    "kilde": "Permanent betong som står på plata og ikke er regnet med i § 1 (plata og ytterveggene regnes fra geometrien). Fra egenvekt_etter_resultat.json."
+  },
+  "poster_bygg_over": {
+    "v": {
+      "for": "for_tonn",
+      "fjernet": [
+        "Tømmer, stolper og gulv i kjelleren",
+        "Innredning før (ikke modellert)",
+        "Eksisterende tak"
+      ],
+      "lagt_til": [
+        "Nytt bjelkelag i tillegg til rundåsene",
+        "Brannbeskyttelse av etasjeskillerne (2 lag gips med lekter)",
+        "Trappesjakter, lette (tre eller stål)",
+        "Nytt tak"
+      ]
+    },
+    "kilde": "Bygget over kjelleren etter ombyggingen, uten cellevegger og installasjoner (kan fjernes eller endres i levetiden) og uten karet og heissjakten. Fra egenvekt_etter_resultat.json, kjellersonen."
+  },
+  "andel_via_soyler": {
+    "v": 0.829,
+    "kilde": "AN46: 288 m² søylefelt av 347 m² kjellersone. Resten av bygget går ned i langveggene."
+  },
+  "andel_2_etasjer": {
+    "v": 0.458,
+    "kilde": "Hvis 3.–5. etasje tas ned: samme forhold som i § 1, (2 × 1,5 + 0,8) / (5 × 1,5 + 0,8) = 3,8 / 8,3 (RIB). Den opptalte egenvekten er ikke fordelt per etasje etter ombyggingen. Kontrollregnet med taket fullt og resten delt på 5 etasjer: ca. 110 t mot 106 t, altså godt nok (review 2026-12-06). Antakelse."
+  },
+  "tenner": {
+    "v": {
+      "antall": 11,
+      "lengde_m": 17.05,
+      "bredde_m": 0.5,
+      "under_bunn_grop_m": 0.5,
+      "form": "rektangulær"
+    },
+    "kilde": "notat_glidning.md, AN73 (11 tenner etter rettingen 2026-12-06). Tennene går fra underkant plate til 0,5 m under bunn grop. Betongen regnes som stabiliserende (× 0,9), og oppdriften på tennene som destabiliserende (× 1,0). Sagtenner (2026-12-06): loddrett mot kanalen, 45° mot Fjordgata, spiss nederst. Tverrsnittet er en rettvinklet trekant med høyde og bredde lik høyden fra underkant plate til spissen. Endret til rektangulær 0,5 m (tann A, byggherren 2026-12-06)."
+  },
+  "vannstander": {
+    "v": {
+      "byggefase": "overlop_byggefase",
+      "dimensjonerende": "dim_vannstand",
+      "øvre estimat": "hoyt_estimat"
+    },
+    "kilde": "inndata.json, vannstander (§ 1)"
+  },
+  "glidning_tenner": {
+    "v": {
+      "vannstand": "Dimensjonerende vannstand",
+      "vekt": "opptalt uten cellevegger og installasjoner × 0.9",
+      "friksjon": 0.46,
+      "mobilisering": 0.5,
+      "varianter": [
+        [
+          11,
+          0.5
+        ],
+        [
+          8,
+          1.0
+        ]
+      ]
+    },
+    "kilde": "Glidningen ved +3,20 regnes med sliding() i kjeller_beregninger.py for hver tykkelse (alternativ B med ny plate_t, uk_plate og bunn_grop). Samme vektvariant, friksjon og mobilisering som anbefalingen for tennene (notat_glidning.md)."
+  },
+  "heissjakt_post": {
+    "v": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje",
+    "kilde": "Heissjakta skaleres med andel_2_etasjer når 3.–5. etasje tas ned (review 2026-12-06)."
+  }
+}

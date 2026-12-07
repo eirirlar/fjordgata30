@@ -5,10 +5,15 @@ Auto-metrikker normaliseres til 1–10 med p5/p95 (samme som build_scores.py).
 Alle 723 features skaleres deretter med StandardScaler før Ridge, siden
 auto-metrikker (1–10) og CLIP-scores (~0.1–0.4) er på ulike skalaer.
 
+Hoppes over når scores_auto.csv, scores_clip.csv, scores_manual.csv,
+weights_combined.json og alpha er uendret siden forrige kjøring (sjekksummer i
+data/scoring_state.json). Nye manuelle vurderinger fanges dermed opp automatisk.
+
 Bruk:
     python scripts/calibrate_combined.py --dry-run
     python scripts/calibrate_combined.py
     python scripts/calibrate_combined.py --alpha 0.5
+    python scripts/calibrate_combined.py --force   # kjør selv om grunnlaget er uendret
 """
 
 from __future__ import annotations
@@ -20,14 +25,17 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from sklearn.linear_model import Ridge
-from sklearn.preprocessing import StandardScaler
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import scoring_state
 
 DATA_DIR         = Path(__file__).resolve().parents[1] / "data"
 SCORES_AUTO      = DATA_DIR / "scores_auto.csv"
 SCORES_CLIP      = DATA_DIR / "scores_clip.csv"
 SCORES_MANUAL    = DATA_DIR / "scores_manual.csv"
 WEIGHTS_COMBINED = DATA_DIR / "weights_combined.json"
+
+STEP = "calibrate_combined"
 
 P_LOW, P_HIGH = 5, 95
 
@@ -96,12 +104,32 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Kombinert Ridge-regresjon (T50)")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--alpha", type=float, default=100.0)
+    parser.add_argument("--force", action="store_true",
+                        help="Kalibrer selv om grunnlaget er uendret")
     args = parser.parse_args()
 
     for f in (SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL):
         if not f.exists():
             print(f"FEIL: {f.name} finnes ikke.")
             sys.exit(1)
+
+    tracked = [SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL, WEIGHTS_COMBINED]
+    params = {"alpha": args.alpha}
+    print("Sjekker om grunnlaget er endret siden forrige kalibrering …", flush=True)
+    fp = scoring_state.fingerprint(tracked, params)
+    if not args.force and not args.dry_run:
+        if scoring_state.is_unchanged(STEP, fp):
+            print("Uendret grunnlag – beholder vektene i weights_combined.json.")
+            scoring_state.summary("kalibrering: uendret grunnlag, hoppet over")
+            return
+        changed = scoring_state.changed_files(STEP, fp)
+        if changed:
+            print(f"Endret siden forrige kalibrering: {', '.join(changed)}")
+        else:
+            print("Ingen lagret sjekksum fra før – kalibrerer og lagrer sjekksummen.")
+
+    from sklearn.linear_model import Ridge
+    from sklearn.preprocessing import StandardScaler
 
     auto   = _read_auto_normalized()
     clip   = _read_clip()
@@ -172,8 +200,10 @@ def main() -> None:
         WEIGHTS_COMBINED.write_text(
             json.dumps(weights, indent=2, ensure_ascii=False), encoding="utf-8"
         )
+        scoring_state.save(STEP, scoring_state.fingerprint(tracked, params))
         print(f"Kombinerte vekter lagret: {WEIGHTS_COMBINED}")
         print(f"Kjør nå: python scripts/build_scores.py")
+        scoring_state.summary(f"kalibrering: kjørt, {len(joined)} manuelt vurderte bilder, R² {r2:.3f}")
     else:
         print("Dry-run – ingen filer skrevet.")
 

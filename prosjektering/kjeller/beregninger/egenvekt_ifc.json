@@ -109,6 +109,16 @@
     "sone_areal_m2": {
       "kjeller": 347.4,
       "landkar": 213.2
+    },
+    "ikke_modellert_kPa": {
+      "v": {
+        "1. etasje": 0.8,
+        "2. etasje": 0.8,
+        "3. etasje": 0.1,
+        "4. etasje": 0.1,
+        "5. etasje": 0.1
+      },
+      "kilde": "Antatt (AN76): innervegger, himlinger, gulvbelegg og installasjoner, som IFC ikke har. Innbo og bruk før ombyggingen er ikke med her; det står i laster_bygg.json (bruk før ombyggingen). 1. og 2. etasje var innredet (kontor, butikk, kurslokaler og et minilager i 2. etasje, revet høsten 2026). 3.–5. etasje var uinnredet. Gjelder per m² i begge soner."
     }
   }
 }

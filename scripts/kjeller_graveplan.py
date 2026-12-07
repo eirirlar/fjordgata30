@@ -14,7 +14,7 @@ Writes SVG and PNG for each sheet (no PDF until the owner asks for it) to prosje
 levels and volumes to graveplan_resultat.json in the same folder.
 
 Usage (from the project root):
-    uv run scripts/kjeller_graveplan.py [--data <json>] [--out <dir>] [--date YYYY-MM-DD]
+    uv run scripts/kjeller_graveplan.py [--data <json>] [--out <dir>] [--date YYYY-MM-DD (default: tegningsdato in the data file)]
 """
 from __future__ import annotations
 
@@ -83,6 +83,18 @@ def levels(d: dict, alt: dict) -> dict:
             "bunn_fundament": footing, "bunn_heisgrube": pit, "fundamenter": alt["fundamenter"]}
 
 
+def shear_keys(d: dict) -> dict | None:
+    """Shear keys against sliding (plate as raft only), from tegninger_grunnlag.json next to the data file."""
+    p = Path(d.get("_tegninger_grunnlag", "prosjektering/kjeller/tegninger/tegninger_grunnlag.json"))
+    if not p.exists():
+        return None
+    return json.loads(p.read_text(encoding="utf-8")).get("tenner")
+
+
+def key_positions(tk: dict) -> np.ndarray:
+    return np.linspace(tk["v_forste"], tk["v_siste"], tk["antall"])
+
+
 def status_profile(d: dict) -> Terrain:
     """Dig level reported 24.11.2026 (not surveyed)."""
     return Terrain(d["status_2026_11_24"]["profil"]["punkter"])
@@ -108,6 +120,8 @@ def volumes(d: dict, terrain: Terrain, lv: dict) -> dict:
 
     f = d["oppbygging"]["fundament"]
     footing = f["antall"] * f["b"] ** 2 * (lv["bunn_generelt"] - lv["bunn_fundament"]) if lv["fundamenter"] else 0.0
+    tk = shear_keys(d)
+    teeth = tk["antall"] * width * tk["bredde_m"] * tk["under_bunn_grop_m"] if (tk and not lv["fundamenter"]) else 0.0
     h = d["heisgrube"]
     pit_area = (h["u"][1] - h["u"][0]) * (h["v"][1] - h["v"][0])
     pit = pit_area * (lv["bunn_generelt"] - lv["bunn_heisgrube"])
@@ -122,7 +136,8 @@ def volumes(d: dict, terrain: Terrain, lv: dict) -> dict:
         "utvidelse_EG_m3": round(ext, 1),
         "fundamenter_m3": round(footing, 1),
         "heisgrube_m3": round(pit, 1),
-        "sum_m3": round(main + ext + footing + pit, 1),
+        "tenner_m3": round(teeth, 1),
+        "sum_m3": round(main + ext + footing + pit + teeth, 1),
         "kan_vaere_fjernet_maks_m3": round(removed_max, 1),
         "gjenstaaende_dybde_under_dagens_nivaa_m": round(rest_max, 2),
         "storste_gravedybde_m": round(float(depth.max()), 2),
@@ -287,6 +302,15 @@ def draw_plan(d, res, date, out: Path):
             rect(uu0, uu1, vv0, vv1, fill=False, hatch="xxxx", edgecolor="#5a2d0c", lw=0.5)
         cx, cy = P(u, v)
         ax.add_patch(Rectangle((cx - 1.5, cy - 1.5), 3, 3, color="black"))
+    tk = shear_keys(d)
+    if tk and not lv["fundamenter"]:
+        for kv in key_positions(tk):
+            rect(uA, uG, kv - tk["bredde_m"] / 2, kv + tk["bredde_m"] / 2, facecolor="#8d3b12", edgecolor="#5a2d0c", lw=0.4,
+                 alpha=0.85)
+        x0, y0 = P(uG, key_positions(tk)[-1])
+        ax.text(*P(uG + 0.35, key_positions(tk)[len(key_positions(tk)) // 2]),
+                f"{tk['antall']} grøfter for tenner mot glidning, {fmt(tk['bredde_m'])} m brede, bunn {kote(lv['bunn_generelt'] - tk['under_bunn_grop_m'])}",
+                fontsize=5, color="#5a2d0c", ha="center", va="bottom")
     h = d["heisgrube"]
     rect(h["u"][0], h["u"][1], h["v"][0], h["v"][1], fill=False, hatch="xxxx", edgecolor="#5a2d0c", lw=0.8)
     cx, cy = P(sum(h["u"]) / 2, sum(h["v"]) / 2)
@@ -329,7 +353,7 @@ def draw_plan(d, res, date, out: Path):
         ax.text(*P(15.6, 12.5), f"Bunn fundamenter {kote(lv['bunn_fundament'])}", fontsize=5.5, color="#5a1a00",
                 bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
     else:
-        ax.text(*P(15.6, 12.5), "Plate 0,70 m som såle – flat bunn, ingen fundamentgroper", fontsize=5.5,
+        ax.text(*P(15.6, 12.5), "Plate 0,70 m som såle – flat bunn med grøfter for tenner, ingen fundamentgroper", fontsize=5.5,
                 color="#5a1a00", bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
 
     # section markers
@@ -362,16 +386,18 @@ def draw_plan(d, res, date, out: Path):
         ("xxxx", "#5a2d0c", "Heisgrube (lav grube 0,5 m, antatt). Svarte ruter: søyler fra IFC"),
         ("....", RED, "Natursteinsmur mellom E-16-linja og yttersiden fra IFC/E-25"),
         ("////", GREY, "Kjeller forbi murlinja i akse E–G (E-16)"),
+        ("", "#8d3b12", "Grøfter for tenner mot glidning, 0,5 m brede, 0,5 m under bunn grop (notat om glidning)"),
     ]
     for i, (hatch, col, lab) in enumerate(items):
-        ax.add_patch(Rectangle((lx, ly - 7 - 6 * i), 6, 4, fill=False, hatch=hatch, edgecolor=col, lw=0.5))
+        ax.add_patch(Rectangle((lx, ly - 7 - 6 * i), 6, 4, fill=not hatch, facecolor=col, hatch=hatch or None,
+                               edgecolor=col, lw=0.5))
         ax.text(lx + 8, ly - 5 - 6 * i, lab, fontsize=5.2, va="center")
 
     v23 = res["volum_E23"]
     vol = [
         "Volum med plate som såle (fast masse, fra terreng før høsten 2026):",
         f"  hovedareal {fmt(v23['hovedareal_m3'], 0)} m³ + fundamenter {fmt(v23['fundamenter_m3'], 0)} m³ "
-        f"+ heisgrube {fmt(v23['heisgrube_m3'], 0)} m³ = {fmt(v23['sum_m3'], 0)} m³",
+        f"+ heisgrube {fmt(v23['heisgrube_m3'], 0)} m³ + tenner {fmt(v23['tenner_m3'], 0)} m³ = {fmt(v23['sum_m3'], 0)} m³",
         f"  med terrenget fra E-25: {fmt(res['volum_E25']['sum_m3'], 0)} m³. "
         f"ISY-løsningen (plate 0,45 m + punktfundamenter): {fmt(res['volum_A_E23']['sum_m3'], 0)} m³",
     ]
@@ -444,6 +470,17 @@ def draw_long(d, res, date, out: Path):
                 v0, v1 = max(vS, v - b / 2), min(vW, v + b / 2)
                 poly([(v0, lv["uk_plate"]), (v1, lv["uk_plate"]), (v1, lv["bunn_fundament"]),
                       (v0, lv["bunn_fundament"])], facecolor="none", edgecolor=RED, lw=0.6, ls="--")
+        # shear keys below the pit bottom (plate as raft)
+        tk = shear_keys(d)
+        if tk and not lv["fundamenter"]:
+            kb_ = lv["bunn_generelt"] - tk["under_bunn_grop_m"]
+            for kv in key_positions(tk):
+                poly([(kv - tk["bredde_m"] / 2, lv["bunn_generelt"]), (kv + tk["bredde_m"] / 2, lv["bunn_generelt"]),
+                      (kv + tk["bredde_m"] / 2, kb_), (kv - tk["bredde_m"] / 2, kb_)], facecolor="#f6a66b",
+                     edgecolor=RED, lw=0.6)
+            if not detail:
+                ax.text(P(10.0, 0)[0], P(0, kb_)[1] - 1.2, f"grøfter for {tk['antall']} tenner mot glidning, bunn {kote(kb_)}",
+                        fontsize=4.6, color=RED, ha="center", va="top")
         # new walls: against stone wall and towards Fjordgata
         nw = m["ny_kjellervegg_mot_mur"]["v"]
         poly([(nw[0], lv["uk_plate"]), (nw[1], lv["uk_plate"]), (nw[1], n["uk_dekke_planlagt"]["z"]),
@@ -517,6 +554,7 @@ def draw_long(d, res, date, out: Path):
         ("- -", "black", "Terreng etter E-25 (rød stiplet linje, 0,1–0,2 m høyere)"),
         ("▇", "#f6a66b", "Graveomfang ned til bunn grop"),
         ("—", RED, "Bunn grop med plate 0,70 m som såle; stiplet: ISY-løsningen (plate 0,45 m + fundamenter)"),
+        ("▇", "#f6a66b", "Grøfter for tenner mot glidning under bunn grop (0,5 × 0,5 m, ca. 1,9 m avstand)"),
         ("▒", RED, "Natursteinsmur: mellom E-16-linja og yttersiden fra IFC/E-25"),
         ("···", "#6a1b9a", "Gravenivå rapportert 24.11.2026 (ikke innmålt)"),
     ]
@@ -616,8 +654,8 @@ def draw_cross(d, res, date, out: Path):
 
 
 def save(fig, stem: Path):
-    fig.savefig(stem.with_suffix(".svg"))
-    fig.savefig(stem.with_suffix(".png"), dpi=150)
+    from figure_io import save_figure
+    save_figure(fig, stem, dpi=150)
     plt.close(fig)
     print(f"wrote {stem}.svg/.png")
 
@@ -626,7 +664,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(DEFAULT_DATA))
     ap.add_argument("--out", default=None, help="output folder (default: folder of --data)")
-    ap.add_argument("--date", default="2026-12-03")
+    ap.add_argument("--date", default=None, help="date in the title block (default: tegningsdato in the data file)")
     args = ap.parse_args(argv)
     data_path = Path(args.data)
     out = Path(args.out) if args.out else data_path.parent
@@ -634,9 +672,10 @@ def main(argv=None) -> int:
     res = compute(d)
     (out / "graveplan_resultat.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(res, indent=2, ensure_ascii=False))
-    draw_plan(d, res, args.date, out)
-    draw_long(d, res, args.date, out)
-    draw_cross(d, res, args.date, out)
+    date = args.date or d["tegningsdato"]["v"]["standard"]
+    draw_plan(d, res, date, out)
+    draw_long(d, res, date, out)
+    draw_cross(d, res, date, out)
     return 0
 
 

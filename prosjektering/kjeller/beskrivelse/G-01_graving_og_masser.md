@@ -29,7 +29,7 @@ Graveplanen er K-400, og snittene er K-401 og K-402.
   1. Oppstempling (G-02).
   2. Graving i lag fra Fjordgata mot elva. Langs murer og vegger graves det i seksjoner.
   3. Renseskikt av betong støpes etter hvert, så bunnen tåler oversvømmelse ved springflo.
-  4. Membran, XPS og armering.
+  4. Grøfter for tennene mot glidning (til +0,35) graves og støpes i nipp. Deretter XPS uten PE-folie og armering. Ingen membran under plata.
   5. Støp av plata (P-01) i en nippperiode.
 - **Vann:** bunnen i B (+0,85) ligger rett under middel høyvann (+0,86) og står under vann ca. 10 % av tiden, opptil 26 % med vær. Gropa kan fylles ved springflo og tømmes etterpå. Innstrømningen ved springflo er for stor til å lense mot (beregninger § 3 og 5).
 - **Miljøprøver:** prosjektet tar dem selv (S22). Resultatet styrer hvor massene leveres, og påslippet av lensevann (G9).

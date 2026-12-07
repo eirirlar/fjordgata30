@@ -1,0 +1,3565 @@
+{
+ "prognose": {
+  "min": -1.71,
+  "maks": 1.63
+ },
+ "varianter": [
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.001,
+   "Sy": 0.1,
+   "D_m2_s": 0.02,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.47,
+     "forsinkelse_t": 1.5,
+     "min": -0.89,
+     "maks": 0.7,
+     "min_minus_sjo_min": 0.81,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.925,
+      "andel_tid_tort_med_margin": 0.754,
+      "andel_tid_tort_med_margin_og_vaer": 0.403,
+      "median_tort_vindu_med_margin_t": 8.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.999,
+      "andel_tid_tort_med_margin_og_vaer": 0.852,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.28,
+     "forsinkelse_t": 2.5,
+     "min": -0.59,
+     "maks": 0.38,
+     "min_minus_sjo_min": 1.11,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.999,
+      "andel_tid_tort_med_margin": 0.921,
+      "andel_tid_tort_med_margin_og_vaer": 0.315,
+      "median_tort_vindu_med_margin_t": 10.5
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.986,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.16,
+     "forsinkelse_t": 3.7,
+     "min": -0.4,
+     "maks": 0.19,
+     "min_minus_sjo_min": 1.31,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.998,
+      "andel_tid_tort_med_margin_og_vaer": 0.164,
+      "median_tort_vindu_med_margin_t": 24.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 1.0,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 1,
+     "da_fjordgata_muren": [
+      0.97,
+      0.88
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.08,
+     "maks_fjordgata_over_sjo_fallende_m": 1.49,
+     "da_sjo": -0.89,
+     "da_fjordgata": 0.6,
+     "maks_fjordgata_over_muren_m": 0.64,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.91,
+      "2.2": 1.01,
+      "1.7": 1.06
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 13,
+     "da_fjordgata_muren": [
+      1.27,
+      0.98
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.36,
+     "maks_fjordgata_over_sjo_fallende_m": 1.61,
+     "da_sjo": -0.83,
+     "da_fjordgata": 0.77,
+     "maks_fjordgata_over_muren_m": 0.71,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.24,
+      "2.2": 1.32,
+      "1.7": 1.36
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 35,
+     "da_fjordgata_muren": [
+      1.53,
+      1.06
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.79,
+     "maks_fjordgata_over_sjo_fallende_m": 1.64,
+     "da_sjo": -0.48,
+     "da_fjordgata": 1.16,
+     "maks_fjordgata_over_muren_m": 0.73,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.6,
+      "2.2": 1.66,
+      "1.7": 1.68
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 63,
+     "da_fjordgata_muren": [
+      1.84,
+      1.33
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.1,
+     "maks_fjordgata_over_sjo_fallende_m": 1.54,
+     "da_sjo": -0.36,
+     "da_fjordgata": 1.18,
+     "maks_fjordgata_over_muren_m": 0.68,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.96,
+      "2.2": 2.0,
+      "1.7": 2.01
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.89,
+      0.87
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 0.93,
+     "maks_fjordgata_over_sjo_fallende_m": 1.96,
+     "da_sjo": -1.46,
+     "da_fjordgata": 0.51,
+     "maks_fjordgata_over_muren_m": 0.81,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.7,
+      "2.2": 0.82,
+      "1.7": 0.87
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 5,
+     "da_fjordgata_muren": [
+      1.09,
+      0.86
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.13,
+     "maks_fjordgata_over_sjo_fallende_m": 2.05,
+     "da_sjo": -1.42,
+     "da_fjordgata": 0.63,
+     "maks_fjordgata_over_muren_m": 0.87,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.96,
+      "2.2": 1.04,
+      "1.7": 1.1
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 21,
+     "da_fjordgata_muren": [
+      1.37,
+      1.01
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.46,
+     "maks_fjordgata_over_sjo_fallende_m": 2.08,
+     "da_sjo": -1.16,
+     "da_fjordgata": 0.92,
+     "maks_fjordgata_over_muren_m": 0.88,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.23,
+      "2.2": 1.32,
+      "1.7": 1.36
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 40,
+     "da_fjordgata_muren": [
+      1.57,
+      1.06
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.69,
+     "maks_fjordgata_over_sjo_fallende_m": 2.0,
+     "da_sjo": -1.06,
+     "da_fjordgata": 0.94,
+     "maks_fjordgata_over_muren_m": 0.85,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.5,
+      "2.2": 1.58,
+      "1.7": 1.62
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.001,
+   "Sy": 0.25,
+   "D_m2_s": 0.008,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.3,
+     "forsinkelse_t": 2.3,
+     "min": -0.63,
+     "maks": 0.42,
+     "min_minus_sjo_min": 1.08,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.997,
+      "andel_tid_tort_med_margin": 0.896,
+      "andel_tid_tort_med_margin_og_vaer": 0.333,
+      "median_tort_vindu_med_margin_t": 10.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.976,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.14,
+     "forsinkelse_t": 4.0,
+     "min": -0.36,
+     "maks": 0.16,
+     "min_minus_sjo_min": 1.34,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.12,
+      "median_tort_vindu_med_margin_t": null
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 1.0,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.08,
+     "forsinkelse_t": 6.0,
+     "min": -0.24,
+     "maks": 0.03,
+     "min_minus_sjo_min": 1.47,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.0,
+      "median_tort_vindu_med_margin_t": null
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 1.0,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.0,
+      0.0
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 0.62,
+     "maks_fjordgata_over_sjo_fallende_m": 1.43,
+     "da_sjo": -0.91,
+     "da_fjordgata": 0.52,
+     "maks_fjordgata_over_muren_m": 0.43,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.35,
+      "2.2": 0.42,
+      "1.7": 0.46
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.9,
+      0.86
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 0.91,
+     "maks_fjordgata_over_sjo_fallende_m": 1.51,
+     "da_sjo": -0.85,
+     "da_fjordgata": 0.66,
+     "maks_fjordgata_over_muren_m": 0.5,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.63,
+      "2.2": 0.7,
+      "1.7": 0.75
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 7,
+     "da_fjordgata_muren": [
+      1.15,
+      0.92
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.23,
+     "maks_fjordgata_over_sjo_fallende_m": 1.59,
+     "da_sjo": -0.78,
+     "da_fjordgata": 0.81,
+     "maks_fjordgata_over_muren_m": 0.59,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.96,
+      "2.2": 1.01,
+      "1.7": 1.06
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 26,
+     "da_fjordgata_muren": [
+      1.44,
+      1.07
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.58,
+     "maks_fjordgata_over_sjo_fallende_m": 1.65,
+     "da_sjo": -0.73,
+     "da_fjordgata": 0.92,
+     "maks_fjordgata_over_muren_m": 0.64,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.33,
+      "2.2": 1.37,
+      "1.7": 1.4
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.0,
+      0.0
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 0.49,
+     "maks_fjordgata_over_sjo_fallende_m": 1.92,
+     "da_sjo": -1.49,
+     "da_fjordgata": 0.43,
+     "maks_fjordgata_over_muren_m": 0.57,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.22,
+      "2.2": 0.28,
+      "1.7": 0.31
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.0,
+      0.0
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 0.72,
+     "maks_fjordgata_over_sjo_fallende_m": 1.97,
+     "da_sjo": -1.44,
+     "da_fjordgata": 0.53,
+     "maks_fjordgata_over_muren_m": 0.63,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.44,
+      "2.2": 0.48,
+      "1.7": 0.52
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 1,
+     "da_fjordgata_muren": [
+      0.95,
+      0.86
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 0.96,
+     "maks_fjordgata_over_sjo_fallende_m": 2.03,
+     "da_sjo": -1.39,
+     "da_fjordgata": 0.65,
+     "maks_fjordgata_over_muren_m": 0.69,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.69,
+      "2.2": 0.73,
+      "1.7": 0.76
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 10,
+     "da_fjordgata_muren": [
+      1.2,
+      0.93
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.23,
+     "maks_fjordgata_over_sjo_fallende_m": 2.08,
+     "da_sjo": -1.35,
+     "da_fjordgata": 0.73,
+     "maks_fjordgata_over_muren_m": 0.73,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.96,
+      "2.2": 1.0,
+      "1.7": 1.03
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.003,
+   "Sy": 0.1,
+   "D_m2_s": 0.06,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.64,
+     "forsinkelse_t": 0.8,
+     "min": -1.16,
+     "maks": 1.0,
+     "min_minus_sjo_min": 0.55,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.824,
+      "andel_tid_tort_med_margin": 0.676,
+      "andel_tid_tort_med_margin_og_vaer": 0.437,
+      "median_tort_vindu_med_margin_t": 8.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.996,
+      "andel_tid_tort_med_margin": 0.969,
+      "andel_tid_tort_med_margin_og_vaer": 0.749,
+      "median_tort_vindu_med_margin_t": 11.0
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.47,
+     "forsinkelse_t": 1.5,
+     "min": -0.89,
+     "maks": 0.7,
+     "min_minus_sjo_min": 0.82,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.924,
+      "andel_tid_tort_med_margin": 0.754,
+      "andel_tid_tort_med_margin_og_vaer": 0.403,
+      "median_tort_vindu_med_margin_t": 8.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.999,
+      "andel_tid_tort_med_margin_og_vaer": 0.85,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.33,
+     "forsinkelse_t": 2.2,
+     "min": -0.67,
+     "maks": 0.46,
+     "min_minus_sjo_min": 1.04,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.993,
+      "andel_tid_tort_med_margin": 0.867,
+      "andel_tid_tort_med_margin_og_vaer": 0.348,
+      "median_tort_vindu_med_margin_t": 9.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.96,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 23,
+     "da_fjordgata_muren": [
+      1.46,
+      1.18
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.77,
+     "maks_fjordgata_over_sjo_fallende_m": 1.37,
+     "da_sjo": -0.81,
+     "da_fjordgata": 0.56,
+     "maks_fjordgata_over_muren_m": 0.69,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.74,
+      "2.2": 1.76,
+      "1.7": 1.73
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 41,
+     "da_fjordgata_muren": [
+      1.64,
+      1.22
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.08,
+     "maks_fjordgata_over_sjo_fallende_m": 1.42,
+     "da_sjo": -0.16,
+     "da_fjordgata": 1.25,
+     "maks_fjordgata_over_muren_m": 0.71,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.07,
+      "2.2": 2.07,
+      "1.7": 1.98
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      1.97,
+      1.51
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.35,
+     "maks_fjordgata_over_sjo_fallende_m": 1.26,
+     "da_sjo": 0.13,
+     "da_fjordgata": 1.39,
+     "maks_fjordgata_over_muren_m": 0.62,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.35,
+      "2.2": 2.32,
+      "1.7": 2.2
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 76,
+     "da_fjordgata_muren": [
+      2.14,
+      1.74
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.5,
+     "maks_fjordgata_over_sjo_fallende_m": 1.09,
+     "da_sjo": 0.29,
+     "da_fjordgata": 1.38,
+     "maks_fjordgata_over_muren_m": 0.53,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.49,
+      "2.2": 2.45,
+      "1.7": 2.33
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 16,
+     "da_fjordgata_muren": [
+      1.33,
+      1.06
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.58,
+     "maks_fjordgata_over_sjo_fallende_m": 1.75,
+     "da_sjo": -1.38,
+     "da_fjordgata": 0.36,
+     "maks_fjordgata_over_muren_m": 0.86,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.52,
+      "2.2": 1.58,
+      "1.7": 1.56
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 29,
+     "da_fjordgata_muren": [
+      1.5,
+      1.14
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.81,
+     "maks_fjordgata_over_sjo_fallende_m": 1.78,
+     "da_sjo": -0.9,
+     "da_fjordgata": 0.89,
+     "maks_fjordgata_over_muren_m": 0.87,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.79,
+      "2.2": 1.81,
+      "1.7": 1.78
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 49,
+     "da_fjordgata_muren": [
+      1.7,
+      1.24
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.01,
+     "maks_fjordgata_over_sjo_fallende_m": 1.67,
+     "da_sjo": -0.66,
+     "da_fjordgata": 1.0,
+     "maks_fjordgata_over_muren_m": 0.81,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.0,
+      "2.2": 2.01,
+      "1.7": 1.96
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 57,
+     "da_fjordgata_muren": [
+      1.78,
+      1.29
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.13,
+     "maks_fjordgata_over_sjo_fallende_m": 1.54,
+     "da_sjo": -0.54,
+     "da_fjordgata": 0.99,
+     "maks_fjordgata_over_muren_m": 0.75,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.11,
+      "2.2": 2.12,
+      "1.7": 2.06
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.003,
+   "Sy": 0.25,
+   "D_m2_s": 0.024,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.5,
+     "forsinkelse_t": 1.3,
+     "min": -0.95,
+     "maks": 0.75,
+     "min_minus_sjo_min": 0.76,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.904,
+      "andel_tid_tort_med_margin": 0.735,
+      "andel_tid_tort_med_margin_og_vaer": 0.411,
+      "median_tort_vindu_med_margin_t": 8.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.997,
+      "andel_tid_tort_med_margin_og_vaer": 0.831,
+      "median_tort_vindu_med_margin_t": 23.7
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.31,
+     "forsinkelse_t": 2.3,
+     "min": -0.65,
+     "maks": 0.43,
+     "min_minus_sjo_min": 1.06,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.996,
+      "andel_tid_tort_med_margin": 0.885,
+      "andel_tid_tort_med_margin_og_vaer": 0.337,
+      "median_tort_vindu_med_margin_t": 10.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.972,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.19,
+     "forsinkelse_t": 3.3,
+     "min": -0.44,
+     "maks": 0.23,
+     "min_minus_sjo_min": 1.27,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.991,
+      "andel_tid_tort_med_margin_og_vaer": 0.212,
+      "median_tort_vindu_med_margin_t": 22.4
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 1.0,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 3,
+     "da_fjordgata_muren": [
+      1.05,
+      0.93
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.19,
+     "maks_fjordgata_over_sjo_fallende_m": 1.49,
+     "da_sjo": -0.89,
+     "da_fjordgata": 0.6,
+     "maks_fjordgata_over_muren_m": 0.66,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.04,
+      "2.2": 1.14,
+      "1.7": 1.18
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 19,
+     "da_fjordgata_muren": [
+      1.34,
+      1.0
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.47,
+     "maks_fjordgata_over_sjo_fallende_m": 1.6,
+     "da_sjo": -0.83,
+     "da_fjordgata": 0.77,
+     "maks_fjordgata_over_muren_m": 0.73,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.37,
+      "2.2": 1.46,
+      "1.7": 1.47
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 44,
+     "da_fjordgata_muren": [
+      1.72,
+      1.34
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.9,
+     "maks_fjordgata_over_sjo_fallende_m": 1.62,
+     "da_sjo": -0.46,
+     "da_fjordgata": 1.16,
+     "maks_fjordgata_over_muren_m": 0.74,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.74,
+      "2.2": 1.79,
+      "1.7": 1.8
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      1.98,
+      1.54
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.19,
+     "maks_fjordgata_over_sjo_fallende_m": 1.47,
+     "da_sjo": -0.36,
+     "da_fjordgata": 1.11,
+     "maks_fjordgata_over_muren_m": 0.67,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.07,
+      "2.2": 2.11,
+      "1.7": 2.11
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 1,
+     "da_fjordgata_muren": [
+      0.97,
+      0.9
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.03,
+     "maks_fjordgata_over_sjo_fallende_m": 1.95,
+     "da_sjo": -1.46,
+     "da_fjordgata": 0.5,
+     "maks_fjordgata_over_muren_m": 0.84,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.83,
+      "2.2": 0.95,
+      "1.7": 0.99
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 8,
+     "da_fjordgata_muren": [
+      1.16,
+      0.9
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.24,
+     "maks_fjordgata_over_sjo_fallende_m": 2.04,
+     "da_sjo": -1.42,
+     "da_fjordgata": 0.62,
+     "maks_fjordgata_over_muren_m": 0.89,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.1,
+      "2.2": 1.18,
+      "1.7": 1.22
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 28,
+     "da_fjordgata_muren": [
+      1.44,
+      1.02
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.57,
+     "maks_fjordgata_over_sjo_fallende_m": 2.05,
+     "da_sjo": -1.13,
+     "da_fjordgata": 0.92,
+     "maks_fjordgata_over_muren_m": 0.9,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.37,
+      "2.2": 1.45,
+      "1.7": 1.49
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 45,
+     "da_fjordgata_muren": [
+      1.63,
+      1.12
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.79,
+     "maks_fjordgata_over_sjo_fallende_m": 1.94,
+     "da_sjo": -1.06,
+     "da_fjordgata": 0.87,
+     "maks_fjordgata_over_muren_m": 0.84,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.62,
+      "2.2": 1.7,
+      "1.7": 1.72
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.01,
+   "Sy": 0.1,
+   "D_m2_s": 0.2,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.77,
+     "forsinkelse_t": 0.5,
+     "min": -1.37,
+     "maks": 1.24,
+     "min_minus_sjo_min": 0.34,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.763,
+      "andel_tid_tort_med_margin": 0.646,
+      "andel_tid_tort_med_margin_og_vaer": 0.452,
+      "median_tort_vindu_med_margin_t": 7.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.977,
+      "andel_tid_tort_med_margin": 0.917,
+      "andel_tid_tort_med_margin_og_vaer": 0.701,
+      "median_tort_vindu_med_margin_t": 10.2
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.66,
+     "forsinkelse_t": 1.0,
+     "min": -1.2,
+     "maks": 1.04,
+     "min_minus_sjo_min": 0.51,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.816,
+      "andel_tid_tort_med_margin": 0.671,
+      "andel_tid_tort_med_margin_og_vaer": 0.438,
+      "median_tort_vindu_med_margin_t": 8.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.995,
+      "andel_tid_tort_med_margin": 0.963,
+      "andel_tid_tort_med_margin_og_vaer": 0.743,
+      "median_tort_vindu_med_margin_t": 10.8
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.57,
+     "forsinkelse_t": 1.5,
+     "min": -1.07,
+     "maks": 0.88,
+     "min_minus_sjo_min": 0.64,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.865,
+      "andel_tid_tort_med_margin": 0.701,
+      "andel_tid_tort_med_margin_og_vaer": 0.421,
+      "median_tort_vindu_med_margin_t": 8.5
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.999,
+      "andel_tid_tort_med_margin": 0.99,
+      "andel_tid_tort_med_margin_og_vaer": 0.79,
+      "median_tort_vindu_med_margin_t": 22.8
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 65,
+     "da_fjordgata_muren": [
+      2.04,
+      1.66
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.56,
+     "maks_fjordgata_over_sjo_fallende_m": 0.96,
+     "da_sjo": 0.59,
+     "da_fjordgata": 1.55,
+     "maks_fjordgata_over_muren_m": 0.51,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.55,
+      "2.2": 2.43,
+      "1.7": 2.26
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.22,
+      1.89
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.71,
+     "maks_fjordgata_over_sjo_fallende_m": 0.95,
+     "da_sjo": 0.03,
+     "da_fjordgata": 0.98,
+     "maks_fjordgata_over_muren_m": 0.5,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.69,
+      "2.2": 2.52,
+      "1.7": 2.27
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      2.29,
+      1.98
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.77,
+     "maks_fjordgata_over_sjo_fallende_m": 0.82,
+     "da_sjo": 0.26,
+     "da_fjordgata": 1.08,
+     "maks_fjordgata_over_muren_m": 0.43,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.73,
+      "2.2": 2.58,
+      "1.7": 2.29
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      2.31,
+      2.0
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.79,
+     "maks_fjordgata_over_sjo_fallende_m": 0.74,
+     "da_sjo": 0.41,
+     "da_fjordgata": 1.14,
+     "maks_fjordgata_over_muren_m": 0.39,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.75,
+      "2.2": 2.6,
+      "1.7": 2.31
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 58,
+     "da_fjordgata_muren": [
+      1.92,
+      1.52
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.37,
+     "maks_fjordgata_over_sjo_fallende_m": 1.27,
+     "da_sjo": -0.25,
+     "da_fjordgata": 1.03,
+     "maks_fjordgata_over_muren_m": 0.67,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.37,
+      "2.2": 2.29,
+      "1.7": 2.16
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 65,
+     "da_fjordgata_muren": [
+      1.99,
+      1.59
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.48,
+     "maks_fjordgata_over_sjo_fallende_m": 1.28,
+     "da_sjo": -0.63,
+     "da_fjordgata": 0.65,
+     "maks_fjordgata_over_muren_m": 0.67,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.48,
+      "2.2": 2.4,
+      "1.7": 2.23
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 67,
+     "da_fjordgata_muren": [
+      2.04,
+      1.64
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.53,
+     "maks_fjordgata_over_sjo_fallende_m": 1.18,
+     "da_sjo": -0.48,
+     "da_fjordgata": 0.7,
+     "maks_fjordgata_over_muren_m": 0.62,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.52,
+      "2.2": 2.41,
+      "1.7": 2.22
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 68,
+     "da_fjordgata_muren": [
+      2.05,
+      1.65
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.54,
+     "maks_fjordgata_over_sjo_fallende_m": 1.12,
+     "da_sjo": -0.37,
+     "da_fjordgata": 0.75,
+     "maks_fjordgata_over_muren_m": 0.59,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.53,
+      "2.2": 2.42,
+      "1.7": 2.23
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.01,
+   "Sy": 0.25,
+   "D_m2_s": 0.08,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.67,
+     "forsinkelse_t": 0.7,
+     "min": -1.21,
+     "maks": 1.06,
+     "min_minus_sjo_min": 0.5,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.807,
+      "andel_tid_tort_med_margin": 0.668,
+      "andel_tid_tort_med_margin_og_vaer": 0.441,
+      "median_tort_vindu_med_margin_t": 8.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.994,
+      "andel_tid_tort_med_margin": 0.956,
+      "andel_tid_tort_med_margin_og_vaer": 0.735,
+      "median_tort_vindu_med_margin_t": 10.8
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.51,
+     "forsinkelse_t": 1.3,
+     "min": -0.95,
+     "maks": 0.78,
+     "min_minus_sjo_min": 0.75,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.898,
+      "andel_tid_tort_med_margin": 0.729,
+      "andel_tid_tort_med_margin_og_vaer": 0.413,
+      "median_tort_vindu_med_margin_t": 8.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.996,
+      "andel_tid_tort_med_margin_og_vaer": 0.824,
+      "median_tort_vindu_med_margin_t": 23.2
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.37,
+     "forsinkelse_t": 2.0,
+     "min": -0.74,
+     "maks": 0.54,
+     "min_minus_sjo_min": 0.97,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.981,
+      "andel_tid_tort_med_margin": 0.828,
+      "andel_tid_tort_med_margin_og_vaer": 0.37,
+      "median_tort_vindu_med_margin_t": 9.3
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.924,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 33,
+     "da_fjordgata_muren": [
+      1.62,
+      1.29
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.96,
+     "maks_fjordgata_over_sjo_fallende_m": 1.26,
+     "da_sjo": -0.81,
+     "da_fjordgata": 0.45,
+     "maks_fjordgata_over_muren_m": 0.65,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.95,
+      "2.2": 1.94,
+      "1.7": 1.88
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 48,
+     "da_fjordgata_muren": [
+      1.87,
+      1.55
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.26,
+     "maks_fjordgata_over_sjo_fallende_m": 1.33,
+     "da_sjo": -0.12,
+     "da_fjordgata": 1.21,
+     "maks_fjordgata_over_muren_m": 0.68,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.26,
+      "2.2": 2.22,
+      "1.7": 2.1
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.0,
+      1.56
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.47,
+     "maks_fjordgata_over_sjo_fallende_m": 1.14,
+     "da_sjo": 0.13,
+     "da_fjordgata": 1.28,
+     "maks_fjordgata_over_muren_m": 0.58,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.47,
+      "2.2": 2.41,
+      "1.7": 2.26
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 74,
+     "da_fjordgata_muren": [
+      2.16,
+      1.77
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.57,
+     "maks_fjordgata_over_sjo_fallende_m": 0.99,
+     "da_sjo": 0.29,
+     "da_fjordgata": 1.28,
+     "maks_fjordgata_over_muren_m": 0.5,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.56,
+      "2.2": 2.5,
+      "1.7": 2.34
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 24,
+     "da_fjordgata_muren": [
+      1.45,
+      1.12
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.76,
+     "maks_fjordgata_over_sjo_fallende_m": 1.63,
+     "da_sjo": -1.33,
+     "da_fjordgata": 0.3,
+     "maks_fjordgata_over_muren_m": 0.82,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.73,
+      "2.2": 1.75,
+      "1.7": 1.71
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 38,
+     "da_fjordgata_muren": [
+      1.64,
+      1.27
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.98,
+     "maks_fjordgata_over_sjo_fallende_m": 1.68,
+     "da_sjo": -0.84,
+     "da_fjordgata": 0.84,
+     "maks_fjordgata_over_muren_m": 0.85,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.97,
+      "2.2": 1.98,
+      "1.7": 1.91
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 51,
+     "da_fjordgata_muren": [
+      1.78,
+      1.37
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.14,
+     "maks_fjordgata_over_sjo_fallende_m": 1.54,
+     "da_sjo": -0.66,
+     "da_fjordgata": 0.88,
+     "maks_fjordgata_over_muren_m": 0.77,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.14,
+      "2.2": 2.12,
+      "1.7": 2.04
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 58,
+     "da_fjordgata_muren": [
+      1.83,
+      1.38
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.22,
+     "maks_fjordgata_over_sjo_fallende_m": 1.42,
+     "da_sjo": -0.54,
+     "da_fjordgata": 0.88,
+     "maks_fjordgata_over_muren_m": 0.71,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.21,
+      "2.2": 2.19,
+      "1.7": 2.1
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.03,
+   "Sy": 0.1,
+   "D_m2_s": 0.6,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.93,
+     "forsinkelse_t": 0.3,
+     "min": -1.61,
+     "maks": 1.5,
+     "min_minus_sjo_min": 0.1,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.713,
+      "andel_tid_tort_med_margin": 0.623,
+      "andel_tid_tort_med_margin_og_vaer": 0.463,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.929,
+      "andel_tid_tort_med_margin": 0.859,
+      "andel_tid_tort_med_margin_og_vaer": 0.665,
+      "median_tort_vindu_med_margin_t": 9.7
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.9,
+     "forsinkelse_t": 0.7,
+     "min": -1.57,
+     "maks": 1.44,
+     "min_minus_sjo_min": 0.14,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.721,
+      "andel_tid_tort_med_margin": 0.626,
+      "andel_tid_tort_med_margin_og_vaer": 0.46,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.941,
+      "andel_tid_tort_med_margin": 0.871,
+      "andel_tid_tort_med_margin_og_vaer": 0.67,
+      "median_tort_vindu_med_margin_t": 9.8
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.87,
+     "forsinkelse_t": 0.8,
+     "min": -1.54,
+     "maks": 1.4,
+     "min_minus_sjo_min": 0.17,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.726,
+      "andel_tid_tort_med_margin": 0.628,
+      "andel_tid_tort_med_margin_og_vaer": 0.457,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.949,
+      "andel_tid_tort_med_margin": 0.88,
+      "andel_tid_tort_med_margin_og_vaer": 0.675,
+      "median_tort_vindu_med_margin_t": 9.8
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 57,
+     "da_fjordgata_muren": [
+      2.44,
+      2.21
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 3.04,
+     "maks_fjordgata_over_sjo_fallende_m": 0.54,
+     "da_sjo": 1.16,
+     "da_fjordgata": 1.7,
+     "maks_fjordgata_over_muren_m": 0.29,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.9,
+      "2.2": 2.52,
+      "1.7": 2.18
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 52,
+     "da_fjordgata_muren": [
+      2.5,
+      2.3
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 3.07,
+     "maks_fjordgata_over_sjo_fallende_m": 0.48,
+     "da_sjo": 0.4,
+     "da_fjordgata": 0.88,
+     "maks_fjordgata_over_muren_m": 0.26,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.91,
+      "2.2": 2.5,
+      "1.7": 2.05
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 50,
+     "da_fjordgata_muren": [
+      2.54,
+      2.35
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 3.08,
+     "maks_fjordgata_over_sjo_fallende_m": 0.44,
+     "da_sjo": 0.66,
+     "da_fjordgata": 1.1,
+     "maks_fjordgata_over_muren_m": 0.23,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.88,
+      "2.2": 2.54,
+      "1.7": 2.05
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 50,
+     "da_fjordgata_muren": [
+      2.54,
+      2.36
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 3.08,
+     "maks_fjordgata_over_sjo_fallende_m": 0.41,
+     "da_sjo": 0.78,
+     "da_fjordgata": 1.19,
+     "maks_fjordgata_over_muren_m": 0.22,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.88,
+      "2.2": 2.54,
+      "1.7": 2.07
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 64,
+     "da_fjordgata_muren": [
+      2.34,
+      2.06
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.98,
+     "maks_fjordgata_over_sjo_fallende_m": 0.73,
+     "da_sjo": 0.5,
+     "da_fjordgata": 1.24,
+     "maks_fjordgata_over_muren_m": 0.39,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.88,
+      "2.2": 2.53,
+      "1.7": 2.23
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 62,
+     "da_fjordgata_muren": [
+      2.42,
+      2.16
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 3.0,
+     "maks_fjordgata_over_sjo_fallende_m": 0.69,
+     "da_sjo": -0.11,
+     "da_fjordgata": 0.58,
+     "maks_fjordgata_over_muren_m": 0.37,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.86,
+      "2.2": 2.59,
+      "1.7": 2.22
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 61,
+     "da_fjordgata_muren": [
+      2.44,
+      2.19
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 3.01,
+     "maks_fjordgata_over_sjo_fallende_m": 0.66,
+     "da_sjo": 0.12,
+     "da_fjordgata": 0.77,
+     "maks_fjordgata_over_muren_m": 0.35,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.87,
+      "2.2": 2.52,
+      "1.7": 2.14
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 61,
+     "da_fjordgata_muren": [
+      2.44,
+      2.2
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 3.01,
+     "maks_fjordgata_over_sjo_fallende_m": 0.64,
+     "da_sjo": 0.21,
+     "da_fjordgata": 0.84,
+     "maks_fjordgata_over_muren_m": 0.34,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.87,
+      "2.2": 2.53,
+      "1.7": 2.15
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 32.2,
+   "k_m_s": 0.03,
+   "Sy": 0.25,
+   "D_m2_s": 0.24,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 12.8,
+     "andel_av_variasjonen": 0.8,
+     "forsinkelse_t": 0.5,
+     "min": -1.41,
+     "maks": 1.28,
+     "min_minus_sjo_min": 0.29,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.753,
+      "andel_tid_tort_med_margin": 0.642,
+      "andel_tid_tort_med_margin_og_vaer": 0.454,
+      "median_tort_vindu_med_margin_t": 7.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.97,
+      "andel_tid_tort_med_margin": 0.906,
+      "andel_tid_tort_med_margin_og_vaer": 0.694,
+      "median_tort_vindu_med_margin_t": 10.2
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 22.2,
+     "andel_av_variasjonen": 0.7,
+     "forsinkelse_t": 1.0,
+     "min": -1.27,
+     "maks": 1.11,
+     "min_minus_sjo_min": 0.44,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.798,
+      "andel_tid_tort_med_margin": 0.661,
+      "andel_tid_tort_med_margin_og_vaer": 0.441,
+      "median_tort_vindu_med_margin_t": 8.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.991,
+      "andel_tid_tort_med_margin": 0.947,
+      "andel_tid_tort_med_margin_og_vaer": 0.726,
+      "median_tort_vindu_med_margin_t": 10.7
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 31.8,
+     "andel_av_variasjonen": 0.62,
+     "forsinkelse_t": 1.3,
+     "min": -1.16,
+     "maks": 0.97,
+     "min_minus_sjo_min": 0.55,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.836,
+      "andel_tid_tort_med_margin": 0.682,
+      "andel_tid_tort_med_margin_og_vaer": 0.43,
+      "median_tort_vindu_med_margin_t": 8.3
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.997,
+      "andel_tid_tort_med_margin": 0.978,
+      "andel_tid_tort_med_margin_og_vaer": 0.76,
+      "median_tort_vindu_med_margin_t": 11.3
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 68,
+     "da_fjordgata_muren": [
+      2.17,
+      1.83
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.67,
+     "maks_fjordgata_over_sjo_fallende_m": 0.91,
+     "da_sjo": 0.66,
+     "da_fjordgata": 1.57,
+     "maks_fjordgata_over_muren_m": 0.48,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.65,
+      "2.2": 2.49,
+      "1.7": 2.29
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.26,
+      1.94
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.78,
+     "maks_fjordgata_over_sjo_fallende_m": 0.87,
+     "da_sjo": 0.1,
+     "da_fjordgata": 0.97,
+     "maks_fjordgata_over_muren_m": 0.46,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.76,
+      "2.2": 2.55,
+      "1.7": 2.26
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.33,
+      2.02
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.83,
+     "maks_fjordgata_over_sjo_fallende_m": 0.75,
+     "da_sjo": 0.32,
+     "da_fjordgata": 1.07,
+     "maks_fjordgata_over_muren_m": 0.4,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.78,
+      "2.2": 2.6,
+      "1.7": 2.28
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.34,
+      2.04
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.84,
+     "maks_fjordgata_over_sjo_fallende_m": 0.69,
+     "da_sjo": 0.46,
+     "da_fjordgata": 1.15,
+     "maks_fjordgata_over_muren_m": 0.36,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.79,
+      "2.2": 2.61,
+      "1.7": 2.29
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 64,
+     "da_fjordgata_muren": [
+      2.02,
+      1.64
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.49,
+     "maks_fjordgata_over_sjo_fallende_m": 1.21,
+     "da_sjo": -0.17,
+     "da_fjordgata": 1.04,
+     "maks_fjordgata_over_muren_m": 0.64,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.49,
+      "2.2": 2.38,
+      "1.7": 2.22
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 68,
+     "da_fjordgata_muren": [
+      2.07,
+      1.68
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.58,
+     "maks_fjordgata_over_sjo_fallende_m": 1.19,
+     "da_sjo": -0.54,
+     "da_fjordgata": 0.65,
+     "maks_fjordgata_over_muren_m": 0.63,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.57,
+      "2.2": 2.47,
+      "1.7": 2.27
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.11,
+      1.73
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.61,
+     "maks_fjordgata_over_sjo_fallende_m": 1.1,
+     "da_sjo": -0.4,
+     "da_fjordgata": 0.71,
+     "maks_fjordgata_over_muren_m": 0.58,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.6,
+      "2.2": 2.46,
+      "1.7": 2.24
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      2.12,
+      1.74
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.62,
+     "maks_fjordgata_over_sjo_fallende_m": 1.05,
+     "da_sjo": -0.29,
+     "da_fjordgata": 0.76,
+     "maks_fjordgata_over_muren_m": 0.56,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.61,
+      "2.2": 2.47,
+      "1.7": 2.25
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.001,
+   "Sy": 0.1,
+   "D_m2_s": 0.02,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.89,
+     "forsinkelse_t": 0.2,
+     "min": -1.54,
+     "maks": 1.43,
+     "min_minus_sjo_min": 0.17,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.723,
+      "andel_tid_tort_med_margin": 0.629,
+      "andel_tid_tort_med_margin_og_vaer": 0.462,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.941,
+      "andel_tid_tort_med_margin": 0.872,
+      "andel_tid_tort_med_margin_og_vaer": 0.673,
+      "median_tort_vindu_med_margin_t": 9.8
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.51,
+     "forsinkelse_t": 1.3,
+     "min": -0.96,
+     "maks": 0.77,
+     "min_minus_sjo_min": 0.75,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.898,
+      "andel_tid_tort_med_margin": 0.728,
+      "andel_tid_tort_med_margin_og_vaer": 0.413,
+      "median_tort_vindu_med_margin_t": 8.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.996,
+      "andel_tid_tort_med_margin_og_vaer": 0.824,
+      "median_tort_vindu_med_margin_t": 23.2
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.29,
+     "forsinkelse_t": 2.5,
+     "min": -0.62,
+     "maks": 0.41,
+     "min_minus_sjo_min": 1.09,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.998,
+      "andel_tid_tort_med_margin": 0.903,
+      "andel_tid_tort_med_margin_og_vaer": 0.327,
+      "median_tort_vindu_med_margin_t": 10.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.979,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 19,
+     "da_fjordgata_muren": [
+      1.36,
+      1.04
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.53,
+     "maks_fjordgata_over_sjo_fallende_m": 1.27,
+     "da_sjo": -0.84,
+     "da_fjordgata": 0.43,
+     "maks_fjordgata_over_muren_m": 1.09,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.49,
+      "2.2": 1.53,
+      "1.7": 1.51
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 30,
+     "da_fjordgata_muren": [
+      1.46,
+      1.01
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.77,
+     "maks_fjordgata_over_sjo_fallende_m": 1.34,
+     "da_sjo": -0.79,
+     "da_fjordgata": 0.55,
+     "maks_fjordgata_over_muren_m": 1.16,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.75,
+      "2.2": 1.76,
+      "1.7": 1.7
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      1.84,
+      1.26
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.03,
+     "maks_fjordgata_over_sjo_fallende_m": 1.36,
+     "da_sjo": -0.43,
+     "da_fjordgata": 0.93,
+     "maks_fjordgata_over_muren_m": 1.18,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.01,
+      "2.2": 2.0,
+      "1.7": 1.92
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 101,
+     "da_fjordgata_muren": [
+      2.05,
+      1.35
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.3,
+     "maks_fjordgata_over_sjo_fallende_m": 1.28,
+     "da_sjo": -0.32,
+     "da_fjordgata": 0.96,
+     "maks_fjordgata_over_muren_m": 1.1,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.25,
+      "2.2": 2.24,
+      "1.7": 2.15
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 15,
+     "da_fjordgata_muren": [
+      1.28,
+      0.98
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.38,
+     "maks_fjordgata_over_sjo_fallende_m": 1.71,
+     "da_sjo": -1.42,
+     "da_fjordgata": 0.29,
+     "maks_fjordgata_over_muren_m": 1.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.3,
+      "2.2": 1.37,
+      "1.7": 1.37
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 26,
+     "da_fjordgata_muren": [
+      1.41,
+      0.97
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.55,
+     "maks_fjordgata_over_sjo_fallende_m": 1.76,
+     "da_sjo": -1.35,
+     "da_fjordgata": 0.41,
+     "maks_fjordgata_over_muren_m": 1.51,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.51,
+      "2.2": 1.55,
+      "1.7": 1.54
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 50,
+     "da_fjordgata_muren": [
+      1.64,
+      1.03
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.75,
+     "maks_fjordgata_over_sjo_fallende_m": 1.78,
+     "da_sjo": -1.1,
+     "da_fjordgata": 0.68,
+     "maks_fjordgata_over_muren_m": 1.53,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.7,
+      "2.2": 1.74,
+      "1.7": 1.71
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 74,
+     "da_fjordgata_muren": [
+      1.8,
+      1.06
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.95,
+     "maks_fjordgata_over_sjo_fallende_m": 1.72,
+     "da_sjo": -1.0,
+     "da_fjordgata": 0.72,
+     "maks_fjordgata_over_muren_m": 1.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.89,
+      "2.2": 1.92,
+      "1.7": 1.89
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.001,
+   "Sy": 0.25,
+   "D_m2_s": 0.008,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.83,
+     "forsinkelse_t": 0.3,
+     "min": -1.45,
+     "maks": 1.33,
+     "min_minus_sjo_min": 0.26,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.742,
+      "andel_tid_tort_med_margin": 0.637,
+      "andel_tid_tort_med_margin_og_vaer": 0.458,
+      "median_tort_vindu_med_margin_t": 7.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.96,
+      "andel_tid_tort_med_margin": 0.894,
+      "andel_tid_tort_med_margin_og_vaer": 0.686,
+      "median_tort_vindu_med_margin_t": 10.0
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.35,
+     "forsinkelse_t": 2.2,
+     "min": -0.7,
+     "maks": 0.49,
+     "min_minus_sjo_min": 1.01,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.989,
+      "andel_tid_tort_med_margin": 0.851,
+      "andel_tid_tort_med_margin_og_vaer": 0.359,
+      "median_tort_vindu_med_margin_t": 9.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.945,
+      "median_tort_vindu_med_margin_t": null
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.15,
+     "forsinkelse_t": 3.8,
+     "min": -0.38,
+     "maks": 0.18,
+     "min_minus_sjo_min": 1.32,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.999,
+      "andel_tid_tort_med_margin_og_vaer": 0.145,
+      "median_tort_vindu_med_margin_t": null
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 1.0,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 2,
+     "da_fjordgata_muren": [
+      1.02,
+      0.89
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.03,
+     "maks_fjordgata_over_sjo_fallende_m": 1.43,
+     "da_sjo": -0.89,
+     "da_fjordgata": 0.54,
+     "maks_fjordgata_over_muren_m": 1.18,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.85,
+      "2.2": 0.96,
+      "1.7": 1.0
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 10,
+     "da_fjordgata_muren": [
+      1.2,
+      0.84
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.27,
+     "maks_fjordgata_over_sjo_fallende_m": 1.45,
+     "da_sjo": -0.83,
+     "da_fjordgata": 0.61,
+     "maks_fjordgata_over_muren_m": 1.21,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.15,
+      "2.2": 1.24,
+      "1.7": 1.27
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 35,
+     "da_fjordgata_muren": [
+      1.51,
+      1.02
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.58,
+     "maks_fjordgata_over_sjo_fallende_m": 1.46,
+     "da_sjo": -0.76,
+     "da_fjordgata": 0.7,
+     "maks_fjordgata_over_muren_m": 1.22,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.44,
+      "2.2": 1.5,
+      "1.7": 1.52
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 63,
+     "da_fjordgata_muren": [
+      1.76,
+      1.15
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.84,
+     "maks_fjordgata_over_sjo_fallende_m": 1.48,
+     "da_sjo": -0.57,
+     "da_fjordgata": 0.9,
+     "maks_fjordgata_over_muren_m": 1.24,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.71,
+      "2.2": 1.76,
+      "1.7": 1.77
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 0,
+     "da_fjordgata_muren": [
+      0.88,
+      0.71
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 0.88,
+     "maks_fjordgata_over_sjo_fallende_m": 1.92,
+     "da_sjo": -1.48,
+     "da_fjordgata": 0.45,
+     "maks_fjordgata_over_muren_m": 1.58,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.65,
+      "2.2": 0.76,
+      "1.7": 0.82
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 4,
+     "da_fjordgata_muren": [
+      1.06,
+      0.86
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.06,
+     "maks_fjordgata_over_sjo_fallende_m": 1.94,
+     "da_sjo": -1.42,
+     "da_fjordgata": 0.52,
+     "maks_fjordgata_over_muren_m": 1.6,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 0.89,
+      "2.2": 0.97,
+      "1.7": 1.02
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 16,
+     "da_fjordgata_muren": [
+      1.29,
+      0.91
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.29,
+     "maks_fjordgata_over_sjo_fallende_m": 1.95,
+     "da_sjo": -1.37,
+     "da_fjordgata": 0.58,
+     "maks_fjordgata_over_muren_m": 1.61,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.1,
+      "2.2": 1.18,
+      "1.7": 1.23
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 33,
+     "da_fjordgata_muren": [
+      1.48,
+      0.87
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 1.49,
+     "maks_fjordgata_over_sjo_fallende_m": 1.96,
+     "da_sjo": -1.23,
+     "da_fjordgata": 0.73,
+     "maks_fjordgata_over_muren_m": 1.63,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.31,
+      "2.2": 1.39,
+      "1.7": 1.42
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.003,
+   "Sy": 0.1,
+   "D_m2_s": 0.06,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.93,
+     "forsinkelse_t": 0.2,
+     "min": -1.61,
+     "maks": 1.51,
+     "min_minus_sjo_min": 0.1,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.711,
+      "andel_tid_tort_med_margin": 0.623,
+      "andel_tid_tort_med_margin_og_vaer": 0.465,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.926,
+      "andel_tid_tort_med_margin": 0.856,
+      "andel_tid_tort_med_margin_og_vaer": 0.665,
+      "median_tort_vindu_med_margin_t": 9.7
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.67,
+     "forsinkelse_t": 0.8,
+     "min": -1.21,
+     "maks": 1.06,
+     "min_minus_sjo_min": 0.49,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.807,
+      "andel_tid_tort_med_margin": 0.667,
+      "andel_tid_tort_med_margin_og_vaer": 0.441,
+      "median_tort_vindu_med_margin_t": 8.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.993,
+      "andel_tid_tort_med_margin": 0.956,
+      "andel_tid_tort_med_margin_og_vaer": 0.735,
+      "median_tort_vindu_med_margin_t": 10.7
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.48,
+     "forsinkelse_t": 1.3,
+     "min": -0.92,
+     "maks": 0.73,
+     "min_minus_sjo_min": 0.79,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.912,
+      "andel_tid_tort_med_margin": 0.743,
+      "andel_tid_tort_med_margin_og_vaer": 0.408,
+      "median_tort_vindu_med_margin_t": 8.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.998,
+      "andel_tid_tort_med_margin_og_vaer": 0.839,
+      "median_tort_vindu_med_margin_t": 23.8
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 41,
+     "da_fjordgata_muren": [
+      1.65,
+      1.25
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.12,
+     "maks_fjordgata_over_sjo_fallende_m": 1.04,
+     "da_sjo": -0.77,
+     "da_fjordgata": 0.26,
+     "maks_fjordgata_over_muren_m": 0.91,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.12,
+      "2.2": 2.01,
+      "1.7": 1.87
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 57,
+     "da_fjordgata_muren": [
+      1.89,
+      1.49
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.36,
+     "maks_fjordgata_over_sjo_fallende_m": 1.08,
+     "da_sjo": -0.08,
+     "da_fjordgata": 1.0,
+     "maks_fjordgata_over_muren_m": 0.95,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.35,
+      "2.2": 2.21,
+      "1.7": 2.0
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 88,
+     "da_fjordgata_muren": [
+      2.05,
+      1.49
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.55,
+     "maks_fjordgata_over_sjo_fallende_m": 0.96,
+     "da_sjo": 0.17,
+     "da_fjordgata": 1.13,
+     "maks_fjordgata_over_muren_m": 0.85,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.52,
+      "2.2": 2.39,
+      "1.7": 2.15
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 99,
+     "da_fjordgata_muren": [
+      2.21,
+      1.69
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.66,
+     "maks_fjordgata_over_sjo_fallende_m": 0.84,
+     "da_sjo": 0.36,
+     "da_fjordgata": 1.2,
+     "maks_fjordgata_over_muren_m": 0.74,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.62,
+      "2.2": 2.49,
+      "1.7": 2.24
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 36,
+     "da_fjordgata_muren": [
+      1.58,
+      1.17
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.97,
+     "maks_fjordgata_over_sjo_fallende_m": 1.34,
+     "da_sjo": -1.27,
+     "da_fjordgata": 0.07,
+     "maks_fjordgata_over_muren_m": 1.18,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.97,
+      "2.2": 1.89,
+      "1.7": 1.78
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 52,
+     "da_fjordgata_muren": [
+      1.73,
+      1.25
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.15,
+     "maks_fjordgata_over_sjo_fallende_m": 1.38,
+     "da_sjo": -0.78,
+     "da_fjordgata": 0.59,
+     "maks_fjordgata_over_muren_m": 1.21,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.15,
+      "2.2": 2.07,
+      "1.7": 1.93
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      1.87,
+      1.32
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.3,
+     "maks_fjordgata_over_sjo_fallende_m": 1.29,
+     "da_sjo": -0.55,
+     "da_fjordgata": 0.74,
+     "maks_fjordgata_over_muren_m": 1.13,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.29,
+      "2.2": 2.18,
+      "1.7": 2.02
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 81,
+     "da_fjordgata_muren": [
+      1.93,
+      1.31
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.38,
+     "maks_fjordgata_over_sjo_fallende_m": 1.2,
+     "da_sjo": -0.44,
+     "da_fjordgata": 0.76,
+     "maks_fjordgata_over_muren_m": 1.05,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.37,
+      "2.2": 2.26,
+      "1.7": 2.09
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.003,
+   "Sy": 0.25,
+   "D_m2_s": 0.024,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.9,
+     "forsinkelse_t": 0.2,
+     "min": -1.56,
+     "maks": 1.45,
+     "min_minus_sjo_min": 0.15,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.72,
+      "andel_tid_tort_med_margin": 0.627,
+      "andel_tid_tort_med_margin_og_vaer": 0.463,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.939,
+      "andel_tid_tort_med_margin": 0.869,
+      "andel_tid_tort_med_margin_og_vaer": 0.671,
+      "median_tort_vindu_med_margin_t": 9.8
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.54,
+     "forsinkelse_t": 1.2,
+     "min": -1.01,
+     "maks": 0.83,
+     "min_minus_sjo_min": 0.7,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.879,
+      "andel_tid_tort_med_margin": 0.713,
+      "andel_tid_tort_med_margin_og_vaer": 0.42,
+      "median_tort_vindu_med_margin_t": 8.5
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.993,
+      "andel_tid_tort_med_margin_og_vaer": 0.804,
+      "median_tort_vindu_med_margin_t": 23.1
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.33,
+     "forsinkelse_t": 2.2,
+     "min": -0.67,
+     "maks": 0.46,
+     "min_minus_sjo_min": 1.03,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.994,
+      "andel_tid_tort_med_margin": 0.869,
+      "andel_tid_tort_med_margin_og_vaer": 0.347,
+      "median_tort_vindu_med_margin_t": 9.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 1.0,
+      "andel_tid_tort_med_margin_og_vaer": 0.961,
+      "median_tort_vindu_med_margin_t": null
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 23,
+     "da_fjordgata_muren": [
+      1.4,
+      1.02
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.63,
+     "maks_fjordgata_over_sjo_fallende_m": 1.24,
+     "da_sjo": -0.84,
+     "da_fjordgata": 0.4,
+     "maks_fjordgata_over_muren_m": 1.07,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.61,
+      "2.2": 1.63,
+      "1.7": 1.59
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 34,
+     "da_fjordgata_muren": [
+      1.5,
+      1.0
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.87,
+     "maks_fjordgata_over_sjo_fallende_m": 1.3,
+     "da_sjo": -0.79,
+     "da_fjordgata": 0.51,
+     "maks_fjordgata_over_muren_m": 1.13,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.86,
+      "2.2": 1.85,
+      "1.7": 1.76
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      1.88,
+      1.25
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.12,
+     "maks_fjordgata_over_sjo_fallende_m": 1.32,
+     "da_sjo": -0.43,
+     "da_fjordgata": 0.88,
+     "maks_fjordgata_over_muren_m": 1.14,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.11,
+      "2.2": 2.09,
+      "1.7": 1.98
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 104,
+     "da_fjordgata_muren": [
+      2.08,
+      1.4
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.38,
+     "maks_fjordgata_over_sjo_fallende_m": 1.2,
+     "da_sjo": -0.32,
+     "da_fjordgata": 0.89,
+     "maks_fjordgata_over_muren_m": 1.04,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.34,
+      "2.2": 2.31,
+      "1.7": 2.19
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 19,
+     "da_fjordgata_muren": [
+      1.33,
+      0.96
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 1.48,
+     "maks_fjordgata_over_sjo_fallende_m": 1.66,
+     "da_sjo": -1.38,
+     "da_fjordgata": 0.28,
+     "maks_fjordgata_over_muren_m": 1.43,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.43,
+      "2.2": 1.48,
+      "1.7": 1.46
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 31,
+     "da_fjordgata_muren": [
+      1.49,
+      1.07
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 1.65,
+     "maks_fjordgata_over_sjo_fallende_m": 1.71,
+     "da_sjo": -1.35,
+     "da_fjordgata": 0.36,
+     "maks_fjordgata_over_muren_m": 1.48,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.63,
+      "2.2": 1.65,
+      "1.7": 1.63
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 56,
+     "da_fjordgata_muren": [
+      1.68,
+      1.02
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 1.84,
+     "maks_fjordgata_over_sjo_fallende_m": 1.72,
+     "da_sjo": -1.05,
+     "da_fjordgata": 0.67,
+     "maks_fjordgata_over_muren_m": 1.48,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.82,
+      "2.2": 1.84,
+      "1.7": 1.79
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 79,
+     "da_fjordgata_muren": [
+      1.86,
+      1.15
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.04,
+     "maks_fjordgata_over_sjo_fallende_m": 1.64,
+     "da_sjo": -1.0,
+     "da_fjordgata": 0.64,
+     "maks_fjordgata_over_muren_m": 1.41,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 1.99,
+      "2.2": 2.01,
+      "1.7": 1.96
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.01,
+   "Sy": 0.1,
+   "D_m2_s": 0.2,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.96,
+     "forsinkelse_t": 0.0,
+     "min": -1.65,
+     "maks": 1.56,
+     "min_minus_sjo_min": 0.06,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.704,
+      "andel_tid_tort_med_margin": 0.62,
+      "andel_tid_tort_med_margin_og_vaer": 0.467,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.92,
+      "andel_tid_tort_med_margin": 0.848,
+      "andel_tid_tort_med_margin_og_vaer": 0.66,
+      "median_tort_vindu_med_margin_t": 9.5
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.8,
+     "forsinkelse_t": 0.5,
+     "min": -1.41,
+     "maks": 1.28,
+     "min_minus_sjo_min": 0.3,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.754,
+      "andel_tid_tort_med_margin": 0.642,
+      "andel_tid_tort_med_margin_og_vaer": 0.454,
+      "median_tort_vindu_med_margin_t": 7.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.97,
+      "andel_tid_tort_med_margin": 0.907,
+      "andel_tid_tort_med_margin_og_vaer": 0.695,
+      "median_tort_vindu_med_margin_t": 10.2
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.67,
+     "forsinkelse_t": 1.0,
+     "min": -1.22,
+     "maks": 1.06,
+     "min_minus_sjo_min": 0.49,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.811,
+      "andel_tid_tort_med_margin": 0.669,
+      "andel_tid_tort_med_margin_og_vaer": 0.439,
+      "median_tort_vindu_med_margin_t": 8.2
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.994,
+      "andel_tid_tort_med_margin": 0.958,
+      "andel_tid_tort_med_margin_og_vaer": 0.738,
+      "median_tort_vindu_med_margin_t": 10.8
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 73,
+     "da_fjordgata_muren": [
+      2.06,
+      1.63
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.71,
+     "maks_fjordgata_over_sjo_fallende_m": 0.69,
+     "da_sjo": 0.66,
+     "da_fjordgata": 1.35,
+     "maks_fjordgata_over_muren_m": 0.62,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.63,
+      "2.2": 2.38,
+      "1.7": 2.13
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.22,
+      1.84
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.82,
+     "maks_fjordgata_over_sjo_fallende_m": 0.68,
+     "da_sjo": 0.1,
+     "da_fjordgata": 0.78,
+     "maks_fjordgata_over_muren_m": 0.61,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.73,
+      "2.2": 2.44,
+      "1.7": 2.11
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 79,
+     "da_fjordgata_muren": [
+      2.29,
+      1.92
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.87,
+     "maks_fjordgata_over_sjo_fallende_m": 0.59,
+     "da_sjo": 0.32,
+     "da_fjordgata": 0.91,
+     "maks_fjordgata_over_muren_m": 0.52,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.74,
+      "2.2": 2.5,
+      "1.7": 2.13
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 79,
+     "da_fjordgata_muren": [
+      2.31,
+      1.94
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.88,
+     "maks_fjordgata_over_sjo_fallende_m": 0.53,
+     "da_sjo": 0.46,
+     "da_fjordgata": 0.99,
+     "maks_fjordgata_over_muren_m": 0.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.76,
+      "2.2": 2.51,
+      "1.7": 2.15
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 66,
+     "da_fjordgata_muren": [
+      1.99,
+      1.57
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.56,
+     "maks_fjordgata_over_sjo_fallende_m": 0.92,
+     "da_sjo": -0.17,
+     "da_fjordgata": 0.76,
+     "maks_fjordgata_over_muren_m": 0.82,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.52,
+      "2.2": 2.29,
+      "1.7": 2.07
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 73,
+     "da_fjordgata_muren": [
+      2.04,
+      1.6
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.65,
+     "maks_fjordgata_over_sjo_fallende_m": 0.92,
+     "da_sjo": -0.63,
+     "da_fjordgata": 0.29,
+     "maks_fjordgata_over_muren_m": 0.82,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.57,
+      "2.2": 2.39,
+      "1.7": 2.12
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 76,
+     "da_fjordgata_muren": [
+      2.08,
+      1.64
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.68,
+     "maks_fjordgata_over_sjo_fallende_m": 0.85,
+     "da_sjo": -0.4,
+     "da_fjordgata": 0.46,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.61,
+      "2.2": 2.36,
+      "1.7": 2.08
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.09,
+      1.65
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.69,
+     "maks_fjordgata_over_sjo_fallende_m": 0.81,
+     "da_sjo": -0.29,
+     "da_fjordgata": 0.52,
+     "maks_fjordgata_over_muren_m": 0.75,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.62,
+      "2.2": 2.37,
+      "1.7": 2.09
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.01,
+   "Sy": 0.25,
+   "D_m2_s": 0.08,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.94,
+     "forsinkelse_t": 0.2,
+     "min": -1.62,
+     "maks": 1.52,
+     "min_minus_sjo_min": 0.09,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.709,
+      "andel_tid_tort_med_margin": 0.623,
+      "andel_tid_tort_med_margin_og_vaer": 0.466,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.924,
+      "andel_tid_tort_med_margin": 0.854,
+      "andel_tid_tort_med_margin_og_vaer": 0.664,
+      "median_tort_vindu_med_margin_t": 9.7
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.7,
+     "forsinkelse_t": 0.7,
+     "min": -1.26,
+     "maks": 1.12,
+     "min_minus_sjo_min": 0.45,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.792,
+      "andel_tid_tort_med_margin": 0.66,
+      "andel_tid_tort_med_margin_og_vaer": 0.445,
+      "median_tort_vindu_med_margin_t": 8.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.99,
+      "andel_tid_tort_med_margin": 0.943,
+      "andel_tid_tort_med_margin_og_vaer": 0.722,
+      "median_tort_vindu_med_margin_t": 10.5
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.52,
+     "forsinkelse_t": 1.2,
+     "min": -0.98,
+     "maks": 0.8,
+     "min_minus_sjo_min": 0.73,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.888,
+      "andel_tid_tort_med_margin": 0.721,
+      "andel_tid_tort_med_margin_og_vaer": 0.417,
+      "median_tort_vindu_med_margin_t": 8.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 1.0,
+      "andel_tid_tort_med_margin": 0.995,
+      "andel_tid_tort_med_margin_og_vaer": 0.813,
+      "median_tort_vindu_med_margin_t": 23.0
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 48,
+     "da_fjordgata_muren": [
+      1.75,
+      1.34
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.27,
+     "maks_fjordgata_over_sjo_fallende_m": 0.94,
+     "da_sjo": -0.73,
+     "da_fjordgata": 0.21,
+     "maks_fjordgata_over_muren_m": 0.83,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.25,
+      "2.2": 2.11,
+      "1.7": 1.95
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 64,
+     "da_fjordgata_muren": [
+      1.96,
+      1.55
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.49,
+     "maks_fjordgata_over_sjo_fallende_m": 0.99,
+     "da_sjo": -0.08,
+     "da_fjordgata": 0.92,
+     "maks_fjordgata_over_muren_m": 0.88,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.46,
+      "2.2": 2.29,
+      "1.7": 2.05
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 84,
+     "da_fjordgata_muren": [
+      2.07,
+      1.56
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.65,
+     "maks_fjordgata_over_sjo_fallende_m": 0.86,
+     "da_sjo": 0.21,
+     "da_fjordgata": 1.07,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.6,
+      "2.2": 2.43,
+      "1.7": 2.16
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 92,
+     "da_fjordgata_muren": [
+      2.22,
+      1.74
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.72,
+     "maks_fjordgata_over_sjo_fallende_m": 0.75,
+     "da_sjo": 0.36,
+     "da_fjordgata": 1.11,
+     "maks_fjordgata_over_muren_m": 0.66,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.66,
+      "2.2": 2.5,
+      "1.7": 2.22
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 41,
+     "da_fjordgata_muren": [
+      1.61,
+      1.16
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.11,
+     "maks_fjordgata_over_sjo_fallende_m": 1.23,
+     "da_sjo": -1.27,
+     "da_fjordgata": -0.04,
+     "maks_fjordgata_over_muren_m": 1.08,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.11,
+      "2.2": 1.99,
+      "1.7": 1.86
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 57,
+     "da_fjordgata_muren": [
+      1.81,
+      1.36
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.28,
+     "maks_fjordgata_over_sjo_fallende_m": 1.27,
+     "da_sjo": -0.78,
+     "da_fjordgata": 0.48,
+     "maks_fjordgata_over_muren_m": 1.12,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.27,
+      "2.2": 2.16,
+      "1.7": 1.98
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      1.92,
+      1.42
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.4,
+     "maks_fjordgata_over_sjo_fallende_m": 1.17,
+     "da_sjo": -0.55,
+     "da_fjordgata": 0.62,
+     "maks_fjordgata_over_muren_m": 1.03,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.38,
+      "2.2": 2.24,
+      "1.7": 2.04
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      1.97,
+      1.44
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.46,
+     "maks_fjordgata_over_sjo_fallende_m": 1.08,
+     "da_sjo": -0.44,
+     "da_fjordgata": 0.64,
+     "maks_fjordgata_over_muren_m": 0.95,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.43,
+      "2.2": 2.28,
+      "1.7": 2.09
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.03,
+   "Sy": 0.1,
+   "D_m2_s": 0.6,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.99,
+     "forsinkelse_t": 0.0,
+     "min": -1.69,
+     "maks": 1.6,
+     "min_minus_sjo_min": 0.02,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.699,
+      "andel_tid_tort_med_margin": 0.617,
+      "andel_tid_tort_med_margin_og_vaer": 0.468,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.91,
+      "andel_tid_tort_med_margin": 0.839,
+      "andel_tid_tort_med_margin_og_vaer": 0.656,
+      "median_tort_vindu_med_margin_t": 9.5
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.93,
+     "forsinkelse_t": 0.3,
+     "min": -1.62,
+     "maks": 1.51,
+     "min_minus_sjo_min": 0.09,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.711,
+      "andel_tid_tort_med_margin": 0.622,
+      "andel_tid_tort_med_margin_og_vaer": 0.464,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.927,
+      "andel_tid_tort_med_margin": 0.857,
+      "andel_tid_tort_med_margin_og_vaer": 0.664,
+      "median_tort_vindu_med_margin_t": 9.7
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.9,
+     "forsinkelse_t": 0.5,
+     "min": -1.57,
+     "maks": 1.44,
+     "min_minus_sjo_min": 0.13,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.72,
+      "andel_tid_tort_med_margin": 0.626,
+      "andel_tid_tort_med_margin_og_vaer": 0.46,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.94,
+      "andel_tid_tort_med_margin": 0.87,
+      "andel_tid_tort_med_margin_og_vaer": 0.67,
+      "median_tort_vindu_med_margin_t": 9.8
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 65,
+     "da_fjordgata_muren": [
+      2.49,
+      2.24
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 3.08,
+     "maks_fjordgata_over_sjo_fallende_m": 0.39,
+     "da_sjo": 1.16,
+     "da_fjordgata": 1.55,
+     "maks_fjordgata_over_muren_m": 0.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.84,
+      "2.2": 2.41,
+      "1.7": 2.04
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 60,
+     "da_fjordgata_muren": [
+      2.47,
+      2.23
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 3.1,
+     "maks_fjordgata_over_sjo_fallende_m": 0.34,
+     "da_sjo": 0.49,
+     "da_fjordgata": 0.83,
+     "maks_fjordgata_over_muren_m": 0.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.85,
+      "2.2": 2.39,
+      "1.7": 1.93
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 58,
+     "da_fjordgata_muren": [
+      2.51,
+      2.29
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 3.1,
+     "maks_fjordgata_over_sjo_fallende_m": 0.31,
+     "da_sjo": 0.66,
+     "da_fjordgata": 0.97,
+     "maks_fjordgata_over_muren_m": 0.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.82,
+      "2.2": 2.44,
+      "1.7": 1.94
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 57,
+     "da_fjordgata_muren": [
+      2.52,
+      2.3
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 3.1,
+     "maks_fjordgata_over_sjo_fallende_m": 0.29,
+     "da_sjo": 0.78,
+     "da_fjordgata": 1.07,
+     "maks_fjordgata_over_muren_m": 0.47,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.82,
+      "2.2": 2.45,
+      "1.7": 1.96
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 72,
+     "da_fjordgata_muren": [
+      2.41,
+      2.12
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 3.03,
+     "maks_fjordgata_over_sjo_fallende_m": 0.52,
+     "da_sjo": 0.5,
+     "da_fjordgata": 1.03,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.84,
+      "2.2": 2.41,
+      "1.7": 2.07
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 70,
+     "da_fjordgata_muren": [
+      2.28,
+      1.96
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 3.04,
+     "maks_fjordgata_over_sjo_fallende_m": 0.49,
+     "da_sjo": 0.02,
+     "da_fjordgata": 0.51,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.81,
+      "2.2": 2.48,
+      "1.7": 2.06
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.31,
+      1.99
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 3.05,
+     "maks_fjordgata_over_sjo_fallende_m": 0.47,
+     "da_sjo": 0.12,
+     "da_fjordgata": 0.59,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.81,
+      "2.2": 2.41,
+      "1.7": 1.98
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 69,
+     "da_fjordgata_muren": [
+      2.31,
+      2.0
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 3.05,
+     "maks_fjordgata_over_sjo_fallende_m": 0.45,
+     "da_sjo": 0.21,
+     "da_fjordgata": 0.66,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.82,
+      "2.2": 2.41,
+      "1.7": 1.99
+     }
+    }
+   ]
+  },
+  {
+   "kanalkant_v": 21.6,
+   "k_m_s": 0.03,
+   "Sy": 0.25,
+   "D_m2_s": 0.24,
+   "punkter": {
+    "gropa ved muren": {
+     "x_fra_randen_m": 2.2,
+     "andel_av_variasjonen": 0.96,
+     "forsinkelse_t": 0.0,
+     "min": -1.66,
+     "maks": 1.56,
+     "min_minus_sjo_min": 0.05,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.703,
+      "andel_tid_tort_med_margin": 0.62,
+      "andel_tid_tort_med_margin_og_vaer": 0.467,
+      "median_tort_vindu_med_margin_t": 7.7
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.918,
+      "andel_tid_tort_med_margin": 0.846,
+      "andel_tid_tort_med_margin_og_vaer": 0.66,
+      "median_tort_vindu_med_margin_t": 9.5
+     }
+    },
+    "midt i gropa": {
+     "x_fra_randen_m": 11.6,
+     "andel_av_variasjonen": 0.82,
+     "forsinkelse_t": 0.5,
+     "min": -1.44,
+     "maks": 1.32,
+     "min_minus_sjo_min": 0.27,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.746,
+      "andel_tid_tort_med_margin": 0.639,
+      "andel_tid_tort_med_margin_og_vaer": 0.455,
+      "median_tort_vindu_med_margin_t": 7.8
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.964,
+      "andel_tid_tort_med_margin": 0.898,
+      "andel_tid_tort_med_margin_og_vaer": 0.689,
+      "median_tort_vindu_med_margin_t": 10.0
+     }
+    },
+    "gropa ved Fjordgata": {
+     "x_fra_randen_m": 21.2,
+     "andel_av_variasjonen": 0.71,
+     "forsinkelse_t": 0.8,
+     "min": -1.28,
+     "maks": 1.12,
+     "min_minus_sjo_min": 0.43,
+     "bunn grøfter for tenner": {
+      "andel_tid_tort": 0.793,
+      "andel_tid_tort_med_margin": 0.659,
+      "andel_tid_tort_med_margin_og_vaer": 0.443,
+      "median_tort_vindu_med_margin_t": 8.0
+     },
+     "bunn grop": {
+      "andel_tid_tort": 0.99,
+      "andel_tid_tort_med_margin": 0.944,
+      "andel_tid_tort_med_margin_og_vaer": 0.722,
+      "median_tort_vindu_med_margin_t": 10.5
+     }
+    }
+   },
+   "stormflo": [
+    {
+     "maks_netto_vannkraft_kN": 76,
+     "da_fjordgata_muren": [
+      2.14,
+      1.74
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.78,
+     "maks_fjordgata_over_sjo_fallende_m": 0.65,
+     "da_sjo": 0.73,
+     "da_fjordgata": 1.38,
+     "maks_fjordgata_over_muren_m": 0.58,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.7,
+      "2.2": 2.41,
+      "1.7": 2.14
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.28,
+      1.91
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.88,
+     "maks_fjordgata_over_sjo_fallende_m": 0.62,
+     "da_sjo": 0.1,
+     "da_fjordgata": 0.72,
+     "maks_fjordgata_over_muren_m": 0.56,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.77,
+      "2.2": 2.45,
+      "1.7": 2.09
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.34,
+      1.99
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.91,
+     "maks_fjordgata_over_sjo_fallende_m": 0.54,
+     "da_sjo": 0.38,
+     "da_fjordgata": 0.92,
+     "maks_fjordgata_over_muren_m": 0.48,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.77,
+      "2.2": 2.5,
+      "1.7": 2.11
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.35,
+      2.01
+     ],
+     "tidevann_amplitude": 0.93,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.92,
+     "maks_fjordgata_over_sjo_fallende_m": 0.5,
+     "da_sjo": 0.46,
+     "da_fjordgata": 0.95,
+     "maks_fjordgata_over_muren_m": 0.45,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.78,
+      "2.2": 2.51,
+      "1.7": 2.13
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 71,
+     "da_fjordgata_muren": [
+      2.02,
+      1.57
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 6.0,
+     "maks_grunnvann_fjordgata": 2.65,
+     "maks_fjordgata_over_sjo_fallende_m": 0.87,
+     "da_sjo": -0.07,
+     "da_fjordgata": 0.8,
+     "maks_fjordgata_over_muren_m": 0.78,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.59,
+      "2.2": 2.34,
+      "1.7": 2.11
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 75,
+     "da_fjordgata_muren": [
+      2.13,
+      1.72
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 12.0,
+     "maks_grunnvann_fjordgata": 2.72,
+     "maks_fjordgata_over_sjo_fallende_m": 0.86,
+     "da_sjo": -0.54,
+     "da_fjordgata": 0.31,
+     "maks_fjordgata_over_muren_m": 0.76,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.63,
+      "2.2": 2.43,
+      "1.7": 2.13
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 77,
+     "da_fjordgata_muren": [
+      2.09,
+      1.64
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 24.0,
+     "maks_grunnvann_fjordgata": 2.75,
+     "maks_fjordgata_over_sjo_fallende_m": 0.79,
+     "da_sjo": -0.31,
+     "da_fjordgata": 0.49,
+     "maks_fjordgata_over_muren_m": 0.72,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.65,
+      "2.2": 2.39,
+      "1.7": 2.09
+     }
+    },
+    {
+     "maks_netto_vannkraft_kN": 78,
+     "da_fjordgata_muren": [
+      2.1,
+      1.65
+     ],
+     "tidevann_amplitude": 1.5,
+     "varighet_sigma_t": 48.0,
+     "maks_grunnvann_fjordgata": 2.75,
+     "maks_fjordgata_over_sjo_fallende_m": 0.76,
+     "da_sjo": -0.29,
+     "da_fjordgata": 0.47,
+     "maks_fjordgata_over_muren_m": 0.72,
+     "fjordgata_naar_sjoen_faller_forbi": {
+      "2.7": 2.66,
+      "2.2": 2.4,
+      "1.7": 2.1
+     }
+    }
+   ]
+  }
+ ],
+ "glidning_vannkraft_kN": {
+  "0,5 m etterslep": 179,
+  "1,0 m etterslep": 315,
+  "1,5 m etterslep": 409
+ }
+}

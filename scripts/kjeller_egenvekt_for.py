@@ -10,6 +10,7 @@ Dead weight of Fjordgata 30 before the conversion (T197.48), from the IFC extrac
   are modelled one by one, plus asphalt boards on the 1st storey floor (HRP condition report 2023)
 - the timber in the basement that was removed in autumn 2026 is set from the e-mails when the IFC
   model has less (the laser scan did not cover the inside of the stone wall well)
+- interior walls, ceilings, finishes and contents that IFC does not model are added per m2 and storey
 - small slabs on the "Hav" storey at the abutments are reported separately (unclear: possibly
   duplicates of the concrete abutments)
 
@@ -74,6 +75,10 @@ def main() -> int:
     for fl in corr["ekvivalente_gulv"]:
         kN = fl["areal_m2"] * m3_per_m2 * wood + fl["areal_m2"] * fl.get("tillegg_kPa", 0.0)
         out[(fl["etasje"], "gulv og dekker (ekvivalent bjelkelag)", fl["sone"])] += kN
+    area = corr["sone_areal_m2"]
+    for st, kpa in corr["ikke_modellert_kPa"]["v"].items():
+        for zone, a in area.items():
+            out[(st, "ikke modellert (innervegger, himling, installasjoner)", zone)] += kpa * a
     ifc_base_wood = sum(r["volum_m3"] for r in rows if r["etasje"] == "-1. etasje" and r["type"] == "IfcBeam"
                         and not r["materiale"].startswith("Stål"))
     removed = corr["tommer_kjeller_fjernet_m3"]
@@ -83,8 +88,6 @@ def main() -> int:
     table = defaultdict(dict)
     for (st, part, zone), kN in out.items():
         table[st].setdefault(part, {})[zone] = round(kN / G, 1)
-    zones = {z["navn"]: z for z in cfg["soner"]}
-    area = corr["sone_areal_m2"]
     tot_zone = defaultdict(float)
     for (st, part, zone), kN in out.items():
         if part.startswith("vegger") or part.startswith("uavklart"):

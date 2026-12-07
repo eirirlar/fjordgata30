@@ -4,15 +4,18 @@ Tegninger til felles grunnlag, versjon 2 (2026-12-03, revidert etter review: pro
 
 **Format:**
 
-- Tegningene er A3 og lagres som SVG og PNG. PDF lages ikke før byggherren ber om det (S29).
+- Tegningene er A3 og lages som SVG og PNG. De ligger ikke i git og lages med `uv run scripts/build_figures.py` (se `docs/referanse.md`, Figurer og tegninger). PDF lages ikke før byggherren ber om det (S29).
+- Datoen i tittelfeltet står i `tegningsdato` i `graveplan_grunnlag.json` (K-400–K-402) og `tegninger_grunnlag.json` (de andre). Revideres en tegning, endres datoen der.
 - Nye bygningsdeler er tegnet i egne lag med samme ID som i `../beskrivelse/` (P-01, V-01 osv.), så de kan flyttes over til CAD eller IFC senere uten at beskrivelsene må skrives om.
 - Planene har arkitektens E-16 (SAAHA, 14.08.2026) som låst, lys bakgrunn i 1:100.
 - Koter i NN2000. Gulvet er +1,70 (S28).
+- **Orientering som arkitekttegningene (SAAHA):** planer med Nidelva (nord) til venstre, Fjordgata (sør) til høyre, Fjordgata 28 (øst, akse G) øverst og Fjordgata 32 (vest, akse A) nederst. Snitt langs bygget er sett fra Fjordgata 32, med Nidelva til venstre. Gjelder også figurer i notatene (f.eks. `beregninger/skraaning_snitt.png`). Himmelretningene står i beslutningsloggen i `../avklaringer.md` (2026-12-03, S11). Trappehuset ligger mot nordøst, øverst til venstre i planen.
 
-**Slik lages tegningene:**
+**Slik lages tegningene** (alle på én gang: `uv run scripts/build_figures.py`):
 
 - `uv run scripts/kjeller_graveplan.py` lager K-400–K-402, med inndata i `graveplan_grunnlag.json`.
 - `uv run scripts/kjeller_tegninger.py` lager K-100–K-500 (også K-102), med inndata i `graveplan_grunnlag.json` og `tegninger_grunnlag.json`.
+- `uv run scripts/kjeller_tenner_figur.py` lager skissen K-103 (bunnplate med tenner), med inndata i `graveplan_grunnlag.json` og `tegninger_grunnlag.json` (`tenner`).
 
 Hvert tall i datafilene har kilde eller antakelse (AN-nummer i `../antakelser.md`).
 
@@ -20,7 +23,8 @@ Hvert tall i datafilene har kilde eller antakelse (AN-nummer i `../antakelser.md
 |---|---|---|---|---|---|---|
 | K-100 | Plan −1, oversikt | 1:100 | Akser, natursteinsmur, søyler, nye yttervegger og delevegger, rom og trapperom | E-16, IFC «eksisterende» | AN11, AN13, AN53, AN54; A5, A9 | utkast |
 | K-101 | Plan bunnplate og fundamentering | 1:100 | Plate som såle, heisgrube, pumpekum, søyler, flomåpninger, banketter mot kanalen, målkjeder fra aksene, snittmarkører. Punktfundament og vange vist som alternativer, og konflikten mellom søyle og heisgrube er merket. | E-16, beregninger § 1–2 | AN10, AN44, AN45, AN49, AN54, AN58; B1, B11, B12, B14, D11 | utkast. Fundamenteringen avklares i egen oppgave. |
-| K-102 | Plan −1, søyle-ID | 1:100 | Søylene innenfor den nye kjelleren med ID (rekke – tverrakse, a/b/c fra Fjordgata), felt for søyler som ikke står på planen (N1 …), fotoretninger. Til merking og fotografering på stedet. | IFC «eksisterende», kryssjekket mot E-9 og E-16 | AN24, AN66 | utkast (fotoinstruks 2026-12-04) |
+| K-102 | Plan −1, søyle-ID | 1:100 | Søylene innenfor den nye kjelleren med ID (rekke – tverrakse, a/b/c fra Fjordgata), felt for søyler som ikke står på planen (N1 …), fotoretninger. Til merking og fotografering på stedet. | IFC «eksisterende», kryssjekket mot E-9 og E-16 | AN24, AN66 | utkast (fotoinstruks 2026-12-04) Rev. A (2026-12-04): de 12 søylene fra søyleoppmålingen (K135, AN67) i blått. PDF laget på bestilling med en engangskjøring, et unntak fra S29. Scriptet lager ikke PDF. |
+| K-103 | Plan og snitt: bunnplate med tenner mot glidning (skisse) | uten målestokk (A3) | Plan med de 11 tverrgående tennene, søylene og heisgruben, snitt A med plate, XPS, renseskikt, tenner og vannstander, og detalj av én tann. Alternativet med 8 tenner til −0,15 vist stiplet. | `notat_glidning.md`, `notat_xps.md`, P-01, IFC | AN49, AN73; B14 | skisse 2026-12-06 |
 | K-200 | Snitt tvers, ferdig konstruksjon | 1:50 | Plate, vegger mot muren, heisgrube, søyler, bjelker og fri høyde (2,80 / ca. 2,40), vannstander | E-25/E-26, IFC, beregninger | AN1, AN10, AN12, AN13, AN44, AN45; S28 | utkast |
 | K-201 | Snitt langs, ferdig konstruksjon | 1:100 | Plate, vegg mot elva (V-01/V-02) og mot Fjordgata, natursteinsmur, flomåpning, vannstander | E-23, E-25 | AN1, AN11, AN12, AN14, AN45, AN58 | utkast |
 | K-300 | Detalj: vegg og plate mot natursteinsmuren | 1:25 | Veggen mot elva i akse A–E: tapt bakforskaling med XPS fra renseskiktet, vegg i én høyde til dekket med støpehull, membran med oppbrett, flomåpning med hylse og rist, mur ca. 2,1 m med antatt fot | Ole Mortens snitt 28.08.2026 (K03–K05), ISY 05.2–05.7, 05.27/05.28 | AN11, AN12, AN35, AN44, AN48–AN50; beregninger § 4; B2, B12 | utkast |
@@ -29,10 +33,10 @@ Hvert tall i datafilene har kilde eller antakelse (AN-nummer i `../antakelser.md
 | K-303 | Detalj: fundament mot kanalen | 1:20 | Utvidelse av bankett fra 1983, AUV-betong, forskaling i vann, tidevann | RIB 13.06.2025 (K14), ISY 05.18/05.24, IFC | AN59; S20; B4 | utkast |
 | K-304 | Detalj: topp vegg mot bjelkelaget, langvegg | 1:25 | Ny vegg til etasjeskillet, kappede bjelker, vektergang, klimaskille og jernstag | Prosjekteringslederens snitt 28.08.2026 (K03, K04), befaring 01.10.2026 (RIB om jernstag) | AN60; V-02 | prinsipp |
 | K-305 | Detalj: sydveggen mot Fjordgata | 1:25 | Understøping i seksjoner fra foten (ca. +2,7) til bunn grop, V-01 ensidig mot understøpingen | G-02 | AN14, AN61; F4, D13 | prinsipp |
-| K-400 | Graveplan med graveomfang | 1:100 | Graveomfang og gravedybde, natursteinsmur, utvidelse i E–G, trapperom | E-16, E-23, E-25, IFC | AN1–AN22, AN44, AN45; A2, A5, A6, A8 | utkast (befaring 14.12) |
-| K-401 | Snitt langs med graveomfang | 1:100 / 1:50 | Terreng før graving, gravd høsten 2026, bunn grop, mur | E-23, E-25 | AN2–AN6, AN22 | utkast (befaring 14.12) |
+| K-400 | Graveplan med graveomfang | 1:100 | Graveomfang og gravedybde, natursteinsmur, utvidelse i E–G, trapperom, grøfter for tennene mot glidning (2026-12-06) | E-16, E-23, E-25, IFC, `tegninger_grunnlag.json` (`tenner`) | AN1–AN22, AN44, AN45, AN73; A2, A5, A6, A8 | utkast (befaring 14.12) |
+| K-401 | Snitt langs med graveomfang | 1:100 / 1:50 | Terreng før graving, gravd høsten 2026, bunn grop, grøfter for tennene (2026-12-06), mur | E-23, E-25, `tegninger_grunnlag.json` (`tenner`) | AN2–AN6, AN22, AN73 | utkast (befaring 14.12) |
 | K-402 | Snitt tvers med graveomfang | 1:50 | Graveomfang på tvers (terreng antatt vannrett) | E-23, IFC | AN5, AN10 | utkast (befaring 14.12) |
-| K-500 | Føringer: sluk, pumpekum og gjennomføringer | 1:100 | Skjematisk plassering av sluk, pumpekum og gjennomføringer for avløp, vann, sprinkler, fjernvarme og el | VA-notat (K40), el-notat (K41), kart 1994 (K44), statusmøte 24.11 | AN42, AN57; C1–C4, C7 | skjematisk. Plasseringene avventer VVS og elektro. |
+| K-500 | Føringer: sluk, pumpekum og gjennomføringer | 1:100 | Skjematisk plassering av sluk, pumpekum og gjennomføringer for avløp, vann, sprinkler, fjernvarme og el | VA-notat (K40), el-notat (K41), kart 1994 (K44), statusmøte 24.11 | AN42, AN57; C1–C4, C7 | skjematisk. Plasseringene avventer VVS og elektro. Ikke tegnet om etter vurderingen av føringene (2026-12-04, AN69, kote for gjennomføringene over +3,20), fordi plasseringen i plan står og kotene ikke vises på planen. |
 
 **Endret i forhold til planen for tegningene:**
 

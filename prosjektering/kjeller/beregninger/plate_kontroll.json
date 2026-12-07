@@ -1,0 +1,133 @@
+{
+  "_om": "Inndata til de grove kontrollene for gjennomlokking og bøyning i bunnplata (notat_fundamentering.md, tabellen i avsnitt 2), brukt av scripts/kjeller_plate_kontroll.py. Kontrollene ble først regnet direkte i samtalen 2026-12-03 uten at forutsetningene ble skrevet ned. De er rekonstruert 2026-12-06: forutsetningene nedenfor gir de samme tallene som notatet (gjennomlokking ca. 0,3 og 0,7, armering ca. 500 og 840 mm²/m). Forutsetninger merket «rekonstruert» er valgt slik, ikke dokumentert fra før. Revidert 2026-12-06 (T197.12): søylelasten og det netto opptrykket regnes fra de opptalte lastene i soyler_lastvei_resultat.json, ikke fra RIBs generelle laster. Søyler ved muren er lagt til som kantsøyler.",
+  "sojlelast_kN": {
+    "v": 758,
+    "kilde": "notat_fundamentering.md: største søyle i bruddgrense, felt 3,2 × 4,35 m Erstattet 2026-12-06 av «soylelaster» (beholdes for historikk, brukes ikke)."
+  },
+  "soyle_side_m": {
+    "v": 0.3,
+    "kilde": "rekonstruert: kvadratisk søyle 0,3 m (stålsøyle på fotplate eller betongsøyle)"
+  },
+  "beta": {
+    "v": 1.15,
+    "kilde": "rekonstruert: Eurokode 2, innvendig søyle"
+  },
+  "fck_MPa": {
+    "v": 45,
+    "kilde": "beregninger § 6: B45"
+  },
+  "armeringsforhold": {
+    "v": 0.005,
+    "kilde": "rekonstruert: 0,5 % strekkarmering"
+  },
+  "fyd_MPa": {
+    "v": 434,
+    "kilde": "B500NC, 500 / 1,15"
+  },
+  "netto_opptrykk_kPa": {
+    "v": 45,
+    "kilde": "notat_fundamentering.md: netto opptrykk under plata Erstattet 2026-12-06: det netto opptrykket som bøyer plata, regnes som den dimensjonerende lasten fra bygget per m² (1,2 G + 1,5 Q gjennom søylene). Plata og nyttelasten i kjelleren gir like stort opptrykk som last og bøyer ikke plata."
+  },
+  "spenn_m": {
+    "v": 5.2,
+    "kilde": "notat_fundamentering.md: største spenn mellom søylerekkene"
+  },
+  "momentfaktor": {
+    "v": 10,
+    "kilde": "rekonstruert: M = q · L² / 10 (kontinuerlig plate)"
+  },
+  "plater": {
+    "v": {
+      "Plate som såle, 0,70 m": {
+        "tykkelse_m": 0.7,
+        "d_m": 0.62
+      },
+      "ISY-plata, 0,45 m": {
+        "tykkelse_m": 0.45,
+        "d_m": 0.37
+      }
+    },
+    "kilde": "AN45 og ISY. Effektiv høyde d = tykkelse − ca. 80 mm."
+  },
+  "fundamentbetong_m3": {
+    "v": {
+      "Punktfundamenter": [
+        58,
+        95
+      ],
+      "Vange": [
+        49,
+        84
+      ]
+    },
+    "kilde": "beregninger § 2: nødvendig størrelse ved 130 og 80 kPa"
+  },
+  "betong_kN_m3": {
+    "v": 25,
+    "kilde": "Eurokode 1-1"
+  },
+  "_oppdrift": "Oppdrift med fundamenter: utnyttelsen for plata på 0,45 m (alternativ A i § 1, fra resultat.json) med betongvekten av fundamentene lagt til den stabiliserende lasten. Det destabiliserende vanntrykket er holdt uendret (forenkling, rekonstruert 2026-12-06). Gir tallene i notat_fundamentering.md (0,74–0,83 ved +3,20, 0,79–0,89 ved +3,35, ca. 0,9 med 2 etasjer).",
+  "soylelaster": {
+    "v": {
+      "fil": "soyler_lastvei_resultat.json",
+      "felt": {
+        "innvendig, største felt ca. 3,5 × 4,7 m": {
+          "areal_m2": 16.5,
+          "beta": 1.15,
+          "type": "innvendig"
+        },
+        "ved muren eller veggen, halvt felt": {
+          "areal_m2": 8.25,
+          "beta": 1.4,
+          "type": "kant"
+        },
+        "hjørne, kvart felt": {
+          "areal_m2": 4.13,
+          "beta": 1.5,
+          "type": "hjorne"
+        }
+      },
+      "lastfaktorer": {
+        "6.10a": {
+          "G": 1.35,
+          "Q": 1.5
+        },
+        "6.10b": {
+          "G": 1.2,
+          "Q": 1.5
+        }
+      }
+    },
+    "kilde": "Egenvekten gjennom søylene og nyttelasten i 1.–5. etasje fra soyler_lastvei_resultat.json (beregninger § 10–11, RIB 10.02.2026). Største felt: søylerekkene har avstand opptil ca. 3,6 m på tvers (u 2,3/5,5/9,1/12,5/15,1) og opptil ca. 5 m på langs (v 14→19). Lastareal for en innvendig søyle er halve spennene på hver side, ca. 3,5 × 4,7 ≈ 16,5 m² (avrundet opp, review 2026-12-06). Kantsøyler: søylene i akse 4 står 0,1–0,6 m fra den nye veggen mot muren, altså nærmere enn d, så kantomkretsen brukes; halvt felt. Hjørnesøyler: kvart felt. β 1,15 innvendig, 1,4 kant og 1,5 hjørne (Eurokode 2, 6.4.3, forenklet). Lastkombinasjon: den største av 6.10a (1,35 G + 1,5 ψ0 Q, ψ0 = 1,0 for lager) og 6.10b (1,2 G + 1,5 Q)."
+  },
+  "rissarmering_kg_m3": {
+    "v": 200,
+    "kilde": "AN40: ca. 200 kg/m³ for å begrense riss i den vanntette plata"
+  },
+  "bøyning_soylestripe_faktor": {
+    "v": 1.5,
+    "kilde": "Plata er punktstøttet (omvendt flatdekke). Søylestripen (halve spennet) tar ca. 75 % av støttemomentet (Eurokode 2, tillegg I), som er 1,5 ganger gjennomsnittet per meter. Review 2026-12-06."
+  },
+  "heissjakt": {
+    "v": {
+      "post": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje",
+      "fotavtrykk_m2": 9.0,
+      "fil": "egenvekt_etter_resultat.json"
+    },
+    "kilde": "Heissjakten står samlet på ca. 3 × 3 m (beregninger § 10). Vekten hentes fra egenvekt_etter_resultat.json. Kontrollert som kontakttrykk mot bæreevnen for plata lokalt; gruben har samme platetykkelse (P-01)."
+  },
+  "linjelast_kN_m": {
+    "v": 173,
+    "kilde": "beregninger § 2: største linjelast under en søylerekke (RIBs laster). Kontrollert som skjær uten skjærarmering i et snitt d fra lasten, med hele lasten til én side (konservativt)."
+  },
+  "stormflo": {
+    "v": {
+      "vannstand": 3.2,
+      "uk_plate": 1.0,
+      "gamma_vann": 10.0,
+      "gamma_betong": 25.0,
+      "faktor_egenvekt": 0.9
+    },
+    "kilde": "Dimensjonerende vannstand +3,20 og underkant plate +1,00 (beregninger § 1). Netto opptrykk på plata mellom søylene = vanntrykk − 0,9 × plata. Bygget henger i søylene og gir ikke last på plata mellom dem."
+  }
+}

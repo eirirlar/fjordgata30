@@ -21,11 +21,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from scoring.sharpness import sharpness_score
-from scoring.exposure import exposure_score
-from scoring.brisque import _raw_brisque
-from scoring.musiq import _raw_musiq
 from config import PROCESSED_DIR
+import scoring_state
 SCORES_AUTO = Path(__file__).resolve().parents[1] / "data" / "scores_auto.csv"
 
 COLUMNS = ["filnavn", "sharpness_raw", "exposure_raw", "brisque_raw", "musiq_raw"]
@@ -68,7 +65,15 @@ def main() -> None:
 
     if not new_images:
         print("Ingenting å gjøre. Kjør build_scores.py for å oppdatere scores_total.csv.")
+        scoring_state.summary("råscore: 0 nye bilder")
         return
+
+    # Heavy imports only when there is work to do (MUSIQ loads PyTorch).
+    print("Laster scoringsmodellene …", flush=True)
+    from scoring.sharpness import sharpness_score
+    from scoring.exposure import exposure_score
+    from scoring.brisque import _raw_brisque
+    from scoring.musiq import _raw_musiq
 
     for i, img in enumerate(new_images, 1):
         sharp = sharpness_score(img)
@@ -86,9 +91,10 @@ def main() -> None:
         _append_row(row)
         print(f"  [{i}/{len(new_images)}] {img.name}: "
               f"sharp={row['sharpness_raw']}  exp={row['exposure_raw']}  "
-              f"brisque={row['brisque_raw']}  musiq={row['musiq_raw']}")
+              f"brisque={row['brisque_raw']}  musiq={row['musiq_raw']}", flush=True)
 
     print(f"\nFerdig. Kjør build_scores.py for å regenerere scores_total.csv.")
+    scoring_state.summary(f"råscore: {len(new_images)} nye bilder scoret")
 
 
 if __name__ == "__main__":

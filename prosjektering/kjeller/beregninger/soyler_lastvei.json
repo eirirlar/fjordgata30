@@ -1,0 +1,20 @@
+{
+  "_om": "Inndata til lastveien for de dype eksisterende søylene (notat_soyler_dybde.md, avsnittet «Lastveien for de dype søylene»), brukt av scripts/kjeller_soyler_lastvei.py (T197.14). Lastene leses fra lastkjeden og bæreevnen fra baereevne_resultat.json, så tallene står ett sted.",
+  "filer": {
+    "egenvekt_etter": "egenvekt_etter_resultat.json",
+    "laster_bygg": "laster_bygg.json",
+    "laster": "laster_resultat.json",
+    "baereevne": "baereevne_resultat.json"
+  },
+  "lastareal_per_soyle_m2": {"v": 11.5, "spenn": [8.0, 15.0], "kilde": "AN46: 25 søylefelt à ca. 11,5 m² (RIB). Spennet dekker søyler ved murlinja og i ytterrekkene, som har mindre felt, og søyler midt i rekkene."},
+  "poster_ikke_via_soyler": {
+    "v": ["Karet: bunnplate", "Karet: yttervegger", "Karet: delevegger V-03", "Karet: heisgrube og pumpekum", "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje"],
+    "kilde": "Postene i egenvekt_etter_resultat.json som står på plata eller går til egne vegger, ikke gjennom søylene. Resten av egenvekten i kjellersonen regnes som last på søylene (litt for mye, fordi cellevegger og installasjoner i kjelleren står på plata)."
+  },
+  "nyttelast_etasjer_over": {"v": ["1. etasje", "2. etasje", "3. etasje", "4. etasje", "5. etasje"], "kilde": "laster_bygg.json, nyttelast dimensjonerende (RIB 10.02.2026). Nyttelasten i selve kjelleren står på plata."},
+  "lastfaktorer": {"v": {"G": 1.2, "Q": 1.5}, "kilde": "Eurokode 0, likning 6.10b (STR), forenklet med full Q på alle etasjer. RIB kontrollerer."},
+  "fundament": {
+    "bredde_m": {"v": [0.5, 1.0, 1.7], "kilde": "Ukjent. 0,5 m: de løse betongblokkene på bildene (notat_bilder_graving.md), trolig fundamentene fra 1980. 1,7 m: punktfundamentet bæreevnen er regnet for (notat_baereevne.md), som øvre grense."},
+    "baereevne_kPa_bredde_m": {"v": 1.7, "kilde": "baereevne_resultat.json, «Punktfundament 1,7 m», dimensjonerende bæreevne for fire sett jordparametre. For smalere fundamenter er bæreevnen lavere; den er ikke skalert ned (på den usikre siden for 0,5 og 1,0 m)."}
+  }
+}

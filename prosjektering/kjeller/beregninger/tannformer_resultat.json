@@ -1,0 +1,235 @@
+{
+ "vanntrykk_mot_plata_kN": 8160,
+ "former": {
+  "A. Rektangulær 0,5 m, loddrette sider": {
+   "utforelse": "Skuff 0,5 m. To loddrette sider på 0,5 m. Står bare kort tid i tørr masse, og må graves og støpes samme lavvann.",
+   "betong_m3": 61.0,
+   "graving_under_bunn_m3": 46.9,
+   "bredde_ved_xps_m": 0.5,
+   "bredde_under_plata_m": 0.5,
+   "vinkel_mot_kanalen_grader": 0.0,
+   "Kp": 3.0,
+   "glidning": {
+    "Dimensjonerende vannstand, q=10": {
+     "FS_hvile": 1.54,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.06
+    },
+    "Dimensjonerende vannstand, q=20": {
+     "FS_hvile": 1.23,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.84
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=10": {
+     "FS_hvile": 1.64,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.15
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=20": {
+     "FS_hvile": 1.34,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.94
+    }
+   },
+   "loft_motstand_per_tann_kN": 6.2,
+   "loft_motstand_alle_tenner_kN": 68,
+   "loft_motstand_andel_av_vanntrykk": 0.008
+  },
+  "B. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata": {
+   "utforelse": "Skuff 0,3 m, siden mot Fjordgata skråes 1:1. Én loddrett side på 0,5 m. Graves og støpes ved lavvann i tørr masse.",
+   "betong_m3": 76.2,
+   "graving_under_bunn_m3": 51.6,
+   "bredde_ved_xps_m": 0.92,
+   "bredde_under_plata_m": 0.95,
+   "vinkel_mot_kanalen_grader": 0.0,
+   "Kp": 3.0,
+   "glidning": {
+    "Dimensjonerende vannstand, q=10": {
+     "FS_hvile": 1.54,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.06
+    },
+    "Dimensjonerende vannstand, q=20": {
+     "FS_hvile": 1.23,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.84
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=10": {
+     "FS_hvile": 1.64,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.15
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=20": {
+     "FS_hvile": 1.34,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.94
+    }
+   },
+   "loft_motstand_per_tann_kN": 3.1,
+   "loft_motstand_alle_tenner_kN": 34,
+   "loft_motstand_andel_av_vanntrykk": 0.004
+  },
+  "C. Sagtann, bunn 0,3 m, loddrett mot kanalen, 60° mot Fjordgata": {
+   "utforelse": "Som B, men brattere skrå side. Står omtrent som en loddrett side, altså bare kort tid i tørr masse.",
+   "betong_m3": 59.4,
+   "graving_under_bunn_m3": 41.7,
+   "bredde_ved_xps_m": 0.66,
+   "bredde_under_plata_m": 0.67,
+   "vinkel_mot_kanalen_grader": 0.0,
+   "Kp": 3.0,
+   "glidning": {
+    "Dimensjonerende vannstand, q=10": {
+     "FS_hvile": 1.54,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.06
+    },
+    "Dimensjonerende vannstand, q=20": {
+     "FS_hvile": 1.23,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.84
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=10": {
+     "FS_hvile": 1.64,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.15
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=20": {
+     "FS_hvile": 1.34,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.94
+    }
+   },
+   "loft_motstand_per_tann_kN": 3.1,
+   "loft_motstand_alle_tenner_kN": 34,
+   "loft_motstand_andel_av_vanntrykk": 0.004
+  },
+  "D. Trapes, bunn 0,3 m, 1:1 på begge sider": {
+   "utforelse": "Skuff 0,3 m og 1:1 på begge sider. Ingen loddrette sider, og står best i tørr masse. Siden mot kanalen er skrå.",
+   "betong_m3": 115.8,
+   "graving_under_bunn_m3": 75.0,
+   "bredde_ved_xps_m": 1.55,
+   "bredde_under_plata_m": 1.6,
+   "vinkel_mot_kanalen_grader": 45.0,
+   "Kp": 30.76,
+   "glidning": {
+    "Dimensjonerende vannstand, q=10": {
+     "FS_hvile": 1.54,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 429,
+     "loft_per_tann_kN": 429,
+     "loft_ved_arbeidslast_andel_av_N": 0.59,
+     "FSd_hvile": 1.06
+    },
+    "Dimensjonerende vannstand, q=20": {
+     "FS_hvile": 1.23,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 429,
+     "loft_per_tann_kN": 429,
+     "loft_ved_arbeidslast_andel_av_N": 0.75,
+     "FSd_hvile": 0.84
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=10": {
+     "FS_hvile": 1.64,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 587,
+     "loft_per_tann_kN": 587,
+     "loft_ved_arbeidslast_andel_av_N": 0.5,
+     "FSd_hvile": 1.15
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=20": {
+     "FS_hvile": 1.34,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 587,
+     "loft_per_tann_kN": 587,
+     "loft_ved_arbeidslast_andel_av_N": 0.62,
+     "FSd_hvile": 0.94
+    }
+   },
+   "loft_motstand_per_tann_kN": 0.0,
+   "loft_motstand_alle_tenner_kN": 0,
+   "loft_motstand_andel_av_vanntrykk": 0.0
+  },
+  "E. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1,5 mot Fjordgata": {
+   "utforelse": "Den skrå siden står også under vann (ca. 34°, nær friksjonsvinkelen). Den loddrette siden mot kanalen må likevel graves i tørr masse eller støttes.",
+   "betong_m3": 96.0,
+   "graving_under_bunn_m3": 63.3,
+   "bredde_ved_xps_m": 1.24,
+   "bredde_under_plata_m": 1.27,
+   "vinkel_mot_kanalen_grader": 0.0,
+   "Kp": 3.0,
+   "glidning": {
+    "Dimensjonerende vannstand, q=10": {
+     "FS_hvile": 1.54,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.06
+    },
+    "Dimensjonerende vannstand, q=20": {
+     "FS_hvile": 1.23,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 225,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.84
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=10": {
+     "FS_hvile": 1.64,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 1.15
+    },
+    "Fallende tidevann, 0,5 m etterslep, q=20": {
+     "FS_hvile": 1.34,
+     "styrende": "blokk",
+     "passiv_horisontal_per_tann_kN": 289,
+     "loft_per_tann_kN": 0,
+     "loft_ved_arbeidslast_andel_av_N": 0.0,
+     "FSd_hvile": 0.94
+    }
+   },
+   "loft_motstand_per_tann_kN": 3.1,
+   "loft_motstand_alle_tenner_kN": 34,
+   "loft_motstand_andel_av_vanntrykk": 0.004
+  }
+ }
+}

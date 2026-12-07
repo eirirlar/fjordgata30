@@ -1,0 +1,19 @@
+{
+  "_om": "Inndata til bæreevnen under vannspeilet (notat_baereevne.md), brukt av scripts/kjeller_baereevne.py. Effektivspenningsanalyse etter Janbu som i RIBs beregning 13.06.2025. Først regnet direkte i samtalen 2026-12-04, gjenskapt som script 2026-12-06 (gir de samme tallene som tabellen i notatet).",
+  "materialkoeffisient": {"v": 1.3, "kilde": "RIB 13.06.2025"},
+  "attraksjon_deles_paa_materialkoeffisient": {"v": false, "kilde": "Slik tabellen i notatet er regnet, og slik kontrollen mot RIB (123 mot 124 kPa) går opp. Deles attraksjonen også på 1,3, blir RIB-raden ca. 10 % lavere. Fyllsettene har ingen attraksjon og påvirkes ikke."},
+  "kontroll_rib": {"v": {"friksjonsvinkel": 33, "attraksjon_kPa": 5, "gamma_eff_kN_m3": 7, "B_m": 1.7, "p_eff_kPa": 1.05, "rib_kPa": 124}, "kilde": "RIB 13.06.2025: B = 1,7 m, fundamentdybde 0,15 m med 7 kN/m³ (p′ = 0,15 × 7), grunnvann over fundamentet"},
+  "sett": {"v": {
+    "RIB": {"friksjonsvinkel": 33, "attraksjon_kPa": 5, "gamma_eff_kN_m3": 8},
+    "Fyll, middels": {"friksjonsvinkel": 30, "attraksjon_kPa": 0, "gamma_eff_kN_m3": 8},
+    "Fyll, svak": {"friksjonsvinkel": 28, "attraksjon_kPa": 0, "gamma_eff_kN_m3": 8},
+    "Fyll, svak og lett (mye koks)": {"friksjonsvinkel": 28, "attraksjon_kPa": 0, "gamma_eff_kN_m3": 5}},
+    "kilde": "AN65, AN71"},
+  "tilfeller": {"v": {
+    "Punktfundament 1,7 m": {"B_m": 1.7, "p_eff_kPa": 0},
+    "Vange 2,2 m": {"B_m": 2.2, "p_eff_kPa": 0},
+    "Plata, lokalt (B ≈ 8 m)": {"B_m": 8.0, "p_eff_kPa": 0},
+    "Plata, lokalt, med plata rundt som last": {"B_m": 8.0, "p_eff_kPa": 20},
+    "Hele plata (B ≈ 17 m)": {"B_m": 17.0, "p_eff_kPa": 0}},
+    "kilde": "notat_baereevne.md. p′ ≈ 20 kPa er egenvekten av plata rundt en søyle."}
+}

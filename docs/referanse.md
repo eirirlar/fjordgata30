@@ -111,6 +111,10 @@ Lineære regresjonskoeffisienter for de 4 auto-metrikk-scorene + intercept.
 
 Ridge-regresjonskoeffisienter for alle 719 CLIP-tags + intercept.
 
+### `scoring_state.json` — skrives av `calibrate_combined.py` og `build_scores.py`
+
+Sjekksum (SHA256) av hver fil steget leser og skriver, per steg, fra siste kjøring (`null` når filen mangler), og for kalibreringen også `alpha`. Er alt likt, hoppes steget over. Ligger i git, så sjekksummene følger dataene mellom maskinene.
+
 ### `weights_combined.json` — skrives av `calibrate_combined.py`
 
 Ridge-regresjonskoeffisienter for alle 723 features (4 auto + 719 tags). Inneholder scaler-parametrene (`mean`, `std`) per feature siden features StandardScales før regresjon. Format:
@@ -139,12 +143,27 @@ fjordgata30/
 │   ├── drive_fetch.py         – ls -R-liste og nedlasting av et utvalg fra Drive-mappa «Fjordgata 30» (til temp/)
 │   ├── ifc_inspect.py         – etasjer og elementer (mål, materialer, plassering) fra en IFC-modell
 │   ├── xlsx_to_md.py          – regneark til Markdown-tabeller
+│   ├── build_figures.py       – lager alle figurer og tegninger fra scriptene (PNG/SVG, ikke i git), sjekker inndata og lenker
+│   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
 │   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren
 │   ├── kjeller_skraaning.py   – snitt Fjordgata–kanalen og global stabilitet (Bishop) for kjelleren
+│   ├── kjeller_vanger_ifc.py  – betongvangene mot kanalen lest av IFC «eksisterende»
+│   ├── kjeller_vanger_punktsky.py – betongvangene mot kanalen talt i punktskyen fra laserskanningen
+│   ├── kjeller_setning.py     – setning under karet og landkaret (Boussinesq og ødometermodul)
+│   ├── kjeller_soyler_lastvei.py – lastveien for de dype søylene i kjelleren (søylelast mot fundamentkapasitet)
+│   ├── kjeller_oppdrift_tykkelse.py – oppdrift, glidning og gjennomlokking for flere platetykkelser
+│   ├── kjeller_tenner_figur.py – skisse K-103: bunnplate med tenner mot glidning (plan, snitt, detalj)
+│   ├── kjeller_tannformer.py  – sammenligning av tannformer (glidning, løft, volumer)
+│   ├── kjeller_grunnvann.py   – grunnvann i gropa: tidevannet inn i fyllet (diffusjon), tørre vinduer, etterslep
 │   ├── kjeller_laster.py      – laster fra bygget før, etter og i drift som minilager, per sone
 │   ├── ifc_egenvekt.py        – volum og egenvekt fra IFC per etasje, sone og materiale
 │   ├── kjeller_egenvekt_for.py – egenvekt før ombyggingen i tonn, med korreksjoner av IFC-uttrekket
+│   ├── kjeller_egenvekt_etter.py – egenvekt etter ombyggingen: før, minus det som rives, pluss det som bygges
+│   ├── kjeller_baereevne.py   – bæreevne under vannspeilet (Janbu), fire jordsett og fem tilfeller
+│   ├── kjeller_plate_kontroll.py – gjennomlokking, bøyning og oppdrift med fundamenter for bunnplata
+│   ├── kjeller_xps.py         – XPS under bunnplata: U-verdi (NS-EN ISO 13370), varmetap, investering og nåverdi
+│   ├── kjeller_lastkjede.py   – kjører lastkjeden for kjelleren i rekkefølge (IFC → egenvekt før → etter → laster)
 │   ├── pdf_inventory.py       – oversikt over PDF-er i git: kan lages på nytt, finnes på Drive, eller må lastes opp
 │   ├── pdf_drive_match.py     – PDF-er mot Drive med MD5: hvor originalen ligger, med Drive-ID (krever tillatelse til Drive)
 │   ├── kjeller_tegninger.py   – tegningene K-100–K-500 for kjelleren (plan, snitt, detaljer, føringer)
@@ -156,11 +175,12 @@ fjordgata30/
 │   ├── calibrate_tags.py      – kalibrering tags, skriver weights_tags.json
 │   ├── calibrate_combined.py  – kombinert kalibrering, skriver weights_combined.json
 │   ├── build_scores.py        – beregner scores_total.csv
+│   ├── scoring_state.py       – sjekksummer som lar kalibrering og totalscore hoppe over uendret grunnlag
 │   ├── select_images.py       – velg beste bilder for en tidsperiode
 │   ├── transcribe_audio.py    – WhisperX-transkribering av lydfiler i referat/nye/
 │   ├── analyse_konkurrentpriser.py – vektet konkurranseanalyse, skriver konkurrent_analyse.md
 │   ├── arealoversikt.py            – summerer arealer fra fg30_arealoversikt.csv (autoritativ kilde)
-│   ├── extract_tegninger.py        – rasteriserer PDF-tegninger til PNG i tegninger/
+│   ├── extract_tegninger.py        – arkitektens tegnings-PDF-er til PNG i tegninger/ (nyeste versjon av hvert ark, i git)
 │   ├── build_kodeworks_pdf.py      – bygger Markdown-rapport til PDF med KodeWorks-malen (../kodeworks/docs)
 │   ├── config.py              – leser config.json, eksponerer BILDER_DIR/PROCESSED_DIR/EXTRACTED_DIR/DRIVE_FOLDERS
 │   └── scoring/               – moduler per metrikk (sharpness, exposure, brisque, musiq)
@@ -173,6 +193,7 @@ fjordgata30/
 │   ├── weights_auto.json
 │   ├── weights_tags.json
 │   ├── weights_combined.json
+│   ├── scoring_state.json       – sjekksummer av filene kalibreringen og totalscoren sist brukte (scoring_state.py)
 │   ├── konkurrent_priser.csv        – prisdata per konkurrent (kilde + proveniensmetadata)
 │   ├── konkurrent_analyse.md        – generert rapport (analyse_konkurrentpriser.py)
 │   └── comp_weights.conf            – parametere for konkurranseanalysen (Gaussisk bredde, etc.)
@@ -196,9 +217,10 @@ fjordgata30/
 │       ├── mval_9-4_justeringsperiode.md
 │       ├── prinsipputtalelse_2014_minilager.md
 │       └── skatteklagenemnda_datasenter_2020.md
-├── tegninger/                 – arkitekttegninger (PDF + PNG per side)
-│   ├── *.pdf                              – kilde-PDFer fra SAHAA (rammesøknadsvedlegg, IG-vedlegg osv.)
-│   └── 2026-05-12_E-XX_*.png              – rasteriserte enkelttegninger (ekstrahert med extract_tegninger.py)
+├── tegninger/                 – arkitekttegninger, PNG per side i git (PDF-ene ligger på Drive og i temp/)
+│   ├── 2026-09-24_E-XX_*.png              – E-5–E-22, E-25–E-27 fra tilleggsdokumentasjonen 24.09.2026 (extract_tegninger.py)
+│   ├── 2026-09-24_D-0X_*.png              – D-01 situasjonskart og D-02 situasjonsplan, samme tilleggsdokumentasjon
+│   └── 2026-05-12_E-XX_*.png              – E-1–E-4 og E-23–E-24 fra Vedlegg E i rammesøknaden (ingen nyere versjon)
 ├── stotte/                    – tilskuddsdata og støttesøknader
 │   ├── project_cards.json               – strukturerte tilskuddsdata (alle ordninger)
 │   ├── fg30_skattefunn_vurdering.md     – SkatteFunn vurdering og søknadsskisse (T70)
@@ -255,11 +277,51 @@ Bruk av Drive krever brukerens tillatelse i samtalen (se CLAUDE.md).
 
 - `uv run scripts/ifc_inspect.py <modell.ifc> [--storey "-1. etasje"] [--type IfcWall] [--detail] [--csv ut.csv]`: etasjer med nivå, og elementene på en etasje med mål, materialer og plassering. Bruker ifcopenshell fra PyPI, ikke FreeCAD.
 - `uv run scripts/xlsx_to_md.py <fil.xlsx> [--filter "regex"] [--out fil.md]`: regneark til Markdown-tabeller per ark, eventuelt bare rader som matcher.
-- `uv run scripts/kjeller_graveplan.py [--data <json>] [--out <mappe>] [--date YYYY-MM-DD]`: tegner graveplanen (K-400) og snittene (K-401, K-402) som SVG og PNG (ingen PDF ennå, S29) og regner koter og gravevolum. Alle inndata står med kilde i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json`, og resultatet skrives til `graveplan_resultat.json` i samme mappe. Endres et tall i datafila, kjøres scriptet på nytt.
-- `uv run scripts/kjeller_tegninger.py [--date YYYY-MM-DD] [--no-underlay]`: tegner K-100, K-101, K-102 (søyle-ID), K-200, K-201, K-300–K-305 og K-500 som SVG og PNG. Inndata står i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json` og `tegninger_grunnlag.json`. Funksjonene for tegneark og nivåer hentes fra `kjeller_graveplan.py`. Arkitektens E-16 legges inn som lys bakgrunn. Bakgrunnen lages med `pdftoppm` fra originalen i `temp/drive_fjordgata30/` og lagres i `temp/kjeller_underlag/`. Tegningslista står i `prosjektering/kjeller/tegninger/tegningsliste.md`.
+- `uv run scripts/kjeller_graveplan.py [--data <json>] [--out <mappe>] [--date YYYY-MM-DD]`: tegner graveplanen (K-400) og snittene (K-401, K-402) som SVG og PNG (ingen PDF ennå, S29) og regner koter og gravevolum. Datoen i tittelfeltet står i `tegningsdato` i datafila. `--date` overstyrer den. Alle inndata står med kilde i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json`, og resultatet skrives til `graveplan_resultat.json` i samme mappe. Endres et tall i datafila, kjøres scriptet på nytt.
+- `uv run scripts/kjeller_tegninger.py [--date YYYY-MM-DD] [--no-underlay]`: tegner K-100, K-101, K-102 (søyle-ID), K-200, K-201, K-300–K-305 og K-500 som SVG og PNG. Datoen i tittelfeltet per tegning står i `tegningsdato` i `tegninger_grunnlag.json`. Mangler E-16 i `temp/`, stopper scriptet med en melding. `--no-underlay` tegner planene uten. Inndata står i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json` og `tegninger_grunnlag.json`. Funksjonene for tegneark og nivåer hentes fra `kjeller_graveplan.py`. Arkitektens E-16 legges inn som lys bakgrunn. Bakgrunnen lages med `pdftoppm` fra originalen i `temp/drive_fjordgata30/` og lagres i `temp/kjeller_underlag/`. Tegningslista står i `prosjektering/kjeller/tegninger/tegningsliste.md`.
 - `uv run scripts/kjeller_beregninger.py [--data <json>] [--out <json>]`: beregningene i felles grunnlag for kjelleren: oppdrift, vange eller punktfundamenter, tidevannsvindu, støpetrykk mot natursteinsmuren, innstrømning og glidning av karet (§ 7). Inndata med kilder står i `prosjektering/kjeller/beregninger/inndata.json`, og resultatet skrives til `resultat.json`. Tidevannsprognosen fra Kartverket hentes til `temp/kartverket/` med curl-kommandoen i `beregninger.md`.
-- `uv run scripts/kjeller_skraaning.py [--data <json>] [--no-plot]`: snittet fra Fjordgata til kanalen og et overslag over global stabilitet (Bishops forenklede metode) med antatt leire. Inndata med kilder står i `prosjektering/kjeller/beregninger/skraaning.json`. Resultatet går til `skraaning_resultat.json` og figuren til `skraaning_snitt.svg`/`.png` i samme mappe.
+- `uv run scripts/kjeller_skraaning.py [--data <json>] [--no-plot]`: snittet fra Fjordgata til kanalen og et overslag over global stabilitet (Bishops forenklede metode) med antatt leire. Inndata med kilder står i `prosjektering/kjeller/beregninger/skraaning.json`. Lastene leses fra `laster_resultat.json` og `egenvekt_ifc.json` (sonene), og vangene fra `vanger_ifc.json`, så lastkjeden og vangeuttrekket må kjøres først. Varianter av vangene og faser (før, i drift, i drift med Eurokode-last) står i `skraaning.json`. Resultatet går til `skraaning_resultat.json` og figuren til `skraaning_snitt.svg`/`.png` i samme mappe. Ca. 40 sekunder (parallelt).
+- `uv run scripts/kjeller_grunnvann.py`: 1D-modell for hvordan tidevannet i kanalen forplanter seg inn i fyllet under bygget (diffusjon, Crank–Nicolson), drevet av Kartverkets prognose (`temp/kartverket/`) og en syntetisk stormflo. Gir demping, forsinkelse, tørre vinduer for bunnen av gropa og grøftene, og etterslepet ved fallende stormflo. Inndata i `prosjektering/kjeller/beregninger/grunnvann.json`, resultat i `grunnvann_resultat.json` og figuren `grunnvann.png`/`.svg`.
+- `uv run scripts/kjeller_tannformer.py`: sammenligner fem tannformer under bunnplata: glidning ved stormflo (bruker `sliding()` i `kjeller_beregninger.py` og regner passiv motstand med Coulomb for skrå sider), motstand mot løft, betong, graving og bredde ved XPS. Inndata i `prosjektering/kjeller/beregninger/tannformer.json`, resultat i `tannformer_resultat.json` og figuren `tannformer.png`/`.svg`.
+- `uv run scripts/kjeller_tenner_figur.py`: skissen K-103 av bunnplata med tennene mot glidning: plan med tenner, søyler og heisgrube, snitt A med lagene og vannstandene, og detalj av én tann. Inndata i `prosjektering/kjeller/tegninger/graveplan_grunnlag.json` og `tegninger_grunnlag.json` (`tenner`), resultat i `prosjektering/kjeller/tegninger/K-103_plan_snitt_tenner.svg`/`.png`.
+- `uv run scripts/kjeller_oppdrift_tykkelse.py`: oppdrift med opptalt egenvekt for flere tykkelser av bunnplata, med glidning med tenner (bruker `sliding()` i `kjeller_beregninger.py`), gjennomlokking og gravevolum per tykkelse. Inndata i `prosjektering/kjeller/beregninger/oppdrift_tykkelse.json`, resultat i `oppdrift_tykkelse_resultat.json`.
+- `uv run scripts/kjeller_soyler_lastvei.py`: søylelasten for en søyle i kjelleren (egenvekt etter ombyggingen og nyttelast i etasjene over, fra lastkjeden) mot kapasiteten til et eksisterende punktfundament (fra `baereevne_resultat.json`) og kontakttrykket under plata. Inndata i `prosjektering/kjeller/beregninger/soyler_lastvei.json`, resultat i `soyler_lastvei_resultat.json`.
+- `uv run scripts/kjeller_setning.py`: overslag over setning i fyllet og leira under karet og landkaret. Nettolasten er last i drift minus last før minus massene som graves ut (fra `laster_resultat.json` og terrenget i `skraaning.json`), og spenningene regnes etter Boussinesq. Inndata i `prosjektering/kjeller/beregninger/setning.json`, resultat i `setning_resultat.json`.
+- `uv run scripts/kjeller_vanger_punktsky.py`: leser punktskyen «UB» (E57, 10 mm, UTM32/NN2000) med pye57, finner søylene i skyen og knytter skyen til aksesystemet ved å pare dem med søylene i IFC «eksisterende», og lager høydekart og tverrsnitt av området mellom natursteinsmuren og kanalen. Stripene som står over terrenget, telles automatisk. Inndata i `prosjektering/kjeller/beregninger/vanger_punktsky.json`, resultat i `vanger_punktsky_resultat.json` og figuren `vanger_punktsky.png`/`.svg`. Punktskyen og IFC-fila ligger i `temp/` (lastes ned fra Drive). Ca. 15 sekunder.
+- `uv run scripts/kjeller_vanger_ifc.py <IFC «eksisterende»> [--out <json>]`: leser betongvangene fra 1983 mellom natursteinsmuren og kanalen (IfcSlab med betong under +2,0) og gir plassering, bredde, tykkelse, fall og vekt per vange i `prosjektering/kjeller/beregninger/vanger_ifc.json`. Skivene med materialet «Dekke» under vangene listes som uavklart. Ca. 1–2 min.
+- `uv run scripts/kjeller_baereevne.py`: dimensjonerende bæreevne under vannspeilet etter Janbu (som RIB 13.06.2025) for fire jordsett og fem fundamenttilfeller. Inndata med kilde i `prosjektering/kjeller/beregninger/baereevne.json`, resultat i `baereevne_resultat.json`. Tabellen står i `notat_baereevne.md`.
+- `uv run scripts/kjeller_plate_kontroll.py`: grove kontroller av bunnplata: gjennomlokking ved største innvendige søyle og ved en kantsøyle (Eurokode 2), bøyningsarmering fra netto opptrykk (søylelastene fra `soyler_lastvei_resultat.json`, så `kjeller_soyler_lastvei.py` kjøres først), og oppdrift for plata på 0,45 m med fundamenter. Inndata i `plate_kontroll.json` (noen forutsetninger rekonstruert), resultat i `plate_kontroll_resultat.json`. Krever at `kjeller_beregninger.py` er kjørt.
+- `uv run scripts/kjeller_xps.py`: overslaget for XPS under bunnplata i kjelleren (gulv på grunn etter NS-EN ISO 13370) for 0–200 mm og kantisolasjon, med varmetap, investering og nåverdi over 30 og 100 år. Inndata med kilde i `prosjektering/kjeller/beregninger/xps.json`, resultat i `xps_resultat.json`. Tabellen står i `notat_xps.md`.
+- `uv run scripts/kjeller_lastkjede.py [--skip-ifc] [--ifc <sti>]`: kjører lastkjeden for kjelleren i rekkefølge: `ifc_egenvekt.py` (IFC «eksisterende» til volum og vekt per etasje, sone og materiale, ca. 4 min), `kjeller_egenvekt_for.py` (egenvekt før ombyggingen), `kjeller_egenvekt_etter.py` (egenvekt etter) og `kjeller_laster.py` (laster før, etter og i drift). Inndata: `egenvekt_ifc.json`, `egenvekt_etter.json` og `laster_bygg.json` i `prosjektering/kjeller/beregninger/`. Kjøres når et av dem endres. `--skip-ifc` gjenbruker IFC-uttrekket. Inngangen til hele kjellergrunnlaget er `prosjektering/kjeller/README.md`.
 - PDF til tekst: `pdftotext -layout -enc UTF-8 <fil.pdf> -`. Uten `-enc UTF-8` blir æøå ødelagt på Windows. Vektor-PDF til SVG: `pdftocairo -svg -f N -l N <fil.pdf> <ut.svg>`.
+
+## Figurer og tegninger (`build_figures.py`)
+
+Figurene og tegningene som scriptene lager (PNG og SVG), ligger ikke i git (CLAUDE.md, `.gitignore`). Etter en ny klone, og før en leveranse eller et notat som lenker til dem gjøres om til PDF eller DOCX, lages de slik:
+
+```bash
+uv run scripts/build_figures.py --list          # hva som lages, og om inndata utenfor git finnes
+uv run scripts/build_figures.py                 # alle (ca. 3 minutter, mest punktskyen og skråningen)
+uv run scripts/build_figures.py --only K-400 grunnvann
+uv run scripts/build_figures.py --check-links   # lenker i .md til figurer som ikke finnes
+```
+
+| Jobb | Script | Lager | Inndata utenfor git |
+|---|---|---|---|
+| `K-400` | `kjeller_graveplan.py` | K-400, K-401, K-402 | – |
+| `K-100` | `kjeller_tegninger.py` | K-100, K-101, K-102, K-200, K-201, K-300–K-305, K-500 | E-16 fra Drive, som underlag i K-100, K-101 og K-500 (`--no-underlay` tegner uten) |
+| `K-103` | `kjeller_tenner_figur.py` | K-103 | – |
+| `skraaning` | `kjeller_skraaning.py` | `beregninger/skraaning_snitt` | – |
+| `tannformer` | `kjeller_tannformer.py` | `beregninger/tannformer` | – |
+| `grunnvann` | `kjeller_grunnvann.py` | `beregninger/grunnvann` | Kartverkets tidevannsprognose (curl-kommandoen øverst i `prosjektering/kjeller/beregninger/beregninger.md`) |
+| `vanger_punktsky` | `kjeller_vanger_punktsky.py` | `beregninger/vanger_punktsky` | Punktskyen (E57) og IFC «eksisterende» fra Drive |
+
+Filene fra Drive hentes som i [Kildegrunnlaget for kjelleren på en ny maskin](#kildegrunnlaget-for-kjelleren-på-en-ny-maskin). Punktskyen står kommentert ut i utvalget. Stiene står i scriptenes inndatafiler, og `--list` skriver dem ut.
+
+- **Samme fil hver gang:** alle figurscriptene lagrer med `save_figure()` i `scripts/figure_io.py`. Den fjerner tidsstempelet og versjonsstrengene og bruker fast salt for ID-ene i SVG-en. To kjøringer med samme inndata gir byte-identiske filer (kontrollert 2026-12-07).
+- **Resultat-JSON:** figurscriptene for skråningen, tannformene, grunnvannet og punktskyen skriver også resultatfila si (`*_resultat.json`, i git). Den blir lik så lenge inndataene er like.
+- **Datoen i tittelfeltet** står i inndatafilene (`tegningsdato` i `graveplan_grunnlag.json` og `tegninger_grunnlag.json`). Revideres en tegning, endres datoen der.
+- **Nytt figurscript:** lagre med `save_figure()`, legg til en jobb i `build_figures.py` med utdata og inndata utenfor git, og legg mappa i `.gitignore` hvis den ikke står der.
 
 ## Kjente feil og fallbacks
 

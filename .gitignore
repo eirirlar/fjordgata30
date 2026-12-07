@@ -16,3 +16,11 @@ secrets/
 # med begrunnelse i en kommentar.
 *.pdf
 *.PDF
+
+# Figurer og tegninger som scriptene lager (PNG og SVG), committes ikke. De lages med
+# uv run scripts/build_figures.py (se README.md). Bilder som er trukket ut av en PDF og tatt med
+# i .md-avskriften av den (bakgrunn/), er ikke dekket her og skal ligge i git.
+prosjektering/kjeller/tegninger/*.png
+prosjektering/kjeller/tegninger/*.svg
+prosjektering/kjeller/beregninger/*.png
+prosjektering/kjeller/beregninger/*.svg

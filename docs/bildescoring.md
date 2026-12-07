@@ -25,6 +25,20 @@ python scripts/score_all.py
 
 Kjører alle steg i sekvens. Stopper ved feil. Bruker samme Python-executable som scriptet ble startet med, slik at riktig venv alltid er aktiv.
 
+Hvert steg ser selv om det har noe å gjøre, og avslutter med en gang hvis ikke. Uten nye bilder og uten nye manuelle vurderinger tar hele kjøringen noen sekunder. Til slutt skrives én linje per steg, for eksempel:
+
+```
+  - behandling: 0 nye bilder konvertert, 2884 behandlet før
+  - råscore: 0 nye bilder
+  - tagging (RAM): 0 nye bilder
+  - CLIP: 0 nye bilder, 0 å backfille
+  - kalibrering: kjørt, 455 manuelt vurderte bilder, R² 0.680
+  - totalscore: oppdatert, 2784 bilder
+```
+
+- **Bilder:** behandling, råscore, RAM og CLIP kjenner igjen bilder de har håndtert før (sjekksum av originalen, filnavn i CSV-ene), og laster ikke PyTorch eller modellene når det ikke er noe nytt.
+- **Manuelle vurderinger:** kalibreringen og totalscoren lagrer sjekksummen av filene de leser i `data/scoring_state.json`. Er `scores_manual.csv` (eller en annen av filene) endret siden sist, kjøres de automatisk. Ingenting må gjøres for hånd. `--force` kjører dem uansett.
+
 Stegene er: `process_images.py` → `score_auto.py` → `score_ram.py` → `score_clip.py` → `calibrate_combined.py` → `build_scores.py`.
 
 ## Enkeltsteg
@@ -38,7 +52,7 @@ python scripts/process_images.py            # i aktivert venv
 uv run scripts/process_images.py --dry-run  # alternativ uten venv; uv henter Pillow
 ```
 
-Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
+Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Steg 3 i utskriften finner ut hvilke originaler som er nye (fremdrift per 250 bilder), og skriver antall kjente og nye før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)` per bilde. `--verbose` viser én `SKIP`-linje per kjent original. Antallet originaler kan være høyere enn antallet bilder i `processed/`, fordi samme bilde kan ligge flere steder (for eksempel både i en zip og fra Drive); utskriften sier hvor mange slike kopier det er. Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
 
 Navngiving er stabil: `processed/.source_hashes.json` kobler sjekksummen til hver original med filnavnet i `processed/`, så en original som er behandlet før, hoppes over. Nye bilder i samme sekund som et eksisterende får neste ledige løpenummer, og nye bilder uten dato får neste ledige `UNPARSABLE_DATE`-nummer. Dato leses fra EXIF (Pillow, deretter ImageMagick for HEIC), ellers fra zip-metadata eller Drive. Begrensning: sjekksummen kan bare sammenlignes mellom originaler. Et gammelt bilde der originalen ikke lenger ligger i `extracted/`, og som hentes på nytt (f.eks. med eldre `--since`), kan bli dobbelt hvis det har løpenummer eller mangler dato.
 
@@ -77,6 +91,8 @@ python scripts/calibrate_combined.py --dry-run  # se R² uten å skrive
 python scripts/calibrate_combined.py             # skriv weights_combined.json
 python scripts/build_scores.py                   # oppdater scores_total.csv
 ```
+
+Begge hopper over kjøringen når filene de leser er uendret siden sist (se over). Bruk `--force` for å kjøre likevel.
 
 Ridge-regresjon på alle 723 features (4 auto-metrikker + 719 CLIP-tags) mot manuelle ratings. Krever `scores_manual.csv`. Skriver `weights_combined.json`. R²≈0.68 (alpha=100).
 

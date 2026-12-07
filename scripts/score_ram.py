@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import PROCESSED_DIR
+import scoring_state
 SCORES_RAM    = Path(__file__).resolve().parents[1] / "data" / "scores_ram.csv"
 COLUMNS       = ["filnavn", "tag"]
 
@@ -44,19 +45,6 @@ def _append_tags(filnavn: str, tags: list[str]) -> None:
 
 
 def main() -> None:
-    import warnings
-    warnings.filterwarnings("ignore", category=FutureWarning, module="timm")
-
-    try:
-        from ram import get_transform
-        from ram.models import ram_plus
-        import torch
-        from PIL import Image
-    except ImportError as e:
-        print(f"FEIL: {e}")
-        print("Kjør: uv pip install git+https://github.com/xinyu1205/recognize-anything.git")
-        sys.exit(1)
-
     parser = argparse.ArgumentParser(description="Tag bilder med RAM (T45)")
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
@@ -74,7 +62,22 @@ def main() -> None:
 
     if not new_images:
         print("Ingenting å gjøre.")
+        scoring_state.summary("tagging (RAM): 0 nye bilder")
         return
+
+    # Heavy imports only when there is work to do: loading PyTorch takes a while.
+    import warnings
+    warnings.filterwarnings("ignore", category=FutureWarning, module="timm")
+    print("Laster PyTorch og RAM …", flush=True)
+    try:
+        from ram import get_transform
+        from ram.models import ram_plus
+        import torch
+        from PIL import Image
+    except ImportError as e:
+        print(f"FEIL: {e}")
+        print("Kjør: uv pip install git+https://github.com/xinyu1205/recognize-anything.git")
+        sys.exit(1)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Laster RAM+-modell (device={device}) …")
@@ -104,9 +107,10 @@ def main() -> None:
             result = model.generate_tag(image)
         tags = [t.strip() for t in result[0][0].split("|") if t.strip()]
         _append_tags(img_path.name, tags)
-        print(f"  [{i}/{len(new_images)}] {img_path.name}: {tags}")
+        print(f"  [{i}/{len(new_images)}] {img_path.name}: {tags}", flush=True)
 
     print(f"\nFerdig. Kjør score_clip.py for å score tags med CLIP.")
+    scoring_state.summary(f"tagging (RAM): {len(new_images)} nye bilder tagget")
 
 
 if __name__ == "__main__":

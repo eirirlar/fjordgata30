@@ -30,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import PROCESSED_DIR
+import scoring_state
 
 DATA_DIR      = Path(__file__).resolve().parents[1] / "data"
 SCORES_RAM    = DATA_DIR / "scores_ram.csv"
@@ -68,14 +69,6 @@ def _append_scores(filnavn: str, tag_scores: dict[str, float]) -> None:
 
 
 def main() -> None:
-    try:
-        import open_clip
-        import torch
-        from PIL import Image
-    except ImportError:
-        print("FEIL: open-clip-torch ikke installert. Kjør: pip install open-clip-torch")
-        sys.exit(1)
-
     if not SCORES_RAM.exists():
         print(f"FEIL: {SCORES_RAM.name} finnes ikke – kjør score_ram.py (T45) først.")
         sys.exit(1)
@@ -127,7 +120,18 @@ def main() -> None:
 
     if not new_images and not backfill:
         print("Ingenting å gjøre.")
+        scoring_state.summary("CLIP: 0 nye bilder, 0 å backfille")
         return
+
+    # Heavy imports only when there is work to do: loading PyTorch takes a while.
+    print("Laster PyTorch og CLIP …", flush=True)
+    try:
+        import open_clip
+        import torch
+        from PIL import Image
+    except ImportError:
+        print("FEIL: open-clip-torch ikke installert. Kjør: pip install open-clip-torch")
+        sys.exit(1)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Laster CLIP-modell (device={device}) …")
@@ -155,7 +159,7 @@ def main() -> None:
             img_features /= img_features.norm(dim=-1, keepdim=True)
             scores = (img_features @ text_features_all.T).squeeze(0).cpu().tolist()
         _append_scores(img_path.name, dict(zip(all_tags, scores)))
-        print(f"  [ny {i}/{len(new_images)}] {img_path.name}")
+        print(f"  [ny {i}/{len(new_images)}] {img_path.name}", flush=True)
 
     # 2. Backfill: score eksisterende bilder mot BARE de nye taggene de mangler
     for i, (img_path, missing_tags) in enumerate(backfill, 1):
@@ -167,9 +171,10 @@ def main() -> None:
             img_features /= img_features.norm(dim=-1, keepdim=True)
             scores = (img_features @ text_features_missing.T).squeeze(0).cpu().tolist()
         _append_scores(img_path.name, dict(zip(missing_tags, scores)))
-        print(f"  [backfill {i}/{len(backfill)}] {img_path.name} (+{len(missing_tags)} tags)")
+        print(f"  [backfill {i}/{len(backfill)}] {img_path.name} (+{len(missing_tags)} tags)", flush=True)
 
-    print(f"\nFerdig. Kjør calibrate_tags.py og build_scores.py for oppdatert total.")
+    print(f"\nFerdig. Kjør calibrate_combined.py og build_scores.py for oppdatert total.")
+    scoring_state.summary(f"CLIP: {len(new_images)} nye bilder scoret, {len(backfill)} backfillet")
 
 
 if __name__ == "__main__":

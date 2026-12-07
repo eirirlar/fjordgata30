@@ -1,0 +1,81 @@
+{
+  "_om": "Inndata til tellingen av betongvangene mellom natursteinsmuren og kanalen i punktskyen fra laserskanningen (T197.59), brukt av scripts/kjeller_vanger_punktsky.py. Punktskyen er georeferert i Euref89 UTM32 med høyder i NN2000 (kvalitetsrapporten, K82). Koblingen til aksesystemet (u fra akse A, v fra akse 9) gjøres ved å pare søyler i skyen med søylene i IFC «eksisterende».",
+  "punktsky": {
+    "v": "temp/drive_fjordgata30/Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57",
+    "kilde": "Laserskanning 2023-03-06, segmentert sky «UB» (under bygget), 10 mm (K82). Lastet ned fra Drive 2026-12-01, ikke i git."
+  },
+  "ifc": {
+    "v": "temp/drive_fjordgata30/Arkiv/Forprosjekt_2025/Datarom FG30 2025/Entrepriseunderlag 2025/Vedlegg5_ifc-filer/IFC_20230929-Fjordgata eksisterende.ifc",
+    "kilde": "IFC «eksisterende» (SAAHA 2023), søylene i −1. etasje"
+  },
+  "soyler": {
+    "v": {
+      "z_snitt_nn2000": [
+        1.9,
+        2.4
+      ],
+      "rute_m": 0.05,
+      "areal_m2": [
+        0.02,
+        0.5
+      ],
+      "maks_avvik_m": 0.35
+    },
+    "kilde": "Søylene finnes som små, loddrette klynger i en skive mellom toppen av vangene (ca. +1,6) og dekket. Rute og arealgrenser er valgt for søyler på 0,15–0,5 m."
+  },
+  "utsnitt": {
+    "v": {
+      "v": [
+        19.0,
+        34.0
+      ],
+      "u": [
+        -1.5,
+        19.0
+      ],
+      "z_nn2000": [
+        -1.2,
+        2.0
+      ]
+    },
+    "kilde": "Fra innsiden av muren til forbi akse 1, over hele bredden, fra under laveste terreng til under dekket"
+  },
+  "hoydekart_rute_m": {
+    "v": 0.05
+  },
+  "tverrsnitt_v": {
+    "v": [
+      22.5,
+      25.0,
+      27.5,
+      30.0,
+      32.0
+    ],
+    "kilde": "Tverrsnitt på tvers av vangene mellom muren og akse 1"
+  },
+  "tverrsnitt_bredde_m": {
+    "v": 0.1
+  },
+  "striper": {
+    "v": {
+      "v_omraade": [
+        22.0,
+        32.5
+      ],
+      "min_hoyde_m": 0.25,
+      "min_andel": 0.6,
+      "min_bredde_m": 0.6,
+      "veggsoner_u": [
+        [
+          -1.5,
+          0.7
+        ],
+        [
+          16.6,
+          19.0
+        ]
+      ]
+    },
+    "kilde": "En vange er en sammenhengende stripe langs v: for hver u-rad regnes andelen av rutene mellom v 22,0 og 32,5 som står minst 0,25 m over terrenget rundt. Rader med andel over 0,6 i minst 0,6 m bredde regnes som vange. Punktfundamenter under søylene (ca. 1,5 m) gir lav andel og regnes ikke. Striper som ligger inntil langveggene (akse A mot Fjordgata 32 og akse G mot Fjordgata 28, langveggene ved u 0,30 og 17,35) regnes som veggfundament, ikke som vange."
+  }
+}

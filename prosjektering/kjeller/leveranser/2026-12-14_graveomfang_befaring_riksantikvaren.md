@@ -1,6 +1,6 @@
 ---
 title: "Fjordgata 30 – graveomfang for ny kjeller"
-subtitle: "Underlag til befaring med Riksantikvaren 14.12.2026 – UTKAST 2026-12-03 (revidert)"
+subtitle: "Underlag til befaring med Riksantikvaren 14.12.2026 – UTKAST 2026-12-03 (revidert 2026-12-06)"
 lang: nb
 geometry: margin=2cm
 ---
@@ -20,12 +20,17 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 | Bunn av gropa | +1,10 (ca. 3,0 m under dagens tak) | +0,85 (ca. 3,25 m under dagens tak) |
 | Bunn ved søylefundamentene | +0,70 (ca. 3,4 m), lokalt ved hver søyle | ingen egne fundamenter |
 | Bunn i heisgruben (antatt) | ca. −0,10 | ca. +0,35 (lav grube) |
-| Graveomfang, fast masse | ca. 430 m³ | ca. 460–510 m³ |
+| Grøfter for tenner under plata | – | 11 grøfter, 0,5 m brede, bunn ca. +0,35 (ca. 3,75 m under dagens tak) |
+| Graveomfang, fast masse | ca. 430 m³ | ca. 510–560 m³, av dette ca. 47 m³ i grøftene for tennene |
 
 - **Arealet** er ca. 324 m² innenfor muren og langveggene.
 - **Volumet** gjelder fra terrenget slik det var før arbeidet høsten 2026. Det inkluderer ca. 10 m³ graving under vann utenfor muren for fundamentene mot kanalen. Arbeidsrom kan gi opptil ca. 60 m³ til.
 - **Ikke med i volumet:** trappegangen, pumpekum og demontering av mur.
 - **Der det graves lite:** terrenget faller mot elva. I den ytterste delen mot muren er det bare noen centimeter igjen ned til bunnen av gropa.
+- **Grøfter for tenner under plata (løsning B):** for at kjelleren ikke skal kunne gli mot elva ved stormflo, får bunnplata tverrgående tenner. Det er elleve rette grøfter på tvers av hele gropa, parallelt med Fjordgata, ca. 0,5 m brede og 0,5 m under bunnen av gropa, med ca. 1,9 m mellom dem. De fylles med betong som støpes sammen med plata. Grøftene er det dypeste i graveomfanget, ned til ca. +0,35, og de går ned i masser under bunnen av gropa over hele arealet. Ca. 47 m³ til sammen.
+  - Grøftene graves og støpes ved lavvann, én og én eller noen få av gangen.
+  - Hvis RIB krever større sikkerhet, kan det bli åtte grøfter ned til ca. −0,15 i stedet (ca. 68 m³).
+  - Plasseringen vises på graveplanen (K-400), lengdesnittet (K-401) og skissen K-103.
 
 **Til sammenligning** ligger middel høyvann i Trondheim på +0,86 og høyeste astronomiske tidevann på +1,71 (Kartverket). Bunnen av gropa ligger altså i tidevannssonen. Gropa kan bli fylt ved springflo, og arbeidet planlegges etter tidevannet.
 
@@ -42,7 +47,7 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 - Steinene mot Fjordgata er flyttet og lagt på strandflaten innenfor muren.
 - Massene som er fjernet, ligger i en dunge, slik at de kan etterprøves. Løs masse er ca. 1,2–1,3 ganger fast volum.
 - Arbeidet stoppes hvis noe blir funnet.
-- **Rest ned til bunn:** fra dagens nivå gjenstår ca. 0,5 m (A) til 0,75 m (B) til bunnen av gropa, og ca. 0,9 m ved fundamentene i A. Det er denne delen som går ned i masser som ikke er undersøkt.
+- **Rest ned til bunn:** fra dagens nivå gjenstår ca. 0,5 m (A) til 0,75 m (B) til bunnen av gropa, ca. 0,9 m ved fundamentene i A, og ca. 1,25 m ved grøftene for tennene i B. Det er denne delen som går ned i masser som ikke er undersøkt.
 
 Det som er observert så langt, tyder på omrørte masser: fyll rundt de gamle tømmerstokkene, tilkjørt stein og tegl og søppel fra flere perioder. Hvor grensen går mot uomrørte masser, er ikke kjent. Det er Riksantikvaren som tar stilling til den.
 
@@ -70,6 +75,8 @@ Slike tiltak kan berøre masser utenfor gravegrensa. Omfanget avgjøres av RIB o
 
 ![K-402 Snitt tvers med graveomfang (1:50)](../tegninger/K-402_snitt_tvers.png)
 
+![K-103 Bunnplate med tenner mot glidning, plan og snitt (skisse)](../tegninger/K-103_plan_snitt_tenner.png)
+
 ## 7. Grunnlag og forbehold
 
 **Grunnlag:**
@@ -83,7 +90,7 @@ Slike tiltak kan berøre masser utenfor gravegrensa. Omfanget avgjøres av RIB o
 **Forbehold:**
 
 - Terrenget er bare kjent langs et lengdesnitt, og på tvers er det antatt vannrett.
-- Antall og plassering av fundamentene og dybden på heisgruben avgjøres i den videre prosjekteringen.
+- Antall og plassering av fundamentene, antall og dybde på tennene og dybden på heisgruben avgjøres i den videre prosjekteringen. RIB kontrollerer tennene.
 - Tegningene er laget av tiltakshaver og er ikke kontrollert av RIB ennå.
 - Murens plassering og bredde, terrenget og dagens gravenivå er estimert fra tegninger, modeller, bilder og referater. Det er ikke målt på stedet.
 

@@ -1,0 +1,164 @@
+{
+  "_om": "Inndata til sammenligningen av tannformer mot glidning og løft (T197.61), brukt av scripts/kjeller_tannformer.py. Glidningen hentes fra sliding() i kjeller_beregninger.py (resultat.json, 7_glidning) for 11 tenner à 0,5 m, og motstanden regnes på nytt per form. Koordinater i tverrsnittet: x langs v mot Fjordgata fra siden mot kanalen, z fra underkant plate (0) og nedover.",
+  "former": {
+    "v": {
+      "A. Rektangulær 0,5 m, loddrette sider": {
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            0.5,
+            -0.65
+          ],
+          [
+            0,
+            -0.65
+          ]
+        ],
+        "utforelse": "Skuff 0,5 m. To loddrette sider på 0,5 m. Står bare kort tid i tørr masse, og må graves og støpes samme lavvann."
+      },
+      "B. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata": {
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            0.95,
+            0
+          ],
+          [
+            0.3,
+            -0.65
+          ],
+          [
+            0,
+            -0.65
+          ]
+        ],
+        "utforelse": "Skuff 0,3 m, siden mot Fjordgata skråes 1:1. Én loddrett side på 0,5 m. Graves og støpes ved lavvann i tørr masse."
+      },
+      "C. Sagtann, bunn 0,3 m, loddrett mot kanalen, 60° mot Fjordgata": {
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            0.675,
+            0
+          ],
+          [
+            0.3,
+            -0.65
+          ],
+          [
+            0,
+            -0.65
+          ]
+        ],
+        "utforelse": "Som B, men brattere skrå side. Står omtrent som en loddrett side, altså bare kort tid i tørr masse."
+      },
+      "D. Trapes, bunn 0,3 m, 1:1 på begge sider": {
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            1.6,
+            0
+          ],
+          [
+            0.95,
+            -0.65
+          ],
+          [
+            0.65,
+            -0.65
+          ]
+        ],
+        "utforelse": "Skuff 0,3 m og 1:1 på begge sider. Ingen loddrette sider, og står best i tørr masse. Siden mot kanalen er skrå."
+      },
+      "E. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1,5 mot Fjordgata": {
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            1.275,
+            0
+          ],
+          [
+            0.3,
+            -0.65
+          ],
+          [
+            0,
+            -0.65
+          ]
+        ],
+        "utforelse": "Den skrå siden står også under vann (ca. 34°, nær friksjonsvinkelen). Den loddrette siden mot kanalen må likevel graves i tørr masse eller støttes."
+      }
+    },
+    "kilde": "Bare former som kan lages på stedet (byggherren 2026-12-06): grøft gravd med skuff i bunnen av gropa (+0,85) og støpt rett mot jorda, uten forskaling og uten overheng. Bunnen er minst 0,3 m (75 mm overdekning mot jord på begge sider og plass til armering, smaleste vanlige grøfteskuff). Sidene er loddrette eller 1:1 når grøfta graves og støpes ved lavvann i tørr masse, og 1:1,5 når den må stå under vann (friksjonsvinkel ca. 30°). Spisse tenner, V-form og svalehale kan ikke lages og er tatt ut. Siden mot kanalen er kanten fra siste hjørne til første hjørne (0,0). Helningen regnes ut fra polygonet. Bunnen ligger 0,5 m under bunn grop (+0,35) i alle formene."
+  },
+  "lag_under_plata_m": {
+    "v": 0.15,
+    "kilde": "XPS 0,05 m og renseskikt 0,10 m (P-01)"
+  },
+  "xps_t_m": {
+    "v": 0.05,
+    "kilde": "P-01"
+  },
+  "antall": {
+    "v": 11,
+    "kilde": "notat_glidning.md, AN73"
+  },
+  "lengde_m": {
+    "v": 17.05,
+    "kilde": "inndata.json, bredde_sydvegg_m"
+  },
+  "dybde_under_bunn_m": {
+    "v": 0.5,
+    "kilde": "notat_glidning.md, AN73"
+  },
+  "glidning": {
+    "v": {
+      "tilstander": [
+        "Dimensjonerende vannstand",
+        "Fallende tidevann, 0,5 m etterslep"
+      ],
+      "vekt": "opptalt uten cellevegger og installasjoner × 0.9",
+      "friksjon": 0.46,
+      "mobilisering": 0.5,
+      "veggfriksjon_grader": 0.0
+    },
+    "kilde": "Samme forutsetninger som anbefalingen i notat_glidning.md. Den passive motstanden regnes med Coulomb for en side med helning, uten veggfriksjon (δ = 0). Kraften står vinkelrett på siden, slik at en skrå side mot kanalen gir en loddrett komponent som løfter plata (V), og et overheng gir en komponent som presser plata ned (svalehale). Rettet etter review: for en side med jord under seg (V) gir Coulomb svært høy motstand, men da løftes plata. Den loddrette komponenten kan ikke bli større enn normalkraften (plata «klatrer» opp siden), så motstanden fra sidene begrenses til det. Svalehalen (jord over siden) får lavere Kp enn en loddrett side."
+  },
+  "loft": {
+    "v": {
+      "vannstand": "hoyt_estimat",
+      "uk_plate": 1.0,
+      "K0": 0.5,
+      "delta_grader": 20.0
+    },
+    "kilde": "Motstand mot at karet løftes: når plata løftes, har jorda rundt tannen bare sin egen neddykkede tyngde. Loddrette sider gir friksjon K0 · γ′ · z · tan δ (δ ≈ 2/3 φ). Et overheng har jordprisma over seg, med vekt og skjær i et loddrett plan. Sider med jorda under seg (V, skrå side i sagtann og trapes) slipper. Sammenlignes med vanntrykket mot plata ved +3,35 (inndata.json)."
+  },
+  "produserbarhet": {
+    "v": {
+      "min_bunn_m": 0.3,
+      "overdekning_mot_jord_mm": 75,
+      "helning_tørr": "loddrett (kort tid) eller 1:1",
+      "helning_under_vann": "1:1,5"
+    },
+    "kilde": "Overdekning mot jord 75 mm (Eurokode 2, betong støpt direkte mot jord). Skuffbredde 0,3 m som minste vanlige grøfteskuff. Helningene er erfaringsverdier for sandig, grusig fyll (AN65, φ ca. 30°). Antatt, RIB og entreprenør kontrollerer."
+  }
+}
