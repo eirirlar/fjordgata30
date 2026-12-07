@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "pymupdf",
+# ]
+# ///
 """Extract per-page PNG images from the architect's drawing PDFs (SAAHA) into tegninger/.
 
 The PNGs are committed (they are extracted from PDFs, like the images of a PDF transcription), and only the

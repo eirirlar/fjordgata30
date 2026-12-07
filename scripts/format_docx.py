@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "python-docx",
+# ]
+# ///
 """
 Post-process pandoc-generated docx:
   - adds thin gray borders to all tables

@@ -2,7 +2,7 @@
 
 Pipelinen henter bilder fra Google Drive til `temp/bilder/` (git-ignorert, satt i `config.json`), prosesserer bildene, scorer dem med flere modeller, kalibrerer mot manuelle ratings, og produserer en samlet score per bilde. Se [Dataflyt](referanse.md#dataflyt) for oversikt.
 
-**Første steg – hent nye bilder fra Drive:**
+**Hent nye bilder fra Drive** (gjøres også av `score_all.py --fetch`):
 
 ```bash
 uv run scripts/fetch_images.py --dry-run   # vis hva som hentes
@@ -13,17 +13,18 @@ Drive-mappene står i `config.json` under `drive_folders`. Mappe nummer N i list
 
 Zip-arkiver lagt manuelt i `temp/bilder/` behandles fortsatt som før.
 
-Alle scriptene i denne seksjonen forutsetter at riktig venv er **aktivert** (se [aktivering.md § 2.1](aktivering.md#21-bildescoring)): `.venv-win` på Windows, `.venv-linux` i WSL2/Linux. Etter aktivering er `python`-kommandoen den samme uansett plattform.
+Alle scriptene kjøres med `uv run scripts/<navn>.py`, likt på Windows (Git Bash) og Linux/WSL2. Ingen venv skal aktiveres: avhengighetene står i headeren øverst i hvert script (se [oppsett.md § 1.2 b](oppsett.md#12-bildescoring)).
 
 ## Kjør hele pipelinen
 
-> **Kjør i:** Samme skall som venv-aktiveringen (Git Bash / PowerShell med `.venv-win`, eller WSL2/Linux bash med `.venv-linux`)
+> **Kjør i:** Git Bash (Windows) eller bash (Linux/WSL2)
 
 ```bash
-python scripts/score_all.py
+uv run scripts/score_all.py              # det som ligger lokalt
+uv run scripts/score_all.py --fetch      # hent fra Drive først
 ```
 
-Kjører alle steg i sekvens. Stopper ved feil. Bruker samme Python-executable som scriptet ble startet med, slik at riktig venv alltid er aktiv.
+Kjører alle steg i sekvens, hvert med `uv run`, så hvert steg får miljøet fra sin egen header. Stopper ved feil. Med `--fetch` hentes nye bilder fra Drive først (`fetch_images.py`). Feiler hentingen, for eksempel fordi innloggingen har gått ut, stopper kjøringen. `--since` og `--folder` sendes videre til hentingen. Henting fra Drive krever innlogging (se [oppsett.md § 1.2 c](oppsett.md#12-bildescoring)).
 
 Hvert steg ser selv om det har noe å gjøre, og avslutter med en gang hvis ikke. Uten nye bilder og uten nye manuelle vurderinger tar hele kjøringen noen sekunder. Til slutt skrives én linje per steg, for eksempel:
 
@@ -43,13 +44,13 @@ Stegene er: `process_images.py` → `score_auto.py` → `score_ram.py` → `scor
 
 ## Enkeltsteg
 
-Alle enkeltsteg-kommandoer forutsetter aktivert venv (`.venv-win` eller `.venv-linux`) og kjøres i samme skall som pipeline-kommandoen over.
+Enkeltstegene kjøres også med `uv run scripts/<navn>.py`.
 
 **1. Prosessere bilder**
 
 ```bash
-python scripts/process_images.py            # i aktivert venv
-uv run scripts/process_images.py --dry-run  # alternativ uten venv; uv henter Pillow
+uv run scripts/process_images.py
+uv run scripts/process_images.py --dry-run  # vis hva som ville blitt konvertert
 ```
 
 Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Steg 3 i utskriften finner ut hvilke originaler som er nye (fremdrift per 250 bilder), og skriver antall kjente og nye før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)` per bilde. `--verbose` viser én `SKIP`-linje per kjent original. Antallet originaler kan være høyere enn antallet bilder i `processed/`, fordi samme bilde kan ligge flere steder (for eksempel både i en zip og fra Drive); utskriften sier hvor mange slike kopier det er. Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
@@ -59,8 +60,8 @@ Navngiving er stabil: `processed/.source_hashes.json` kobler sjekksummen til hve
 **2. Råscore bilder – sharpness, exposure, BRISQUE, MUSIQ**
 
 ```bash
-python scripts/score_auto.py
-python scripts/score_auto.py --limit 10  # test
+uv run scripts/score_auto.py
+uv run scripts/score_auto.py --limit 10  # test
 ```
 
 Skriver råscorer til `scores_auto.csv`. Append-only og idempotent. MUSIQ tar 1–3 sek/bilde.
@@ -68,8 +69,8 @@ Skriver råscorer til `scores_auto.csv`. Append-only og idempotent. MUSIQ tar 1�
 **3. Tag bilder med RAM**
 
 ```bash
-python scripts/score_ram.py
-python scripts/score_ram.py --limit 10  # test
+uv run scripts/score_ram.py
+uv run scripts/score_ram.py --limit 10  # test
 ```
 
 Kjører RAM+ på hvert bilde og skriver tags til `scores_ram.csv`. Første kjøring laster ned modellvekter (~2 GB) til `~/.cache/ram/`. Idempotent.
@@ -77,9 +78,9 @@ Kjører RAM+ på hvert bilde og skriver tags til `scores_ram.csv`. Første kjør
 **4. Score tags med CLIP**
 
 ```bash
-python scripts/score_clip.py
-python scripts/score_clip.py --limit 10  # test
-python scripts/score_clip.py --force     # slett og re-score alt (sjeldent)
+uv run scripts/score_clip.py
+uv run scripts/score_clip.py --limit 10  # test
+uv run scripts/score_clip.py --force     # slett og re-score alt (sjeldent)
 ```
 
 Leser alle unike tags fra `scores_ram.csv`, scorer hvert bilde mot alle tags med CLIP. Skriver til `scores_clip.csv`. Inkrementell og idempotent: nye bilder scores mot hele vokabularet, eksisterende bilder backfilles automatisk mot tags de mangler (typisk pga. nye tags som dukker opp når nye bilder tags-es av RAM). Ingen manuell inngripen kreves når vokabularet vokser – `--force` trengs bare hvis du vil scrap-e alt (f.eks. bytte CLIP-modell).
@@ -87,9 +88,9 @@ Leser alle unike tags fra `scores_ram.csv`, scorer hvert bilde mot alle tags med
 **5. Kalibrer kombinert modell (anbefalt)**
 
 ```bash
-python scripts/calibrate_combined.py --dry-run  # se R² uten å skrive
-python scripts/calibrate_combined.py             # skriv weights_combined.json
-python scripts/build_scores.py                   # oppdater scores_total.csv
+uv run scripts/calibrate_combined.py --dry-run  # se R² uten å skrive
+uv run scripts/calibrate_combined.py             # skriv weights_combined.json
+uv run scripts/build_scores.py                   # oppdater scores_total.csv
 ```
 
 Begge hopper over kjøringen når filene de leser er uendret siden sist (se over). Bruk `--force` for å kjøre likevel.
@@ -100,15 +101,15 @@ Ridge-regresjon på alle 723 features (4 auto-metrikker + 719 CLIP-tags) mot man
 
 ```bash
 # Auto-metrikker
-python scripts/calibrate_auto.py --dry-run
-python scripts/calibrate_auto.py
+uv run scripts/calibrate_auto.py --dry-run
+uv run scripts/calibrate_auto.py
 
 # Tags
-python scripts/calibrate_tags.py --dry-run
-python scripts/calibrate_tags.py
+uv run scripts/calibrate_tags.py --dry-run
+uv run scripts/calibrate_tags.py
 
 # Oppdater total
-python scripts/build_scores.py
+uv run scripts/build_scores.py
 ```
 
 Brukes hvis `weights_combined.json` ikke finnes. `build_scores.py` faller tilbake på 50/50-snitt av `auto_score` og `tag_score`.
@@ -116,32 +117,32 @@ Brukes hvis `weights_combined.json` ikke finnes. `build_scores.py` faller tilbak
 **7. Bygg `scores_total.csv`**
 
 ```bash
-python scripts/build_scores.py
+uv run scripts/build_scores.py
 ```
 
 Leser alle kildefiler, normaliserer råscorer til 1–10, beregner `total`. Hvis `weights_combined.json` finnes brukes den. Ellers 50/50-snitt av auto og tag. Eneste fil som regenereres fullt – alle kildefiler røres ikke.
 
 ## Velg beste bilder for en periode
 
-> **Kjør i:** Samme skall som venv-aktiveringen (Git Bash / PowerShell med `.venv-win`, eller WSL2/Linux bash med `.venv-linux`)
+> **Kjør i:** Git Bash (Windows) eller bash (Linux/WSL2)
 
 ```bash
-python scripts/select_images.py --from 2026-01-01 --to 2026-06-30
-python scripts/select_images.py --from 2026-01-01 --to 2026-06-30 --count 20
-python scripts/select_images.py --from 2026-01-01 --to 2026-06-30 --output /tmp/utvalg
+uv run scripts/select_images.py --from 2026-01-01 --to 2026-06-30
+uv run scripts/select_images.py --from 2026-01-01 --to 2026-06-30 --count 20
+uv run scripts/select_images.py --from 2026-01-01 --to 2026-06-30 --output /tmp/utvalg
 ```
 
 Henter de N beste bildene innenfor en dato-periode basert på `scores_total.csv`. Manuell rating (`manual`-kolonnen) overstyrer alltid modellscoren (`total`). `--output` kopierer de valgte bildene til angitt mappe.
 
 ## Enkeltbilde-debug
 
-> **Kjør i:** Samme skall som venv-aktiveringen (Git Bash / PowerShell med `.venv-win`, eller WSL2/Linux bash med `.venv-linux`)
+> **Kjør i:** Git Bash (Windows) eller bash (Linux/WSL2)
 
 ```bash
-python scripts/scoring/sharpness.py <bildefil>
-python scripts/scoring/exposure.py <bildefil>
-python scripts/scoring/brisque.py <bildefil>
-python scripts/scoring/musiq.py <bildefil>
+uv run scripts/scoring/sharpness.py <bildefil>
+uv run scripts/scoring/exposure.py <bildefil>
+uv run scripts/scoring/brisque.py <bildefil>
+uv run scripts/scoring/musiq.py <bildefil>
 ```
 
 Viser råscore og normalisert score (fra `scores_total.csv`) for ett bilde.

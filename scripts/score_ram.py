@@ -1,3 +1,18 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "ram @ https://github.com/xinyu1205/recognize-anything/archive/7cb804a8609e9f4b1a50b7f31436d2df40bb9481.zip",
+#     "torch==2.14.1",
+#     "torchvision==0.29.1",
+#     "transformers==4.40.2",
+#     "fairscale==0.4.13",
+#     "timm==1.0.30",
+#     "scipy==1.17.1",
+#     "pillow==12.3.0",
+#     "requests==2.34.2",
+#     "numpy==2.4.6",
+# ]
+# ///
 """
 T45 – Tag alle bilder med RAM og skriv data/scores_ram.csv.
 

@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "pdfplumber",
+# ]
+# ///
 """
 Parse SAAHA timeliste PDF and write CSV.
 

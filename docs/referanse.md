@@ -176,6 +176,8 @@ fjordgata30/
 │   ├── calibrate_combined.py  – kombinert kalibrering, skriver weights_combined.json
 │   ├── build_scores.py        – beregner scores_total.csv
 │   ├── scoring_state.py       – sjekksummer som lar kalibrering og totalscore hoppe over uendret grunnlag
+│   ├── check_script_deps.py   – sjekker at låste pakker har samme versjon i alle script-headere og låsefiler
+│   ├── *.py.lock              – låsefiler for scriptene med torch og WhisperX (uv lock --script)
 │   ├── select_images.py       – velg beste bilder for en tidsperiode
 │   ├── transcribe_audio.py    – WhisperX-transkribering av lydfiler i referat/nye/
 │   ├── analyse_konkurrentpriser.py – vektet konkurranseanalyse, skriver konkurrent_analyse.md
@@ -329,10 +331,10 @@ Filene fra Drive hentes som i [Kildegrunnlaget for kjelleren på en ny maskin](#
 
 `pyiqa` sin interne nedlasting via `urllib` feiler på store filer på Windows. Last ned manuelt med `requests` første gang:
 
-> **Kjør i:** Git Bash (Windows) – fra prosjektroten, med `.venv-win` aktivert
+> **Kjør i:** Git Bash (Windows) – fra prosjektroten
 
 ```bash
-python -c "
+uv run --with requests python -c "
 import requests, pathlib
 url = 'https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/musiq_spaq_ckpt-358bb6af.pth'
 dest = pathlib.Path.home() / '.cache/torch/hub/pyiqa/musiq_spaq_ckpt-358bb6af.pth'
@@ -346,7 +348,7 @@ print('OK')
 
 ### `opencv-python` vs `opencv-contrib-python` kollisjon
 
-Ikke installer `opencv-python` eller `opencv-python-headless` i samme venv som `opencv-contrib-python` – de kolliderer og bryter `cv2`-importen. Kun `opencv-contrib-python` skal være installert.
+`opencv-python`, `opencv-python-headless` og `opencv-contrib-python` skriver alle til samme `cv2`-mappe. Med ulike versjoner kan `cv2`-importen bryte. `pyiqa` og `facexlib` trekker inn de to første, så alle tre er låst til samme versjon i headeren i `score_auto.py` og `scripts/scoring/`.
 
 ### Chromium mangler for mermaid-filter (Node 24+)
 

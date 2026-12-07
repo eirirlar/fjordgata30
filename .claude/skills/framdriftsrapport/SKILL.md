@@ -40,7 +40,7 @@ Spør eller bekreft:
 Bilder til rapporten hentes via bildescoring-pipelinen:
 
 ```bash
-python scripts/select_images.py --from <periode_start> --to <periode_slutt> --count 10
+uv run scripts/select_images.py --from <periode_start> --to <periode_slutt> --count 10
 ```
 
 Bilder presenteres i Markdown pipe-tabell (se `docs/arbeidsregler/` — bildegrid-regelen i CLAUDE.md). Ikke LaTeX, ikke HTML.

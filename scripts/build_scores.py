@@ -1,3 +1,9 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "numpy==2.4.6",
+# ]
+# ///
 """
 T48 – Bygg scores_total.csv fra alle kildefiler.
 

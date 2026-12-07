@@ -48,79 +48,44 @@ winget upgrade --id=astral-sh.uv     # Windows (winget-installasjon)
 
 ## 1.2 Bildescoring
 
-**a) ImageMagick (systemverktøy):**
+**a) ImageMagick (systemverktøy, utenfor uv):**
 
-- **Windows:** Last ned installer fra <https://imagemagick.org/script/download.php#windows>
+- **Windows:** Last ned installer fra <https://imagemagick.org/script/download.php#windows>. HEIC-dekoderen er innebygd.
 - **Linux / WSL2:**
 
 > **Kjør i:** WSL2 Ubuntu (eller native Linux)
 
 ```bash
-sudo apt install imagemagick
+sudo apt install imagemagick libheif-plugin-libde265
 ```
 
-**b) Python 3.11-venv med bildescoring-avhengigheter:**
+**HEIC på Linux krever HEVC-dekoderen** (`libheif-plugin-libde265`). Uten den melder ImageMagick likevel HEIC som lesbart (`magick -list format` viser `r--`), men konverteringen av bilder fra iPhone feiler med `Decoder plugin generated an error: Unspecified`. Sjekk at `libheif-libde265.so` ligger i `/usr/lib/x86_64-linux-gnu/libheif/plugins/` (funnet i WSL2 Ubuntu 2026-12-07, der bare AV1-pluginene var installert).
 
-Bruk Python 3.11 – `pyiqa` trekker inn `numba`/`llvmlite` som pinner seg til Python 3.6–3.9 transitive, så uv kan ikke løse avhengighetstreet på nyere Python (3.12+). uv laster automatisk ned Python 3.11 hvis det ikke er installert.
+**b) Python-avhengigheter – ingen venv:**
 
-**Prosjektkonvensjon:** Venven heter `.venv-win` på Windows og `.venv-linux` i WSL2/Linux. Navnet gjør det tydelig når man kommer tilbake til prosjektet hvilken plattform venven tilhører, og gjør sameksistens mulig (mange utviklere veksler mellom Git Bash og WSL2 på samme maskin). Kommandoene er identiske – bare navnet skiller.
+Hvert script har avhengighetene sine i en header øverst i fila (PEP 723) og kjøres med `uv run scripts/<navn>.py`. uv lager et miljø per script i sin egen cache i hjemmemappa (`~/.cache/uv` på Linux, `%LOCALAPPDATA%\uv\cache` på Windows), så Windows og WSL2 får hvert sitt uten at noe ligger i prosjektmappa, og ingenting må aktiveres. Første kjøring av et script installerer pakkene. torch med pakkene rundt er flere GB på Linux (CUDA-versjonen fra PyPI), og uv deler de nedlastede pakkene mellom miljøene.
 
-**Windows-venv:**
+- **Python-versjon:** bildescoringen krever Python 3.11 (`pyiqa` trekker inn `numba`/`llvmlite`, som ikke lar seg løse på 3.12+). Det står i headeren, og uv laster ned riktig Python selv.
+- **Låste versjoner:** scriptene med torch (`score_auto.py`, `score_ram.py`, `score_clip.py`, `scoring/brisque.py`, `scoring/musiq.py`) og `transcribe_audio.py` har en låsefil ved siden av seg (`<script>.py.lock`, laget med `uv lock --script`). Endres en versjon i headeren, kjør `uv lock --script scripts/<script>.py` og `uv run scripts/check_script_deps.py`, som sjekker at samme pakke har samme versjon i alle headerne og låsefilene.
+- **recognize-anything (RAM)** hentes som zip-arkiv av en bestemt commit fra GitHub, så uv trenger ikke git.
+- **opencv:** `pyiqa` og `facexlib` trekker inn `opencv-python-headless` og `opencv-python` ved siden av `opencv-contrib-python`. Alle tre skriver til samme `cv2`-mappe og er derfor låst til samme versjon i headeren.
+- **transformers:** `pyiqa` krever 5.0 eller nyere, RAM krever under 4.41. Med eget miljø per script er det ingen konflikt.
 
-> **Kjør i:** Git Bash (Windows) eller PowerShell (Windows) – fra prosjektroten
-
-```bash
-uv venv .venv-win --python 3.11
-uv pip install --python .venv-win Pillow opencv-contrib-python pyiqa torch scikit-learn numpy requests open-clip-torch
-uv pip install --python .venv-win "transformers<4.41" fairscale
-uv pip install --python .venv-win git+https://github.com/xinyu1205/recognize-anything.git
-```
-
-**Linux/WSL2-venv:**
-
-> **Kjør i:** WSL2 Ubuntu (eller native Linux) – fra prosjektroten
-
-```bash
-uv venv .venv-linux --python 3.11
-uv pip install --python .venv-linux Pillow opencv-contrib-python pyiqa torch scikit-learn numpy requests open-clip-torch
-uv pip install --python .venv-linux "transformers<4.41" fairscale
-uv pip install --python .venv-linux git+https://github.com/xinyu1205/recognize-anything.git
-```
-
-Trenger du bare én plattform, kjør bare den ene blokken. Trenger du begge, kjør begge – de forstyrrer ikke hverandre siden mappenavnene er ulike.
-
-**NB:** Ikke installer `opencv-python` eller `opencv-python-headless` i samme venv – de kolliderer med `opencv-contrib-python` og bryter `cv2`-importen.
-
-Fullstendig avhengighetsliste:
-
-```
-Python >= 3.10
-ImageMagick              (systemverktøy – ikke pip)
-Pillow                   (EXIF-lesing i process_images.py)
-google-api-python-client, google-auth-oauthlib  (fetch_images.py – hentes av uv run, ikke i venv)
-opencv-contrib-python    (sharpness + exposure – ikke installer opencv-python i samme venv, de kolliderer)
-pyiqa                    (BRISQUE + MUSIQ – laster ned modellvekter ved første kjøring)
-torch                    (kreves av pyiqa, RAM og CLIP)
-scikit-learn             (kalibrering)
-numpy                    (normalisering)
-recognize-anything       (RAM – installeres fra GitHub)
-open-clip-torch          (CLIP)
-requests                 (nedlasting av store modellvekter på Windows)
-python-docx              (post-prosessering av docx – tabellrammer og kolonnebredder)
-```
+De gamle venv-ene `.venv-win`, `.venv-linux` og `whisper-env` er slettet (2026-12-07).
 
 **c) Google Drive-innlogging (for `fetch_images.py`):**
 
-`fetch_images.py` kjøres med `uv run scripts/fetch_images.py`; uv lager eget miljø med Google-bibliotekene, så ingenting installeres i venven. Scriptet bruker OAuth med bare lesetilgang (`drive.readonly`):
+`fetch_images.py` kjøres med `uv run scripts/fetch_images.py` (eller via `uv run scripts/score_all.py --fetch`). Scriptet bruker OAuth med bare lesetilgang (`drive.readonly`):
 
 - `secrets/credentials.json` – OAuth-klient av typen «Desktop app». Prosjektet bruker samme OAuth-klient som KodeWorks' dokumentprosjekt; kopier filen inn per maskin.
-- `secrets/token.json` – skrives ved første innlogging, som åpner nettleseren for godkjenning. Kjør første gang selv: `uv run scripts/fetch_images.py --dry-run`.
+- `secrets/token.json` – skrives ved første innlogging, som åpner nettleseren for godkjenning. Kjør første gang selv: `uv run scripts/fetch_images.py --dry-run`. Fra WSL2 kan ikke scriptet åpne nettleseren selv: åpne lenken det skriver ut («Please visit this URL …») i nettleseren i Windows.
 
 `secrets/` er git-ignorert og skal aldri committes.
 
 **d) Modellvekter (lastes ned ved første kjøring):**
 
 - **RAM+ (~2 GB):** `score_ram.py` laster ned automatisk til `~/.cache/ram/` ved første kjøring via `requests`.
+- Vektene ligger i hjemmemappa på hver plattform, så de lastes ned én gang på Windows og én gang i WSL2.
 - **MUSIQ (104 MB):** På Windows må denne lastes ned manuelt første gang – se [Kjente feil og fallbacks](referanse.md#kjente-feil-og-fallbacks).
 
 ## 1.3 Dokumentkonvertering
@@ -177,17 +142,9 @@ npm install -g mermaid-filter    # NB: ingen sudo – nvm er user-lokal
 
 WhisperX kombinerer OpenAI Whisper med automatisk taler-separasjon (pyannote). Kjøres i **WSL2/Linux** – ikke Windows direkte. Alle kommandoer i denne seksjonen kjøres i WSL2-terminalen (eller native Linux).
 
-**a) Installer WhisperX i en Python 3.12-venv:**
+**a) WhisperX – ingen venv:**
 
-> **Kjør i:** WSL2 Ubuntu (eller native Linux)
-
-```bash
-python3.12 -m venv whisper-env
-source whisper-env/bin/activate
-python -m pip install whisperx
-```
-
-WhisperX krever Python 3.12.
+`scripts/transcribe_audio.py` har WhisperX (3.8.6, Python 3.12) i headeren og en låsefil ved siden av seg. `uv run scripts/transcribe_audio.py` installerer WhisperX første gang og legger `whisperx`-kommandoen i PATH for scriptet. Den gamle `whisper-env/` er slettet.
 
 **b) HuggingFace-konto og token:**
 

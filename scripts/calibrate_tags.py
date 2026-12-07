@@ -1,3 +1,10 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "numpy==2.4.6",
+#     "scikit-learn==1.9.1",
+# ]
+# ///
 """
 T47 – Regresjon på CLIP-tags + manuelle ratings → weights_tags.json.
 

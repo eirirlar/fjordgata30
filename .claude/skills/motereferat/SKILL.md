@@ -13,7 +13,7 @@ Når brukeren:
 - Ber om å «transkribere opptaket» eller «lag referat fra møtet»
 - Trigger-fraser: «lag referat», «transkriber møtet», «fra lyd til referat»
 
-**Krever:** WSL2/Linux (ikke Windows-native) med `whisper-env`-venv aktivert og `HF_TOKEN` satt. Se `docs/transkribering.md`.
+**Krever:** WSL2/Linux (ikke Windows-native) med `HF_TOKEN` satt. Ingen venv: `uv run` installerer WhisperX fra headeren i scriptet. Se `docs/transkribering.md`.
 
 ## Trinn-for-trinn
 
@@ -25,12 +25,12 @@ ls referat/nye/
 
 Lydformater som støttes: `.m4a`, `.mp3`, `.wav`, `.mp4`.
 
-Hvis WSL2/Linux-miljøet ikke er klart (venv ikke aktivert, HF_TOKEN mangler), flagg til bruker. Transkripsjon fungerer ikke i Windows-native shell.
+Hvis WSL2/Linux-miljøet ikke er klart (HF_TOKEN mangler), flagg til bruker. Transkripsjon fungerer ikke i Windows-native shell.
 
 ### 2. Kjør transkripsjon
 
 ```bash
-python scripts/transcribe_audio.py
+uv run scripts/transcribe_audio.py
 ```
 
 Scriptet:

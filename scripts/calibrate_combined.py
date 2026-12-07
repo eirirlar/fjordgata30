@@ -1,3 +1,10 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "numpy==2.4.6",
+#     "scikit-learn==1.9.1",
+# ]
+# ///
 """
 T50 – Kombinert Ridge-regresjon på auto-metrikker + CLIP-tags → weights_combined.json.
 

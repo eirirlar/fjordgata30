@@ -1,7 +1,14 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "beautifulsoup4",
+#     "lxml",
+# ]
+# ///
 """
 Last ned en lovparagraf fra lovdata.no og lagre som .md i bakgrunn/lovverk/.
 Bruker curl via subprocess + BeautifulSoup for parsing.
-Dependencies: beautifulsoup4, lxml (installeres via uv run --with).
+Dependencies: beautifulsoup4, lxml (står i headeren øverst; kjør med uv run scripts/download_lovparagraf.py).
 """
 import re
 import subprocess

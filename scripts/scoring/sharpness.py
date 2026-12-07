@@ -1,3 +1,9 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "opencv-contrib-python==5.0.0.93",
+# ]
+# ///
 """
 Skarphetsmåling via Laplacian-varians (T37).
 

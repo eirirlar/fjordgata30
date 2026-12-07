@@ -1,3 +1,10 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "opencv-contrib-python==5.0.0.93",
+#     "numpy==2.4.6",
+# ]
+# ///
 """
 Eksponeringsvurdering via histogramanalyse (T38).
 
