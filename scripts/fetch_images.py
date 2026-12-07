@@ -39,6 +39,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as cfg  # noqa: E402
+import scoring_state  # noqa: E402
 
 SCOPES = ["https://www.googleapis.com/auth/drive.readonly"]
 FOLDER_MIME = "application/vnd.google-apps.folder"
@@ -178,6 +179,7 @@ def main(argv: list[str] | None = None) -> int:
     log = load_log()
     total_failed = 0
     summary = []
+    short = []
 
     for folder in folders:
         label = folder["label"]
@@ -262,10 +264,13 @@ def main(argv: list[str] | None = None) -> int:
         verb = "would be fetched" if args.dry_run else "fetched"
         summary.append(f"{label}: {fetched} {verb}, {skipped} skipped, {failed} failed; "
                        f"last fetch {entry['last_sync'] or 'never'}")
+        short.append(f"{label} {fetched} nye" + (f" ({failed} feilet)" if failed else ""))
 
     print()
     for line in summary:
         print(line)
+    if not args.dry_run:
+        scoring_state.summary("henting fra Drive: " + ", ".join(short))
     return 1 if total_failed else 0
 
 

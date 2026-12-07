@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = "==3.12.*"
+# dependencies = [
+#     "whisperx==3.8.6",
+# ]
+# ///
 """Transcribe all new audio files in referat/nye/ with WhisperX.
 
 Scans referat/nye/ for supported audio/video files and runs whisperx on each.
@@ -30,8 +36,8 @@ def main() -> int:
         return 1
 
     if shutil.which("whisperx") is None:
-        print("FEIL: whisperx ikke funnet i PATH. Aktiver whisper-env først:", file=sys.stderr)
-        print("  source whisper-env/bin/activate", file=sys.stderr)
+        print("FEIL: whisperx ikke funnet i PATH. Kjør scriptet med uv, som installerer WhisperX:", file=sys.stderr)
+        print("  uv run scripts/transcribe_audio.py", file=sys.stderr)
         return 1
 
     if not AUDIO_DIR.exists():

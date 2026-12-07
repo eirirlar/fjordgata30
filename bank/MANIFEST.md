@@ -44,7 +44,7 @@ pandoc ../leveranser/2026-06-26_stoetteoversikt.md                 -o 05_stoette
 pandoc ../leveranser/2026-06-26_tilskudd_som_egenkapital.md        -o 06_tilskudd_som_egenkapital.docx        $DOCXOPT
 pandoc ../leveranser/2026-06-26_groent_laan.md                     -o 07_groent_laan.docx                     $DOCXOPT
 cd ..
-uv run --with python-docx python scripts/format_docx.py bank/01_forretningsplan.docx
+uv run scripts/format_docx.py bank/01_forretningsplan.docx
 ```
 
 `format_docx.py` kjøres kun på forretningsplanen (legger til tynne grå tabellrammer + faste kolonnebredder). Andre 7 dokumenter får ren pandoc-output uten ekstra formatering.

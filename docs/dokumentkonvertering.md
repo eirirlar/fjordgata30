@@ -62,7 +62,7 @@ pandoc input.md -o output.pdf \
 ```bash
 cd forretningsplan
 pandoc forretningsplan.md -o fg30_forretningsplan.docx -F mermaid-filter.cmd
-uv run --with python-docx python ../scripts/format_docx.py fg30_forretningsplan.docx
+uv run ../scripts/format_docx.py fg30_forretningsplan.docx
 ```
 
 `format_docx.py` legger til tynn grå ramme (0,5pt, #BFBFBF) på alle tabellceller og setter faste kolonnebredder per tabell.

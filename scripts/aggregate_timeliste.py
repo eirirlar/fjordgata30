@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "openpyxl",
+# ]
+# ///
 """
 Aggregates HRP timeliste from XledgerData Excel export.
 

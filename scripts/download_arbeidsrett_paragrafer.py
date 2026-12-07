@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "beautifulsoup4",
+# ]
+# ///
 """Last ned arbeidsretts-paragrafer fra Lovdata verbatim.
 
 Følger samme format som eksisterende filer i bakgrunn/lovverk/ (T158).

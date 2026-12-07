@@ -4,10 +4,10 @@
 
 **Kjør transkripsjon:**
 
-> **Kjør i:** WSL2 Ubuntu (eller native Linux) – med `whisper-env` aktivert og `HF_TOKEN` satt (se [aktivering.md § 2.2](aktivering.md#22-transkribering))
+> **Kjør i:** WSL2 Ubuntu (eller native Linux) – med `HF_TOKEN` satt (se [aktivering.md § 2.2](aktivering.md#22-transkribering))
 
 ```bash
-python scripts/transcribe_audio.py
+uv run scripts/transcribe_audio.py
 ```
 
 Scriptet iterer alle lydfiler i `referat/nye/`, hopper over de som allerede har `<stem>.srt` ved siden av, og kjører WhisperX på resten med prosjektets standardflagg (`--model large-v2 --language no --compute_type float32 --diarize --batch_size 4`).

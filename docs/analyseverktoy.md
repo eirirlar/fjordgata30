@@ -1,6 +1,6 @@
 # Analyseverktøy
 
-Alle scriptene i denne seksjonen kjøres via `uv run` og trenger **ingen aktivert venv** – uv styrer avhengighetene ad hoc.
+Alle scriptene i denne seksjonen kjøres via `uv run` og trenger **ingen aktivert venv**. Avhengighetene står i headeren øverst i scriptet der det trengs.
 
 ## Arealoversikt
 
@@ -31,9 +31,9 @@ Parametere (Gaussisk bredde, volum-korreksjonsfaktorer) justeres i `data/comp_we
 > **Kjør i:** Vilkårlig skall (Windows PowerShell/Git Bash eller Linux/WSL2 bash)
 
 ```bash
-uv run --with pymupdf python scripts/extract_tegninger.py --list     # settene, og om PDF-en finnes
-uv run --with pymupdf python scripts/extract_tegninger.py            # alle sett der PDF-en finnes
-uv run --with pymupdf python scripts/extract_tegninger.py --only E-16-E-22
+uv run scripts/extract_tegninger.py --list     # settene, og om PDF-en finnes
+uv run scripts/extract_tegninger.py            # alle sett der PDF-en finnes
+uv run scripts/extract_tegninger.py --only E-16-E-22
 ```
 
 Gjør hver side i arkitektens PDF-er om til PNG (200 DPI) i `tegninger/`. Filnavnet følger mønsteret `<prefiks>_E-XX_<beskrivelse>.png`. E-nummeret og tittelteksten leses fra PDF-en. Side 1 i hvert sett er omslaget og navngis med E-området (`E-01-E-04_omslag_<kategori>`). E-27, D-01 og D-02 er enkeltark uten omslag. D-01 og D-02 har ikke E-nummer, så arknummer og beskrivelse står i tabellen i scriptet (`sheet`, `desc`).
@@ -57,4 +57,4 @@ Gjør hver side i arkitektens PDF-er om til PNG (200 DPI) i `tegninger/`. Filnav
 - **Kilde-PDF-ene** leses fra Drive-speilet i `temp/drive_fjordgata30/` og hentes med `drive_fetch.py --select prosjektering/kjeller/drive_utvalg.txt`, som krever tillatelse til Drive. Det ligger ingen PDF-er i `tegninger/` (slettet 2026-12-07, alle med kopi på Drive).
 - **Kommer det en ny versjon av et sett:** endre kilden og prefikset i `SOURCES`, kjør med `--only`, og bytt ut de gamle PNG-ene i git, så det bare ligger én versjon av hvert ark.
 
-PyMuPDF hentes som engangs-avhengighet av `uv run --with pymupdf` – ingen installasjon nødvendig på forhånd. Skriptet er idempotent: re-kjøring overskriver eksisterende PNG-er.
+PyMuPDF står i headeren øverst i scriptet og installeres av `uv run` – ingen installasjon nødvendig på forhånd. Skriptet er idempotent: re-kjøring overskriver eksisterende PNG-er.

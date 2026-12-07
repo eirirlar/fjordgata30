@@ -1,6 +1,6 @@
 # Mappestruktur – prosjektdokumentasjon
 
-Oversikt over hvor prosjektets dokumenter, leveranser og bakgrunnsmateriale ligger. For kode- og dataoppsett (scripts/, data/, venvs), se `README.md` eller `docs/referanse.md`.
+Oversikt over hvor prosjektets dokumenter, leveranser og bakgrunnsmateriale ligger. For kode- og dataoppsett (scripts/, data/), se `README.md` eller `docs/referanse.md`.
 
 ```
 fjordgata30/

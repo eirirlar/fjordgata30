@@ -5430,7 +5430,7 @@ Hvert kriterium bør ha minst ett bilde der arkivet har det. Kulturminnet er bar
 
 ---
 
-### T196 `[ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+### T196 `[x]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
 
 **Bakgrunn:** Prosjektet kjører Python på tre forskjellige måter, og det gjør at bildeflyten ikke kan kjøres som én kommando:
 
@@ -5515,6 +5515,389 @@ Brukeren vil kjøre alt med bilder i én operasjon fra WSL2 Ubuntu, uten aktiver
 
 **Kobling:** T192 (bildehenting fra Google Drive, som skulle legge avhengigheter i `pyproject.toml`), T195 (UNI-bildene, der behovet for én kommando i WSL2 oppsto), T36 (bildeprosessering, arkivert).
 
+**Endret plan (2026-12-07):** Siden oppgaven ble skrevet, har 30 script fått avhengighetene i toppen av scriptet (PEP 723) og kjøres med `uv run scripts/<navn>.py`, også fra `build_figures.py`. Brukeren har valgt å gå over til den måten for alle script i stedet for én felles `pyproject.toml` med innpakningsscriptet `scripts/uvrun`. Begrunnelse:
+
+- `uv run` er den vanlige måten å bruke uv på. Innpakningsscriptet trengs bare fordi et felles prosjektmiljø ligger i én `.venv` i prosjektmappa, som Windows og WSL deler.
+- Med avhengighetene i scriptet ligger miljøene i uv sin cache i hjemmemappa, så hver plattform får sitt eget uten innpakning og uten variabler i skallprofilen.
+- Hvert script kan ha sin egen Python-versjon. Bildescoringen må ha 3.11 (pyiqa), og transkriberingen krever 3.12 (WhisperX).
+
+Det må virke på Windows (Git Bash) og på Linux (WSL2 Ubuntu, men også andre distribusjoner med glibc). Målet om én kommando for hele bildeflyten står fast, nå som `uv run scripts/score_all.py --fetch`. Arbeidet er delt i deloppgavene under. Punktene om `pyproject.toml`, `uv.lock` og `scripts/uvrun` i analysen og stegene over gjelder ikke lenger.
+
+Funn ved vurderingen (2026-12-07):
+
+- `.venv-win` er tom (bare oppsettsfilene). Versjonene kan bare leses fra `.venv-linux`.
+- `.venv-linux` har både `opencv-contrib-python`, `opencv-python` og `opencv-python-headless`, enda `docs/oppsett.md` advarer mot det.
+- uv 0.10.4 på Windows har `uv lock --script`.
+
+**Status (2026-12-07):** ferdig. Alle deloppgavene er gjort, og de gamle venv-ene er slettet.
+
+**Tidsbruk:** headerne for `select_images.py` 12:38–12:39, de andre headerne for bildeflyten 12:45–12:49 (pluss ca. 3 minutter forarbeid). Resten 13:33–13:53, ca. 20 minutter, med testene i bakgrunnen samtidig. Scoringen av alle 210 bildene i WSL (13:35–13:52) var unødvendig lang som test (se headerne for bildeflyten). Før start gikk det tid til avklaringer i chatten om fremgangsmåten (`uv run` med headere i stedet for `pyproject.toml`) og til HEIC-feilen på Linux.
+
+---
+
+### T196.01 `[x]` Headere for bildeflyten, uten å endre hva scriptene gjør
+
+**Kontekst:** Første steg er å kunne kjøre hvert steg i bildeflyten med `uv run scripts/<steg>.py`, så brukeren kan teste at det virker på Linux. Ingen script skal endre hva de gjør.
+
+**Krav:**
+
+- Header (PEP 723) med avhengigheter og `requires-python = "==3.11.*"` i `score_auto.py`, `score_ram.py`, `score_clip.py`, `calibrate_combined.py`, `calibrate_auto.py`, `calibrate_tags.py`, `build_scores.py`, `select_images.py` og `scripts/scoring/*.py`. `process_images.py` og `fetch_images.py` har header fra før.
+- Bare pakker som scriptet faktisk importerer (direkte eller via `scripts/scoring/`), låst med `==` til versjonene i `.venv-linux` i dag (blant annet torch 2.14.1, torchvision 0.29.1, pyiqa 0.1.16, open_clip_torch 3.3.0, transformers 4.40.2, fairscale 0.4.13, timm 1.0.30, numpy 2.4.6, scikit-learn 1.9.1, pillow 12.3.0).
+- recognize-anything hentes som zip-arkiv av en bestemt commit (`https://github.com/xinyu1205/recognize-anything/archive/<commit>.zip`), ikke `git+https`, så uv ikke kaller git.
+- Koden under headeren endres ikke.
+- `score_all.py` kan ikke brukes med `uv run` etter denne deloppgaven, fordi den kjører stegene med sin egen Python. Det løses i neste deloppgave.
+
+**Test:**
+
+- På Windows: `process_images.py --dry-run`, `calibrate_combined.py --dry-run`, `build_scores.py` og `select_images.py`.
+- På Linux (brukeren): stegene ett og ett, de tunge med `--limit 3`. Se etter at `cv2` virker (opencv-konflikten) og at recognize-anything bygger.
+
+**Estimat:** 20–30 minutter.
+
+**Berørte filer:** `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/calibrate_auto.py`, `scripts/calibrate_tags.py`, `scripts/build_scores.py`, `scripts/select_images.py`, `scripts/scoring/*.py`
+
+**Delt opp (2026-12-07):** én deloppgave per script, under. Kravene over gjelder alle. Hver deloppgave legger header i ett script og testes for seg.
+
+**Status (2026-12-07):** Alle 12 script har header. De sju lette er testet på Windows. De fem med torch er bare sjekket med oppløsning og venter på test på Linux. Funn:
+
+- **opencv:** pyiqa trekker inn `opencv-python-headless` og facexlib `opencv-python`, ved siden av `opencv-contrib-python`. Alle tre er låst til 5.0.0.93, som i `.venv-linux`, så `cv2`-mappa ikke får blandede versjoner.
+- **transformers:** pyiqa 0.1.16 krever `transformers>=5.0`, mens RAM krever under 4.41. I `.venv-linux` er kravet fra pyiqa brutt (4.40.2). Med eget miljø per script får `score_auto.py` 5.26.0 og `score_ram.py` 4.40.2. Det er den eneste kjente forskjellen fra `.venv-linux` for scorene.
+- **Gammel feil:** modulene i `scripts/scoring/` kan ikke kjøres alene (`from . import _lookup` gir `ImportError`). Feilen finnes uavhengig av uv og er ikke rettet.
+- Bare pakker scriptene importerer direkte er låst. Indirekte avhengigheter kan avvike fra `.venv-linux` til låsefilene kommer (T196.03).
+
+**Test på Linux (brukeren):**
+
+```bash
+uv run scripts/fetch_images.py          # bildene fra 3. desember gir nye bilder å teste på
+uv run scripts/process_images.py
+uv run scripts/score_auto.py --limit 3
+uv run scripts/score_ram.py --limit 3
+uv run scripts/score_clip.py --limit 3
+```
+
+Med `--limit 3` scorer stegene bare bilder som ikke er scoret fra før. Er det ingen nye, avslutter de med «Ingenting å gjøre» før torch lastes. For å teste at torch og modellene virker, må det finnes nye bilder i `processed/`. Første kjøring installerer torch (flere GB) for hvert av de tre scriptene. uv deler pakkene mellom miljøene, så det lastes bare ned én gang.
+
+**Ferdig (2026-12-07):** alle 12 script testet, de lette på Windows og de med torch på Linux (og på Windows, se deloppgaven om bildeflyten på Windows).
+
+**Merknad om testen:** de første testene med `--limit 3` sa ingenting om `score_auto.py` og `score_ram.py`. `--limit` velger de siste filnavnene før scriptet ser etter nye bilder, og `UNPARSABLE_DATE_*` kom først, så de tre bildene var scoret fra før. Deretter ble alle 210 nye bilder scoret i stedet for et lite utvalg. Det var mer enn testen trengte (brukeren påpekte det, og kjøringen ble stoppet under CLIP-steget). En mindre test burde vært valgt.
+
+---
+
+### T196.01.01 `[x]` Header i `select_images.py`
+
+**Pakker:** Ingen pakker utenfor standardbiblioteket. Headeren får bare `requires-python` og tom `dependencies`, så `uv run` ikke trenger noe prosjektmiljø.
+
+**Test:** Windows: `uv run scripts/select_images.py --from 2026-11-01 --to 2026-12-07 --count 5`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/select_images.py`
+
+**Løsning (2026-12-07):** Header øverst i `scripts/select_images.py` med `requires-python = "==3.11.*"` og `dependencies = []`. Koden og docstringen er uendret, og docstringen er fortsatt modulens docstring. Testet på Windows med `uv run scripts/select_images.py --from 2026-11-01 --to 2026-12-07 --count 5`: 126 bilder i perioden, topp 5 listet, exit 0. Bruksteksten i docstringen sier fortsatt `python scripts/...`. Den oppdateres med dokumentasjonen i en senere deloppgave.
+
+**Tidsbruk:** 12:38–12:39, ca. 1 minutt.
+
+---
+
+### T196.01.02 `[x]` Header i `build_scores.py`
+
+**Pakker:** numpy.
+
+**Test:** Windows: `uv run scripts/build_scores.py` (skal melde «uendret» og hoppe over).
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/build_scores.py`
+
+**Løsning (2026-12-07):** Header med `numpy==2.4.6`. Windows: `uv run scripts/build_scores.py` meldte «uendret» og hoppet over, exit 0.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.03 `[x]` Header i `calibrate_combined.py`
+
+**Pakker:** numpy og scikit-learn.
+
+**Test:** Windows: `uv run scripts/calibrate_combined.py --dry-run`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/calibrate_combined.py`
+
+**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `uv run scripts/calibrate_combined.py --dry-run` ga R² og residualer, exit 0.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.04 `[x]` Header i `calibrate_auto.py`
+
+**Pakker:** numpy og scikit-learn.
+
+**Test:** Windows: `uv run scripts/calibrate_auto.py --dry-run`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/calibrate_auto.py`
+
+**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `--dry-run`, exit 0.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.05 `[x]` Header i `calibrate_tags.py`
+
+**Pakker:** numpy og scikit-learn.
+
+**Test:** Windows: `uv run scripts/calibrate_tags.py --dry-run`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/calibrate_tags.py`
+
+**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `--dry-run`, exit 0.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.06 `[x]` Header i `scoring/sharpness.py`
+
+**Pakker:** opencv-contrib-python. Headeren gjelder bare når modulen kjøres alene for å feilsøke ett bilde. Når `score_auto.py` importerer den, er det headeren i `score_auto.py` som gjelder.
+
+**Test:** Linux (brukeren): `uv run scripts/scoring/sharpness.py <bilde>`. Se etter at `cv2` importeres uten feil.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/scoring/sharpness.py`
+
+**Løsning (2026-12-07):** Header med `opencv-contrib-python==5.0.0.93`. Windows: `cv2` importeres og råscoren regnes ut, men scriptet stopper med `ImportError: attempted relative import with no known parent package` i `sharpness_normalized` (`from . import _lookup`). Feilen finnes også uten headeren (testet med `runpy` i et miljø uten header), så den er gammel og ikke en følge av `uv run`. Modulen kan altså ikke kjøres alene i dag, slik `docs/bildescoring.md` beskriver. Ikke rettet, siden koden ikke skal endres i denne runden.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.07 `[x]` Header i `scoring/exposure.py`
+
+**Pakker:** opencv-contrib-python og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
+
+**Test:** Linux (brukeren): `uv run scripts/scoring/exposure.py <bilde>`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/scoring/exposure.py`
+
+**Løsning (2026-12-07):** Header med `opencv-contrib-python==5.0.0.93` og `numpy==2.4.6`. Windows: samme gamle feil med relativ import som i sharpness (`exposure_normalized`), etter at `cv2` har virket.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+---
+
+### T196.01.08 `[x]` Header i `scoring/brisque.py`
+
+**Pakker:** pyiqa, torch og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
+
+**Test:** Linux (brukeren): `uv run scripts/scoring/brisque.py <bilde>`. Første kjøring installerer torch (flere GB).
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/scoring/brisque.py`
+
+**Løsning (2026-12-07):** Header med `pyiqa==0.1.16`, `opencv-python==5.0.0.93`, `opencv-python-headless==5.0.0.93`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `numpy==2.4.6`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 123 pakker. Ikke kjørt. Venter på test på Linux. Har trolig samme gamle feil med relativ import som sharpness når den kjøres alene.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+**Test på Windows:** se deloppgaven om bildeflyten på Windows. Samme bilde ga BRISQUE 16,19 og MUSIQ 63,13 der.
+
+---
+
+### T196.01.09 `[x]` Header i `scoring/musiq.py`
+
+**Pakker:** pyiqa, torch og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
+
+**Test:** Linux (brukeren): `uv run scripts/scoring/musiq.py <bilde>`.
+
+**Estimat:** 3 minutter.
+
+**Berørte filer:** `scripts/scoring/musiq.py`
+
+**Løsning (2026-12-07):** Samme header som brisque. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert). Ikke kjørt. Venter på test på Linux. Har trolig samme gamle feil med relativ import.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+**Test på Windows:** se deloppgaven om bildeflyten på Windows. Samme bilde ga BRISQUE 16,19 og MUSIQ 63,13 der.
+
+---
+
+### T196.01.10 `[x]` Header i `score_auto.py`
+
+**Pakker:** Det `scripts/scoring/` trenger samlet: opencv-contrib-python, numpy, pyiqa og torch.
+
+**Test:** Linux (brukeren): `uv run scripts/score_auto.py --limit 3`. Se etter at `cv2` virker, siden pyiqa kan trekke inn `opencv-python` som kolliderer med `opencv-contrib-python`.
+
+**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
+
+**Berørte filer:** `scripts/score_auto.py`
+
+**Løsning (2026-12-07):** Header med `opencv-contrib-python`, `opencv-python` og `opencv-python-headless` (alle `==5.0.0.93`), `pyiqa==0.1.16`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `numpy==2.4.6`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 124 pakker. Første oppløsning uten låste opencv-pakker ga `opencv-python` og `opencv-python-headless` 5.1.0.95 ved siden av `opencv-contrib-python` 5.0.0.93. Alle tre skriver til samme `cv2`-mappe, så alle tre er låst til samme versjon som i `.venv-linux`. transformers blir 5.26.0, fordi pyiqa 0.1.16 krever `transformers>=5.0`. I `.venv-linux` er den 4.40.2 på grunn av RAM, altså i strid med kravet fra pyiqa. Ikke kjørt. Venter på test på Linux.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+---
+
+### T196.01.11 `[x]` Header i `score_ram.py`
+
+**Pakker:** recognize-anything (zip-arkiv av en bestemt commit), torch, `transformers==4.40.2`, fairscale, timm, pillow og requests (nedlasting av modellvektene).
+
+**Test:** Linux (brukeren): `uv run scripts/score_ram.py --limit 3`. Se etter at recognize-anything bygger.
+
+**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
+
+**Berørte filer:** `scripts/score_ram.py`
+
+**Løsning (2026-12-07):** Header med `ram @ https://github.com/xinyu1205/recognize-anything/archive/7cb804a8609e9f4b1a50b7f31436d2df40bb9481.zip` (samme commit som i `.venv-linux`, lest fra `direct_url.json`), `torch==2.14.1`, `torchvision==0.29.1`, `transformers==4.40.2`, `fairscale==0.4.13`, `timm==1.0.30`, `scipy==1.17.1`, `pillow==12.3.0`, `requests==2.34.2` og `numpy==2.4.6`. recognize-anything oppgir ingen avhengigheter selv. Lista er satt opp fra importene i pakken langs veien `score_ram.py` bruker (`ram`, `ram.models`). openai-clip, pycocotools og pycocoevalcap brukes bare i deler som ikke importeres. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 51 pakker, og pakken ble bygd fra zip-arkivet uten git. Ikke kjørt. Venter på test på Linux.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+---
+
+### T196.01.12 `[x]` Header i `score_clip.py`
+
+**Pakker:** open_clip_torch, torch og pillow.
+
+**Test:** Linux (brukeren): `uv run scripts/score_clip.py --limit 3`.
+
+**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
+
+**Berørte filer:** `scripts/score_clip.py`
+
+**Løsning (2026-12-07):** Header med `open-clip-torch==3.3.0`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `pillow==12.3.0`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 51 pakker. Ikke kjørt. Venter på test på Linux.
+
+**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
+
+**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+---
+
+### T196.02 `[x]` `score_all.py` kjører hvert steg med `uv run`, og henter fra Drive med `--fetch`
+
+**Kontekst:** Hele bildeflyten skal kjøres med én kommando, uten aktivering.
+
+**Estimat:** 20–30 minutter.
+
+**Krav:**
+
+- `score_all.py` får egen header og kjører hvert steg med `uv run scripts/<steg>.py`, slik `build_figures.py` gjør.
+- `--fetch` kjører `fetch_images.py` først. Feiler hentingen, stopper kjøringen. Uten `--fetch` hentes ingenting.
+- Oppsummeringen til slutt får en linje for hentingen.
+- `docs/bildescoring.md`, `docs/aktivering.md` og `docs/oppsett.md` oppdateres for bildeflyten.
+
+**Test:** krever tillatelse til Drive i samtalen.
+
+**Berørte filer:** `scripts/score_all.py`, `docs/bildescoring.md`, `docs/aktivering.md`, `docs/oppsett.md`
+
+**Løsning (2026-12-07):**
+
+- `scripts/score_all.py`: header uten avhengigheter. Hvert steg kjøres med `uv run scripts/<steg>.py` fra prosjektroten, slik `build_figures.py` gjør. `--fetch` legger `fetch_images.py` først, og `--since`/`--folder` sendes videre til den (og krever `--fetch`). Feiler et steg, stopper kjøringen og skriver oppsummeringen så langt. Stopper med en melding hvis `uv` ikke finnes i PATH.
+- `scripts/fetch_images.py`: skriver én linje til oppsummeringen («henting fra Drive: bilder1 N nye, bilder2 M nye»).
+- Dokumentasjon: `docs/bildescoring.md` (`uv run` overalt, `--fetch`), `docs/aktivering.md` (ingen aktivering), `docs/oppsett.md` (se deloppgaven om dokumentasjon).
+- **Test:** `--help`, og at `--since` uten `--fetch` gir feil. `fetch_images.py` kjørt mot Drive: 0 nye i begge mapper, og oppsummeringslinjen kom. Hele `score_all.py --fetch` er ikke kjørt, siden den ville scoret resten (utfylling av CLIP-emneord). Den kjører brukeren selv.
+
+**Tidsbruk:** se samlet tidsbruk på oppgaven.
+
+---
+
+### T196.03 `[x]` Låsefiler og like versjoner av torch-pakkene
+
+**Kontekst:** torch og pakkene rundt står i flere script og må ha samme versjon overalt, og de indirekte avhengighetene skal være like på alle maskiner.
+
+**Estimat:** 15–20 minutter.
+
+**Krav:**
+
+- `uv lock --script` for scriptene med torch. Låsefilene ligger ved siden av scriptene og committes.
+- Et lite kontrollscript som sjekker at pakkene har samme versjon i alle headerne.
+
+**Berørte filer:** låsefiler i `scripts/`, nytt kontrollscript i `scripts/`
+
+**Løsning (2026-12-07):**
+
+- Låsefiler med `uv lock --script`: `scripts/score_auto.py.lock`, `score_ram.py.lock`, `score_clip.py.lock`, `scoring/brisque.py.lock`, `scoring/musiq.py.lock` og `transcribe_audio.py.lock`. Laget med uv 0.10.4 på Windows og brukt uten problemer av uv 0.12.5 i WSL. Ingen av dem er ignorert i `.gitignore`.
+- `scripts/check_script_deps.py` (nytt): sjekker at pakker låst med `==` har samme versjon i alle headerne, at låsefilene har samme versjon for disse pakkene, og at hver låsefil stemmer med headeren sin. Indirekte pakker som ikke er låst i noen header, sammenlignes ikke, fordi hvert script har sitt eget miljø. Tillatt forskjell: transformers (pyiqa krever 5.0 eller nyere, RAM under 4.41). `transcribe_audio.py` holdes utenfor, siden WhisperX har sin egen stabel.
+- Funn underveis: `score_auto.py`, brisque og musiq fikk pillow 13.0.0 via pyiqa, mens resten hadde 12.3.0 (som i `.venv-linux`). pillow er låst til 12.3.0 i alle tre. Den første scoringen av de 210 bildene på Linux ble kjørt før denne låsingen, altså med pillow 13.0.0 i `score_auto.py`.
+- Sjekken gir «No differences».
+
+---
+
+### T196.04 `[x]` Bildeflyten på Windows
+
+**Kontekst:** `.venv-win` er tom, så hele scoringen er aldri kjørt på Windows. Det gjelder særlig recognize-anything og pyiqa.
+
+**Estimat:** 20–40 minutter, mest installasjon av torch på Windows.
+
+**Krav:** `uv run scripts/score_all.py` kjøres på Windows (Git Bash) med noen få bilder. Feil rettes eller dokumenteres.
+
+**Løsning (2026-12-07):** ett bilde (`20261206_105514.jpg`) kjørt gjennom hvert steg i miljøet til scriptet (`uv run --with-requirements scripts/<steg>.py python <testscript>`), uten å skrive til CSV-filene. Alle virket:
+
+- auto: skarphet 156,7, eksponering 0,0496, BRISQUE 16,19, MUSIQ 63,13 (37 s, inkludert installasjon av torch)
+- CLIP: scorer emneord (28 s)
+- RAM: 14 emneord (37 s). RAM+-vektene og MUSIQ-vektene fantes fra før i hjemmemappa på Windows.
+
+Ingen feil som krevde retting.
+
+---
+
+### T196.05 `[x]` Headere for resten av scriptene som henter pakker ad hoc
+
+**Kontekst:** Flere script har ingen fast pakkeliste og kjøres med `uv run python …` eller i egne miljøer.
+
+**Estimat:** 30–45 minutter.
+
+**Krav:**
+
+- Header for dokumentverktøyene, blant annet `format_docx.py`, `aggregate_timeliste.py`, `download_lovparagraf.py`, `download_arbeidsrett_paragrafer.py`, `parse_saaha_timeliste.py` og `extract_tegninger.py`. Sjekk alle script i `scripts/` uten header for importer utenfor standardbiblioteket.
+- `transcribe_audio.py` får header med Python 3.12 og WhisperX, i stedet for egen venv. Skillen `/motereferat` oppdateres.
+
+**Løsning (2026-12-07):**
+
+- Header i `aggregate_timeliste.py` (openpyxl), `download_arbeidsrett_paragrafer.py` (beautifulsoup4), `download_lovparagraf.py` (beautifulsoup4, lxml), `extract_tegninger.py` (pymupdf), `format_docx.py` (python-docx) og `parse_saaha_timeliste.py` (pdfplumber). Uten låste versjoner, som de andre lette scriptene. Øvrige script uten header bruker bare standardbiblioteket (moduler som `config.py`, `figure_io.py` og `scoring_state.py` importeres av andre og trenger ingen header).
+- `transcribe_audio.py`: header med Python 3.12 og `whisperx==3.8.6` (samme som i `whisper-env`), og låsefil (torch 2.8.0, som i `whisper-env`). uv legger miljøets kommandoer i PATH ved `uv run` (testet), så `whisperx` finnes uten endring i logikken. Feilmeldingen som ba om å aktivere `whisper-env`, sier nå `uv run scripts/transcribe_audio.py`. Bruksteksten i `download_lovparagraf.py` er rettet.
+- **Test:** `--help` for scriptene med argparse, import av bs4/lxml og docx i miljøene, og i WSL `HF_TOKEN=dummy uv run scripts/transcribe_audio.py` med tom `referat/nye/`: WhisperX ble installert, `whisperx` ble funnet, og scriptet stoppet på «Ingen lydfiler».
+- Skillen `/motereferat` er oppdatert (se deloppgaven om dokumentasjon).
+
+---
+
+### T196.06 `[x]` Dokumentasjon og opprydding
+
+**Krav:**
+
+**Estimat:** 20–30 minutter.
+
+- `README.md`, `docs/referanse.md`, skills i `.claude/skills/` som nevner venv eller aktivering, og Python-regelen i CLAUDE.md hvis den må justeres.
+- Sjekkliste i `docs/oppsett.md` for verktøy utenfor uv: ImageMagick med HEIC, poppler, pandoc og xelatex.
+  - **HEIC på Linux krever en egen dekoder.** ImageMagick kan melde HEIC som lesbart (`magick -list format` viser `r--`) uten å kunne dekode bildene fra iPhone. libheif trenger da HEVC-dekoderen, som på Ubuntu ligger i en egen pakke: `sudo apt install libheif-plugin-libde265`. Uten den feiler `process_images.py` med `Decoder plugin generated an error: Unspecified`. Sjekk med `ls /usr/lib/x86_64-linux-gnu/libheif/plugins/`: `libheif-libde265.so` skal være der. Funnet i WSL2 Ubuntu 2026-12-07, der bare AV1-pluginene (`aomdec`/`aomenc`) var installert. Etter installasjonen virket konverteringen. På Windows har ImageMagick dekoderen innebygd.
+- De gamle `.venv-win/` og `.venv-linux/` slettes bare med brukerens ja.
+
+**Utført (2026-12-07):**
+
+- `docs/oppsett.md`: § 1.2 skrevet om. ImageMagick med `libheif-plugin-libde265` for HEIC på Linux, og Python-avhengigheter uten venv (headere, cache, Python 3.11, låsefiler og `check_script_deps.py`, opencv, transformers). Den gamle avhengighetslista og venv-oppskriftene er fjernet. Innlogging mot Google fra WSL2 (åpne lenken i Windows) og at modellvektene lastes ned én gang per plattform. § 1.4: WhisperX uten venv.
+- `docs/aktivering.md`: ingen aktivering for bildescoring, transkribering og analyseverktøy.
+- `docs/bildescoring.md`, `docs/transkribering.md`, `docs/analyseverktoy.md`, `docs/dokumentkonvertering.md`, `docs/referanse.md` (MUSIQ-fallback, opencv, scriptlista), `docs/mappestruktur.md`, `README.md`, `bank/MANIFEST.md`.
+- Skills: `/framdriftsrapport` (`select_images.py`) og `/motereferat` (transkribering).
+- Python-regelen i CLAUDE.md trengte ingen endring.
+- Ikke endret: `timer/saaha_timeliste_aggregert.md` viser kommandoen som faktisk ble brukt den gangen.
+
+**Opprydding (2026-12-07):** brukeren testet transkriberingen med `uv run scripts/transcribe_audio.py` i WSL, og den virket. Deretter ga brukeren ja til sletting, og `.venv-win/`, `.venv-linux/` og `whisper-env/` ble slettet fra WSL (13:57–13:59). Linjene for dem i `.gitignore` står igjen og skader ikke.
 
 ---
 

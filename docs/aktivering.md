@@ -1,41 +1,20 @@
 # Aktivering (per nytt terminalvindu)
 
-Aktiver miljøet før du kjører scripts. Dette gjøres i hvert nytt terminalvindu.
+Python-scriptene trenger ingen aktivering: de kjøres med `uv run scripts/<navn>.py`. Det som gjenstår per terminalvindu, står under.
 
 For førstegangsoppsett, se [oppsett.md](oppsett.md).
 
 ## 2.1 Bildescoring
 
-Aktiver **`.venv-win`** hvis du er på Windows, **`.venv-linux`** hvis du er i WSL2/Linux. Se [1.2 b](oppsett.md#12-bildescoring) for opprettelse.
-
-**Windows-venv (`.venv-win`):**
-
-> **Kjør i:** Git Bash (Windows)
-
-```bash
-source .venv-win/Scripts/activate
-```
-
-> **Kjør i:** PowerShell (Windows) – alternativ til Git Bash
-
-```powershell
-.\.venv-win\Scripts\Activate.ps1
-```
-
-**Linux-venv (`.venv-linux`):**
-
-> **Kjør i:** WSL2 Ubuntu (eller native Linux)
-
-```bash
-source .venv-linux/bin/activate
-```
+Ingen aktivering. Scriptene kjøres med `uv run scripts/<navn>.py`, og uv velger miljøet ut fra headeren i scriptet (se [oppsett.md § 1.2 b](oppsett.md#12-bildescoring)). Det samme gjelder på Windows (Git Bash) og Linux/WSL2.
 
 ## 2.2 Transkribering
 
+Ingen aktivering. `HF_TOKEN` må være satt:
+
 > **Kjør i:** WSL2 Ubuntu (eller native Linux)
 
 ```bash
-source whisper-env/bin/activate
 export HF_TOKEN=hf_xxxxxxxxxxxxxxxxxxxx   # kun hvis ikke i ~/.bashrc
 ```
 
@@ -55,4 +34,4 @@ nvm use lts
 
 ## 2.4 Analyseverktøy
 
-Ingen aktivering nødvendig – scriptene kjøres via `uv run python`, som henter riktige avhengigheter ad hoc.
+Ingen aktivering nødvendig. Scriptene kjøres med `uv run scripts/<navn>.py`, og avhengighetene står i headeren øverst i scriptet. Script uten header bruker bare standardbiblioteket.

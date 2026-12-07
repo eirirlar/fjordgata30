@@ -1,3 +1,16 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "pyiqa==0.1.16",
+#     "opencv-python==5.0.0.93",
+#     "opencv-python-headless==5.0.0.93",
+#     "torch==2.14.1",
+#     "torchvision==0.29.1",
+#     "timm==1.0.30",
+#     "numpy==2.4.6",
+#     "pillow==12.3.0",
+# ]
+# ///
 """
 Teknisk bildekvalitet via BRISQUE (T39).
 

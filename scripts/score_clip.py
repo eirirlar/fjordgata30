@@ -1,3 +1,13 @@
+# /// script
+# requires-python = "==3.11.*"
+# dependencies = [
+#     "open-clip-torch==3.3.0",
+#     "torch==2.14.1",
+#     "torchvision==0.29.1",
+#     "timm==1.0.30",
+#     "pillow==12.3.0",
+# ]
+# ///
 """
 T46 – Score tags per bilde med CLIP og skriv data/scores_clip.csv.
 
