@@ -1,0 +1,68 @@
+# Ombruk – bilder av tømmerstokker
+
+Oversikt over bildene av tømmerstokker, som grunnlag for å klassifisere stokkene for ombruk. Den henger sammen med ombrukskartleggingen (Enova) og SkatteFUNN-søknaden om konstruktivt ombruk av rundtømmer.
+
+## Filer
+
+| Fil | Innhold |
+|---|---|
+| `stokker.json` | Én post per beskåret bilde: originalen (sti i `temp/bilder/` og Drive-ID), beskjæringsboksen, prosjektets anslag (diameter, lengde, ombruk, kommentar) og Drive-ID-en til det beskårne bildet når det er lastet opp. Kilden for CSV-en og de beskårne bildene. |
+| `stokker_bilder.csv` | Arket som skal lastes opp til Drive og gjøres om til Google Sheets. Lages av `stokker.json`. |
+| `dubletter.csv` | Like bilder på Drive (samme innhold eller samme tidspunkt), med forslag til hvilken fil som beholdes. Lages med `duplicates`. |
+| `slettes_drive.csv` | Identiske kopier (samme md5) som skal slettes på Drive, med lenke til kopien som beholdes. Kolonnen `slettet` viser status: lagt i papirkurven, beholdt (fordi originalen allerede lå i papirkurven) eller lå allerede i papirkurven. Filene her er tatt ut av `dubletter.csv` og av koblingen til originalene. |
+
+De beskårne bildene ligger i `temp/stokker_crop/`, ikke i git. Byggherren laster dem opp til Drive.
+
+## Kolonner i CSV-en
+
+`crop_drive`, `original_drive`, `dato` (fra EXIF, ellers opplastingstiden på Drive; tom når datoen ikke finnes), og for hver av prosjektet, Kristian og Ole Morten: `demonteres_*`, `diameter_cm_*`, `lengde_cm_*`, `ombruk_*` og `kommentar_*`.
+
+- **Demonteres:** ja, nei eller usikker. Det sier om elementet skal tas ned i det hele tatt. Laftveggene og bjelkelaget som skal bli stående, får «nei». Prosjektets verdi er et anslag, så Kristian og Ole Morten kan filtrere på den, og de svarer endelig.
+
+- **Ombruk:**
+  - **N:** konstruktivt ombruk
+  - **O:** ombruk uten bærende funksjon
+  - **K:** kastes
+- **Prosjektets verdier er anslag.** Kommentaren sier hva anslaget bygger på (avlest tommestokk, eller anslått uten tommestokk ved sammenligning) og hvor sikkert det er. Tilstand og andre merknader står også der, for eksempel at samme stokk finnes i et annet bilde. Det er Kristian og Ole Morten som verifiserer.
+- **Lengde** er tom der stokken ikke er hel i bildet. Ingen av bildene viser hele lengden med mål.
+
+## Slik lages det
+
+```bash
+uv run scripts/stokker_bilder.py candidates [--from 2026-10-01]   # kandidater og kontaktark i temp/stokker/
+uv run scripts/stokker_bilder.py crop                             # beskårne bilder i temp/stokker_crop/
+uv run scripts/stokker_bilder.py csv                              # stokker_bilder.csv
+uv run scripts/stokker_bilder.py duplicates                       # dubletter.csv
+```
+
+- **Kandidatene:** bildene bildebehandlingen har merket som stokk (RAM-taggene `log`, `tree trunk`, `stump`, `timber`, `firewood` i `data/scores_ram.csv`), fra og med datoen. Med `--all-timber` kommer også `beam`, `lumber`, `plank`, `wood`, `wooden` og `board` med, og med `--newest-first` sorteres de nyeste først.
+- **Originalene** leses fra `temp/bilder/extracted/` (lastet ned av `score_all.py`), ikke fra de nedskalerte bildene i `processed/`.
+- **Drive-lenkene til originalene** kommer fra `temp/bilder/.drive_sync.json`.
+- **Når de beskårne bildene er lastet opp:** Drive-ID-en for hvert bilde føres inn som `crop_drive_id` i `stokker.json`, og `csv` kjøres på nytt. Å hente ID-ene fra Drive-mappa krever tillatelse til Drive.
+
+## Utvalget (2026-12-07, andre runde)
+
+- **Kandidater:** alle de 1 905 bildene som bildebehandlingen har merket med tømmer (`candidates --all-timber --newest-first`): `log`, `tree trunk`, `stump`, `timber`, `firewood`, `beam`, `lumber`, `plank`, `wood`, `wooden` og `board`. Ingenting er kuttet. Rekkefølgen er nyeste først, og bilder uten dato kommer sist. Nummeret (`nr`) i `stokker.json` er plassen i `temp/stokker/kandidater.csv`.
+- **Gjennomgått:** alle 1 905 bildene, ett og ett. 1 677 bilder viser stokker, bjelker, stolper eller annet tømmer og har gitt 3 120 rader. 228 bilder viser ikke tømmer (innredede rom, gips, panel, folk o.l.).
+- **Demonteres (prosjektets anslag):**
+  - **nei** (1 454 rader): elementer som står i bygget, som laftvegger, bjelkelag, stolper og dragere i innredede etasjer og på loftet
+  - **ja** (273 rader): løse stokker og bjelker som ligger på gulvet, i stabler eller i container
+  - **usikker** (1 393 rader): elementer i kjelleren og åpnede gulv der det ikke er avklart hva som tas ut
+- **Ombruk (prosjektets anslag):** 2 184 N, 778 O og 158 K. Alle har lav sikkerhet.
+- **Diameter:** anslått for 2 680 rader. Den er lest av tommestokken der den finnes, og ellers anslått ved sammenligning. Lengde er ikke anslått for noen rader.
+- **Beskårne bilder:** filnavnet er `<nr>_<originalens navn>_<n>.jpg`. Nummeret står først fordi ulike bilder kan ha samme filnavn i ulike mapper på Drive. 86 rader mangler original i registeret og er beskåret fra den nedskalerte kopien. Det står i kommentaren.
+- **Dubletter:** et bilde som er tatt i samme sekund som bildet før (serie- eller HDR-kopi), har «Dublett eller samme motiv som bildet før» i kommentaren. Bildene fra november–desember 2022 finnes i to versjoner med ulik dato (08.12 / 16.11 og 11.11.2022). Begge versjonene har fått rader og er merket som mulige dubletter. Fila for å rydde dubletter på Drive er `dubletter.csv`, se under.
+
+## Dubletter på Drive
+
+`uv run scripts/stokker_bilder.py duplicates` skriver `dubletter.csv`, med én rad per fil i en gruppe av like bilder:
+
+- **identisk innhold:** samme md5
+- **samme tidspunkt:** samme sekund i filnavnet fra bildebehandlingen
+
+Kolonnene er `gruppe`, `behold` (ja for den første, ellers «slett?»), `drive`, `fil`, `lastet_opp` og `bildebehandling`. Byggherren går gjennom fila og sletter på Drive selv. Kjøringen 2026-12-07 ga 2 308 rader, hvorav 1 203 «slett?».
+
+- **Identiske kopier (samme md5) er sikre dubletter.** De 130 kopiene er flyttet til `slettes_drive.csv`. `duplicates` og koblingen til originalene hopper over filene i den lista.
+  - 84 rader i `stokker.json` lenket til en slik kopi. Lenken er flyttet til kopien som beholdes, og ingen rader er fjernet.
+  - Ingen bilder stod dobbelt i stokker-CSV-en.
+- **Bilder fra samme tidspunkt er ikke sikre dubletter.** Det er serie- eller HDR-bilder som kan være ulike, og de må ses på før de slettes. Etter at kopiene ble tatt ut, har `dubletter.csv` 2 100 rader, hvorav 1 073 «slett?».

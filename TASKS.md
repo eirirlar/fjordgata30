@@ -90,19 +90,98 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T194.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T195 [~]` Sluttrapport – Stiftelsen UNI
   - `T195.01 [x]` Skriv rapportteksten (review, iterativt)
-  - `T195.02 [x]` Velg bilder (review, iterativt), gjenåpnet og løst på nytt
-  - `T195.03 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet og løst på nytt
-- `T196 [ ]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+  - `T195.02 [x]` Velg bilder (review, iterativt), gjenåpnet 01.12.2026
+  - `T195.03 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet 01.12.2026
+- `T196 [x]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+  - `T196.01 [x]` Headere for bildeflyten, uten å endre hva scriptene gjør
+    - `T196.01.01 [x]` Header i `select_images.py`
+    - `T196.01.02 [x]` Header i `build_scores.py`
+    - `T196.01.03 [x]` Header i `calibrate_combined.py`
+    - `T196.01.04 [x]` Header i `calibrate_auto.py`
+    - `T196.01.05 [x]` Header i `calibrate_tags.py`
+    - `T196.01.06 [x]` Header i `scoring/sharpness.py`
+    - `T196.01.07 [x]` Header i `scoring/exposure.py`
+    - `T196.01.08 [x]` Header i `scoring/brisque.py`
+    - `T196.01.09 [x]` Header i `scoring/musiq.py`
+    - `T196.01.10 [x]` Header i `score_auto.py`
+    - `T196.01.11 [x]` Header i `score_ram.py`
+    - `T196.01.12 [x]` Header i `score_clip.py`, gjenåpnet 07.12.2026
+  - `T196.02 [x]` `score_all.py` kjører hvert steg med `uv run`, og henter fra Drive med `--fetch`
+  - `T196.03 [x]` Låsefiler og like versjoner av torch-pakkene
+  - `T196.04 [x]` Bildeflyten på Windows
+  - `T196.05 [x]` Headere for resten av scriptene som henter pakker ad hoc
+  - `T196.06 [x]` Dokumentasjon og opprydding
 - `T197 [ ]` Kjeller – felles grunnlag med tegninger og beskrivelser, og tre leveranser
   - `T197.01 [x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
   - `T197.02 [x]` Last ned og konverter manglende rammesøknadsdokumenter fra Drive
   - `T197.03 [x]` Avklaringsrunde med byggherren – ett spørsmål om gangen
-  - `T197.04 [ ]` Graveplan og snitt med graveomfang til befaringen 14.12
-  - `T197.05 [ ]` Felles grunnlag og beregninger
+  - `T197.04 [x]` Graveplan og snitt med graveomfang til befaringen 14.12
+  - `T197.05 [x]` Felles grunnlag og beregninger
   - `T197.06 [ ]` Tegningsliste og tegninger
   - `T197.07 [ ]` Anbudsgrunnlag
   - `T197.08 [ ]` Arbeidsbeskrivelse for eget team
   - `T197.09 [ ]` Beskrivelse av den ferdige kjelleren til myndighetene
+  - `T197.10 [x]` Avklare fundamentering av søylene i kjelleren
+  - `T197.11 [x]` Bæreevne under vannspeilet
+  - `T197.12 [x]` Gjennomlokking og bøyning i plata som såle
+  - `T197.13 [x]` XPS under plata
+  - `T197.14 [x]` Dype eksisterende søyler: egen bæring eller lasten inn i plata
+  - `T197.15 [ ]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
+  - `T197.16 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
+  - `T197.17 [x]` Søyleoppmålingen 21.10 (spørsmål til prosjekteringslederen)
+  - `T197.18 [x]` Søyler som går dypere enn ca. +0,6
+  - `T197.19 [x]` Plate som såle i stedet for punktfundamentene i ISY
+  - `T197.20 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
+  - `T197.21 [ ]` Heistype og fundamentering av trappegangen
+  - `T197.22 [ ]` Plan for midlertidig oppstempling og rekkefølge
+  - `T197.23 [ ]` Dimensjonering av understøpingen av sydveggen og langveggene
+  - `T197.24 [ ]` Skal deleveggene regnes som bærende?
+  - `T197.25 [x]` Langsgående tømmerstokker
+  - `T197.26 [ ]` Tilstanden til fundamentene
+  - `T197.27 [x]` Permeabilitet og grunnvann i gropa
+  - `T197.28 [ ]` Fot på natursteinsmuren og langveggene
+  - `T197.29 [ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
+  - `T197.30 [ ]` Påslipp av lensevann
+  - `T197.31 [x]` Sprinklerledningen inn til bygget
+  - `T197.32 [x]` Avløp, sluk og tilbakeslag
+  - `T197.33 [x]` El-inntak
+  - `T197.34 [x]` Vann inn til bygget
+  - `T197.35 [x]` Fjernvarme
+  - `T197.36 [ ]` Byantikvarens skriftlige tilbakemelding om de tverrgående stokkene
+  - `T197.37 [ ]` Søknad om dispensasjon fra kravet om radonsperre
+  - `T197.38 [ ]` Rettinger i ISY-beskrivelsen
+  - `T197.39 [x]` Margin for havstigning fram mot 2100
+  - `T197.40 [x]` Grunnforhold fra eksisterende kilder
+  - `T197.41 [~]` Arbeidsinstruks for prøvehullet ved Fjordgata/Fjordgata 28 (engelsk, til Ain og Marko)
+  - `T197.42 [x]` Gjennomgang av bildene fra gravingen: søylefundamenter, sydveggen og natursteinsmuren
+  - `T197.43 [x]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren
+  - `T197.44 [ ]` Kartlegging og modellering av tømmeret som er igjen i bygget
+  - `T197.45 [~]` Trykksondering (CPTU) i kjelleren
+  - `T197.46 [x]` Glidning og horisontal stabilitet av karet
+  - `T197.47 [x]` Geometri for grunnen og skråningen mot kanalen
+  - `T197.48 [x]` Egenvekt av bygget før ombyggingen
+  - `T197.49 [x]` Egenvekt av bygget etter ombyggingen
+  - `T197.50 [x]` Last under drift av minilageret
+  - `T197.51 [x]` Dimensjonene på betongvangene mot kanalen
+  - `T197.52 [x]` Global stabilitet og setninger på nytt med riktige laster
+  - `T197.53 [x]` Hvor mye betongvangene mot kanalen betyr for stabiliteten
+  - `T197.54 [x]` Struktur på dokumentasjonen for kjelleren
+  - `T197.55 [x]` Avstanden mellom tennene mot glidning og den passive motstanden
+  - `T197.56 [x]` Graveomfanget oppdatert med tennene mot glidning før befaringen 14.12
+  - `T197.57 [x]` Kan plata bli tynnere med de opptalte lastene?
+  - `T197.58 [x]` Figur av bunnplata med tennene mot glidning
+  - `T197.59 [x]` Antall betongvanger i punktskyen fra laserskanningen
+  - `T197.60 [x]` Sagtenner i stedet for rektangulære tenner
+  - `T197.61 [x]` Vurdering av tannformer mot glidning og løft
+  - `T197.62 [x]` Tann A i grunnlaget
+- `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
+- `T199 [x]` PDF-er ut av git
+- `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
+- `T201 [x]` Figurer og tegninger fra scriptene ut av git, og lages likt hver gang
+- `T202 [x]` Nyeste arkitekttegninger som bilder i git, i stedet for mai-versjonene
+- `T203 [x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
+- `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
+- `T205 [~]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive (venter på ja til ekte kjøring)
 
 ## Nye oppgaver
 
@@ -4158,7 +4237,7 @@ Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skis
 
 ---
 
-### T188 `[~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag
+### T188 `[~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
 
 **Mål:** Produsere et prosjektert underlag for kjellerarbeidet som er detaljert nok til at (a) en betongentreprenør (Søbstad eller tilsvarende) kan prise enten en entreprise eller en rammeavtale på timesleie, og (b) prosjektets egne folk (Kristian, Ole Morten, Ain, studenter) kan utføre deler eller hele arbeidet selv — uten tredjepartsgaranti, men med punktvis innleid betong-ekspertise og nødvendig fag-godkjenning. Underlaget skal være skrevet som en «bakeoppskrift for barn»: vanntette steg i rekkefølge, lite rom for tolkning, med materialer, tidsestimat, RIB-gates og figurer per operasjon.
 
@@ -4258,7 +4337,7 @@ Kravet erstatter ikke klagen (T191); de kjører parallelt. **Sendt til DSB** (be
 
 ---
 
-### T190 `[ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment
+### T190 `[ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 
 **Status 10.11.2026: På vent.** Ettersending er ikke mulig. Sivilombudet avsluttet klagesaken 15.10.2026 (ref. 2026/6667) uten å gå videre, og avgjørelsen er endelig (`bakgrunn/brann/2026-10-15_sivilombudet_svar_klage_tvangsmulkt.md`). En ny klage til Sivilombudet om DSBs innsynsavslag kan først behandles når klagen til Justis- og beredskapsdepartementet er avgjort, jf. sivilombudsloven § 8 (`bakgrunn/lovverk/sivilombudsloven_8_vilkar_klage.md`). Tas opp igjen etter departementets avgjørelse, og da som ny klage, ikke ettersending. Teksten under er skrevet før dette var kjent og må revideres.
 
@@ -4992,7 +5071,7 @@ Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter**
 
 ---
 
-### T194.01 `[x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet
+### T194.01 `[x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet (utgår)
 
 **Mål:** Kravene og tiltakene som rapporten skrives mot, skal være riktige og ordrette. Byantikvaren-oppgaven viste at avskriftene kan avvike fra originalene, for eksempel med felt som mangler eller «primært» ved frister.
 
@@ -5771,7 +5850,7 @@ Med `--limit 3` scorer stegene bare bilder som ikke er scoret fra før. Er det i
 
 ---
 
-### T196.01.12 `[x]` Header i `score_clip.py`
+### T196.01.12 `[x]` Header i `score_clip.py`, gjenåpnet 07.12.2026
 
 **Pakker:** open_clip_torch, torch og pillow.
 
@@ -5786,6 +5865,12 @@ Med `--limit 3` scorer stegene bare bilder som ikke er scoret fra før. Er det i
 **Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
 
 **Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
+
+**Gjenåpnet og rettet (2026-12-07, 14:06–14:08):** Testkjøringen på Linux ble stoppet 13:52 midt i utfyllingen av 23 nye emneord. Da hadde 2343 bilder fått dem, og 651 manglet dem. Ved neste kjøring meldte `score_clip.py` «0 å backfille», fordi utfyllingen bare så etter emneord som ikke fantes hos noe bilde i hele samlingen (`new_tags`), og de 23 fantes allerede hos de 2343. De 651 bildene ble derfor aldri fylt ut, og kalibreringen og totalscoren fra brukerens kjøring 14:02 regnet de manglende emneordene som 0 for dem. Kommentaren i koden lovet at utfyllingen tålte avbrudd, men det gjaldt bare før det første bildet var ferdig. Feilen fantes fra før og ble funnet fordi avbruddet traff midt i utfyllingen.
+
+Rettet i `scripts/score_clip.py`: utfyllingen ser per bilde etter emneord i hele vokabularet som mangler, og bruker tekstvektorene for hele vokabularet (`text_features_all`) i stedet for egne vektorer for de nye emneordene. Kjapp test på Windows: `uv run scripts/score_clip.py --limit 2` fylte ut 2 bilder med 23 emneord hver. Fordelingen gikk fra 651 til 649 bilder med 782 emneord. Resten fylles ut ved neste `uv run scripts/score_all.py`, som også kjører kalibreringen og totalscoren på nytt fordi `scores_clip.csv` er endret.
+
+**Tidsbruk for rettingen:** 14:06–14:08, ca. 2 minutter.
 
 ---
 
@@ -8995,3 +9080,390 @@ Prefikset er datoen settet ble sendt inn (`2026-09-24` for tilleggsdokumentasjon
 **Berørte filer:** `scripts/extract_tegninger.py`, `tegninger/2026-09-24_*.png` (25 nye), `tegninger/2026-05-12_*.png` (24 slettet), `prosjektering/kjeller/drive_utvalg.txt`, `docs/analyseverktoy.md`, `docs/referanse.md`, `docs/pdf_opprydding.md`, `CLAUDE.md`
 
 **Kobling:** T201 (figurer ut av git), T199 (PDF-er ut av git).
+
+---
+
+### T203 `[x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
+
+**Kontekst:** `process_images.py` henter størrelse og endringstid for alle originalene i `extracted/` (3203 per 07.12.2026) for å se om noen er endret, før den slår opp den lagrede sjekksummen. I WSL mot `/mnt/c` går hvert oppslag gjennom broen til Windows, og hele behandlingen tok ca. 16 sekunder uten noe nytt (målt 07.12.2026). På Windows tar det under ett sekund.
+
+**Krav:**
+
+- En original som står i sjekksum-registeret (`processed/.source_hashes.json`), stoles på uten oppslag. Bare originaler som ikke står der, sjekkes og får sjekksum.
+- Unntak der en kjent original likevel sjekkes:
+  - Hentingsloggen fra Drive har en annen `md5` for filen enn da sjekksummen ble lagret (bildet er endret på Drive og hentet på nytt).
+  - Registeret mangler `md5` for en fil fra Drive (registre fra før denne endringen). Da sjekkes filen én gang, og `md5` lagres.
+  - Et zip-arkiv ble pakket ut på nytt i samme kjøring.
+- `--rescan` sjekker alle originalene som før.
+- Navngivingen og hva som konverteres, blir som før.
+- Dokumentasjon i `docs/bildescoring.md`.
+
+**Estimat:** 10–15 minutter.
+
+**Berørte filer:** `scripts/process_images.py`, `docs/bildescoring.md`
+
+**Løsning (2026-12-07):**
+
+- `scripts/process_images.py`: `_cached_sha256` bruker den lagrede sjekksummen uten å se på filen når originalen står i registeret. Registeret lagrer nå også `md5` fra hentingsloggen for filer fra Drive (`[størrelse, endringstid, sha256, md5]`). Er `md5` i loggen en annen, eller mangler den i registeret, sjekkes filen som før. `extract_zips` sier fra om et arkiv ble pakket ut på nytt, og da sjekkes alle. Nytt flagg `--rescan` sjekker alle. Ny funksjon `load_drive_md5`. Docstringen er oppdatert.
+- `docs/bildescoring.md`: avsnitt om at kjente originaler ikke sjekkes, og om `--rescan`.
+- **Bakoverkompatibelt:** første kjøring etter endringen sjekker filene fra Drive én gang og lagrer `md5`. Den ble gjort på Windows (3203 behandlet før, 0 konvertert).
+- **Test:** i WSL tok `process_images.py --dry-run` 0,5 s, og med `--rescan` 7,5 s. Begge ga «3203 behandlet før, 0 nye». En fil fra Drive med endret `md5` blir sjekket (ett oppslag), og med samme `md5` ingen.
+
+**Tidsbruk:** 14:13–14:15, ca. 2 minutter.
+
+**Kobling:** T200 (fremdrift og sjekksum-cache i behandlingen), T192 (hentingen fra Drive og sjekksum-registeret).
+
+---
+
+### T204 `[~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
+
+**Kontekst:** Stokkene som er tatt ut av kjelleren og ligger igjen i bygget, skal klassifiseres for ombruk. Det henger sammen med ombrukskartleggingen (Enova) og SkatteFUNN-søknaden om konstruktivt ombruk av rundtømmer. Til det trengs bilder av stokkene som viser dimensjon og tilstand. Byggherren (2026-12-07): bildene av stokker skal gjennomgås, og det skal lages en oversikt. Bildene ligger spredt i mappene på Drive fra flere runder, og de fleste er ikke tatt for klassifisering.
+
+**Det som er kjent (2026-12-07):**
+
+- Bildebehandlingen (`score_all.py`) har merket 585 av 2 994 bilder med `log`, `tree trunk`, `stump`, `timber` eller `firewood` (RAM-taggene i `data/scores_ram.csv`). 29 av dem har også `ruler`. De fleste er fra januar 2023 (261) og oktober–desember 2026 (190).
+- Kristians far tok bilder av stokker med tommestokk 03.12.2026 (e-post 03.12). Det er 48 vedlegg `att.*.jpg` (46 unike) i «Kristian 2026 minilager», lastet opp 13:41–13:48. De mangler EXIF og har redusert oppløsning. E-posten sier 60 bilder.
+- Samme kveld kom 105 filer «Kopi av att.…» (51 unike) i samme mappe. Opphavet er ukjent, og noen viser stokker med tommestokk.
+- Kristian målte stokker 06.12.2026 kl. 10:45–10:47 (9 bilder, `IMG_6674`–).
+
+**Krav fra byggherren (2026-12-07):**
+
+- Hvert bilde av en stokk beskjæres (croppes) til stokken. Bildene som er beskåret, lagres som kopi i `temp/`.
+- Byggherren laster opp de beskårne bildene til Drive manuelt og gir lenken til mappa etterpå.
+- CSV-en lenker til Drive-versjonen av alle bilder, både originalen og den beskårne. Den lastes senere opp til Drive og gjøres om til Google Sheets.
+- Hvert mål har tre verdier:
+  - et anslag fra prosjektet (Claude), tydelig merket som anslag
+  - et verifisert mål fra Kristian
+  - et verifisert mål fra Ole Morten
+- Ingen mangelliste.
+
+**Plan:**
+
+1. **Klassene** (avklart 2026-12-07): ombruk klassifiseres som
+   - **N:** konstruktivt ombruk
+   - **O:** ombruk uten bærende funksjon
+   - **K:** kastes
+
+   I tillegg diameter og lengde. Tilstand og annet skrives i kommentaren.
+2. **Kandidater:** RAM-taggene og CLIP-score for «log» og «ruler» velger ut kandidatbildene. Ingen nye modeller trengs.
+3. **Gjennomgang:** kontaktark av kandidatene gjennomgås visuelt. Bilder som ikke viser stokker, tas ut.
+4. **Beskjæring:** ett beskåret bilde per stokk per bilde. Viser et bilde flere stokker, gir det ett beskåret bilde per stokk.
+   - Boksen bestemmes ved å se på bildet og lagres i `prosjektering/ombruk/crop_bokser.json` (x, y, bredde og høyde i originalen, per beskåret bilde), så beskjæringen kan gjøres på nytt.
+   - Et script beskjærer fra originalen i full oppløsning (`temp/bilder/extracted/`, HEIC gjort om til JPEG) med litt margin. Tommestokken tas med når den ligger på stokken.
+   - De beskårne bildene lagres i `temp/stokker_crop/` med originalens filnavn og et løpenummer per stokk i bildet (f.eks. `IMG_6674_1.jpg`), så de kan kobles til Drive-ID-en etter opplastingen.
+5. **Prosjektets anslag:** diameter, lengde og ombrukskategori anslås per beskåret bilde.
+   - Kommentaren sier hva anslaget bygger på (avlest tommestokk, anslått fra kjent mål i bildet, eller anslått uten referanse) og hvor sikkert det er.
+   - Kommentaren tar også med tilstand og andre merknader (samme stokk som i et annet bilde, dårlig lys o.l.).
+   - Anslaget er aldri et verifisert mål. Det er Kristian og Ole Morten som verifiserer.
+6. **Drive-lenker:**
+   - Originalene ligger allerede på Drive, og lenken lages av fil-ID-en i `temp/bilder/.drive_sync.json`. Det trengs ikke Drive-tilgang.
+   - De beskårne bildene får lenke når byggherren har lastet dem opp og gitt lenken til mappa. Å hente fil-ID-ene fra mappa krever tillatelse til Drive i den samtalen.
+7. **CSV-en:** én rad per beskåret bilde. Dato og tidspunkt ses fra originalen på Drive.
+
+**Kolonner i CSV-en** (avklart med byggherren 2026-12-07):
+
+| Kolonne | Innhold |
+|---|---|
+| `crop_drive` | Drive-lenke til det beskårne bildet |
+| `original_drive` | Drive-lenke til originalbildet |
+| `dato` | dato og klokkeslett bildet ble tatt (EXIF), ellers opplastingstiden på Drive (lagt til igjen 2026-12-07 for sortering) |
+| `demonteres_prosjekt` | ja / nei / usikker: om elementet skal tas ned i det hele tatt (anslag, lagt til 2026-12-07) |
+| `diameter_cm_prosjekt` | prosjektets anslag |
+| `lengde_cm_prosjekt` | prosjektets anslag (tom hvis stokken ikke er hel i bildet) |
+| `ombruk_prosjekt` | N, O eller K |
+| `kommentar_prosjekt` | grunnlag og sikkerhet for anslaget, tilstand og andre merknader |
+| `demonteres_kristian` | svar fra Kristian |
+| `diameter_cm_kristian` | verifisert av Kristian |
+| `lengde_cm_kristian` | verifisert av Kristian |
+| `ombruk_kristian` | N, O eller K |
+| `kommentar_kristian` | fritekst |
+| `demonteres_ole_morten` | svar fra Ole Morten |
+| `diameter_cm_ole_morten` | verifisert av Ole Morten |
+| `lengde_cm_ole_morten` | verifisert av Ole Morten |
+| `ombruk_ole_morten` | N, O eller K |
+| `kommentar_ole_morten` | fritekst |
+
+Kolonnene for Kristian og Ole Morten står tomme fra prosjektet.
+
+**Regler for løsningen:**
+
+- Prosjektets verdier er anslag, og kommentaren sier hva de bygger på og hvor sikre de er. Dette gjelder etter at koblingen mellom stolpebildene fra 06.12 måtte legges til side fordi den ikke kunne avgjøres sikkert fra bildene.
+- Avlesning og beskjæring gjøres på originalen i full oppløsning, ikke på de nedskalerte bildene i `processed/`.
+- Når bilder omtales i chatten, oppgis full sti.
+- Bildene ligger lokalt i `temp/bilder/`. Drive trengs bare for å hente ID-ene til de beskårne bildene etter opplastingen, eller hvis noe mangler lokalt, og krever da tillatelse.
+
+**Estimat:** 70–110 minutter:
+- utvalg: ca. 5
+- gjennomgang: 20–40
+- beskjæringsbokser og anslag: 35–50
+- CSV: ca. 10
+
+Til slutt kommer ca. 5 minutter for å legge inn Drive-lenkene når de beskårne bildene er lastet opp.
+
+**Utført 2026-12-07:**
+
+- **Script:** `scripts/stokker_bilder.py` med tre steg.
+  - `candidates` gir kandidatene og kontaktark i `temp/stokker/`.
+  - `crop` lager de beskårne bildene i `temp/stokker_crop/` fra originalen i full oppløsning.
+  - `csv` lager CSV-en.
+
+  Koblingen fra bildet til originalen og Drive-ID-en går gjennom registrene til bildebehandlingen (`processed/.source_hashes.json` og `.drive_sync.json`). Alle de 191 kandidatene hadde Drive-ID.
+- **Utvalget:** 191 kandidater fra 01.10.2026 og utover er gjennomgått på kontaktark. De fleste er oversiktsbilder, stabler av kappet ved eller containere, der enkeltstokker ikke kan skilles ut.
+- **Beskåret:** 13 bilder av ca. 11 stokker fra 10 originalbilder. Åtte har tommestokk over enden (Kristian 06.12, Kristians far 03.12, ett «Kopi av»-bilde), og fem er anslått uten tommestokk.
+- **Anslag:**
+  - Diameter 21–30 cm, lest av tommestokken der den finnes (middels sikkerhet). Uten tommestokk er diameteren anslått ved sammenligning (lav sikkerhet).
+  - Lengden er tom for alle, fordi ingen bilder viser hele stokken med mål.
+  - Ombruk: 3 N, 9 O, 1 K. Alle har lav sikkerhet.
+  - Samme stokk (den med sprekk i enden) står i tre bilder, og det står i kommentaren.
+- **Filer:** `prosjektering/ombruk/stokker.json` (kilden), `stokker_bilder.csv` (13 rader, UTF-8 med BOM, så Google Sheets og Excel leser æøå) og `README.md`. `docs/referanse.md` og `docs/mappestruktur.md` er oppdatert.
+- **Gjenstår:**
+  - Byggherren laster opp `temp/stokker_crop/` til Drive og gir lenken til mappa.
+  - Deretter føres `crop_drive_id` inn i `stokker.json`, og `csv` kjøres på nytt. Det krever tillatelse til Drive for å hente ID-ene.
+  - Kolonnene for Kristian og Ole Morten fylles ut i Google Sheets.
+- **Ikke beskåret:**
+  - stablene med lange stokker langs laftveggen og ved
+  - bildene der tommestokken ligger langs en stabel
+  - stokkene som ligger i bygget, på murtoppen
+
+**Tidsbruk:** 15:10–15:14 etter klokka (`date`), ca. 6 minutter for scriptet, gjennomgangen, beskjæringen og CSV-en.
+
+**Gjenåpnet 2026-12-07 (byggherren):** første runde var feil tolket. Utvalget ble snevret inn til bilder fra 01.10.2026 uten at det ble sagt fra, og stokker i stabler ble hoppet over. Riktig omfang er alle bildene og alle stokker, bjelker og annet tømmer i hvert bilde. Ingenting skal kuttes, det gjør byggherren selv.
+
+Ny gjennomgang av de 1 905 bildene som bildebehandlingen har merket med tømmer (`log`, `tree trunk`, `stump`, `timber`, `firewood`, `beam`, `lumber`, `plank`, `wood`, `wooden`, `board`):
+
+- **Rekkefølge:** ett bilde om gangen, nyeste først. Bilder uten dato kommer sist. Rekkefølgen står i `temp/stokker/kandidater.csv`, lagd med `candidates --all-timber --newest-first`.
+- **Hvert bilde:** alle stokker og bjelker som kan skilles ut, beskjæres. Radene legges til i CSV-en, så byggherren kan se på ett og ett bilde underveis.
+- **Lenker:** `crop_drive` lenker midlertidig til det beskårne bildet i `temp/stokker_crop/` (`file:///…`) til bildene er lastet opp til Drive.
+- **Første runde:** de 13 radene er tatt vare på i scratchpad og byttes ut med den nye gjennomgangen.
+- **Oppgaven holdes åpen** til byggherren avgjør videre framgangsmåte.
+
+**Estimat (andre runde):** ca. 2 timer for 1 905 bilder, med ferdig ca. 18:15. Dette ble gitt underveis da byggherren spurte om ETA.
+
+**Utført 2026-12-07 (andre runde):**
+
+- **Gjennomgang:** alle 1 905 bildene er gjennomgått, 20 om gangen på kontaktark. Boksene er satt med rutenett på originalen der det trengtes. 1 677 bilder har tømmer og har gitt 3 120 rader. 228 bilder har ikke tømmer. Fordelingen av demonteres og ombruk står i `prosjektering/ombruk/README.md`.
+- **Kolonnene `demonteres_*` og `dato`** ble lagt til underveis etter ønske fra byggherren. Elementer som står i bygget, har fått «nei». Løse stokker har fått «ja». Kjelleren og åpnede gulv har fått «usikker».
+- **Dubletter:**
+  - Serie- og HDR-kopier fra samme sekund er merket i kommentaren.
+  - Bildene fra 2022 som finnes med to datoer, er merket som mulige dubletter.
+  - `scripts/stokker_bilder.py` har fått kommandoen `duplicates`. Den skriver `prosjektering/ombruk/dubletter.csv` (2 308 rader, 1 203 «slett?») til opprydding på Drive.
+- **Feil som er rettet ved slutten:**
+  - **Ulike bilder med samme filnavn ga samme beskårne fil.** Det var 643 rader, der filnavnet kolliderte i ulike mapper, for eksempel `extracted/bilder2/processed/`. Filnavnet har nå bildenummeret først (`<nr>_<navn>_<n>.jpg`). De eksisterende filene er omdøpt, og de manglende er beskåret. Kontroll av 1 346 filer (alle kolliderende og et utvalg av resten) mot boksene ga ingen avvik.
+  - **Tre rader hadde dato i stedet for ja/nei/usikker i `demonteres`.** De er rettet.
+- **Gjenstår:**
+  - Byggherren laster opp `temp/stokker_crop/` (3 120 filer) til Drive og gir lenken.
+  - Deretter føres `crop_drive_id` inn, noe som krever tillatelse til Drive.
+  - Kristian og Ole Morten fyller ut sine kolonner.
+
+**Identiske kopier tatt ut (2026-12-07, byggherren: «de må slettes fra driven»):**
+
+- **Omfang:** 130 filer på Drive har samme md5 som en annen fil. Ingen av dem stod dobbelt i stokker-CSV-en.
+- **Lenker:** 84 rader lenket til en kopi og har fått lenken flyttet til kopien som beholdes. Ingen rader er fjernet.
+- **`prosjektering/ombruk/slettes_drive.csv`:** her står kopiene med lenke til kopien som beholdes. `duplicates` og koblingen til originalene i `scripts/stokker_bilder.py` hopper over disse filene. `dubletter.csv` har nå 2 100 rader.
+- **Sletting på Drive:** dette er ikke gjort, fordi tokenet i `secrets/token.json` bare har lesetilgang (`drive.readonly`). Byggherren sletter selv fra lista eller gir en token med skrivetilgang.
+
+Estimat ca. 2 minutter. Tidsbruk 18:14–18:16.
+
+**Sletting på Drive (2026-12-07 21:47–21:52):** byggherren ga skrivetilgang via en egen token, `secrets/token_write.json`, med scope `drive`. Lesetokenet er ikke endret.
+
+- **Prøvekjøring mot Drive:**
+  - 96 av de 130 hadde lik md5 og en kopi som beholdes og finnes. De er flyttet til papirkurven, der de kan gjenopprettes i 30 dager.
+  - 34 ble holdt tilbake, fordi kopien som skulle beholdes, allerede lå i papirkurven. Det gjelder 17 grupper i «Kristian 2026 minilager», der hver har originalen `att.…`/UUID og to kopier «Kopi av …».
+- **Lenker:** 14 rader i `stokker.json` lenket til en slik original. Lenkene er flyttet til «Kopi av X» uten suffiks.
+- **Status:** kolonnen `slettet` i `slettes_drive.csv` viser status per fil.
+- **De 17 «Kopi av X_suffiks»** (byggherren 2026-12-07): kontrollert på nytt og lagt i papirkurven kl. 22:43. «Kopi av X» beholdes. De 17 originalene som allerede lå i papirkurven, er ført inn i lista, så `duplicates` ikke parer dem med kopiene. `deleted_ids()` regner ikke rader merket «beholdes» som slettet.
+- **Resultat:** 113 filer er lagt i papirkurven. `dubletter.csv` har 2 100 rader, alle fra samme tidspunkt. Ingen rader i stokker-CSV-en lenker til filer i papirkurven.
+- **Skrivetokenet** `secrets/token_write.json` blir liggende etter ønske fra byggherren.
+
+**Tidsbruk (andre runde):** 15:26–17:31 etter klokka (`date`), ca. 2 timer. Arbeidet ble avbrutt flere ganger:
+- da kolonnene `demonteres` og `dato` ble lagt til
+- da byggherren spurte om ETA og ba om en dublettfil
+- da samtalen ble komprimert
+
+Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten tok ca. 3 minutter.
+
+**Berørte filer:**
+- CSV-en `prosjektering/ombruk/stokker_bilder.csv` (stedet avklart med byggherren 2026-12-07)
+- `prosjektering/ombruk/stokker.json` (boksene og anslagene; erstattet den planlagte `crop_bokser.json`)
+- `prosjektering/ombruk/dubletter.csv`
+- en kort `prosjektering/ombruk/README.md` med klasser, kolonner og hvordan bildene lages
+- et script i `scripts/` for utvalg, kontaktark og beskjæring
+- de beskårne bildene i `temp/stokker_crop/`, ikke i git (lages av scriptet fra `crop_bokser.json`)
+
+**Kobling:** T197.44 (kartlegging av tømmeret som er igjen i bygget), T144 (SkatteFUNN, ombruk av rundtømmer), T22 og T98 (Enova ombrukskartlegging).
+
+### T205 `[~]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive (venter på ja til ekte kjøring)
+
+**Kontekst:** To ting ble fjernet fra Drive 2026-12-07:
+
+1. **Mappa `processed`** i bilder2, slettet av byggherren.
+   - **Innhold:** 1 256 bilder som en tidlig versjon av bildebehandlingen hadde nedskalert. De ble lastet opp for å slippe å behandle dem på nytt på en annen maskin. De skulle ikke ha ligget i en mappe som pipelinen henter fra.
+   - **Hvorfor de ble egne bilder:** de er nedskalert og har derfor en annen sjekksum enn originalene. Bildebehandlingen ga dem egne navn, vanligvis originalens navn med løpenummer (`20230112_101228_001.jpg`).
+   - **Hvordan de finnes lokalt:** i `temp/bilder/.drive_sync.json` har de en sti som inneholder `/processed/` under `extracted/bilder2/`. Navnet i `processed/` finnes via `temp/bilder/processed/.source_hashes.json` (`by_path` → sjekksum → `by_hash`).
+2. **113 identiske kopier (samme md5),** lagt i papirkurven under oversikten over tømmerbildene. Det ble gjort med en egen token med skrivetilgang, `secrets/token_write.json`. Den vanlige `secrets/token.json` har bare lesetilgang og er nok for denne oppgaven.
+   - Lista over kopiene er `prosjektering/ombruk/slettes_drive.csv`. Kolonnen `slettet` viser status per fil:
+     - 113 er lagt i papirkurven
+     - 17 er beholdt, fordi originalen allerede lå i papirkurven
+     - 17 originaler lå allerede i papirkurven, lagt der av andre enn prosjektet
+   - `scripts/stokker_bilder.py` (`deleted_ids()`) hopper midlertidig over disse filene. Når pipelinen selv håndterer sletting, kan den løsningen fjernes.
+
+Pipelinen fanger ikke opp noe av dette:
+
+- `fetch_images.py` henter bare filer som er nye eller endret siden forrige henting. `--full` skriver `GONE`, men fjerner ingenting.
+- `process_images.py` behandler det som ligger i `extracted/`. Originalen blir liggende, og dermed blir bildet i `processed/` værende.
+- `score_auto`, `score_ram` og `score_clip` legger bare til rader. `calibrate_combined` og `build_scores` tar med alt.
+- Zip-fila `drive-download-20261006T214929Z-1-001.zip` pakkes ut på nytt i `extracted/` og kan bringe slettede bilder tilbake.
+
+Følgene (2026-12-07):
+- De 1 256 kopiene står fortsatt som egne bilder i `processed/` og i alle score-CSV-ene.
+- 1 132 rader i `prosjektering/ombruk/stokker_bilder.csv` kommer fra dem. Det er 667 bilder.
+  - 554 av bildene har en original med samme tidspunkt, og den har egne rader i 553 tilfeller.
+  - 113 bilder har ingen original med samme tidspunkt. De fleste er bildene datert 11.11.2022, som trolig har fått en annen dato enn originalene fra 08.12 og 16.11.2022.
+- 1 042 rader i `prosjektering/ombruk/dubletter.csv` peker på dem.
+- I oversikten over tømmerbildene er bilder med løpenummer kommentert som «Dublett eller samme motiv som bildet før», med serie- eller HDR-kopier som forklaring. For de fleste er forklaringen feil, fordi de er kopier fra den slettede mappa.
+
+Byggherren: det skal holde å kjøre `score_all` på nytt, og det skal støttes at bilder slettes, fordi feil bilder kan havne på Drive igjen. En engangsopprydding (å fjerne radene for hånd) er ikke nok.
+
+**Mål:** `uv run scripts/score_all.py --fetch` gir riktig tilstand etter at bilder er slettet, lagt i papirkurven, flyttet eller gjenopprettet på Drive.
+
+**Løsning (forslag, diskutert med byggherren 2026-12-08):**
+
+1. **Henting:** hver kjøring lister alle fil-ID-ene i mappene. Det er noen få kall mot API-et. Filinnholdet hentes fortsatt bare for nye og endrede filer.
+   - **Borte** (slettet eller i papirkurven): fjernes fra `.drive_sync.json`, og den lokale originalen flyttes til `temp/bilder/removed/<dato>/`.
+   - **Flyttet** (samme ID, ny sti): stien oppdateres, og filen regnes verken som slettet eller ny.
+2. **Behandlingen:** et navn i `processed/` som ingen gjenværende original har sjekksummen til, fjernes.
+   - Navnet pensjoneres og gis aldri til et annet bilde. Navnene står i `stokker.json` og notater.
+   - Et gjenopprettet bilde får samme navn igjen.
+3. **Scoringen:** en felles funksjon fjerner rader i `scores_auto/ram/clip.csv` for bilder som ikke finnes. Den kalles først i hvert steg. Manuelle scorer (`scores_manual.csv`) flyttes til en arkivfil og slettes ikke.
+4. **Zip-fila:** sjekk med sjekksum om alt i den også hentes fra Drive. Pensjoner den i så fall. Ellers dokumenteres den som en kilde som ikke kan slette.
+5. **Referanser utenfor pipelinen:**
+   - `score_all` avslutter med en sjekk som lister referanser i repoet (`.md`, `.json`, `.csv`) til bilder som ikke finnes lenger.
+   - `stokker_bilder.py` utelater rader for slettede bilder i CSV-en, men beholder dem i `stokker.json` med en merknad, så svar fra Kristian og Ole Morten ikke går tapt.
+
+**Sikringer:**
+
+- Det slettes bare når listingen av Drive gikk uten feil.
+- Terskel: forsvinner mer enn ca. 50 filer eller 10 % i én kjøring, stopper scriptet og krever `--confirm-removals`.
+- Karantene i stedet for sletting, lokalt og for manuelle scorer.
+- `--dry-run` gjennom hele kjeden.
+
+**Testplan:**
+
+0. **Testbarhet:**
+   - Miljøvariabel (f.eks. `FG30_CONFIG`) for en annen `config.json` med `bilder_dir` og et nytt felt `data_dir`, så hele pipelinen kan kjøres i en sandkasse.
+   - Hentingen deles i «list Drive» og «avstem mot loggen», så tester kan gi inn en falsk listing.
+1. **Enhetstester** i `tests/` med `uv run --with pytest`, uten bilder og uten Drive:
+   - avstemming mot loggen: ny, endret, flyttet eller borte
+   - opprydding i `processed/` med pensjonerte navn
+   - opprydding i scoring med arkiv for manuelle scorer
+   - terskel
+2. **Hele kjeden i sandkasse** med ca. 10 testbilder laget med Pillow (EXIF-dato, to i samme sekund) og falsk listing:
+   - a. utgangspunkt
+   - b. 2 slettet: karantene, borte fra `processed/` og scoring, resten byte-likt
+   - c. 1 flyttet: samme navn, ingen ny scoring
+   - d. slettet bilde gjenopprettet: samme navn
+   - e. nytt bilde i samme sekund som et pensjonert navn: nytt løpenummer
+   - f. listingen feiler: ingenting slettes, og kjøringen avslutter med feil
+   - g. 60 % borte: stopper, og går gjennom med `--confirm-removals`
+   - h. to like kjøringer: den andre endrer ingenting
+   - i. `--dry-run`: ingen endringer
+   - j. bilde som også ligger i zip-fila
+3. **Ekte data på en kopi** av `temp/bilder` og `data/`. Sjekk størrelsen først.
+   - **Prøvekjøring** mot Drive med `--fetch --dry-run`. Den krever tillatelse til Drive i samtalen, se CLAUDE.md. Forventet:
+     - de 1 256 filene i `bilder2/processed`
+     - de 113 kopiene og de 17 originalene i papirkurven (se `slettes_drive.csv`)
+     - eventuelt filer byggherren har slettet senere
+
+     Alt annet undersøkes før videre kjøring. Terskelen skal slå inn.
+   - **Ekte kjøring på kopien,** sammenlignet med de ekte dataene: nøyaktig de forventede navnene fjernet, og bare deres rader borte i score-CSV-ene.
+4. **Ekte kjøring:** først etter at byggherren har sett rapporten fra kopien og sagt ja. Kjør deretter `score_all` en gang til og sjekk at ingenting endres.
+
+**Usikkert:**
+- om scoringsmodellene laster uten problemer med en annen datamappe
+- om kopien av `temp/bilder` er praktisk stor nok til lag 3
+
+**Estimat:** 3,5–4,5 timer:
+- henting: 45–60 min
+- behandling: 30–45 min
+- scoring: ca. 30 min
+- referansesjekk og `stokker_bilder.py`: 20–30 min
+- zip-fila: ca. 15 min
+- testbarhet og tester: ca. 60 min
+- dokumentasjon: ca. 15 min
+
+Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 timer pluss tester.
+
+**Berørte filer:**
+- `scripts/config.py`, `scripts/fetch_images.py`, `scripts/process_images.py`
+- `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/score_all.py`
+- `scripts/stokker_bilder.py`
+- ny `tests/`
+- `docs/bildescoring.md`, `docs/referanse.md`, `README.md`
+- `data/scores_*.csv` endres ved første ekte kjøring
+
+**Etterarbeid i oversikten over tømmerbildene** (gjøres når pipelinen er ferdig):
+- Rett kommentarene på radene fra den slettede mappa.
+- Lag `stokker_bilder.csv` og `dubletter.csv` på nytt.
+- Rydd i `temp/stokker_crop/`.
+
+**Kobling:** T200 og T203 (bildescoringens steg og sjekk av originaler), T204 (stokker-CSV-en og dublettlista som peker på de slettede bildene).
+
+**Løsning (2026-12-08), punkt 1–5 i løsningsforslaget med sikringene, lag 0–3 i testplanen:**
+
+- **Henting** (`scripts/fetch_images.py`): hver kjøring lister alle filene i mappene og avstemmer mot henteloggen. Listingen og avstemmingen er skilt: `reconcile()` er en ren funksjon, og miljøvariabelen `FG30_FAKE_DRIVE` gir en falsk listing.
+  - **Ny eller endret:** hentes.
+  - **Flyttet eller omdøpt:** flyttes lokalt.
+  - **Borte:** tas ut av loggen og flyttes til `temp/bilder/removed/<dato>/`.
+  - **Flytting mellom mappene** regnes som flyttet.
+  - **Startdato:** startdatoen per mappe lagres i loggen (`start`), så nye filer eldre enn den fortsatt ikke hentes, også etter at zip-fila er pensjonert. `--full` er ikke lenger nødvendig (godtas fortsatt).
+- **Behandlingen** (`scripts/process_images.py`): et navn uten gjenværende original med samme sjekksum pensjoneres. Bildet flyttes til `removed/<dato>/processed/`, og navnet føres under `retired` i `.source_hashes.json`. `by_hash` beholder koblingen, så navnet aldri gis bort, og et gjenopprettet bilde får samme navn og konverteres på nytt. `--retire-local-copies` flytter lokale originaler og zip-arkiv der alt innholdet også ligger på Drive.
+- **Scoringen:** `prune_scores()` i ny `scripts/removals.py` kalles først i `score_auto.py`, `score_ram.py` og `score_clip.py`. Manuelle scorer flyttes til `data/scores_manual_archive.csv`. Linjeskift i CSV-ene bevares, så rader som ikke røres, er byte-like.
+- **Sikringer** (`removals.py`):
+  - Det fjernes ingenting når listingen feiler.
+  - Med `--folder` fjernes ingenting.
+  - Terskel: over 50 eller over 10 % (og over 5) stopper med kode 3 til kjøringen får `--confirm-removals`.
+  - Karantene i stedet for sletting, og logg i `removed/removed.json`.
+  - `--dry-run` og `--confirm-removals` sendes gjennom `score_all.py`.
+- **Referanser:** ny `scripts/check_image_refs.py` kjøres sist i `score_all.py`. Den lister `.md`-, `.json`- og `.csv`-filer i repoet som nevner et pensjonert navn eller en fjernet Drive-ID.
+- **`stokker_bilder.py`:** bruker `config.py`. Unntaket for slettelista er fjernet, fordi henteloggen ikke lenger har de slettede filene. `csv` setter feltet `fjernet` på stokker med pensjonert bilde i `stokker.json`, utelater dem i CSV-en og lenker om til en beholdt kopi når originalen er fjernet.
+- **Testbarhet:** `FG30_CONFIG` peker på en annen `config.json`, med nytt felt `data_dir`. Alle steg leser datamappen fra `config.py`.
+- **Feilretting:** `score_all.py` skriver nå UTF-8. Før stoppet kjøringen med `UnicodeEncodeError` når utskriften gikk til fil på Windows.
+
+**Zip-fila:** alle 32 bildene i den ligger også på Drive (lik md5). Det samme gjelder de 154 løse filene øverst i `extracted/`. Ingen av dem gir egne navn. De kan pensjoneres med `process_images.py --retire-local-copies`. Det er ikke gjort ennå.
+
+**Tester:**
+
+- **Enhetstester:** 24, alle grønne. Ligger i `tests/` og kjøres med `uv run --with pytest --with pillow pytest tests`.
+- **Kjedetest** (`tests/test_chain.py`): scenario a–j med 30 testbilder og de ekte modellene. Kjøres med `FG30_CHAIN=1`.
+
+**Prøvekjøring mot Drive på en kopi** (`temp/t205_kopi/`, 7,6 GB):
+
+- **Fjernet:** 1 386 filer. Det er nøyaktig de 1 256 i `bilder2/processed`, de 113 kopiene og de 17 originalene som allerede lå i papirkurven. Terskelen slo inn.
+- **Flyttet:** 21 filer fra «Kristian 2026 minilager» til «Sorterte bilder OM» på Drive. De flyttes lokalt og beholder navnet.
+- **Ikke hentet:** 211 filer i `bilder2` (HRP AS/Mats, SAAHA, Rambøll, lastet opp desember 2023). De er eldre enn startdatoen, er aldri hentet før og finnes ikke lokalt. Det er uendret oppførsel.
+
+**Ekte kjøring på kopien,** sammenlignet med de ekte dataene:
+
+- **Navn:** nøyaktig de 1 256 forventede navnene er pensjonert og flyttet til karantene.
+- **Score-CSV-ene:** `scores_auto`, `scores_ram`, `scores_clip` og `scores_manual` er lik de ekte minus radene for disse navnene, linje for linje.
+- **Manuelle scorer:** 145 er arkivert. Kalibreringen går fra 455 til 387 manuelt vurderte bilder (R² 0,689). Resten av de 145 radene hadde ingen score.
+- **Totalscoren** har 1 738 bilder.
+- **Andre kjøring:** endret ingenting.
+- **Stokkene:** 1 132 stokk-rader fra 667 bilder ville blitt tatt ut av `stokker_bilder.csv`, som i konteksten over.
+- **Referanser:** referansesjekken fant 5 755 referanser i 9 filer, de fleste i `prosjektering/ombruk/`. Treffene i leveransene (KMF, BYA, UNI) gjelder kopier i `bilder/` i repoet og påvirkes ikke.
+
+**Gjenstår:**
+
+- **Ekte kjøring:** `uv run scripts/score_all.py --fetch --confirm-removals`. Den gjøres først når byggherren har sagt ja, og deretter en gang til uten endringer.
+- **Lokale kopier:** eventuelt `uv run scripts/process_images.py --retire-local-copies`.
+- **Kopien:** `temp/t205_kopi/` kan slettes etterpå.
+- **Etterarbeidet** i oversikten over tømmerbildene (over).
+
+**Berørte filer (faktisk):**
+
+- **Endret:** `scripts/config.py`, `scripts/fetch_images.py`, `scripts/process_images.py`, `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/build_scores.py`, `scripts/scoring_state.py`, `scripts/score_all.py` og `scripts/stokker_bilder.py`.
+- **Nye:** `scripts/removals.py`, `scripts/check_image_refs.py`, `tests/conftest.py`, `tests/test_fetch_reconcile.py`, `tests/test_removals.py`, `tests/test_process_retire.py` og `tests/test_chain.py`.
+- **Dokumentasjon:** `docs/bildescoring.md`, `docs/referanse.md` og `README.md`.
+- **Data:** `data/` er ikke endret. Det skjer ved den ekte kjøringen.
+
+**Tidsbruk:** start 09:53 og slutt 10:10 etter klokka (`date`). Det er mye kortere enn estimatet på 3,5–4,5 timer, og det er klokkeslettene som står her. Kjedetesten ble kjørt tre ganger: de to første stoppet på feil i selve testen (rekkefølgen av to bilder fra samme sekund og koding av utskrift). Feilene ble rettet, og tredje kjøring gikk gjennom (alle scenarioene a–j, ca. 2 minutter). En kort melding fra brukeren underveis ble besvart uten å stoppe arbeidet.

@@ -9,9 +9,29 @@ uv run scripts/fetch_images.py --dry-run   # vis hva som hentes
 uv run scripts/fetch_images.py             # hent
 ```
 
-Drive-mappene står i `config.json` under `drive_folders`. Mappe nummer N i listen hentes, med undermapper, til `temp/bilder/extracted/bilder<N>/`. Nye mapper legges til **sist** i listen, ellers skifter etikettene. Bare bildefiler hentes. Henteloggen `temp/bilder/.drive_sync.json` husker siste hentetidspunkt per mappe, så neste kjøring bare henter det som er lastet opp eller endret på Drive siden sist. Første gang (tom logg) er startdatoen nedlastingstidspunktet i navnet på nyeste `drive-download-*.zip` i `temp/bilder/`, minus 28 dager. Flagg: `--since YYYY-MM-DD` (overstyr startdato), `--folder bilder1`, `--force`, `--full` (list alt og meld filer fjernet fra Drive som `GONE`; lokale filer slettes aldri). Innlogging: se [oppsett.md § 1.2](oppsett.md#12-bildescoring).
+Drive-mappene står i `config.json` under `drive_folders`. Mappe nummer N i listen speiles, med undermapper, til `temp/bilder/extracted/bilder<N>/`. Nye mapper legges til **sist** i listen, ellers skifter etikettene. Bare bildefiler hentes. Hver kjøring lister alle filene i mappene (noen få kall mot Drive) og sammenligner med henteloggen `temp/bilder/.drive_sync.json`. Nye og endrede filer (ny `md5`) hentes. En fil som er flyttet eller omdøpt på Drive, flyttes lokalt og hentes ikke på nytt. En fil som er borte fra Drive, fjernes, se [Bilder som fjernes fra Drive](#bilder-som-fjernes-fra-drive). Nye filer som er lastet opp og endret før mappens startdato, hentes ikke. Startdatoen er nedlastingstidspunktet i navnet på nyeste `drive-download-*.zip` i `temp/bilder/` minus 28 dager, og den lagres i loggen første gang. Flagg: `--since YYYY-MM-DD` (overstyr startdatoen), `--folder bilder1` (bare én mappe, uten fjerning), `--force`, `--confirm-removals`. Innlogging: se [oppsett.md § 1.2](oppsett.md#12-bildescoring).
 
-Zip-arkiver lagt manuelt i `temp/bilder/` behandles fortsatt som før.
+Zip-arkiver lagt manuelt i `temp/bilder/` behandles fortsatt, men et bilde som bare ligger i en zip eller som løs fil i `extracted/`, kan ikke fjernes via Drive. `process_images.py --retire-local-copies` flytter slike lokale kopier til `removed/` når innholdet også ligger på Drive.
+
+## Bilder som fjernes fra Drive
+
+Et bilde som slettes, legges i papirkurven eller flyttes ut av mappene på Drive, fjernes fra hele kjeden ved neste `score_all.py --fetch`. Ingenting slettes. Alt flyttes til karantene:
+
+1. **Henting:** originalen tas ut av henteloggen og flyttes til `temp/bilder/removed/<dato>/extracted/...`.
+2. **Behandling:** finnes ingen annen original med samme sjekksum, pensjoneres navnet i `processed/`. Bildet flyttes til `removed/<dato>/processed/`. Navnet står under `retired` i `.source_hashes.json` og gis aldri til et annet bilde. Kommer bildet tilbake på Drive, får det samme navn igjen. Et nytt bilde fra samme sekund får neste løpenummer. Ligger det en identisk kopi igjen (for eksempel i en annen mappe), beholdes bildet.
+3. **Scoring:** `score_auto.py`, `score_ram.py` og `score_clip.py` fjerner først radene for bilder som ikke finnes i `processed/`. Manuelle scorer flyttes til `data/scores_manual_archive.csv`. Kalibreringen og totalscoren kjøres deretter på nytt automatisk, fordi CSV-ene er endret.
+4. **Referanser:** til slutt lister `check_image_refs.py` filer i repoet (`.md`, `.json`, `.csv`) som nevner et fjernet bilde ved navn eller Drive-ID. `--verbose` viser hver linje.
+
+Alt som fjernes, logges i `temp/bilder/removed/removed.json`.
+
+**Sikringer:**
+
+- Feiler listingen av en mappe, avslutter hentingen med feil uten å endre noe, og `score_all.py` stopper.
+- Med `--folder` fjernes ingenting, fordi en fil kan være flyttet til en annen mappe.
+- Forsvinner mer enn 50 bilder, eller mer enn 10 % (og flere enn 5), i ett steg, stopper steget med kode 3. Se på lista, og kjør `score_all.py --fetch --confirm-removals` hvis det er riktig.
+- `score_all.py --fetch --dry-run` viser hva som ville skjedd, uten å endre noe. Hvert steg ser da bare det som ligger lokalt, så behandlingen og scoringen viser ikke virkningen av fjerningene i hentingen.
+
+`stokker_bilder.py csv` utelater rader for bilder med pensjonert navn i `stokker_bilder.csv`, men beholder dem i `stokker.json` med feltet `fjernet`. En stokk der originalen ble fjernet mens en identisk kopi ble beholdt, lenkes til kopien.
 
 Alle scriptene kjøres med `uv run scripts/<navn>.py`, likt på Windows (Git Bash) og Linux/WSL2. Ingen venv skal aktiveres: avhengighetene står i headeren øverst i hvert script (se [oppsett.md § 1.2 b](oppsett.md#12-bildescoring)).
 
@@ -40,7 +60,7 @@ Hvert steg ser selv om det har noe å gjøre, og avslutter med en gang hvis ikke
 - **Bilder:** behandling, råscore, RAM og CLIP kjenner igjen bilder de har håndtert før (sjekksum av originalen, filnavn i CSV-ene), og laster ikke PyTorch eller modellene når det ikke er noe nytt.
 - **Manuelle vurderinger:** kalibreringen og totalscoren lagrer sjekksummen av filene de leser i `data/scoring_state.json`. Er `scores_manual.csv` (eller en annen av filene) endret siden sist, kjøres de automatisk. Ingenting må gjøres for hånd. `--force` kjører dem uansett.
 
-Stegene er: `process_images.py` → `score_auto.py` → `score_ram.py` → `score_clip.py` → `calibrate_combined.py` → `build_scores.py`.
+Stegene er: (`fetch_images.py` →) `process_images.py` → `score_auto.py` → `score_ram.py` → `score_clip.py` → `calibrate_combined.py` → `build_scores.py` → `check_image_refs.py`. `--dry-run` og `--confirm-removals` sendes videre til stegene som kan fjerne noe, se [Bilder som fjernes fra Drive](#bilder-som-fjernes-fra-drive).
 
 ## Enkeltsteg
 
@@ -53,7 +73,7 @@ uv run scripts/process_images.py
 uv run scripts/process_images.py --dry-run  # vis hva som ville blitt konvertert
 ```
 
-Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Steg 3 i utskriften finner ut hvilke originaler som er nye (fremdrift per 250 bilder), og skriver antall kjente og nye før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)` per bilde. `--verbose` viser én `SKIP`-linje per kjent original. Antallet originaler kan være høyere enn antallet bilder i `processed/`, fordi samme bilde kan ligge flere steder (for eksempel både i en zip og fra Drive); utskriften sier hvor mange slike kopier det er. Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
+Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Steg 3 i utskriften finner ut hvilke originaler som er nye (fremdrift per 250 bilder), og skriver antall kjente og nye før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)` per bilde. `--verbose` viser én `SKIP`-linje per kjent original. En original som står i sjekksum-registeret, brukes uten å se på filen, så sjekken går raskt også i WSL mot `/mnt/c`. Unntak: hentingsloggen fra Drive har ny `md5` for filen (bildet er endret på Drive), eller et zip-arkiv ble pakket ut på nytt. `--rescan` sjekker størrelse og endringstid for alle originalene, for eksempel etter at noe er endret for hånd i `extracted/`. Antallet originaler kan være høyere enn antallet bilder i `processed/`, fordi samme bilde kan ligge flere steder (for eksempel både i en zip og fra Drive); utskriften sier hvor mange slike kopier det er. Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
 
 Navngiving er stabil: `processed/.source_hashes.json` kobler sjekksummen til hver original med filnavnet i `processed/`, så en original som er behandlet før, hoppes over. Nye bilder i samme sekund som et eksisterende får neste ledige løpenummer, og nye bilder uten dato får neste ledige `UNPARSABLE_DATE`-nummer. Dato leses fra EXIF (Pillow, deretter ImageMagick for HEIC), ellers fra zip-metadata eller Drive. Begrensning: sjekksummen kan bare sammenlignes mellom originaler. Et gammelt bilde der originalen ikke lenger ligger i `extracted/`, og som hentes på nytt (f.eks. med eldre `--since`), kan bli dobbelt hvis det har løpenummer eller mangler dato.
 
@@ -64,7 +84,7 @@ uv run scripts/score_auto.py
 uv run scripts/score_auto.py --limit 10  # test
 ```
 
-Skriver råscorer til `scores_auto.csv`. Append-only og idempotent. MUSIQ tar 1–3 sek/bilde.
+Skriver råscorer til `scores_auto.csv`. Idempotent. Fjerner først rader for bilder som ikke finnes i `processed/` lenger, og flytter manuelle scorer for dem til `scores_manual_archive.csv`. MUSIQ tar 1–3 sek/bilde.
 
 **3. Tag bilder med RAM**
 
@@ -146,3 +166,14 @@ uv run scripts/scoring/musiq.py <bildefil>
 ```
 
 Viser råscore og normalisert score (fra `scores_total.csv`) for ett bilde.
+
+## Tester
+
+```bash
+uv run --with pytest --with pillow pytest tests                       # enhetstester, under ett sekund
+FG30_CHAIN=1 uv run --with pytest --with pillow pytest tests/test_chain.py -s   # hele kjeden, flere minutter
+```
+
+Testene bruker aldri `temp/bilder`, `data/` eller Drive. `FG30_CONFIG` peker på en `config.json` i en midlertidig mappe (`bilder_dir`, `data_dir`), og `FG30_FAKE_DRIVE` gir hentingen en falsk listing. Enhetstestene dekker avstemmingen mot henteloggen, pensjonering av navn, opprydding i score-CSV-ene og terskelen. Kjedetesten kjører `score_all.py` med de ekte modellene på 30 testbilder: sletting, flytting, gjenoppretting, nytt bilde i samme sekund, listing som feiler, `--dry-run`, zip-fil, terskel og to like kjøringer på rad. Den krever ImageMagick.
+
+Samme oppsett kan kjøre pipelinen mot en kopi av ekte data: lag en `config.json` med `bilder_dir` og `data_dir` til kopien, og kjør med `FG30_CONFIG=<sti> uv run scripts/score_all.py --fetch --dry-run`.

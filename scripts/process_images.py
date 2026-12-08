@@ -21,12 +21,26 @@ et annet bilde. Kjente begrensninger: et gammelt bilde der originalen ikke
 lenger ligger i extracted/, og som lastes ned på nytt, kan bli dobbelt hvis det
 har løpenummer eller mangler dato.
 
-Kjøres fra prosjektmappen (uv lager eget miljø med Pillow):
-    uv run scripts/process_images.py [--dry-run] [--verbose]
---verbose viser én SKIP-linje per original som er behandlet før.
+Når en original er borte fra extracted/ (fetch_images.py har flyttet den til
+removed/ fordi den er fjernet fra Drive), og ingen annen original har samme
+sjekksum, pensjoneres navnet: bildet i processed/ flyttes til
+removed/<dato>/processed/, navnet står under "retired" i registeret og gis aldri
+til et annet bilde. Kommer originalen tilbake, får den samme navn igjen. Forsvinner
+mer enn 50 bilder eller 10 % på en gang, stopper scriptet uten --confirm-removals.
+--retire-local-copies flytter lokale originaler (zip-arkiv og løse filer) som også
+ligger på Drive, til removed/, så Drive blir eneste kilde.
 
-Sjekksummen til hver original caches på størrelse og endringstid, og dato
-leses bare for originaler som ikke er kjent fra før.
+Kjøres fra prosjektmappen (uv lager eget miljø med Pillow):
+    uv run scripts/process_images.py [--dry-run] [--verbose] [--rescan]
+                                     [--retire-local-copies] [--confirm-removals]
+--verbose viser én SKIP-linje per original som er behandlet før.
+--rescan sjekker størrelse og endringstid for alle originalene, ikke bare de nye.
+
+En original som står i sjekksum-registeret, brukes uten å se på filen. Unntak:
+hentingsloggen fra Drive har ny md5 for filen, registeret mangler md5 for en fil
+fra Drive, et zip-arkiv ble pakket ut på nytt, eller --rescan. Da sjekkes størrelse
+og endringstid, og filen leses på nytt bare hvis de er endret. Dato leses bare for
+originaler som ikke er kjent fra før.
 ImageMagick må være installert (magick på Windows, convert på Linux).
 """
 
@@ -50,6 +64,7 @@ except ImportError:
     sys.exit(1)
 
 import config as _cfg
+import removals
 import scoring_state
 BILDER_DIR    = _cfg.BILDER_DIR
 EXTRACTED_DIR = _cfg.EXTRACTED_DIR
@@ -83,7 +98,7 @@ def _save_hash_cache(cache: dict[str, str]) -> None:
     HASH_CACHE.write_text(json.dumps(cache, indent=2), encoding="utf-8")
 
 
-def extract_zips() -> dict[Path, datetime]:
+def extract_zips() -> tuple[dict[Path, datetime], bool]:
     """
     Pakker ut alle zip-filer til EXTRACTED_DIR.
     Hopper over arkiver med uendret SHA256 (cachet i .zip_hashes.json).
@@ -93,7 +108,7 @@ def extract_zips() -> dict[Path, datetime]:
     zips = list(BILDER_DIR.glob("*.zip"))
     if not zips:
         print("  Ingen .zip-filer funnet.")
-        return zip_dates
+        return zip_dates, False
     EXTRACTED_DIR.mkdir(parents=True, exist_ok=True)
     cache = _load_hash_cache()
     cache_updated = False
@@ -117,7 +132,7 @@ def extract_zips() -> dict[Path, datetime]:
     if cache_updated:
         _save_hash_cache(cache)
     print(f"  {len(zips)} arkiv(er) behandlet.")
-    return zip_dates
+    return zip_dates, cache_updated
 
 
 def collect_images() -> list[Path]:
@@ -201,15 +216,37 @@ def _progress(label: str, i: int, total: int) -> None:
         print(f"  {label}: {i}/{total}", flush=True)
 
 
-def _cached_sha256(path: Path, by_path: dict) -> str:
-    """SHA256 of a file, cached on (size, mtime) so unchanged originals are not read again."""
-    st = path.stat()
+def load_drive_md5() -> dict[str, str]:
+    """md5Checksum per file fetched from Drive, keyed on the path relative to bilder_dir."""
+    if not _cfg.DRIVE_SYNC_FILE.exists():
+        return {}
+    log = json.loads(_cfg.DRIVE_SYNC_FILE.read_text(encoding="utf-8"))
+    return {info["path"]: info["md5"]
+            for folder in log.get("folders", {}).values()
+            for info in folder.get("files", {}).values() if info.get("md5")}
+
+
+def _cached_sha256(path: Path, by_path: dict, drive_md5: str | None, trust: bool) -> str:
+    """
+    SHA256 of an original, from the register when possible.
+
+    by_path[key] = [size, mtime, sha256] plus, for files from Drive, the md5Checksum
+    from the fetch log when the checksum was stored.
+    With trust, a known original is used without looking at the file: a file from Drive
+    only changes when the fetch overwrites it, and then the fetch log has a new md5.
+    Otherwise (or with --rescan) size and mtime are checked, and the file is read again
+    only if they changed.
+    """
     key = path.relative_to(BILDER_DIR).as_posix()
     cached = by_path.get(key)
-    if cached and cached[0] == st.st_size and abs(cached[1] - st.st_mtime) < 1.0:
+    if trust and cached and (drive_md5 is None or cached[3:4] == [drive_md5]):
         return cached[2]
-    h = _sha256(path)
-    by_path[key] = [st.st_size, st.st_mtime, h]
+    st = path.stat()
+    if cached and cached[0] == st.st_size and abs(cached[1] - st.st_mtime) < 1.0:
+        h = cached[2]
+    else:
+        h = _sha256(path)
+    by_path[key] = [st.st_size, st.st_mtime, h] + ([drive_md5] if drive_md5 else [])
     return h
 
 
@@ -232,7 +269,7 @@ def legacy_filename_map(images_sorted: list[Path], dates: dict[Path, datetime | 
 
 
 def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
-                   state: dict, bootstrap: bool) -> list[tuple[Path, str, bool]]:
+                   state: dict, bootstrap: bool, trust: bool = False) -> list[tuple[Path, str, bool]]:
     """
     Tildel destinasjonsfilnavn. Returnerer (original, filnavn, skal_konverteres).
 
@@ -257,11 +294,23 @@ def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
     # keep their name and need no date, so dates are read only for the rest.
     # Known originals never change the state below, so the result is the same as
     # when all originals were processed in date order.
+    # With trust, known originals are not looked at (see _cached_sha256).
+    drive_md5 = load_drive_md5()
     hashes: dict[Path, str] = {}
     for i, path in enumerate(images, 1):
-        hashes[path] = _cached_sha256(path, by_path)
+        hashes[path] = _cached_sha256(path, by_path, drive_md5.get(path.relative_to(BILDER_DIR).as_posix()), trust)
         _progress("Sjekksum", i, len(images))
-    plan: list[tuple[Path, str, bool]] = [(p, by_hash[hashes[p]], False) for p in images if hashes[p] in by_hash]
+    # A known original whose name is missing in processed/ is converted again: it was
+    # retired when the original disappeared, and has now come back (same name).
+    plan: list[tuple[Path, str, bool]] = []
+    returning: set[str] = set()
+    for p in images:
+        name = by_hash.get(hashes[p])
+        if name is not None:
+            convert = name not in existing and name not in returning
+            if convert:
+                returning.add(name)
+            plan.append((p, name, convert))
     unknown = [p for p in images if hashes[p] not in by_hash]
 
     dates: dict[Path, datetime | None] = {}
@@ -303,6 +352,99 @@ def plan_filenames(images: list[Path], fallback_dates: dict[Path, datetime],
         plan.append((path, name, convert))
     return plan
 
+def find_retired(images: list[Path], state: dict) -> tuple[list[str], dict[str, list[str]]]:
+    """
+    Originals that are gone from extracted/ (removed from Drive, see fetch_images.py).
+
+    Returns (stale register paths, name -> stale paths) where name is a processed name
+    whose checksum no remaining original has. Such a name is retired: its file goes to
+    quarantine, and it is never given to another photo (by_hash keeps it), so an
+    original that comes back gets the same name again. Run after plan_filenames, which
+    has registered the checksums of all current originals.
+    """
+    by_path, by_hash = state["by_path"], state["by_hash"]
+    current = {p.relative_to(BILDER_DIR).as_posix() for p in images}
+    stale = sorted(k for k in by_path if k not in current)
+    remaining = {by_path[k][2] for k in current if k in by_path}
+    retire: dict[str, list[str]] = {}
+    for k in stale:
+        sha = by_path[k][2]
+        name = by_hash.get(sha)
+        if name and sha not in remaining:
+            retire.setdefault(name, []).append(k)
+    return stale, retire
+
+
+def retire_names(state: dict, stale: list[str], retire: dict[str, list[str]], day: str) -> list[dict]:
+    """Drop stale paths from the register and move retired names to quarantine. Returns removal records."""
+    records = []
+    retired = state.setdefault("retired", {})
+    for name, paths in sorted(retire.items()):
+        src = PROCESSED_DIR / name
+        dst = removals.quarantine(src, f"processed/{name}", day) if src.exists() else None
+        retired[name] = {"date": day, "sha256": state["by_path"][paths[0]][2], "originals": paths}
+        records.append({"date": day, "kind": "processed", "name": name, "originals": paths,
+                        "quarantine": dst.relative_to(BILDER_DIR).as_posix() if dst else None})
+    for k in stale:
+        state["by_path"].pop(k, None)
+    return records
+
+
+def local_copies(drive_paths: set[str], drive_md5: set[str]) -> tuple[list[Path], list[Path]]:
+    """
+    Originals in extracted/ that do not come from Drive but whose content is on Drive
+    (same md5), and zip archives whose images are all on Drive. These are copies that
+    can never be removed through Drive, so they can be retired (--retire-local-copies).
+    """
+    files = []
+    for p in collect_images():
+        rel = p.relative_to(BILDER_DIR).as_posix()
+        if rel not in drive_paths and hashlib.md5(p.read_bytes()).hexdigest() in drive_md5:
+            files.append(p)
+    zips = []
+    for zf in BILDER_DIR.glob("*.zip"):
+        with zipfile.ZipFile(zf) as z:
+            members = [i for i in z.infolist() if Path(i.filename).suffix.lower() in IMAGE_SUFFIXES]
+            if all(hashlib.md5(z.read(i)).hexdigest() in drive_md5 for i in members):
+                zips.append(zf)
+    return files, zips
+
+
+def retire_local_copies(dry_run: bool, day: str) -> None:
+    if not _cfg.DRIVE_SYNC_FILE.exists():
+        print("  Ingen hentelogg fra Drive; ingenting å sammenligne med.")
+        return
+    log = json.loads(_cfg.DRIVE_SYNC_FILE.read_text(encoding="utf-8"))
+    entries = [f for folder in log.get("folders", {}).values() for f in folder.get("files", {}).values()]
+    files, zips = local_copies({f["path"] for f in entries}, {f["md5"] for f in entries if f.get("md5")})
+    print(f"  {len(files)} lokale originaler og {len(zips)} zip-arkiv har alt innholdet også på Drive.")
+    others = [p for p in collect_images()
+              if p.relative_to(BILDER_DIR).as_posix() not in {f["path"] for f in entries} and p not in set(files)]
+    if others:
+        print(f"  {len(others)} lokale originaler finnes ikke på Drive og beholdes, f.eks. "
+              f"{others[0].relative_to(BILDER_DIR).as_posix()}")
+    if dry_run:
+        for p in files[:10]:
+            print(f"    ville flyttet: {p.relative_to(BILDER_DIR).as_posix()}")
+        for z in zips:
+            print(f"    ville flyttet: {z.name}")
+        return
+    records = []
+    for p in files:
+        rel = p.relative_to(BILDER_DIR).as_posix()
+        removals.quarantine(p, rel, day)
+        records.append({"date": day, "kind": "local", "path": rel})
+    cache = _load_hash_cache()
+    for z in zips:
+        removals.quarantine(z, z.name, day)
+        cache.pop(z.name, None)
+        records.append({"date": day, "kind": "zip", "path": z.name})
+    if zips and HASH_CACHE.exists():
+        _save_hash_cache(cache)
+    removals.record(records)
+    print(f"  Flyttet til {removals.cfg.REMOVED_DIR.name}/{day}/.")
+
+
 def convert_to_jpeg(src: Path, dst: Path) -> bool:
     """
     Konverter til JPEG med fast kvalitet (JPEG_QUALITY).
@@ -332,8 +474,18 @@ def convert_to_jpeg(src: Path, dst: Path) -> bool:
 
 
 def main() -> None:
-    dry_run = "--dry-run" in sys.argv[1:]
-    verbose = "--verbose" in sys.argv[1:]
+    import argparse
+    removals.stdout_utf8()
+    parser = argparse.ArgumentParser(description="Behandle bilder fra extracted/ til processed/.")
+    parser.add_argument("--dry-run", action="store_true", help="vis hva som ville skjedd, uten å endre noe")
+    parser.add_argument("--verbose", action="store_true", help="én SKIP-linje per original som er behandlet før")
+    parser.add_argument("--rescan", action="store_true", help="sjekk størrelse og endringstid for alle originalene")
+    parser.add_argument("--retire-local-copies", action="store_true",
+                        help="flytt lokale originaler og zip-arkiv som også finnes på Drive, til removed/")
+    removals.add_cli_flags(parser)
+    args = parser.parse_args()
+    dry_run, verbose, rescan = args.dry_run, args.verbose, args.rescan
+    day = removals.today()
     if not BILDER_DIR.exists():
         print(f"FEIL: Mappen finnes ikke: {BILDER_DIR}")
         print("Hent bilder med scripts/fetch_images.py, eller legg .zip-filer i bilder_dir (config.json).")
@@ -346,8 +498,13 @@ def main() -> None:
         print("Tørrkjøring: ingenting konverteres eller lagres.")
     print()
 
+    if args.retire_local_copies:
+        print("=== Lokale kopier av bilder som ligger på Drive ===")
+        retire_local_copies(dry_run, day)
+        print()
+
     print("=== Steg 1: Pakk ut zip-arkiver ===")
-    fallback_dates = extract_zips()
+    fallback_dates, zips_extracted = extract_zips()
     fallback_dates.update(load_drive_dates())
     print()
 
@@ -366,7 +523,12 @@ def main() -> None:
     if bootstrap:
         print(f"  Sjekksum-registeret finnes ikke; bygges fra originalene i extracted/.")
         state = {"by_hash": {}, "by_path": {}}
-    plan = plan_filenames(images, fallback_dates, state, bootstrap)
+    # Known originals are trusted without looking at them, unless --rescan, or a zip was
+    # extracted again in this run (it may have overwritten originals).
+    trust = not rescan and not zips_extracted
+    if not trust:
+        print(f"  Sjekker alle originalene ({'--rescan' if rescan else 'zip-arkiv pakket ut på nytt'}).")
+    plan = plan_filenames(images, fallback_dates, state, bootstrap, trust)
     to_convert = [(src, dst_name) for src, dst_name, convert in plan if convert]
     skipped = len(plan) - len(to_convert)
     duplicates = len(plan) - len({dst_name for _src, dst_name, _c in plan})
@@ -377,6 +539,33 @@ def main() -> None:
         for src, dst_name, convert in plan:
             if not convert:
                 print(f"  SKIP  {dst_name}  ({src.relative_to(EXTRACTED_DIR).as_posix()})")
+    print()
+
+    print("=== Steg 3b: Bilder der originalen er borte ===")
+    stale, retire = find_retired(images, state)
+    retired_now: list[dict] = []
+    if not retire:
+        print("  Ingen." + (f" ({len(stale)} originaler er borte, men bildet finnes fortsatt fra en annen original.)"
+                            if stale else ""))
+    else:
+        print(f"  {len(retire)} bilder i processed/ har ingen original igjen og pensjoneres"
+              f"{' (tørrkjøring)' if dry_run else ''}:")
+        for name, paths in sorted(retire.items())[:20]:
+            print(f"    {name}  ({paths[0]})")
+        if len(retire) > 20:
+            print(f"    … og {len(retire) - 20} til")
+        removals.check_threshold(len(retire), len(set(state["by_hash"].values())), args.confirm_removals,
+                                 "bilder i processed/")
+    if not dry_run and stale:
+        retired_now = retire_names(state, stale, retire, day)
+        _save_source_hashes(state)
+        removals.record(retired_now)
+    restored = [n for _s, n, c in plan if c and n in state.get("retired", {})]
+    if restored:
+        print(f"  {len(restored)} pensjonerte bilder er tilbake og får samme navn: {', '.join(sorted(restored)[:5])}")
+    orphans = {p.name for p in PROCESSED_DIR.glob("*.jpg")} - set(state["by_hash"].values()) if PROCESSED_DIR.exists() else set()
+    if orphans:
+        print(f"  ({len(orphans)} bilder i processed/ har ingen original i registeret og røres ikke.)")
     print()
 
     print("=== Steg 4: Konverter nye bilder til JPEG (~500kB) ===")
@@ -391,10 +580,13 @@ def main() -> None:
             continue
         if convert_to_jpeg(src, PROCESSED_DIR / dst_name):
             ok += 1
+            state.get("retired", {}).pop(dst_name, None)
         else:
             fail += 1
-            h = state["by_path"][src.relative_to(BILDER_DIR).as_posix()][2]
-            state["by_hash"].pop(h, None)
+            # a new name is freed again; a retired name stays reserved for its photo
+            if dst_name not in state.get("retired", {}):
+                h = state["by_path"][src.relative_to(BILDER_DIR).as_posix()][2]
+                state["by_hash"].pop(h, None)
         if ok % 25 == 0:
             _save_source_hashes(state)
     if not dry_run:
@@ -410,6 +602,8 @@ def main() -> None:
     print(f"\nOriginaler i extracted/ beholdes for manuell verifisering.")
     if not dry_run:
         text = f"behandling: {ok} nye bilder konvertert, {skipped} behandlet før"
+        if retired_now:
+            text += f", {len(retired_now)} pensjonert (originalen er borte)"
         scoring_state.summary(text + (f", {fail} feilet" if fail else ""))
 
 

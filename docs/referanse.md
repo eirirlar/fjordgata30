@@ -34,10 +34,15 @@ flowchart TD
     AUTO & CLIP & MAN --> CAL --> W
     AUTO & W --> BS --> TOT
 
+    REF["check_image_refs.py"]
+    BS -.-> REF
+
     subgraph score_all.py
-        PI; SA; SR; SC; CAL; BS
+        PI; SA; SR; SC; CAL; BS; REF
     end
 ```
+
+Bilder som fjernes fra Drive, følger hele kjeden: `fetch_images.py` flytter originalen til `temp/bilder/removed/<dato>/`, `process_images.py` pensjonerer navnet i `processed/`, og `score_auto/ram/clip.py` fjerner radene (manuelle scorer arkiveres). Felles kode og sikringer står i `scripts/removals.py`, se [bildescoring.md § Bilder som fjernes fra Drive](bildescoring.md#bilder-som-fjernes-fra-drive).
 
 ## Datafiler
 
@@ -54,7 +59,7 @@ Strukturert JSON med fire seksjoner:
 
 Dokumenter som omtaler personer eller organisasjoner skal henvise til denne filen som autoritativ kilde for navn, roller og kontaktinfo. Eventuelle uoverensstemmelser rettes her først, deretter i kildedokumentet.
 
-### `scores_auto.csv` — append-only, skrives av `score_auto.py`
+### `scores_auto.csv` — nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_auto.py`
 
 | Kolonne | Beskrivelse |
 |---|---|
@@ -71,7 +76,9 @@ Dokumenter som omtaler personer eller organisasjoner skal henvise til denne file
 | `filnavn` | Bildefilnavn |
 | `score` | Manuell rating 1–10 (tom = ikke ratet ennå) |
 
-### `scores_ram.csv` — long format, append-only, skrives av `score_ram.py`
+Rader for bilder som er fjernet fra pipelinen, flyttes av `score_auto.py` til `scores_manual_archive.csv` (samme kolonner pluss `arkivert`, datoen de ble flyttet). De slettes ikke.
+
+### `scores_ram.csv` — long format, nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_ram.py`
 
 | Kolonne | Beskrivelse |
 |---|---|
@@ -80,7 +87,7 @@ Dokumenter som omtaler personer eller organisasjoner skal henvise til denne file
 
 Én rad per bilde per tag. Et bilde kan ha 5–20 rader.
 
-### `scores_clip.csv` — long format, append-only, skrives av `score_clip.py`
+### `scores_clip.csv` — long format, nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_clip.py`
 
 | Kolonne | Beskrivelse |
 |---|---|
@@ -136,15 +143,20 @@ fjordgata30/
 ├── CLAUDE.md                  – prosjektkontekst for AI
 ├── TASKS.md                   – oppgaveliste med status
 ├── README.md                  – oversikt + lenker til docs/
-├── config.json                – konfigurasjon (bilder_dir, drive_folders)
+├── config.json                – konfigurasjon (bilder_dir, data_dir, drive_folders); FG30_CONFIG peker på en annen fil
+├── tests/                     – tester av bildepipelinen (uv run --with pytest --with pillow pytest tests)
 ├── scripts/
 │   ├── score_all.py        – kjør hele pipelinen i sekvens
-│   ├── fetch_images.py        – hent nye/endrede bilder fra Google Drive
+│   ├── fetch_images.py        – speil Drive-mappene: hent nye/endrede, flytt flyttede, fjern borte bilder
+│   ├── removals.py            – felles fjerning av bilder (karantene, terskel, opprydding i score-CSV-ene)
+│   ├── check_image_refs.py    – lister referanser i repoet til bilder som er fjernet fra pipelinen
 │   ├── drive_fetch.py         – ls -R-liste og nedlasting av et utvalg fra Drive-mappa «Fjordgata 30» (til temp/)
 │   ├── ifc_inspect.py         – etasjer og elementer (mål, materialer, plassering) fra en IFC-modell
 │   ├── xlsx_to_md.py          – regneark til Markdown-tabeller
 │   ├── build_figures.py       – lager alle figurer og tegninger fra scriptene (PNG/SVG, ikke i git), sjekker inndata og lenker
 │   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
+│   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV og dublettliste (prosjektering/ombruk/)
+│   ├── tasks_index.py         – innholdsfortegnelsen i TASKS.md og ARCHIVE.md fra oppgaveoverskriftene (--check melder avvik)
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
 │   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren
 │   ├── kjeller_skraaning.py   – snitt Fjordgata–kanalen og global stabilitet (Bishop) for kjelleren
@@ -235,12 +247,14 @@ Bildemapper (i prosjektet, git-ignorert; plassering styres av `bilder_dir` i `co
 ```
 temp/bilder/
 ├── *.zip                  – manuelt nedlastede arkiver fra Google Drive (valgfritt)
-├── .drive_sync.json       – hentelogg fra fetch_images.py (siste henting per mappe, filer)
+├── .drive_sync.json       – hentelogg fra fetch_images.py (startdato og siste henting per mappe, filer)
+├── removed/               – karantene: originaler og prosesserte bilder som er fjernet, per dato
+│   └── removed.json       – logg over alt som er fjernet (Drive-ID, sti, navn) og hentet tilbake
 ├── extracted/             – utpakkede originaler fra zip
 │   ├── .zip_hashes.json   – sjekksum per zip, så uendrede arkiver ikke pakkes ut igjen
 │   └── bilder<N>/         – originaler hentet fra Drive-mappe N i config.json
 └── processed/             – prosesserte bilder (output fra process_images.py)
-    └── .source_hashes.json – sjekksum av original → filnavn i processed/
+    └── .source_hashes.json – sjekksum av original → filnavn i processed/, og pensjonerte navn (retired)
 ```
 
 `secrets/` (git-ignorert) holder OAuth-klienten `credentials.json` og `token.json` for Drive-innlogging.

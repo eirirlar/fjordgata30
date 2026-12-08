@@ -25,6 +25,7 @@ fjordgata30/
 │   └── kjeller-ra/OVERSIKT.md    – kjellerarbeid + Riksantikvar-dialog
 ├── referat/                   – møtereferater (Statusmøte 01–05)
 ├── prosjektering/             – felles prosjekteringsgrunnlag (tegninger og beskrivelser) som leveranser lages fra
+│   ├── ombruk/                – bilder av tømmerstokker til ombruksklassifisering: stokker.json, stokker_bilder.csv og dubletter.csv (lages med scripts/stokker_bilder.py), README.md
 │   └── kjeller/               – kjelleren: kilder.md, avklaringer.md, verktoy.md, drive_utvalg.txt, antakelser.md (register AN1 …), notat_natursteinsmur.md, notat_gravedybde_koter.md
 │       ├── beskrivelse/       – teknisk beskrivelse per bygningsdel (G-01 … N-01), README.md med oversikt
 │       ├── beregninger/       – beregninger.md, inndata.json og resultat.json (lages med scripts/kjeller_beregninger.py)

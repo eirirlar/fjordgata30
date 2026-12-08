@@ -31,7 +31,7 @@ Prosjektet dekker fire arbeidsverktøy:
 | Transkribering | Lydopptak → tidsstemplet undertekst med taler-ID | **WSL2/Linux** (ikke Windows direkte) |
 | Analyseverktøy | Arealoversikt, konkurransepriser, PDF-tegninger | Windows eller Linux (`uv run`) |
 
-**Python uten venv:** Alle Python-scripts kjøres med `uv run scripts/<navn>.py`. Avhengighetene står i en header øverst i hvert script (PEP 723), og uv lager miljøene i sin egen cache i hjemmemappa, så Windows og WSL2 får hvert sitt uten aktivering. Hele bildeflyten kjøres med `uv run scripts/score_all.py --fetch`. Se [`docs/oppsett.md § 1.2`](docs/oppsett.md#12-bildescoring).
+**Python uten venv:** Alle Python-scripts kjøres med `uv run scripts/<navn>.py`. Avhengighetene står i en header øverst i hvert script (PEP 723), og uv lager miljøene i sin egen cache i hjemmemappa, så Windows og WSL2 får hvert sitt uten aktivering. Hele bildeflyten kjøres med `uv run scripts/score_all.py --fetch`. Bilder som fjernes fra Drive, fjernes også fra kjeden (karantene i `temp/bilder/removed/`). Tester: `uv run --with pytest --with pillow pytest tests`, se [`docs/bildescoring.md`](docs/bildescoring.md#tester). Se [`docs/oppsett.md § 1.2`](docs/oppsett.md#12-bildescoring).
 
 ## Miljøer og valg av skall
 

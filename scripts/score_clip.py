@@ -11,7 +11,8 @@
 """
 T46 – Score tags per bilde med CLIP og skriv data/scores_clip.csv.
 
-Long format, append-only – én rad per bilde per tag.
+Long format – én rad per bilde per tag. Først fjernes rader for bilder som ikke
+finnes i processed/ lenger (se removals.py).
 Inkrementell: håndterer både nye bilder og nye tags automatisk.
 
 Ved kjøring:
@@ -39,10 +40,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import PROCESSED_DIR
+from config import DATA_DIR, PROCESSED_DIR
+import removals
 import scoring_state
 
-DATA_DIR      = Path(__file__).resolve().parents[1] / "data"
 SCORES_RAM    = DATA_DIR / "scores_ram.csv"
 SCORES_CLIP   = DATA_DIR / "scores_clip.csv"
 COLUMNS       = ["filnavn", "tag", "clip_score"]
@@ -88,9 +89,14 @@ def main() -> None:
                         help="Begrens antall nye bilder og antall backfill-bilder til N hver")
     parser.add_argument("--force", action="store_true",
                         help="Slett scores_clip.csv og re-score alt fra scratch")
+    parser.add_argument("--dry-run", action="store_true", help="vis hva som ville skjedd, uten å endre noe")
+    removals.add_cli_flags(parser)
     args = parser.parse_args()
 
-    if args.force and SCORES_CLIP.exists():
+    pruned = removals.prune_scores(SCORES_CLIP, args.confirm_removals, args.dry_run)
+    gone = f", {pruned} fjernet" if pruned else ""
+
+    if args.force and SCORES_CLIP.exists() and not args.dry_run:
         print("--force: Sletter scores_clip.csv og re-scorer alt.")
         SCORES_CLIP.unlink()
 
@@ -111,15 +117,16 @@ def main() -> None:
     images = sorted(PROCESSED_DIR.glob("*.jpg"), reverse=True)
     new_images = [img for img in images if img.name not in existing]
 
-    # Backfill: bilder som allerede er scoret, men mangler nye tags.
-    # Bruk per-bilde tag-sett så vi tåler crash midt i backfill (idempotent).
+    # Backfill: images already scored but missing tags from the vocabulary.
+    # Checked per image against the whole vocabulary, not only against tags that are
+    # new to the whole collection: after an interrupted backfill the new tags already
+    # exist on some images, and the rest must still be found.
     backfill: list[tuple[Path, list[str]]] = []
-    if new_tags:
-        for img in images:
-            if img.name in existing:
-                missing = [t for t in new_tags if t not in existing[img.name]]
-                if missing:
-                    backfill.append((img, missing))
+    for img in images:
+        if img.name in existing:
+            missing = [t for t in all_tags if t not in existing[img.name]]
+            if missing:
+                backfill.append((img, missing))
 
     if args.limit:
         new_images = new_images[:args.limit]
@@ -128,9 +135,12 @@ def main() -> None:
     print(f"{len(images)} bilder totalt: {len(existing)} allerede scoret, "
           f"{len(new_images)} nye å score, {len(backfill)} å backfille mot nye tags.")
 
+    if args.dry_run:
+        print("Tørrkjøring: ingenting scores.")
+        return
     if not new_images and not backfill:
         print("Ingenting å gjøre.")
-        scoring_state.summary("CLIP: 0 nye bilder, 0 å backfille")
+        scoring_state.summary("CLIP: 0 nye bilder, 0 å backfille" + gone)
         return
 
     # Heavy imports only when there is work to do: loading PyTorch takes a while.
@@ -154,12 +164,8 @@ def main() -> None:
         text_features_all = model.encode_text(tokenizer(all_tags).to(device))
         text_features_all /= text_features_all.norm(dim=-1, keepdim=True)
 
-    # Pre-encode nye tags én gang for backfill; indekser inn i den per bilde
-    if backfill:
-        with torch.no_grad():
-            text_features_new = model.encode_text(tokenizer(new_tags).to(device))
-            text_features_new /= text_features_new.norm(dim=-1, keepdim=True)
-        new_tag_index = {tag: i for i, tag in enumerate(new_tags)}
+    # Backfill indexes into the text features of the whole vocabulary
+    tag_index = {tag: i for i, tag in enumerate(all_tags)}
 
     # 1. Score nye bilder mot HELE vokabularet
     for i, img_path in enumerate(new_images, 1):
@@ -173,8 +179,8 @@ def main() -> None:
 
     # 2. Backfill: score eksisterende bilder mot BARE de nye taggene de mangler
     for i, (img_path, missing_tags) in enumerate(backfill, 1):
-        indices = torch.tensor([new_tag_index[t] for t in missing_tags], device=device)
-        text_features_missing = text_features_new[indices]
+        indices = torch.tensor([tag_index[t] for t in missing_tags], device=device)
+        text_features_missing = text_features_all[indices]
         image = preprocess(Image.open(img_path).convert("RGB")).unsqueeze(0).to(device)
         with torch.no_grad():
             img_features = model.encode_image(image)
@@ -184,7 +190,7 @@ def main() -> None:
         print(f"  [backfill {i}/{len(backfill)}] {img_path.name} (+{len(missing_tags)} tags)", flush=True)
 
     print(f"\nFerdig. Kjør calibrate_combined.py og build_scores.py for oppdatert total.")
-    scoring_state.summary(f"CLIP: {len(new_images)} nye bilder scoret, {len(backfill)} backfillet")
+    scoring_state.summary(f"CLIP: {len(new_images)} nye bilder scoret, {len(backfill)} backfillet" + gone)
 
 
 if __name__ == "__main__":
