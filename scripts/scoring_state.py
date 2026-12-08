@@ -15,9 +15,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import DATA_DIR  # noqa: E402
 STATE_FILE = DATA_DIR / "scoring_state.json"
 SUMMARY_PREFIX = "OPPSUMMERING:"
 

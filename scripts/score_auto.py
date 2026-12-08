@@ -15,7 +15,8 @@
 """
 T42 – Råscore alle bilder og skriv data/scores_auto.csv.
 
-Append-only – én rad per bilde, aldri overskrevet.
+Én rad per bilde. Først fjernes rader for bilder som ikke finnes i processed/ lenger
+(se removals.py); manuelle scorer for dem flyttes til scores_manual_archive.csv.
 Normalisering og total beregnes av build_scores.py (T48).
 
 Bruk:
@@ -35,9 +36,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from config import PROCESSED_DIR
+from config import DATA_DIR, PROCESSED_DIR
+import removals
 import scoring_state
-SCORES_AUTO = Path(__file__).resolve().parents[1] / "data" / "scores_auto.csv"
+SCORES_AUTO = DATA_DIR / "scores_auto.csv"
+SCORES_MANUAL = DATA_DIR / "scores_manual.csv"
 
 COLUMNS = ["filnavn", "sharpness_raw", "exposure_raw", "brisque_raw", "musiq_raw"]
 
@@ -63,11 +66,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Råscore alle bilder (T42)")
     parser.add_argument("--limit", type=int, default=None,
                         help="Antall bilder å score (test-modus)")
+    parser.add_argument("--dry-run", action="store_true", help="vis hva som ville skjedd, uten å endre noe")
+    removals.add_cli_flags(parser)
     args = parser.parse_args()
 
     if not PROCESSED_DIR.exists():
         print(f"FEIL: Bildemapp finnes ikke: {PROCESSED_DIR}")
         sys.exit(1)
+
+    pruned = removals.prune_scores(SCORES_AUTO, args.confirm_removals, args.dry_run)
+    pruned_manual = removals.prune_scores(SCORES_MANUAL, args.confirm_removals, args.dry_run,
+                                          archive=removals.MANUAL_ARCHIVE)
+    gone = (f", {pruned} fjernet" if pruned else "") + \
+           (f", {pruned_manual} manuelle arkivert" if pruned_manual else "")
 
     existing = _read_existing()
     images = sorted(PROCESSED_DIR.glob("*.jpg"), reverse=True)
@@ -77,9 +88,12 @@ def main() -> None:
     new_images = [img for img in images if img.name not in existing]
     print(f"{len(images)} bilder funnet, {len(existing)} allerede scoret, {len(new_images)} nye.")
 
+    if args.dry_run:
+        print("Tørrkjøring: ingenting scores.")
+        return
     if not new_images:
         print("Ingenting å gjøre. Kjør build_scores.py for å oppdatere scores_total.csv.")
-        scoring_state.summary("råscore: 0 nye bilder")
+        scoring_state.summary("råscore: 0 nye bilder" + gone)
         return
 
     # Heavy imports only when there is work to do (MUSIQ loads PyTorch).
@@ -108,7 +122,7 @@ def main() -> None:
               f"brisque={row['brisque_raw']}  musiq={row['musiq_raw']}", flush=True)
 
     print(f"\nFerdig. Kjør build_scores.py for å regenerere scores_total.csv.")
-    scoring_state.summary(f"råscore: {len(new_images)} nye bilder scoret")
+    scoring_state.summary(f"råscore: {len(new_images)} nye bilder scoret" + gone)
 
 
 if __name__ == "__main__":

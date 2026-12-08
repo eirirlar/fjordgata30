@@ -16,7 +16,8 @@
 """
 T45 – Tag alle bilder med RAM og skriv data/scores_ram.csv.
 
-Long format, append-only – én rad per bilde per tag.
+Long format – én rad per bilde per tag. Først fjernes rader for bilder som ikke
+finnes i processed/ lenger (se removals.py).
 Idempotent – bilder som allerede har rader hoppes over.
 
 Bruk:
@@ -35,9 +36,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import PROCESSED_DIR
+from config import DATA_DIR, PROCESSED_DIR
+import removals
 import scoring_state
-SCORES_RAM    = Path(__file__).resolve().parents[1] / "data" / "scores_ram.csv"
+SCORES_RAM    = DATA_DIR / "scores_ram.csv"
 COLUMNS       = ["filnavn", "tag"]
 
 
@@ -62,11 +64,16 @@ def _append_tags(filnavn: str, tags: list[str]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Tag bilder med RAM (T45)")
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--dry-run", action="store_true", help="vis hva som ville skjedd, uten å endre noe")
+    removals.add_cli_flags(parser)
     args = parser.parse_args()
 
     if not PROCESSED_DIR.exists():
         print(f"FEIL: Bildemapp finnes ikke: {PROCESSED_DIR}")
         sys.exit(1)
+
+    pruned = removals.prune_scores(SCORES_RAM, args.confirm_removals, args.dry_run)
+    gone = f", {pruned} fjernet" if pruned else ""
 
     existing = _read_existing()
     images = sorted(PROCESSED_DIR.glob("*.jpg"), reverse=True)
@@ -75,9 +82,12 @@ def main() -> None:
     new_images = [img for img in images if img.name not in existing]
     print(f"{len(images)} bilder funnet, {len(existing)} allerede tagget, {len(new_images)} nye.")
 
+    if args.dry_run:
+        print("Tørrkjøring: ingenting tagges.")
+        return
     if not new_images:
         print("Ingenting å gjøre.")
-        scoring_state.summary("tagging (RAM): 0 nye bilder")
+        scoring_state.summary("tagging (RAM): 0 nye bilder" + gone)
         return
 
     # Heavy imports only when there is work to do: loading PyTorch takes a while.
@@ -125,7 +135,7 @@ def main() -> None:
         print(f"  [{i}/{len(new_images)}] {img_path.name}: {tags}", flush=True)
 
     print(f"\nFerdig. Kjør score_clip.py for å score tags med CLIP.")
-    scoring_state.summary(f"tagging (RAM): {len(new_images)} nye bilder tagget")
+    scoring_state.summary(f"tagging (RAM): {len(new_images)} nye bilder tagget" + gone)
 
 
 if __name__ == "__main__":

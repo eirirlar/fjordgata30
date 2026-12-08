@@ -37,7 +37,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scoring_state
 
-DATA_DIR     = Path(__file__).resolve().parents[1] / "data"
+from config import DATA_DIR  # noqa: E402
 SCORES_AUTO  = DATA_DIR / "scores_auto.csv"
 SCORES_CLIP   = DATA_DIR / "scores_clip.csv"
 SCORES_MANUAL = DATA_DIR / "scores_manual.csv"
