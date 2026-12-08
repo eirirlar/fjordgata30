@@ -1,10 +1,10 @@
 {
   "calibrate_combined": {
     "files": {
-      "scores_auto.csv": "0e3776d3082ecfe8566044fa42a41f5abb45b9a81d4e516261343af26221cfe3",
-      "scores_clip.csv": "7d6637f12e877f329bbefb049f8bd586cb19f4e4bb19a783dc7ecc9a884d5227",
-      "scores_manual.csv": "4c1a3fd307e930750f65b53f79dcc01c856b358372f2ea04e902ed1f49a8432b",
-      "weights_combined.json": "2c966c81b75aecc0757e28e6b8c8fd563799ef001be4f2c70266f1e1484ac781"
+      "scores_auto.csv": "9c55197103362d4cde91ed0f81759595bf568069ddafe252aef7ade7ca35be42",
+      "scores_clip.csv": "5f284b92b5d6c6f302b592f5e4f23396f35508b2760d6bb8eee0e79f9d1429e3",
+      "scores_manual.csv": "08f57d9a8e4136f35ea457c17fd6f5f168fec74538e5e5b62e7bac114d619043",
+      "weights_combined.json": "7dbf6c1472046c682eade285213654394f46ff9ea97b6dbe778db5481baca547"
     },
     "params": {
       "alpha": 100.0
@@ -12,13 +12,13 @@
   },
   "build_scores": {
     "files": {
-      "scores_auto.csv": "0e3776d3082ecfe8566044fa42a41f5abb45b9a81d4e516261343af26221cfe3",
-      "scores_clip.csv": "7d6637f12e877f329bbefb049f8bd586cb19f4e4bb19a783dc7ecc9a884d5227",
-      "scores_manual.csv": "4c1a3fd307e930750f65b53f79dcc01c856b358372f2ea04e902ed1f49a8432b",
+      "scores_auto.csv": "9c55197103362d4cde91ed0f81759595bf568069ddafe252aef7ade7ca35be42",
+      "scores_clip.csv": "5f284b92b5d6c6f302b592f5e4f23396f35508b2760d6bb8eee0e79f9d1429e3",
+      "scores_manual.csv": "08f57d9a8e4136f35ea457c17fd6f5f168fec74538e5e5b62e7bac114d619043",
       "weights_auto.json": "97507721542ee69f12cb6aca8ecbc282fc792ff62671f70d06aa59931150666e",
       "weights_tags.json": "bef6a5c008466b14e9dc8208d18b1c7be6720f560ddfd00af6680958b33b8cd8",
-      "weights_combined.json": "2c966c81b75aecc0757e28e6b8c8fd563799ef001be4f2c70266f1e1484ac781",
-      "scores_total.csv": "4d1bdc8cebe046ebf43b67cbcf79b94a92dffea529e155611f9a734936ffd084"
+      "weights_combined.json": "7dbf6c1472046c682eade285213654394f46ff9ea97b6dbe778db5481baca547",
+      "scores_total.csv": "6c44869fd083104aea8934f17c1a3af379f473e843e4e0d90015d1b9c76bc064"
     }
   }
 }

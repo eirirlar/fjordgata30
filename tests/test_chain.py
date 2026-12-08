@@ -127,7 +127,7 @@ def test_chain(sandbox, tmp_path):
     day = __import__("removals").today()
 
     # a. starting point
-    run("--fetch", "--since", "2000-01-01")
+    run("--fetch")
     assert len(list(cfg.PROCESSED_DIR.glob("*.jpg"))) == N
     assert len(names_in(auto)) == N and len(names_in(clip)) == N
     p01, p05 = name_of(cfg, "p01"), name_of(cfg, "p05")

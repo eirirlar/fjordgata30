@@ -25,7 +25,10 @@ Når en original er borte fra extracted/ (fetch_images.py har flyttet den til
 removed/ fordi den er fjernet fra Drive), og ingen annen original har samme
 sjekksum, pensjoneres navnet: bildet i processed/ flyttes til
 removed/<dato>/processed/, navnet står under "retired" i registeret og gis aldri
-til et annet bilde. Kommer originalen tilbake, får den samme navn igjen. Forsvinner
+til et annet bilde. Kommer originalen tilbake (samme sjekksum), får den samme navn
+igjen. Et nytt bilde fra samme sekund får neste løpenummer, også når det er samme
+motiv i en annen oppløsning: bildene sammenlignes bare på sjekksum, aldri på likhet,
+fordi serie- og HDR-bilder også er tatt i samme sekund. Forsvinner
 mer enn 50 bilder eller 10 % på en gang, stopper scriptet uten --confirm-removals.
 --retire-local-copies flytter lokale originaler (zip-arkiv og løse filer) som også
 ligger på Drive, til removed/, så Drive blir eneste kilde.
