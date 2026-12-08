@@ -15,13 +15,10 @@ Hvorfor stilles dette spørsmål ved? Ja. Alt av arbeid for Ain og Marko er rele
 Alle dugnadstimer vi har brukt på KMF, uavhengig av type arbeid (planlegging og møter er også arbeid for øvrig, det høres ut som du er av en annen oppfatning), inngår.
  
 > Byantikvaren og SAAHA. SAAHA utgjør ca. 527 000 av Byantikvarens kostnader, og Byantikvarens formål er smalere: råteskader, skjevheter og stabilitet. Hvor mye av SAAHA-arbeidet vil du rapportere til Byantikvaren, og godtar du lavere utbetaling hvis dekningen ikke holder?
+SAHAA har jobbet med plan over hvordan vi skal rehabilitere bygget. De har vært helt essensielle for feks utformingen av kjeller forslagene. De har gjort essensiell omdanning av punktsky til IFC som har vært essensielt for feks å finne ut hvordan stålpene går gjennom bygget. Deres funn har gjort det mulig å planlegge hvordan vi kan plukke ned og gjenopprette 3.- 5. etasje. De har kartlagt når ulike deler av bygget har vært satt opp. De har vært viktige i vurderingen av hva som er kassabelt og hva som er verd å ta vare på. Etc. Alt de har levert har vært relevant arbeid. Det er mulig BYA ser annerledes på det, men det får være deres vurdering isåfall.
 
 
-
-
-
-
-  7. HRP 140366. Fakturaen sier «utført i 2025», men timene ble ført i januar–mars 2026. Vil du be HRP om en timespesifikasjon før fakturaen brukes i noen rapport? Og hva går
+> HRP 140366. Fakturaen sier «utført i 2025», men timene ble ført i januar–mars 2026. Vil du be HRP om en timespesifikasjon før fakturaen brukes i noen rapport? Og hva går
      «godtatt etter avtale» med Enova ut på?
   8. SAAHA. Det trengs timespesifikasjon for desember 2025 (300 000) og august 2026 (88 720), med arbeid på bæresystem og kjeller skilt ut.
   9. Trondheim kommune 2024 (71 480 og 8 950, pluss 9 176 i mars 2026): hva gjelder fakturaene? Byggesaksgebyr kan forsvares, ellers bør de ut.
