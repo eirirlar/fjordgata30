@@ -1,0 +1,45 @@
+Emne: Regnearket over tømmeret i Fjordgata 30 – vurdering for ombruk
+
+Hei Kristian og Ole Morten,
+
+Vi kartlegger tømmeret i bygget for å finne ut hva som kan brukes om igjen. Regnearket har én rad per stokk, bjelke eller stolpe som er synlig i bildene fra bygget, til sammen 2 157 rader fra 1 111 bilder:
+
+https://docs.google.com/spreadsheets/d/1WoIynBGGG44ahK5DO7Vy3MbpSGS3RvksZtMmAZWC3m4/
+
+Hver rad har allerede et anslag fra prosjektet. Anslagene er gjort ut fra bildene alene og har lav sikkerhet. Dere kjenner tømmeret og bygget, og det er deres vurdering som gjelder.
+
+KOLONNENE
+
+- crop_drive: lenke til et utsnitt av bildet som viser stokken raden gjelder
+- original_drive: lenke til hele bildet, for å se hvor i bygget stokken er
+- dato: når bildet ble tatt (tom når datoen mangler)
+- kolonnene som slutter på _prosjekt: prosjektets anslag. Ikke endre disse.
+- kolonnene som slutter på _kristian og _ole_morten: deres vurdering
+
+Hver av dere fyller ut sine egne fem kolonner:
+
+- demonteres: ja, nei eller usikker. Skal elementet tas ned? Laftvegger, bjelkelag og stolper som skal bli stående, får nei.
+- diameter_cm: diameter eller tykkelse i hele centimeter, for eksempel 24.
+- lengde_cm: lengde i hele centimeter. La feltet stå tomt hvis dere ikke vet.
+- ombruk: én bokstav:
+  N = konstruktivt ombruk (kan bære last igjen)
+  O = ombruk uten bærende funksjon (for eksempel kledning, møbler, dekor)
+  K = kastes
+- kommentar: tilstand (råte, sprekker, spikerhull, skader), hvor i bygget, eller annet som er viktig.
+
+SLIK GÅR DERE FRAM
+
+1. Lag en egen filtervisning: Data > Filtervisninger > Opprett ny filtervisning. Da kan dere filtrere og sortere uten å forstyrre hverandre.
+2. Start med det som skal ned: filtrer demonteres_prosjekt på ja (262 rader) og usikker (971 rader). Radene med nei (924 rader) er elementer som står i bygget. Dem trenger dere bare å se på hvis dere er uenige i at de skal bli stående.
+3. For hver rad: åpne lenken i crop_drive. Åpne original_drive når dere trenger å se hvor stokken er. Fyll inn kolonnene deres.
+4. Fyll inn også når dere er enige med prosjektet. Skriv samme verdi i deres kolonne. En tom celle betyr at raden ikke er vurdert.
+5. Samme stokk i flere bilder: skriv vurderingen på én av radene. På de andre skriver dere i kommentaren «samme som raden med bildet fra 2026-12-06 10:53» (datoen fra dato-kolonnen), og fyller inn de samme verdiene.
+6. Er raden feil, for eksempel at utsnittet ikke viser tømmer, skriver dere det i kommentaren. Ikke slett rader.
+
+Ring eller send en e-post hvis noe er uklart.
+
+Hilsen
+Eirik Larsen
+KodeWorks Eiendom AS
+Telefon: +47 416 70 269
+E-post: eirik.larsen@kodeworks.no

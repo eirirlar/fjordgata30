@@ -141,6 +141,26 @@ Rest: ca. 51 000. **Byantikvaren er den mest sårbare ordningen.** SAAHA utgjør
 7. **Dugnadstimer:** beskrivelser legges inn på daglig leders og Lasse Holangers timer, og det skrives en kort forklaring på rekonstruksjonen. Ta stilling til om rene møte- og planleggingstimer skal rapporteres som dugnad.
 8. **Stabling:** hver sluttrapport får en tabell over all offentlig støtte på de samme kostnadene, inkludert Enova. Kulturminnefondet får en setning om hvorfor Enova likevel ligger på HRP-fakturaene.
 
+### 6.1 Svar fra brukeren (2026-12-08)
+
+Svarene gjelder punkt 1–4, 6 og 7 over. De går foran anbefalingene og vurderingene i kapittel 3 og 5 der de er forskjellige.
+
+1. **Driftskostnadene beholdes** hos Kulturminnefondet og Byantikvaren. Aktive driftstjenester er en nødvendig del av rehabiliteringen. Eksempler: oppvarming for å hindre frostsprengte rør, og fjerning av avfall. *Følge for rapporten:* gruppen beskrives som byggets drift i rehabiliteringsperioden, med begrunnelsen over.
+2. **Brannrådgivningen på UNI blir stående på HRP 146510.** HRP har fakturert samlet for bistand over tid, med mange leveranser på ulike fag, og fakturaene er ikke splittet per leveranse. Kulturminnefondet, Byantikvaren og UNI har godtatt at prosjektene ses under ett. *Følge for rapporten:* HRP beskrives som én samlet rådgiverleveranse fordelt på flere fakturaer, ikke faktura for faktura.
+3. **Energikartleggingsdelen av HRP 146510 blir stående hos Kulturminnefondet**, med samme begrunnelse.
+4. **Ains og Markos timer er relevante for alle tre ordningene.** Markos timer oktober–desember legges også på Kulturminnefondet.
+5. **Alle dugnadstimer teller hos Kulturminnefondet**, også planlegging og møter. Det er også arbeid i prosjektet.
+6. **Alt SAAHA har levert, rapporteres til Byantikvaren.** Arbeidet har vært en forutsetning for å planlegge rehabiliteringen:
+   - forslagene til utforming av kjelleren
+   - omdanning av punktskyen til IFC, som blant annet viste hvordan stålet går gjennom bygget
+   - grunnlag for å planlegge nedtaking og gjenoppbygging av 3.–5. etasje
+   - datering av byggets deler
+   - vurdering av hva som er kassabelt og hva som er verdt å ta vare på
+
+   Hvis Byantikvaren vurderer det annerledes, er det deres avgjørelse.
+
+**Fortsatt åpent:** punkt 5 (timespesifikasjon fra HRP for 140366), deler av punkt 7 (beskrivelser på dugnadstimer uten tekst, forklaring av rekonstruksjonen) og punkt 8 (stabling), samt avklaring 4 (kommunale fakturaer 2024), 6 (KMTE) og kapittel 7 (Enova).
+
 ## 7. Utenfor omfang, men må løses før Enova-rapporten
 
 **Enova energikartlegging bruker 634 375 av HRPs fakturaer, men HRP har bare 113 timer energikartlegging (ca. 141 000).** Faktura 140366 nevner ikke energikartlegging, og den er datert før Enovas startdato. Det er en betydelig risiko hvis Enova ber om underlag. Det samme gjelder Ain Hansumäes timer juli–august på energikartleggingen (148 832). Det må vises at arbeidet faktisk var del av kartleggingen.

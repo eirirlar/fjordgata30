@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pillow", "pillow-heif"]
+# dependencies = ["pillow", "pillow-heif", "google-api-python-client", "google-auth-oauthlib"]
 # ///
 """
 Photos of timber logs (stokker) for the reuse classification (TASKS: overview of the log photos).
@@ -26,6 +26,17 @@ Usage (from the project root):
     uv run scripts/stokker_bilder.py crop
     uv run scripts/stokker_bilder.py csv
     uv run scripts/stokker_bilder.py duplicates
+    uv run scripts/stokker_bilder.py trash-duplicates [--dry-run]
+    uv run scripts/stokker_bilder.py crop-ids <Drive folder link or id> [--dry-run]
+
+crop-ids lists the Drive folder the crops were uploaded to (read-only token), matches the files to the rows by name,
+writes crop_drive_id into stokker.json and writes the CSV again.
+
+Duplicates that have been assessed are kept in prosjektering/ombruk/dubletter_vurdert.csv: one row per group, with
+the assessment ("dublett" or "ulike bilder"), the Drive ids in the group, the file to delete and its status.
+duplicates leaves out a group whose files have all been assessed; a group that gets a new file shows up again.
+trash-duplicates moves the files assessed as duplicates to the Drive trash (restorable for 30 days), with the
+write token secrets/token_write.json, after checking that the files kept in the group are still there.
 """
 from __future__ import annotations
 
@@ -44,6 +55,8 @@ BILDER = cfg.BILDER_DIR
 PROCESSED = cfg.PROCESSED_DIR
 RAM = cfg.DATA_DIR / "scores_ram.csv"
 DATA = Path("prosjektering/ombruk/stokker.json")
+ASSESSED = Path("prosjektering/ombruk/dubletter_vurdert.csv")
+WRITE_TOKEN = Path("secrets/token_write.json")
 OUT_CSV = Path("prosjektering/ombruk/stokker_bilder.csv")
 WORK = Path("temp/stokker")
 CROP_DIR = Path("temp/stokker_crop")
@@ -51,6 +64,7 @@ LOG_TAGS = {"log", "tree trunk", "stump", "timber", "firewood"}
 TIMBER_TAGS = LOG_TAGS | {"beam", "lumber", "plank", "wood", "wooden", "board"}
 PEOPLE = ("prosjekt", "kristian", "ole_morten")
 MARGIN = 0.04  # extra margin around a crop box, as a fraction of the box size
+NO_CROP_COVERAGE = 0.80  # a box (with margin) covering this much of a photo with one row is not cropped
 
 
 def drive_url(file_id: str | None) -> str:
@@ -131,10 +145,39 @@ def crop_name(entry: dict) -> str:
     return f"{entry['nr']:04d}_{Path(entry['original'] or entry['processed']).stem}_{entry['n']}.jpg"
 
 
+def coverage(box: list[float]) -> float:
+    """Share of the photo a crop box covers, margin included."""
+    x, y, w, h = box
+    mx, my = w * MARGIN, h * MARGIN
+    return (min(1, x + w + mx) - max(0, x - mx)) * (min(1, y + h + my) - max(0, y - my))
+
+
+def needs_crop(e: dict, rows_on_photo: int) -> bool:
+    """A crop is made unless the box covers nearly the whole photo and the photo has only this row.
+    With several rows on one photo the crop is what tells the logs apart, so they are always cropped.
+    A row without an original on Drive is always cropped: the crop is then the only picture to link to."""
+    return rows_on_photo > 1 or coverage(e["boks"]) < NO_CROP_COVERAGE or not e.get("original_drive_id")
+
+
+def rows_per_photo(data: list[dict]) -> dict[str, int]:
+    count: dict[str, int] = defaultdict(int)
+    for e in data:
+        if "fjernet" not in e:
+            count[e["processed"]] += 1
+    return count
+
+
 def cmd_crop(args) -> int:
     CROP_DIR.mkdir(parents=True, exist_ok=True)
     cache: dict[str, object] = {}
-    for e in load_data():
+    data = load_data()
+    per_photo = rows_per_photo(data)
+    for e in data:
+        if "fjernet" in e:   # the photo has left the pipeline; its original is in quarantine
+            continue
+        if not needs_crop(e, per_photo[e["processed"]]):
+            (CROP_DIR / crop_name(e)).unlink(missing_ok=True)
+            continue
         if (CROP_DIR / crop_name(e)).exists() and not args.force:
             continue
         key = e["original"] or e["processed"]
@@ -148,7 +191,8 @@ def cmd_crop(args) -> int:
         box = (max(0, int((x - mx) * W)), max(0, int((y - my) * H)),
                min(W, int((x + w + mx) * W)), min(H, int((y + h + my) * H)))
         im.crop(box).save(CROP_DIR / crop_name(e), quality=90)
-    print(f"crops in {CROP_DIR}: {len(list(CROP_DIR.glob('*.jpg')))}")
+    uncropped = sum(1 for e in data if "fjernet" not in e and not needs_crop(e, per_photo[e["processed"]]))
+    print(f"crops in {CROP_DIR}: {len(list(CROP_DIR.glob('*.jpg')))}; {uncropped} rows use the whole photo (not cropped)")
     return 0
 
 
@@ -190,11 +234,15 @@ def cmd_csv(args) -> int:
         DATA.write_text(after, encoding="utf-8")
         print(f"{DATA}: {removed} entries noted as removed, {relinked} linked to a kept copy")
     rows = []
+    per_photo = rows_per_photo(data["stokker"])
     for e in data["stokker"]:
         if "fjernet" in e:
             continue
         local = (CROP_DIR / crop_name(e)).resolve().as_uri()  # temporary link until the crop is on Drive
-        r = {"crop_drive": drive_url(e.get("crop_drive_id")) or local, "original_drive": drive_url(e.get("original_drive_id")),
+        original = drive_url(e.get("original_drive_id"))
+        # a box covering nearly the whole photo is not cropped: the crop column links to the original
+        crop = (drive_url(e.get("crop_drive_id")) or local) if needs_crop(e, per_photo[e["processed"]]) else original
+        r = {"crop_drive": crop, "original_drive": original,
              "dato": photo_date(e.get("processed", ""))}
         for p in PEOPLE:
             src = e if p == "prosjekt" else {}
@@ -212,6 +260,101 @@ def cmd_csv(args) -> int:
     return 0
 
 
+def load_assessed() -> list[dict]:
+    if not ASSESSED.exists():
+        return []
+    with ASSESSED.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def write_drive():
+    """Drive client with the write token (scope drive). Used only by trash-duplicates."""
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    if not WRITE_TOKEN.exists():
+        sys.exit(f"Missing {WRITE_TOKEN} (token with write access to Drive)")
+    creds = Credentials.from_authorized_user_file(str(WRITE_TOKEN))
+    if not creds.valid and creds.expired and creds.refresh_token:
+        creds.refresh(Request())
+        WRITE_TOKEN.write_text(creds.to_json(), encoding="utf-8")
+    return build("drive", "v3", credentials=creds, cache_discovery=False)
+
+
+def cmd_crop_ids(args) -> int:
+    """Drive ids of the uploaded crops, matched by file name, into stokker.json."""
+    import fetch_images
+    folder = config_folder_id(args.folder)
+    listed = [f for _sub, f in fetch_images.DriveSource().list_folder(folder)]
+    by_name: dict[str, list[str]] = defaultdict(list)
+    for f in listed:
+        by_name[f["name"]].append(f["id"])
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    per_photo = rows_per_photo(data["stokker"])
+    wanted = {crop_name(e): e for e in data["stokker"]
+              if "fjernet" not in e and needs_crop(e, per_photo[e["processed"]])}
+    missing = sorted(n for n in wanted if n not in by_name)
+    doubles = sorted(n for n in wanted if len(by_name.get(n, [])) > 1)
+    extra = sorted(n for n in by_name if n not in wanted)
+    print(f"{len(listed)} files in the folder; {len(wanted)} crops needed, {len(missing)} missing, "
+          f"{len(doubles)} with more than one file, {len(extra)} not used by any row")
+    for label, names in (("missing", missing), ("more than one file", doubles), ("not used", extra)):
+        for n in names[:10]:
+            print(f"  {label}: {n}")
+    set_ = 0
+    for n, e in wanted.items():
+        ids = by_name.get(n, [])
+        if len(ids) == 1 and e.get("crop_drive_id") != ids[0]:
+            e["crop_drive_id"] = ids[0]
+            set_ += 1
+    print(f"{set_} crop_drive_id {'would be ' if args.dry_run else ''}set")
+    if not args.dry_run:
+        DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        cmd_csv(args)
+    return 1 if missing or doubles else 0
+
+
+def config_folder_id(ref: str) -> str:
+    import config
+    return config._folder_id(ref)
+
+
+def cmd_trash_duplicates(args) -> int:
+    """Move the files assessed as duplicates (dubletter_vurdert.csv) to the Drive trash."""
+    rows = load_assessed()
+    todo = [r for r in rows if r["vurdering"] == "dublett" and r["slettes"] and not r["slettet"]]
+    print(f"{len(todo)} files to move to the trash")
+    if not todo:
+        return 0
+    drive = write_drive()
+    get = lambda fid: drive.files().get(fileId=fid, fields="id,name,trashed", supportsAllDrives=True).execute()
+    day = __import__("datetime").date.today().isoformat()
+    failed = 0
+    for r in todo:
+        kept = [get(fid) for fid in r["filer"].split() if fid != r["slettes"]]
+        target = get(r["slettes"])
+        if not kept or any(k["trashed"] for k in kept):
+            print(f"SKIP  {r['gruppe']}: a file that is kept is in the trash")
+            failed += 1
+            continue
+        if target["trashed"]:
+            r["slettet"] = f"{day}, lå allerede i papirkurven"
+            print(f"SKIP  {target['name']}: already in the trash")
+            continue
+        if args.dry_run:
+            print(f"would trash: {target['name']}  (keeps {', '.join(k['name'] for k in kept)})")
+            continue
+        drive.files().update(fileId=r["slettes"], body={"trashed": True}, supportsAllDrives=True).execute()
+        r["slettet"] = f"{day}, papirkurven"
+        print(f"TRASH {target['name']}")
+    if not args.dry_run:
+        with ASSESSED.open("w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+    return 1 if failed else 0
+
+
 def cmd_duplicates(args) -> int:
     """Duplicate photos on Drive: identical files (same md5) and photos taken at the same second (burst/HDR copies).
     Writes prosjektering/ombruk/dubletter.csv: one row per file in a group, with a suggestion of which one to keep.
@@ -220,6 +363,7 @@ def cmd_duplicates(args) -> int:
     files = {fid: f for folder in sync["folders"].values() for fid, f in folder["files"].items()}
     orig = originals()
     by_path = {o["path"]: n for n, o in orig.items()}
+    assessed = {r["gruppe"]: set(r["filer"].split()) for r in load_assessed()}
     groups = defaultdict(list)
     for fid, f in files.items():
         if f.get("md5"):
@@ -230,7 +374,7 @@ def cmd_duplicates(args) -> int:
             groups[("samme tidspunkt", name[:15])].append(fid)
     rows = []
     for (kind, key), fids in sorted(groups.items(), key=lambda kv: kv[0][1]):
-        if len(set(fids)) < 2:
+        if len(set(fids)) < 2 or set(fids) <= assessed.get(f"{kind}: {key}", set()):
             continue
         fids = sorted(set(fids), key=lambda i: (files[i]["path"].split("/")[-1].startswith("Kopi av"), files[i].get("createdTime", "")))
         for i, fid in enumerate(fids):
@@ -259,8 +403,14 @@ def main(argv=None) -> int:
     cr.add_argument("--force", action="store_true", help="crop again even if the file exists (after a box is changed)")
     sub.add_parser("csv")
     sub.add_parser("duplicates")
+    ci = sub.add_parser("crop-ids")
+    ci.add_argument("folder", help="Drive folder (link or id) the crops were uploaded to")
+    ci.add_argument("--dry-run", action="store_true", help="show the matching, change nothing")
+    t = sub.add_parser("trash-duplicates")
+    t.add_argument("--dry-run", action="store_true", help="show what would be moved to the trash")
     args = ap.parse_args(argv)
-    return {"candidates": cmd_candidates, "crop": cmd_crop, "csv": cmd_csv, "duplicates": cmd_duplicates}[args.cmd](args)
+    return {"candidates": cmd_candidates, "crop": cmd_crop, "csv": cmd_csv, "duplicates": cmd_duplicates,
+            "trash-duplicates": cmd_trash_duplicates, "crop-ids": cmd_crop_ids}[args.cmd](args)
 
 
 if __name__ == "__main__":

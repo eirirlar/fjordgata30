@@ -8880,6 +8880,16 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Estimat: ca. 5 min. Tidsbruk: ca. 2 min (11:57–11:59).
 - Steg 1–4 i første runde (03.12) ble ikke tidtatt. Arbeidet ble avbrutt av statusmeldinger i chatten.
 
+**Svar fra brukeren 2026-12-08 (første del):**
+
+- Driftskostnadene beholdes.
+- HRP-fakturaene ses samlet. Brannrådgivningen for UNI og energidelen hos Kulturminnefondet blir stående.
+- Markos timer oktober–desember legges også på Kulturminnefondet.
+- Alle dugnadstimer teller.
+- Alt SAAHA-arbeid rapporteres til Byantikvaren.
+- Ført i kapittel 6.1 i arbeidsdokumentet. Resten av punktene gjennomgås av brukeren.
+- Estimat: ca. 2 min. Tidsbruk: 12:10–12:12.
+
 **Berørte filer:** `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md`, `bakgrunn/stotte/`, `stotte/README.md`
 
 **Kobling:** T193 (Byantikvaren), T194 (Kulturminnefondet), T195 (UNI)
@@ -9251,10 +9261,7 @@ Ny gjennomgang av de 1 905 bildene som bildebehandlingen har merket med tømmer 
 - **Feil som er rettet ved slutten:**
   - **Ulike bilder med samme filnavn ga samme beskårne fil.** Det var 643 rader, der filnavnet kolliderte i ulike mapper, for eksempel `extracted/bilder2/processed/`. Filnavnet har nå bildenummeret først (`<nr>_<navn>_<n>.jpg`). De eksisterende filene er omdøpt, og de manglende er beskåret. Kontroll av 1 346 filer (alle kolliderende og et utvalg av resten) mot boksene ga ingen avvik.
   - **Tre rader hadde dato i stedet for ja/nei/usikker i `demonteres`.** De er rettet.
-- **Gjenstår:**
-  - Byggherren laster opp `temp/stokker_crop/` (3 120 filer) til Drive og gir lenken.
-  - Deretter føres `crop_drive_id` inn, noe som krever tillatelse til Drive.
-  - Kristian og Ole Morten fyller ut sine kolonner.
+- **Gjenstår:** se «Status 2026-12-08» nederst i oppgaven. Tallene her gjaldt før mappa `processed` ble slettet.
 
 **Identiske kopier tatt ut (2026-12-07, byggherren: «de må slettes fra driven»):**
 
@@ -9282,6 +9289,69 @@ Estimat ca. 2 minutter. Tidsbruk 18:14–18:16.
 - da samtalen ble komprimert
 
 Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten tok ca. 3 minutter.
+
+**Status 2026-12-08 (gjeldende):**
+
+- **Gjort:**
+  - Alle 1 905 bildene merket med tømmer er gjennomgått og har gitt 3 120 rader i `prosjektering/ombruk/stokker.json`.
+  - Mappa `processed` i bilder2 (1 256 nedskalerte kopier) er slettet på Drive, og bildepipelinen har fjernet dem. 1 132 rader fra 667 av disse bildene har feltet `fjernet` i `stokker.json` og er tatt ut av CSV-en. Dublettkommentarer som pekte på fjernede bilder, er rettet.
+  - `prosjektering/ombruk/stokker_bilder.csv` har 2 157 rader (se «Tall nå» under). Hver har prosjektets anslag for demontering, diameter og ombruk (N/O/K), alle med lav sikkerhet.
+  - De beskårne bildene ligger i `temp/stokker_crop/` (2 071 filer, ikke i git). 86 rader bruker hele bildet. Beskårne bilder for de fjernede radene er slettet.
+  - `prosjektering/ombruk/dubletter.csv` har 74 rader i 32 grupper, og 42 filer er merket «slett?». Alle er bilder tatt i samme sekund (serie- eller HDR-bilder), altså ikke sikre dubletter.
+- **Gjenstår, i rekkefølge:**
+  1. Byggherren laster opp `temp/stokker_crop/` (2 071 filer) til Drive og gir lenken til mappa. Ingen beskårne bilder er lastet opp ennå: `crop_drive_id` er tom for alle rader, og `crop_drive` lenker til lokale filer.
+  2. `crop_drive_id` føres inn i `stokker.json`, og `uv run scripts/stokker_bilder.py csv` kjøres på nytt. Det krever tillatelse til Drive.
+  3. CSV-en lastes opp til Drive og gjøres om til Google Sheets. Kristian og Ole Morten fyller ut sine kolonner.
+  4. **Gjennomgang av `dubletter.csv`** (32 grupper, 42 «slett?»). Ferdig vurdert av byggherren 2026-12-08:
+     - **Dubletter (20 grupper, slett «slett?»-fila):**
+       - Ole Morten-serier: `20230112_123701`, `20230112_130057`, `20230112_144431`, `20230112_151755`, `20230113_133120`, `20230113_133221`, `20230116_112329`, `20230116_113011`, `20230116_113353`, `20230116_113516`, `20230116_113757`, `20230126_131121`, `20260217_123615`, `20260217_125936`, `20260217_125941`, `20260217_135054` og `20260528_134718`
+       - HEIC + JPEG, der JPEG-en slettes: `20260716_081049`, `20260718_104444` og `20260718_104509`
+       - Til sammen 20 filer.
+     - **Ikke dubletter (12 grupper, alle filer beholdes):** `20230116_112332`, `20230116_112402`, `20230126_130657`, `20230126_130831`, `20260523_150000`, `20260612_150000`, `20260821_024630`, `20260825_034852`, `20260825_034856`, `20261203_220559`, `20261203_220610` og `20261203_220622`. Det er ulike bilder fra samme sekund. Gruppene med `…_150000` har reservetidspunkt fra opplastingsdato.
+     - **Mønster:** de 20 dublettene er ett opptak lagret to ganger, enten med ett sekunds forskjell eller `(0)` i navnet i samme mappe, eller som HEIC og JPEG. Bilder fra ulike kilder eller mapper har vært ulike bilder.
+     - **Utført 2026-12-08 (12:40–12:50):**
+       - **Vurderingene** lagres i `prosjektering/ombruk/dubletter_vurdert.csv`. `stokker_bilder.py duplicates` hopper over grupper der alle filene er vurdert.
+       - **Sletting:** ny kommando `trash-duplicates` sjekker at filene som beholdes, finnes, og la de 20 dublettene i papirkurven med `secrets/token_write.json`.
+       - **Pipelinen:** `score_all --fetch` fjernet de 20. 17 manuelle vurderinger ble arkivert, og totalscoren har 1 929 bilder.
+       - **Stokkoversikten:**
+         - 20 stokk-rader fikk `fjernet`.
+         - 8 rader ble koblet om til fila som ble beholdt, og de beskårne bildene deres ble laget på nytt.
+         - 16 dublettkommentarer ble rettet.
+         - `crop` hopper nå over rader med `fjernet`.
+         - `stokker_bilder.csv` har 1 968 rader og 1 968 beskårne bilder.
+         - `dubletter.csv` er tom.
+  5. **De 211 nye originalene fra bilder2 er gjennomgått (2026-12-08, 12:57–13:01):**
+     - **Kandidater:** 125 av de 211 er merket med tømmer av RAM, samme utvalg som i første runde.
+     - **Flyttet over fra slettede kopier:** 108 av de 125 er samme bilde som en slettet kopi i mappa `processed`. Avstanden mellom miniatyrbildene er ca. 0,05. De 184 radene til kopiene er flyttet til originalene (`nr` 1906–2013, feltet `overfort_fra` viser kopiens navn). Utsnittene er kontrollert visuelt på kontaktark med boksene tegnet inn, og alle passet. Dublettkommentarene er tatt bort, fordi byggherren har vurdert HRP-bildene og Ole Morten-bildene fra samme sekund som ulike bilder.
+     - **Nye bilder:** 17 er gjennomgått ett og ett.
+       - 4 bilder gir 5 rader (`nr` 2014–2017): en løs, malt bjelke under brygga, en mørk tømmervegg mot nabobygget og tre hvitmalte stolper på kontoret.
+       - 13 er ikke tømmer: betong og nytt gangdekke, steinfundament med nye bjelker, butikk og innredning, og en forskalt søyle.
+     - **De øvrige 86 av de 211** er ikke merket med tømmer og er ikke gjennomgått, som i første runde.
+
+**Beskjæring (2026-12-08):** et utsnitt som dekker minst 80 % av bildet (marg medregnet), beskjæres ikke når bildet bare har én rad. `crop_drive` lenker da til originalen. Har bildet flere rader, beskjæres det alltid, fordi utsnittet skiller stokkene fra hverandre. Regelen gjelder 86 rader. De andre utsnittene dekker en mindre del av bildet: bare 318 av 1 968 dekket halvparten eller mer. Regelen ligger i `needs_crop()` i `scripts/stokker_bilder.py`.
+
+**Beskårne bilder på Drive (2026-12-08, 13:26–13:30):**
+
+- **Opplasting:** byggherren lastet opp `temp/stokker_crop/` til mappa `stokker_crop` på Drive: https://drive.google.com/drive/u/1/folders/1Gi_Ll9XWAlUKsFf8-4nQ-5wWq7kHYznV. Den ligger utenfor bilder1 og bilder2, så bildepipelinen henter den ikke.
+- **Drive-ID-er:** ny kommando `stokker_bilder.py crop-ids <mappe>` henter fillista med lesetokenet og kobler filene til radene etter navn. Alle 2 071 filene passet, uten manglende, doble eller ubrukte. `crop_drive_id` er ført inn, og CSV-en er laget på nytt.
+- **Feil som er rettet:** 3 rader hadde ingen bildelenke. De har ingen original på Drive og dekket nesten hele bildet, så de var ikke beskåret. Regelen er endret: en rad uten original på Drive beskjæres alltid.
+- **Gjenstår:**
+  - Byggherren laster opp de 3 nye beskårne bildene til samme mappe: `0457_20260624_102900_001_1.jpg`, `0459_20260624_102758_001_1.jpg` og `0461_20260624_102105_001_1.jpg` i `temp/stokker_crop/`.
+  - Deretter kjøres `crop-ids` på nytt.
+  - Til slutt lastes CSV-en opp og gjøres om til Google Sheets for Kristian og Ole Morten.
+
+**Regnearket og instruksen (2026-12-08):**
+
+- **Regnearket:** byggherren har laget Google Sheets-regnearket fra CSV-en: https://docs.google.com/spreadsheets/d/1WoIynBGGG44ahK5DO7Vy3MbpSGS3RvksZtMmAZWC3m4/
+- **E-posten** til Kristian og Ole Morten står i `leveranser/2026-12-08_epost_regneark_stokker.txt` (ren tekst til Gmail). Den forklarer kolonnene, verdiene og rekkefølgen: filtervisning, først `ja` og `usikker`, og fyll inn også ved enighet.
+- **Datokolonnen** ble lest som tekst ved importen. Forslag til byggherren: en hjelpekolonne med `DATO()`/`TID()`, eller å skrive datoen i CSV-en på formen arkets språk tolker. Dette er ikke avklart.
+- **Overlevert 2026-12-08:** byggherren har sendt regnearket og e-posten til Kristian og Ole Morten, med **frist fredag 11.12.2026** for svarene.
+- **Gjenstår:**
+  - Når svarene er inne: lese regnearket, sammenligne vurderingene til Kristian og Ole Morten med prosjektets anslag, og oppsummere hvilke stokker som skal demonteres og hva de kan brukes til (N/O/K).
+  - Uavklart: datokolonnen i regnearket er tekst.
+- **Utsnittene uten Drive-lenke** (`0457_…`, `0459_…`, `0461_…`): disse 3 utsnittene ble laget etter at mappa var lastet opp. Byggherren har bestemt at de ikke lastes opp (2026-12-08). De tre radene lenker til en lokal fil, og ingen av dem har original på Drive.
+
+**Tall nå:** `stokker_bilder.csv` har 2 157 rader fra 1 111 bilder. `temp/stokker_crop/` har 2 074 beskårne bilder (2 071 på Drive), og 83 rader lenker til originalen. `stokker.json` har 3 309 rader, hvorav 1 152 er merket `fjernet`.
 
 **Berørte filer:**
 - CSV-en `prosjektering/ombruk/stokker_bilder.csv` (stedet avklart med byggherren 2026-12-07)
