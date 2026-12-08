@@ -61,7 +61,8 @@ def originals() -> dict[str, dict]:
     """processed name -> {path (relative to temp/bilder), drive_id}. Built from the pipeline's registers.
     Files removed from Drive are no longer in the fetch log, so the link goes to a copy that is kept."""
     hashes = json.loads((PROCESSED / ".source_hashes.json").read_text(encoding="utf-8"))
-    by_hash = hashes["by_hash"]
+    register = json.loads(removals.REGISTER.read_text(encoding="utf-8"))
+    by_hash = {h: e["name"] for h, e in register["images"].items()}
     sync = json.loads((BILDER / ".drive_sync.json").read_text(encoding="utf-8"))
     ids = {f["path"]: fid for folder in sync["folders"].values() for fid, f in folder["files"].items()}
     out: dict[str, dict] = {}
@@ -160,8 +161,7 @@ def photo_date(processed: str) -> str:
 
 
 def retired_names() -> set[str]:
-    reg = PROCESSED / ".source_hashes.json"
-    return set(json.loads(reg.read_text(encoding="utf-8")).get("retired", {})) if reg.exists() else set()
+    return removals.register_names()[1]
 
 
 def mark_removed(data: dict) -> tuple[int, int]:

@@ -42,9 +42,15 @@ def test_quarantine_never_overwrites(sandbox, tmp_path):
     assert files == ["f.1.jpg", "f.jpg"]
 
 
+def write_register(cfg, active, retired):
+    import json
+    images = {f"{i:064d}": {"name": n} for i, n in enumerate(list(active) + list(retired))}
+    (cfg.DATA_DIR / "image_register.json").write_text(
+        json.dumps({"images": images, "retired": {n: {} for n in retired}}), encoding="utf-8")
+
+
 def test_prune_scores_and_archive_manual(sandbox):
-    for n in ("a.jpg", "b.jpg"):
-        (sandbox.PROCESSED_DIR / n).write_bytes(b"x")
+    write_register(sandbox, ["a.jpg", "b.jpg"], ["c.jpg"])
     auto = sandbox.DATA_DIR / "scores_auto.csv"
     manual = sandbox.DATA_DIR / "scores_manual.csv"
     write_csv(auto, ["filnavn", "v"], [["a.jpg", 1], ["b.jpg", 2], ["c.jpg", 3]])
@@ -61,24 +67,25 @@ def test_prune_scores_and_archive_manual(sandbox):
     assert removals.prune_scores(auto, False, False) == 0            # second run: nothing
 
 
+def test_missing_locally_keeps_rows(sandbox):
+    """A fresh checkout: processed/ is empty, but no name is retired, so every row stays."""
+    write_register(sandbox, ["a.jpg", "b.jpg"], [])
+    auto = sandbox.DATA_DIR / "scores_auto.csv"
+    write_csv(auto, ["filnavn", "v"], [["a.jpg", 1], ["b.jpg", 2], ["unknown.jpg", 3]])
+    assert removals.prune_scores(auto, False, False) == 0
+    assert read_names(auto) == ["a.jpg", "b.jpg", "unknown.jpg"]
+
+
 def test_prune_keeps_line_endings(sandbox):
-    (sandbox.PROCESSED_DIR / "a.jpg").write_bytes(b"x")
+    write_register(sandbox, ["a.jpg"], ["c.jpg"])
     path = sandbox.DATA_DIR / "scores_manual.csv"
     path.write_bytes(b"filnavn,score\na.jpg,5\nc.jpg,7\n")
     removals.prune_scores(path, False, False)
     assert path.read_bytes() == b"filnavn,score\na.jpg,5\n"
 
 
-def test_prune_refuses_when_processed_is_empty(sandbox):
-    auto = sandbox.DATA_DIR / "scores_auto.csv"
-    write_csv(auto, ["filnavn", "v"], [["a.jpg", 1]])
-    with pytest.raises(SystemExit):
-        removals.prune_scores(auto, True, False)
-    assert read_names(auto) == ["a.jpg"]
-
-
 def test_prune_threshold(sandbox):
-    (sandbox.PROCESSED_DIR / "keep.jpg").write_bytes(b"x")
+    write_register(sandbox, ["keep.jpg"], [f"g{i}.jpg" for i in range(10)])
     auto = sandbox.DATA_DIR / "scores_auto.csv"
     write_csv(auto, ["filnavn", "v"], [["keep.jpg", 0]] + [[f"g{i}.jpg", i] for i in range(10)])
     with pytest.raises(removals.TooManyRemovals):

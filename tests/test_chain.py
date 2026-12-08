@@ -4,7 +4,8 @@ The whole pipeline (score_all.py) in a sandbox with a fake Drive listing (FG30_F
 Runs the real steps, models included, on 30 small test photos, so it takes several
 minutes and needs ImageMagick. Skipped unless FG30_CHAIN=1:
     FG30_CHAIN=1 uv run --with pytest --with pillow pytest tests/test_chain.py -s
-The scenarios build on each other and run in one test, in the order of the test plan.
+The scenarios build on each other and run in one test, in the order of the test plan;
+k simulates a fresh checkout (no temp/bilder, data/ as committed).
 """
 from __future__ import annotations
 
@@ -99,7 +100,11 @@ def lines(path: Path) -> list[str]:
 
 
 def register(cfg) -> dict:
-    return json.loads((cfg.PROCESSED_DIR / ".source_hashes.json").read_text(encoding="utf-8"))
+    """The naming register in data/ (by_hash, retired) plus the local by_path cache."""
+    reg = json.loads((cfg.DATA_DIR / "image_register.json").read_text(encoding="utf-8"))
+    local = json.loads((cfg.PROCESSED_DIR / ".source_hashes.json").read_text(encoding="utf-8"))
+    return {"by_hash": {h: e["name"] for h, e in reg["images"].items()}, "retired": reg["retired"],
+            "by_path": local["by_path"]}
 
 
 def name_of(cfg, fid: str) -> str:
@@ -214,3 +219,15 @@ def test_chain(sandbox, tmp_path):
     out = run("--fetch")
     assert snapshot(cfg) == snap
     assert "0 nye, 0 endret, 0 flyttet, 0 fjernet" in out
+
+    # k. fresh checkout: temp/bilder is gone, data/ (register, scores) is as in git.
+    # Same names, same files in data/, and nothing is scored again.
+    data_before = {p.name: p.read_bytes() for p in cfg.DATA_DIR.iterdir() if p.is_file()}
+    names_before = {p.name for p in cfg.PROCESSED_DIR.glob("*.jpg")}
+    shutil.rmtree(cfg.BILDER_DIR)
+    out = run("--fetch")
+    assert {p.name for p in cfg.PROCESSED_DIR.glob("*.jpg")} == names_before
+    assert {p.name: p.read_bytes() for p in cfg.DATA_DIR.iterdir() if p.is_file()} == data_before
+    for line in ("råscore: 0 nye bilder", "tagging (RAM): 0 nye bilder", "CLIP: 0 nye bilder, 0 å backfille",
+                 "kalibrering: uendret grunnlag", "totalscore: uendret"):
+        assert line in out, line
