@@ -9,6 +9,7 @@ Oversikt over bildene av tømmerstokker, som grunnlag for å klassifisere stokke
 | `stokker.json` | Én post per beskåret bilde: originalen (sti i `temp/bilder/` og Drive-ID), beskjæringsboksen, prosjektets anslag (diameter, lengde, ombruk, kommentar) og Drive-ID-en til det beskårne bildet når det er lastet opp. Kilden for CSV-en og de beskårne bildene. |
 | `stokker_bilder.csv` | Arket som skal lastes opp til Drive og gjøres om til Google Sheets. Lages av `stokker.json`. |
 | `dubletter.csv` | Like bilder på Drive (samme innhold eller samme tidspunkt), med forslag til hvilken fil som beholdes. Lages med `duplicates`. |
+| `dubletter_vurdert.csv` | Byggherrens vurdering av gruppene i `dubletter.csv`: `dublett` (fila i `slettes` legges i papirkurven) eller `ulike bilder` (alle beholdes), med Drive-ID-ene i gruppen og status for slettingen. `duplicates` hopper over grupper der alle filene er vurdert. En gruppe som får en ny fil, kommer med igjen. |
 | `slettes_drive.csv` | Identiske kopier (samme md5) som skal slettes på Drive, med lenke til kopien som beholdes. Kolonnen `slettet` viser status: lagt i papirkurven, beholdt (fordi originalen allerede lå i papirkurven) eller lå allerede i papirkurven. Kopiene er fjernet fra Drive, og bildepipelinen har tatt dem ut av henteloggen (2026-12-08). |
 
 De beskårne bildene ligger i `temp/stokker_crop/`, ikke i git. Byggherren laster dem opp til Drive.
@@ -33,12 +34,14 @@ uv run scripts/stokker_bilder.py candidates [--from 2026-10-01]   # kandidater o
 uv run scripts/stokker_bilder.py crop                             # beskårne bilder i temp/stokker_crop/
 uv run scripts/stokker_bilder.py csv                              # stokker_bilder.csv
 uv run scripts/stokker_bilder.py duplicates                       # dubletter.csv
+uv run scripts/stokker_bilder.py trash-duplicates [--dry-run]    # vurderte dubletter i papirkurven (skrivetoken)
 ```
 
 - **Kandidatene:** bildene bildebehandlingen har merket som stokk (RAM-taggene `log`, `tree trunk`, `stump`, `timber`, `firewood` i `data/scores_ram.csv`), fra og med datoen. Med `--all-timber` kommer også `beam`, `lumber`, `plank`, `wood`, `wooden` og `board` med, og med `--newest-first` sorteres de nyeste først.
 - **Originalene** leses fra `temp/bilder/extracted/` (lastet ned av `score_all.py`), ikke fra de nedskalerte bildene i `processed/`.
 - **Drive-lenkene til originalene** kommer fra `temp/bilder/.drive_sync.json`.
-- **Når de beskårne bildene er lastet opp:** Drive-ID-en for hvert bilde føres inn som `crop_drive_id` i `stokker.json`, og `csv` kjøres på nytt. Å hente ID-ene fra Drive-mappa krever tillatelse til Drive.
+- **Når de beskårne bildene er lastet opp** (mappa `stokker_crop` på Drive, utenfor bilder1 og bilder2): `uv run scripts/stokker_bilder.py crop-ids <mappelenke>` fører Drive-ID-ene inn som `crop_drive_id` etter filnavn og lager CSV-en på nytt. Den krever tillatelse til Drive.
+- **Rader uten original på Drive** beskjæres alltid, også når utsnittet dekker nesten hele bildet, så de får et bilde å lenke til.
 
 ## Utvalget (2026-12-07, andre runde)
 
@@ -61,7 +64,12 @@ uv run scripts/stokker_bilder.py duplicates                       # dubletter.cs
 - **identisk innhold:** samme md5
 - **samme tidspunkt:** samme sekund i filnavnet fra bildebehandlingen
 
-Kolonnene er `gruppe`, `behold` (ja for den første, ellers «slett?»), `drive`, `fil`, `lastet_opp` og `bildebehandling`. Byggherren går gjennom fila og sletter på Drive selv. Kjøringen 2026-12-07 ga 2 308 rader, hvorav 1 203 «slett?». Etter at kopiene og mappa `processed` er fjernet fra Drive, har den 58 rader (2026-12-08), alle «samme tidspunkt», hvorav 32 «slett?».
+Kolonnene er `gruppe`, `behold` (ja for den første, ellers «slett?»), `drive`, `fil`, `lastet_opp` og `bildebehandling`. Byggherren går gjennom fila og sletter på Drive selv. Kjøringen 2026-12-07 ga 2 308 rader, hvorav 1 203 «slett?». Etter at kopiene og mappa `processed` er fjernet fra Drive, hadde den 58 rader (2026-12-08 formiddag). Etter at 211 originaler i bilder2 ble hentet samme dag, har den 74 rader i 32 grupper, alle «samme tidspunkt», hvorav 42 «slett?». Byggherren har vurdert alle 32 gruppene. 20 var dubletter: ett opptak lagret to ganger i samme mappe, med ett sekunds forskjell eller `(0)` i navnet, eller som HEIC og JPEG. Den ene fila ble lagt i papirkurven 2026-12-08. 12 var ulike bilder. Vurderingene står i `dubletter_vurdert.csv`, og `dubletter.csv` er nå tom. Bildepipelinen har fjernet de 20. Stokk-radene deres har fått `fjernet` (20 rader), 8 rader er koblet om til fila som ble beholdt, og 16 dublettkommentarer på de beholdte radene er rettet. `stokker_bilder.csv` hadde da 1 968 rader.
+- **Originalene fra bilder2 (2026-12-08):**
+  - **Flyttet over:** 108 av de 211 originalene som ble hentet, er samme bilde som en slettet kopi. De 184 radene til kopiene er flyttet til originalene, og feltet `overfort_fra` viser kopiens navn.
+  - **Nye:** 17 andre med tømmermerke er gjennomgått og har gitt 5 rader.
+  - **Resultat:** `stokker_bilder.csv` har 2 157 rader.
+- **Beskjæring:** et utsnitt som dekker minst 80 % av et bilde med bare én rad, beskjæres ikke. `crop_drive` lenker da til originalen. Det gjelder 83 rader.
 
 - **Identiske kopier (samme md5) er sikre dubletter.** De 130 kopiene er flyttet til `slettes_drive.csv`. De er fjernet fra Drive og fra bildepipelinen, så `duplicates` og koblingen til originalene ser dem ikke lenger.
   - 84 rader i `stokker.json` lenket til en slik kopi. Lenken er flyttet til kopien som beholdes, og ingen rader er fjernet.
