@@ -181,7 +181,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T202 [x]` Nyeste arkitekttegninger som bilder i git, i stedet for mai-versjonene
 - `T203 [x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
-- `T205 [~]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive (venter på ja til ekte kjøring)
+- `T205 [x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
 
 ## Nye oppgaver
 
@@ -9292,7 +9292,7 @@ Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten
 
 **Kobling:** T197.44 (kartlegging av tømmeret som er igjen i bygget), T144 (SkatteFUNN, ombruk av rundtømmer), T22 og T98 (Enova ombrukskartlegging).
 
-### T205 `[~]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive (venter på ja til ekte kjøring)
+### T205 `[x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
 
 **Kontekst:** To ting ble fjernet fra Drive 2026-12-07:
 
@@ -9452,18 +9452,40 @@ Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 t
 - **Stokkene:** 1 132 stokk-rader fra 667 bilder ville blitt tatt ut av `stokker_bilder.csv`, som i konteksten over.
 - **Referanser:** referansesjekken fant 5 755 referanser i 9 filer, de fleste i `prosjektering/ombruk/`. Treffene i leveransene (KMF, BYA, UNI) gjelder kopier i `bilder/` i repoet og påvirkes ikke.
 
-**Gjenstår:**
+**Ekte kjøring (2026-12-08, etter ja fra byggherren):** `uv run scripts/score_all.py --fetch --confirm-removals`.
 
-- **Ekte kjøring:** `uv run scripts/score_all.py --fetch --confirm-removals`. Den gjøres først når byggherren har sagt ja, og deretter en gang til uten endringer.
-- **Lokale kopier:** eventuelt `uv run scripts/process_images.py --retire-local-copies`.
-- **Kopien:** `temp/t205_kopi/` kan slettes etterpå.
-- **Etterarbeidet** i oversikten over tømmerbildene (over).
+- **Resultat:** samme oppsummering som på kopien. `processed/`, `scores_*.csv`, `scores_manual_archive.csv` og `weights_combined.json` er byte-like med kopien.
+- **Andre kjøring:** endret ingenting.
+- **Data:** `data/scores_*.csv`, `data/weights_combined.json` og `data/scoring_state.json` er endret, og `data/scores_manual_archive.csv` er ny.
+
+**Opprydding (2026-12-08, etter ja fra byggherren):** estimat 5–10 min, tidsbruk 10:25–10:28.
+
+- **Lokale kopier:** `process_images.py --retire-local-copies` har flyttet zip-fila og 186 lokale originaler (154 løse filer og de 32 bildene fra zip-fila) til `temp/bilder/removed/2026-12-08/`. Ingen navn er pensjonert, og en ny kjøring av `score_all` endret verken bildene i `processed/` eller `data/`. Drive er nå eneste kilde.
+- **Kopien:** `temp/t205_kopi/` er slettet.
+- **Etterarbeidet i oversikten over tømmerbildene:**
+  - `stokker_bilder.py csv` har gitt 1 132 rader feltet `fjernet` i `stokker.json`. `stokker_bilder.csv` har nå 1 988 rader.
+  - Dublettkommentarer som pekte på et fjernet bilde, er rettet: 748 «bildet før» og 135 «samme tidspunkt» er tatt bort, og 17 er skrevet om til «samme tidspunkt» der et annet bilde fra samme sekund er igjen.
+  - `dubletter.csv` er laget på nytt: 58 rader, hvorav 32 «slett?».
+  - 1 132 beskårne bilder er slettet fra `temp/stokker_crop/`. Ingen av dem var lastet opp til Drive.
+  - `prosjektering/ombruk/README.md` er oppdatert.
+- **Referanser:** referansesjekken finner nå 2 535 referanser i 7 filer. Det er de fjernede radene i `stokker.json`, den historiske `slettes_drive.csv`, konteksten i denne oppgaven og navnelikhet i fire leveranser der bildene ligger i `bilder/`.
+
+**Ingen startdato (2026-12-08, etter beslutning fra byggherren):**
+
+- **Hvorfor de 211 aldri ble hentet:** startdatoen ved første henting var zip-fila sin nedlastingstid minus 28 dager. Den bygde på en antakelse om at alt eldre lå i zip-fila, men zip-fila hadde bare 33 filer.
+- **Beslutning:** `--since` skal finnes, men ikke være standard noe sted.
+- **Endret:** `fetch_images.py` har ikke lenger startdato, `first_run_start()` eller `start` i loggen. Alt som ikke står i loggen, hentes. `--since` er et frivillig filter for én kjøring.
+- **Tester og dokumentasjon:** enhetstesten for startdato er erstattet, og kjedetesten trenger ikke `--since`. `docs/bildescoring.md` og `docs/referanse.md` er oppdatert.
+- **Henting:** `score_all.py --fetch` hentet og scoret de 211 filene (10:35–11:05, mot estimert ca. 15 min). Nedlasting, konvertering og CLIP-backfill av 1 738 bilder mot nye tagger tok mest tid. Totalscoren har nå 1 949 bilder, og kalibreringen har R² 0,690.
+- **Kontroll:** en ny kjøring endret ingenting, og alle 26 testene består, også kjedetesten.
+
+**Navn på originalene til slettede kopier (beslutning):** 202 av de 211 er tatt i samme sekund som et pensjonert navn. De er trolig originalene som mappa `processed` var nedskalerte kopier av. Et pensjonert navn brukes aldri igjen, så de har fått løpenummer, for eksempel `20230126_131611_001.jpg`. Pipelinen sammenligner bare på sjekksum, aldri på likhet, fordi serie- og HDR-bilder også er tatt i samme sekund. Regelen er dokumentert i `docs/bildescoring.md`, i docstringen i `scripts/process_images.py` og i `prosjektering/ombruk/README.md`. Originalene kommer med i oversikten over tømmerbildene ved neste `candidates`-runde, og radene med `fjernet` blir stående som historikk.
 
 **Berørte filer (faktisk):**
 
 - **Endret:** `scripts/config.py`, `scripts/fetch_images.py`, `scripts/process_images.py`, `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/build_scores.py`, `scripts/scoring_state.py`, `scripts/score_all.py` og `scripts/stokker_bilder.py`.
 - **Nye:** `scripts/removals.py`, `scripts/check_image_refs.py`, `tests/conftest.py`, `tests/test_fetch_reconcile.py`, `tests/test_removals.py`, `tests/test_process_retire.py` og `tests/test_chain.py`.
 - **Dokumentasjon:** `docs/bildescoring.md`, `docs/referanse.md` og `README.md`.
-- **Data:** `data/` er ikke endret. Det skjer ved den ekte kjøringen.
+- **Data:** endret ved den ekte kjøringen (se over).
 
-**Tidsbruk:** start 09:53 og slutt 10:10 etter klokka (`date`). Det er mye kortere enn estimatet på 3,5–4,5 timer, og det er klokkeslettene som står her. Kjedetesten ble kjørt tre ganger: de to første stoppet på feil i selve testen (rekkefølgen av to bilder fra samme sekund og koding av utskrift). Feilene ble rettet, og tredje kjøring gikk gjennom (alle scenarioene a–j, ca. 2 minutter). En kort melding fra brukeren underveis ble besvart uten å stoppe arbeidet.
+**Tidsbruk:** start 09:53 og slutt 10:10 etter klokka (`date`). Den ekte kjøringen kom etter ja fra brukeren, 10:21–10:22, med kontroll. Det er mye kortere enn estimatet på 3,5–4,5 timer, og det er klokkeslettene som står her. Kjedetesten ble kjørt tre ganger: de to første stoppet på feil i selve testen (rekkefølgen av to bilder fra samme sekund og koding av utskrift). Feilene ble rettet, og tredje kjøring gikk gjennom (alle scenarioene a–j, ca. 2 minutter). En kort melding fra brukeren underveis ble besvart uten å stoppe arbeidet.

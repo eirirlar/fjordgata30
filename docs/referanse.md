@@ -247,7 +247,7 @@ Bildemapper (i prosjektet, git-ignorert; plassering styres av `bilder_dir` i `co
 ```
 temp/bilder/
 ├── *.zip                  – manuelt nedlastede arkiver fra Google Drive (valgfritt)
-├── .drive_sync.json       – hentelogg fra fetch_images.py (startdato og siste henting per mappe, filer)
+├── .drive_sync.json       – hentelogg fra fetch_images.py (siste henting per mappe, filer)
 ├── removed/               – karantene: originaler og prosesserte bilder som er fjernet, per dato
 │   └── removed.json       – logg over alt som er fjernet (Drive-ID, sti, navn) og hentet tilbake
 ├── extracted/             – utpakkede originaler fra zip

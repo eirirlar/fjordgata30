@@ -13,8 +13,8 @@ Every run lists all files in the folders (a few API calls) and compares the list
 with the fetch log <bilder_dir>/.drive_sync.json (per file: Drive ID, local path,
 modifiedTime, createdTime, md5Checksum and photo time):
 
-- new:     not in the log; fetched. A file created and modified before the folder's
-           start date is not fetched (see below).
+- new:     not in the log; fetched (with --since, only if created or modified after
+           that date).
 - changed: md5Checksum differs from the log; fetched again.
 - moved:   same ID, new folder or name on Drive; the local file is moved, not fetched.
 - gone:    in the log but not on Drive any more (deleted, trashed, or moved out of the
@@ -26,9 +26,9 @@ Removals are made only when every folder was listed without error, and not with
 --folder (a file may have moved to another folder). More than 50 files or 10 % gone
 in one run stops the run unless --confirm-removals is given.
 
-Start date per folder: the first run starts at the download time in the name of the
-newest drive-download-<YYYYMMDDTHHMMSSZ>-*.zip in bilder_dir, minus 28 days, and the
-date is kept in the log ("start"). --since overrides it.
+There is no default start date: every file in the folders that is not in the log is
+fetched. --since is an optional filter for one run; files it skips are fetched by the
+next run without it.
 
 Read-only OAuth: secrets/credentials.json (OAuth client, "Desktop app") and
 secrets/token.json (written on first sign-in, which opens the browser).
@@ -48,7 +48,7 @@ import os
 import re
 import sys
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -59,8 +59,6 @@ import scoring_state  # noqa: E402
 SCOPES = ["https://www.googleapis.com/auth/drive.readonly"]
 FOLDER_MIME = "application/vnd.google-apps.folder"
 FIELDS = "id,name,mimeType,modifiedTime,createdTime,md5Checksum,imageMediaMetadata(time)"
-FIRST_RUN_MARGIN = timedelta(days=28)
-ZIP_NAME = re.compile(r"drive-download-(\d{8}T\d{6}Z)")
 _INVALID_FILENAME_CHARS = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
 CREDENTIALS = cfg.PROJECT_ROOT / "secrets" / "credentials.json"
 TOKEN = cfg.PROJECT_ROOT / "secrets" / "token.json"
@@ -86,16 +84,6 @@ def parse_time(value: str) -> datetime:
 
 def drive_timestamp(value: str) -> float:
     return parse_time(value).timestamp()
-
-
-def first_run_start() -> datetime | None:
-    """Download time of the newest drive-download-*.zip in bilder_dir, minus the safety margin."""
-    times = []
-    for z in cfg.BILDER_DIR.glob("drive-download-*.zip"):
-        m = ZIP_NAME.search(z.name)
-        if m:
-            times.append(datetime.strptime(m.group(1), "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc))
-    return max(times) - FIRST_RUN_MARGIN if times else None
 
 
 def load_log() -> dict:
@@ -228,7 +216,7 @@ class Plan:
 
 
 def reconcile(log_folders: dict[str, dict], listings: dict[str, list[tuple[str, dict]]],
-              since: dict[str, datetime | None], force: bool = False, allow_removals: bool = True) -> Plan:
+              since: datetime | None = None, force: bool = False, allow_removals: bool = True) -> Plan:
     """
     Compare the Drive listing of each folder (label -> [(subdir, file)]) with the fetch log.
 
@@ -250,8 +238,7 @@ def reconcile(log_folders: dict[str, dict], listings: dict[str, list[tuple[str, 
             listed_ids.add(fid)
             old = known.get(fid)
             if old is None:
-                start = since.get(label)
-                if start and parse_time(f["createdTime"]) <= start and parse_time(f["modifiedTime"]) <= start:
+                if since and parse_time(f["createdTime"]) <= since and parse_time(f["modifiedTime"]) <= since:
                     plan.too_old += 1
                     continue
                 rel = target_path(label, subdir, f, taken)
@@ -342,7 +329,7 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Mirror the photos in the Drive folders in config.json.")
     p.add_argument("--dry-run", action="store_true", help="show what would change, without changing anything")
     p.add_argument("--since", type=lambda s: datetime.fromisoformat(s).replace(tzinfo=timezone.utc),
-                   help="start date YYYY-MM-DD for new files (overrides the folder's start date)")
+                   help="only fetch new files created or modified after YYYY-MM-DD (this run only; no default)")
     p.add_argument("--folder", help="fetch only this folder, e.g. bilder1 (no removals)")
     p.add_argument("--force", action="store_true", help="fetch even if the file is unchanged since the last fetch")
     p.add_argument("--full", action="store_true", help=argparse.SUPPRESS)  # every run lists everything now
@@ -362,7 +349,6 @@ def main(argv: list[str] | None = None) -> int:
     log = load_log()
     run_started = datetime.now(timezone.utc)
     listings: dict[str, list] = {}
-    since: dict[str, datetime | None] = {}
     errors = 0
 
     for folder in folders:
@@ -373,15 +359,7 @@ def main(argv: list[str] | None = None) -> int:
                   f"Append new folders at the end of drive_folders.")
             errors += 1
             continue
-        if not entry.get("start"):
-            first = first_run_start()
-            if first is None and not args.since and not entry["files"] and not entry.get("last_sync"):
-                print(f"FAIL  {label}: no earlier fetch and no drive-download-*.zip in {cfg.BILDER_DIR}; use --since")
-                errors += 1
-                continue
-            if first:
-                entry["start"] = rfc3339(first)
-        since[label] = args.since or (parse_time(entry["start"]) if entry.get("start") else None)
+        entry.pop("start", None)   # start dates are no longer used (see the module doc)
         print(f"=== {label} ({folder['id']}): lister alle filer på Drive ===", flush=True)
         try:
             listings[label] = source.list_folder(folder["id"])
@@ -397,7 +375,7 @@ def main(argv: list[str] | None = None) -> int:
             scoring_state.summary(f"henting fra Drive: feilet ({errors} mapper), ingenting endret")
         return 1
 
-    plan = reconcile(log["folders"], listings, since, args.force, allow_removals=not args.folder)
+    plan = reconcile(log["folders"], listings, args.since, args.force, allow_removals=not args.folder)
 
     for _old, _new, old_rel, new_rel, _f in plan.moved:
         print(f"{'would move' if args.dry_run else 'flyttes'}: {old_rel}  →  {new_rel}")
@@ -409,7 +387,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f"\n{len(plan.new)} nye, {len(plan.changed)} endret, {len(plan.moved)} flyttet, "
           f"{len(plan.gone)} borte fra Drive, {plan.unchanged} uendret"
-          + (f", {plan.too_old} eldre enn startdatoen (hentes ikke)" if plan.too_old else ""))
+          + (f", {plan.too_old} eldre enn --since (hentes ikke nå)" if plan.too_old else ""))
     if args.folder:
         print("(--folder: filer som er borte fra mappen, fjernes ikke)")
 
