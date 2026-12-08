@@ -161,6 +161,31 @@ Svarene gjelder punkt 1–4, 6 og 7 over. De går foran anbefalingene og vurderi
 
 **Fortsatt åpent:** punkt 5 (timespesifikasjon fra HRP for 140366), deler av punkt 7 (beskrivelser på dugnadstimer uten tekst, forklaring av rekonstruksjonen) og punkt 8 (stabling), samt avklaring 4 (kommunale fakturaer 2024), 6 (KMTE) og kapittel 7 (Enova).
 
+### 6.2 Svar fra brukeren (2026-12-08, andre del)
+
+1. **HRP 140366:** ingen timespesifikasjon. HRP har jobbet i prosjektet over tid, og kostnadene samlet understøtter arbeidet som er beskrevet i sluttrapportene. HRPs timeliste i `timer/` ble laget til fakturadiskusjonen med HRP og brukes ikke mot støtteordningene.
+2. **SAAHA:** ingen timespesifikasjon. Arbeidet er beskrevet i kapittel 6.1 og i sluttrapportene, der prosjektteamet (HRP, SAAHA, RIB, dugnad og de ansatte) er beskrevet samlet.
+3. **Trondheim kommune** (avklaring 4 er løst):
+   - 71 480 (mai 2024): bruksendring, nødvendig for rehabiliteringen
+   - 8 950 (juni 2024): brukstillatelse i rehabiliteringsperioden
+   - 9 176 (mars 2026): vann og avløp, drift i rehabiliteringsperioden
+4. **Rambøll 2024 og håndverkerne 2024:** rehabilitering og undersøkelser.
+5. **KMTE** (avklaring 6 er løst): leie av utstyr og ekspertbistand innleid via KMTE. Det er ikke Kristians eget arbeid, så det overlapper ikke dugnadstimene hans.
+6. **Dugnadstimene** (avklaring 7):
+   - Ole Morten Lagmannssveen har to roller: rådgiver i HRP og privatperson med interesse for kulturminner. Dugnadstimene er den private innsatsen.
+   - Daglig leders timer er for det meste styring og koordinering, rapportering, befaringer og planlegging.
+   - Lasse Holangers timer er for det meste arbeid på stedet: fjerning av materialer, brannsikring, koordinering mellom rehabilitering og drift, tilrettelegging, planlegging og sikkerhet. I tillegg kommer noe reparasjon, graving og rydding.
+7. **Stabling:** ingen tabell over annen offentlig støtte i sluttrapportene. Selskapet og revisor bekrefter at statsstøtteregelverket og andre regler er overholdt. *Merknad:* både tilsagnet til Kulturminnefondet (18.03.2024) og omdisponeringsvedtaket (02.07.2026) har som vilkår at søker «sender inn bekreftelse på andre mottatte tilskudd dersom dette foreligger». Enova-tilskuddene kommer inn under det vilkåret. Kulturminnefondet er allerede informert om de andre tilskuddene (brukeren, 2026-12-08), så vilkåret er oppfylt og det trengs ikke mer informasjon.
+8. **Enova energikartlegging** (kapittel 7): kartleggingen omfatter mye mer enn rapporten. Den omfatter undersøkelser på stedet og planlegging, blant annet:
+   - grunnforholdene i kjelleren og om det trengs gips under betongfundamentet
+   - om det kan graves som planlagt
+   - om søylene går gjennom hele bygget
+   - om det er isolasjon i veggene
+
+   HRP-fakturaene og Ains timer i juli–august beskrives ut fra dette.
+
+**Fortsatt åpent:** ingen beslutninger. Rapportteksten venter på en revidert beregning fra `../stotte`, der Markos timer ikke er ferdige. Den endrer ikke beslutningene over.
+
 ## 7. Utenfor omfang, men må løses før Enova-rapporten
 
 **Enova energikartlegging bruker 634 375 av HRPs fakturaer, men HRP har bare 113 timer energikartlegging (ca. 141 000).** Faktura 140366 nevner ikke energikartlegging, og den er datert før Enovas startdato. Det er en betydelig risiko hvis Enova ber om underlag. Det samme gjelder Ain Hansumäes timer juli–august på energikartleggingen (148 832). Det må vises at arbeidet faktisk var del av kartleggingen.

@@ -154,7 +154,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.40 [x]` Grunnforhold fra eksisterende kilder
   - `T197.41 [~]` Arbeidsinstruks for prøvehullet ved Fjordgata/Fjordgata 28 (engelsk, til Ain og Marko)
   - `T197.42 [x]` Gjennomgang av bildene fra gravingen: søylefundamenter, sydveggen og natursteinsmuren
-  - `T197.43 [x]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren
+  - `T197.43 [~]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren (venter på Kristian)
   - `T197.44 [ ]` Kartlegging og modellering av tømmeret som er igjen i bygget
   - `T197.45 [~]` Trykksondering (CPTU) i kjelleren
   - `T197.46 [x]` Glidning og horisontal stabilitet av karet
@@ -7916,7 +7916,7 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 ---
 
 
-### T197.43 `[x]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren
+### T197.43 `[~]` Søyle-ID-plan og fotoinstruks for søylene i kjelleren (venter på Kristian)
 
 **Spørsmål:** Hvordan får vi et bilde av hver søyle som kan knyttes til en bestemt posisjon i aksesystemet, så søyleklassene kan settes søyle for søyle?
 
@@ -7946,13 +7946,15 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 
 **Ferdig når:** søyle-ID-planen og fotoinstruksen er laget, avklaringen om målestaven er tatt, og instruksen er klar til å sendes. Fotograferingen og gjennomgangen kommer etterpå.
 
+**Status 2026-12-08:** oppgaven er satt tilbake til pågående etter ønske fra byggherren, så oppfølgingen av fotograferingen ikke blir borte. Søyle-ID-planen og instruksen er ferdige. Vi venter på merkingen og bildene fra Kristian. Når de kommer, skal bildene gjennomgås per søyle: hva søylen står på, og hvordan den møter bjelken over. Funnene føres inn i grunnlaget for kjelleren.
+
 **Estimat:** ca. 15–25 minutter (ikke gitt i chatten før start, ført i ettertid).
 
 **Status:** ferdig 2026-12-04. Instruksen er klar til å sendes.
 
 **Kobling:** Avhenger ikke av andre deloppgaver. Bygger på T197.18 og T197.42. Leverer til T197.14 og T197.26.
 
-**Berørte filer:** `scripts/kjeller_tegninger.py` (ny tegning K-102), `tegninger/tegningsliste.md`, `leveranser/` (ny instruks), `tegninger/graveplan_grunnlag.json` (søyle-IDer)
+**Berørte filer:** `scripts/kjeller_tegninger.py` (ny tegning K-102), `tegninger/tegningsliste.md`, `leveranser/` (ny instruks), `tegninger/graveplan_grunnlag.json` (søyle-IDer), `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`
 
 **Tidsbruk:** ca. 2 minutter etter klokka, 08:58–09:00. Ingen avbrudd. Tre runder med retting av etikettene på K-102.
 
@@ -7966,6 +7968,26 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 - **Målestav (S31):** byggherren svarte at prosjektet avgjør selv. Målestaven trengs for høyden fra bakken til bjelken og er tatt med i bilde 1–4.
 - **PDF på bestilling fra byggherren (2026-12-04):** `leveranser/2026-12-04_photo_instruction_columns.pdf` (pandoc/xelatex, 2 sider) og `tegninger/K-102_plan_soyle_id.pdf` (A3, laget med en engangskjøring, tegningsscriptet lager fortsatt ikke PDF, S29).
 - **Merknad til deleveggene:** lagercellene i E-16 dekker hele kjelleren uten hensyn til søylene i rekke C, D og E. Det tas med i deloppgaven om deleveggene er bærende.
+
+**Bildene fra Kristian koblet til stolpene (2026-12-08):**
+
+- **Kilde:** Kristian svarte 08.12 med en liste over hvilke bilder fra 06.12 som hører til hvilken stolpe. Han brukte samme nummerering som målene fra 07.12. E-posten og koblingen er lagret i `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`.
+- **Kontroll:** hver gruppe er gjennomgått på kontaktark.
+  - Alle 24 gruppene er én stolpe eller ett fundament. Hver starter med høyden fra bjelken, fulgt av nærbilder av fundamentet med tommestokk.
+  - Bildene stemmer med målene: lave heller under stålsøylene i rekke 1, lave betongsokler i rekke 2 og 3, høye støpte pilarer i rekke 4, og flate plater i rekke 5.
+  - Rekke 1 er stål, som statusmøte 13 sa.
+- **Rettelser til lista:**
+  - 4-5 skal ha IMG_6665, ikke 6666.
+  - Stokkebildene er 6674–6683, ikke fra 6672.
+  - 6586 og 6596 er ikke på Drive.
+- **Søyle-ID:** tabellen i bakgrunnsfila gir K-102-IDen per stolpe. Koblingen er utledet fra nummereringen (rekke 1–4 = akse 9–6, stolpe 1–5 = rekke F–B).
+- **Regnearket over tømmeret:** 57 rader fra disse bildene nevner allerede en stolpe, og alle stemmer med lista. 96 rader fra de samme bildene nevner ingen stolpe. De er ikke endret.
+- **Står igjen** (spørsmål til Kristian):
+  - Bekrefte retningen: at stolpe 5 står mot Fjordgata 32.
+  - Hvor de fire fundamentene i rekke 5 står.
+
+  Fotorunden med søyle-ID (fire sider, topp og fot) er ikke gjort. Bildene fra 06.12 viser fundamentene, ikke overgangen til bjelken.
+- **Estimat:** ca. 10 minutter. **Tidsbruk:** gjennomgangen 13:47–ca. 14:05, så venting på svar i chatten, og føringen 14:47–14:50.
 
 ---
 
@@ -8889,6 +8911,22 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Alt SAAHA-arbeid rapporteres til Byantikvaren.
 - Ført i kapittel 6.1 i arbeidsdokumentet. Resten av punktene gjennomgås av brukeren.
 - Estimat: ca. 2 min. Tidsbruk: 12:10–12:12.
+
+**Svar fra brukeren 2026-12-08 (andre del):**
+
+- Ingen timespesifikasjoner fra HRP eller SAAHA.
+- Avklart:
+  - de kommunale fakturaene: bruksendring, brukstillatelse, vann og avløp
+  - Rambøll og håndverkerne 2024: rehabilitering og undersøkelser
+  - KMTE: utstyrsleie og innleid ekspertbistand
+  - dugnadstimenes innhold
+  - Enova-kartleggingens innhold
+- Ingen tabell over annen offentlig støtte i rapportene.
+- Ført i kapittel 6.2 i arbeidsdokumentet.
+- Kulturminnefondet er allerede informert om de andre tilskuddene.
+- HRPs timeliste var til fakturadiskusjonen og brukes ikke mot ordningene.
+- Ingen beslutninger står åpne. Rapportteksten (steg 5) venter på en revidert beregning fra `../stotte`.
+- Estimat: ca. 2 min. Tidsbruk: 15:24–15:26.
 
 **Berørte filer:** `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md`, `bakgrunn/stotte/`, `stotte/README.md`
 
