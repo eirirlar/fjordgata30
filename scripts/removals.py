@@ -90,8 +90,15 @@ def removed_drive_ids() -> set[str]:
     return {i for i, g in gone.items() if g}
 
 
-def processed_names() -> set[str]:
-    return {p.name for p in cfg.PROCESSED_DIR.glob("*.jpg")} if cfg.PROCESSED_DIR.exists() else set()
+REGISTER = cfg.DATA_DIR / "image_register.json"
+
+
+def register_names() -> tuple[set[str], set[str]]:
+    """(all names, retired names) from the naming register in git (see process_images.py)."""
+    if not REGISTER.exists():
+        return set(), set()
+    reg = json.loads(REGISTER.read_text(encoding="utf-8"))
+    return {e["name"] for e in reg["images"].values()}, set(reg.get("retired", {}))
 
 
 def _line_terminator(path: Path) -> str:
@@ -101,27 +108,31 @@ def _line_terminator(path: Path) -> str:
 
 def prune_scores(path: Path, confirm: bool, dry_run: bool, archive: Path | None = None) -> int:
     """
-    Remove rows of path (a CSV with column filnavn) for photos no longer in processed/.
+    Remove rows of path (a CSV with column filnavn) for photos whose name is retired in
+    the naming register (data/image_register.json): their original is confirmed gone
+    from Drive. A photo that is only missing locally (not fetched or converted yet, as on
+    a fresh checkout) keeps its rows, so nothing is scored again.
 
     With archive, the removed rows are appended there with the date (manual scores).
     Returns the number of photos whose rows were removed. Stops (see check_threshold)
-    when too many photos would go, and refuses when processed/ has no photos at all.
+    when too many photos would go.
     """
     if not path.exists():
         return 0
-    names = processed_names()
+    known, retired = register_names()
     with path.open(newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         fieldnames = list(reader.fieldnames or [])
         rows = list(reader)
     in_csv = {r["filnavn"] for r in rows}
-    gone = sorted(in_csv - names)
+    unknown = in_csv - known - retired
+    if known and unknown:
+        print(f"ADVARSEL: {path.name} har {len(unknown)} navn som ikke står i {REGISTER.name}, "
+              f"f.eks. {sorted(unknown)[0]}. Radene beholdes.", flush=True)
+    gone = sorted(in_csv & retired)
     if not gone:
         return 0
-    if not names:
-        print(f"FEIL: {cfg.PROCESSED_DIR} har ingen bilder; {path.name} ryddes ikke.", flush=True)
-        raise SystemExit(1)
-    print(f"{path.name}: {len(gone)} bilder finnes ikke lenger i processed/:", flush=True)
+    print(f"{path.name}: {len(gone)} bilder er pensjonert (originalen er fjernet fra Drive):", flush=True)
     for n in gone[:20]:
         print(f"  - {n}")
     if len(gone) > 20:

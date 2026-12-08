@@ -1,61 +1,42 @@
-│ Gjennomlokking og bøyning          │ Holder plate 0,70 m som såle, eller trengs fortykkelser under de største søylene (758     │ bæreevne (T197.11), dype søyler          │
-│ (T197.12)                          │ kN)?                                                                                      │ (T197.14)                                │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Dype søyler (T197.14)              │ Kan søyler som går dypt, bære på sine egne fundamenter, eller skal lasten inn i plata?    │ ingen formelt, men i praksis             │
-│                                    │                                                                                           │ søylebildene                             │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Oppstempling (T197.22)             │ Hvordan stemples bygget opp mens det graves 1–3 m under dagens fundamenter?               │ fundamentløsningen (T197.19)             │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Understøping (T197.23)             │ Hvordan understøpes sydveggen og langveggene ned til +0,85? Spunt eller berm?             │ bæreevne (T197.11), murfot (T197.28)     │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Bærende delevegger (T197.24)       │ Skal deleveggene avstive karet, eller kan de være lettere vegger?                         │ fundamentløsningen (T197.19)             │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Fundamentenes tilstand (T197.26)   │ Hvilke fundamenter fra 1983 mot kanalen må forsterkes? Kildene spriker.                   │ ingen formelt, men i praksis             │
-│                                    │                                                                                           │ søylebildene                             │
-├────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
-│ Tømmeret som er igjen (T197.44)    │ Hva bærer det gjenværende tømmeret? Kontrolleres sammen med Ole Morten.                   │ ingen formelt, men i praksis             │
-│                                    │                                                                                           │ søylebildene                             │
-└────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────┘
+> Driftskostnadene hos Kulturminnefondet og Byantikvaren. Skal strøm, Retura-abonnementet, vann og avløp, brannalarm og småposter tas ut? Det gjelder ca. 218 000 hos Kulturminnefondet og ca. 182 000 hos Byantikvaren. (Ja. Bygget hadde leietakere fram til august, og postene er vanskelige å forsvare.)
+Nei. Vi trenger å ha aktive driftstjenester under oppussing. Det er en viktig del av rehabiliteringen. Feks for å hindre frostspreng i rør, for at generell søppel fjernes, osv. Det er relevant.
 
-Ferdige, med RIB-kontroll senere: XPS (T197.13), tømmerstokkene (T197.25), havstigning (T197.39) og grunnforhold (T197.40).
+> Brannrådgivningen på UNI. De 72 556 som er lagt på HRP-faktura 146510, har ingen dekning i den fakturaen. Skal den flyttes til 140366, der HRPs brannkonsept faktisk er fakturert (79 timer i januar–februar, ca. 98 750 kr)? I så fall må omdisponeringssøknaden fra 02.12 rettes, fordi den sier at HRPs brannarbeid ikke er med i budsjettet.
+Nei. Vi har dekning. HRP har fakturert generelt ut fra ytt bistand over tid. Det har vært mange ulike leveranser på forskjellige fag, og det er ikke korrekt splittet per faktura. Videre har vi aksept fra BYA/KMF/UNI til å se prosjektene under ett.
 
-Ole Morten (prosjekteringsleder, HRP)
+> Energikartleggingen i HRP 146510 (96 875). Skal den tas ut av Kulturminnefondet? Den hører til Enovas formål, ikke bæresystemet. (Ja.)
+Samme argumentasjon som over, det er ikke utelukkende det ene eller det andre som inngår i hver faktura fra HRP, det er samlet antall timer over flere personer bistand. La det stå.
 
-Hvorfor Ole Morten: han har skrevet ISY-beskrivelsen og koordinerer prosjekteringen. Det som endrer ISY eller valg han har tatt, må han godta. Han kjenner også forholdene på stedet.
 
-┌───────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────┐
-│        Deloppgave         │                                        Spørsmål                                        │                  Avhenger av (åpne)                   │
-├───────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────┤
-│ Fundamentløsningen        │ Har han innvendinger mot å erstatte punktfundamentene i ISY med plate som såle? Lukker │ bæreevne (T197.11), gjennomlokking (T197.12), dype    │
-│ (T197.19)                 │  B1.                                                                                   │ søyler (T197.14)                                      │
-├───────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────┤
-│ Rettinger i ISY (T197.38) │ Himmelretninger, feil enheter, poster med 0,00, manglende kapittel, og postene som     │ fundamentløsningen (T197.19)                          │
-│                           │ faller bort med plate som såle.                                                        │                                                       │
-├───────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────┤
-│ Radonsperre (T197.37)     │ Søknad om dispensasjon fra kravet om radonsperre. Ole Morten kontrollerer, og          │ ingen                                                 │
-│                           │ byggherren søker.                                                                      │                                                       │
-├───────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────┤
-│ Prøvehullet (T197.41)     │ Avstanden til veggene og sikkerheten i hullet.                                         │ under arbeid                                          │
-└───────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────┘
+> Markos timer oktober–desember (307 timer, ca. 118 000). Skal de også føres på Kulturminnefondet? Det forutsetter at arbeidet var i kjeller eller 1. etasje. Var det det? (Ja, hvis arbeidet var der.)
+Hvorfor stilles dette spørsmål ved? Ja. Alt av arbeid for Ain og Marko er relevant for både KMF/BYA/UNI.
 
-Ferdige, med kontroll av Ole Morten og Kristian senere: dype søyler (T197.18) og bildegjennomgangen (T197.42).
+> Møtetimer som dugnad. Skal rene møte- og planleggingstimer rapporteres som dugnad til Kulturminnefondet, eller bare fysisk arbeid?
+Alle dugnadstimer vi har brukt på KMF, uavhengig av type arbeid (planlegging og møter er også arbeid for øvrig, det høres ut som du er av en annen oppfatning), inngår.
+ 
+> Byantikvaren og SAAHA. SAAHA utgjør ca. 527 000 av Byantikvarens kostnader, og Byantikvarens formål er smalere: råteskader, skjevheter og stabilitet. Hvor mye av SAAHA-arbeidet vil du rapportere til Byantikvaren, og godtar du lavere utbetaling hvis dekningen ikke holder?
 
-Min vurdering: radonsperren trenger ikke Ole Morten. Det er en søknad, og den hører trolig til sluttleveransene (S27). ISY-rettingene trenger ham bare fordi det er hans dokument.
 
-Geotekniker (eventuelt RIB)
 
-Hvorfor geotekniker: det er spørsmål om jord og grunnvann, altså geoteknikk. RIB skrev selv i 2025 at jordparametrene «bør verifiseres av geotekniker». Ingen geotekniker er engasjert. Oversikten over fag og ansvarlige har RIG med «?» (K105). Derfor står det «geotekniker eller RIB».
 
-┌─────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────┐
-│     Deloppgave      │                                           Spørsmål                                            │                 Avhenger av (åpne)                  │
-├─────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
-│ Permeabilitet       │ Hvor permeable er murene og massene? Følger grunnvannet i gropa sjøen, og med hvor stor       │ ingen formelt, men jeg anbefaler å vente på         │
-│ (T197.27)           │ forsinkelse?                                                                                  │ vannloggen fra prøvehullet                          │
-├─────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
-│ Murfot (T197.28)    │ Hvor dypt står natursteinsmuren og langveggene, og tåler de graving til +0,85?                │ prøvehullet (T197.41)                               │
-├─────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
-│ Grunnbrudd          │ Er det fare for grunnbrudd eller utvasking under murene og nabofundamentene ved lensing? Kan  │ permeabilitet (T197.27), murfot (T197.28)           │
-│ (T197.29)           │ grunnvannet senkes mot nabobryggene?                                                          │                                                     │
-└─────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────┘
 
-Ferdig, med kontroll av RIB eller geotekniker senere: grunnforhold (T197.40).
+
+  7. HRP 140366. Fakturaen sier «utført i 2025», men timene ble ført i januar–mars 2026. Vil du be HRP om en timespesifikasjon før fakturaen brukes i noen rapport? Og hva går
+     «godtatt etter avtale» med Enova ut på?
+  8. SAAHA. Det trengs timespesifikasjon for desember 2025 (300 000) og august 2026 (88 720), med arbeid på bæresystem og kjeller skilt ut.
+  9. Trondheim kommune 2024 (71 480 og 8 950, pluss 9 176 i mars 2026): hva gjelder fakturaene? Byggesaksgebyr kan forsvares, ellers bør de ut.
+  10. Rambøll 2024 og håndverkerne 2024: hva gjaldt arbeidet? Grunn, fundamentering eller bæring kan forsvares. Kontorprosjekt eller vanlig vedlikehold kan ikke.
+  11. KMTE. Fakturaen på 40 000 og den ventede desember-fakturaen (ca. 150 000) må ha en arbeidsbeskrivelse. Du må også kunne bekrefte at arbeidet ikke samtidig er ført som
+      Kristians dugnad.
+  12. Dugnadstimene. Dine 381 og Lassees 272 timer i Werkz har ingen beskrivelse, og Kulturminnefondet krever spesifiserte timelister. Ole Morten har dugnad på 58 av de 92 dagene
+      HRP fakturerer ham for, så skillet må kunne forklares. Hvordan vil du beskrive at Kristian og Ole Morten får aksjer for innsatsen?
+
+  Åpenhet overfor ordningene
+
+  13. Enova-støtten må opplyses til Kulturminnefondet. I juni fikk fondet vite at nye ordninger skulle gjelde nye arbeider, men Enova ligger nå på de samme HRP-fakturaene
+      (604 375). Er du enig i at hver sluttrapport får en tabell over all offentlig støtte på de samme kostnadene?
+
+  Må løses før Enova-rapporten
+
+  14. Enova energikartlegging bruker ca. 634 000 av HRPs fakturaer, men HRP har bare 113 energitimer (ca. 141 000). Ains timer i juli–august (ca. 149 000) må også kunne vises som
+      kartleggingsarbeid.

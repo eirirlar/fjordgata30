@@ -76,7 +76,11 @@ Dokumenter som omtaler personer eller organisasjoner skal henvise til denne file
 | `filnavn` | Bildefilnavn |
 | `score` | Manuell rating 1–10 (tom = ikke ratet ennå) |
 
-Rader for bilder som er fjernet fra pipelinen, flyttes av `score_auto.py` til `scores_manual_archive.csv` (samme kolonner pluss `arkivert`, datoen de ble flyttet). De slettes ikke.
+Rader for bilder som er fjernet fra pipelinen (pensjonerte navn), flyttes av `score_auto.py` til `scores_manual_archive.csv` (samme kolonner pluss `arkivert`, datoen de ble flyttet). De slettes ikke.
+
+### `image_register.json` — navneregisteret, skrives av `process_images.py`
+
+Sjekksum (SHA256) av hver original → navnet i `processed/` og md5 fra Drive (`images`), og pensjonerte navn (`retired`). Ligger i git sammen med score-CSV-ene, fordi navnet er nøkkelen i dem. Redigeres ikke for hånd.
 
 ### `scores_ram.csv` — long format, nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_ram.py`
 
@@ -254,7 +258,7 @@ temp/bilder/
 │   ├── .zip_hashes.json   – sjekksum per zip, så uendrede arkiver ikke pakkes ut igjen
 │   └── bilder<N>/         – originaler hentet fra Drive-mappe N i config.json
 └── processed/             – prosesserte bilder (output fra process_images.py)
-    └── .source_hashes.json – sjekksum av original → filnavn i processed/, og pensjonerte navn (retired)
+    └── .source_hashes.json – lokal hurtigbuffer: størrelse, endringstid og sjekksum per original (navnene står i data/image_register.json)
 ```
 
 `secrets/` (git-ignorert) holder OAuth-klienten `credentials.json` og `token.json` for Drive-innlogging.

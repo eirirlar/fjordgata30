@@ -38,10 +38,7 @@ SKIP_FILES = {"scores_auto.csv", "scores_ram.csv", "scores_clip.csv", "scores_to
 
 
 def retired_names() -> set[str]:
-    reg = cfg.PROCESSED_DIR / ".source_hashes.json"
-    if not reg.exists():
-        return set()
-    return set(json.loads(reg.read_text(encoding="utf-8")).get("retired", {}))
+    return removals.register_names()[1]
 
 
 def repo_files(root: Path):

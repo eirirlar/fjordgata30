@@ -182,6 +182,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T203 [x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
 - `T205 [x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
+- `T206 [x]` Bildepipelinen gir samme tilstand ved en frisk checkout
 
 ## Nye oppgaver
 
@@ -9489,3 +9490,60 @@ Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 t
 - **Data:** endret ved den ekte kjøringen (se over).
 
 **Tidsbruk:** start 09:53 og slutt 10:10 etter klokka (`date`). Den ekte kjøringen kom etter ja fra brukeren, 10:21–10:22, med kontroll. Det er mye kortere enn estimatet på 3,5–4,5 timer, og det er klokkeslettene som står her. Kjedetesten ble kjørt tre ganger: de to første stoppet på feil i selve testen (rekkefølgen av to bilder fra samme sekund og koding av utskrift). Feilene ble rettet, og tredje kjøring gikk gjennom (alle scenarioene a–j, ca. 2 minutter). En kort melding fra brukeren underveis ble besvart uten å stoppe arbeidet.
+
+### T206 `[x]` Bildepipelinen gir samme tilstand ved en frisk checkout
+
+**Kontekst:** score-, RAM- og CLIP-resultatene committes, så de ikke må regnes på nytt. Bildenavnet, som er nøkkelen i CSV-ene, lages likevel av lokal tilstand som ikke er i git (`temp/bilder/processed/.source_hashes.json`). Etter oppryddingen av bilder fjernet fra Drive (2026-12-08) gir en frisk checkout pluss `score_all.py --fetch` en annen tilstand enn den lokale:
+
+- **Navn:** uten registeret deles navnene ut på nytt, og pensjonerte navn er ikke reservert. 202 originaler som heter `..._001.jpg` lokalt, ville fått navnet uten løpenummer.
+- **Rekkefølge:** løpenummer for bilder fra samme sekund følger rekkefølgen fra filsystemet, ikke noe stabilt.
+- **Kriteriet for å fjerne score-rader** er at bildet mangler i den lokale `processed/`. Hos en annen utvikler mangler det fordi det ikke er hentet eller konvertert ennå, og radene ville blitt fjernet og bildene scoret på nytt.
+- **Pensjonering:** et navn pensjoneres når originalen mangler lokalt, ikke når den er bekreftet borte fra Drive.
+- **Bilder uten original:** 107 bilder i `processed/` har ingen original noe sted. 77 av dem har manuelle vurderinger.
+
+**Prinsipp:** alt som avgjør hva et resultat gjelder, ligger i git. Lokalt ligger bare bytes som kan hentes eller lages på nytt.
+
+**Mål:** en frisk checkout pluss `score_all.py --fetch` gir samme navn og samme CSV-er som lokalt, uten at noe scores på nytt.
+
+**Løsning (plan):**
+
+1. **Navneregisteret i git:** `data/image_register.json` (sjekksum → navn og Drive-md5, pensjonerte navn). `by_path` (størrelse og endringstid) blir liggende lokalt som hurtigbuffer. Registeret bygges første gang fra det lokale registeret og hentingsloggen. De 107 bildene uten original registreres med sjekksummen til den prosesserte fila, så de beholder navnet hvis de lastes opp til Drive.
+2. **Pensjonering etter Drive:** et navn pensjoneres bare når ingen original med samme sjekksum finnes lokalt og md5-en ikke står i hentingsloggen. Hentingsloggen må dessuten være komplett, det vil si at alle mappene har en vellykket henting. Navn uten kjent md5 (bilder uten original, lokale kilder) pensjoneres ikke automatisk.
+3. **Opprydding i scorene etter registeret:** rader fjernes bare for pensjonerte navn. Et aktivt navn som mangler lokalt, beholder radene sine og scores ikke på nytt.
+4. **Stabil rekkefølge:** løpenummer innen samme sekund avgjøres av sjekksummen.
+5. **Tester:** enhetstester for de nye reglene, og en kjedetest for frisk checkout: tom `temp/bilder`, registeret og CSV-ene fra forrige kjøring. Ingenting skal regnes på nytt og ingen navn endres.
+6. **Ekte data:** en sandkasse med kopi av originalene og hentingsloggen, men uten `processed/` og lokalt register. Behandling og scoring i tørrkjøring skal gi nøyaktig de samme navnene og 0 nye bilder å score.
+
+**Estimat:** 60–90 min (kode 30–40, tester 20–30, verifisering med ekte data og dokumentasjon 15–20).
+
+**Berørte filer:** `scripts/process_images.py`, `scripts/removals.py`, `scripts/stokker_bilder.py`, `scripts/check_image_refs.py`, `tests/`, `docs/bildescoring.md`, `docs/referanse.md`, ny `data/image_register.json`.
+
+**Kobling:** T205 (bildepipelinen støtter at bilder slettes eller flyttes på Drive).
+
+**Løsning (2026-12-08):**
+
+- **Navneregisteret i git:** `data/image_register.json` (`process_images.py`, `load_state()` og `save_state()`) har sjekksum → navn og Drive-md5 (`images`) og pensjonerte navn (`retired`). Fila er sortert, så samme tilstand gir samme fil. `processed/.source_hashes.json` har bare `by_path`, som er en lokal hurtigbuffer. Mangler registeret mens `processed/` har bilder, stopper scriptet i stedet for å dele ut navn på nytt.
+- **Pensjonering etter Drive** (`find_retired()`): et navn pensjoneres bare når hentingsloggen er komplett, ingen original med navnets sjekksum finnes lokalt, og ingen av navnets md5-er står i loggen. Et navn med ukjent md5 pensjoneres aldri automatisk.
+- **Opprydding i scorene etter registeret** (`removals.prune_scores()`): rader fjernes bare for pensjonerte navn. Navn som ikke står i registeret, gir en advarsel, og radene beholdes.
+- **Stabil rekkefølge:** løpenummer innen samme sekund avgjøres av sjekksummen.
+- **Andre scripts:** `stokker_bilder.py` og `check_image_refs.py` leser registeret.
+- **Bilder uten original** (107): de er registrert med sjekksummen til den prosesserte fila. 79 av dem har samme bytes som et bilde som alt har navn, og står under nøkkelen `orphan:<navn>`.
+- **Tester:** enhetstestene dekker pensjonering etter Drive, bilde som mangler lokalt, ukjent md5, rekkefølge, registerfila og sperren mot ny navngiving. Kjedetesten har fått scenario k (frisk checkout). Alle 31 består.
+- **Ekte data:**
+  - En full `score_all --fetch` etter migreringen endret ingenting i `data/`.
+  - En sandkasse med originalene og hentingsloggen, men uten `processed/` og hurtigbuffer, planla nøyaktig de 1 842 navnene med original på Drive.
+  - Scoringen i tørrkjøring så 0 nye bilder og fjernet ingen rader.
+- **Dokumentasjon:** `docs/bildescoring.md`, `docs/referanse.md` og `README.md`.
+
+**Uhell underveis (11:35–11:55):**
+
+- **Hva skjedde:** den første migreringen skrev den lokale fila med bare `by_path`. Registeret ble deretter slettet for å bygges på nytt, og den neste kjøringen trodde det var første kjøring. Den delte ut navn fra bunnen av, skrev et feil register og konverterte 91 bilder før den ble stoppet.
+- **Ikke rørt:** score-CSV-ene, karantenen og de 1 949 bildene i `processed/`.
+- **Ryddet bort:** de 91 bildene og det feile registeret.
+- **Gjenoppretting:** koblingen original → navn ble bygd opp igjen. 546 originaler ga byte-like filer ved ny konvertering. De øvrige 1 296 ble koblet ved å sammenligne 64×64-miniatyrer, med største avstand 0,37 av 255. De pensjonerte navnene ble hentet fra `removed/removed.json` og karantenen. Resultatet stemmer med tilstanden før uhellet: 1 842 aktive, 107 uten original og 1 256 pensjonerte.
+- **Usikkert:** der ett bilde ligger byte-likt under flere navn, kan ikke avgjøres hvilket navn som var aktivt før. Der er navnet med tidspunkt nærmest originalen valgt. Det endrer ingen score-rader, men `dubletter.csv` fikk 7 rader mer enn den ellers ville hatt (74 i alt, 9 av dem fra de 211 nye bildene).
+- **Tiltak:** sperren mot ny navngiving når `processed/` har bilder.
+
+**Tidsbruk:** 11:28–12:00, mot estimert 60–90 min. Rundt 20 minutter gikk med til uhellet og gjenopprettingen.
+
+**Gjenstår:** commit `data/image_register.json` sammen med `data/scores_*.csv`, `data/scoring_state.json` og koden. Før det har en annen utvikler ikke registeret.
