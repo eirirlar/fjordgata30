@@ -7,7 +7,7 @@ Oppgavene, med status, estimat, tidsbruk og løsningsnotat, står i `TASKS.md` u
 ## Slik leser du mappa
 
 1. **Denne README.**
-2. **`avklaringer.md`:** forutsetningene, de åpne punktene og byggherrens svar. Svarene (S1–S38) er bindende for arbeidet.
+2. **`avklaringer.md`:** forutsetningene, byggherrens svar og beslutningsloggen. Svarene (S1–S38) er bindende for arbeidet. Åpne spørsmål står som deloppgaver under T197 i `TASKS.md`, ikke i `avklaringer.md` (2026-12-10).
 3. **`antakelser.md`:** alt som er antatt (AN1–AN77). Hver antakelse har grunnlag, bruk og konsekvens.
 4. **Notatet eller beregningen** for spørsmålet du arbeider med (se indeksene under).
 5. **`kilder.md`** når du trenger kilden bak et tall.
@@ -18,7 +18,7 @@ Oppgavene, med status, estimat, tidsbruk og løsningsnotat, står i `TASKS.md` u
 |---|---|---|---|
 | `kilder.md` | K1–K136 | Alle kilder, med dato, om de gjelder, hva de sier om kjelleren og sitater | Oversiktstabellen øverst. Søk på K-nummer eller emne. Detaljene står i seksjoner sortert etter type (A gjeldende beskrivelser og tegninger, deretter tegninger, RIB, møter, priser osv.). |
 | `antakelser.md` | AN1–AN77 | Antakelser med grunnlag, hvor de brukes, konsekvens og status | Én tabell, sortert på nummer |
-| `avklaringer.md` | A/B/C/D/F + nummer, S + nummer | Forutsetninger, åpne punkter etter tema, svar fra byggherren og beslutningslogg | A: geometri og omfang. B: konstruksjon. C: vann og tekniske føringer. D: gjennomføring og kontrakt. F: myndigheter. S: byggherrens svar. Avgjorte punkter flyttes til beslutningsloggen. |
+| `avklaringer.md` | A/B/C/D/F + nummer, S + nummer | Forutsetninger (F), tidligere åpne punkter (A, B, C, D, R, lukket 2026-12-10 med henvisning til oppgaven som løste eller eier dem), svar fra byggherren (S) og beslutningslogg | F: rammer prosjektet ikke løser selv. A–D: historiske ID-er som antakelsene og notatene viser til. S: byggherrens svar. Nye åpne spørsmål blir deloppgaver i `TASKS.md`. |
 | `mengder.md` | Postene A-01 … N-01 | Mengder med formel og kilde, per post | Samme postnummer som i `beskrivelse/` |
 
 ## Notatene
@@ -105,7 +105,7 @@ Tallene gjentas ikke her. Tabellen sier hvor det gjeldende tallet står.
 
 ## Arbeidsmåte
 
-- **Prosjektet finner svarene selv** med beregning og kilder der det går. RIB, prosjekteringslederen og eventuelt en geotekniker kontrollerer etterpå (S14b, S36). Bare deloppgaver merket «Krever andre» venter på andre.
+- **Prosjektet finner svarene selv** med beregning og kilder der det går (S14b, S36, S39). «RIB kontrollerer» er ikke en del av deloppgavene. Den påbudte tredjepartskontrollen tas samlet der den kreves (kontrollplanene i `bakgrunn/`). Skal et spørsmål til RIB eller andre, må deloppgaven si hvilket spørsmål og hvorfor prosjektet ikke kan finne svaret selv (S39). Bare deloppgaver merket «Krever andre» venter på andre.
 - **Deloppgaver som bygger på et resultat som ennå ikke er funnet,** startes ikke og foreslås ikke før det er funnet. Avhengighetstabellen i hovedoppgaven i `TASKS.md` viser rekkefølgen.
 - **Ett spørsmål per deloppgave.** Oppfølgingsspørsmål blir egne deloppgaver.
 - **Review, iterativt:** agenter med hver sin rolle leser resultatet og gir bare tilbakemelding. De endrer ingenting. Hovedsesjonen tar inn det som er riktig, avviser resten med begrunnelse og logger det i oppgaven. Maks ca. 20 minutter per runde-serie. Påstander fra prosjektets egne folk (Ole Morten, Kristian, RIB, HRP) svekkes eller strykes ikke uten å spørre byggherren.
@@ -118,6 +118,7 @@ Tallene gjentas ikke her. Tabellen sier hvor det gjeldende tallet står.
 - **Et tall står ett sted.** Notatet eller beregningen er kilden. Løsningsnotatet i `TASKS.md` gir konklusjonen og peker til kilden. Når et tall revideres, rettes det i kilden, og løsningsnotatet får en linje om revisjonen. Eldre løsningsnotater kan ha tall som senere er revidert. Da gjelder kilden.
 - **Erstattede beregninger** flyttes til vedlegg A i `beregninger.md`, med dato og hva som erstattet dem. De slettes ikke.
 - **Byggherrens svar og beslutninger** føres i `avklaringer.md` (S-nummer og beslutningsloggen), også når de gis muntlig eller i en samtale. Ingenting skal være kjent bare fra en samtale.
+- **Åpne spørsmål** føres som deloppgaver under T197 i `TASKS.md`, ikke som punkter i `avklaringer.md`. Punktene A, B, C, D og R får ikke nye ID-er (2026-12-10).
 - **Nye kilder** (e-poster, notater, bilder) lagres i `bakgrunn/kjeller/` med dato-prefiks og føres i `kilder.md`.
 - **IFC-modellen er lasermålt og er fasit for eksisterende geometri.** Et anslag fra stedet overstyrer den ikke (S33).
 - **Laster regnes, de slås ikke opp.** Faktisk last regnes nedenfra fra kildene (S34). Egenvekt telles opp i tonn per del og sone, og gjøres om til trykk (kPa) bare i siste steg (S35).
