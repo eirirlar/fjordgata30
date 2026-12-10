@@ -2,7 +2,26 @@
 
 Notat 2026-12-03. Spørsmålet er hvilke eksisterende søyler som går dypere enn ca. +0,6. Statusmøte 14 (24.11.2026) refererer at Kristian opplyste at «halvparten av de eksisterende søylene går dypere enn 3,5 m og kan brukes som fundament». 3,5 m under taket (underkant bjelker ca. +4,10, AN1) er ca. +0,6, altså under bunn grop (+0,85).
 
-Koter i NN2000. Koordinater i aksesystemet: u fra akse A, v fra akse 9 mot elva. Ingenting er målt på stedet (S26). Bildene fra gravingen er ikke brukt.
+Koter i NN2000. Koordinater i aksesystemet: u fra akse A, v fra akse 9 mot elva. Den første versjonen (2026-12-03) bygde på modellerte underkanter i IFC. Kristians mål (K137) kom 07.12 og er ført inn 2026-12-09.
+
+## Kristians mål (revidert 2026-12-09)
+
+**Svar først:** ingen av de 20 målte søylene i akse 9–6 går under bunn grop (+0,85). Alle fundamentene deres ligger inne i gravevolumet og må brytes ut, og søylene stemples opp. Bare søylene langs murlinja og i utvidelsen i E–G går trolig dypt (estimat, AN79). Det er de 14 som passer med «halvparten» fra statusmøte 14. Klassene i avsnittene under fra 2026-12-03 er erstattet der de strider mot dette.
+
+**Kilde:** Kristian målte 06.12.2026 fundamentene under 20 stolper og 4 ubrukte fundamenter (K137). Bildene er koblet til stolpene (K138). Kristians rekke 1–4 er akse 9–6, og stolpe 1–5 er rekke F–B (søyle-ID i K-102). Målene er regnet om til koter med taket på +4,10 (±0,15, AN1) av `scripts/kjeller_soyler_maal.py`. Inndata står i `beregninger/soyler_maal.json` og resultatet per fundament i `beregninger/soyler_maal_resultat.json`.
+
+| Kristians rekke | v (snitt, m) | Bunn betong (NN2000) | Snitt |
+|---|---|---|---|
+| 1 (akse 9) | 3,5 | +2,20 til +2,30 | +2,28 |
+| 2 (akse 8) | 6,6 | +1,80 til +2,20 | +1,98 |
+| 3 (akse 7) | 10,5 | +1,40 til +2,30 | +1,90 |
+| 4 (akse 6) | 14,2 | +0,90 til +1,30 | +1,04 |
+
+- **Alle 20 ligger over bunn grop.** Det nærmeste er 0,05 m over (akse 6). Med usikkerheten i taket kan noen av fundamentene i akse 6 gå ned til bunn grop, men ikke merkbart under.
+- **Volumet som må brytes ut** for de 20 er ca. 11.3 m³ betong. Fundamentene er 0,7–1,2 m i plan, bortsett fra 1-3 (D-9: 0,25 × 0,55 m) og 3-3 (D-7: 0,40 m på tvers). Tykkelsen øker fra 0,2–0,5 m i akse 9 til 1,4–1,75 m i akse 6.
+- **Søylene som ikke er målt** (AN79): langs murlinja (B-4a til F-4b, 10 stk.) gir trenden bunn ca. +0,6–0,7, og i E–G ca. +0,2–0,5. Det er under bunn grop. B-5 gir ca. +1,0, over bunn grop. Delen over bunn grop som må brytes ut, er anslått til ca. 16 m³ (plan 0.58 m2 og topp +2.66 som snittet i rekke 4). Det er et grovt anslag.
+- **De fire ubrukte fundamentene** (AN80) har toppen på ca. +0,1 og bunnen på ca. −0,2. De ligger under bunn grop og under grøftene for tennene (+0,35), og blir liggende. Plasseringen er antatt i akse 5.
+- **Lastveien endres ikke.** Beslutningen fra 2026-12-06 om at all søylelast føres inn i plata, står. For de målte søylene gjelder K-301 A eller en forlengelse ned til ny fot i plata, ikke innstøping over et gammelt fundament (K-301 B). K-301 B gjelder søylene langs murlinja og i E–G, hvis AN79 holder.
 
 ## Kildene
 
@@ -57,7 +76,7 @@ Ole Mortens håndskrevne oppmåling på E-16 (K135, trolig 21.10.2026) gir posis
 - **Søyleklassene for de nye søylene er ukjente.** De behandles som grunne. Den innerste raden (B-9 til F-9) er stålsøylene, og bildene viser at de står grunt.
 - **Antall søyler i den nye kjelleren:** 35 i K-102 rev. A (20 målt, ca. 10 langs murlinja, 4 i E–G, B-5). Noen av søylene langs murlinja kan være samme søyle modellert to ganger i IFC.
 
-## Vurdering
+## Vurdering (2026-12-03, erstattet for de målte søylene av avsnittet «Kristians mål»)
 
 - **Mønsteret stemmer med Kristians «halvparten».** 9 av 19 søyler i modellen har underkant +0,70, ca. 3,4–3,6 m under taket. De står i de ytre rekkene (u ≈ 2,3 og u ≈ 15,1) og langs murlinja (v ≈ 19). De 10 andre har underkant +1,52 til +2,95 og står i de midtre rekkene (u ≈ 5,5 og u ≈ 12,3) eller er eikestolper på murlinja.
 - **Klassene bygger på modellerte underkanter.** At modellen og Kristian gir samme andel, tyder på at modelløren kan ha hatt opplysninger om fundamentene. Det er likevel ikke bekreftet. Klassene er derfor «sannsynlig».
@@ -67,7 +86,7 @@ Ole Mortens håndskrevne oppmåling på E-16 (K135, trolig 21.10.2026) gir posis
 - **Ukjent:** søylene i akse D og F som mangler i modellen. Søyleoppmålingen (K135, AN67) foreligger nå og er brukt i K-102 rev. A. Søyler som ikke er bekreftet dype, behandles som grunne. Det gir mest oppstempling og er derfor på den sikre siden.
 - **Betongsoklene** under trestolpene går under dagens gravenivå (ca. +1,60) på bildene. Dybden er ikke sett.
 
-## Følger for grunnlaget
+## Følger for grunnlaget (2026-12-03, se avsnittet «Kristians mål» for de målte søylene)
 
 - **K-301:** detalj B (eksisterende søyle støpt inn) for de 9 sannsynlig dype søylene. For de grunne og ukjente søylene trengs oppstempling og ny bæring ned i plata. Detalj A (søyle på fotplate) passer for stålsøylene i den innerste raden. For betong- og eikesøylene trengs en forlengelse ned til plata, eller at de erstattes. Lastveien er avklart 2026-12-06: alle søyler fører lasten inn i plata.
 - **Oppstempling (mengder, G-02):** minst de 10 grunne søylene og den innerste raden. `mengder.md` har ca. 30–35 etter søyleoppmålingen (K135, AN67).

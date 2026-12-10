@@ -1,4 +1,4 @@
-# Natursteinsmuren – plassering og bredde
+# Natursteinsmuren og langveggene – plassering, bredde og fot
 
 Notat til graveplanen (K-400) og snittene (K-401, K-402). Laget 2026-12-03 fra tegninger, IFC-modeller og bilder i kildegrunnlaget, før noen er bedt om å måle på stedet (S9).
 
@@ -43,6 +43,49 @@ Den første forklaringen passer med flest kilder, men ingen kilde viser murens b
 
 **I akse E–G** fortsetter kjelleren på E-16 forbi murlinja til ca. akse 3 (lagerceller og sjakt, vegg ved v = 23,92), og trappegangen ligger utenfor der. Kjelleren krysser altså muren i denne delen. Det stemmer med at muren skal plukkes ned i trappesonen (statusmøte 20.10) og med vedlegget om natursteinsmuren (01.05.2026, redusert høyde på deler av muren). Terrenget her ligger under bunnen av gropa, så det blir ikke graving i masser, men muren må demonteres på ca. 5,3 m lengde. Det berører Riksantikvarens vurdering og er tatt med som en egen sone i graveplanen.
 
+## Foten av murene (2026-12-10)
+
+**Svar først:**
+- **Tverrmuren mot elva** står med foten på ca. +0,4–0,6. Gropa (+0,85) går ikke under den. Bare grøfta for den siste tanna mot glidning (ned til +0,35, rett innenfor muren) kan gå 0,05–0,25 m under foten.
+- **Langveggene** har trolig fot som følger terrenget, fra ca. +2,3 ved Fjordgata til ca. +0,3 ved muren. De må understøpes på de første ca. 14–17 m fra Fjordgata, opp til ca. 1,3–1,8 m høyt.
+- **Sydveggen** har trolig fot på ca. +2,2–2,5, ikke +2,7 som antatt før. Understøpingen blir ca. 1,35–1,65 m høy.
+
+Ingen av foten er sett eller målt. Tallene er estimater (AN81–AN83). Regnet med `scripts/kjeller_murfot.py`, med inndata i `beregninger/murfot.json` og resultatet i `beregninger/murfot_resultat.json`.
+
+### Tverrmuren mot elva
+
+- *Faktum:* terrenget utenfor muren, i krypkjelleren mot kanalen, ligger på ca. +0,69 (E-23 ved v 21,3). Innenfor muren lå terrenget på ca. +0,9 før gravingen høsten 2026 (E-23 ved v 19,45).
+- *Faktum:* Ole Morten regner med at fundamentet til muren mot elva «går like dypt innover» (statusmøte 14). Bildene viser muren ca. 1 m over gravenivået, men ikke foten (`notat_bilder_graving.md`).
+- *Faktum:* Kristians mål (K137) viser at fundamentene fra 1980-tallet ligger dypere jo nærmere muren, og trenden gir ca. +0,6–0,7 ved murlinja (AN79).
+- *Vurdering:* muren står i dag med terrenget på ca. +0,7 på utsiden og har ikke rast. Foten ligger derfor på eller under ca. +0,7. Med 0,1–0,3 m innbinding blir den ca. **+0,4–0,6** (AN81). Det passer med at landkarmurer ble satt fra elvebunnen.
+- *Slutning:* gropa stopper på +0,85, altså over foten. Muren undergraves ikke av selve gropa. Det stemmer med AN12s fot på +0,3 for gropa, men gir mindre margin.
+- *Slutning:* **den siste tanna** ligger rett innenfor veggen mot muren (senter v 19,20, grøft ned til +0,35). Den kan gå 0.04–0.24 m under foten langs hele muren (ca. 17 m). *Anbefaling:* flytt den siste tanna ca. 1 m innover (senter ca. v 18,2), eller grav grøfta i korte seksjoner med umiddelbar støp. Det er ført som åpent punkt B15.
+
+### Langveggene mot Fjordgata 28 og 32
+
+- *Faktum:* langveggen mot øst er original gråsteinsmur (tilstandsanalysen 2023, post 216). Langveggen mot vest er natursteinsmur med betongvegg påstøpt på innsiden i 1983 (beskrivelse -001). Ole Morten: steinmur helt inn mot gata.
+- *Faktum:* terrenget innenfor faller fra ca. +2,9 ved Fjordgata til ca. +0,9 ved muren (E-23, antatt vannrett på tvers).
+- *Antakelse (AN82):* foten følger terrenget, ca. 0,6 m under det (spenn 0,3–0,8). Det er kalibrert mot fundamentene fra 1980-tallet, som Kristian målte til 0,3–0,8 m under terrenget i samme avstand fra Fjordgata. Ingen kilde for selve murfoten.
+- *Resultat:*
+
+  | Fot under terrenget | Fot ved Fjordgata | Fot ved muren | Understøping per vegg | Største høyde | Volum, begge veggene |
+  |---|---|---|---|---|---|
+  | 0,3 m | +2.64 | +0.60 | 17.0 m | 1.79 m | 24.0 m³ |
+  | **0,6 m (valgt)** | +2.34 | +0.30 | 14.8 m | 1.49 m | 18.3 m³ |
+  | 0,8 m | +2.14 | +0.10 | 13.9 m | 1.29 m | 14.8 m³ |
+
+  Seksjonene er 0,6 m brede (AN61). Det nærmeste ca. 4 m mot muren trenger ingen understøping.
+- *Slutning:* **understøpingen av langveggene er nødvendig**, ikke en opsjon. Volumet er ca. 18 m³ (15–24), mindre enn opsjonen på ca. 54 m³ i mengdene, fordi foten følger terrenget og bare den sørlige delen er høy.
+- *Slutning:* **tennene møter langveggene** på 22 steder, 0,5 m dypere enn gropa. Der må understøpingen gå ned til +0,35. Det er ca. 3.3 m³ ekstra.
+
+### Sydveggen mot Fjordgata
+
+- *Faktum:* tilstandsanalysen 2023 (post 231.1): «Ved gavelvegg mot sør er det støpt et ringmur av betong, som går helt opp til etasjeskiller». Bildene viser tørrmur av skifer i enden mot Fjordgata, men ikke foten (`notat_bilder_graving.md`). Ringmuren av betong står trolig på innsiden av eller over den gamle muren.
+- *Faktum:* fundamentene fra 1980-tallet i akse 9, nærmest Fjordgata, har bunn på +2,2–2,3 (K137).
+- *Antakelse (AN83):* sydveggen er fundamentert likt, på ca. **+2,35** (2,2–2,5). AN14 (+2,7) hadde ingen kilde og er erstattet. Det stemmer med langveggenes fot ved Fjordgata (ca. +2,34).
+- *Resultat:* understøpingen ned til bunn grop blir 1.35–1.65 m høy, ca. 15 m³ (14–17) over 17 m.
+- *Slutning:* **den første tanna** ligger rett innenfor sydveggen (senter v 0,70) og grøfta går helt inn til veggen. Den ligger altså under understøpingen. *Anbefaling:* understøpingen føres ned til +0,35 og blir samtidig den første tanna. Høyden blir da ca. 2.0 m, og volumet ca. 20 m³. Det er omtrent det mengdene har i dag (19 m³).
+
 ## Det som ikke er målt
 
 Byggherren har bestemt at det ikke skal måles eller kontrolleres noe på stedet før hele kjellerprosjekteringen er ferdig (S26). Tolkningen over er derfor ført som antakelse AN11 i `antakelser.md`. I felles grunnlag estimeres den videre fra:
@@ -61,6 +104,6 @@ Snittene av Fjordgata 32 ble lastet ned fra Drive 2026-12-03 (K134), etter at de
 
 ## Følger for prosjekteringen
 
-- **B2 (støpetrykk og understøping):** en bred tørrmur tåler ensidig forskaling bedre enn en smal, men foten er ukjent. Graving langs innsiden ned til +1,10 kan undergrave muren.
+- **B2 (støpetrykk og understøping):** en bred tørrmur tåler ensidig forskaling bedre enn en smal. Foten er estimert (avsnittet «Foten av murene»): gropa undergraver ikke tverrmuren, men langveggene og sydveggen må understøpes.
 - **B1 (fundamenter):** søylene i akse 4 (v ≈ 18,9–19,3) står på eller rett ved muren. Et sentrisk fundament på 2,0 × 2,0 m går inn under muren. Det må løses med eksentriske fundamenter, vange eller fundamenter på muren.
 - **Volum:** murens bredde påvirker ikke gravevolumet i hovedarealet, fordi gravingen stopper ved innsiden.

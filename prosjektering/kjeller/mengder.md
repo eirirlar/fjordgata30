@@ -67,9 +67,9 @@ Steinene som ble lagt langs foten av muren i høst (AN23, 5–15 m³), er ikke m
 | Utskifting av de to radene med støtter nærmest Fjordgata (lavere enn 2 m) | stk | etter oppmåling | E-post 14.11 |
 | Kontroll og avstivning av gulvåsen som er fjernet ved åpningen (2x6-stempling) | stk | 1 | E-post 23.11 |
 | Sikring av sydveggen mot Fjordgata (berm, understøping i seksjoner på 1,0–1,2 m, eller spunt) | m | 17 | AN14. Begge metodene prises (review RIB og entreprenør). Detalj K-305. |
-| – understøping av sydveggen, betong | m³ | ca. 19 | 17 × 0,6 × 1,85 (AN61) |
-| – understøping av langveggene hvis foten ligger høyt (opsjon) | m³ | ca. 54 | 42,5 × 0,6 × ca. 2,1 (AN12, AN13) |
-| Understøping eller avstivning av langveggene, i seksjoner over vann | m | 42,5 | AN12, AN13 |
+| – understøping av sydveggen, betong | m³ | ca. 20 | 17 × 0,6 × ca. 2,0, fra foten (ca. +2,35, AN83) ned til +0,35, slik at den blir den første tanna (B15). Ned til bunn grop alene: ca. 15 m³. `beregninger/murfot_resultat.json` |
+| – understøping av langveggene | m³ | ca. 18 (15–24), og ca. 3 til der tennene møter veggene | Ca. 15 m per vegg fra Fjordgata, opptil ca. 1,5 m høy, foten følger terrenget (AN82). 22 steder der tennene møter veggene, 0,5 × 0,6 × 0,5 m (B15). `beregninger/murfot_resultat.json` |
+| Understøping av langveggene, i seksjoner over vann | m | ca. 30 (2 × ca. 15) | AN82. Det nærmeste ca. 4 m mot muren trenger ingen understøping. |
 | Graving i seksjoner langs natursteinsmuren mot elva | m | 11,6 | Beregninger § 4 |
 | Passive flomåpninger i veggene, og plugging av dem | stk | 4 | AN48 |
 
@@ -77,8 +77,9 @@ Steinene som ble lagt langs foten av muren i høst (AN23, 5–15 m³), er ikke m
 
 | Post | Enhet | Mengde | Kilde |
 |---|---|---|---|
-| Eksisterende søyler og fundamenter som kolliderer med plata | stk | etter oppmåling: fundamentene under de ca. 10 grunne søylene, og under de ca. 9 dype søylene ned til under renseskiktet (søylene kappes over). Volum ukjent, fundamentene er ikke sett. | IFC, `notat_soyler_dybde.md` (AN66, lastveien 2026-12-06) |
-| Ubrukte søylefundamenter fra 1980, der de ikke kan inngå | stk | 0–4 | E-post 14.11 |
+| Eksisterende søylefundamenter som brytes ut, målt (akse 9–6) | stk / m³ betong | 20 stk., ca. 11,3 m³. Hele fundamentet ligger over bunn grop. | Kristians mål (K137), `beregninger/soyler_maal_resultat.json` (`volum_maalte_m3`) |
+| Eksisterende søylefundamenter som brytes ned til under renseskiktet, ikke målt (langs murlinja og i E–G, og B-5) | stk / m³ betong | 15 stk., ca. 16 m³ (grovt anslag, plan og topp som akse 6) | AN79, `beregninger/soyler_maal_resultat.json` (`ikke_maalt_volum_over_bunn_grop_estimat_m3`) |
+| Ubrukte søylefundamenter fra 1980 | stk | 0. De fire ligger under bunn grop og under tennene, og blir liggende (AN80). Ligger et av dem i en tann eller heisgruben, brytes det ned lokalt. | Kristians mål (K137), AN80 |
 | Betongrester | m³ | ca. 2 | E-post 23.11 (betonghaug fjernet). Rest antatt. |
 | Oppmurt sirkulær brønn eller kum (dokumenteres først) | stk | 1 | E-post 27.10 og 29.10 |
 

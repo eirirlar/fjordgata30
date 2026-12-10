@@ -422,6 +422,28 @@ Fra 2019 til 2021 pågår en løpende dialog mellom TBRT og KodeWorks i form av 
 
 **08.12.2026** – **Bildepipelinen tåler at bilder slettes fra Drive. Regnearket over tømmeret er sendt til Kristian og Ole Morten med frist 11.12.2026.** Bildebehandlingen speiler nå Drive: bilder som slettes eller flyttes, følger med gjennom scoringen. Navneregisteret ligger i git (`data/image_register.json`), så en frisk checkout gir samme tilstand uten at noe scores på nytt. 211 originaler fra HRP AS, SAAHA og Rambøll, lastet opp i 2023, ble hentet for første gang. De fleste er originalene til de slettede kopiene, og de vurderte utsnittene ble flyttet over til dem. Byggherren vurderte 32 grupper av mulige dubletter. 20 var dubletter og ble lagt i papirkurven, og 12 var ulike bilder. Regnearket har 2 157 rader fra 1 111 bilder. Kristian B. Brandsegg og Ole Morten Lagmannssveen skal fylle inn sin egen vurdering av demontering, dimensjon og ombruk innen fredag 11.12.2026.[^100] [^101]
 
+**08.12.2026** – **Kostnadene til sluttrapportene for Kulturminnefondet, Byantikvaren og UNI er gjennomgått og avklart.** Fordelingen fra `../stotte` ble gått kritisk gjennom mot formålet til hver ordning. Byggherren bestemte at alle kostnader tas med:
+- **Driftstjenestene** (strøm, vann og avløp, renovasjon og brannalarm) er en nødvendig del av rehabiliteringen, for eksempel for å hindre frostsprengning og få fjernet avfall.
+- **HRP-fakturaene** ses som én samlet rådgiverleveranse over tid.
+- **Alle dugnadstimer** teller, også planlegging og møter.
+- **SAAHAs arbeid** rapporteres i sin helhet. Det omfatter plan for rehabiliteringen, forslagene til kjelleren, punktsky til IFC, datering og vurdering av hva som skal tas vare på.
+- **Ains og Markos timer** er relevante for alle tre ordningene.
+
+Gebyrene til Trondheim kommune i 2024 gjelder bruksendring (71 480) og brukstillatelse (8 950). KMTE-fakturaene gjelder leie av utstyr og innleid ekspertbistand. Kulturminnefondet er allerede informert om de andre tilskuddene, og trenger ingen tabell over dem i rapporten.[^102]
+
+**09.12.2026** – **Lovgrunnlaget for tiltaksklasser og uavhengig kontroll kartlagt, og kontrollplaner laget.** Byggesaksforskriften og plan- og bygningsloven er lastet ned ordrett med curl, kapitlene om tiltaksklasser, ansvar, kontroll og søknad (`bakgrunn/lovverk/`), sammen med DiBKs veiledning om faglig ledelse. Notatet om uavhengig kontroll (`bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`) kommer til at kontroll er påbudt for konstruksjonssikkerhet (tiltaksklasse 2), brannkonseptet (tiltaksklasse 3) og geoteknikken. For geoteknikken er tiltaksklassen ikke fastsatt, men prosjektets vurdering er 3, og i alle fall minst 2. Igangsettingstillatelse gis ikke før «ansvarsrett er tildelt og kontrollomfang er avgjort» (plan- og bygningsloven § 21-4). Geoteknikken har verken prosjekterende eller kontrollør, og ingen er engasjert for å kontrollere brannkonseptet. Kontrollplaner for de tre fagområdene ligger i `bakgrunn/2026-12-09_kontrollplan_*.md`. De viser til grunnlag for kjelleren som ikke er ferdig, og må revideres når prosjekteringen kommer videre. Den «veiledende gjennomføringsplanen» fra 2025 ble hentet fra Drive og er en plan for rekkefølge og metode, ikke byggesakens gjennomføringsplan. Gjennomføringsplanen til rammesøknaden 2026 er etterspurt fra SAAHA. Byggherren vurderer å endre rollene, slik at KodeWorks Eiendom blir prosjekterende og utførende og Harboe og Leganger kontrollør. Det skal vurderes for seg. Samme dag kom gjennomføringsplanen versjon 1–3 og søknadsskjemaet fra SAAHA (`bakgrunn/2026-05-12_gjennomforingsplan_og_soknadsskjema_rammesoknad.md`). Planen har bare ansvarlige prosjekterende. Ansvarlig utførende, ansvarlig kontrollerende og geoteknikk er ikke meldt til kommunen, selv om kommunen ba om utførende og kontrollerende i juli. Kristians mål av søylefundamentene (06.12) er ført inn i kjellergrunnlaget: ingen av de 20 målte søylene i akse 9–6 går under bunnen av gropa, så alle fundamentene deres brytes ut. Bare søylene langs murlinja og i utvidelsen mot elva går trolig dypt (estimat).
+
+**09.12.2026** – **Krav og form for økonomirapporteringen til støtteordningene kartlagt.** Kartleggingen dekker Kulturminnefondet, Byantikvaren, UNI og de to Enova-ordningene.
+- **Form:** hver ordning får en egen kostnadsredegjørelse. Den sendes når desember er bokført.
+- **Byantikvaren:** anmodningen skal ligge ved en EHF-faktura til Trondheim kommune (TK-org.kode 525000). Byantikvaren har godtatt at prosjektperioden forlenges til 31.12.2026, ifølge byggherren.
+- **UNI:** kostnadene bekreftes av revisor eller registrert regnskapsfører. Utbetaling bør ikke bes om før omdisponeringen er innvilget.
+- **Enova:** sluttrapporten for energikartleggingen har frist 25.12.2026. Byggherren bestemte tre ting:
+  - Driftspostene beholdes, fordi kravene til forsvarlig arbeidsmiljø må være oppfylt for det fysiske kartleggingsarbeidet.
+  - Energimerkingen i HRP-faktura 146510 beholdes.
+  - Økonomirapportene skal forklare avvikene fra budsjettpostene og be om å få endret budsjettet.
+
+Samme dag ble aktivitetsoversikten for Kulturminnefondet laget (`stotte/aktivitet/`). Den revisjonen av kostnadsfordelingen i `../stotte` som ble ferdig denne dagen, er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`.[^103]
+
 **06.10.2026** – **CLAUDE.md oppdatert med to nye regler for dokumentasjonsintegritet.** (1) «Lovparagrafer siteres mot verbatim ned-lastet kilde»: refererte lov- og rettskilder i leveranser lastes ned fra lovdata.no eller sivilombudet.no og lagres som egne .md-filer med metadata-header (lovens tittel, dato, URL, hentedato) i `bakgrunn/lovverk/` eller `forretningsplan/lover/`. Lagre bare refererte paragrafer, ikke hele loven. Grunn: feil paragrafreferanse kan gjøre juridisk dokument ugyldig. (2) «Bevar originalt filnavn ved PDF-konvertering»: når PDF konverteres til .md eller .txt skal originalt PDF-filnavn lagres i filen (YAML `kilde:`-felt eller første linje `Original PDF: ...`). Grunn: konverterte filer renames alltid ved innsjekk, og uten lagret originalnavn er det ikke mulig å finne tilbake til kilde-PDF-en. I samme sesjon ble sivilombudslovens §§ 4, 8 og 9 lastet ned til `bakgrunn/lovverk/sivilombudsloven_*.md`, og tre innkrevings-filer i `bakgrunn/` (04, 05, 06) ryddet opp med YAML-frontmatter og full brev-transkripsjon (04 og 05 var tidligere destillerte sammendrag som manglet 2 av 3 sider av originalen).
 
 ---
@@ -647,4 +669,8 @@ Følgende hendelser er omtalt i bakgrunnsmaterialet uten tilstrekkelig dato elle
 
 [^101]: `leveranser/2026-12-08_epost_regneark_stokker.txt` – E-post til Kristian B. Brandsegg og Ole Morten Lagmannssveen med lenke til regnearket og instruks for utfylling. Sendt 08.12.2026, frist fredag 11.12.2026.
 
-*Sist oppdatert: 8. desember 2026*
+[^102]: `stotte/2026-12-03_okonomigjennomgang.md` – Kritisk gjennomgang av kostnadene mot Kulturminnefondet, Byantikvaren og UNI. Byggherrens beslutninger står i kapittel 6.1 og 6.2, og driftspostene på Enova i kapittel 7.1.
+
+[^103]: `stotte/2026-12-09_okonomirapportering_krav_og_form.md` – Hva hver ordning krever av regnskap, bilag og form, og forslag til hvordan kostnadsredegjørelsene bygges opp. Kostnadsfordelingen per 09.12 står i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`.
+
+*Sist oppdatert: 10. desember 2026*

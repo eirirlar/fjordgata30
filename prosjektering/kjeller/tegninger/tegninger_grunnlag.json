@@ -3,7 +3,8 @@
   "tegningsdato": {
     "v": {
       "standard": "2026-12-03",
-      "K-102": "2026-12-04"
+      "K-102": "2026-12-04",
+      "K-104": "2026-12-10"
     },
     "kilde": "Datoen i tittelfeltet per tegning, som tegningene sist ble utgitt med. Endres her når en tegning revideres, så tegningen kan lages på nytt likt (scripts/build_figures.py). --date overstyrer."
   },

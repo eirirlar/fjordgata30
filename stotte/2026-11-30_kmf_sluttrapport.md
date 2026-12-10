@@ -180,7 +180,7 @@ Etter at den tidligere oppdelingen av bygget var revet, ble brannsikringen tilpa
 
 **Framdrift.** Prosjektet har vært forsinket av konseptendringen og av nødvendig dialog med kulturminnemyndighetene. Utsettelsene er søkt om og innvilget av Kulturminnefondet, sist 2. juli 2026.
 
-**Andre tilskudd, budsjett og privat andel.** Prosjektet har også fått tilskudd fra Byantikvaren i Trondheim og Stiftelsen UNI. Bekreftelse på andre tilskudd, budsjett for de støttede tiltakene, privat andel og spesifiserte timelister for dugnad og bruk av egne maskiner rapporteres sammen med regnskapet.
+**Andre tilskudd, budsjett og privat andel.** Prosjektet har også fått andre tilskudd, blant annet fra Byantikvaren i Trondheim og Stiftelsen UNI. Kulturminnefondet er tidligere informert om disse. Budsjett for de støttede tiltakene, privat andel og spesifiserte timelister for dugnad og bruk av egne maskiner rapporteres sammen med regnskapet.
 
 **Bruk av tilskuddet.** Kostnadene i regnskapet gjelder prosjektets samlede arbeid med bæresystemet i kjeller og 1. etasje, slik det er beskrevet i denne rapporten: faglig ledelse og kartlegging, demontering og avdekking, fjerning av skadet materiale, ivaretakelse av tømmer for gjenbruk og fjerning av omrørte masser.
 
