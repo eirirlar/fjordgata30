@@ -73,7 +73,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T185 [x]` Generelt arkiveringsmønster for dokumenter (speilet av TASKS→ARCHIVE)
 - `T186 [x]` Definer prosjekt-skills for 5 topp-kandidater
 - `T187 [x]` Håndtegnet skisse → semantisk SVG (Fjordgata 30, kjeller)
-- `T188 [~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
+- `T188 [x]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
 - `T189 [x]` Ny, mer presis innsynsbegjæring til DSB
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 - `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
@@ -126,8 +126,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.12 [x]` Gjennomlokking og bøyning i plata som såle
   - `T197.13 [x]` XPS under plata
   - `T197.14 [x]` Dype eksisterende søyler: egen bæring eller lasten inn i plata
-  - `T197.15 [ ]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
-  - `T197.16 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
+  - `T197.15 [x]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
+  - `T197.16 [x]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
   - `T197.17 [x]` Søyleoppmålingen 21.10 (spørsmål til prosjekteringslederen)
   - `T197.18 [x]` Søyler som går dypere enn ca. +0,6
   - `T197.19 [x]` Plate som såle i stedet for punktfundamentene i ISY
@@ -176,6 +176,9 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.62 [x]` Tann A i grunnlaget
   - `T197.63 [x]` Kristians mål av søylefundamentene inn i grunnlaget
   - `T197.64 [~]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten, venter på Ain)
+  - `T197.65 [ ]` Tennene mot glidning ved veggene
+  - `T197.66 [x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
+  - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -692,6 +695,8 @@ Råteksten i `soeknad2.md` har skjema-artefakter (UI-tekst som «arrow_drop_down
 - § 14 skipsfunn er flagget av RA i 2023 sammen med Trøndelag fylkeskommune og NTNU Vitenskapsmuseet. Tråden lever.
 - Kostnadsrisiko: kulturminneloven § 10 — tiltakshaver dekker arkeologisk gransking. Roy Åge på befaringen: *«Nei, det er jo heller motsatt.»* Statlig dekning gjelder i praksis små private boligtiltak, ikke næring.
 
+
+**Merknad 2026-12-10:** den stående arbeidsinstruksen for kjelleren (01.09.2026) sier «Ikke grav» om all jord og grus. Etter Riksantikvarens svar 24.09.2026 fjernes løse masser, mens faste masser ikke røres. Instruksen er ikke oppdatert. Den sto som forutsetning F6 i `prosjektering/kjeller/avklaringer.md`, og denne oppgaven eier den.
 ---
 
 #### Delleveranse 1 `[x]` — Arbeidsinstruks til utførende (Kristian, Ole Morten)
@@ -4267,7 +4272,7 @@ Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skis
 
 ---
 
-### T188 `[~]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
+### T188 `[x]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
 
 **Mål:** Produsere et prosjektert underlag for kjellerarbeidet som er detaljert nok til at (a) en betongentreprenør (Søbstad eller tilsvarende) kan prise enten en entreprise eller en rammeavtale på timesleie, og (b) prosjektets egne folk (Kristian, Ole Morten, Ain, studenter) kan utføre deler eller hele arbeidet selv — uten tredjepartsgaranti, men med punktvis innleid betong-ekspertise og nødvendig fag-godkjenning. Underlaget skal være skrevet som en «bakeoppskrift for barn»: vanntette steg i rekkefølge, lite rom for tolkning, med materialer, tidsestimat, RIB-gates og figurer per operasjon.
 
@@ -4322,6 +4327,8 @@ Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skis
 
 **Merknad 2026-12-09:** byggherren har bestemt at agentutkastene (`leveranser/kjeller/utkast/agent-A`, `agent-B`, `agent-C`) ikke er viktige å ta med videre. Det som er verdt å beholde fra dette arbeidet, er `plan_v02.md` og rolle-reviewene, som er kilde K81 i kjellergrunnlaget.
 
+
+**Lukket 2026-12-10 (byggherren):** erstattet av T197. Det som er verdt å ta vare på, er `leveranser/kjeller/plan_v02.md` og rolle-reviewene, som er kilde K81 i kjellergrunnlaget. Agentutkastene tas ikke med videre. Filene i `leveranser/kjeller/` er ikke slettet.
 ---
 
 ### T189 `[x]` Ny, mer presis innsynsbegjæring til DSB
@@ -6077,7 +6084,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.54), 2026-12-03:**
 
 - Svarene hentes ikke fra RIB, prosjekteringslederen eller andre. Prosjektet finner dem selv med beregning og kilder der det går. Fagpersonene kontrollerer etterpå.
-- Bare deloppgaver merket «Krever andre» venter på andre: T197.15, T197.16, T197.17, T197.20 og T197.36.
+- Bare deloppgaver merket «Krever andre» venter på andre: T197.20, T197.36, T197.45 og T197.67. Skal et spørsmål til RIB eller andre, må deloppgaven si hvilket spørsmål og hvorfor prosjektet ikke kan finne svaret selv. «Kontrolleres av: RIB» brukes ikke. Den påbudte tredjepartskontrollen tas samlet (S39, 2026-12-10).
 - Antakelsene i grunnlaget er midlertidige. Deloppgaver som bygger på et resultat som ennå ikke er funnet, startes ikke og foreslås ikke før det er funnet.
 
 **Avhengigheter** (pil betyr «må løses før»):
@@ -6118,9 +6125,12 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.06, resten: K-308 trapperom | T197.21, T197.26, T197.28 |
 | T197.06, resten: K-600 rigg og rekkefølge | T197.22, T197.23 |
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
-| T197.16 og T197.20 Kontroll av graveplanen (RIB, prosjekteringslederen) | T197.06 (graveplanen og tegningene må være ferdige) |
+| T197.63 Kristians mål av søylefundamentene (løst 2026-12-09) | – |
+| T197.64 Fotokontroll av murfoten (sendt til Ain 2026-12-10) | T197.28 (løst). Venter på bildene. Endrer ikke resultatet før bildene er gjennomgått |
+| Neste etter 2026-12-10: T197.26 Fundamentenes tilstand, deretter T197.21 | T197.28 er løst, T197.43 er avklart med Kristians mål |
+| T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
-| Krever andre: T197.15 (lav prioritet) | – |
+| Krever andre: T197.36, T197.45, T197.67 (T197.15 og T197.16 er lukket etter S39) | – |
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
@@ -7008,7 +7018,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.15 `[ ]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
+### T197.15 `[x]` Kontrollkrav og ansvarsrett for konstruksjon og geoteknikk (spørsmål til RIB)
 
 **Spørsmål:** Hvilken utførelsesklasse og hvilket krav til uavhengig kontroll gjelder? Kan prosjektets beregninger brukes som underlag for RIBs kontroll og dimensjonering (S14b)?
 
@@ -7035,9 +7045,14 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `avklaringer.md` (F4)
 
+**Endret 2026-12-10 (S39):** lukket. Spørsmålene er besvart uten RIB:
+- **Kravet til uavhengig kontroll** står i notatet om uavhengig kontroll (`bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`). Konstruksjon har tiltaksklasse 2, og prosjektet vurderer geoteknikken til tiltaksklasse 3, og i alle fall minst 2. Kontrollen er påbudt for begge.
+- **«Utførelsesklasse»** er et begrep fra betongstandardene og avgjør ikke kontrollkravet.
+- **Hva som legges fram for kontrolløren**, står i kontrollplanene (T208).
+- **Hvem som prosjekterer og kontrollerer**, vurderes i rollene i byggesaken (T209).
 ---
 
-### T197.16 `[ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
+### T197.16 `[x]` Kontroll av graveplanen og underlaget til befaringen 14.12 (RIB)
 
 **Spørsmål:** Er graveplan, snitt og utkastet til Riksantikvaren (`prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, K-400–K-402) riktige når det gjelder stabilitet og sikring?
 
@@ -7057,6 +7072,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** Underlaget til befaringen, K-400–K-402, K-305
 
+**Endret 2026-12-10 (S39):** avviklet. Oppgaven ba RIB kontrollere graveplanen uten å si hvilket spørsmål prosjektet ikke kan svare på selv. Graveplanen kontrolleres av prosjektet i den siste review-runden for grunnlaget og av prosjekteringslederen (T197.20). Den påbudte tredjepartskontrollen av konstruksjon og geoteknikk tas samlet etter kontrollplanene (T208).
 ---
 
 ### T197.17 `[x]` Søyleoppmålingen 21.10 (spørsmål til prosjekteringslederen)
@@ -7230,9 +7246,9 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** Byggherren velger heistype etter prosjektets vurdering. RIB og SAAHA kontrollerer trappegangen.
+**Avgjøres av:** byggherren velger heistype etter prosjektets vurdering. Trappegangen prosjekteres av prosjektet (S39).
 
-**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Heistypen er ikke valgt. Han vil trolig foreslå en heis med lav grube (0,3–0,5 m), slik grunnlaget antar. For trappegangen viser han til SAAHA og RIB. Bankettene fra 1983 under rommet kan trolig bære plata.
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Heistypen er ikke valgt. Han vil trolig foreslå en heis med lav grube (0,3–0,5 m), slik grunnlaget antar. Trappegangen regnes og tegnes av prosjektet. Bankettene fra 1983 under rommet kan trolig bære plata.
 
 **Grunnlaget bruker til deloppgaven er løst:** AN10 (lav grube 0,5 m), AN54–AN56.
 
@@ -7254,9 +7270,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** RIB
 
-**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB lager en plan med stempel ved hver søyle (ca. 450 kN i bruksgrense), fundament for stempelet på bunnen av gropa i mettet løs sand, og graving og støp i seksjoner. Gjennomføringer i plata for stemplene, eller utveksling på dekket, avgjøres av RIB.
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Prosjektet lager en plan med stempel ved hver søyle (ca. 450 kN i bruksgrense), fundament for stempelet på bunnen av gropa i mettet løs sand, og graving og støp i seksjoner. Om stemplene skal gå gjennom plata, eller lasten veksles ut på dekket, avgjøres i oppgaven.
 
 **Grunnlaget bruker til deloppgaven er løst:** G-02: stempel ved hver søyle med eget fundament og gjennomføring i plata.
 
@@ -7272,6 +7287,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 
 **Merknad 2026-12-09 (Kristians mål):** de 20 målte søylene i akse 9–6 står på fundamenter over bunn grop. Alle fundamentene brytes ut, så alle 20 søylene må stå på stempel mens det graves og støpes under dem. Det samme gjelder søylene langs murlinja og i E–G. Det bekrefter forutsetningen om at alle søyler stemples opp (`prosjektering/kjeller/notat_soyler_dybde.md`, avsnittet «Kristians mål»).
+
+**Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet. Kristians mål (07.12) viser at alle søylene i akse 9–6 må stemples (`notat_soyler_dybde.md`).
 ---
 
 ### T197.23 `[ ]` Dimensjonering av understøpingen av sydveggen og langveggene
@@ -7280,9 +7297,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** RIB
 
-**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Understøping i seksjoner på 1,0–1,2 m, annenhver seksjon, ca. 0,6 m bred, over vann. Spunt innenfor fasaden er vanskelig med lav takhøyde. RIB vil kreve setningsmåling hos naboene.
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Understøping i seksjoner på 1,0–1,2 m, annenhver seksjon, ca. 0,6 m bred, over vann. Spunt innenfor fasaden er vanskelig med lav takhøyde. Setningsmåling hos naboene tas med (kontrollplanen for geoteknikk).
 
 **Grunnlaget bruker til deloppgaven er løst:** AN14 (fot sydvegg +2,7), AN61 (understøping 0,6 m), K-305.
 
@@ -7298,6 +7314,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 
 **Merknad 2026-12-10 (foten av murene):** foten er estimert, så understøpingen kan dimensjoneres. Sydveggen: fot ca. +2,35 (AN83), ca. 1,5 m høy understøping, eller ca. 2,0 m hvis den føres ned til +0,35 som første tann (B15). Langveggene: foten følger terrenget (AN82), understøping ca. 15 m inn fra Fjordgata, opptil ca. 1,5 m høy. Tverrmuren trenger ingen understøping (AN81). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Foten av murene».
+
+**Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet.
 ---
 
 ### T197.24 `[ ]` Skal deleveggene regnes som bærende?
@@ -7306,7 +7324,6 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** RIB
 
 **Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Deler av veggene (langs akse C og rundt heis og trapp) kan avstive karet og bære. Endeveggene på lagerblokkene kan trolig være lettvegger.
 
@@ -7322,6 +7339,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `beskrivelse/V-03_delevegger.md`, `mengder.md` (V-03), K-100
 
+**Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet.
 ---
 
 ### T197.25 `[x]` Langsgående tømmerstokker
@@ -7368,7 +7386,6 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** RIB
 
 **Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): RIB 13.06.2025 gjelder: skjevt belastede banketter utvides med minimum 0,4 m, og nye fundamenter under tresøylene uten betongfundament (F-02, K-303).
 
@@ -7386,6 +7403,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 
 **Merknad 2026-12-09 (Kristians mål):** dimensjonene og dybden for fundamentene under de 20 søylene i akse 9–6 og de fire ubrukte er målt (K137, `prosjektering/kjeller/beregninger/soyler_maal_resultat.json`). Fundamentene i akse 9–6 brytes ut, så tilstanden deres betyr lite for den nye kjelleren. Spørsmålet gjelder nå bankettene mot kanalen og fundamentene langs murlinja.
+
+**Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet. RIB-notatet 13.06.2025 er en kilde, ikke en kontroll.
 ---
 
 ### T197.27 `[x]` Permeabilitet og grunnvann i gropa
@@ -7488,7 +7507,6 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Løses av:** prosjektet selv, med beregning og kilder.
 
-**Kontrolleres av:** Geotekniker eller RIB
 
 **Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Faren er liten når arbeidet skjer i nipp og gropa får fylles ved springflo, uten lensing mot flo. Lokalt kan gradienten bli ca. 1 i fundamentgroper eller heisgrube.
 
@@ -7504,6 +7522,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `beregninger/beregninger.md` § 5
 
+**Endret 2026-12-10 (S39):** «Kontrolleres av: geotekniker eller RIB» er fjernet. Prosjektet regner selv. Den geotekniske prosjekteringen og kontrollen som kreves i byggesaken, står i kontrollplanen for geoteknikk (T208).
 ---
 
 ### T197.30 `[ ]` Påslipp av lensevann
@@ -8082,7 +8101,7 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Løses av:** prosjektet selv. Det som ikke kan avgjøres fra kildene, avklares med Kristian eller Ole Morten, eller ved en egen fotorunde.
 
-**Kontrolleres av:** Ole Morten og RIB (bærende funksjon).
+**Kontrolleres av:** Ole Morten (bærende funksjon).
 
 **Forventet resultat** (vurdert 2026-12-04, ikke bekreftet): de fleste elementene kan identifiseres fra IFC og bildene. Hva som er bærende, og hvordan bjelkelaget er koblet til søylene og muren, krever fotorunden og trolig en befaring. Sikkerhet: lav.
 
@@ -8112,7 +8131,7 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Løses av:** Kristian har dialogen med NTNU (2026-12-04). Alternativer: Geofield, Multiconsult eller Rambøll.
 
-**Kontrolleres av:** RIB og geotekniker.
+**Krever andre (S39):** selve sonderingen må utføres med borerigg og tolkes av en geotekniker. Prosjektet kan ikke måle leirstyrken selv, og det er den som avgjør den globale stabiliteten og setningene (`notat_glidning.md`, `notat_baereevne.md`).
 
 **Status:** under arbeid. Kristian har ballen (2026-12-04). Begrunnelsen er formidlet til ham.
 
@@ -8965,7 +8984,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 **Estimat:** instruksen ca. 10 min. Gjennomgangen av bildene ca. 20–30 min, når de kommer.
 
-**Løsning, instruksen (2026-12-10):** skrevet på engelsk i samme form som fotoinstruksen for søylene. Den bruker K-102 som tegning, fordi den allerede er skrevet ut i A3 og har akser, murer og søyle-ID-er å orientere seg etter. Ca. 35–40 bilder og 1–1,5 time på stedet. Ikke sendt. Byggherren sender den til Ain. PDF er ikke laget (S29), og lages på bestilling.
+**Løsning, instruksen (2026-12-10):** skrevet på engelsk i samme form som fotoinstruksen for søylene. Den bruker K-102 som tegning, fordi den allerede er skrevet ut i A3 og har akser, murer og søyle-ID-er å orientere seg etter. Ca. 35–40 bilder og 1–1,5 time på stedet. PDF er laget på bestilling (se under). Sendt til Ain av byggherren 2026-12-10.
 
 **Tidsbruk:** instruksen ca. 10:08–10:11 (klokkeslett fra `date` ved slutt, start anslått).
 
@@ -8976,6 +8995,75 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 **Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene).
 
 **Berørte filer:** `leveranser/2026-12-10_photo_instruction_wall_feet.md` (ny), `scripts/kjeller_tegninger.py` (K-104), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato K-104), `prosjektering/kjeller/tegninger/tegningsliste.md`
+
+---
+
+
+### T197.65 `[ ]` Tennene mot glidning ved veggene
+
+**Spørsmål:** Skal tennene mot glidning flyttes eller endres der de møter veggene, nå som foten av murene er estimert?
+
+**Bakgrunn:** Tennene (tann A, bunn +0,35) går tvers over plata fra langvegg til langvegg. Den første ligger rett innenfor sydveggen og den siste rett innenfor tverrmuren (`prosjektering/kjeller/tegninger/tegninger_grunnlag.json`, `tenner`). Foten av murene er estimert 2026-12-10 (`prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Foten av murene», AN81–AN83):
+- **Tverrmuren:** grøfta for den siste tanna kan gå 0,05–0,25 m under foten langs hele muren.
+- **Sydveggen:** den første tanna ligger under understøpingen.
+- **Langveggene:** tennene møter veggene på 22 steder, 0,5 m dypere enn gropa.
+
+**Grunnlagets forslag (fra `avklaringer.md`, B15):**
+1. Flytte den siste tanna ca. 1 m innover (senter ca. v 18,2).
+2. Føre understøpingen av sydveggen ned til +0,35, så den blir den første tanna.
+3. Føre understøpingen av langveggene ned til +0,35 der tennene møter dem.
+
+**Løses av:** prosjektet selv. Glidningen regnes med flyttet tann (`scripts/kjeller_tannformer.py` eller `kjeller_oppdrift_tykkelse.py`), og grunnlaget rettes hvis den holder. Holder den ikke, finner prosjektet en annen løsning, for eksempel en tann til eller kortere avstand. Den påbudte tredjepartskontrollen av konstruksjonen tas samlet senere (kontrollplanene, T208), ikke i denne oppgaven.
+
+**Ferdig når:** glidningen er regnet med ny plassering, tegningene K-103, K-400 og K-305 og `tegninger_grunnlag.json` er rettet, mengdene er oppdatert, og B15 er ført i beslutningsloggen.
+
+**Kobling:** T197.28 (foten av murene), T197.62 (tann A), T197.23 (understøping).
+
+---
+
+### T197.66 `[x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
+
+**Spørsmål:** Hvordan unngår vi at `prosjektering/kjeller/avklaringer.md` blir en egen oppgaveliste som foreldes ved siden av `TASKS.md`?
+
+**Bakgrunn:** Fila har forutsetninger (F), åpne punkter (A, B, C, D), en sortering fra 2026-12-03, rettinger (R), byggherrens svar (S1–S38) og en beslutningslogg. 27 punkter sto som «åpen», men de fleste er løst av deloppgaver under T197, og statusen ble ført to steder. Byggherren (2026-12-10): de åpne punktene skal inn som oppgaver eller avvikles.
+
+**Leveranse:**
+- Hvert åpent punkt lukkes i fila med en henvisning: til deloppgaven som løste det, til en åpen oppgave som eier det, eller til en ny deloppgave.
+- Sorteringen fra 03.12 fjernes.
+- Svarene og beslutningsloggen beholdes.
+- Ny regel i fila og i `prosjektering/kjeller/README.md`: åpne spørsmål føres som deloppgaver i `TASKS.md`.
+
+**Estimat:** 45–60 min.
+
+**Løsning (2026-12-10):**
+- **Åpne punkter:** alle 27 som sto som «åpen» (og A1, som var avklart med oppfølging), er lukket i statuskolonnen med en henvisning med navn og ID.
+  - 20 er løst av ferdige deloppgaver eller beregninger, for eksempel A2 (gravedybden), B1 (plate som såle), B10 (lastene) og C5 (vannhåndteringen).
+  - De andre eies av åpne oppgaver: heistype og trappegang, tilstanden til fundamentene, rettinger i ISY, radonsperren, anbudsgrunnlaget, rollene i byggesaken, og dispensasjonen og befaringen hos Riksantikvaren.
+- **To nye deloppgaver:** tennene ved veggene (T197.65, tidligere B15) og Byantikvarens spørsmål om en mer reversibel løsning (T197.67, tidligere B13). Det siste var ubesvart og hadde ingen oppgave.
+- **Forutsetningene (F)** står fortsatt, med henvisning til oppgaven som følger dem opp. F6 (arbeidsinstruksen er ikke oppdatert) eies av arbeidsavgrensningen mot Riksantikvaren (T143).
+- **Sorteringen** fra 2026-12-03 er fjernet. Den var et øyeblikksbilde med gamle O-nummer.
+- **Teksten i punktene** er beholdt, fordi antakelsene og notatene viser til ID-ene. Avsnittet heter nå «Tidligere åpne punkter (lukket 2026-12-10)».
+- **Ny regel** øverst i fila og i `prosjektering/kjeller/README.md`: åpne spørsmål føres som deloppgaver i `TASKS.md`, og punktene får ikke nye ID-er. Beslutningsloggen har en linje om ryddingen.
+
+**Tidsbruk:** 11:55–11:57 (klokkeslett fra `date`), mot estimert 45–60 min.
+
+**Berørte filer:** `prosjektering/kjeller/avklaringer.md`, `prosjektering/kjeller/README.md`, `TASKS.md` (T197.65, T197.67, T143).
+
+**Kobling:** T197.54 (struktur på dokumentasjonen for kjelleren), T197.65 (tennene, tidligere B15), T197.67 (Byantikvarens spørsmål om reversibel løsning, tidligere B13).
+
+---
+
+### T197.67 `[ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
+
+**Spørsmål:** Byantikvaren tok 27.11.2026 opp om kjellerløsningen kan gjøres mer reversibel (e-post 27.11). Hva svarer prosjektet?
+
+**Bakgrunn:** Tidligere punkt B13 i `prosjektering/kjeller/avklaringer.md`. Rundtømmer eller betong i de ytre søylerekkene ble avklart 02.10.2026. Spørsmålet om reversibilitet er ikke besvart.
+
+**Løses av:** byggherren, i dialog med Byantikvaren. Prosjektet kan beskrive hva som er reversibelt i dagens løsning: plata og veggene står innenfor muren, og muren og bryggen bærer ikke av karet.
+
+**Ferdig når:** svaret er sendt eller avklart, og ført i beslutningsloggen.
+
+**Kobling:** T197.36 (Byantikvarens tilbakemelding om de tverrgående stokkene), T197.09 (beskrivelse til myndighetene).
 
 ---
 
@@ -10051,7 +10139,7 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 
 **Gjenstår:**
 - oppdatere kontrollplanene med at kontrollen ikke er meldt, sammen med revisjonen av kontrollplanene
-- svar fra prosjektgruppa (SAAHA, Kristian og Ole Morten) på e-posten om avvikene (`leveranser/2026-12-09_epost_saaha_gjennomforingsplan_avvik.txt`). To hovedpunkter: uavhengig kontroll og utførende mangler, og geoteknikk er ikke ansvarsbelagt. I tillegg spørsmålet om bygningsfysikk. Svaret «Nei» på forurenset grunn er tatt ut: byggherren sier grunnen ikke er forurenset, og at det er kjent og akseptert.
+- svar fra prosjektgruppa (SAAHA, Kristian og Ole Morten) på e-posten om avvikene, sendt 2026-12-09 (`leveranser/2026-12-09_epost_saaha_gjennomforingsplan_avvik.txt`). To hovedpunkter: uavhengig kontroll og utførende mangler, og geoteknikk er ikke ansvarsbelagt. I tillegg spørsmålet om bygningsfysikk. Svaret «Nei» på forurenset grunn er tatt ut: byggherren sier grunnen ikke er forurenset, og at det er kjent og akseptert.
 
 **Tidsbruk:** 13:37–13:39 (klokkeslett fra `date`), mot estimert ca. 30 min.
 
