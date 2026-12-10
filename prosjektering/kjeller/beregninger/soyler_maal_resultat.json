@@ -1,0 +1,484 @@
+{
+  "_metode": "Se scripts/kjeller_soyler_maal.py. Koter i NN2000, taket +4,10 (±0,15, AN1).",
+  "maalte": {
+    "1-1": {
+      "topp": 2.8,
+      "bunn": 2.3,
+      "tykkelse_m": 0.5,
+      "plan_m": [
+        1.1,
+        1.1
+      ],
+      "volum_m3": 0.605,
+      "soyle_id": "F-9",
+      "v": 3.57,
+      "over_bunn_grop_m": 1.45,
+      "i_gravevolumet": true
+    },
+    "1-2": {
+      "topp": 2.6,
+      "bunn": 2.3,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        1.1,
+        1.1
+      ],
+      "volum_m3": 0.363,
+      "soyle_id": "E-9",
+      "v": 3.35,
+      "over_bunn_grop_m": 1.45,
+      "i_gravevolumet": true
+    },
+    "1-3": {
+      "topp": 2.5,
+      "bunn": 2.3,
+      "tykkelse_m": 0.2,
+      "plan_m": [
+        0.25,
+        0.55
+      ],
+      "volum_m3": 0.027,
+      "soyle_id": "D-9",
+      "v": 3.58,
+      "over_bunn_grop_m": 1.45,
+      "i_gravevolumet": true
+    },
+    "1-4": {
+      "topp": 2.5,
+      "bunn": 2.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        1.2,
+        1.1
+      ],
+      "volum_m3": 0.396,
+      "soyle_id": "C-9",
+      "v": 3.54,
+      "over_bunn_grop_m": 1.35,
+      "i_gravevolumet": true
+    },
+    "1-5": {
+      "topp": 2.6,
+      "bunn": 2.3,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        1.0,
+        0.8
+      ],
+      "volum_m3": 0.24,
+      "soyle_id": "B-9",
+      "v": 3.25,
+      "over_bunn_grop_m": 1.45,
+      "i_gravevolumet": true
+    },
+    "2-1": {
+      "topp": 2.5,
+      "bunn": 2.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        1.0,
+        0.9
+      ],
+      "volum_m3": 0.27,
+      "soyle_id": "F-8",
+      "v": 7.45,
+      "over_bunn_grop_m": 1.35,
+      "i_gravevolumet": true
+    },
+    "2-2": {
+      "topp": 2.4,
+      "bunn": 1.8,
+      "tykkelse_m": 0.6,
+      "plan_m": [
+        0.9,
+        1.1
+      ],
+      "volum_m3": 0.594,
+      "soyle_id": "E-8",
+      "v": 6.27,
+      "over_bunn_grop_m": 0.95,
+      "i_gravevolumet": true
+    },
+    "2-3": {
+      "topp": 2.5,
+      "bunn": 1.9,
+      "tykkelse_m": 0.6,
+      "plan_m": [
+        0.8,
+        0.9
+      ],
+      "volum_m3": 0.432,
+      "soyle_id": "D-8",
+      "v": 6.27,
+      "over_bunn_grop_m": 1.05,
+      "i_gravevolumet": true
+    },
+    "2-4": {
+      "topp": 2.4,
+      "bunn": 1.8,
+      "tykkelse_m": 0.6,
+      "plan_m": [
+        0.8,
+        0.8
+      ],
+      "volum_m3": 0.384,
+      "soyle_id": "C-8",
+      "v": 6.4,
+      "over_bunn_grop_m": 0.95,
+      "i_gravevolumet": true
+    },
+    "2-5": {
+      "topp": 2.6,
+      "bunn": 2.2,
+      "tykkelse_m": 0.4,
+      "plan_m": [
+        0.8,
+        1.0
+      ],
+      "volum_m3": 0.32,
+      "soyle_id": "B-8",
+      "v": 6.77,
+      "over_bunn_grop_m": 1.35,
+      "i_gravevolumet": true
+    },
+    "3-1": {
+      "topp": 2.6,
+      "bunn": 1.4,
+      "tykkelse_m": 1.2,
+      "plan_m": [
+        1.0,
+        0.8
+      ],
+      "volum_m3": 0.96,
+      "soyle_id": "F-7",
+      "v": 10.71,
+      "over_bunn_grop_m": 0.55,
+      "i_gravevolumet": true
+    },
+    "3-2": {
+      "topp": 2.4,
+      "bunn": 1.9,
+      "tykkelse_m": 0.5,
+      "plan_m": [
+        1.0,
+        0.7
+      ],
+      "volum_m3": 0.35,
+      "soyle_id": "E-7",
+      "v": 10.5,
+      "over_bunn_grop_m": 1.05,
+      "i_gravevolumet": true
+    },
+    "3-3": {
+      "topp": 2.5,
+      "bunn": 2.0,
+      "tykkelse_m": 0.5,
+      "plan_m": [
+        1.1,
+        0.4
+      ],
+      "volum_m3": 0.22,
+      "soyle_id": "D-7",
+      "v": 10.28,
+      "over_bunn_grop_m": 1.15,
+      "i_gravevolumet": true
+    },
+    "3-4": {
+      "topp": 2.4,
+      "bunn": 1.9,
+      "tykkelse_m": 0.5,
+      "plan_m": [
+        1.5,
+        1.1
+      ],
+      "volum_m3": 0.825,
+      "soyle_id": "C-7",
+      "v": 10.39,
+      "over_bunn_grop_m": 1.05,
+      "i_gravevolumet": true
+    },
+    "3-5": {
+      "topp": 2.8,
+      "bunn": 2.3,
+      "tykkelse_m": 0.5,
+      "plan_m": [
+        1.1,
+        1.1
+      ],
+      "volum_m3": 0.605,
+      "soyle_id": "B-7",
+      "v": 10.55,
+      "over_bunn_grop_m": 1.45,
+      "i_gravevolumet": true
+    },
+    "4-1": {
+      "topp": 2.65,
+      "bunn": 0.9,
+      "tykkelse_m": 1.75,
+      "plan_m": [
+        0.9,
+        0.9
+      ],
+      "volum_m3": 1.417,
+      "soyle_id": "F-6",
+      "v": 14.63,
+      "over_bunn_grop_m": 0.05,
+      "i_gravevolumet": true
+    },
+    "4-2": {
+      "topp": 2.7,
+      "bunn": 1.0,
+      "tykkelse_m": 1.7,
+      "plan_m": [
+        0.7,
+        0.7
+      ],
+      "volum_m3": 0.833,
+      "soyle_id": "E-6",
+      "v": 14.16,
+      "over_bunn_grop_m": 0.15,
+      "i_gravevolumet": true
+    },
+    "4-3": {
+      "topp": 2.6,
+      "bunn": 1.0,
+      "tykkelse_m": 1.6,
+      "plan_m": [
+        0.7,
+        0.7
+      ],
+      "volum_m3": 0.784,
+      "soyle_id": "D-6",
+      "v": 14.13,
+      "over_bunn_grop_m": 0.15,
+      "i_gravevolumet": true
+    },
+    "4-4": {
+      "topp": 2.65,
+      "bunn": 1.0,
+      "tykkelse_m": 1.65,
+      "plan_m": [
+        0.7,
+        0.7
+      ],
+      "volum_m3": 0.808,
+      "soyle_id": "C-6",
+      "v": 13.98,
+      "over_bunn_grop_m": 0.15,
+      "i_gravevolumet": true
+    },
+    "4-5": {
+      "topp": 2.7,
+      "bunn": 1.3,
+      "tykkelse_m": 1.4,
+      "plan_m": [
+        0.8,
+        0.8
+      ],
+      "volum_m3": 0.896,
+      "soyle_id": "B-6",
+      "v": 13.96,
+      "over_bunn_grop_m": 0.45,
+      "i_gravevolumet": true
+    }
+  },
+  "ubrukte": {
+    "5-1": {
+      "topp": 0.1,
+      "bunn": -0.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        0.6,
+        0.55
+      ],
+      "volum_m3": 0.099,
+      "under_bunn_grop": true,
+      "under_tennene": true
+    },
+    "5-2": {
+      "topp": 0.1,
+      "bunn": -0.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        0.6,
+        0.55
+      ],
+      "volum_m3": 0.099,
+      "under_bunn_grop": true,
+      "under_tennene": true
+    },
+    "5-3": {
+      "topp": 0.1,
+      "bunn": -0.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        0.6,
+        0.55
+      ],
+      "volum_m3": 0.099,
+      "under_bunn_grop": true,
+      "under_tennene": true
+    },
+    "5-4": {
+      "topp": 0.1,
+      "bunn": -0.2,
+      "tykkelse_m": 0.3,
+      "plan_m": [
+        0.6,
+        0.55
+      ],
+      "volum_m3": 0.099,
+      "under_bunn_grop": true,
+      "under_tennene": true
+    }
+  },
+  "per_rekke": {
+    "1": {
+      "v_snitt": 3.46,
+      "bunn_min": 2.2,
+      "bunn_maks": 2.3,
+      "bunn_snitt": 2.28
+    },
+    "2": {
+      "v_snitt": 6.63,
+      "bunn_min": 1.8,
+      "bunn_maks": 2.2,
+      "bunn_snitt": 1.98
+    },
+    "3": {
+      "v_snitt": 10.49,
+      "bunn_min": 1.4,
+      "bunn_maks": 2.3,
+      "bunn_snitt": 1.9
+    },
+    "4": {
+      "v_snitt": 14.17,
+      "bunn_min": 0.9,
+      "bunn_maks": 1.3,
+      "bunn_snitt": 1.04
+    }
+  },
+  "trend_bunn_mot_v": {
+    "stigning_per_m": -0.106,
+    "konstant": 2.72
+  },
+  "ikke_maalt_estimat": {
+    "B-4a": {
+      "gruppe": "langs_murlinja",
+      "v": 19.0,
+      "bunn_estimat": 0.71,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "B-4b": {
+      "gruppe": "langs_murlinja",
+      "v": 19.19,
+      "bunn_estimat": 0.69,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "B-4c": {
+      "gruppe": "langs_murlinja",
+      "v": 19.79,
+      "bunn_estimat": 0.62,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "C-4a": {
+      "gruppe": "langs_murlinja",
+      "v": 18.95,
+      "bunn_estimat": 0.71,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "C-4b": {
+      "gruppe": "langs_murlinja",
+      "v": 19.2,
+      "bunn_estimat": 0.69,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "D-4": {
+      "gruppe": "langs_murlinja",
+      "v": 19.28,
+      "bunn_estimat": 0.68,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "E-4a": {
+      "gruppe": "langs_murlinja",
+      "v": 18.89,
+      "bunn_estimat": 0.72,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "E-4b": {
+      "gruppe": "langs_murlinja",
+      "v": 19.3,
+      "bunn_estimat": 0.68,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "F-4a": {
+      "gruppe": "langs_murlinja",
+      "v": 18.94,
+      "bunn_estimat": 0.71,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "F-4b": {
+      "gruppe": "langs_murlinja",
+      "v": 19.43,
+      "bunn_estimat": 0.66,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "B-5": {
+      "gruppe": "B-5",
+      "v": 16.05,
+      "bunn_estimat": 1.02,
+      "under_bunn_grop": false,
+      "volum_over_bunn_grop_estimat_m3": 0.96
+    },
+    "E-3a": {
+      "gruppe": "utvidelsen_E_G",
+      "v": 21.34,
+      "bunn_estimat": 0.46,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "E-3b": {
+      "gruppe": "utvidelsen_E_G",
+      "v": 23.84,
+      "bunn_estimat": 0.2,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "F-3a": {
+      "gruppe": "utvidelsen_E_G",
+      "v": 21.36,
+      "bunn_estimat": 0.46,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    },
+    "F-3b": {
+      "gruppe": "utvidelsen_E_G",
+      "v": 23.95,
+      "bunn_estimat": 0.18,
+      "under_bunn_grop": true,
+      "volum_over_bunn_grop_estimat_m3": 1.06
+    }
+  },
+  "oppsummering": {
+    "maalte_antall": 20,
+    "maalte_i_gravevolumet": 20,
+    "maalte_dypere_enn_bunn_grop": 0,
+    "minste_avstand_over_bunn_grop_m": 0.05,
+    "volum_maalte_m3": 11.33,
+    "volum_ubrukte_m3": 0.4,
+    "ikke_maalt_antall": 15,
+    "ikke_maalt_estimert_under_bunn_grop": 14,
+    "ikke_maalt_volum_over_bunn_grop_estimat_m3": 15.8,
+    "ikke_maalt_forutsetning": "plan 0.58 m2 og topp +2.66 som snittet i rekke 4"
+  }
+}

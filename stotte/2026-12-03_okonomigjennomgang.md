@@ -159,6 +159,8 @@ Svarene gjelder punkt 1–4, 6 og 7 over. De går foran anbefalingene og vurderi
 
    Hvis Byantikvaren vurderer det annerledes, er det deres avgjørelse.
 
+   *Følge for rapporten:* SAAHA-kostnadene beskrives med innholdet over, ikke med en merkelapp som «arkitektarbeid». Leseren skal forstå hva arbeidet har gjort mulig i rehabiliteringen. Det gjelder også fakturaene 1822/1823 med teksten «Minilager».
+
 **Fortsatt åpent:** punkt 5 (timespesifikasjon fra HRP for 140366), deler av punkt 7 (beskrivelser på dugnadstimer uten tekst, forklaring av rekonstruksjonen) og punkt 8 (stabling), samt avklaring 4 (kommunale fakturaer 2024), 6 (KMTE) og kapittel 7 (Enova).
 
 ### 6.2 Svar fra brukeren (2026-12-08, andre del)
@@ -189,3 +191,22 @@ Svarene gjelder punkt 1–4, 6 og 7 over. De går foran anbefalingene og vurderi
 ## 7. Utenfor omfang, men må løses før Enova-rapporten
 
 **Enova energikartlegging bruker 634 375 av HRPs fakturaer, men HRP har bare 113 timer energikartlegging (ca. 141 000).** Faktura 140366 nevner ikke energikartlegging, og den er datert før Enovas startdato. Det er en betydelig risiko hvis Enova ber om underlag. Det samme gjelder Ain Hansumäes timer juli–august på energikartleggingen (148 832). Det må vises at arbeidet faktisk var del av kartleggingen.
+
+### 7.1 Driftsposter på Enova-prosjektene (beslutning 2026-12-09)
+
+Enovas vilkår for begge kartleggingene (punkt 8.2) utelukker «driftskostnader». Strøm og nettleie, vann og avløp, fast renovasjon og brannalarm ligger på Enova: ca. 4 000 på energikartleggingen og ca. 94 000 på ombrukskartleggingen. Containerne fra Franzefoss kommer i tillegg.
+
+**Beslutning (brukeren):** postene beholdes i sin helhet, også for perioden mars–juli 2026 da bygget hadde leietakere. Leietakerne var knapt til stede i den perioden, og bruken av bygget gjaldt i hovedsak arbeidet i brygga.
+
+**Begrunnelse som brukes:**
+
+- Ombrukskartleggingen, og delvis energikartleggingen, er i hovedsak fysisk arbeid i bygget. Det omfatter åpning av vegger og gulv, demontering, sortering og måling, og undersøkelser i kjelleren av søyler, isolasjon og grunnforhold.
+- For å kunne gjøre dette arbeidet må kravene til et forsvarlig arbeidsmiljø være oppfylt. Det betyr oppvarming og lys, vann og toalett, bortkjøring av avfall og en brannalarm som virker og har en varslingsplan.
+- I et gammelt bryggebygg uten egen byggeplassrigg dekkes dette av byggets egne tjenester. Kostnadene er derfor en del av det som trengs for å gjennomføre kartleggingen, ikke drift av en virksomhet i bygget.
+- At det var en bemannet arbeidsplass, er dokumentert i `bakgrunn/2026-09-14_bygg_dokumentasjon_arbeidsplass.md`: mannskapsliste ved brannsentralen, arbeidsinstruks for kjelleren, HMS-instruks og varslingsplaner.
+- Containerne er kjøp av en tjeneste for å kjøre bort det som ble tatt ut da bygget ble åpnet og demontert. Avfallet er sortert i fraksjoner, med rent trevirke for seg.
+
+Lovverket omtales generelt («krav til forsvarlig arbeidsmiljø») og uten paragrafnummer, med mindre paragrafene først lastes ned ordrett.
+
+Spesifikasjonen til revisor lages i `../stotte` og er ikke endret herfra.
+

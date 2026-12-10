@@ -50,7 +50,7 @@ fjordgata30/
 ├── leveranser/                – ferdige dokumenter produsert i prosjektet (klager, rapporter, brev; .docx genereres ved behov med Pandoc)
 │   ├── 2026-04-20_fg30_arbeidsrapport.md – arbeidsrapport (Pandoc-klar Markdown)
 │   └── brann/                 – branndokumentasjon vi selv produserer: byggeplassinstruks, brann-ROS, sjekklister, fotodokumentasjon av branntekniske tiltak, Sivilombuds-klage og DSB-pakke
-└── stotte/                    – tilskuddsdata i project_cards.json-format, framdriftsrapporter og endringsmeldinger. Se også `bakgrunn/stotte/` for mottatt underlag (tilsagn, vilkår). Se også `../stotte` (annet git-prosjekt – fare for at det ikke er sjekket ut); mal for project_cards.json kommer derfra.
+└── stotte/                    – tilskuddsdata i project_cards.json-format, framdriftsrapporter og endringsmeldinger. Se også `bakgrunn/stotte/` for mottatt underlag (tilsagn, vilkår). Se også `../stotte` (annet git-prosjekt – fare for at det ikke er sjekket ut); mal for project_cards.json kommer derfra. Undermappa `stotte/aktivitet/` har aktivitetsoversiktene per ordning (`<ordning>_timer.csv`, `<ordning>_fakturaer.csv`, lages med `scripts/aktivitet.py` fra `forslag.json`).
 ```
 
 **Prinsipper for når filer legges hvor:**

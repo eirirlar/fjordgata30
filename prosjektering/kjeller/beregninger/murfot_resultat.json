@@ -1,0 +1,79 @@
+{
+  "_metode": "Se scripts/kjeller_murfot.py. Koter i NN2000.",
+  "langvegger": {
+    "0.3": {
+      "fot_ved_fjordgata": 2.64,
+      "fot_ved_muren": 0.6,
+      "understoping_fra_v": 0.5,
+      "understoping_til_v": 17.4,
+      "understoping_lengde_per_vegg_m": 17.0,
+      "maks_hoyde_m": 1.79,
+      "volum_begge_vegger_m3": 24.0
+    },
+    "0.6": {
+      "fot_ved_fjordgata": 2.34,
+      "fot_ved_muren": 0.3,
+      "understoping_fra_v": 0.5,
+      "understoping_til_v": 15.2,
+      "understoping_lengde_per_vegg_m": 14.8,
+      "maks_hoyde_m": 1.49,
+      "volum_begge_vegger_m3": 18.3
+    },
+    "0.8": {
+      "fot_ved_fjordgata": 2.14,
+      "fot_ved_muren": 0.1,
+      "understoping_fra_v": 0.5,
+      "understoping_til_v": 14.3,
+      "understoping_lengde_per_vegg_m": 13.9,
+      "maks_hoyde_m": 1.29,
+      "volum_begge_vegger_m3": 14.8
+    }
+  },
+  "tenner_mot_langveggene": {
+    "antall_steder": 22,
+    "ekstra_dybde_m": 0.5,
+    "volum_m3": 3.3
+  },
+  "tverrmur": {
+    "terreng_innside_e23": 0.9,
+    "terreng_utside": 0.69,
+    "fot_estimat": [
+      0.59,
+      0.49,
+      0.39
+    ],
+    "bunn_grop_under_foten_m": [
+      0,
+      0,
+      0
+    ],
+    "siste_tann_under_foten_m": [
+      0.24,
+      0.14,
+      0.04
+    ],
+    "lengde_m": 17.05
+  },
+  "sydvegg": {
+    "fot": [
+      2.2,
+      2.35,
+      2.5
+    ],
+    "understoping_hoyde_m": [
+      1.35,
+      1.5,
+      1.65
+    ],
+    "volum_m3": [
+      13.8,
+      15.3,
+      16.9
+    ],
+    "med_forste_tann_til_bunn_tenner_hoyde_m": [
+      1.85,
+      2.0,
+      2.15
+    ]
+  }
+}

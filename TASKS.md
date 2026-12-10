@@ -36,7 +36,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T148 [x]` Arbeidsavtale for Marko Kiivet — midlertidig ansettelse KodeWorks Eiendom AS
 - `T149 [ ]` Enova-søknad — Forbedring av energitilstand i yrkesbygg (Fjordgata 30)
 - `T150 [ ]` Enova-søknad — Varmesentraler (fjernvarme-tilknytning Fjordgata 30)
-- `T151 [ ]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
+- `T151 [x]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
 - `T152 [ ]` Brannkonsept under oppussing — skaffe dokument, avklare brannslanger, sensorer og trådløst system
 - `T153 [ ]` Dispensasjonssøknad etter kulturminneloven § 8 — graving i kjeller
 - `T154 [ ]` Befaring med Riksantikvaren i kjelleren
@@ -139,7 +139,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.25 [x]` Langsgående tømmerstokker
   - `T197.26 [ ]` Tilstanden til fundamentene
   - `T197.27 [x]` Permeabilitet og grunnvann i gropa
-  - `T197.28 [ ]` Fot på natursteinsmuren og langveggene
+  - `T197.28 [x]` Fot på natursteinsmuren og langveggene
   - `T197.29 [ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
   - `T197.30 [ ]` Påslipp av lensevann
   - `T197.31 [x]` Sprinklerledningen inn til bygget
@@ -174,6 +174,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.60 [x]` Sagtenner i stedet for rektangulære tenner
   - `T197.61 [x]` Vurdering av tannformer mot glidning og løft
   - `T197.62 [x]` Tann A i grunnlaget
+  - `T197.63 [x]` Kristians mål av søylefundamentene inn i grunnlaget
+  - `T197.64 [~]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten, venter på Ain)
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -183,6 +185,25 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
 - `T205 [x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
 - `T206 [x]` Bildepipelinen gir samme tilstand ved en frisk checkout
+- `T207 [~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
+- `T208 [~]` Kontrollplaner for uavhengig kontroll
+  - `T208.01 [x]` Kontrollplan – konstruksjonssikkerhet
+  - `T208.02 [x]` Kontrollplan – geoteknikk
+  - `T208.03 [x]` Kontrollplan – brannsikkerhet
+- `T209 [ ]` Roller i byggesaken: hvem prosjekterer, utfører og kontrollerer konstruksjon og geoteknikk
+- `T210 [~]` Hente gjennomføringsplan, søknadsskjema og status for rammetillatelsen fra SAAHA
+- `T211 [ ]` Aktivitetsoversikt per støtteordning – timer og fakturaer koblet til det som ble gjort
+  - `T211.01 [x]` Kulturminnefondet
+  - `T211.02 [ ]` Byantikvaren
+  - `T211.03 [ ]` Stiftelsen UNI
+  - `T211.04 [ ]` Enova energikartlegging
+  - `T211.05 [ ]` Enova ombrukskartlegging
+  - `T211.06 [ ]` SkatteFUNN
+- `T212 [~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling
+  - `T212.01 [x]` Siden «Sluttrapport»: tekstfelt, hvem og kontroll
+  - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
+  - `T212.03 [ ]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på regnskapet)
+  - `T212.04 [~]` Spørreskjemaet
 
 ## Nye oppgaver
 
@@ -1881,7 +1902,7 @@ Søke støtte for konvertering fra el-oppvarming til fjernvarme (Lunera Energi) 
 
 ---
 
-### T151 `[ ]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
+### T151 `[x]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
 
 **Bakgrunn:** Kristian etterspurte 20.09.2026 (e-postkorrespondanse rivearbeid) to avklaringer knyttet til kjellerarbeidet før Ain kan settes i gang:
 
@@ -1904,6 +1925,14 @@ Kjellerarbeidet står i ro til disse er avklart. Arbeidsinstruksen som allerede 
 **Kobling:** T143 (kjellerarbeidets rammebetingelser mot Byantikvaren og Riksantikvaren).
 
 **Frist:** Ønskelig svar før Ain kan settes i gang med kjellerarbeid — dvs. innen få dager. Merk at Kristian er bortreist 20.09–13.10.2026, så oppfølging må gå via Ole Morten i denne perioden.
+
+**Løsning (lukket 2026-12-09):** Byggherren bekrefter at begge spørsmålene er besvart med ja. Det er dokumentert i kjellergrunnlaget (`prosjektering/kjeller/avklaringer.md`, punkt B3, avklart 2026-12-04):
+- RIB skrev 05.11.2026: «Disse tverrbjelkene kan fjernes».
+- Alt tømmer i den nye kjelleren ble fjernet 13.11–27.11.2026.
+- Søylene og bjelkelaget bærer bygget, og ingen setninger er meldt. Det er heller ikke målt.
+- Stokkene på murtoppen og i landkaret er ikke rørt.
+
+Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert under B3. Hva de fjernede stokkene kan brukes til, er et eget spørsmål og hører til ombrukskartleggingen.
 
 ---
 
@@ -4290,6 +4319,8 @@ Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skis
 - Operasjonaliserer referat 2026-10-20 Post 01 (bearbeide Ole Mortens utkast til prosjektert underlag).
 - Henger sammen med T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring demontering), T153 (dispensasjon kulturminneloven § 8), T154 (RA-befaring i kjeller).
 - Erstattet av T197 (01.12.2026). `plan_v02.md` brukes der som råmateriale.
+
+**Merknad 2026-12-09:** byggherren har bestemt at agentutkastene (`leveranser/kjeller/utkast/agent-A`, `agent-B`, `agent-C`) ikke er viktige å ta med videre. Det som er verdt å beholde fra dette arbeidet, er `plan_v02.md` og rolle-reviewene, som er kilde K81 i kjellergrunnlaget.
 
 ---
 
@@ -6989,11 +7020,18 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Hvis resultatet blir et annet:** Kreves det mer enn kontroll (full prosjektering hos RIB), øker kostnaden (S14b).
 
+**Oppdatert 2026-12-09:**
+- **«Utførelsesklasse»** er et begrep fra betongstandardene (NS-EN 13670 og Eurokodene), ikke fra byggesaksforskriften. For uavhengig kontroll er det **tiltaksklassen** som avgjør (byggesaksforskriften § 14-2).
+- **Forventet resultat for geoteknikken er endret.** Prosjektets vurdering er nå tiltaksklasse 3, og i alle fall minst 2. Det bygger på graving under grunnvannet inntil murene og nabobyggene, og på den globale stabiliteten med ukjent leirstyrke. Kontrollen er påbudt i begge klassene.
+- **Konstruksjonen** har tiltaksklasse 2. Det står i ansvarsretten til Harboe og Leganger fra 09.02.2026.
+- **Igangsettingstillatelsen** kan ikke gis før «ansvarsrett er tildelt og kontrollomfang er avgjort» (plan- og bygningsloven § 21-4).
+- **Se:** `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` og kontrollplanene `bakgrunn/2026-12-09_kontrollplan_konstruksjonssikkerhet.md` og `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`. Hvem som skal ha hvilken rolle (prosjekterende, utførende og kontrollerende), vurderes i egen oppgave.
+
 **Ferdig når:** svaret er mottatt og ført i «Svar fra byggherre» eller beslutningsloggen i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet».
 
 **Status:** venter på andre. Lav prioritet (byggherren 2026-12-04).
 
-**Kobling:** Avhenger ikke av andre deloppgaver. Uavhengig av de andre.
+**Kobling:** Avhenger ikke av andre deloppgaver. Uavhengig av de andre. T207 (notatet om uavhengig kontroll), T208 (kontrollplanene), T209 (roller i byggesaken).
 
 **Berørte filer:** `avklaringer.md` (F4)
 
@@ -7232,6 +7270,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `beskrivelse/G-02_midlertidig_sikring.md`, `mengder.md` (G-02)
 
+
+**Merknad 2026-12-09 (Kristians mål):** de 20 målte søylene i akse 9–6 står på fundamenter over bunn grop. Alle fundamentene brytes ut, så alle 20 søylene må stå på stempel mens det graves og støpes under dem. Det samme gjelder søylene langs murlinja og i E–G. Det bekrefter forutsetningen om at alle søyler stemples opp (`prosjektering/kjeller/notat_soyler_dybde.md`, avsnittet «Kristians mål»).
 ---
 
 ### T197.23 `[ ]` Dimensjonering av understøpingen av sydveggen og langveggene
@@ -7256,6 +7296,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** K-305, `beskrivelse/G-02_midlertidig_sikring.md`, `mengder.md` (G-02)
 
+
+**Merknad 2026-12-10 (foten av murene):** foten er estimert, så understøpingen kan dimensjoneres. Sydveggen: fot ca. +2,35 (AN83), ca. 1,5 m høy understøping, eller ca. 2,0 m hvis den føres ned til +0,35 som første tann (B15). Langveggene: foten følger terrenget (AN82), understøping ca. 15 m inn fra Fjordgata, opptil ca. 1,5 m høy. Tverrmuren trenger ingen understøping (AN81). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Foten av murene».
 ---
 
 ### T197.24 `[ ]` Skal deleveggene regnes som bærende?
@@ -7342,6 +7384,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `beskrivelse/F-02_fundamenter_mot_kanalen.md`, K-303, `avklaringer.md` (B4)
 
+
+**Merknad 2026-12-09 (Kristians mål):** dimensjonene og dybden for fundamentene under de 20 søylene i akse 9–6 og de fire ubrukte er målt (K137, `prosjektering/kjeller/beregninger/soyler_maal_resultat.json`). Fundamentene i akse 9–6 brytes ut, så tilstanden deres betyr lite for den nye kjelleren. Spørsmålet gjelder nå bankettene mot kanalen og fundamentene langs murlinja.
 ---
 
 ### T197.27 `[x]` Permeabilitet og grunnvann i gropa
@@ -7395,7 +7439,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.28 `[ ]` Fot på natursteinsmuren og langveggene
+### T197.28 `[x]` Fot på natursteinsmuren og langveggene
 
 **Spørsmål:** Hvor dypt står natursteinsmuren mot elva og langveggene, og på hva (G3)? Tåler de graving ned til +0,85 langs foten?
 
@@ -7411,7 +7455,26 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–45 min (gitt i chatten før start).
+
+**Løsning (2026-12-10):** ingen fot er sett eller målt, så alle tallene er estimater (S26). Regnet med `scripts/kjeller_murfot.py`, med inndata i `prosjektering/kjeller/beregninger/murfot.json` og resultatet i `murfot_resultat.json`. Vurderingen står i `notat_natursteinsmur.md`, avsnittet «Foten av murene».
+- **Tverrmuren mot elva:** foten er ca. +0,5 (+0,4–0,6, AN81). Muren står i dag med terrenget på ca. +0,69 på utsiden (E-23), så foten ligger på eller under det. Gropa (+0,85) undergraver den ikke.
+- **Langveggene:** foten følger terrenget, ca. 0,6 m under det (0,3–0,8), fra ca. +2,3 ved Fjordgata til ca. +0,3 ved muren (AN82). Dybden er kalibrert mot Kristians mål av fundamentene fra 1980-tallet (K137). Understøping er nødvendig ca. 15 m inn fra Fjordgata, opptil ca. 1,5 m høy, ca. 18 m³ for begge veggene (15–24). Mengdene hadde ca. 54 m³ som opsjon.
+- **Sydveggen:** foten er ca. +2,35 (2,2–2,5, AN83), ikke +2,7 som AN14 antok uten kilde. Understøpingen blir ca. 1,5 m høy.
+- **Tennene mot glidning ved veggene (nytt åpent punkt B15):**
+  - Den siste tanna (grøft ned til +0,35 rett innenfor tverrmuren) kan gå 0,05–0,25 m under foten langs hele muren. Forslag: flytte den ca. 1 m innover.
+  - Den første tanna ligger under understøpingen av sydveggen. Forslag: føre understøpingen ned til +0,35, så den blir den første tanna (ca. 20 m³, omtrent som før).
+  - Der tennene møter langveggene, føres understøpingen ned til +0,35 (22 steder, ca. 3 m³).
+- **Oppdatert:**
+  - `antakelser.md` (AN12 og AN14 er erstattet, AN61 er revidert, AN81–AN83 er nye)
+  - `avklaringer.md` (B2, B15, beslutningsloggen)
+  - `mengder.md` (G-02), `beregninger.md` § 4, `beskrivelse/G-02_midlertidig_sikring.md`
+  - `notat_natursteinsmur.md`, README for kjelleren, `docs/referanse.md`
+- **Ikke endret:**
+  - K-300, K-401 og den globale stabiliteten (`skraaning.json`) bruker fortsatt fot +0,3 på tverrmuren. Forskjellen mot +0,5 er liten og på den sikre siden for gropa.
+  - Tegningene og tennene er ikke flyttet. Det venter på B15.
+
+**Tidsbruk:** 09:14–09:18 (klokkeslett fra `date`, dato 2026-12-10), mot estimert 30–45 min.
 
 **Kobling:** Avhenger av: T197.41, T197.42. Bygger på T197.05, gjennomgangen av bildene og prøvehullet. Prøvehullet ligger mot langveggen ved Fjordgata 28 og sydveggen og kan vise foten der (vurdert 2026-12-04).
 
@@ -7989,6 +8052,8 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
   Fotorunden med søyle-ID (fire sider, topp og fot) er ikke gjort. Bildene fra 06.12 viser fundamentene, ikke overgangen til bjelken.
 - **Estimat:** ca. 10 minutter. **Tidsbruk:** gjennomgangen 13:47–ca. 14:05, så venting på svar i chatten, og føringen 14:47–14:50.
 
+
+**Målene ført inn 2026-12-09:** Kristians mål fra 07.12 er ført inn i grunnlaget i en egen deloppgave. De to spørsmålene til Kristian (retningen på stolpe 5, og hvor fundamentene i rekke 5 står) er erstattet av antakelser (AN79, AN80) og venter ikke lenger på svar.
 ---
 
 
@@ -8841,6 +8906,80 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 ---
 
+### T197.63 `[x]` Kristians mål av søylefundamentene inn i grunnlaget
+
+**Spørsmål:** Hva betyr Kristians mål av de 24 stolpefundamentene (e-post 07.12.2026) for grunnlaget, og hvilke antakelser, notater, beslutninger og mengder må rettes?
+
+**Bakgrunn:** Kristian målte 06.12.2026 fundamentene under 20 stolper i rekke 1–4 (akse 9–6) og 4 ubrukte fundamenter (rekke 5): høyde fra taket til betongen, bunnen av betongen fra taket, og mål i plan (`bakgrunn/2026-12-06_kristian_statusoppdatering.md`). Bildelista 08.12 kobler bildene til stolpene (`bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`). Bildene er koblet til søyle-ID-ene, men målene er ikke ført inn. Grunnlaget bygger fortsatt på modellerte underkanter i IFC og utsagnet fra statusmøte 14 om at «halvparten» av søylene går dypere enn 3,5 m (AN66). Omregnet til koter går ingen av de 20 målte fundamentene under bunnen av gropa (+0,85).
+
+**Byggherren (2026-12-09):** løses uten å vente på svar fra Kristian. Det som ikke er målt, estimeres og merkes som antakelse.
+
+**Leveranse:**
+1. Registrere e-posten med målene og bildelista i `kilder.md`.
+2. Inndata i en JSON-fil og et script som regner om til koter, tykkelse og volum per fundament, og om fundamentet ligger i gravevolumet.
+3. Rette AN66 og notatet om dype søyler, og estimere søylene som ikke er målt (langs murlinja og i E–G) og hvor fundamentene i rekke 5 står.
+4. Rette beslutningen om dype søyler (06.12) og notatet om fundamentering.
+5. Regne ut mengdene for riving av fundamenter (G-03).
+6. Merknader i deloppgavene om oppstempling og om tilstanden til fundamentene.
+
+**Estimat:** 40–60 min.
+
+**Løsning (2026-12-09):**
+- **Svar:** ingen av de 20 målte søylene i akse 9–6 går under bunn grop (+0,85). Bunnen av betongen ligger på +0,9–2,3, og det nærmeste er 0,05 m over bunn grop (akse 6). Antakelsen om at 9 søyler «sannsynligvis» går dypt (AN66), var feil for de målte søylene, blant annet B-6 og F-6.
+- **Estimat for søylene som ikke er målt** (AN79): bunnen faller ca. 0,1 m per meter mot elva. Langs murlinja (10 søyler) gir det ca. +0,6–0,7, og i E–G (4 søyler) ca. +0,2–0,5, altså under bunn grop. B-5 gir ca. +1,0. Det passer med «halvparten» fra statusmøte 14: de 14 dype søylene er de som ikke er målt.
+- **De fire ubrukte fundamentene** (AN80) er antatt å stå i akse 5. De har toppen på ca. +0,1, så de blir liggende under plata og under tennene.
+- **Lastveien står.** All søylelast føres inn i plata. De 20 målte søylene får ny fot i plata (K-301 A eller forlengelse) etter at fundamentene er brutt ut. K-301 B gjelder bare søylene langs murlinja og i E–G.
+- **Mengder (G-03):** 20 fundamenter med ca. 11,3 m³ betong brytes ut. For søylene som ikke er målt, er det anslått ca. 16 m³ over bunn grop. De ubrukte fundamentene: 0.
+- **Nytt script:** `scripts/kjeller_soyler_maal.py`, med inndata i `prosjektering/kjeller/beregninger/soyler_maal.json` og resultatet i `soyler_maal_resultat.json`.
+- **Oppdatert:**
+  - `kilder.md` (K137 og K138)
+  - `antakelser.md` (AN66 er erstattet for de målte søylene, AN79 og AN80 er nye)
+  - `notat_soyler_dybde.md` (nytt avsnitt «Kristians mål», de gamle vurderingene er merket)
+  - `notat_fundamentering.md`, `avklaringer.md` (beslutningsloggen), `mengder.md` (G-03)
+  - `prosjektering/kjeller/README.md`, `docs/referanse.md`
+  - merknader i oppstempling og rekkefølge, tilstanden til fundamentene, og søyle-ID og bildene
+- **Ikke endret:** tegningene. K-301 har fortsatt både A og B, og det er riktig, men tegningslista angir ikke hvilke søyler som får hvilken detalj. Rekke F avviker 0,7 m mellom oppmålingen og IFC (AN67). Det er uendret.
+
+**Tidsbruk:** 15:26–15:29 (klokkeslett fra `date`), mot estimert 40–60 min.
+
+**Kobling:** T197.18 (søyler som går dypere enn ca. +0,6), T197.14 (dype søyler: egen bæring eller lasten inn i plata), T197.43 (søyle-ID og bildene fra Kristian), T197.22 (oppstempling og rekkefølge), T197.26 (tilstanden til fundamentene).
+
+---
+
+
+### T197.64 `[~]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten, venter på Ain)
+
+**Spørsmål:** Stemmer estimatet av foten på tverrmuren, langveggene og sydveggen (AN81–AN83) med det som kan ses på stedet?
+
+**Bakgrunn:** Foten av murene er estimert uten at noen har sett den (fot på natursteinsmuren og langveggene, 2026-12-10). Byggherren vil ha en kontroll med bilder. Kontrollen endrer eller stopper ikke det estimerte resultatet. Bildene skal tas uten graving, og de er et unntak fra S26 som byggherren har bestemt.
+
+**Leveranse:**
+1. **Fotoinstruks på engelsk til Ain:** `leveranser/2026-12-10_photo_instruction_wall_feet.md`. Instruksen ber om:
+   - bilder ca. hver 2. meter og i hjørnene langs tverrmuren, de to langveggene og sydveggen, med foten og bakken i bildet og en tommestokk loddrett fra bakken
+   - nærbilder der noe skiller seg ut
+   - navn `fot_1`, `fot_2` … (ekstra bilder `fot_7b`)
+   - for hvert bilde: kryss, pil og bildenavn på søyle-ID-planen K-102 i A3, rett etter hvert bilde
+   - ingen graving, og de løse steinene skal ikke flyttes
+   - opplasting til Drive i «Murfot 2026-12», med et bilde av den utfylte planen
+2. **Når bildene kommer:** gå gjennom dem per bilde mot planen. Sammenlign med AN81–AN83, særlig med høyden fra bakken til bjelken (koten for bakken ved foten) og hva muren står på. Før funnene inn i `notat_natursteinsmur.md` og antakelsene.
+
+**Estimat:** instruksen ca. 10 min. Gjennomgangen av bildene ca. 20–30 min, når de kommer.
+
+**Løsning, instruksen (2026-12-10):** skrevet på engelsk i samme form som fotoinstruksen for søylene. Den bruker K-102 som tegning, fordi den allerede er skrevet ut i A3 og har akser, murer og søyle-ID-er å orientere seg etter. Ca. 35–40 bilder og 1–1,5 time på stedet. Ikke sendt. Byggherren sender den til Ain. PDF er ikke laget (S29), og lages på bestilling.
+
+**Tidsbruk:** instruksen ca. 10:08–10:11 (klokkeslett fra `date` ved slutt, start anslått).
+
+**Revidert på bestilling fra byggherren (2026-12-10):** ingen kontaktpersoner og ingen henvisning til søylebildene. Tegningen er integrert i PDF-en, så Ain kan skrive ut arket og skrive rett på det. Instruksen bruker derfor ikke K-102, men en ny tegning K-104 «Plan −1, foten av murene (fotokontroll)». Den har de fire murene nummerert 1–4 som i instruksen, søylene med ID bare for orientering, og en forklaring av kryss, pil og bildenavn. K-104 er laget av `scripts/kjeller_tegninger.py` (ny funksjon `k104`, dato i `tegninger_grunnlag.json`) og ført i tegningslista. **PDF** (på bestilling): `leveranser/2026-12-10_photo_instruction_wall_feet.pdf`, 3 sider. Instruksen er på 2 sider A4 (pandoc/xelatex), og K-104 står i A3 bakerst (engangskjøring med matplotlib, satt sammen med `pdfunite`). PDF-en er ikke i git.
+
+**Status:** instruksen er klar. Venter på bildene fra Ain.
+
+**Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene).
+
+**Berørte filer:** `leveranser/2026-12-10_photo_instruction_wall_feet.md` (ny), `scripts/kjeller_tegninger.py` (K-104), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato K-104), `prosjektering/kjeller/tegninger/tegningsliste.md`
+
+---
+
+
 ### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 
 **Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, som er flyttet hit fra `../stotte` og oversatt til norsk. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
@@ -8926,9 +9065,66 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Kulturminnefondet er allerede informert om de andre tilskuddene.
 - HRPs timeliste var til fakturadiskusjonen og brukes ikke mot ordningene.
 - Ingen beslutninger står åpne. Rapportteksten (steg 5) venter på en revidert beregning fra `../stotte`.
+
+**Status 2026-12-10:**
+
+- Alle beslutninger om kostnadene er tatt. De står i `stotte/2026-12-03_okonomigjennomgang.md`, kapittel 6 og 7.1.
+- Formen er bestemt. Kulturminnefondet får webskjemaet i søknadssenteret, med egen task. De andre ordningene får én kostnadsredegjørelse hver, etter kapittel 5 i `stotte/2026-12-09_okonomirapportering_krav_og_form.md`.
+- Kostnadsredegjørelsene venter på regnskapsoppsettet brukeren arbeider med.
+- Kostnadsfordelingen per 09.12 er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. Fila har fortsatt to formuleringer som ikke stemmer med beslutningene:
+  - SAAHA 1822/1823 står som «lagerleie».
+  - Brannrådgivningen for UNI står som en antakelse om HRP 146510.
+
+  Det er beslutningene som gjelder.
+- **Åpent:** sluttrapportene til Kulturminnefondet og Byantikvaren nevner verktøyet «Fein-sag» to steder hver, i avsnittet om 1. etasje og under «Verktøy». Merkenavnet er ikke viktig. Det viktige er at veggene ble åpnet punktvis. Brukeren har ikke bestemt om merkenavnet skal tas bort. Gjøres det, må PDF-ene lages på nytt.
+
+**Krav og form for økonomirapporteringen (2026-12-09):**
+
+- Brukeren ba om at kravene til regnskap og form per ordning skulle kartlegges og oppsummeres i et dokument.
+- Kilder:
+  - tilsagnene og skjemaene i repoet
+  - Kulturminnefondets side «Jeg har fått tilskudd», hentet ordrett med curl
+  - UNIs portal, som krever innlogging, og Byantikvarens nettsider, som ikke har egne retningslinjer. For dem er tilsagnet og tildelingsbrevet kildene.
+- Resultat: `stotte/2026-12-09_okonomirapportering_krav_og_form.md`.
+  - Forslag: én kostnadsredegjørelse per ordning med lik oppbygning.
+  - Byantikvaren krever en EHF-faktura til Trondheim kommune (TK-org.kode 525000) med anmodningen.
+  - UNI bør ikke be om utbetaling før omdisponeringen er innvilget.
+  - Fem avklaringer står i kapittel 6.
+- Den reviderte beregningen ligger i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12).
+- Estimat: 10–15 min. Tidsbruk: 14:14–14:17 etter klokka (`date`).
+- Svar fra brukeren samme dag:
+  - Redegjørelsene sendes når desember er bokført.
+  - Finansieringen vises som tilskudd pluss «egenkapital og øvrig finansiering».
+  - UNI: revisor eller registrert regnskapsfører. Brukeren tror revisor.
+  - Byantikvaren har godtatt forlengelsen til 31.12.2026.
+- Setningen om andre tilskudd i `stotte/2026-11-30_kmf_sluttrapport.md` er endret. PDF-en er ikke laget på nytt.
+
+**Driftsposter på Enova (2026-12-09):**
+
+- Bakgrunn: gjennomgangen av spesifikasjonen til revisor i `../stotte` pekte på at Enova ikke godtar driftskostnader.
+- Beslutning (brukeren): postene beholdes i sin helhet, også før august. Begrunnelsen er at kravene til forsvarlig arbeidsmiljø må være oppfylt for det fysiske kartleggingsarbeidet.
+- Begrunnelsen er skrevet i kapittel 7.1 i arbeidsdokumentet.
+- Estimat: ca. 2 min. Tidsbruk: ca. 2 min.
+
+**Krav og form utvidet med Enova (2026-12-09):**
+
+- `stotte/2026-12-09_okonomirapportering_krav_og_form.md` har fått kapittel 4a (energikartlegging) og 4b (ombrukskartlegging). Kildene er tilskuddsbrevene, vilkårene og oppstartsbrevene i `bakgrunn/stotte/enova_kl/` og `enova_om/`.
+- Funn:
+  - Sluttrapporten for energikartleggingen har frist 25.12.2026.
+  - Energimerking (13 750 i HRP 146510) godkjennes ikke etter vilkårene.
+  - Budsjettpostene avviker fra tilskuddsbrevene. For ombrukskartleggingen krever endringer skriftlig samtykke.
+  - Astra Bygg og Sastech fra søknaden til ombrukskartleggingen har ingen kostnader.
+- Estimat: 5–10 min. Tidsbruk: 15:21–15:23.
+- Svar fra brukeren:
+  - Fristen er kjent.
+  - Energimerkingen beholdes.
+  - Økonomirapportene redegjør for avvikene i budsjettpostene og ber om å få endret budsjettet.
+  - Mulighetsstudien er under arbeid.
+- Etter henvisning fra brukeren er programkriteriene for ombrukskartleggingen og Enovas side om dokumentasjon av prosjektregnskap lest i `../stotte`. Ingen filer er skrevet der. Kravene er lagt inn i kapittel 4b og 4c.
+- Tidsbruk: 15:29–15:33.
 - Estimat: ca. 2 min. Tidsbruk: 15:24–15:26.
 
-**Berørte filer:** `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md`, `bakgrunn/stotte/`, `stotte/README.md`
+**Berørte filer:** `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md` (KMF endret 2026-12-09), `bakgrunn/stotte/`, `stotte/README.md`
 
 **Kobling:** T193 (Byantikvaren), T194 (Kulturminnefondet), T195 (UNI)
 
@@ -9655,3 +9851,473 @@ Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 t
 **Tidsbruk:** 11:28–12:00, mot estimert 60–90 min. Rundt 20 minutter gikk med til uhellet og gjenopprettingen.
 
 **Gjenstår:** commit `data/image_register.json` sammen med `data/scores_*.csv`, `data/scoring_state.json` og koden. Før det har en annen utvikler ikke registeret.
+
+---
+
+### T207 `[~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
+
+**Bakgrunn:** Spørsmålet om kontrollkrav og ansvarsrett for kjelleren gjelder hvilken tiltaksklasse geoteknikken og konstruksjonen har, og hva uavhengig kontroll er. Bare byggesaksforskriften § 14-2 lå i repoet. Brukeren ba om alle lovtekster som definerer tiltaksklasser og uavhengig kontroll, og hvilke fagområder som kan få tiltaksklasse, lastet ned med curl, ikke WebFetch.
+
+**Estimat:** 10–15 min.
+
+**Løsning (2026-12-09):**
+
+- **Nytt script** `scripts/download_lovkapittel.py`: henter hele kapitler eller utvalgte paragrafer fra Lovdata med curl og skriver dem ordrett til `bakgrunn/lovverk/`, med bokstavpunkter som lister, tabeller som Markdown-tabeller og fotnoter (endringshistorikk) under hver paragraf. Hver paragraf kontrolleres tegn for tegn mot Lovdatas HTML (uten mellomrom og uten Markdown-strukturen scriptet legger til). Alle ti filene besto.
+- **Byggesaksforskriften:** § 1-2 (definisjoner av funksjon, tiltaksklasse, ansvarsområde m.m.), § 5-3 (gjennomføringsplan), kapittel 9 (tiltaksklasser), kapittel 11 (utdanning og praksis), kapittel 12 (ansvar), § 13-5 (godkjenningsområdene, den fullstendige lista over fagområder per funksjon) og kapittel 14 (kontroll av tiltak).
+- **Plan- og bygningsloven:** kapittel 22 (sentral godkjenning), kapittel 23 (ansvar i byggesaker) og kapittel 24 (kvalitetssikring og uavhengig kontroll).
+- **Veiviser:** `bakgrunn/lovverk/oversikt_tiltaksklasser_og_uavhengig_kontroll.md` sier hvilken paragraf og fil som svarer på hva.
+- **Dokumentasjon:** kapittelfiler beskrevet i `docs/arbeidsregler/lovparagrafer.md`, scriptet lagt inn i `docs/referanse.md`.
+- **Ikke med:** DiBKs veiledning til byggesaksforskriften, og Eurokode 7 og NS-EN 1990 (geoteknisk kategori og pålitelighetsklasse), som er standarder og ikke lov.
+- **Merknad:** den eldre fila for § 14-2 har en seksjon «Relevans for Fjordgata 30» som er tolkning og ikke kontrollert mot kilder. Den er ikke endret.
+
+**Tidsbruk:** 09:39–09:43 (klokkeslett fra `date`), mot estimert 10–15 min.
+
+**Gjenåpnet 2026-12-09 – notat om uavhengig kontroll i prosjektet:** Brukeren ba om ett dokument som viser hvilke fagområder som krever uavhengig kontroll, hvorfor, hvem som kontrollerer og hvordan kontrollen skal utføres. Mellom den første leveransen og gjenåpningen gikk det ca. 1 t 25 min med til diskusjon i chatten og leting etter gjennomføringsplanen etter byggesaksforskriften § 5-3. Den «veiledende gjennomføringsplanen» på Drive ble hentet til `bakgrunn/2025-11-01_veiledende_gjennomforingsplan.md`, men viste seg å være en plan for rekkefølge og metode i fase 1, uten ansvarsområder, tiltaksklasser eller kontroll. Gjennomføringsplanen til rammesøknaden 2026 er etterspurt fra SAAHA.
+
+**Estimat (notatet):** 15–20 min.
+
+**Løsning, notatet (2026-12-09):** `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` viser regelverket i korte trekk og hvert fagområde med tiltaksklasse, om kontrollen er påbudt, hva den omfatter, hvem som kontrollerer og hva som er åpent. Alle sitater er kontrollert ordrett mot lovfilene og prosjektdokumentene med et lite script.
+
+- **Påbudt kontroll** (byggesaksforskriften § 14-2) gjelder fire fagområder:
+  - konstruksjonssikkerhet (tiltaksklasse 2, Fritt Spenn i fagoversikten, men ingen erklæring om ansvarsrett i repoet)
+  - brannsikkerhet (tiltaksklasse 3, kontrollør ikke engasjert)
+  - geoteknikk og bygningsfysikk (verken prosjekterende, tiltaksklasse eller kontrollør)
+- **HRPs sjekkliste** for brannkonseptet heter «Uavhengig kontroll», men er HRPs egen kvalitetssikring og kan ikke regnes som uavhengig kontroll etter § 14-1.
+- **Åtte åpne punkter**, blant dem gjennomføringsplanen fra SAAHA, om kjelleren er dekket av ansvarsretten for konstruksjon, og tidspunktet for ansvarsrett ved igangsettingstillatelse (reglene om IG er ikke lastet ned).
+
+**Tidsbruk (notatet):** 11:10–11:12 (klokkeslett fra `date`), mot estimert 15–20 min.
+
+**Revisjon 2 av notatet (2026-12-09):** brukeren påpekte at notatet bare listet utsagn fra ulike dokumenter, uten resonnement. Det sa for eksempel at kontroll er påbudt i tiltaksklasse 2 og 3, men viste aldri at geoteknikken er i tiltaksklasse 2 eller 3. Diskusjonen tok ca. 35 min (11:12–11:51).
+
+**Estimat (revisjon 2):** 40–50 min.
+
+**Løsning, revisjon 2:**
+
+- **Reglene om igangsetting lastet ned** med `scripts/download_lovkapittel.py`: byggesaksforskriften §§ 5-1, 5-4, 5-5 og 6-4, og plan- og bygningsloven kapittel 21. Lagt inn i veiviseren. Plan- og bygningsloven § 21-4 avgjør tidspunktet: igangsettingstillatelse gis ikke før «ansvarsrett er tildelt og kontrollomfang er avgjort».
+- **Notatet skrevet om:** konklusjonen først, så en beslutningskjede med sju trinn i den rekkefølgen regelverket gir. Hvert fagområde går gjennom kjeden, og hvert utsagn er merket som faktum, vurdering, antakelse eller mangler. Til slutt kommer rekkefølge og avhengigheter (hva som blokkerer søknaden om igangsetting), og en tabell over hva som kan endre konklusjonene.
+- **Geoteknikk:** prosjektets vurdering er tiltaksklasse 3, og i alle fall minst 2. Grunnlaget er graving under grunnvannet inntil murene og nabobyggene, og den globale stabiliteten fra kjellergrunnlaget: laveste sikkerhetsfaktor i drift 0,67–1,08 med bløt leire, som ikke er målt. Kontrollen er dermed påbudt i begge klassene.
+- **Rettet fra versjon 1:** påstanden om at ansvarsretten for konstruksjon ble signert før karet ble prosjektert. RIB-notatet 10.02.2026 dimensjonerer karet.
+- Alle sitater er kontrollert ordrett mot kildene.
+
+**Tidsbruk (revisjon 2):** 11:51–11:53 (klokkeslett fra `date`), mot estimert 40–50 min.
+
+**Tillegg (2026-12-09), DiBKs veiledning om faglig ledelse:** brukeren spurte om faglig ledelse må være ansatt i foretaket med ansvarsrett. Lovteksten avgjør det ikke. Veiledningen til § 1-2 bokstav e og § 11-1 er lastet ned med curl til `bakgrunn/lovverk/dibk_veiledning_faglig_ledelse_sak10_1-2_11-1.md` (ordrett, merket som veiledning). Veiledningen til første ledd i § 11-1 sier at det for ansvarsrett i byggesak ikke er krav om fast ansettelse, og at foretaket kan bruke innleid faglig ledelse. Den generelle veiledningen til bestemmelsen sier at faglig ledelse «normalt» må være ansatt. Fast ansettelse er et krav bare for sentral godkjenning.
+
+**Status:** gjennomføringsplanen er mottatt 2026-12-09, og notatet er oppdatert (se T210). Rammetillatelsen er ikke gitt. Notatet oppdateres når den kommer, fordi den kan fastsette tiltaksklasser eller gi unntak fra kontroll.
+
+**Berørte filer:** `scripts/download_lovkapittel.py` (ny), `bakgrunn/lovverk/byggesaksforskriften_1-2_definisjoner.md`, `bakgrunn/lovverk/byggesaksforskriften_5-3_gjennomforingsplan.md`, `bakgrunn/lovverk/byggesaksforskriften_kap09_foretak_og_tiltaksklasser.md`, `bakgrunn/lovverk/byggesaksforskriften_kap11_utdanning_og_praksis.md`, `bakgrunn/lovverk/byggesaksforskriften_kap12_ansvar.md`, `bakgrunn/lovverk/byggesaksforskriften_13-5_godkjenningsomrader.md`, `bakgrunn/lovverk/byggesaksforskriften_kap14_kontroll_av_tiltak.md`, `bakgrunn/lovverk/pbl_kap22_sentral_godkjenning.md`, `bakgrunn/lovverk/pbl_kap23_ansvar_i_byggesaker.md`, `bakgrunn/lovverk/pbl_kap24_kvalitetssikring_og_kontroll.md`, `bakgrunn/lovverk/oversikt_tiltaksklasser_og_uavhengig_kontroll.md`, `bakgrunn/2025-11-01_veiledende_gjennomforingsplan.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`, `bakgrunn/lovverk/byggesaksforskriften_5-1_5-4_5-5_6-4_soknad_og_rammetillatelse.md`, `bakgrunn/lovverk/pbl_kap21_soknad_og_saksbehandling.md` (alle nye), `docs/arbeidsregler/lovparagrafer.md`, `docs/referanse.md`.
+
+**Kobling:** T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk).
+
+---
+
+### T208 `[~]` Kontrollplaner for uavhengig kontroll
+
+**Bakgrunn:** Notatet om uavhengig kontroll (`bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`) viser at uavhengig kontroll er påbudt for konstruksjonssikkerhet, geoteknikk og brannsikkerhet, og hva loven sier kontrollen omfatter (byggesaksforskriften § 14-2 og § 14-7). Det sier ikke hva prosjektet planlegger å legge fram for kontrolløren. Etter § 14-7 skal kontrollen «angis i gjennomføringsplanen og beskrives i erklæring om ansvarsrett for kontroll». En kontrollplan per fagområde gir grunnlaget for forespørselen til kontrolløren og for det ansvarlig søker fører inn i gjennomføringsplanen.
+
+**Hver kontrollplan skal vise:**
+1. **Hva som kontrolleres:** konkrete leveranser (dokumenter, beregninger, tegninger) og arbeidsoperasjoner, med filsti der leveransen finnes.
+2. **Kontroll av prosjektering eller utførelse:** dokumentkontroll, og kontrollpunkter på byggeplassen for utførelsen.
+3. **Når:** knyttet til milepæler. Kontrollen av prosjekteringen før igangsettingstillatelsen for den delen den gjelder (plan- og bygningsloven § 21-4).
+4. **Hva prosjektet leverer for å gjøre kontrollen enkel:** sporbarhet til kilder, antakelser og review, så kontrollen kan forenkles (§ 14-7 siste ledd).
+5. **Hva som er utenfor kontrollen,** så omfang og pris blir avgrenset.
+6. **Avhengigheter og hva som mangler** før kontrollen kan starte.
+
+Hvert utsagn merkes som faktum, vurdering, antakelse eller mangler, som i notatet om uavhengig kontroll.
+
+**Leveranse:** ett dokument per fagområde, `bakgrunn/<dato>_kontrollplan_<fagområde>.md`, egnet til å sendes kontrolløren.
+
+**Bygningsfysikk** er ikke med. Om kontroll er påbudt der, er uavklart til gjennomføringsplanen kommer fra SAAHA. Blir den påbudt, legges det til en deloppgave.
+
+**Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T197 (kjellergrunnlaget), T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk).
+
+**Løsning (2026-12-09):** tre kontrollplaner i `bakgrunn/`, én per fagområde. Brukeren visste at grunnlaget er ufullstendig, og ba om at planene skulle være gjort så godt det går, med anslag der det trengs, og lesbare for et menneske. Hver plan har:
+- **«Kort fortalt»** først
+- merking av utsagnene som faktum, vurdering, antakelse eller mangler
+- tabeller over hva som kontrolleres og om det er klart
+- kontrollpunkter for utførelsen
+- milepæler knyttet til igangsettingstillatelsen (plan- og bygningsloven § 21-4)
+- hva prosjektet leverer for at kontrollen kan forenkles (§ 14-7 siste ledd)
+- hva som ikke er med, og hva som mangler
+
+Tall gjentas ikke. Planene peker til kjellergrunnlaget. Alle sitater er kontrollert ordrett mot kildene. Notatet om uavhengig kontroll lenker til planene.
+
+**Gjenstår** (venter på andre): kontrollører for alle tre fagområdene, en geotekniker, grunnundersøkelsen, RIBs prosjektering av delene som mangler, og gjennomføringsplanen fra SAAHA. Planene oppdateres når noe av dette kommer.
+
+**Satt under arbeid igjen (2026-12-09):** brukeren påpekte at planene viser til mange dokumenter som ikke er ferdige: utkast i kjellergrunnlaget, tegninger som ikke er laget, og prosjektering som mangler. Til sammen er det ennå ikke et grunnlag en kontrollør kan kontrollere. Det er godtatt for nå. Planene må revideres etter hvert som prosjekteringen av kjelleren kommer videre:
+- Henvisningene skal peke til ferdig og gjeldende dokumentasjon. Det gjelder det RIB har overtatt eller prosjektert, de endelige tegningene og den geotekniske rapporten. Utkast og notater i arbeid skal ikke stå som grunnlag.
+- Hver tabellrad med «[M]» eller «delvis» skal lukkes eller få en dato.
+- Planene skal samles til en helhet som kan sendes en kontrollør: én dokumentliste med versjoner per plan.
+
+Oppgaven står som under arbeid til dette er gjort. Deloppgavene er ferdige som første utgave.
+
+**Tidsbruk:** 12:47–12:50 (klokkeslett fra `date`), mot estimert 55–80 min for de tre til sammen. De tre deloppgavene ble skrevet etter hverandre uten egne klokkeslett, så tidsbruken per deloppgave er ikke målt.
+
+---
+
+### T208.01 `[x]` Kontrollplan – konstruksjonssikkerhet
+
+**Omfang:** kontroll av prosjektering og utførelse av hovedbæresystemet (§ 14-2 bokstav b). Tiltaksklasse 2. Kontrollør etter fagoversikten: Fritt Spenn AS, ikke bekreftet.
+
+**Innhold:** leveransene fra kjellergrunnlaget (betongkaret, plata som såle, tennene mot glidning, oppdrift, understøping av sydveggen og langveggene, midlertidig oppstempling, søylene) og RIB-notatet 10.02.2026. Kontrollpunkter for utførelsen, som armering før støp og hver seksjon av understøpingen. Bæresystemet over kjelleren (oppretting, utskifting av bærende elementer) tas med så langt kildene dekker det.
+
+**Estimat:** 20–30 min.
+
+**Løsning (2026-12-09):** `bakgrunn/2026-12-09_kontrollplan_konstruksjonssikkerhet.md`. Kontrollerer prosjektering og utførelse. Kjelleren har tolv deler i en tabell over hva som er klart og hva som mangler: understøping, oppstempling, heisgrube og trappegang, fundamentene mot kanalen og armeringen mangler. Bæresystemet over kjelleren er ikke detaljprosjektert. Planen påpeker at kontrollen gjelder arbeidet til den ansvarlige prosjekterende (Harboe og Leganger), så prosjektets grunnlag må overtas av RIB før det kontrolleres. Ni kontrollpunkter for utførelsen.
+
+**Berørte filer:** ny `bakgrunn/2026-12-09_kontrollplan_konstruksjonssikkerhet.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` (lenke).
+
+---
+
+### T208.02 `[x]` Kontrollplan – geoteknikk
+
+**Omfang:** kontroll av prosjektering og utførelse (§ 14-2 bokstav c). Tiltaksklasse ikke fastsatt, prosjektets vurdering er 3 og minst 2. Ingen geoteknisk prosjekterende og ingen kontrollør.
+
+**Innhold:** hva den kvalifiserte undersøkelsen (geoteknisk kategori og pålitelighetsklasse) må omfatte, og hvilke leveranser fra kjellergrunnlaget geoteknikeren og kontrolløren kan bygge på: grunnforhold, global stabilitet, glidning, bæreevne, setning, grunnvann og trykksondering. Kontrollpunkter for utførelsen, som bunn av gropa, grunnvann og setningsmålinger hos naboene. Planen må skille mellom det prosjektet har regnet ut selv og det som krever geotekniker.
+
+**Estimat:** 25–35 min.
+
+**Løsning (2026-12-09):** `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`. Planen beskriver både hva en geotekniker må levere (ni leveranser, med hva prosjektet har fra før) og hva kontrolløren deretter kontrollerer. Rekkefølgen har ni trinn, fra å engasjere geotekniker til sluttrapport. Begrunnelsen for at kontrollen er påbudt bygger på den globale stabiliteten og graving under grunnvannet inntil murene og nabobyggene. Seks kontrollpunkter for utførelsen.
+
+**Berørte filer:** ny `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` (lenke).
+
+---
+
+### T208.03 `[x]` Kontrollplan – brannsikkerhet
+
+**Omfang:** bare kontroll av prosjekteringen av brannsikkerhetskonseptet (§ 14-2 bokstav d). Tiltaksklasse 3. Ingen kontrollør er engasjert («Engasjeres av tiltakshaver» i brannkonseptet).
+
+**Innhold:** brannkonseptet 16.02.2026 med vedlegg og branntegninger, og eventuelle senere revisjoner. Hva som er utenfor kontrollen: utførelsen av brannsikringen og brannsikringen i byggetiden.
+
+**Estimat:** 10–15 min.
+
+**Løsning (2026-12-09):** `bakgrunn/2026-12-09_kontrollplan_brannsikkerhet.md`. Kontrollen gjelder bare prosjekteringen av brannkonseptet. Planen peker ut de fire fravikene med analytisk prosjektering som det viktigste å kontrollere. HRPs sjekkliste er HRPs egen kvalitetssikring og sendes med. To måter å tidfeste kontrollen på: anbefalingen er å kontrollere fravikene nå. Branntegningene er ikke sett, og fila på Drive er antatt å være dem.
+
+**Berørte filer:** ny `bakgrunn/2026-12-09_kontrollplan_brannsikkerhet.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` (lenke).
+
+---
+
+### T209 `[ ]` Roller i byggesaken: hvem prosjekterer, utfører og kontrollerer konstruksjon og geoteknikk
+
+**Bakgrunn:** Arbeidet med kjelleren gjøres i hovedsak av prosjektgruppa selv. I dag er rollene i byggesaken slik:
+- Harboe og Leganger har ansvarsrett som prosjekterende for konstruksjonssikkerhet, i tiltaksklasse 2 (09.02.2026).
+- Fritt Spenn står som kontrollør i fagoversikten.
+- Geoteknikken har verken prosjekterende eller kontrollør.
+
+Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontrollør, og KodeWorks Eiendom AS (senere Fjordgata 30 AS) blir både prosjekterende og utførende. Det må vurderes skikkelig før noe endres.
+
+**Det som er avklart i samtalen 2026-12-09** (lovtekstene i `bakgrunn/lovverk/`, veiledningen i `bakgrunn/lovverk/dibk_veiledning_faglig_ledelse_sak10_1-2_11-1.md`):
+- **Samme foretak kan være prosjekterende og utførende.** Kravet om uavhengighet gjelder bare kontrolløren (plan- og bygningsloven § 23-7, byggesaksforskriften § 14-1). Hver funksjon krever egen ansvarsrett og egne kvalifikasjoner.
+- **Kontrolløren** skal være «en annen juridisk enhet enn det foretaket som utfører arbeid som kontrolleres», og skal ikke ha «personlig eller økonomisk tilknytning som kan påvirke kontrollen» overfor foretakene som prosjekterer eller utfører arbeidet (§ 14-1).
+- **Haken ved å gjøre Harboe og Leganger til kontrollør:**
+  - De må trekke ansvarsretten som prosjekterende.
+  - Grunnlaget for kjelleren bygger på deres forutsetninger fra RIB-notatene 13.06.2025 og 10.02.2026: dimensjonerende vannstand, lastforutsetninger og jordparametre. Som kontrollør ville de delvis kontrollere egne forutsetninger. Om det godtas, er uavklart.
+- **Kvalifikasjoner for KodeWorks Eiendom:** tabellen i byggesaksforskriften § 11-3, med praksis fra samme funksjon og fagområde (§ 11-4). Prosjekterende i tiltaksklasse 2 krever høyere fagskole og 10 års praksis, eller bachelor og 6 års praksis. Utførende i tiltaksklasse 2 krever mesterbrev eller høyere fagskole, og 3 års praksis. Tiltaksklassen for utførelsen av kjelleren er ikke fastsatt.
+- **Faglig ledelse kan leies inn** for ansvarsrett i byggesak. DiBKs veiledning til § 11-1 første ledd sier: «Foretaket kan da bruke innleid faglig ledelse.» Veiledningen til bestemmelsen som helhet sier «normalt» ansatt. Fast ansettelse kreves bare for sentral godkjenning, som prosjektet ikke trenger. Den faglige ledelsen må ha «reell beslutningsmyndighet og reell innflytelse over arbeidene» (veiledningen til § 1-2 bokstav e).
+- **Overgang til Fjordgata 30 AS:** skifter foretaket, må det trolig erklæres ny ansvarsrett, og gjennomføringsplanen må oppdateres (§ 5-3). Det er en slutning fra loven, og den er ikke sjekket mot praksis.
+
+**Det som skal vurderes:**
+1. Alternativene, med fordeler, ulemper, risiko og kostnad:
+   - **A:** som i dag. Harboe og Leganger prosjekterer og overtar prosjektgruppas beregninger. Fritt Spenn eller en annen kontrollerer.
+   - **B:** KodeWorks Eiendom prosjekterer og utfører, og Harboe og Leganger kontrollerer.
+   - **C:** KodeWorks Eiendom prosjekterer og utfører, og et foretak som ikke har vært med, kontrollerer.
+2. Hvem i eller utenfor KodeWorks Eiendom som kan være faglig ledelse for prosjektering og for utførelse, og om de oppfyller kravene i tabellen i § 11-3.
+3. Hva KodeWorks Eiendom trenger av kvalitetssikringsrutiner. Byggesaksforskriften kapittel 10 er ikke lastet ned.
+4. Geoteknikken: hvem prosjekterer, og hvem kontrollerer.
+5. Om kommunen godtar alternativ B. Spørsmålet bør stilles før det velges.
+
+**Leveranse:** et notat med anbefaling, i `bakgrunn/`.
+
+**Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T208 (kontrollplanene, som må oppdateres med valgt løsning), T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk), T32 (fisjon av KodeWorks Eiendom AS).
+
+---
+
+### T210 `[~]` Hente gjennomføringsplan, søknadsskjema og status for rammetillatelsen fra SAAHA
+
+**Bakgrunn:** Prosjektet har ikke tre dokumenter fra rammesøknaden for minilageret (levert 12.05.2026, med tilleggsdokumentasjon 24.09.2026). Ingen av dem ligger på Drive:
+1. **Gjennomføringsplanen**, både versjonen fra 12.05.2026 og den som ble oppdatert 24.09.2026. Den viser ansvarsområder, tiltaksklasser og planlagt kontroll slik de er meldt til kommunen (byggesaksforskriften § 5-3). Kommunen ba 16.07.2026 om å få planlagte ansvarsområder for utførende og kontrollerende lagt inn. Planen ble trolig fylt ut i det digitale søknadssystemet.
+2. **Søknadsskjemaet**, slik det ble sendt inn digitalt. Det kan si hva som er opplyst om sikkerhet mot fare fra grunnforholdene, om kjelleren og gravingen, og om uavhengig kontroll (plan- og bygningsloven § 21-2, byggesaksforskriften § 5-4).
+3. **Status for rammetillatelsen.** Det er ukjent om den er gitt. En tillatelse kan fastsette tiltaksklasser eller gi unntak fra kontroll (§ 14-5).
+
+**Status:** byggherren har spurt SAAHA om gjennomføringsplanen (2026-12-09). Om søknadsskjemaet og status for rammetillatelsen er tatt med i forespørselen, er ikke notert.
+
+**Mottatt 2026-12-09:** tre PDF-er fra SAAHA, gjennomføringsplan versjon 1 og 2 (12.05.2026) og versjon 3 (24.09.2026). Versjon 2 har også søknadsskjemaet. Avskriften står i `bakgrunn/2026-05-12_gjennomforingsplan_og_soknadsskjema_rammesoknad.md`. PDF-ene ligger på Drive i `Minilager/Rammesøknad/`. Versjon 1 og 2 lå der fra før, og versjon 3 ble lastet opp 2026-12-09 med det nye scriptet `scripts/drive_upload.py`.
+- **Ansvar:** planen har bare ansvarlige prosjekterende: arkitektur 2, brannkonsept 3, konstruksjonssikkerhet 2, ventilasjon 2, og løfteinnretninger 2 uten foretak (bare i versjon 3). Ingen utførende, ingen kontrollerende, ingen geoteknikk og ingen bygningsfysikk, selv om kommunen ba om utførende og kontrollerende 16.07.2026.
+- **Søknadsskjemaet:** svarer «Nei» på forurenset grunn og kvikkleire, og «Ja» på flom (F2). Byggherren: grunnen er ikke forurenset, og det er kjent og akseptert. Ansvarlig søker bekrefter at hele tiltaket belegges med ansvar.
+- **Avvik:** gjennomføringsplanen oppgir 09.04.2026 for konstruksjonssikkerhet. Erklæringen er signert 09.02.2026.
+- **Oppdatert:** notatet om uavhengig kontroll, med nytt avsnitt 1a «Hva er meldt til kommunen».
+
+**Rammetillatelsen er ikke gitt** (byggherren, 2026-12-09).
+
+**Gjenstår:**
+- oppdatere kontrollplanene med at kontrollen ikke er meldt, sammen med revisjonen av kontrollplanene
+- svar fra prosjektgruppa (SAAHA, Kristian og Ole Morten) på e-posten om avvikene (`leveranser/2026-12-09_epost_saaha_gjennomforingsplan_avvik.txt`). To hovedpunkter: uavhengig kontroll og utførende mangler, og geoteknikk er ikke ansvarsbelagt. I tillegg spørsmålet om bygningsfysikk. Svaret «Nei» på forurenset grunn er tatt ut: byggherren sier grunnen ikke er forurenset, og at det er kjent og akseptert.
+
+**Tidsbruk:** 13:37–13:39 (klokkeslett fra `date`), mot estimert ca. 30 min.
+
+**Ferdig når:** dokumentene er mottatt og lagret i `bakgrunn/` med dato-prefiks og kilde, og notatet om uavhengig kontroll og kontrollplanene er oppdatert.
+
+**Estimat:** 5 min å purre eller sende forespørselen. Ca. 30 min å oppdatere notatet og kontrollplanene når dokumentene kommer.
+
+**Kobling:** T207 (notatet om uavhengig kontroll), T208 (kontrollplanene).
+
+---
+
+### T211 `[ ]` Aktivitetsoversikt per støtteordning – timer og fakturaer koblet til det som ble gjort
+
+**Bakgrunn:** Økonomirapportene skal begrunne kostnadene for hver ordning. Kulturminnefondet krever timelister for dugnaden. Enova krever timeoversikter som viser hvem som har gjort hvilke oppgaver, dato, timer og sats. I dag finnes ingen samlet oversikt som kobler timene og fakturaene til aktivitetene:
+
+- Rapporten fra `../stotte` (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12)) gir timene per person og ordning, men ikke når de ble brukt.
+- Aktivitetene står spredt i sluttrapportene, `historikk.md`, møtereferatene, arbeidsøktloggene, mannskapslisten og bildedatoene.
+
+**Mål:** én annoteringsfil per ordning i `stotte/aktivitet/`, med så grov gruppering som kravene tillater, så brukeren kan kommentere hva tiden ble brukt til.
+
+**Gruppering:**
+
+- **Dugnad (Kulturminnefondet):** én rad per person per måned. Kravet er «spesifiserte timelister» og «dugnaden skal dokumenteres med timelister», uten krav til hvor fin oppdelingen skal være.
+- **Lønnstimer:** én rad per person per måned. Enova krever dato og arbeidsoppgaver per time i sluttrapporten. Den detaljen hentes fra Werkz når Enova-timeoversiktene lages. Annoteringen gjøres likevel per måned.
+- **Fakturaer:** én rad per faktura, eller per leverandør og måned der det er mange småfakturaer (strøm, renovasjon).
+
+**Kolonner:**
+
+- periode (måned) og person eller leverandør
+- timer eller beløp, og sats
+- hvilke andre ordninger de samme kostnadene også står på
+- Werkz-kommentarer (samlet for måneden)
+- forslag til aktivitet med kildehenvisning
+- tom kolonne for brukerens annotering
+
+**Datagrunnlag:**
+
+- **Timer per dag:** Werkz-eksporten i `../stotte/exports/`. Den leses, men endres ikke. Rapporten fra `../stotte` har bare totaler, så eksporten trengs for å se når timene ble brukt.
+- **Fordelingen på ordninger:** vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md`.
+
+Rekkefølge etter brukerens ønske: Kulturminnefondet først.
+
+**Estimat:** script ca. 10 min. Deretter 10–20 min per ordning for forslag til aktivitet.
+
+**Kobling:** T198 (økonomidelen av sluttrapportene).
+
+### T211.01 `[x]` Kulturminnefondet
+
+Dugnad: 2 631,5 t, Kristian Brandsegg, Ole Morten Lagmannssveen, daglig leder, Lasse Holanger, gruppene og enkeltpersoner, 2024-04-01–2026-12-31. Markos lønnstimer: 357 t, 9.9.–4.12.2026. Fakturaer: 1 442 084.
+
+**Estimat:** ca. 10 min for scriptet og 15–20 min for forslagene.
+
+**Utført 2026-12-09:**
+
+- **Script:** `scripts/aktivitet.py`. Det leser Werkz-eksporten og vedlegg A og B i fordelingen i `../stotte`, uten å kopiere dem hit.
+  - Timene per krav hentes fra Werkz, med tak på de førte timene.
+  - Det viser hvilke andre ordninger de samme timene og fakturaene står på.
+  - Kildene per måned (`historikk.md`, `referat/`) listes automatisk.
+  - `--digest` skriver ut kildene per måned.
+- **Forslag til aktivitet:** `stotte/aktivitet/forslag.json`. Én tekst per måned fra Werkz-kommentarene, historikken og referatene. I tillegg standardtekster per person (brukerens beskrivelser av eget og Lasse Holangers arbeid) og per leverandør (brukerens forklaringer av kostnadene).
+- **Filer:**
+  - `stotte/aktivitet/kmf_timer.csv`: 155 rader, 2 988,5 t, 1 057 891,66 kr
+  - `stotte/aktivitet/kmf_fakturaer.csv`: 96 rader, 1 442 084,07 kr
+
+  Summene stemmer på øret med rapporten fra `../stotte` av 2026-12-09. Filene er UTF-8 med BOM, med en tom kolonne `annotering` for brukeren.
+- **Dokumentasjon:** `docs/referanse.md`, `docs/mappestruktur.md` og `stotte/README.md` er oppdatert.
+- **Tidsbruk:** 18:44–18:47 etter klokka. Arbeidet før det, med å sjekke Werkz mot kravene, ble ikke tidtatt.
+
+**Revidert 2026-12-09 etter tilbakemelding fra brukeren:** forslagene sa for mye om hvem som jobbet og for lite om hva som ble gjort og hvorfor, og de var dårlig dekket for 2024.
+
+- Månedstekstene i `stotte/aktivitet/forslag.json` er skrevet om til faser som forteller hva som ble gjort, og hvorfor. De følger trinnene og tiltakene i sluttrapporten til Kulturminnefondet.
+- Perioder med svake kilder er slått sammen til lengre faser:
+  - april–juni 2024: grunnlaget etter tilsagnet og TBRT-tilsynet
+  - juli–oktober 2024: kostnadsavklaringen for kontor
+  - november–desember 2024: pålegget om brannsikring
+  - januar–mars 2025: forprosjekt fase 1
+  - april–juni 2025: tilgang til kjelleren
+  - juli–oktober 2025: entrepriseprosessen
+  - november–desember 2025: omleggingen til minilager
+- Kildene som er brukt:
+  - `bakgrunn/2025-12-30_fjordgata_30_rapport_2025.md`
+  - `bakgrunn/2024-01-24_tilsynsrapport_tbrt.md`
+  - `historikk.md`
+  - sluttrapporten til Kulturminnefondet
+  - Werkz-kommentarene
+- Tidsbruk: 20:04–20:06 etter klokka, i tillegg til lesing av kildene.
+
+### T211.02 `[ ]` Byantikvaren
+
+Lønnstimer for Ain og Marko i juli–desember 2026 (1 293,5 t) og fakturaene fra juni 2025 (1 128 669).
+
+**Estimat:** 10–15 min.
+
+### T211.03 `[ ]` Stiftelsen UNI
+
+Ains timer i august og september 2026 (271,5 t) og de brannrelaterte fakturaene (236 000).
+
+**Estimat:** ca. 10 min.
+
+### T211.04 `[ ]` Enova energikartlegging
+
+Ains timer i juli–august 2026 (187,5 t) og fakturaene (651 167). Sluttrapporten har frist 25.12.2026. Timeoversikten med dato og arbeidsoppgaver per dag lages i tillegg til annoteringsfila.
+
+**Estimat:** 15 min.
+
+### T211.05 `[ ]` Enova ombrukskartlegging
+
+Ains timer i september–desember (517 t), Markos timer til 8. september (156,5 t) og fakturaene (479 734). Timeoversikt per dag som for energikartleggingen.
+
+**Estimat:** 15–20 min.
+
+### T211.06 `[ ]` SkatteFUNN
+
+Markos timer fra 9. september 2026 (432 t) og fakturaene fra januar–februar 2026 (82 142). Tas når søknaden er avgjort, eller før hvis brukeren ber om det.
+
+**Estimat:** 10–15 min.
+
+---
+
+### T212 `[~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling
+
+**Bakgrunn:** Sluttrapporten og anmodningen om sluttutbetaling til Kulturminnefondet (prosjekt 240126) sendes i Kulturminnefondets søknadssenter. Skjemaet har fire sider. Brukerens avskrift ligger i `bakgrunn/stotte/kmf/webskjema_sluttutbetaling.md`, kopiert fra `temp/kmf_webskjema_sluttutbetaling.txt` 2026-12-10:
+
+1. **Sluttrapport:** tekstfelt, vedlegg, fotodokumentasjon, hvem som utførte arbeidet og hvem som kontrollerte det
+2. **Anmodning om sluttutbetaling:** kostnader og finansiering per post, med vedlegg
+3. **Totaler, kommentar til regnskapet og revisjon**
+4. **Spørreskjema** om bruk, merverdi, tilstand og konsekvenser
+
+Prosjektperioden slutter 31.12.2026. Sluttrapporten skal være sendt senest 31.03.2027, og fristen er absolutt.
+
+**Mål:** én leveranse med alt som skal inn i skjemaet, felt for felt, og en mappe med filene som skal lastes opp. Brukeren limer inn teksten og laster opp filene selv, fordi søknadssenteret krever innlogging.
+
+**Leveranser:**
+
+- `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md`: tekst og valg per felt, i skjemaets rekkefølge.
+  - Teksten skal kunne limes rett inn, så den har blanke linjer og ikke `\` for linjeskift (`docs/arbeidsregler/markdown.md`).
+  - Hvert felt har feltnavnet ordrett som overskrift.
+  - Avkrysninger og nedtrekkslister oppgis med det alternativet som er valgt, ordrett.
+- `temp/kmf_opplasting/`: filene som skal lastes opp, i én undermappe per opplastingsfelt. Mappa er ikke i git. Høyst 100 vedlegg til sammen.
+- En liste i leveransen over hvilke filer som skal i hvilket felt.
+
+**Kilder** (alle i dette repoet med mindre annet står):
+
+- **Sluttrapporten:** `stotte/2026-11-30_kmf_sluttrapport.md`. PDF-en `leveranser/2026-11-30_kmf_sluttrapport.pdf` må lages på nytt med `scripts/build_kodeworks_pdf.py`, fordi setningen om andre tilskudd ble endret 2026-12-09.
+- **Krav og form:** `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, kapittel 2 og 5.
+- **Beslutninger om kostnadene:** `stotte/2026-12-03_okonomigjennomgang.md`, kapittel 6.1, 6.2 og 7.1. Kort:
+  - alle kostnader og alle dugnadstimer tas med
+  - HRP-fakturaene beskrives som én samlet leveranse
+  - SAAHA beskrives med innholdet i arbeidet, ikke som «arkitektarbeid»
+  - driftstjenestene er en del av rehabiliteringen
+  - KMTE er leie av utstyr og innleid ekspertbistand
+- **Tallene:** den reviderte beregningen fra `../stotte` av 09.12, kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. Hvis den er erstattet i `../stotte`, gjelder den nyeste.
+  - Kostnader 2 499 976: dugnad 2 631,5 t = 921 025, Markos lønn 357 t = 136 867, fakturaer 1 442 084.
+  - Tilskudd 749 993.
+- **Aktivitetsoversikten:** `stotte/aktivitet/kmf_timer.csv` og `kmf_fakturaer.csv`, med brukerens annoteringer når de finnes. Dette er dugnadslisten og grunnlaget for kostnadsvedlegget.
+- **Bilder:** de 22 bildene i sluttrapporten ligger i `bilder/`. Arkivet med originaler er `temp/bilder/extracted/`, og de nedskalerte bildene ligger i `temp/bilder/processed/`. Scorene står i `data/scores_total.csv`, men de er bare informasjon og ikke et filter. Metoden for bildeutvalg står under bildedeloppgaven for Kulturminnefondets sluttrapport i `TASKS.md`.
+
+**Avklaringer som må tas med brukeren** (still dem samlet, med anbefaling):
+
+1. **Delrapport 1.** Skjemaet viser en delrapport 1 med kostnader på 787 100 og tilskudd fra Kulturminnefondet på 334 697: SAAHA 300 000, HRP 400 000, Harboe og Leganger 47 100 og KMTE 40 000. Repoet sier ingenting om at den er sendt eller utbetalt. Er den sendt? Er 334 697 utbetalt? Svaret avgjør hva som føres i kolonnen «Sluttrapport (denne perioden)», som er totalen minus delrapport 1, og hvor mye det bes om nå.
+2. **Kostnadspostene i skjemaet:** dugnad, lønn til egne ansatte, kjøp av tjenester med linjer per leverandør, fraktkostnader og diverse kostnader. Hvor skal leverandørene som ikke har egen linje, føres: Rambøll, Franzefoss, håndverkerne fra 2024, strøm, vann og avløp, renovasjon, brannalarm og gebyrene? *Anbefaling:* rådgivere og håndverkere under kjøp av tjenester, og driftstjenester og gebyrer under diverse kostnader.
+3. **Finansieringen** må balansere mot kostnadene, ellers melder skjemaet «Regnskap er i ubalanse». Linjene er dugnad, egenkapital, lån, private tilskudd, offentlige tilskudd (Byantikvaren og UNI er forhåndsutfylt i budsjettet) og Kulturminnefondet. Hvilke beløp skal stå under offentlige tilskudd? Brukeren har bestemt at andre tilskudd ikke skal spesifiseres i rapportene (2026-12-08). Skjemaet har likevel egne linjer for det.
+4. **Regnskap og revisjon:** hvem skal stå som «utført av», og skal noe lastes opp under «Revisjonsberetning»? Kulturminnefondet krever ikke revisor.
+5. **Spørreskjemaet:** valgene for bruk før og etter (før: butikk, kontor og minilager i leide lokaler; etter: minilager), og graderingene 1–5. *Anbefaling:* sett et forslag med begrunnelse, og la brukeren bekrefte.
+
+**Svar og status (2026-12-10):**
+
+1. **Delrapport 1 er slettet** og ses bort fra (brukeren). Hele prosjektet føres i kolonnen «Sluttrapport (denne perioden)», og det bes om hele tilskuddet.
+2. **Ubesvart.** Anbefalingen som er lagt fram:
+   - kjøp av tjenester med egne linjer for SAAHA, HRP, Harboe og Leganger og KMTE, og Rambøll, håndverkerne fra 2024 og avfallet på samlelinja
+   - strøm, vann og avløp, gebyrene, brannalarmen og småpostene under diverse kostnader
+   - det må sjekkes i skjemaet om det kan legges til egne linjer
+3. **Ubesvart.** To alternativer er lagt fram. Begge balanserer og gir minst 30 % privat andel.
+   - **A (anbefalt):** Byantikvarens og UNIs tilskudd føres under offentlige tilskudd, og egenkapitalen blir resten. Det gir samme fordeling som det godkjente budsjettet (46 % privat, 24 % offentlig og 30 % Kulturminnefondet). Kulturminnefondet har selv fylt ut linja «Mottatt: Byantikvaren», og 0 der kan leses som feil.
+   - **B:** 0 under offentlige tilskudd, i tråd med beslutningen 2026-12-08 om ikke å spesifisere andre tilskudd i rapportene.
+4. **Ubesvart.** Anbefalingen er daglig leder under «Regnskap og revisjon er utført av», og ingen opplasting under «Revisjonsberetning».
+5. Forslag med begrunnelse står i leveransen og venter på at brukeren bekrefter dem (se spørreskjemadeloppgaven).
+
+**Regnskapet:** siden «Anmodning om sluttutbetaling» venter på at brukeren er ferdig med å sette opp regnskapet (brukeren, 2026-12-10). De andre sidene kan gjøres først.
+
+**Ferdig når:**
+
+- Leveransen dekker alle obligatoriske felt (merket `*`).
+- Bildene og vedleggene ligger i `temp/kmf_opplasting/` med liste.
+- Summene i kostnads- og finansieringstabellen balanserer og stemmer med beregningen fra `../stotte`.
+- PDF-en av sluttrapporten er laget på nytt.
+
+**Kobling:** T194 (Kulturminnefondets sluttrapport), T198 (økonomidelen av sluttrapportene), T211.01 (aktivitetsoversikt for Kulturminnefondet), T02 (utbetalingsanmodning til Kulturminnefondet).
+
+**Estimat:** 60–90 min i alt, fordelt på deloppgavene.
+
+**Berørte filer:**
+
+- `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md` (ny)
+- `leveranser/2026-11-30_kmf_sluttrapport.pdf` (laget på nytt, ikke i git)
+- `temp/kmf_opplasting/` (ny, ikke i git)
+
+### T212.01 `[x]` Siden «Sluttrapport»: tekstfelt, hvem og kontroll
+
+Feltene er:
+
+- **«Detaljert beskrivelse av det utførte arbeidet»:** kortes ned fra kapitlene «Prosjektets trinn» og «Gjennomførte tiltak» i sluttrapporten.
+- **«Personlig vurdering av prosjektets faglige resultater og gjennomføring»:** fra kapittelet «Oppnådd og gjenstående».
+- **«Arbeidet ble utført av»:** flervalg. Forslag: frivillige, arkitekter, håndverkere og andre (rådgivende ingeniører og ansatte).
+- **«Faglig kvalifisert kontroll»:** forslag: privat fagperson eller konsulent (kulturminneansvarlig og RIB) og kommune (Byantikvaren).
+- **«Rapport fra utførende håndverkere eller rådgivere»:** hva som finnes i `bakgrunn/`, for eksempel kulturminneansvarliges notat 15.08.2026 og RIB-notater.
+
+Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står det ikke i avskriften, så teksten skrives kort nok til å fungere uansett.
+
+**Estimat:** 20–30 min.
+
+**Løst 10.12.2026:** Side 1 står i `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md`.
+
+- **Detaljert beskrivelse:** kortet ned fra «Prosjektets trinn» og «Gjennomførte tiltak», uten nye påstander. Ca. 525 ord (ca. 3 600 tegn). Personlig vurdering: ca. 230 ord (ca. 1 550 tegn).
+- **Personlig vurdering:** fra «Oppnådd og gjenstående», i vi-form. Den sier tydelig at istandsettingen med fundamenter, søyler og innkassing gjenstår.
+- **Arbeidet ble utført av:** alle fire alternativene, med grunnlag.
+- **Faglig kontroll:** privat fagperson eller konsulent (kulturminneansvarlig og RIB) og kommune (Byantikvaren).
+- **Rapport fra rådgivere:** kulturminneansvarliges notat om bæresystemet i kjellergulvet (15.08.2026, originalen som docx fra den lokale Drive-kopien i `temp/drive_fjordgata30/`) og RIB-notatet 10.02.2026 (PDF fra `bakgrunn/nye/kjeller/`).
+- **Vedlegg til kontroll:** Byantikvarens uttalelse 04.09.2026, PDF fra DSB-pakka i `leveranser/brann/dsb/`.
+- Tekstene er ren tekst uten formatering og uten `\`, så de kan limes rett inn.
+
+**Tidsbruk:** se notatet under spørreskjemadeloppgaven, som gjelder alle tre deloppgavene.
+
+### T212.02 `[x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
+
+- **Fotodokumentasjon:** før, under og etter, med utgangspunkt i de 22 bildene i sluttrapporten. Suppler der skjemaet trenger mer, for eksempel flere førbilder fra 2024–2025 og bilder av dugnadsarbeid. Bruk originalene i full oppløsning fra `temp/bilder/extracted/`. Filnavnene beholdes, så datoen synes. Bildetekstene fra sluttrapporten legges i leveransen som en liste med fil og tekst.
+- **«Vedlegg som beskriver det utførte arbeidet»:** sluttrapporten som PDF og relevante notater.
+- Ansikter skraveres om nødvendig. Det følger samme regel som i bildeutvalget til sluttrapporten.
+
+**Estimat:** 20–30 min.
+
+**Løst 10.12.2026:**
+
+- **Fotodokumentasjon:** de 22 bildene i sluttrapporten, uten tillegg. Skjemaet krever ikke mer, og bildene er allerede kontrollert. Tillegg ble foreslått holdt utenfor i chatten, uten innvendinger fra brukeren. Originalene ble funnet ved å sammenligne sjekksummene i `temp/bilder/extracted/` med `data/image_register.json`, fordi mange originaler har andre filnavn (HEIC, UUID). Filene har samme navn som i `bilder/`. Sju HEIC- og PNG-originaler er gjort om til JPG (kvalitet 92, riktig orientering). Bildetekstene står som tabell i leveransen.
+- **Ansikter:** De 20 bildene fra Byantikvaren-rapporten var allerede kontrollert for personvern. De to bildene som kom til i Kulturminnefondets rapport (`20261122_130212`, `20261123_143654`), er sett på nå. Ingen bilder viser gjenkjennelige ansikter, og ingen er skravert.
+- **PDF:** `leveranser/2026-11-30_kmf_sluttrapport.pdf` er laget på nytt med `scripts/build_kodeworks_pdf.py` (15 sider), og den nye setningen om andre tilskudd er kontrollert i PDF-teksten.
+- **Mappe:** `temp/kmf_opplasting/` har fire undermapper, én per opplastingsfelt, med 26 filer (65 MB). Listen står sist i leveransen.
+- **Ikke tatt med:** arbeidsinstruksen for kjelleren (01.09.2026) finnes bare som Markdown. Den kan bygges som PDF og legges under vedleggene om utført arbeid hvis brukeren vil.
+
+### T212.03 `[ ]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på regnskapet)
+
+- Fyll ut tabellene etter avklaring 1–3 i hovedoppgaven. Delrapport 1 er slettet (2026-12-10), så alt føres i kolonnen «Sluttrapport (denne perioden)». Avklaring 2–4 er ubesvart.
+- **«Kommentar til regnskap»:** kort forklaring av hvordan kostnadene er satt sammen, og budsjettet på 2 500 000 etter omdisponeringen 02.07.2026.
+- **Vedlegg til kostnader:**
+  - kopi av fakturaer og kvitteringer, som brukeren henter fra regnskapssystemet
+  - dugnadslisten, som timelister per person laget fra `stotte/aktivitet/kmf_timer.csv`
+  - timelisten for Markos lønnstimer
+
+  Kulturminnefondet krever ikke bevis for betaling eller lønnsbilag (se kravdokumentet, kapittel 2).
+- Kontroller at privat andel er minst 30 %, og at tilskuddet ikke er større enn kjøpet av varer og tjenester.
+
+**Estimat:** 20–30 min etter at regnskapet er satt opp.
+
+### T212.04 `[~]` Spørreskjemaet
+
+Svar med begrunnelse på hvert spørsmål, ut fra sluttrapporten og historikken. Brukeren bekrefter før svarene settes inn.
+
+**Estimat:** 10–15 min.
+
+**Status 10.12.2026:** Det er satt forslag med begrunnelse på alle de obligatoriske spørsmålene, i leveransen under «Side 4: Spørreskjema». De venter på at brukeren bekrefter dem.
+
+- **Bruk:** «Annen utleie/arrangement (næring)» både før og etter.
+- **Økte leieinntekter:** «Nei», fordi bygget står uten leietakere under ombyggingen.
+- **Tilstand før:** «Dårlig».
+- **Risiko:** «Moderat», og det er notert at «Høy» også kan forsvares.
+- **Uten tilskudd:** satt i stand med mindre tradisjonshåndverk eller lavere kvalitet.
+- **Lavt satt:** energieffektivitet (1), og allmenn opplevelse, allmenn tilgang, kulturmiljø og klima (2). Arbeidet har vært innvendig, og bygget er stengt under arbeidet.
+
+**Tidsbruk (siden «Sluttrapport», bildene og vedleggene, og spørreskjemaet samlet):** Systemklokka viste 10:07–10:12, altså ca. 5 min. Det er urimelig kort for arbeidet som er gjort, og klokka virker upålitelig i denne økten. Tallet bør ikke brukes til å sammenligne med estimatet. Før dette gikk ca. 10 min (09:57–10:07 etter klokka) til å lese kildene og stille avklaringene. Arbeidet ble også avbrutt av et spørsmål fra brukeren om skravering av ansikter.

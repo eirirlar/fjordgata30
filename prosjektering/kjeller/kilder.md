@@ -138,6 +138,8 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K134 | Fjordgata 32, byggesak 22/81464 (2022): utdrag om kjeller og grunn | 2022 | gjeldende | `bakgrunn/kjeller/2026-12-03_fjordgata32_byggesak_utdrag.md`, originalene i `temp/drive_fjordgata30/Arkiv/Forprosjekt_2025/Fjordgata 32 søknader/` |
 | K135 | Ole Mortens oppmåling av søylene, håndskrevet på E-16 (trolig 21.10.2026) | mottatt 04.12.2026 | gjeldende | `bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md` og `.jpg` |
 | K136 | E-post fra Kristian: overgangen grus/leire, betongvangene (ca. 1 × 0,6 m, «40 år uten bevegelse»), historiske lag over leira | 04.12.2026 | gjeldende for spørsmålene, ikke for dimensjonene (IFC er fasit, S33) | `bakgrunn/kjeller/2026-12-04_epost_kristian_grus_leire_vanger.md` |
+| K137 | E-post fra Kristian (status 06.12): mål av 20 stolpefundamenter i rekke 1–4 (akse 9–6) og 4 ubrukte fundamenter (rekke 5): høyde fra taket til betongen, bunnen av betongen fra taket, og mål i plan. Regnet om til koter i `beregninger/soyler_maal_resultat.json` | 06.12.2026, mottatt 07.12.2026 | gjeldende, målt | `bakgrunn/2026-12-06_kristian_statusoppdatering.md` |
+| K138 | E-post fra Kristian: hvilke bilder fra 06.12 som hører til hvilken stolpe | 08.12.2026 | gjeldende | `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md` |
 | K113 | Riksantikvarens svar: dispensasjon og befaring | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` |
 | K114 | Henvendelse til Riksantikvaren: oppstart av dialog om graving | 04.09.2026 | sendt, besvart i K113 | `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` |
 | K115 | Saksoversikt: kjeller og Riksantikvaren (indeks) | per oktober 2026 | indeks | `saker/kjeller-ra/OVERSIKT.md` |
@@ -1431,7 +1433,7 @@ Drive-filer som Ole Morten-reviewen mener bør med. De er ikke lastet ned eller 
 | `Arkiv/Forprosjekt_2025/Forprosjekt_Kontrakt_H_L` | 2025-03-26 | Viser hva RIB er engasjert for |
 | `Minilager/Referater/Planleggingsmøte ny rammesøknad/FG30. Planleggingsmøte, ny rammesøknad.pdf` | 2026-01-23 | Referat fra oppstarten av minilagerkonseptet |
 | `Minilager/Entreprenør/08 RiM/KTR skjema_FG30_miljøkartlegging.pdf` (også `Arkiv/Forprosjekt_2025/Miljøkartlegging/`, og `.xlsx` i `08 RiM`) | 2025-09-01 | Miljøkartlegging; relevant for deponi av fyllmasser med koks og kull (K29, K01 03.6) |
-| `Arkiv/Forprosjekt_2025/Datarom FG30 2025/veiledende gjennomføringsplan` | 2025-11-01 | Nyere enn K65; kan ha en kjellerfase |
+| `Arkiv/Forprosjekt_2025/Datarom FG30 2025/veiledende gjennomføringsplan` | 2025-11-01 | **Lest 2026-12-09:** `bakgrunn/2025-11-01_veiledende_gjennomforingsplan.md`. En side om rekkefølge og metode for fase 1 (fundamentering stripevis, understøping for hånd, sperre mot utvasking, flytebrygge, tidevann). Ikke en gjennomføringsplan etter byggesaksforskriften § 5-3: ingen ansvarsområder, tiltaksklasser eller kontroll. Ingen dato, forfatter eller avsender. |
 | `Arkiv/Referat/2022.11.14 Møtereferat møte med Byantikvar.pdf` | 2023-01-03 | Tidlig dialog med Byantikvaren |
 | `Arkiv/Referat/2022.12.20 Byantikvar uttalelse.pdf` | 2023-01-04 | Som over |
 | `Arkiv/Referat/2024.02.17 Byantikvaren` | 2024-02-17 | Som over |

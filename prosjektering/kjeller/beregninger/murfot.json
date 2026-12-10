@@ -1,0 +1,45 @@
+{
+  "_om": "Fot på natursteinsmuren mot elva, langveggene og sydveggen (T197.28). Koter i NN2000. v fra akse 9 (Fjordgata) mot elva. Terrenget er E-23 (snitt A eksisterende) fra tegninger/graveplan_grunnlag.json (terreng_e23), antatt vannrett på tvers (som K-402).",
+  "bunn_grop": 0.85,
+  "bunn_tenner": 0.35,
+  "_bunn": "AN61: bunn grop +0,85. Tennene mot glidning (tann A): bunn +0,35, 0,5 m brede, tvers over plata fra langvegg til langvegg, første tann rett innenfor sydveggen (senter v 0,70) og siste rett innenfor veggen mot muren (senter v 19,20) (tegninger_grunnlag.json, tenner).",
+  "tenner_antall": 11,
+  "tenner_bredde": 0.5,
+  "understoping_bredde": 0.6,
+  "_understoping_bredde": "AN61: seksjoner ca. 0,6 m brede.",
+  "langvegger": {
+    "v": [
+      0.45,
+      19.45
+    ],
+    "antall": 2,
+    "_kilde": "Langveggene mot Fjordgata 28 (øst, akse G) og Fjordgata 32 (vest, akse A), fra sydveggen til veggen mot muren. Øst: original gråsteinsmur (tilstandsanalysen 2023, post 216). Vest: natursteinsmur med betongvegg påstøpt på innsiden i 1983 (beskrivelse -001, 18.03.2026). Ole Morten: steinmur helt inn mot gata (statusmøte 14).",
+    "fot_under_terreng_m": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "_fot_under_terreng": "Ingen kilde for foten. Kalibrert mot Kristians mål (K137): bunnen av fundamentene fra 1980-tallet ligger 0,3–0,8 m under terrenget i E-23 i samme avstand fra Fjordgata (snitt ca. 0,6 m). Det antas at foten av langveggene følger terrenget på samme måte. Valgt 0,6 m, spenn 0,3–0,8.",
+    "terreng_maks": 2.94,
+    "_terreng_maks": "E-23 stiger fra +2,94 (v 2,05) til gatenivå rett innenfor sydveggen. Det er fyllet mot sydveggen, ikke terrenget langs langveggene. Terrenget for langveggene begrenses derfor til +2,94."
+  },
+  "tverrmur": {
+    "v_innside": 19.45,
+    "terreng_utside": 0.69,
+    "_terreng_utside": "E-23 ved v 21,3 (krypkjelleren mellom muren og kanalen): +0,69. Muren står i dag med terrenget på +0,6–0,7 utenfor. Foten må ligge minst der, og antas 0,1–0,3 m lavere.",
+    "fot_under_terreng_utside_m": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "sydvegg": {
+    "lengde": 17.05,
+    "fot": [
+      2.2,
+      2.35,
+      2.5
+    ],
+    "_fot": "AN14 hadde +2,7 uten kilde. Tilstandsanalysen 2023 (post 231.1): «Ved gavelvegg mot sør er det støpt et ringmur av betong, som går helt opp til etasjeskiller», trolig fra refundamenteringen på 1980-tallet. Kristians mål (K137): fundamentene fra samme tid i akse 9 (v ca. 3,5) har bunn på +2,2–2,3. Antatt at ringmuren er fundamentert likt: +2,2–2,5, valgt +2,35."
+  }
+}

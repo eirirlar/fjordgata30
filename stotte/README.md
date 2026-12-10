@@ -29,6 +29,8 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | `project_cards.json` | Tilskuddsprosjekter for KodeWorks Eiendom AS / Fjordgata 30 i malformatet fra `../stotte` |
 | `*_framdriftsrapport.md`, `*_endringsmelding*.md`, `*_omdisponering_*.md` | Framdriftsrapporter og endringsmeldinger til Kulturminnefondet og Byantikvaren (juni 2026) |
 | `2026-11-30_{bya,kmf,uni}_sluttrapport.md` | Sluttrapporter. PDF bygges med `scripts/build_kodeworks_pdf.py` til `leveranser/` |
+| `aktivitet/` | Aktivitetsoversikt per ordning til annotering: `<ordning>_timer.csv` (person og måned) og `<ordning>_fakturaer.csv` (leverandør og måned), med forslag til aktivitet fra `forslag.json`. Lages med `uv run python scripts/aktivitet.py --grant KMF` (KMF, BYA, UNI, ENOVA-KL, ENOVA-OM, SF). Timene leses fra Werkz-eksporten i `../stotte`, som ikke kopieres hit. |
+| `2026-12-09_okonomirapportering_krav_og_form.md` | Hva Kulturminnefondet, Byantikvaren, UNI og de to Enova-ordningene krever av regnskap, bilag og form ved sluttrapport og utbetaling, og foreslått oppbygning av kostnadsredegjørelsene |
 | `2026-12-03_okonomigjennomgang.md` | Kritisk gjennomgang av kostnadene mot Kulturminnefondet, Byantikvaren og UNI: krav, vurderingsmatrise, avklaringer og beslutninger |
 | `2026-12-03_kostnader_og_timer_sluttrapport.md` | Grunnlag for økonomidelen av sluttrapportene: fakturagrupper, fordeling per ordning og timer (laget i `../stotte`) |
 | `2026-06-27_stotte_sammendrag.md` | Sammendrag av `../stotte`-prosjektet: datamodell, støttekoordinering og kumulering |

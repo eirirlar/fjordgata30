@@ -180,7 +180,7 @@ For plate som såle er lasten fra søylene i kjelleren og plata fordelt over hel
 - **Modellen er ikke konservativ for en tørrmur.** Steiner kan presses ut lokalt før muren velter som helhet. Støp i etapper på 0,5 m gir heller ikke trygghet for en smal mur, og etappene gir horisontale kaldskjøter langs hele veggen.
 - **Grunnlaget forutsetter at muren ikke belastes av støpetrykket.** Mot muren settes en tapt bakforskaling som er stagt til innerforskalingen: XPS-glidesjikt etter ISY 05.27/05.28, med plate bak. Veggen støpes i full høyde per seksjon, med kontrollert stigehastighet. Da trengs ingen horisontale etappeskjøter.
 - **Til sammenligning:** muren har historisk holdt fyll på innsiden. Jordtrykket var av samme størrelse som støpetrykket (ca. 20 kN/m). Det tyder på at muren tåler noe, men det er ikke dokumentert.
-- **Undergraving:** muren er antatt fundamentert på bunnen av gropa eller lavere (AN12). Ligger foten høyere, undergraves muren når det graves langs den. Graving langs foten skjer i korte seksjoner med umiddelbar støp (G-02).
+- **Undergraving:** foten av tverrmuren er estimert til ca. +0,5 (AN81, 2026-12-10), under bunnen av gropa. Gropa undergraver den ikke. Grøfta for den siste tanna kan gjøre det (B15). Graving langs foten skjer i korte seksjoner med umiddelbar støp (G-02).
 - **Steinene som ble lagt langs foten** i høst (AN23), skal stabilisere muren. Om de skal fjernes, avgjøres med RIB.
 
 ## 5. Innstrømning i gropa (C5, F4)

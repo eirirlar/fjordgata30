@@ -22,7 +22,7 @@ Del av felles grunnlag for kjelleren, versjon 3 (2026-12-03, revidert etter revi
 - **Sydveggen mot Fjordgata:** gropa går 3,2–3,6 m (B) ned rett innenfor fasaden. Terrenget ute ligger på +4,5–4,6, med trafikklast og ledninger (sprinkler og VA, K40, K44). Foten av veggen er ukjent (AN14).
   - Spunt innenfor fasaden er vanskelig med 2,5–2,8 m høyde under taket.
   - Grunnlaget beskriver understøping i seksjoner på 1,0–1,2 m over vann, annenhver seksjon, før gropa graves ut (K-305, AN61). Alternativet er en berm. Den må fjernes før plata støpes, og det som støpes i seksjonene, er understøpingen og ikke plata. Begge prises.
-- **Langveggene** er natursteinsmur, i vest med betongvegg fra 1983 på innsiden. Det graves 1,5–2 m under nivået der de er modellert (+2,95, AN12, AN13). Understøping eller avstivning i seksjoner forutsettes, og det skjer over vann. Understøping under vann er urealistisk.
+- **Langveggene** er natursteinsmur, i vest med betongvegg fra 1983 på innsiden. Foten følger trolig terrenget, fra ca. +2,3 ved Fjordgata til ca. +0,3 ved muren (AN82). Understøping i seksjoner er nødvendig de første ca. 15 m fra Fjordgata, opptil ca. 1,5 m høyt, og det skjer over vann. Der tennene møter veggene, føres understøpingen ned til +0,35 (B15). Understøping under vann er urealistisk.
 - **Natursteinsmuren mot elva:** graving langs foten i korte seksjoner med umiddelbar støp. Muren belastes ikke av støpetrykket (V-01, beregninger § 4).
 - **Flomåpninger:** passive åpninger i veggene med terskel ca. +2,30, til karet er koblet til bygget (AN48, beregninger § 1). Plugges etterpå (T-01).
 - **Setningsmåling:** målepunkter på Fjordgata 28 og 32 og på sydveggen før graving, og målinger under arbeidet (D13).

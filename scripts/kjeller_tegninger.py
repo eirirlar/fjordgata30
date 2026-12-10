@@ -872,6 +872,50 @@ def k102(g, t, date):
     gp.save(fig, OUT / "K-102_plan_soyle_id")
 
 
+def k104(g, t, date):
+    """Plan for photographing the feet of the walls on site: the four existing walls numbered 1-4,
+    columns with ID only for orientation, and room to mark each photo (T197.64)."""
+    fig, ax = gp.new_sheet()
+    P, rect = plan_frame(ax, g, t, "Plan −1, foten av murene – 1:100 (for fotografering)", underlay=False)
+    m = g["murer"]
+    uA, uG, vS = m["sidevegg_A_innside_u"]["u"], m["sidevegg_G_innside_u"]["u"], m["sydvegg_innside_v"]["v"]
+    l16, vo = m["e16_murlinje"]["v"], m["mur_ytterside_v"]["v"]
+    wall = "#e57373"
+    rect(-0.25, uA, 0.0, l16[1], color=wall, lw=0)
+    rect(uG, 17.62 + 0.25, 0.0, l16[1], color=wall, lw=0)
+    rect(-0.25, 17.62 + 0.25, -0.3, vS, color=wall, lw=0)
+    rect(uA, uG, l16[1], vo, facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.4)
+    rect(uA, uG, vS, l16[1], fill=False, edgecolor="#9e9e9e", ls="--", lw=0.4)
+    for c in t["soyle_id"]["liste"]:
+        x, y = P(c["u"], c["v"])
+        ax.add_patch(Circle((x, y), 1.0, facecolor="#bdbdbd", edgecolor="#757575", lw=0.4, zorder=5))
+        ax.text(x, y + 2.8, c["id"], fontsize=4.2, color="#757575", ha="center", va="center", zorder=6)
+    labels = [
+        ((8.6, (l16[1] + vo) / 2), "1  Stone wall across\n(natursteinsmur)", 90),
+        ((uA + 1.0, 11.0), "2  Side wall towards Fjordgata 32", 0),
+        ((uG - 1.0, 11.0), "3  Side wall towards Fjordgata 28", 0),
+        ((8.6, vS + 1.6), "4  End wall towards Fjordgata", 90),
+    ]
+    for (u, v), text, rot in labels:
+        ax.text(*P(u, v), text, fontsize=7, weight="bold", color=gp.RED, ha="center", va="center", rotation=rot,
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.4, alpha=0.9))
+    lx, ly = 12, 80
+    ax.text(lx, ly, "For every photo / for hvert bilde:", fontsize=7, weight="bold")
+    for i, s in enumerate(["×  where you stood / der du sto",
+                           "→  the direction of the photo / retningen bildet er tatt",
+                           "fot_1, fot_2 …  the photo name next to the cross / bildenavnet ved krysset"]):
+        ax.text(lx, ly - 6 - 5 * i, s, fontsize=6)
+    ax.add_patch(Circle((lx + 1.5, ly - 25), 1.0, facecolor="#bdbdbd", edgecolor="#757575", lw=0.4))
+    ax.text(lx + 4, ly - 25, "Column with ID, for orientation only / søyle, bare for å orientere seg", fontsize=5.5,
+            va="center")
+    gp.title_block(ax, "K-104", "Plan −1, foten av murene (fotokontroll)", "1:100", date, [
+        "For fotoinstruksen for foten av murene (leveranser/). Veggene 1–4 er de eksisterende murene rundt den nye kjelleren.",
+        "Murenes plassering fra E-16 og IFC (AN11, AN13). Søylene fra K-102 (IFC og Ole Mortens oppmåling).",
+        "Bygger på: AN11, AN13, AN81–AN83.",
+    ])
+    gp.save(fig, OUT / "K-104_plan_murfot_foto")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--date", default=None, help="date in the title blocks (default: tegningsdato in tegninger_grunnlag.json)")
@@ -887,6 +931,7 @@ def main(argv=None) -> int:
     k100(g, t, date("K-100"), ul)
     k101(g, t, date("K-101"), ul)
     k102(g, t, date("K-102"))
+    k104(g, t, date("K-104"))
     k200(g, t, date("K-200"))
     k201(g, t, date("K-201"))
     k300(g, t, date("K-300"))

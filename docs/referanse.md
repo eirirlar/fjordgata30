@@ -155,11 +155,14 @@ fjordgata30/
 │   ├── removals.py            – felles fjerning av bilder (karantene, terskel, opprydding i score-CSV-ene)
 │   ├── check_image_refs.py    – lister referanser i repoet til bilder som er fjernet fra pipelinen
 │   ├── drive_fetch.py         – ls -R-liste og nedlasting av et utvalg fra Drive-mappa «Fjordgata 30» (til temp/)
+│   ├── drive_upload.py        – laster opp filer til en mappe på Drive (skrivetoken secrets/token_write.json, hopper over navn som finnes, --dry-run)
 │   ├── ifc_inspect.py         – etasjer og elementer (mål, materialer, plassering) fra en IFC-modell
 │   ├── xlsx_to_md.py          – regneark til Markdown-tabeller
+│   ├── download_lovkapittel.py – hele kapitler fra Lovdata ordrett til bakgrunn/lovverk/ (curl, kontroll tegn for tegn)
 │   ├── build_figures.py       – lager alle figurer og tegninger fra scriptene (PNG/SVG, ikke i git), sjekker inndata og lenker
 │   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
 │   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV, dublettliste, sletting av vurderte dubletter og Drive-ID-er for opplastede utsnitt (prosjektering/ombruk/)
+│   ├── aktivitet.py           – aktivitetsoversikt per støtteordning: timer og fakturaer per måned til annotering (stotte/aktivitet/), leser Werkz-eksporten og fordelingen i ../stotte
 │   ├── tasks_index.py         – innholdsfortegnelsen i TASKS.md og ARCHIVE.md fra oppgaveoverskriftene (--check melder avvik)
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
 │   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren
@@ -168,6 +171,8 @@ fjordgata30/
 │   ├── kjeller_vanger_punktsky.py – betongvangene mot kanalen talt i punktskyen fra laserskanningen
 │   ├── kjeller_setning.py     – setning under karet og landkaret (Boussinesq og ødometermodul)
 │   ├── kjeller_soyler_lastvei.py – lastveien for de dype søylene i kjelleren (søylelast mot fundamentkapasitet)
+│   ├── kjeller_soyler_maal.py – Kristians mål av søylefundamentene regnet om til koter, tykkelse og volum, med estimat for søylene som ikke er målt
+│   ├── kjeller_murfot.py      – fot på murene rundt kjelleren og understøpingen som trengs
 │   ├── kjeller_oppdrift_tykkelse.py – oppdrift, glidning og gjennomlokking for flere platetykkelser
 │   ├── kjeller_tenner_figur.py – skisse K-103: bunnplate med tenner mot glidning (plan, snitt, detalj)
 │   ├── kjeller_tannformer.py  – sammenligning av tannformer (glidning, løft, volumer)

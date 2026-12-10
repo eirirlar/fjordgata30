@@ -15,6 +15,10 @@ Hver fil skal ha metadata-header med lovens fulle tittel, dato/lovnr., lovdata-U
 
 **Grunn:** Feil paragrafreferanse eller unøyaktig sitat kan gjøre et dokument juridisk ugyldig — særlig kritisk for klager til Sivilombudet, DSB, Skatteetaten, byggesakskontor og lignende forvaltningsorganer der hjemmelsgrunnlaget er beviset.
 
+## Kapittelfiler
+
+Når et tema trenger mange paragrafer fra samme kapittel, kan de lagres som én fil per kapittel i stedet for én per paragraf (eks. `byggesaksforskriften_kap14_kontroll_av_tiltak.md`). `scripts/download_lovkapittel.py` henter dem med curl og skriver dem ordrett. Hver paragraf får egen overskrift og egen Lovdata-URL, så filen gir samme kildesikkerhet som en paragraf-fil. Scriptet sjekker hver paragraf tegn for tegn mot Lovdatas HTML (uten mellomrom og uten den Markdown-strukturen scriptet legger til) og melder avvik. Nye kapitler legges til i `JOBS` i scriptet.
+
 ## Hele-loven-filer
 
 Hele-loven-filer som allerede ligger i `bakgrunn/lovverk/` (eks. `forvaltningsloven.md`) kan brukes som kilde, men da må den konkrete paragrafens tekst likevel ekstraheres til egen fil ved første referanse — hele-loven-filer er fortsatt gyldige som referansegrunnlag, men gir ikke samme kildesikkerhet som en paragraf-fil med lovdata-URL og hentedato.
