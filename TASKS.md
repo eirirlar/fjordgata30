@@ -208,7 +208,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
   - `T212.03 [~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
   - `T212.04 [~]` Spørreskjemaet
-- `T213 [ ]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
+- `T213 [x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 
 ## Nye oppgaver
 
@@ -10546,7 +10546,7 @@ Svar med begrunnelse på hvert spørsmål, ut fra sluttrapporten og historikken.
 
 ---
 
-### T213 `[ ]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
+### T213 `[x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 
 **Opprettet 2026-12-11.** Byggherren ba om at oppgaven løses etter mønsteret i `../stotte` (der løst 2026-11-17).
 
@@ -10566,7 +10566,22 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 
 **Estimat:** 10–15 minutter. Normaliseringen berører ca. 500 filer.
 
-**Status:** opprettet. Venter på tillatelse til git.
+**Status:** ferdig 2026-12-11. Byggherren tillot git-kommandoene og slettingen og hentingen av filer for denne oppgaven. Tillatelsen gjelder bare denne oppgaven.
+
+**Løsning (2026-12-11):** tre commits. Ingenting er pushet.
+
+1. `c759685`: oppgaven opprettet.
+2. `e84acc6`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
+   - `git add --renormalize .` lagret om 476 filer.
+   - `git diff --cached --ignore-cr-at-eol` viste ingen endring utenom `.gitattributes`.
+3. **Arbeidsfilene:** de 476 filene som fortsatt hadde CRLF eller blandede linjeskift på disk, ble slettet og hentet på nytt med `git checkout -- .`, på rent tre etter commit 2.
+4. **To filer var lagret som binære:** `bakgrunn/2026-08-14_dispensasjonssoknad_revidert.md` og `bakgrunn/2026-09-24_folgebrev_tilleggsdokumentasjon_rammesoknad.md`. Linjene endte på `\r\r\n` (CRLF gjort til CRLF én gang til), og git regner frittstående CR som binært. Begge er gjort om til LF. Teksten er uendret uten CR-tegnene (kontrollert byte for byte). Committet sammen med denne løsningen.
+
+**Kontroll:** `git ls-files --eol` gir 1 193 tekstfiler `i/lf w/lf`, 249 binære (jpg, png og xlsx) og 3 tomme filer. Arbeidstreet er rent.
+
+**Den andre maskinen:** kjør `git pull`. Filene som er endret i commitene, skrives med LF. Filer med lokale endringer som ikke er committet, bør committes eller legges til side først.
+
+**Tidsbruk:** 10:21–10:23 etter klokka (`date`), mot estimert 10–15 minutter. Kontrollen av de to filene som var lagret som binære, kom i tillegg til planen.
 
 **Kobling:** T497 i `../stotte` (mønsteret).
 
