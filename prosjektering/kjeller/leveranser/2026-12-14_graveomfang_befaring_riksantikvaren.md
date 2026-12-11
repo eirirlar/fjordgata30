@@ -26,7 +26,7 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 - **Arealet** er ca. 324 m² innenfor muren og langveggene.
 - **Volumet** gjelder fra terrenget slik det var før arbeidet høsten 2026. Det inkluderer ca. 10 m³ graving under vann utenfor muren for fundamentene mot kanalen. Kantbjelken mot kanalen er ca. 4 m³ av dette (se avsnitt 2). Arbeidsrom kan gi opptil ca. 60 m³ til.
 - **Ikke med i volumet:** trappegangen, pumpekum og demontering av mur.
-- **Der det graves lite:** terrenget faller mot elva. I den ytterste delen mot muren er det bare noen centimeter igjen ned til bunnen av gropa.
+- **Der det graves lite:** terrenget faller mot elva. Før arbeidet høsten 2026 lå terrenget i den ytterste delen mot muren bare noen centimeter over bunnen av gropa (tegning E-23). I dag ligger de store steinene som ble lagt langs foten av muren i høst (avsnitt 3), og noe jord, 0,75–1,15 m over bunnen av gropa inntil muren (bilder 11.12.2026). Hvor tykt steinlaget er, og hva som ligger under, er ikke sett. Steinene må flyttes før det graves der.
 - **Grøfter for tenner under plata (løsning B):** for at kjelleren ikke skal kunne gli mot elva ved stormflo, får bunnplata tverrgående tenner. Det er elleve rette grøfter på tvers av hele gropa, parallelt med Fjordgata, ca. 0,5 m brede og 0,5 m under bunnen av gropa, med ca. 1,9 m mellom dem. De fylles med betong som støpes sammen med plata. Grøftene er det dypeste i graveomfanget, ned til ca. +0,35, og de går ned i masser under bunnen av gropa over hele arealet. Ca. 47 m³ til sammen.
   - Grøftene graves og støpes ved lavvann, én og én eller noen få av gangen.
   - Hvis RIB krever større sikkerhet, kan det bli åtte grøfter ned til ca. −0,15 i stedet (ca. 68 m³).
@@ -48,7 +48,7 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 
 - Gulvlaget og de tverrgående tømmerstokkene er fjernet.
 - Masse er fjernet ned til ca. 2,5 m under taket, ca. kote +1,60, og nærmest Fjordgata ca. +2,35. Det er ikke målt inn. Estimert volum er ca. 200 m³ fast masse.
-- Steinene mot Fjordgata er flyttet og lagt på strandflaten innenfor muren.
+- Steinene mot Fjordgata er flyttet og lagt på strandflaten langs foten av muren, på innsiden.
 - Massene som er fjernet, ligger i en dunge, slik at de kan etterprøves. Løs masse er ca. 1,2–1,3 ganger fast volum.
 - Arbeidet stoppes hvis noe blir funnet.
 - **Rest ned til bunn:** fra dagens nivå gjenstår ca. 0,5 m (A) til 0,75 m (B) til bunnen av gropa, ca. 0,9 m ved fundamentene i A, og ca. 1,25 m ved grøftene for tennene i B. Det er denne delen som går ned i masser som ikke er undersøkt.

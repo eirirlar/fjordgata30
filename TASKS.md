@@ -175,7 +175,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.61 [x]` Vurdering av tannformer mot glidning og løft
   - `T197.62 [x]` Tann A i grunnlaget
   - `T197.63 [x]` Kristians mål av søylefundamentene inn i grunnlaget
-  - `T197.64 [~]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten, venter på Ain)
+  - `T197.64 [x]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten)
   - `T197.65 [ ]` Tennene mot glidning ved veggene
   - `T197.66 [x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
   - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
@@ -6128,7 +6128,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.06, resten: K-600 rigg og rekkefølge | T197.22, T197.23 |
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.63 Kristians mål av søylefundamentene (løst 2026-12-09) | – |
-| T197.64 Fotokontroll av murfoten (sendt til Ain 2026-12-10) | T197.28 (løst). Venter på bildene. Endrer ikke resultatet før bildene er gjennomgått |
+| T197.64 Fotokontroll av murfoten (løst 2026-12-11) | T197.28 (løst). Ingen fot er synlig, og estimatene står. Funnene står som merknader på T197.20, T197.23, T197.41 og T197.65 |
 | Neste etter 2026-12-10: T197.21 Heistype og trappegang (T197.26 Fundamentenes tilstand er løst 2026-12-10) | T197.26 og T197.28 er løst, T197.43 er avklart med Kristians mål |
 | T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
@@ -6447,6 +6447,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 - Dagens gravenivå er rettet til ca. +1,60.
 - PDF-ene er slettet (S29).
 
+
+**Revidert 2026-12-11 (fotokontrollen av murfoten):** underlaget til befaringen sa at det mot muren bare var noen centimeter igjen ned til bunnen av gropa. Det gjaldt terrenget før arbeidet (E-23). Teksten sier nå også at steinene som ble lagt langs foten av muren i høst, og noe jord, ligger 0,75–1,15 m over bunnen av gropa inntil muren, og at de må flyttes før det graves der. Graveplanen, snittene og volumene er ikke endret. Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
 ### T197.05 `[x]` Felles grunnlag og beregninger
@@ -7241,6 +7243,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** Underlaget til befaringen, K-400–K-402, `notat_natursteinsmur.md`, `notat_gravedybde_koter.md`
 
+
+**Merknad 2026-12-11 (fotokontrollen av murfoten):** bildene viser 0,75–1,15 m stein og jord over bunnen av gropa inntil tverrmuren, for det meste steinene langs foten (AN23). De kan brukes til å anslå steinmengden (i dag 5–15 m³) og til å kontrollere gravenivået ved muren (AN22). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
 ### T197.21 `[ ]` Heistype og fundamentering av trappegangen
@@ -7322,6 +7326,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Merknad 2026-12-10 (foten av murene):** foten er estimert, så understøpingen kan dimensjoneres. Sydveggen: fot ca. +2,35 (AN83), ca. 1,5 m høy understøping, eller ca. 2,0 m hvis den føres ned til +0,35 som første tann (B15). Langveggene: foten følger terrenget (AN82), understøping ca. 15 m inn fra Fjordgata, opptil ca. 1,5 m høy. Tverrmuren trenger ingen understøping (AN81). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Foten av murene».
 
 **Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet.
+
+**Merknad 2026-12-11 (fotokontrollen av murfoten):** sydveggen er tørrmur av skifer mot gropa, med betong bare øverst mot etasjeskillet. Det er tørrmuren som skal understøpes, ikke en ringmur av betong, som AN83 bygget på. Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen. `beskrivelse/G-02_midlertidig_sikring.md` (betongveggen «på innsiden» av vestveggen) og K-305 (fot ca. +2,7 etter AN14) må rettes. Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
 ### T197.24 `[ ]` Skal deleveggene regnes som bærende?
@@ -7996,6 +8002,8 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 - **Grunnlag:** Riksantikvarens svar 24.09.2026, den stående instruksen 01.09.2026, befaringen 14.12.2026 og e-postene om gravingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`). Ingen standard er brukt.
 - **Ikke avklart:** avstanden til veggene bestemmes på stedet før graving. Den stående instruksen sier «Ikke grav» om all jord og grus. Den er strengere enn praksisen etter Riksantikvarens svar (løse masser fjernes, faste masser røres ikke) og er ikke oppdatert.
 
+
+**Merknad 2026-12-11 (fotokontrollen av murfoten):** i hjørnet mot Fjordgata og Fjordgata 28 ligger svillen på bakken, og foten av østveggen og sydveggen er skjult. Prøvehullet er det eneste stedet foten kan ses før gravingen (S26). Instruksen har «eventuell veggfot» blant leveransene. Den bør be om bilder av foten av begge veggene i hullet, med loddrett målestokk. Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
 
@@ -9031,7 +9039,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 ---
 
 
-### T197.64 `[~]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten, venter på Ain)
+### T197.64 `[x]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten)
 
 **Spørsmål:** Stemmer estimatet av foten på tverrmuren, langveggene og sydveggen (AN81–AN83) med det som kan ses på stedet?
 
@@ -9055,11 +9063,45 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 **Revidert på bestilling fra byggherren (2026-12-10):** ingen kontaktpersoner og ingen henvisning til søylebildene. Tegningen er integrert i PDF-en, så Ain kan skrive ut arket og skrive rett på det. Instruksen bruker derfor ikke K-102, men en ny tegning K-104 «Plan −1, foten av murene (fotokontroll)». Den har de fire murene nummerert 1–4 som i instruksen, søylene med ID bare for orientering, og en forklaring av kryss, pil og bildenavn. K-104 er laget av `scripts/kjeller_tegninger.py` (ny funksjon `k104`, dato i `tegninger_grunnlag.json`) og ført i tegningslista. **PDF** (på bestilling): `leveranser/2026-12-10_photo_instruction_wall_feet.pdf`, 3 sider. Instruksen er på 2 sider A4 (pandoc/xelatex), og K-104 står i A3 bakerst (engangskjøring med matplotlib, satt sammen med `pdfunite`). PDF-en er ikke i git.
 
-**Status:** instruksen er klar. Venter på bildene fra Ain.
+**Estimat, gjennomgangen:** revidert til 40–60 min før start, fordi det kom 55 bilder og ikke 35–40.
 
-**Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene).
+**Løsning, gjennomgangen (2026-12-11):**
+- **Bildene:** Kristian, ikke Ain, tok 55 bilder 11.12 kl. 07.28–07.55. De ligger i Drive-mappa «Grunnmur 2026 desember» (under «98 bilder»). Kristian oppga 54, men mappa har 55: 19 av østveggen, 12 av sydveggen, 12 av vestveggen, 8 av tverrmuren og 4 hjørner. Bildene er navngitt etter himmelretning, ikke `fot_1` … Han startet i hjørnet mot nordøst og gikk med sola. Det er ingen avmerket plan, så plasseringen langs veggene er anslått fra rekkefølgen og målebåndet langs svillen.
+- **Himmelretningene** følger beslutningsloggen (S11, `prosjektering/kjeller/avklaringer.md`): Nidelva i nord, Fjordgata i sør, Fjordgata 28 i øst (akse G), Fjordgata 32 i vest (akse A). På K-tegningene står nord til venstre og øst øverst.
 
-**Berørte filer:** `leveranser/2026-12-10_photo_instruction_wall_feet.md` (ny), `scripts/kjeller_tegninger.py` (K-104), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato K-104), `prosjektering/kjeller/tegninger/tegningsliste.md`
+  | Bildenavn | Mur i instruksen og på K-104 | Rekkefølge |
+  |---|---|---|
+  | Øst1–19 | 3, langveggen mot Fjordgata 28 | nord → sør |
+  | HjørneSørØst | østveggen mot sydveggen | |
+  | Sør1–12 | 4, sydveggen mot Fjordgata | øst → vest |
+  | HjørneSørVest | sydveggen mot vestveggen | |
+  | Vest1–12 | 2, langveggen mot Fjordgata 32 | sør → nord |
+  | HjørneNordVest | tverrmuren mot vestveggen | |
+  | Nord1–8 | 1, tverrmuren mot elva | vest → øst |
+  | HjørneNordØst | tverrmuren mot østveggen | |
+
+- **Metode:** alle bildene er sett. Tommestokken er lest av i originalene (HEIC) med `pillow-heif` i et midlertidig script utenfor repoet. Høyden er målt fra bakken til underkanten av svillen (ca. +2,75–2,90) eller til toppsteinen på sydveggen.
+- **Funn:** ingen fot er synlig. Ingen av antakelsene AN81–AN83 er motsagt, og `murfot.json` er ikke endret. Tre ting er nye:
+  - Inntil tverrmuren ligger overflaten 0,75–1,15 m over bunnen av gropa. Det er for det meste steinene som ble lagt langs foten i høst (AN23), så det er ikke vist at terrenget i E-23 er feil.
+  - Sydveggen er tørrmur av skifer mot gropa, og betongen ses bare øverst. AN83 bygget på ringmuren av betong, så grunnlaget er svakere.
+  - Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen.
+- **Ikke gjort:** steinene og jorda inntil muren er ikke ført inn i graveomfanget eller mengdene.
+
+**Tidsbruk, gjennomgangen:** 10:59–11:10 (klokkeslett fra `date`), mot estimert 40–60 min. I forkant gikk ca. 15 min med på å avklare kjøringen av bildeflyten og om henting fra Drive skulle være standard. Det er ikke regnet med.
+
+**Status:** ferdig.
+
+**Revidert 2026-12-11, etter at oppgaven var ferdig:** den første føringen tolket overflaten ved tverrmuren som terreng og skrev at den lå opptil ca. 1 m høyere enn E-23. Da byggherren spurte hva funnene påvirker, viste det seg at overflaten for det meste er steinene som ble lagt langs foten i høst (AN23). Det som er rettet:
+- notatet, AN81, AN82 og historikken (AN23 har fått en merknad)
+- setningen om «noen centimeter» mot muren i underlaget til befaringen 14.12 (se graveplan og snitt)
+- merknader på de åpne oppgavene som funnene påvirker: kontroll av graveplanen, understøpingen, prøvehullet og tennene ved veggene
+- raden for denne oppgaven i tabellen over avhengigheter
+
+**Tidsbruk, revisjonen:** spørsmålet om hva som påvirkes ca. 11:15–12:05, rettingen 12:09–12:10 (klokkeslett fra `date`).
+
+**Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene), T197.04 (underlaget til befaringen), T197.20, T197.23, T197.41, T197.65 (merknader).
+
+**Berørte filer:** `leveranser/2026-12-10_photo_instruction_wall_feet.md` (ny), `scripts/kjeller_tegninger.py` (K-104), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato K-104), `prosjektering/kjeller/tegninger/tegningsliste.md`. Gjennomgangen: `prosjektering/kjeller/notat_natursteinsmur.md` (avsnittet «Fotokontroll 2026-12-11»), `prosjektering/kjeller/antakelser.md` (AN81–AN83), `prosjektering/kjeller/kilder.md` (K139), `historikk.md`. Revisjonen: `prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, AN23 i `antakelser.md`, `TASKS.md` (graveplan og snitt, kontroll av graveplanen, understøpingen, prøvehullet, tennene ved veggene).
 
 ---
 
@@ -9084,6 +9126,8 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 **Kobling:** T197.28 (foten av murene), T197.62 (tann A), T197.23 (understøping).
 
+
+**Merknad 2026-12-11 (fotokontrollen av murfoten):** forslag 2 (understøpingen av sydveggen ned til +0,35 som første tann) gjelder en tørrmur av skifer, ikke en ringmur av betong. Tallene for foten er uendret.
 ---
 
 ### T197.66 `[x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
@@ -9151,7 +9195,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 ### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 
-**Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, som er flyttet hit fra `../stotte` og oversatt til norsk. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
+**Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`. En norsk kopi lå i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` til 2026-12-11, da den ble fjernet. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
 
 **Mål:** Den økonomiske delen av hver sluttrapport skal forklare kostnadene ut fra ordningens formål på en måte som er overbevisende og lett å forstå. Kostnadene skal vurderes kritisk. Hovedregelen er at svake poster heller tas ut enn at forklaringene strekkes, så lenge dekningen holder uten dem.
 
@@ -9205,7 +9249,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 - Endringene er noen hundre kroner per ordning (MVA på vanngebyrer og reisefaktura). Ingen vurderinger er endret.
 - Tallene i arbeidsdokumentet er oppdatert.
-- `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` er erstattet med den nye versjonen fra `../stotte`.
+- `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` er erstattet med den nye versjonen fra `../stotte`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`.)
 - Den nye forklaringsfila har fortsatt to feil: SAAHA 1822/1823 beskrives som lagerleie, og brannrådgivningen for UNI ligger fortsatt på HRP 146510.
 - Estimat: ca. 5 min. Tidsbruk: ca. 2 min (11:57–11:59).
 - Steg 1–4 i første runde (03.12) ble ikke tidtatt. Arbeidet ble avbrutt av statusmeldinger i chatten.
@@ -9240,7 +9284,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Alle beslutninger om kostnadene er tatt. De står i `stotte/2026-12-03_okonomigjennomgang.md`, kapittel 6 og 7.1.
 - Formen er bestemt. Kulturminnefondet får webskjemaet i søknadssenteret, med egen task. De andre ordningene får én kostnadsredegjørelse hver, etter kapittel 5 i `stotte/2026-12-09_okonomirapportering_krav_og_form.md`.
 - Kostnadsredegjørelsene venter på regnskapsoppsettet brukeren arbeider med.
-- Kostnadsfordelingen per 09.12 er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. Fila har fortsatt to formuleringer som ikke stemmer med beslutningene:
+- Kostnadsfordelingen per 09.12 er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`.) Fila har fortsatt to formuleringer som ikke stemmer med beslutningene:
   - SAAHA 1822/1823 står som «lagerleie».
   - Brannrådgivningen for UNI står som en antakelse om HRP 146510.
 
@@ -9259,7 +9303,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
   - Byantikvaren krever en EHF-faktura til Trondheim kommune (TK-org.kode 525000) med anmodningen.
   - UNI bør ikke be om utbetaling før omdisponeringen er innvilget.
   - Fem avklaringer står i kapittel 6.
-- Den reviderte beregningen ligger i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12).
+- Den reviderte beregningen ligger i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`. Kopien i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12) er fjernet 2026-12-11.
 - Estimat: 10–15 min. Tidsbruk: 14:14–14:17 etter klokka (`date`).
 - Svar fra brukeren samme dag:
   - Redegjørelsene sendes når desember er bokført.
@@ -9293,7 +9337,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Tidsbruk: 15:29–15:33.
 - Estimat: ca. 2 min. Tidsbruk: 15:24–15:26.
 
-**Berørte filer:** `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`, `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md` (KMF endret 2026-12-09), `bakgrunn/stotte/`, `stotte/README.md`
+**Berørte filer:** `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (fjernet 2026-12-11), `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md` (KMF endret 2026-12-09), `bakgrunn/stotte/`, `stotte/README.md`
 
 **Kobling:** T193 (Byantikvaren), T194 (Kulturminnefondet), T195 (UNI)
 
@@ -9753,6 +9797,40 @@ Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten
   - Når svarene er inne: lese regnearket, sammenligne vurderingene til Kristian og Ole Morten med prosjektets anslag, og oppsummere hvilke stokker som skal demonteres og hva de kan brukes til (N/O/K).
   - Uavklart: datokolonnen i regnearket er tekst.
 - **Utsnittene uten Drive-lenke** (`0457_…`, `0459_…`, `0461_…`): disse 3 utsnittene ble laget etter at mappa var lastet opp. Byggherren har bestemt at de ikke lastes opp (2026-12-08). De tre radene lenker til en lokal fil, og ingen av dem har original på Drive.
+
+**Nye bilder av stokkene i kjelleren (2026-12-11):**
+
+- **Bestilling (byggherren):** de nye bildene av stokker gjennomgås og beskjæres. Regnearket som Kristian og Ole Morten fyller ut, oppdateres. De nye beskårne bildene skal være enkle å laste opp til samme mappe på Drive som de gamle (`stokker_crop`).
+- **Bildene:** 73 bilder i Drive-mappa «Grunnmurstokker 2026 Desember», tatt av Kristian 11.12 og hentet med `score_all.py`. 63 er merket med tømmer, men alle 73 viser stokker og tas med.
+  - Hvert bilde viser enden av én stokk, noen få viser to, med målebånd over enden.
+  - Kristian har skrevet stokkens nummer, diameter og tilstand i filnavnet. Eksempler: `IMG_6771_Ø1_180mm_fukt`, `IMG_6826_Pillar32_360mm_kort_skadet`, `IMG_6831_N1_230mm_behold`. Serien har Ø1–54, N1–10 og stokker ved søylene 31, 32, 33, 35 og 51.
+  - Fem filnavn er uklare: `IMG_6809_Ø29` (trolig Ø39, Ø29 finnes fra før), `IMG_6819_Ø49` (uten mål), `IMG_6839_N9_190` (uten enhet), `IMG_6840_N210` (trolig N8 eller N2, 210 mm) og N5 og N8 som mangler.
+- **Ikke med:** 48 av bildene av murfoten (11.12) er også merket med tømmer. De viser svillen og stokkendene der de ligger, og de samme stokkene er fotografert hver for seg i serien over. Tas med bare hvis byggherren vil.
+- **Plan:**
+  1. Én rad per stokk per bilde i `stokker.json`, med `nr` fra 2018. `temp/stokker/kandidater.csv` endres ikke, så de gamle numrene står fast.
+  2. Beskjæringsboks rundt stokkenden med målebåndet, satt på originalen.
+  3. Prosjektets kolonner: diameteren fra Kristians filnavn, med en kommentar om at målet er Kristians og om nummeret og tilstanden (fukt, kort, skadet, behold). Demonteres og ombruk anslås som før.
+  4. `crop` og `csv` som før. I tillegg en egen CSV med bare de nye radene, som kan limes inn nederst i regnearket uten å røre svarene som allerede er fylt inn. Hele CSV-en importeres ikke på nytt.
+  5. De nye beskårne bildene kopieres også til en egen mappe i `temp/`, så byggherren kan dra hele mappa inn i `stokker_crop` på Drive. Deretter kjøres `crop-ids`, som krever tillatelse til Drive.
+- **Estimat:** 35–50 min. Boksene og anslagene for 73 bilder tar 25–40, CSV-ene og opplastingsmappa ca. 10.
+- **Byggherrens valg (2026-12-11):** bildene av murfoten tas ikke med. Kristians mål føres i prosjektets kolonne med en kommentar, og hans egne kolonner står tomme.
+- **Utført (2026-12-11):**
+  - **Radene:** alle 73 bildene er gjennomgått på kontaktark med rutenett, og 73 rader er lagt til i `stokker.json` (`nr` 2018–2090).
+    - Demonteres: 69 «usikker» og 4 «nei» (der Kristian skriver «behold»).
+    - Ombruk: 56 N, 16 O og 1 K.
+    - Diameteren er Kristians mål fra filnavnet. Ø49 har ikke mål og er ikke anslått.
+    - Bildene med to stokker og de uklare filnavnene står i kommentaren.
+  - **Utsnittene:** alle 73 er beskåret til `temp/stokker_crop/` og kontrollert på kontaktark. Ø54 er uskarpt, og på N9 ses enden dårlig. Begge deler står i kommentaren.
+  - **Opplastingsmappa:** utsnittene er kopiert til `temp/stokker_crop_nye_2026-12-11/` (73 filer). Den kan dras rett inn i `stokker_crop` på Drive.
+  - **CSV-en:** `stokker_bilder.csv` har nå 2 230 rader. De nye radene alene står i `temp/stokker/nye_rader_2026-12-11.csv`, foreløpig med lokale lenker til utsnittene.
+  - **Scriptet:** `scripts/stokker_bilder.py` har fått `crop --from-nr N --copy-to DIR` og `csv --from-nr N --out FIL` for nye runder. `prosjektering/ombruk/README.md` og `docs/referanse.md` er oppdatert.
+- **Tidsbruk:** 12:40–12:44 (klokkeslett fra `date`), mot estimert 35–50 min. Kartleggingen og planen før byggherren sa ja tok ca. 12:16–12:30.
+- **Opplastet og koblet (2026-12-11):**
+  - Byggherren lastet opp de 73 utsnittene til `stokker_crop` på Drive (https://drive.google.com/drive/u/1/folders/1Gi_Ll9XWAlUKsFf8-4nQ-5wWq7kHYznV).
+  - `crop-ids` fant alle 73 og førte inn `crop_drive_id`. De tre som mangler, er de gamle utsnittene som byggherren 08.12 bestemte at ikke skulle lastes opp.
+  - `temp/stokker/nye_rader_2026-12-11.csv` er laget på nytt med Drive-lenker og har ingen lokale lenker.
+- **Regnearket oppdatert (2026-12-11):** byggherren erstattet arket i Google Sheets-regnearket med hele `stokker_bilder.csv` (2 230 rader), i stedet for å lime inn de nye radene. Det var ingen svar fra Kristian eller Ole Morten i arket, så ingenting gikk tapt. Fristen deres var 11.12.2026, og ingen av dem hadde svart da.
+- **Gjenstår:** Kristian og Ole Morten fyller ut kolonnene sine, også for de nye radene (nr. 2018–2090). Deretter leses arket og sammenlignes med prosjektets anslag (se «Regnearket og instruksen»).
 
 **Tall nå:** `stokker_bilder.csv` har 2 157 rader fra 1 111 bilder. `temp/stokker_crop/` har 2 074 beskårne bilder (2 071 på Drive), og 83 rader lenker til originalen. `stokker.json` har 3 309 rader, hvorav 1 152 er merket `fjernet`.
 
@@ -10236,7 +10314,7 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 
 **Bakgrunn:** Økonomirapportene skal begrunne kostnadene for hver ordning. Kulturminnefondet krever timelister for dugnaden. Enova krever timeoversikter som viser hvem som har gjort hvilke oppgaver, dato, timer og sats. I dag finnes ingen samlet oversikt som kobler timene og fakturaene til aktivitetene:
 
-- Rapporten fra `../stotte` (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12)) gir timene per person og ordning, men ikke når de ble brukt.
+- Rapporten fra `../stotte` (`../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`) gir timene per person og ordning, men ikke når de ble brukt.
 - Aktivitetene står spredt i sluttrapportene, `historikk.md`, møtereferatene, arbeidsøktloggene, mannskapslisten og bildedatoene.
 
 **Mål:** én annoteringsfil per ordning i `stotte/aktivitet/`, med så grov gruppering som kravene tillater, så brukeren kan kommentere hva tiden ble brukt til.
@@ -10372,8 +10450,7 @@ Prosjektperioden slutter 31.12.2026. Sluttrapporten skal være sendt senest 31.0
   - SAAHA beskrives med innholdet i arbeidet, ikke som «arkitektarbeid»
   - driftstjenestene er en del av rehabiliteringen
   - KMTE er leie av utstyr og innleid ekspertbistand
-- **Tallene:** den reviderte beregningen fra `../stotte` av 09.12, kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. Hvis den er erstattet i `../stotte`, gjelder den nyeste.
-  - Kostnader 2 499 976: dugnad 2 631,5 t = 921 025, Markos lønn 357 t = 136 867, fakturaer 1 442 084.
+- **Tallene:** beregningen i `../stotte`, som er master: `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` og prosjektregnskapet `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`. Tallene kopieres ikke hit. Det som gjelder, er det som står i stotte. Versjonen 2026-12-11 gir kostnader 2 499 975 og tilskudd 749 993.
   - Tilskudd 749 993.
 - **Aktivitetsoversikten:** `stotte/aktivitet/kmf_timer.csv` og `kmf_fakturaer.csv`, med brukerens annoteringer når de finnes. Dette er dugnadslisten og grunnlaget for kostnadsvedlegget.
 - **Bilder:** de 22 bildene i sluttrapporten ligger i `bilder/`. Arkivet med originaler er `temp/bilder/extracted/`, og de nedskalerte bildene ligger i `temp/bilder/processed/`. Scorene står i `data/scores_total.csv`, men de er bare informasjon og ikke et filter. Metoden for bildeutvalg står under bildedeloppgaven for Kulturminnefondets sluttrapport i `TASKS.md`.
@@ -10503,7 +10580,7 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - **Kommentar til regnskap:** forklarer perioden, MVA, at budsjettet er fordelt på postene med samme sum, dugnad og lønn, hva kjøp av tjenester og diverse kostnader er, og at andre tilskudd er den delen som ligger på de samme kostnadene.
 - **Regnskap og revisjon:** daglig leder, med forretningsadressen fra Enhetsregisteret (Beddingen 8, 7042 Trondheim, slått opp 10.12.2026). Det lastes ikke opp noen revisjonsberetning.
   - **Rettet 2026-12-10:** Hjelpeteksten i skjemaet sier: «For tilsagn over kr. 250 000 skal sluttregnskap være revisorbekreftet.» Sluttregnskapet må derfor bekreftes av revisor.
-  - Feltet har nå revisor Magnus (etternavn mangler), Revisjonsselskapet Varder AS, Henrik Ibsens gate 60A, 0255 Oslo.
+  - Feltet har nå revisor Karolina Alvera, senior revisor / statsautorisert revisor hos Varder (brukeren, 2026-12-11), Revisjonsselskapet Varder AS, Henrik Ibsens gate 60A, 0255 Oslo.
   - Revisors bekreftelse skal lastes opp under «Revisjonsberetning».
   - Kravdokumentet i `stotte/2026-12-09_okonomirapportering_krav_og_form.md` er rettet.
   - **Gjenstår:** bestille bekreftelse fra Varder når prosjektregnskapet i stotte er rettet.
@@ -10519,13 +10596,55 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
     - Det bes om 749 993, som er 30 % av de dokumenterte kostnadene på 2 499 976. Egne midler blir da 335 607, som i stotte.
     - Kommentaren til regnskap forklarer avrundingen.
 
-**Gjenstår (vedleggene, mappe 5 og 6 i `temp/kmf_opplasting/`, som er opprettet tomme):**
+**Gjenstår (vedleggene til kostnader og finansiering):** Mappe 5 og 6 i `temp/kmf_opplasting/` ble fjernet 2026-12-11. Vedleggene lastes opp fra der de ligger (`../stotte`, Tripletex og Drive). «Vedlegg til finansiering» står tomt (brukeren, 2026-12-11), og tilsagnsbrevene sendes bare hvis Kulturminnefondet ber om dem.
 
 - **Prosjektregnskapet fra stotte**, med fakturaoversikt, timeliste og dugnadsliste. Det legges inn når stotte har rettet fakturanumrene, beskrivelsene på timelisterader og org.nr.
 - **Fakturakopiene fra Tripletex**, samlet i én eller noen få PDF-er, fordi skjemaet har en grense på 100 vedlegg.
 - **Bekreftelsene på de andre tilskuddene** (Byantikvaren, UNI, Enova to ganger og SkatteFUNN). Originalene ligger på Drive, og det krever tillatelse å hente dem.
 
 **Tidsbruk:** 12:54–12:56 etter klokka, ca. 2 min. Det er urimelig kort for arbeidet, så klokka er trolig upålitelig, som i første del av oppgaven.
+
+**Oppdatert 2026-12-11 etter tilbakemelding fra `../stotte`:** Eiendomsskatt og fakturagebyr på kommunens fakturaer og én strømfaktura regnes ikke lenger som prosjektkostnader i stotte (stotte, oppgave T544). Tallene over fra 10.12 er derfor utdatert.
+
+- **Nye tall** (prosjektregnskapet i stotte, utarbeidet 11.12):
+  - dokumenterte kostnader 2 499 975
+  - egne midler 334 361
+  - offentlige tilskudd 480 877, der Byantikvaren er 186 565
+  - privat andel 50,8 %
+- **Uendret:** tilskuddet (749 993), kostnadsradene i hele kroner og totalen i skjemaet (2 500 151).
+- **Leveransen er oppdatert.** Brukeren er bedt om å rette «Egenkapital og egne midler» og «Mottatt: Byantikvaren» i nettskjemaet.
+- **Varianten med delrapport 1 er tatt ut**, fordi brukeren har nullstilt delrapport 1 i skjemaet.
+- **Kopier fjernet:** Kopiene av stotte-dokumentet (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` og `temp/kodeworks_eiendom_fakturaer_og_timer_2026-12-09.md`) er slettet. Henvisningene peker nå til masteren `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`, i `TASKS.md`, `stotte/README.md`, `stotte/2026-12-03_okonomigjennomgang.md` og `stotte/2026-12-09_okonomirapportering_krav_og_form.md`. Eldre oppføringer i `historikk.md` er ikke endret.
+- **Tidsbruk:** 12:02–12:04, ca. 2 min etter klokka. Planleggingen før det skjedde i chatten.
+
+**Revisorpakken (2026-12-11, etter bestilling fra `../stotte`, der oppgaven er T536.1):**
+
+- **`leveranser/2026-12-11_kmf_revisorpakke.md`** er laget, og PDF-en av den ligger i pakken. Den beskriver for revisor:
+  - hva som skal bekreftes
+  - Kulturminnefondets krav, ordrett fra nettskjemaet og fra forskriften § 17 (den ordrette teksten ligger i `../stotte/background/laws/no/forskrift_kulturminnefond.md`)
+  - hva uttalelsen må inneholde
+  - type oppdrag
+  - fristen
+  - innholdet i pakken
+
+  Den har også et sammendrag av grunnlaget for tilskuddet, laget fra avskriftene: søknaden, tilsagnet, de utsatte fristene, omdisponeringen og den utsatte fristen 02.07.2026. Brukeren har bestemt at avskriftene brukes i stedet for originalene. Dokumentet foreskriver ikke kontrollhandlinger.
+- **`temp/kmf_revisorpakke/`** (ikke i git) inneholder:
+  - `2026-12-11_kmf_revisorpakke.pdf`
+  - `kmf_prosjektregnskap.pdf` og `.xlsx`, kopiert fra `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/` (11.12 kl. 13:11). Mappa er det eneste stedet de er kopiert til.
+  - `2026-11-30_kmf_sluttrapport.pdf`
+- **Aktivitetslisten:** Setningen «Timene i desember er planlagte.» er fjernet fra de fem radene for desember 2026 i `stotte/aktivitet/kmf_timer.csv` og fra kilden `stotte/aktivitet/forslag.json`. Timene er ført og lønnet.
+- **Tidsbruk:** 13:27–13:29 etter klokka.
+- **Rettet samme dag:** PDF-en sendes som vedlegg, så den kan ikke vise til stier i repoene. Tabellen over avskriftene er erstattet med en liste over dokumentene. Oversikten over kravene og hvor de er dokumentert (fra `../stotte/docs/report_templates/kulturminnefondet/revisor_kontroller.md`) står nå som et eget avsnitt i dokumentet, uten interne henvisninger. PDF-en er bygd på nytt.
+- **Vedtakene 02.07.2026 lagt til samme dag:**
+  - Brukeren la originalene i `temp/`: `Søknad_om_omdisponering_innvilget.pdf` og `Søknad_om_utsatt_frist_innvliget.pdf`. De lå ikke på Drive (fillista fra 11.12).
+  - De er konvertert til `bakgrunn/stotte/kmf/2026-07-02_kmf_omdisponering_innvilget.md` og `bakgrunn/stotte/kmf/2026-07-02_kmf_utsatt_frist_innvilget.md`.
+  - PDF-ene er lagt i revisorpakken og står i innholdslisten.
+  - Sitatet fra omdisponeringen i dokumentet til revisor er rettet til originalens ordlyd («2500000,-»).
+  - Fra Drive (fillista 11.12) kan tilsagnsbrevet, søknaden, budsjettregnearket og finansieringsplanen hentes til pakken ved behov. De ligger i `Søknader/Støtte/Kulturminnefondet/Kulturminnefondet 1/`.
+  - **Tilsagnsbrevet er lagt til samme dag:**
+    - `kulturminnefondet1_tilsagnsbrev.pdf` ble hentet fra Drive med `drive_fetch.py --select` til `temp/drive_fjordgata30/` og lagt i pakken.
+    - Sitatet i dokumentet til revisor er rettet til originalens ordlyd.
+    - Søknadsdatoen 22.01.2024 er tatt med, fra tilsagnsbrevet.
 
 ### T212.04 `[~]` Spørreskjemaet
 

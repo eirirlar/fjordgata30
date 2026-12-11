@@ -33,6 +33,8 @@ De beskårne bildene ligger i `temp/stokker_crop/`, ikke i git. Byggherren laste
 uv run scripts/stokker_bilder.py candidates [--from 2026-10-01]   # kandidater og kontaktark i temp/stokker/
 uv run scripts/stokker_bilder.py crop                             # beskårne bilder i temp/stokker_crop/
 uv run scripts/stokker_bilder.py csv                              # stokker_bilder.csv
+uv run scripts/stokker_bilder.py crop --from-nr N --copy-to DIR   # ny runde: utsnittene fra nr N også i en egen mappe
+uv run scripts/stokker_bilder.py csv --from-nr N --out FIL        # ny runde: bare radene fra nr N, til å lime inn i arket
 uv run scripts/stokker_bilder.py duplicates                       # dubletter.csv
 uv run scripts/stokker_bilder.py trash-duplicates [--dry-run]    # vurderte dubletter i papirkurven (skrivetoken)
 ```
@@ -41,6 +43,7 @@ uv run scripts/stokker_bilder.py trash-duplicates [--dry-run]    # vurderte dubl
 - **Originalene** leses fra `temp/bilder/extracted/` (lastet ned av `score_all.py`), ikke fra de nedskalerte bildene i `processed/`.
 - **Drive-lenkene til originalene** kommer fra `temp/bilder/.drive_sync.json`.
 - **Når de beskårne bildene er lastet opp** (mappa `stokker_crop` på Drive, utenfor bilder1 og bilder2): `uv run scripts/stokker_bilder.py crop-ids <mappelenke>` fører Drive-ID-ene inn som `crop_drive_id` etter filnavn og lager CSV-en på nytt. Den krever tillatelse til Drive.
+- **En ny runde med bilder** etter at regnearket er tatt i bruk, legges til med `nr` etter det høyeste som finnes, så de gamle numrene står fast. `crop --copy-to` legger utsnittene i en egen mappe, som byggherren drar inn i `stokker_crop` på Drive. Deretter kjøres `crop-ids`, og `csv --from-nr N --out FIL` gir radene som limes inn nederst i arket. Arket importeres ikke på nytt, fordi svarene fra Kristian og Ole Morten da ville forsvinne.
 - **Rader uten original på Drive** beskjæres alltid, også når utsnittet dekker nesten hele bildet, så de får et bilde å lenke til.
 
 ## Utvalget (2026-12-07, andre runde)
@@ -75,3 +78,15 @@ Kolonnene er `gruppe`, `behold` (ja for den første, ellers «slett?»), `drive`
   - 84 rader i `stokker.json` lenket til en slik kopi. Lenken er flyttet til kopien som beholdes, og ingen rader er fjernet.
   - Ingen bilder stod dobbelt i stokker-CSV-en.
 - **Bilder fra samme tidspunkt er ikke sikre dubletter.** Det er serie- eller HDR-bilder som kan være ulike, og de må ses på før de slettes. Etter at kopiene ble tatt ut, har `dubletter.csv` 2 100 rader, hvorav 1 073 «slett?».
+
+## Ny runde 2026-12-11: stokkene i kjelleren
+
+- **Bildene:** Kristians 73 bilder i «Grunnmurstokker 2026 Desember» (11.12.2026). Hvert bilde viser endeflaten av én stokk med målebånd. Kristian har skrevet nummeret (Ø1–54, N1–10, og «Pillar» med søylenummer), diameteren i mm og tilstanden (fukt, kort, skadet, behold) i filnavnet.
+- **Radene:** `nr` 2018–2090, én rad per bilde. Der målebåndet går over to stokker, gjelder raden den som er målt, og kommentaren sier hvilket bilde den andre har.
+- **Prosjektets kolonner:**
+  - **Diameter:** Kristians mål fra filnavnet, og kommentaren sier at det er hans mål. Kristians egne kolonner står tomme.
+  - **Demonteres:** «nei» der han skriver «behold», ellers «usikker».
+  - **Ombruk:** N, men O når stokken er kort eller under 18 cm, og K når den er kort og skadet.
+  - **Uklare filnavn:** står i kommentaren (to bilder med Ø29, Ø49 uten mål, «N210», «N9_190» uten enhet).
+- **Ikke med:** bildene av murfoten fra samme dag. De viser de samme stokkene der de ligger.
+- **Resultat:** `stokker_bilder.csv` har 2 230 rader. Utsnittene for opplasting ligger i `temp/stokker_crop_nye_2026-12-11/` (73 filer).

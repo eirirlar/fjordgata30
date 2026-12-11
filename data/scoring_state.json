@@ -1,10 +1,10 @@
 {
   "calibrate_combined": {
     "files": {
-      "scores_auto.csv": "541fc6e316c71f6fb8713ae37c0b8274791bb2556206b1199c65e47f89712407",
-      "scores_clip.csv": "e61d725300fd99afe78704cfbed16a9a6da91cbdd04de9c5b966f1857a898faf",
+      "scores_auto.csv": "810735d136c55adba1abdd8486d76fe173896eafbb33caa0dca67d63c41e0f91",
+      "scores_clip.csv": "45dbe10b1c1ce04c678c85216c293673906afa785152d1ef3fc3c8ae9b2db7e7",
       "scores_manual.csv": "2b174ef9d28cde726b04a3ae484c7dde459ecaf53a06a365bd87d2188e4381a2",
-      "weights_combined.json": "6e2f6f7b3c733a0daa9b0e07e092bd861a67072a65d4723b0da0b215a21affa7"
+      "weights_combined.json": "36f4785daf9224eb7ac7656ed25d168536b4a7272ab0d8f7217cee9d8bf4019b"
     },
     "params": {
       "alpha": 100.0
@@ -12,13 +12,13 @@
   },
   "build_scores": {
     "files": {
-      "scores_auto.csv": "541fc6e316c71f6fb8713ae37c0b8274791bb2556206b1199c65e47f89712407",
-      "scores_clip.csv": "e61d725300fd99afe78704cfbed16a9a6da91cbdd04de9c5b966f1857a898faf",
+      "scores_auto.csv": "810735d136c55adba1abdd8486d76fe173896eafbb33caa0dca67d63c41e0f91",
+      "scores_clip.csv": "45dbe10b1c1ce04c678c85216c293673906afa785152d1ef3fc3c8ae9b2db7e7",
       "scores_manual.csv": "2b174ef9d28cde726b04a3ae484c7dde459ecaf53a06a365bd87d2188e4381a2",
-      "weights_auto.json": "97507721542ee69f12cb6aca8ecbc282fc792ff62671f70d06aa59931150666e",
-      "weights_tags.json": "bef6a5c008466b14e9dc8208d18b1c7be6720f560ddfd00af6680958b33b8cd8",
-      "weights_combined.json": "6e2f6f7b3c733a0daa9b0e07e092bd861a67072a65d4723b0da0b215a21affa7",
-      "scores_total.csv": "ccc0fd75a069e8dc21ed79c464c76bdb0549c434e1967e68d4c2c02a636911f9"
+      "weights_auto.json": "4a8b603ff446700641ef2fec73f88fa2a8df668baa068c5e6c0ebe757547bb4a",
+      "weights_tags.json": "b8de136cc80efa5cd3f34b15a4ebc59e1baa210fff2c144e226d0eb2c1b21e88",
+      "weights_combined.json": "36f4785daf9224eb7ac7656ed25d168536b4a7272ab0d8f7217cee9d8bf4019b",
+      "scores_total.csv": "cbe0ab0d45c027c2fb5de2bef7f0dd1509e7c6d9bacc6c0bd23e74fd1e7a3f43"
     }
   }
 }
