@@ -39,7 +39,7 @@ Den første forklaringen passer med flest kilder, men ingen kilde viser murens b
 - Gravingen går fram til **innsiden av muren ved v = 19,45**, der E-16 har den nye kjellerveggen. Det gjelder i begge forklaringene, fordi E-16 er gjeldende rammesøknadstegning og fordi kjellerveggen skal støpes mot muren (ISY 05.2).
 - Området mellom E-16-linja og yttersiden fra IFC er tegnet som «natursteinsmur, bredde usikker».
 - Murens fot er ikke kjent. Ole Morten regner med at fundamentet til muren mot elva går like dypt innover, og at det er steinmur helt inn mot gata (statusmøte 24.11).
-- Langveggene mot Fjordgata 28 og 32 er også natursteinsmur. I vest er det en betongvegg fra 1983 på innsiden (beskrivelse -001, bilde). ISY 05.2 gjelder yttervegger mot natursteinsmur.
+- Langveggene mot Fjordgata 28 og 32 er også natursteinsmur. I vest er det en betongvegg fra 1983 på innsiden (beskrivelse -001, bilde). Bildene fra 2026-12-11 viser den bare på den sørlige delen (avsnittet «Fotokontroll 2026-12-11»). ISY 05.2 gjelder yttervegger mot natursteinsmur.
 
 **I akse E–G** fortsetter kjelleren på E-16 forbi murlinja til ca. akse 3 (lagerceller og sjakt, vegg ved v = 23,92), og trappegangen ligger utenfor der. Kjelleren krysser altså muren i denne delen. Det stemmer med at muren skal plukkes ned i trappesonen (statusmøte 20.10) og med vedlegget om natursteinsmuren (01.05.2026, redusert høyde på deler av muren). Terrenget her ligger under bunnen av gropa, så det blir ikke graving i masser, men muren må demonteres på ca. 5,3 m lengde. Det berører Riksantikvarens vurdering og er tatt med som en egen sone i graveplanen.
 

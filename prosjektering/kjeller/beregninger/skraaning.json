@@ -18,9 +18,9 @@
       21.6
     ],
     "topp": 2.9,
-    "fot": 0.3,
+    "fot": 0.49,
     "tyngde": 20.0,
-    "kilde": "AN11, AN12 (natursteinsmur ca. 2,1 m bred, fot antatt +0,3, topp +2,90)"
+    "kilde": "AN11 (natursteinsmur ca. 2,1 m bred), AN12 (topp +2,90), AN81 (fot antatt ca. +0,49, midtverdien i murfot.json; erstattet +0,3 etter AN12 2026-12-11). Foten brukes bare i figuren: vekten av muren regnes fra toppen ned til terrenget."
   },
   "laster": {
     "fil_laster": "laster_resultat.json",

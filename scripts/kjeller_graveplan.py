@@ -7,7 +7,8 @@ Excavation plan (K-400) and sections (K-401 long, K-402 cross) for the new basem
 Fjordgata 30, plus excavation volumes.
 
 All input numbers live in prosjektering/kjeller/tegninger/graveplan_grunnlag.json, each with
-its source. Coordinates: u along grid A->G (A = 0), v along grid 9->1 (grid 9 = 0 at
+its source, except the estimated wall feet, which are read from
+prosjektering/kjeller/beregninger/murfot.json (AN81-AN83). Coordinates: u along grid A->G (A = 0), v along grid 9->1 (grid 9 = 0 at
 Fjordgata, grid 1 = 31.7 at the river). Levels in NN2000.
 
 Writes SVG and PNG for each sheet (no PDF until the owner asks for it) to prosjektering/kjeller/tegninger/ and the computed
@@ -30,6 +31,7 @@ import numpy as np  # noqa: E402
 from matplotlib.patches import Circle, Polygon, Rectangle  # noqa: E402
 
 DEFAULT_DATA = Path("prosjektering/kjeller/tegninger/graveplan_grunnlag.json")
+WALL_FEET = Path("prosjektering/kjeller/beregninger/murfot.json")  # estimated wall feet (AN81-AN83)
 SHEET_W, SHEET_H = 420.0, 297.0  # A3 landscape, mm
 
 RED = "#c0392b"
@@ -51,6 +53,16 @@ def fmt(x: float, nd: int = 2) -> str:
 
 def kote(z: float) -> str:
     return ("+" if z >= 0 else "") + fmt(z)
+
+
+def wall_feet() -> dict:
+    """Middle estimates of the wall feet from murfot.json: river wall (AN81), south wall (AN83),
+    and the long walls as depth below terrain, capped (AN82)."""
+    mf = json.loads(WALL_FEET.read_text(encoding="utf-8"))
+    tw, lw = mf["tverrmur"], mf["langvegger"]
+    return {"tverrmur": round(tw["terreng_utside"] - tw["fot_under_terreng_utside_m"][1], 2),
+            "sydvegg": mf["sydvegg"]["fot"][1],
+            "langvegg_cap": lw["terreng_maks"], "langvegg_under_terreng": lw["fot_under_terreng_m"][1]}
 
 
 # ---------------------------------------------------------------------------------------
@@ -423,6 +435,7 @@ def draw_long(d, res, date, out: Path):
     t23 = Terrain(d["terreng_e23"]["punkter"])
     t25 = Terrain(d["terreng_e25"]["punkter"])
     m, n = d["murer"], d["nivaaer"]
+    feet = wall_feet()
 
     def panel(S, V_LEFT, V_RIGHT, Z_LOW, Z_HIGH, X0, Y0, title, detail=False):
         def P(v, z):
@@ -488,18 +501,21 @@ def draw_long(d, res, date, out: Path):
         # stone wall (two interpretations)
         l16, vo = m["e16_murlinje"]["v"], m["mur_ytterside_v"]["v"]
         zt = m["mur_topp_z"]["z"]
-        poly([(nw[1], zt), (vo, zt), (vo, 0.3), (nw[1], 0.3)], facecolor="#f2d0cb", edgecolor=RED, lw=0.5,
+        zf = feet["tverrmur"]
+        poly([(nw[1], zt), (vo, zt), (vo, zf), (nw[1], zf)], facecolor="#f2d0cb", edgecolor=RED, lw=0.5,
              hatch="....")
-        ax.plot([P(vo, 0)[0], P(nw[1], 0)[0]], [P(0, 0.3)[1]] * 2, color="white", lw=1.2)
-        ax.plot([P(vo, 0)[0], P(nw[1], 0)[0]], [P(0, 0.3)[1]] * 2, color=RED, lw=0.5, ls=":")
+        ax.plot([P(vo, 0)[0], P(nw[1], 0)[0]], [P(0, zf)[1]] * 2, color="white", lw=1.2)
+        ax.plot([P(vo, 0)[0], P(nw[1], 0)[0]], [P(0, zf)[1]] * 2, color=RED, lw=0.5, ls=":")
         for v in l16:
-            ax.plot([P(v, 0)[0]] * 2, [P(0, 0.3)[1], P(0, zt)[1]], color=RED, lw=0.5, ls=(0, (4, 2)))
-        ax.text(*P((nw[1] + vo) / 2, 1.6), "Natursteinsmur\nfot ukjent", fontsize=4.6 if not detail else 6,
-                ha="center", va="center", color=RED)
-        # south wall (Fjordgata)
-        poly([(0.13, 0.3 + 2.4), (0.45, 2.7), (0.45, n["etasje1_eksisterende"]["z"]),
-              (0.13, n["etasje1_eksisterende"]["z"])], facecolor="#555555")
-        ax.plot([P(0.13, 0)[0], P(0.45, 0)[0]], [P(0, 2.7)[1]] * 2, color="white", lw=0.8)
+            ax.plot([P(v, 0)[0]] * 2, [P(0, zf)[1], P(0, zt)[1]], color=RED, lw=0.5, ls=(0, (4, 2)))
+        ax.text(*P((nw[1] + vo) / 2, 1.6), f"Natursteinsmur\nfot antatt\nca. {kote(zf)} (AN81)",
+                fontsize=4.6 if not detail else 6, ha="center", va="center", color=RED)
+        # south wall (Fjordgata): slate dry-stone wall, concrete only at the top (K139), foot estimated (AN83)
+        zs, z1 = feet["sydvegg"], n["etasje1_eksisterende"]["z"]
+        poly([(0.13, zs), (0.45, zs), (0.45, z1 - 0.4), (0.13, z1 - 0.4)], facecolor="#f2d0cb", edgecolor=RED,
+             lw=0.5, hatch="....")
+        poly([(0.13, z1 - 0.4), (0.45, z1 - 0.4), (0.45, z1), (0.13, z1)], facecolor="#555555")
+        ax.plot([P(0.13, 0)[0], P(0.45, 0)[0]], [P(0, zs)[1]] * 2, color=RED, lw=0.5, ls=":")
         # deck over the basement (planned) and crawl space deck
         poly([(-0.2, n["uk_dekke_planlagt"]["z"]), (vo, n["uk_dekke_planlagt"]["z"]),
               (vo, n["etasje1_planlagt"]["z"]), (-0.2, n["etasje1_planlagt"]["z"])], facecolor="#9e9e9e")
@@ -555,7 +571,7 @@ def draw_long(d, res, date, out: Path):
         ("▇", "#f6a66b", "Graveomfang ned til bunn grop"),
         ("—", RED, "Bunn grop med plate 0,70 m som såle; stiplet: ISY-løsningen (plate 0,45 m + fundamenter)"),
         ("▇", "#f6a66b", "Grøfter for tenner mot glidning under bunn grop (0,5 × 0,5 m, ca. 1,9 m avstand)"),
-        ("▒", RED, "Natursteinsmur: mellom E-16-linja og yttersiden fra IFC/E-25"),
+        ("▒", RED, "Tørrmur: natursteinsmuren mellom E-16-linja og yttersiden fra IFC/E-25, og sydveggen"),
         ("···", "#6a1b9a", "Gravenivå rapportert 24.11.2026 (ikke innmålt)"),
     ]
     for i, (sym, col, lab) in enumerate(leg):
@@ -564,7 +580,8 @@ def draw_long(d, res, date, out: Path):
     title_block(ax, "K-401", "Snitt langs med graveomfang", "se snitt", date, [
         "Snittet er tegnet uten overhøyde: øvre del i 1:100, detaljen i 1:50.",
         "Terreng: E-23 (eksisterende snitt A). Bunn grop fra gulv +1,70 (E-25), plate 0,70 m som såle, XPS og renseskikt. ISY-løsningen stiplet.",
-        "Natursteinsmuren: den røde linja i E-16 (ved akse 4) og yttersiden fra skanningen (IFC) er tegnet. Fot og bredde er ikke målt.",
+        "Natursteinsmuren: den røde linja i E-16 (ved akse 4) og yttersiden fra skanningen (IFC) er tegnet. Bredden er ikke målt.",
+        f"Foten er estimert, ikke sett: natursteinsmuren ca. {kote(feet['tverrmur'])} (AN81), sydveggen ca. {kote(feet['sydvegg'])} (AN83, tørrmur av skifer med betong øverst, K139).",
     ])
     save(fig, out / "K-401_snitt_langs")
 
@@ -614,16 +631,18 @@ def draw_cross(d, res, date, out: Path):
               (h["u"][0], lv["bunn_heisgrube"])], facecolor="#f6a66b", edgecolor=RED, lw=0.6, hatch="xx")
         ax.text(*P(sum(h["u"]) / 2, lv["bunn_heisgrube"] - 0.15), f"heisgrube (antatt)\nbunn {kote(lv['bunn_heisgrube'])}",
                 fontsize=5, ha="center", va="top")
-    # existing side walls: known part from IFC, foundation unknown
+    # existing side walls: part modelled in IFC, below it the stone wall down to the estimated foot (AN82)
+    feet = wall_feet()
+    zfl = round(min(zt, feet["langvegg_cap"]) - feet["langvegg_under_terreng"], 2)
     for u0, u1 in [(-0.05, uA), (uG, 17.62)]:
         poly([(u0, 2.95), (u1, 2.95), (u1, n["etasje1_eksisterende"]["z"]), (u0, n["etasje1_eksisterende"]["z"])],
              facecolor="#555555")
-        poly([(u0, lv["bunn_generelt"]), (u1, lv["bunn_generelt"]), (u1, 2.95), (u0, 2.95)], facecolor="white",
-             edgecolor="#555555", lw=0.5, ls="--")
-        ax.text(*P((u0 + u1) / 2, 2.0), "?", fontsize=8, ha="center", va="center")
+        poly([(u0, zfl), (u1, zfl), (u1, 2.95), (u0, 2.95)], facecolor="#f2d0cb", edgecolor=RED, lw=0.5,
+             hatch="....")
     ax.text(P(-0.8, 0)[0], P(0, 0.4)[1], "Fjordgata 32\n(vest)", fontsize=6, style="italic")
     ax.text(P(17.7, 0)[0], P(0, 0.4)[1], "Fjordgata 28\n(øst)", fontsize=6, style="italic")
-    ax.text(P(0.4, 0)[0], P(0, 3.4)[1], "eksisterende langvegg: natursteinsmur, i vest med betongvegg fra 1983 på innsiden\n(IFC modellerer fra +2,95); fot ukjent – understøping eller avstivning må forutsettes (B2)",
+    ax.text(P(0.4, 0)[0], P(0, 3.4)[1], f"eksisterende langvegg: natursteinsmur (IFC modellerer fra +2,95), fot antatt ca. {kote(zfl)} her (AN82);\n"
+            "i vest betongvegg fra 1983 på innsiden, sett bare i den sørlige delen (K139) – understøping eller avstivning må forutsettes (B2)",
             fontsize=5)
     # deck
     poly([(-0.05, n["uk_dekke_planlagt"]["z"]), (17.62, n["uk_dekke_planlagt"]["z"]), (17.62, n["etasje1_planlagt"]["z"]),
@@ -648,7 +667,7 @@ def draw_cross(d, res, date, out: Path):
     title_block(ax, "K-402", "Snitt tvers med graveomfang", "1:50", date, [
         "Terrenget på tvers er ikke kjent. Det er antatt vannrett med verdien fra snitt A (E-23). Fundamenter vist ved søylene fra IFC.",
         "Heisgruben er lagt etter E-16 med antatt dybde 1,2 m under gulv (heistype ikke valgt).",
-        "Eksisterende langvegger er modellert fra +2,95 i IFC. Fundamenteringen under er ukjent.",
+        "Eksisterende langvegger er modellert fra +2,95 i IFC. Foten under er estimert ut fra terrenget (AN82), ikke sett.",
     ])
     save(fig, out / "K-402_snitt_tvers")
 
@@ -672,10 +691,14 @@ def main(argv=None) -> int:
     res = compute(d)
     (out / "graveplan_resultat.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(res, indent=2, ensure_ascii=False))
-    date = args.date or d["tegningsdato"]["v"]["standard"]
-    draw_plan(d, res, date, out)
-    draw_long(d, res, date, out)
-    draw_cross(d, res, date, out)
+    dates = d["tegningsdato"]["v"]
+
+    def date(num):
+        return args.date or dates.get(num, dates["standard"])
+
+    draw_plan(d, res, date("K-400"), out)
+    draw_long(d, res, date("K-401"), out)
+    draw_cross(d, res, date("K-402"), out)
     return 0
 
 
