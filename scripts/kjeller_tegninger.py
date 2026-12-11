@@ -315,6 +315,9 @@ def water_lines(ax, g, P, x_from, x_to, z_lo, z_hi, label_x):
 def k200(g, t, date):
     lv, la = levels(g)
     n, m = g["nivaaer"], g["murer"]
+    feet = gp.wall_feet()
+    zt23 = float(gp.Terrain(g["terreng_e23"]["punkter"])(g["snitt_tvers_v"]["v"]))
+    zfl = round(min(zt23, feet["langvegg_cap"]) - feet["langvegg_under_terreng"], 2)  # long-wall foot here (AN82)
     fig, ax = gp.new_sheet()
     S, U_L, U_R, Z_L, Z_H = 20.0, -0.9, 18.3, -0.3, 5.3
     X0, Y0 = 18.0, 72.0
@@ -351,8 +354,11 @@ def k200(g, t, date):
         poly([(u_out, lv["gulv"]), (u_in, lv["gulv"]), (u_in, n["uk_dekke_planlagt"]["z"]),
               (u_out, n["uk_dekke_planlagt"]["z"])], facecolor=NEW, edgecolor="black", lw=0.4)
         u_st = u_out + side * 0.05
-        poly([(u_st, 0.3), (u_st + side * 0.8, 0.3),
+        poly([(u_st, zfl), (u_st + side * 0.8, zfl),
               (u_st + side * 0.8, zt), (u_st, zt)], facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.4)
+        if zfl > lv["bunn_generelt"]:  # underpinning below the long wall down to the pit bottom (G-02, AN82)
+            poly([(u_st, lv["bunn_generelt"]), (u_st + side * 0.8, lv["bunn_generelt"]),
+                  (u_st + side * 0.8, zfl), (u_st, zfl)], facecolor="#cfd8dc", edgecolor="black", hatch="xx", lw=0.4)
         ax.plot([P(u_out, 0)[0]] * 2, [P(0, lv["gulv"])[1], P(0, zt)[1]], color="#f9a825", lw=1.2)
     # deck and beams
     poly([(-0.9, n["uk_dekke_planlagt"]["z"]), (18.3, n["uk_dekke_planlagt"]["z"]), (18.3, n["etasje1_planlagt"]["z"]),
@@ -374,7 +380,7 @@ def k200(g, t, date):
         gp.level_mark(ax, P(uu, 0)[0], P(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
     poly([(h["u"][0], pit_ok - 0.85), (h["u"][1], pit_ok - 0.85), (h["u"][1], pit_ok - 0.70), (h["u"][0], pit_ok - 0.70)],
          facecolor="#d7ccc8", edgecolor="black", lw=0.3)
-    ax.text(P(0.5, 0)[0], P(0, 1.15)[1], "i vest: betongvegg fra 1983 på innsiden av muren (K11)", fontsize=4.6)
+    ax.text(P(0.5, 0)[0], P(0, 1.85)[1], "i vest: betongvegg fra 1983 på innsiden av muren, ses bare i den sørlige delen (K11, K139)", fontsize=4.6)
     water_lines(ax, g, P, P(U_L, 0)[0], P(U_R, 0)[0], Z_L, Z_H, P(U_L, 0)[0] + 1)
     for a, u in g["akser_u"].items():
         x = P(u, 0)[0]
@@ -388,7 +394,7 @@ def k200(g, t, date):
     ax.text(P(0.5, 0)[0], P(0, 2.3)[1], "V-01 (300) mot mur,\ntapt forskaling + XPS (gul)", fontsize=5)
     gp.title_block(ax, "K-200", "Snitt tvers, ferdig konstruksjon", "1:50", date, [
         "Plate 0,70 m som såle på XPS 50 og renseskikt 100 (AN44, AN45). Heisgrube med lav grube (AN10). Søyle i akse C (IFC).",
-        "Langveggene er natursteinsmur med ukjent fot (AN12, AN13). Ny vegg støpes mot tapt forskaling, så muren ikke belastes (beregninger § 4).",
+        f"Langveggene er natursteinsmur. Foten er estimert ut fra terrenget, ca. {gp.kote(zfl)} her (AN82), ikke sett. Under foten understøpes den ned til bunn grop (G-02). Ny vegg støpes mot tapt forskaling, så muren ikke belastes (beregninger § 4).",
         "Fri høyde: 2,80 m til etasjeskiller (E-25), ca. 2,40 m under bjelkene (S28). Vannstander i NN2000 (K129).",
     ])
     gp.save(fig, OUT / "K-200_snitt_tvers")
@@ -411,6 +417,7 @@ def k201(g, t, date):
     vS, vW = m["sydvegg_innside_v"]["v"], m["ny_kjellervegg_mot_mur"]["v"][1]
     l16, vo = m["e16_murlinje"]["v"], m["mur_ytterside_v"]["v"]
     zt = m["mur_topp_z"]["z"]
+    feet = gp.wall_feet()
     vs = np.linspace(V_R, V_L, 500)
     # soil below the new bottom inside, and terrain outside the wall
     poly([(vS, lv["bunn_generelt"]), (vW, lv["bunn_generelt"]), (vW, Z_L), (vS, Z_L)], facecolor="none",
@@ -428,10 +435,13 @@ def k201(g, t, date):
           (vW - 0.30, n["uk_dekke_planlagt"]["z"])], facecolor=NEW, edgecolor="black", lw=0.4)
     poly([(vS, lv["gulv"]), (vS + 0.30, lv["gulv"]), (vS + 0.30, n["uk_dekke_planlagt"]["z"]),
           (vS, n["uk_dekke_planlagt"]["z"])], facecolor=NEW, edgecolor="black", lw=0.4)
-    poly([(0.13, 2.7), (vS, 2.7), (vS, n["etasje1_eksisterende"]["z"]), (0.13, n["etasje1_eksisterende"]["z"])],
-         facecolor="#555555")
-    # stone wall band
-    poly([(vW, zt), (vo, zt), (vo, 0.3), (vW, 0.3)], facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.4)
+    # existing south wall: slate dry-stone wall, concrete only at the top (K139), foot estimated (AN83)
+    zs, z1 = feet["sydvegg"], n["etasje1_eksisterende"]["z"]
+    poly([(0.13, zs), (vS, zs), (vS, z1 - 0.4), (0.13, z1 - 0.4)], facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.4)
+    poly([(0.13, z1 - 0.4), (vS, z1 - 0.4), (vS, z1), (0.13, z1)], facecolor="#555555")
+    # stone wall band, foot estimated (AN81)
+    zf = feet["tverrmur"]
+    poly([(vW, zt), (vo, zt), (vo, zf), (vW, zf)], facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.4)
     ax.plot([P(vW, 0)[0]] * 2, [P(0, lv["gulv"])[1], P(0, zt)[1]], color="#f9a825", lw=1.2)
     # deck, beams, crawl-space deck
     poly([(-0.2, n["uk_dekke_planlagt"]["z"]), (vo, n["uk_dekke_planlagt"]["z"]), (vo, n["etasje1_planlagt"]["z"]),
@@ -455,15 +465,15 @@ def k201(g, t, date):
             xx = P(v, 0)[0]
             ax.plot([xx, xx], [P(0, Z_L)[1], P(0, Z_H)[1]], color="#2e7d32", lw=0.3, ls="-.")
             gp.bubble(ax, xx, P(0, Z_H)[1] + 4, a, r=2.6)
-    ax.text(*P((vW + vo) / 2, 1.5), "Natursteinsmur\n(AN11, AN12)", fontsize=5, ha="center", color=gp.RED)
+    ax.text(*P((vW + vo) / 2, 1.5), "Natursteinsmur\n(AN11, AN81)", fontsize=5, ha="center", color=gp.RED)
     ax.text(*P(10.0, lv["gulv"] + 0.15), "P-01 plate 0,70 m som såle (AN45)", fontsize=5.5, ha="center")
     ax.text(*P(1.5, 2.2), "V-01 mot\nFjordgata,\nfull høyde", fontsize=5, ha="center")
     ax.text(*P(24.0, 1.8), "Krypkjeller (utenfor karet)", fontsize=5.5, ha="center")
     ax.text(X0, P(0, Z_H)[1] + 10, "Snitt langs, u = 6,76 m (mellom akse C og D) – 1:100", fontsize=7, weight="bold")
     gp.title_block(ax, "K-201", "Snitt langs, ferdig konstruksjon", "1:100", date, [
         "Plate 0,70 m som såle, flat bunn +0,85 (AN45). Veggen mot elva: V-01 mot muren til +2,90 og V-02 over. Mot Fjordgata: V-01 i full høyde mot jord.",
-        "Flomåpning i byggefasen med terskel +2,30 (AN58). Graveomfanget er vist på K-401.",
-        "Bygger på: AN1, AN11, AN12, AN14, AN45, AN58; beregninger § 1, § 4; S28.",
+        f"Flomåpning i byggefasen med terskel +2,30 (AN58). Graveomfanget er vist på K-401. Foten er estimert, ikke sett: natursteinsmuren ca. {gp.kote(zf)} (AN81), sydveggen ca. {gp.kote(zs)} (AN83, tørrmur av skifer med betong øverst, K139).",
+        "Bygger på: AN1, AN11, AN12 (murtopp), AN45, AN58, AN81, AN83; beregninger § 1, § 4; S28.",
     ])
     gp.save(fig, OUT / "K-201_snitt_langs")
 
@@ -490,7 +500,7 @@ def k300(g, t, date):
     fig, ax = detail_sheet("K-300", "Detalj: vegg og plate mot natursteinsmuren", "1:25", date, [
         "Gjelder veggen mot natursteinsmuren mot elva, akse A–E ved v ≈ 19,45 (K-101). Muren belastes ikke: tapt bakforskaling med XPS-glidesjikt fra renseskiktet og opp (ISY 05.27/05.28), stagt til innerforskalingen (beregninger § 4).",
         "Veggen støpes i én høyde fra OK plate til UK etasjeskiller. Eneste horisontale skjøt er plate/vegg (K-302). Spalten mot dekket fylles via støpehull eller injeksjonsstusser. Graving langs muren i seksjoner (G-02).",
-        "Bygger på: AN11, AN12, AN35, AN44, AN45, AN48, AN49, AN50, AN58; V-01, V-02, P-01, G-02; avklaringer B2, B12.",
+        "Bygger på: AN11, AN12 (murtopp), AN35, AN44, AN45, AN48, AN49, AN50, AN58, AN81; V-01, V-02, P-01, G-02; avklaringer B2, B12.",
     ])
     S = 40.0
     X0, Y0 = 210.0, 52.0
@@ -507,7 +517,8 @@ def k300(g, t, date):
     zt = g["murer"]["mur_topp_z"]["z"]
     wb = 2.1  # AN11
     top = n["uk_dekke_planlagt"]["z"]
-    box(-wb, 0.0, 0.3, zt, facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.5)       # stone wall, foot +0,3 (AN12)
+    zfoot = gp.wall_feet()["tverrmur"]  # estimated foot (AN81)
+    box(-wb, 0.0, zfoot, zt, facecolor=STONE, edgecolor=gp.RED, hatch="....", lw=0.5)     # stone wall
     box(-wb - 1.0, -wb, 0.3, 0.7, facecolor="none", edgecolor="#9e9e9e", hatch="////", lw=0)
     box(0.0, 0.05, lv["bunn_generelt"], zt, facecolor="#fff59d", edgecolor="black", lw=0.3)  # XPS
     box(0.05, 0.07, lv["bunn_generelt"], zt, facecolor="#8d6e63", lw=0)                       # lost formwork
@@ -531,10 +542,10 @@ def k300(g, t, date):
     for z, lab, col in [(top, "UK etasjeskiller", "black"), (lv["gulv"], "OK plate / ferdig gulv", "black"),
                         (lv["uk_plate"], "UK plate", "black"), (lv["bunn_generelt"], "Bunn grop", gp.RED),
                         (zt, "Murtopp (AN12)", gp.RED), (zf, "Terskel flomåpning", gp.BLUE),
-                        (n["dim_vannstand"]["z"], "Dim. vannstand", "#00838f"), (0.3, "Murfot, antatt (AN12)", gp.RED)]:
+                        (n["dim_vannstand"]["z"], "Dim. vannstand", "#00838f"), (zfoot, "Murfot, antatt (AN81)", gp.RED)]:
         gp.level_mark(ax, P(2.9, 0)[0], P(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
     lx = X0 - 185
-    for (x, z, ty, txt) in [(-1.0, 1.2, 1.0, "Natursteinsmur (tørrmur), bredde ca. 2,1 m (AN11), fot ukjent (AN12)"),
+    for (x, z, ty, txt) in [(-1.0, 1.2, 1.0, f"Natursteinsmur (tørrmur), bredde ca. 2,1 m (AN11), fot antatt ca. {gp.kote(zfoot)} (AN81)"),
                             (0.02, 1.2, 1.55, "XPS 50 glidesjikt fra renseskiktet (ISY 05.27/05.28)"),
                             (0.06, 2.0, 2.0, "Tapt bakforskaling, stagt til innerforskaling"),
                             (0.25, 3.6, 3.6, "V-01/V-02 300 mm, én høyde til dekket, B45 M40 Cl 0,10 XS3, c ca. 60"),
@@ -601,9 +612,10 @@ def k304(g, t, date):
     lv, _ = levels(g)
     n = g["nivaaer"]
     fig, ax = detail_sheet("K-304", "Detalj: topp vegg mot bjelkelaget, langvegg", "1:25", date, [
-        "Gjelder langveggene mot Fjordgata 28 og 32 (K-101). Etter prosjekteringslederens snitt 28.08.2026 (K03, K04): ny betongvegg helt opp til etasjeskillet, gamle bjelker kappes der veggen kommer, vektergang for tekniske føringer mellom ny vegg og eksisterende yttervegg, klimaskille «litt inn og ut».",
+        "Gjelder langveggene mot Fjordgata 28 og 32 (K-101). Etter prosjekteringslederens snitt 28.08.2026 (K03, K04): ny betongvegg helt opp til etasjeskillet, gamle bjelker kappes der veggen kommer,",
+        "vektergang for tekniske føringer mellom ny vegg og eksisterende yttervegg, klimaskille «litt inn og ut».",
         "Jernstagene i etasjeskillet tar strekket på langveggene (RIB, befaring 01.10.2026, post 08.02). De skal beholdes eller erstattes før bjelker kappes. Mål på vektergang og yttervegg er antatt (AN60).",
-        "Bygger på: AN12, AN13, AN60; V-01, V-02, E-01; K03, K04.",
+        "Bygger på: AN12 (murtopp), AN13, AN60, AN82; V-01, V-02, E-01; K03, K04.",
     ])
     S = 40.0
     X0, Y0 = 200.0, 55.0
@@ -629,7 +641,7 @@ def k304(g, t, date):
     ax.plot([P(-1.35, 0)[0], P(-1.35, 0)[0], P(0.0, 0)[0]], [P(0, top + 0.4)[1], P(0, top - 0.1)[1], P(0, top - 0.1)[1]],
             color="#00838f", lw=1.0, ls="-.")                                                    # climate barrier
     lx = X0 - 175
-    for (x, z, ty, txt) in [(-0.8, 2.3, 2.3, "Natursteinsmur (langvegg), fot ukjent (AN12, AN13)"),
+    for (x, z, ty, txt) in [(-0.8, 2.3, 2.3, "Natursteinsmur (langvegg), fot følger terrenget, ca. 0,6 m under (AN82)"),
                             (-1.47, 3.6, 3.6, "Eksisterende yttervegg (laft) på muren"),
                             (-0.7, 3.4, 3.2, "Vektergang for føringer (K03), bredde antatt (AN60)"),
                             (-0.7, top - 0.12, 4.2, "Bjelke kappes ved ny vegg (K03)"),
@@ -646,10 +658,13 @@ def k304(g, t, date):
 def k305(g, t, date):
     """South wall towards Fjordgata: underpinning in sections, 1:25."""
     lv, _ = levels(g)
+    mf = json.loads(Path("prosjektering/kjeller/beregninger/murfot.json").read_text(encoding="utf-8"))
+    foot = mf["sydvegg"]["fot"][1]
     fig, ax = detail_sheet("K-305", "Detalj: sydveggen mot Fjordgata", "1:25", date, [
-        "Gjelder veggen mot Fjordgata, akse A–G ved v ≈ 0,45 (K-101). Foten av eksisterende vegg antas på ca. +2,7 (AN14), terreng ute +4,6 med trafikklast og ledninger. Det graves til +0,85.",
-        "Rekkefølge: understøping i seksjoner på 1,0–1,2 m, annenhver seksjon (1-3-5, så 2-4-6), før gropa graves ut. Deretter V-01 ensidig mot understøpingen. Alternativ: berm til plata er støpt (G-02).",
-        "Bygger på: AN14, AN61; G-02, V-01; avklaring F4, D13. RIB dimensjonerer understøpingen.",
+        f"Gjelder veggen mot Fjordgata, akse A–G ved v ≈ 0,45 (K-101). Foten antas på ca. {gp.kote(foot)} (AN83), terreng ute +4,6 med trafikklast og ledninger. Det graves til +0,85.",
+        "Mot gropa står en tørrmur av skifer, med betong bare øverst mot etasjeskillet (K139).",
+        "Rekkefølge: understøping av tørrmuren i seksjoner på 1,0–1,2 m, annenhver seksjon (1-3-5, så 2-4-6), før gropa graves ut. Deretter V-01 ensidig mot understøpingen. Alternativ: berm til plata er støpt (G-02).",
+        "Bygger på: AN83, AN61; G-02, V-01; avklaring F4, D13. RIB dimensjonerer understøpingen.",
     ])
     S = 40.0
     X0, Y0 = 200.0, 50.0
@@ -662,9 +677,10 @@ def k305(g, t, date):
         c, d = P(x1, z1)
         ax.add_patch(Rectangle((a, b), c - a, d - b, **kw))
 
-    foot = 2.7
+    top_conc = 4.3  # concrete only at the top towards the floor structure (K139: 0,2–0,5 m visible)
     box(-2.5, 0.0, 0.5, 4.6, facecolor="none", edgecolor="#9e9e9e", hatch="////", lw=0)          # soil under street
-    box(-0.32, 0.0, foot, 4.7, facecolor="#555555", lw=0)                                         # existing wall
+    box(-0.32, 0.0, foot, top_conc, facecolor="#8d8d8d", edgecolor="black", hatch="oo", lw=0.3)   # existing slate dry-stone wall
+    box(-0.32, 0.0, top_conc, 4.7, facecolor=CONC, edgecolor="black", hatch="..", lw=0.3)        # concrete at the top
     box(-0.62, 0.0, lv["bunn_generelt"], foot, facecolor="#cfd8dc", edgecolor="black", hatch="xx", lw=0.6)  # underpinning
     box(0.0, 0.05, lv["gulv"], 4.5, facecolor="#fff59d", edgecolor="black", lw=0.3)
     box(0.05, 0.35, lv["gulv"], 4.5, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
@@ -673,12 +689,13 @@ def k305(g, t, date):
     ax.plot([P(-2.5, 0)[0], P(-0.32, 0)[0]], [P(0, 4.6)[1]] * 2, color="black", lw=1.0)
     lx = X0 - 175
     for (x, z, ty, txt) in [(-1.5, 3.5, 3.6, "Fjordgata, terreng +4,6, trafikklast, ledninger (K40, K44)"),
-                            (-0.16, 3.4, 3.1, "Eksisterende sydvegg, fot antatt ca. +2,7 (AN14)"),
+                            (-0.16, 4.5, 4.1, "Betong øverst mot etasjeskillet (K139)"),
+                            (-0.16, 3.4, 3.1, f"Eksisterende sydvegg, tørrmur av skifer, fot antatt ca. {gp.kote(foot)} (AN83)"),
                             (-0.3, 1.8, 2.0, "Understøping i seksjoner 1,0–1,2 m, bredde ca. 0,6 m (AN61)"),
                             (0.2, 3.0, 2.6, "V-01 300 mm ensidig mot understøping og XPS"),
                             (1.2, 1.35, 1.3, "P-01 plate 700 mm")]:
         label(ax, *P(x, z), lx, P(0, ty)[1], txt, fs=5)
-    for z, lab, col in [(4.6, "Terreng Fjordgata", "black"), (foot, "Fot eksisterende vegg (AN14)", gp.RED),
+    for z, lab, col in [(4.6, "Terreng Fjordgata", "black"), (foot, "Fot eksisterende vegg (AN83)", gp.RED),
                         (lv["gulv"], "Ferdig gulv", "black"), (lv["bunn_generelt"], "Bunn grop", gp.RED)]:
         gp.level_mark(ax, P(2.5, 0)[0], P(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
     ax.text(lx, Y0 + 200, "Snitt gjennom sydveggen mot Fjordgata – 1:25 (prinsipp)", fontsize=7, weight="bold")

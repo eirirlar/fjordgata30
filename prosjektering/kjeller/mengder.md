@@ -14,7 +14,7 @@ Gulvet er +1,70. **B** er plate 0,70 m som såle (anbefalt). **A** er ISY-løsni
 | Omkrets | 72,1 + 2 × 4,47 = 81,0 m | |
 | Vegg mot natursteinsmur mot elva (A–E) | 11,6 m | u 0,30–11,89 |
 | Langvegger mot natursteinsmur (A og G, med G-siden av utvidelsen) | 2 × 19,0 + 4,47 = 42,5 m | AN12, AN13 |
-| Vegg mot Fjordgata (sydvegg) | 17,05 m | AN14 |
+| Vegg mot Fjordgata (sydvegg) | 17,05 m | AN13 |
 | Frie vegger rundt utvidelsen i E–G (mot krypkjelleren) | 5,26 + 4,47 = 9,7 m | E-16 |
 | Veggens høyde mot mur (fra overkant plate til +2,90) | 1,20 m | AN12, AN35 |
 | Veggens høyde over muren (+2,90 til +4,50) | 1,60 m | E-25 |
@@ -66,7 +66,7 @@ Steinene som ble lagt langs foten av muren i høst (AN23, 5–15 m³), er ikke m
 | Oppstempling av søyler, inkludert fundament for stempel på bunnen av gropa og gjennomføring i plata | stk | ca. 30–35 | ISY 25. Ole Mortens oppmåling (K135): 20 søyler mellom murlinja og Fjordgata, pluss ca. 10 langs murlinja og 4 i E–G (K-102). Ca. 450 kN per søyle i bruksgrense (beregninger § 2). Alle søylene, også de dype, fordi de gamle fundamentene ikke kan regnes som bærende når det er gravd ned til bunn grop rundt dem (`notat_soyler_dybde.md`, lastveien 2026-12-06). |
 | Utskifting av de to radene med støtter nærmest Fjordgata (lavere enn 2 m) | stk | etter oppmåling | E-post 14.11 |
 | Kontroll og avstivning av gulvåsen som er fjernet ved åpningen (2x6-stempling) | stk | 1 | E-post 23.11 |
-| Sikring av sydveggen mot Fjordgata (berm, understøping i seksjoner på 1,0–1,2 m, eller spunt) | m | 17 | AN14. Begge metodene prises (review RIB og entreprenør). Detalj K-305. |
+| Sikring av sydveggen mot Fjordgata (berm, understøping i seksjoner på 1,0–1,2 m, eller spunt) | m | 17 | AN83 (fot ca. +2,35). Det er tørrmuren av skifer som sikres (K139). Begge metodene prises (review RIB og entreprenør). Detalj K-305. |
 | – understøping av sydveggen, betong | m³ | ca. 20 | 17 × 0,6 × ca. 2,0, fra foten (ca. +2,35, AN83) ned til +0,35, slik at den blir den første tanna (B15). Ned til bunn grop alene: ca. 15 m³. `beregninger/murfot_resultat.json` |
 | – understøping av langveggene | m³ | ca. 18 (15–24), og ca. 3 til der tennene møter veggene | Ca. 15 m per vegg fra Fjordgata, opptil ca. 1,5 m høy, foten følger terrenget (AN82). 22 steder der tennene møter veggene, 0,5 × 0,6 × 0,5 m (B15). `beregninger/murfot_resultat.json` |
 | Understøping av langveggene, i seksjoner over vann | m | ca. 30 (2 × ca. 15) | AN82. Det nærmeste ca. 4 m mot muren trenger ingen understøping. |

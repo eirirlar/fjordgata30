@@ -5,7 +5,12 @@
       "standard": "2026-12-03",
       "K-102": "2026-12-04",
       "K-104": "2026-12-10",
-      "K-303": "2026-12-10"
+      "K-200": "2026-12-11",
+      "K-201": "2026-12-11",
+      "K-300": "2026-12-11",
+      "K-303": "2026-12-10",
+      "K-304": "2026-12-11",
+      "K-305": "2026-12-11"
     },
     "kilde": "Datoen i tittelfeltet per tegning, som tegningene sist ble utgitt med. Endres her når en tegning revideres, så tegningen kan lages på nytt likt (scripts/build_figures.py). --date overstyrer."
   },

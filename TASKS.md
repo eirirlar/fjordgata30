@@ -180,6 +180,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.66 [x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
   - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
   - `T197.68 [ ]` Dybden på kantbjelken mot kanalkanten
+  - `T197.69 [x]` Grunnlaget rettet etter fotokontrollen av murfoten
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -6129,6 +6130,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.63 Kristians mål av søylefundamentene (løst 2026-12-09) | – |
 | T197.64 Fotokontroll av murfoten (løst 2026-12-11) | T197.28 (løst). Ingen fot er synlig, og estimatene står. Funnene står som merknader på T197.20, T197.23, T197.41 og T197.65 |
+| T197.69 Grunnlaget rettet etter fotokontrollen av murfoten (løst 2026-12-11) | – (T197.64 er løst). K-401 og K-402 til befaringen 14.12 er rettet |
 | Neste etter 2026-12-10: T197.21 Heistype og trappegang (T197.26 Fundamentenes tilstand er løst 2026-12-10) | T197.26 og T197.28 er løst, T197.43 er avklart med Kristians mål |
 | T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
@@ -7327,7 +7329,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet.
 
-**Merknad 2026-12-11 (fotokontrollen av murfoten):** sydveggen er tørrmur av skifer mot gropa, med betong bare øverst mot etasjeskillet. Det er tørrmuren som skal understøpes, ikke en ringmur av betong, som AN83 bygget på. Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen. `beskrivelse/G-02_midlertidig_sikring.md` (betongveggen «på innsiden» av vestveggen) og K-305 (fot ca. +2,7 etter AN14) må rettes. Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
+**Merknad 2026-12-11 (fotokontrollen av murfoten):** sydveggen er tørrmur av skifer mot gropa, med betong bare øverst mot etasjeskillet. Det er tørrmuren som skal understøpes, ikke en ringmur av betong, som AN83 bygget på. Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen. `beskrivelse/G-02_midlertidig_sikring.md` og K-305 er rettet samme dag (grunnlaget rettet etter fotokontrollen av murfoten). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
 ### T197.24 `[ ]` Skal deleveggene regnes som bærende?
@@ -9099,7 +9101,9 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 **Tidsbruk, revisjonen:** spørsmålet om hva som påvirkes ca. 11:15–12:05, rettingen 12:09–12:10 (klokkeslett fra `date`).
 
-**Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene), T197.04 (underlaget til befaringen), T197.20, T197.23, T197.41, T197.65 (merknader).
+**Rettingen av grunnlaget etter funnene** (tegninger, beskrivelser og mengder som fortsatt hadde de gamle verdiene for foten) er en egen deloppgave, opprettet 2026-12-11.
+
+**Kobling:** T197.28 (fot på natursteinsmuren og langveggene), T197.43 (søyle-ID-planen K-102 og fotoinstruksen for søylene), T197.04 (underlaget til befaringen), T197.20, T197.23, T197.41, T197.65 (merknader), T197.69 (rettingen av grunnlaget).
 
 **Berørte filer:** `leveranser/2026-12-10_photo_instruction_wall_feet.md` (ny), `scripts/kjeller_tegninger.py` (K-104), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato K-104), `prosjektering/kjeller/tegninger/tegningsliste.md`. Gjennomgangen: `prosjektering/kjeller/notat_natursteinsmur.md` (avsnittet «Fotokontroll 2026-12-11»), `prosjektering/kjeller/antakelser.md` (AN81–AN83), `prosjektering/kjeller/kilder.md` (K139), `historikk.md`. Revisjonen: `prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`, AN23 i `antakelser.md`, `TASKS.md` (graveplan og snitt, kontroll av graveplanen, understøpingen, prøvehullet, tennene ved veggene).
 
@@ -9190,6 +9194,52 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 **Ferdig når:** dybden er regnet, K-303, F-02 og mengdene er rettet, og graveomfanget er kontrollert mot de ca. 10 m³ under vann.
 
 **Kobling:** T197.26 (fundamentene mot kanalen), T197.52 (global stabilitet), T197.45 (trykksonderingen gir dybden på fyllet).
+
+---
+
+### T197.69 `[x]` Grunnlaget rettet etter fotokontrollen av murfoten
+
+**Bakgrunn:** fotokontrollen av murfoten (2026-12-11) viste at sydveggen er en tørrmur av skifer med betong bare øverst, og at betongveggen fra 1983 bare ses på den sørlige delen av vestveggen. Estimatene for foten (AN81–AN83, 2026-12-10) har dessuten erstattet AN12 og AN14. Funnene ble først bare ført som merknader på åpne oppgaver, og tegninger, beskrivelser og mengder sto igjen med de gamle verdiene: foten av sydveggen på +2,7 (AN14), natursteinsmuren og langveggene ned til +0,3 med «fot ukjent» (AN12), og betongvegg «på innsiden» av hele vestveggen.
+
+**Mål:** grunnlaget skal stemme med estimatene for foten og med bildene. Tallene i estimatene endres ikke.
+
+**Del 1, rettingen av de tre punktene i merknadene (bestilt av byggherren 2026-12-11):**
+- `beskrivelse/G-02_midlertidig_sikring.md`: sydveggen er en tørrmur av skifer med betong bare øverst, og foten er antatt på ca. +2,35 (AN83, ikke AN14). Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen.
+- K-305: foten leses fra `beregninger/murfot.json` (+2,35, AN83) i stedet for den faste verdien +2,7 (AN14). Veggen er tegnet som tørrmur med betong øverst, og teksten er rettet. Raden i `tegninger/tegningsliste.md` er rettet.
+- K-200 (snittet på tvers): teksten om betongveggen i vest sier at den bare ses i den sørlige delen. Teksten er flyttet opp fra plata, der den var vanskelig å lese.
+- Datoen på K-200 og K-305 i `tegninger_grunnlag.json` er satt til 2026-12-11, og tegningene er laget på nytt.
+
+**Estimat, del 1:** 5–10 min. **Tidsbruk, del 1:** 15:17–15:20 (klokkeslett fra `date`). Del 1 ble først ført under fotokontrollen av murfoten og er flyttet hit.
+
+**Gjennomgang etter del 1 (2026-12-11):** byggherren ba om oversikt før flere rettinger ble foreslått. Hele kjellergrunnlaget ble søkt igjennom etter AN12, AN13, AN14, «+2,7», «ringmur», «betongvegg» og «fot ukjent». Gjennomgangen tok ca. 15:21–15:27 og inngår ikke i del 2. Funnene er delt i A–C under.
+
+**Del 2, resten av rettingene:**
+- **A. Tegningene til befaringen 14.12 (`scripts/kjeller_graveplan.py`):** K-401 tegner sydveggen som betong med fot +2,7 og natursteinsmuren ned til +0,3 med «fot ukjent». K-402 har teksten «i vest med betongvegg fra 1983 på innsiden … fot ukjent».
+- **B. Tegningene av den ferdige konstruksjonen (`scripts/kjeller_tegninger.py`):** K-201 (sydveggen +2,7, muren +0,3, AN12 og AN14), K-200 (langveggene ned til +0,3, notatet «ukjent fot (AN12, AN13)»), K-300 (murfot +0,30 etter AN12, «fot ukjent»), K-304 («fot ukjent (AN12, AN13)»), og radene i `tegningsliste.md`.
+- **C. Tekst og data:** `mengder.md` (AN14 på sydveggen og sikringen av den), `notat_natursteinsmur.md` (betongveggen i vest «på innsiden» uten forbehold), `beregninger/skraaning.json` (murfoten +0,3 etter AN12, brukes bare i figuren).
+
+**Sjekket og i orden:** AN14, AN61 og AN83 er revidert i statuskolonnen i `antakelser.md`. `notat_bilder_graving.md` er datert 2026-12-04 og står som det var. N-01, forklaringen på K-100 og V-01 sier ikke at betongveggen går langs hele vestveggen. Teksten i underlaget til befaringen er rettet tidligere samme dag.
+
+**Utenfor oppgaven:** steinene langs tverrmuren er bevisst holdt utenfor mengdene (`mengder.md`, G-01), og håndteringen av dem avgjøres med RIB.
+
+**Estimat, del 2:** 30–35 min (A ca. 10, B ca. 15–20, C ca. 5). Start 15:28 (klokkeslett fra `date`).
+
+**Løsning, del 2 (2026-12-11):** foten av murene leses nå fra `beregninger/murfot.json` (midtverdiene) i alle tegningsscriptene i stedet for faste tall. Natursteinsmuren mot elva har fot ca. +0,49 (AN81), sydveggen ca. +2,35 (AN83), og langveggene følger terrenget ca. 0,6 m under det (AN82). Sydveggen er tegnet som tørrmur med betong øverst. Alle tegningene er laget på nytt og sett på.
+- **A:** `scripts/kjeller_graveplan.py` har fått funksjonen `wall_feet()`, som også tegningsscriptet bruker. K-401 viser natursteinsmuren og sydveggen med estimert fot, med ny linje i teksten nederst og i tegnforklaringen. K-402 viser langveggene ned til foten (ca. +1,60 ved snittet), og teksten om betongveggen i vest er rettet. Scriptet har fått egen dato per tegning, som `kjeller_tegninger.py`, så K-400 beholder datoen 2026-12-06. K-401 og K-402 har datoen 2026-12-11 i `graveplan_grunnlag.json`.
+- **B:** K-201 viser sydveggen som tørrmur fra +2,35 og natursteinsmuren fra +0,49. K-200 viser langveggene ned til foten, ca. +1,60 ved snittet, med understøping ned til bunn grop (G-02). Uten den ble det stående et hvitt felt under foten. K-300 har murfot +0,49 (AN81). K-304 sier at foten følger terrenget (AN82). AN12 står bare igjen for murtoppen, merket «(murtopp)». På K-304 gikk den første linja i teksten nederst inn i tittelfeltet. Den er delt i to. Radene i `tegningsliste.md` er rettet for K-200, K-201, K-300, K-304, K-401 og K-402, og det står at graveplanscriptet leser `murfot.json`. Datoene for K-201, K-300 og K-304 er satt til 2026-12-11.
+- **C:** `mengder.md` viser til AN13 for lengden av sydveggen og til AN83 for sikringen. `notat_natursteinsmur.md` sier at betongveggen i vest bare ses i sør. I `beregninger/skraaning.json` er murfoten +0,49 (AN81). Stabilitetsberegningen er kjørt på nytt (ca. 2,5 min), og innholdet i `skraaning_resultat.json` er identisk med det som sto før. Bare figuren er endret.
+- **Funnet i kontrollen etter del 2:** to steder som gjennomgangen ikke fant, fordi søket ikke dekket «+0,30» og «med ukjent fot». K-103 (`scripts/kjeller_tenner_figur.py`) tegnet natursteinsmuren med fot +0,30, og den leser nå foten fra `murfot.json` (+0,49, AN81). `notat_gravedybde_koter.md` sa «ukjent fot» om langveggene, og viser nå til AN82. Begge er rettet.
+- **Linjeskift:** `kjeller_skraaning.py` og `kjeller_graveplan.py` skriver resultatfilene med CRLF på Windows. `skraaning_resultat.json` og `graveplan_resultat.json` er gjort om til LF etter kjøringen. Scriptene er ikke endret. I Git Bash fjerner `grep` CR når den leser filer, så den kan ikke brukes til å sjekke linjeskift. Python kan det.
+
+**Kontroll:** søk etter AN14, «fot ukjent», «ukjent fot», «+2,7» og betongvegg «på innsiden» i `prosjektering/kjeller` og `scripts/kjeller_*.py` finner bare antakelsene selv, notatet fra 2026-12-04, forklaringen i `murfot.json`, beslutningsloggen og tekstene som nå sier at betongveggen bare ses i sør.
+
+**Tidsbruk, del 2:** 15:28–15:36 (klokkeslett fra `date`). Inkludert ca. 2,5 min med ny kjøring av stabilitetsberegningen. Ingen avbrudd.
+
+**Ferdig når:** ingen tegning, beskrivelse eller mengde bruker AN12 eller AN14 for foten, foten på +2,7 eller betongvegg langs hele vestveggen, tegningene er laget på nytt og sett på, og datoene er oppdatert.
+
+**Kobling:** T197.64 (fotokontrollen av murfoten), T197.28 (foten av murene), T197.04 (underlaget til befaringen), T197.23 (understøpingen).
+
+**Berørte filer:** del 1: `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`, `scripts/kjeller_tegninger.py` (K-200, K-305), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (datoene), `prosjektering/kjeller/tegninger/tegningsliste.md` (K-305). Del 2: `scripts/kjeller_graveplan.py` (`wall_feet()`, K-401, K-402, dato per tegning), `scripts/kjeller_tegninger.py` (K-200, K-201, K-300, K-304), `scripts/kjeller_tenner_figur.py` (K-103), `prosjektering/kjeller/tegninger/graveplan_grunnlag.json` (datoene), `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (datoene), `prosjektering/kjeller/tegninger/tegningsliste.md`, `prosjektering/kjeller/tegninger/graveplan_resultat.json` (laget på nytt, LF), `prosjektering/kjeller/mengder.md`, `prosjektering/kjeller/notat_natursteinsmur.md`, `prosjektering/kjeller/notat_gravedybde_koter.md`, `prosjektering/kjeller/beregninger/skraaning.json`, `prosjektering/kjeller/beregninger/skraaning_resultat.json` (laget på nytt, samme innhold, LF).
 
 ---
 

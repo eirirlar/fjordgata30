@@ -48,6 +48,8 @@ def main() -> int:
     gp = json.loads((DIR / "graveplan_grunnlag.json").read_text(encoding="utf-8"))
     tg = json.loads((DIR / "tegninger_grunnlag.json").read_text(encoding="utf-8"))
     inn = json.loads(Path("prosjektering/kjeller/beregninger/inndata.json").read_text(encoding="utf-8"))
+    mf = json.loads(Path("prosjektering/kjeller/beregninger/murfot.json").read_text(encoding="utf-8"))["tverrmur"]
+    z_foot = round(mf["terreng_utside"] - mf["fot_under_terreng_utside_m"][1], 2)  # estimated foot (AN81)
     t = tg["tenner"]
     m = gp["murer"]
     uA, uG = m["sidevegg_A_innside_u"]["u"], m["sidevegg_G_innside_u"]["u"]
@@ -175,8 +177,9 @@ def main() -> int:
             asx.add_patch(Rectangle((kv - bw / 2, key_bot), bw, uk - key_bot, fc=C_KEY, ec="black", lw=0.6, zorder=3))
     asx.add_patch(Rectangle((v0 - 0.3, uk), 0.3, 4.5 - uk, fc=C_WALL, ec="black", lw=0.6, zorder=3))
     asx.add_patch(Rectangle((v1 - 0.2, uk), 0.2, 4.5 - uk, fc=C_WALL, ec="black", lw=0.6, zorder=3))
-    asx.add_patch(Rectangle((19.45, 0.3), m["mur_ytterside_v"]["v"] - 19.45, 2.6, fc=C_MUR, ec="black", lw=0.5,
-                            zorder=2, label="Natursteinsmur (fot antatt +0,30)"))
+    z_top = m["mur_topp_z"]["z"]
+    asx.add_patch(Rectangle((19.45, z_foot), m["mur_ytterside_v"]["v"] - 19.45, z_top - z_foot, fc=C_MUR, ec="black",
+                            lw=0.5, zorder=2, label=f"Natursteinsmur (fot antatt {kote(z_foot)}, AN81)"))
     for z, lab, col, ls in [(dim, f"Dimensjonerende vannstand {kote(dim)}", C_WATER, "--"),
                             (mhv, f"Middel høyvann {kote(mhv)}", C_WATER, "--"),
                             (0.0, "Middelvann ±0,00", C_WATER, ":")]:
