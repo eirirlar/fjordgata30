@@ -208,6 +208,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
   - `T212.03 [~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
   - `T212.04 [~]` Spørreskjemaet
+- `T213 [ ]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 
 ## Nye oppgaver
 
@@ -9511,7 +9512,7 @@ Prefikset er datoen settet ble sendt inn (`2026-09-24` for tilleggsdokumentasjon
 - Navngivingen og hva som konverteres, blir som før.
 - Dokumentasjon i `docs/bildescoring.md`.
 
-**Estimat:** 10–15 minutter.
+**Estimat:** 10–15 minutter. Normaliseringen berører ca. 500 filer.
 
 **Berørte filer:** `scripts/process_images.py`, `docs/bildescoring.md`
 
@@ -10542,3 +10543,31 @@ Svar med begrunnelse på hvert spørsmål, ut fra sluttrapporten og historikken.
 - **Lavt satt:** energieffektivitet (1), og allmenn opplevelse, allmenn tilgang, kulturmiljø og klima (2). Arbeidet har vært innvendig, og bygget er stengt under arbeidet.
 
 **Tidsbruk (siden «Sluttrapport», bildene og vedleggene, og spørreskjemaet samlet):** Systemklokka viste 10:07–10:12, altså ca. 5 min. Det er urimelig kort for arbeidet som er gjort, og klokka virker upålitelig i denne økten. Tallet bør ikke brukes til å sammenligne med estimatet. Før dette gikk ca. 10 min (09:57–10:07 etter klokka) til å lese kildene og stille avklaringene. Arbeidet ble også avbrutt av et spørsmål fra brukeren om skravering av ansikter.
+
+---
+
+### T213 `[ ]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
+
+**Opprettet 2026-12-11.** Byggherren ba om at oppgaven løses etter mønsteret i `../stotte` (der løst 2026-11-17).
+
+**Problem:** repoet har ingen `.gitattributes`. Både `.git/config` og `~/.gitconfig` har `core.autocrlf = false`, og `core.eol = lf` i `~/.gitconfig` virker ikke uten `.gitattributes`. Git lagrer derfor linjeskiftene slik de ligger på disk. På Windows skriver Python (`write_text`) og redigeringsverktøyene CRLF, og på Linux LF. Når en fil redigeres på en annen plattform enn der den sist ble lagret, blir hele fila endret i diffen. Det skjedde med `TASKS.md` 2026-12-10, der en endring på noen hundre linjer ga ca. 21 000 endrede linjer. Arbeidskopien på Windows-maskinen har 493 tekstfiler med CRLF, 652 med LF og 7 med blandede linjeskift (telt med Python 2026-12-11, utenfor mapper som er ignorert). De blandede er `.gitignore`, `bakgrunn/stotte/kmf/webskjema_sluttutbetaling.md` og fem filer i `bakgrunn/`. Merk: `grep -c $'\r'` i Git Bash ga feil svar (alle linjer) og kan ikke brukes til å telle CRLF.
+
+**Løsning (som i `../stotte`):**
+
+1. **`.gitattributes`:** `* text=auto eol=lf`, og `binary` for bilder, PDF, Office-filer, arkiver og lyd og video.
+2. **Normalisering** i en commit som bare endrer linjeskift: `git add --renormalize .`. Kontrollen er at `git diff --cached --ignore-cr-at-eol --stat` ikke viser andre endringer enn `.gitattributes`.
+3. **Arbeidsfilene skrives på nytt med LF:** filer som fortsatt har CRLF på disk, fjernes og sjekkes ut på nytt fra HEAD, med rent arbeidstre. I `../stotte` holdt ikke `git checkout -- .` alene, fordi git ikke skriver om en fil den regner som uendret.
+4. **Kontroll:** `git ls-files --eol` viser `i/lf w/lf` for alle tekstfiler.
+5. **Den andre maskinen:** hent endringene med `git pull`.
+
+Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`, selv om et verktøy skriver CRLF på disk. `scripts/tasks_index.py` bevarer linjeskiftene i fila (`newline=""`).
+
+**Krever git (tillatelse fra byggherren for denne oppgaven):** `git status`, `git add`, `git diff --cached`, `git commit`, `git checkout` og `git ls-files --eol`. Det pushes ikke.
+
+**Estimat:** 10–15 minutter. Normaliseringen berører ca. 500 filer.
+
+**Status:** opprettet. Venter på tillatelse til git.
+
+**Kobling:** T497 i `../stotte` (mønsteret).
+
+**Berørte filer:** `.gitattributes` (ny), `TASKS.md`, alle tekstfiler med CRLF (bare linjeskift)
