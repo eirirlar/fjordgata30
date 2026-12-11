@@ -161,7 +161,7 @@ fjordgata30/
 │   ├── download_lovkapittel.py – hele kapitler fra Lovdata ordrett til bakgrunn/lovverk/ (curl, kontroll tegn for tegn)
 │   ├── build_figures.py       – lager alle figurer og tegninger fra scriptene (PNG/SVG, ikke i git), sjekker inndata og lenker
 │   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
-│   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV, dublettliste, sletting av vurderte dubletter og Drive-ID-er for opplastede utsnitt (prosjektering/ombruk/)
+│   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV, dublettliste, sletting av vurderte dubletter, Drive-ID-er for opplastede utsnitt og nye runder (`--from-nr`) (prosjektering/ombruk/)
 │   ├── aktivitet.py           – aktivitetsoversikt per støtteordning: timer og fakturaer per måned til annotering (stotte/aktivitet/), leser Werkz-eksporten og fordelingen i ../stotte
 │   ├── tasks_index.py         – innholdsfortegnelsen i TASKS.md og ARCHIVE.md fra oppgaveoverskriftene (--check melder avvik)
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren

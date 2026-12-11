@@ -49,6 +49,7 @@ Den første forklaringen passer med flest kilder, men ingen kilde viser murens b
 - **Tverrmuren mot elva** står med foten på ca. +0,4–0,6. Gropa (+0,85) går ikke under den. Bare grøfta for den siste tanna mot glidning (ned til +0,35, rett innenfor muren) kan gå 0,05–0,25 m under foten.
 - **Langveggene** har trolig fot som følger terrenget, fra ca. +2,3 ved Fjordgata til ca. +0,3 ved muren. De må understøpes på de første ca. 14–17 m fra Fjordgata, opp til ca. 1,3–1,8 m høyt.
 - **Sydveggen** har trolig fot på ca. +2,2–2,5, ikke +2,7 som antatt før. Understøpingen blir ca. 1,35–1,65 m høy.
+- **Fotokontrollen 2026-12-11** viser ingen fot, og den motsier ikke estimatene. Overflaten inntil tverrmuren og nord på østveggen ligger på ca. +1,4–2,0, men den er for det meste de store steinene som ble lagt langs muren i høst (AN23). Om terrenget under ligger høyere enn E-23 viser (ca. +0,9), kan ikke ses. Sydveggen er tørrmur med betong bare øverst (avsnittet «Fotokontroll 2026-12-11» under).
 
 Ingen av foten er sett eller målt. Tallene er estimater (AN81–AN83). Regnet med `scripts/kjeller_murfot.py`, med inndata i `beregninger/murfot.json` og resultatet i `beregninger/murfot_resultat.json`.
 
@@ -85,6 +86,41 @@ Ingen av foten er sett eller målt. Tallene er estimater (AN81–AN83). Regnet m
 - *Antakelse (AN83):* sydveggen er fundamentert likt, på ca. **+2,35** (2,2–2,5). AN14 (+2,7) hadde ingen kilde og er erstattet. Det stemmer med langveggenes fot ved Fjordgata (ca. +2,34).
 - *Resultat:* understøpingen ned til bunn grop blir 1.35–1.65 m høy, ca. 15 m³ (14–17) over 17 m.
 - *Slutning:* **den første tanna** ligger rett innenfor sydveggen (senter v 0,70) og grøfta går helt inn til veggen. Den ligger altså under understøpingen. *Anbefaling:* understøpingen føres ned til +0,35 og blir samtidig den første tanna. Høyden blir da ca. 2.0 m, og volumet ca. 20 m³. Det er omtrent det mengdene har i dag (19 m³).
+
+### Fotokontroll 2026-12-11
+
+**Bildene:** Kristian tok 55 bilder 11.12.2026 kl. 07.28–07.55 (K139). Han startet i hjørnet mot nordøst og gikk med sola, og bildene er navngitt etter himmelretning. Det er ingen avmerket plan. Himmelretningene følger beslutningsloggen (S11): Nidelva i nord, Fjordgata i sør, Fjordgata 28 i øst (akse G), Fjordgata 32 i vest (akse A). På K-tegningene står nord til venstre og øst øverst.
+
+| Bildenavn | Mur (nummer i fotoinstruksen og K-104) | Rekkefølge |
+|---|---|---|
+| Øst1–19 | 3, langveggen mot Fjordgata 28 | nord → sør |
+| HjørneSørØst | hjørnet mellom langveggen i øst og sydveggen | |
+| Sør1–12 | 4, sydveggen mot Fjordgata | øst → vest |
+| HjørneSørVest | hjørnet mellom sydveggen og langveggen i vest | |
+| Vest1–12 | 2, langveggen mot Fjordgata 32 | sør → nord |
+| HjørneNordVest | hjørnet mellom tverrmuren og langveggen i vest | |
+| Nord1–8 | 1, tverrmuren mot elva | vest → øst |
+| HjørneNordØst | hjørnet mellom tverrmuren og langveggen i øst | |
+
+**Hvordan høydene er lest:** tommestokken står på bakken eller steinrøysa inntil muren. Tallene er lest i originalbildene (HEIC), med ca. ±5 cm. Høyden er målt opp til underkanten av svillen (langveggene og tverrmuren) eller til toppsteinen (sydveggen). Bjelkeendene på svillen er endene av det gamle dekket over krypkjelleren. Undersiden av det dekket er +3,0 (E-23/E-25), og svillen er regnet på ca. +2,75–2,90. Kotene har derfor ca. ±0,15 m. Målebåndet langs svillen gir ca. 1 m mellom bildene på østveggen.
+
+| Mur | Hva bildene viser | Høyde fra overflaten til svillen eller toppsteinen | Overflaten inntil muren | Foten synlig |
+|---|---|---|---|---|
+| Tverrmuren (Nord1–8) | Tørrmur av skifer under svillen. Jord ved foten i vest (Nord1–3). I øst (Nord4–8) ligger store løse steiner, trolig de som ble lagt langs foten i høst (AN23). | 0,8 m (Nord2), 1,15 m (Nord5) | ca. +1,6–2,0 | nei |
+| Langveggen i øst (Øst1–19) | Nordligste ca. 7–8 m (Øst1–7): tørrmur av skifer over løs stein. Lenger sør (Øst8–19) ligger svillen på bakken eller på en voll av jord, og muren er ikke synlig. | nord: 1,14–1,40 m (Øst1–4) | nord: ca. +1,4–1,7, sør: ved svillen, ca. +2,8 | nei |
+| Sydveggen (Sør1–12) | Tørrmur av skifer fra bakken og opp mot bjelkene. Betong bare i de øverste ca. 0,2–0,5 m mot etasjeskillet (Sør2–5, Sør9). Sør11–12 viser bare rør og isolasjon. | Sør8: 1,15 m til bakken inntil muren, 1,60 m til bakken i gropa rett foran | ca. +2,8 inntil muren, ca. +2,3 i gropa foran (toppsteinen ca. +3,9, rett under bjelkene på ca. +4,10, AN1) | nei |
+| Langveggen i vest (Vest1–12) | Sør (Vest1–5): betongveggen fra 1983, ca. 1,0–1,1 m synlig (Vest2, lest mot målebåndet på toppen). Midt (Vest6–8): svillen ligger på bakken, med et søylefundament av betong inntil. Nord (Vest9, Vest11, Vest12): tørrmur av skifer under svillen. | ikke målt med tommestokk | ikke målt | nei |
+
+- *Faktum:* foten er ikke synlig på noe bilde. Overalt går muren ned i jord eller løs stein, og ingenting er flyttet (fotoinstruksen).
+- *Faktum:* overflaten inntil tverrmuren og nord på østveggen ligger 0,8–1,4 m under svillen, altså på ca. +1,4–2,0. Det er 0,75–1,15 m over bunnen av gropa (+0,85) inntil tverrmuren. E-23 viser terrenget på ca. +0,96–1,4 der (v 16–19).
+- *Faktum:* overflaten er for det meste løs stein. Det passer med de store steinene som ble lagt langs foten av muren i høst for å stabilisere den (AN23). Bare ved Nord2 står tommestokken på jord (ca. +2,0), og den kan være en del av dungen med masser (AN22). Hvor tykt steinlaget er, og hva som ligger under, kan ikke ses. Det er derfor ikke vist at E-23 er feil ved muren.
+- *Faktum:* på sydveggen er betongen bare synlig øverst. Om ringmuren fortsetter bak steinene, kan ikke ses.
+- *Faktum:* betongveggen fra 1983 ses bare på den sørlige delen av langveggen i vest. I nord er tørrmuren synlig under svillen.
+- *Vurdering, tverrmuren (AN81):* foten ligger under overflaten, altså under ca. +1,6–2,0. Det motsier ikke +0,4–0,6. Begrunnelsen bygger på terrenget utenfor muren (+0,69), som bildene ikke viser.
+- *Vurdering, langveggene (AN82):* i nord går muren ned under ca. +1,4–1,7, og AN82 har foten på ca. +0,4–1,5 der. Det motsier ikke antakelsen. I sør er muren skjult. Overflaten i nord ligger opptil ca. 0,7 m over E-23, men den er løs stein og sier ikke noe om terrenget eller foten under.
+- *Vurdering, sydveggen (AN83):* bakken inntil muren (ca. +2,8) og i gropa foran (ca. +2,3) ligger over eller ved +2,35, så antakelsen er ikke motsagt. Men grunnlaget er svakere. AN83 bygger på at ringmuren av betong er fundamentert som fundamentene fra 1980-tallet. Bildene viser at det er en tørrmur som står mot gropa, og betong bare øverst.
+- *Slutning:* estimatene står, og ingen tall i `beregninger/murfot.json` er endret. Kontrollen gir bare en øvre grense for foten der bildet er tatt. Foten kan først ses når det graves (S26).
+- *Slutning:* inntil tverrmuren ligger det i dag 0,75–1,15 m stein og jord over bunnen av gropa. Steinene må flyttes før det graves der. Det er ikke ført inn i graveomfanget eller mengdene. Bildene kan brukes til å anslå steinmengden langs muren (AN23, i dag 5–15 m³) når graveplanen kontrolleres før befaringen.
 
 ## Det som ikke er målt
 

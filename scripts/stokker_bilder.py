@@ -23,11 +23,15 @@ original was removed while an identical copy is kept (same processed name) is li
 
 Usage (from the project root):
     uv run scripts/stokker_bilder.py candidates [--from 2026-10-01] [--all-timber] [--newest-first] [--no-sheets]
-    uv run scripts/stokker_bilder.py crop
-    uv run scripts/stokker_bilder.py csv
+    uv run scripts/stokker_bilder.py crop [--from-nr N --copy-to DIR]
+    uv run scripts/stokker_bilder.py csv [--from-nr N --out PATH]
     uv run scripts/stokker_bilder.py duplicates
     uv run scripts/stokker_bilder.py trash-duplicates [--dry-run]
     uv run scripts/stokker_bilder.py crop-ids <Drive folder link or id> [--dry-run]
+
+A new round of photos is added after the rows already in the spreadsheet: --from-nr N picks the rows from review
+number N on. crop --copy-to copies their crops to a folder of their own, to be uploaded to the stokker_crop folder on
+Drive in one go, and csv --out writes only their rows, to be pasted below the rows already filled in.
 
 crop-ids lists the Drive folder the crops were uploaded to (read-only token), matches the files to the rows by name,
 writes crop_drive_id into stokker.json and writes the CSV again.
@@ -191,6 +195,15 @@ def cmd_crop(args) -> int:
         box = (max(0, int((x - mx) * W)), max(0, int((y - my) * H)),
                min(W, int((x + w + mx) * W)), min(H, int((y + h + my) * H)))
         im.crop(box).save(CROP_DIR / crop_name(e), quality=90)
+    if args.copy_to:
+        import shutil
+        dest = Path(args.copy_to)
+        dest.mkdir(parents=True, exist_ok=True)
+        new = [e for e in data if "fjernet" not in e and e["nr"] >= (args.from_nr or 0)
+               and needs_crop(e, per_photo[e["processed"]])]
+        for e in new:
+            shutil.copy2(CROP_DIR / crop_name(e), dest / crop_name(e))
+        print(f"{len(new)} crops copied to {dest}")
     uncropped = sum(1 for e in data if "fjernet" not in e and not needs_crop(e, per_photo[e["processed"]]))
     print(f"crops in {CROP_DIR}: {len(list(CROP_DIR.glob('*.jpg')))}; {uncropped} rows use the whole photo (not cropped)")
     return 0
@@ -235,8 +248,10 @@ def cmd_csv(args) -> int:
         print(f"{DATA}: {removed} entries noted as removed, {relinked} linked to a kept copy")
     rows = []
     per_photo = rows_per_photo(data["stokker"])
+    from_nr = getattr(args, "from_nr", None)   # crop-ids calls this without the option
+    out_csv = Path(args.out) if getattr(args, "out", None) else OUT_CSV
     for e in data["stokker"]:
-        if "fjernet" in e:
+        if "fjernet" in e or (from_nr and e["nr"] < from_nr):
             continue
         local = (CROP_DIR / crop_name(e)).resolve().as_uri()  # temporary link until the crop is on Drive
         original = drive_url(e.get("original_drive_id"))
@@ -252,11 +267,12 @@ def cmd_csv(args) -> int:
             r[f"ombruk_{p}"] = src.get("ombruk", "")
             r[f"kommentar_{p}"] = src.get("kommentar", "")
         rows.append(r)
-    with OUT_CSV.open("w", encoding="utf-8-sig", newline="") as f:
+    out_csv.parent.mkdir(parents=True, exist_ok=True)
+    with out_csv.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    print(f"wrote {OUT_CSV} ({len(rows)} rows)")
+    print(f"wrote {out_csv} ({len(rows)} rows)")
     return 0
 
 
@@ -401,7 +417,11 @@ def main(argv=None) -> int:
     c.add_argument("--no-sheets", action="store_true", help="do not write contact sheets")
     cr = sub.add_parser("crop")
     cr.add_argument("--force", action="store_true", help="crop again even if the file exists (after a box is changed)")
-    sub.add_parser("csv")
+    cr.add_argument("--from-nr", type=int, help="with --copy-to: only rows from this review number on")
+    cr.add_argument("--copy-to", help="also copy the crops (from --from-nr on) to this folder, for upload to Drive")
+    cs = sub.add_parser("csv")
+    cs.add_argument("--from-nr", type=int, help="only rows from this review number on (a new round)")
+    cs.add_argument("--out", help="write to this file instead of prosjektering/ombruk/stokker_bilder.csv")
     sub.add_parser("duplicates")
     ci = sub.add_parser("crop-ids")
     ci.add_argument("folder", help="Drive folder (link or id) the crops were uploaded to")

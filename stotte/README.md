@@ -32,7 +32,7 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | `aktivitet/` | Aktivitetsoversikt per ordning til annotering: `<ordning>_timer.csv` (person og måned) og `<ordning>_fakturaer.csv` (leverandør og måned), med forslag til aktivitet fra `forslag.json`. Lages med `uv run python scripts/aktivitet.py --grant KMF` (KMF, BYA, UNI, ENOVA-KL, ENOVA-OM, SF). Timene leses fra Werkz-eksporten i `../stotte`, som ikke kopieres hit. |
 | `2026-12-09_okonomirapportering_krav_og_form.md` | Hva Kulturminnefondet, Byantikvaren, UNI og de to Enova-ordningene krever av regnskap, bilag og form ved sluttrapport og utbetaling, og foreslått oppbygning av kostnadsredegjørelsene |
 | `2026-12-03_okonomigjennomgang.md` | Kritisk gjennomgang av kostnadene mot Kulturminnefondet, Byantikvaren og UNI: krav, vurderingsmatrise, avklaringer og beslutninger |
-| `2026-12-03_kostnader_og_timer_sluttrapport.md` | Grunnlag for økonomidelen av sluttrapportene: fakturagrupper, fordeling per ordning og timer (laget i `../stotte`) |
+| `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` | Grunnlag for økonomidelen av sluttrapportene: fakturagrupper, fordeling per ordning og timer. Master i `../stotte`, ikke kopiert hit. |
 | `2026-06-27_stotte_sammendrag.md` | Sammendrag av `../stotte`-prosjektet: datamodell, støttekoordinering og kumulering |
 | `2026-06-23_hrp_brev_stoetteordninger_ek.md` | Brev til HRP om støtteordninger og egenkapital |
 | `fg30_skattefunn_vurdering.md` | Intern vurdering av Skattefunn-egnethet |

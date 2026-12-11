@@ -64207,6 +64207,1393 @@
    "kommentar": "Hvitmalt stolpe ved døra til høyre, trolig gammel stolpe som er malt eller kledd. Kontorer (1. etasje), 12.01.2023. Står i bygget og skal trolig bli stående.",
    "crop_drive_id": "1ViFbjg_zCc2Zw9e8GVvfz3vMCcTC5DB8",
    "demonteres": "nei"
+  },
+  {
+   "nr": 2018,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6771_Ø1_180mm_fukt.HEIC",
+   "original_drive_id": "1todQPKDHYBMq_n83zmLNEHXIUNeYB3BV",
+   "processed": "20261211_075845.jpg",
+   "n": 1,
+   "boks": [
+    0.29,
+    0.36,
+    0.43,
+    0.3
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø1 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1xYxNoyjRT705cRkk2eSEWZsevSpleB71"
+  },
+  {
+   "nr": 2019,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6772_Ø2_210mm_fuktig.HEIC",
+   "original_drive_id": "102FhafTTgi4uWM7AOTVexXCdadkhcy1T",
+   "processed": "20261211_075923.jpg",
+   "n": 1,
+   "boks": [
+    0.26,
+    0.35,
+    0.59,
+    0.33
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø2 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1nQEYKC5zBhFrrvU6KFpK6R0O_TuwIjrB"
+  },
+  {
+   "nr": 2020,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6773_Ø3_160mm_fukt.HEIC",
+   "original_drive_id": "1QE4OCb6z7Co9EpwRvz9j66UvU1pGYa0i",
+   "processed": "20261211_075926.jpg",
+   "n": 1,
+   "boks": [
+    0.2,
+    0.43,
+    0.58,
+    0.38
+   ],
+   "diameter_cm": 16,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø3 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 160 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "18HroQXJdBiD-Q_PWt9R0AKMYGgxTu4Qw"
+  },
+  {
+   "nr": 2021,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6774_Ø4_190mm_fukt.HEIC",
+   "original_drive_id": "1uwwBxDUzRa1ocqq3_l4UinoZ__BHJVDM",
+   "processed": "20261211_075951.jpg",
+   "n": 1,
+   "boks": [
+    0.21,
+    0.38,
+    0.61,
+    0.37
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø4 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "12Gt55P98xP2O4mx6xAhJ7IeTXl5tInFE"
+  },
+  {
+   "nr": 2022,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6775_Ø5_280mm_fukt.HEIC",
+   "original_drive_id": "1VTDFrmDqlFloO2A1HgiyOJtIsLwa7oVY",
+   "processed": "20261211_080000.jpg",
+   "n": 1,
+   "boks": [
+    0.12,
+    0.38,
+    0.74,
+    0.36
+   ],
+   "diameter_cm": 28,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø5 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 280 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1shoB6Buoiy7rtl1aYV8jj4Vmn8vafFMw"
+  },
+  {
+   "nr": 2023,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6776_Ø6_250mm_fukt.HEIC",
+   "original_drive_id": "1HfhR2qyPJdafRsoQOwaa806wcsFMkHbC",
+   "processed": "20261211_080031.jpg",
+   "n": 1,
+   "boks": [
+    0.21,
+    0.32,
+    0.72,
+    0.36
+   ],
+   "diameter_cm": 25,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø6 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 250 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1A3UpEzMppI9xjCdUIp9Ze-9ye17w6s8_"
+  },
+  {
+   "nr": 2024,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6777_Ø7_210mm_fukt.HEIC",
+   "original_drive_id": "1VChUJlODHSXmLgFnBpC92o03newOy6MY",
+   "processed": "20261211_080040.jpg",
+   "n": 1,
+   "boks": [
+    0.37,
+    0.38,
+    0.58,
+    0.39
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø7 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1DX4qlXpbZaALLm3RiJCKEyox9D81u2vq"
+  },
+  {
+   "nr": 2025,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6778_Ø8_200mm_fukt.HEIC",
+   "original_drive_id": "1E2bwX2I_jPJgiUeKp3aDG2Nn4lN5Lp8T",
+   "processed": "20261211_080059.jpg",
+   "n": 1,
+   "boks": [
+    0.19,
+    0.36,
+    0.62,
+    0.37
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø8 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1jcOeoZCRKzk_uFj_6VYIyz8otsdMLVuj"
+  },
+  {
+   "nr": 2026,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6779_Ø9_210mm_fukt.HEIC",
+   "original_drive_id": "11KCBzmtUZpXC3THTtoBQ0KDEB-_BEqnT",
+   "processed": "20261211_080110.jpg",
+   "n": 1,
+   "boks": [
+    0.32,
+    0.45,
+    0.52,
+    0.3
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø9 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1r2guGnLCGUyI6bfcQYOpYfvqMNxyAx3i"
+  },
+  {
+   "nr": 2027,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6780_Ø10_190mm_fukt.HEIC",
+   "original_drive_id": "1kT0WsJ99mqTqzMl77BNNjqirlEcdnR7A",
+   "processed": "20261211_080126.jpg",
+   "n": 1,
+   "boks": [
+    0.24,
+    0.3,
+    0.55,
+    0.38
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø10 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1udw82OyJ7vT-GI5SOW9flgpAsrpFqQKd"
+  },
+  {
+   "nr": 2028,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6781_Ø11_160mm_fukt.HEIC",
+   "original_drive_id": "19GrxoDTjmLgF5wHkfdrPfToKN21zm-qe",
+   "processed": "20261211_080158.jpg",
+   "n": 1,
+   "boks": [
+    0.35,
+    0.37,
+    0.56,
+    0.37
+   ],
+   "diameter_cm": 16,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø11 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 160 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1r4B2X0o7519NtCIWdrEavVldYviWNWng"
+  },
+  {
+   "nr": 2029,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6782_Ø12_190mm_fukt.HEIC",
+   "original_drive_id": "1LrXzdRe6Nfg9g1epH1HeYtgV0DdksmAH",
+   "processed": "20261211_080231.jpg",
+   "n": 1,
+   "boks": [
+    0.12,
+    0.29,
+    0.7,
+    0.36
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø12 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1JpRdVU2vuGbSWsJRkJdxNpsznUIKdq1Z"
+  },
+  {
+   "nr": 2030,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6783_Ø13_220mm_fukt.HEIC",
+   "original_drive_id": "19s5kdpb67YrjAn0DAiFNC9g8fyDkuLvV",
+   "processed": "20261211_080242.jpg",
+   "n": 1,
+   "boks": [
+    0.29,
+    0.39,
+    0.69,
+    0.32
+   ],
+   "diameter_cm": 22,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø13 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 220 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1MQQTSqj9DJheW1-stxohlEsDP39Uh6-s"
+  },
+  {
+   "nr": 2031,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6784_Ø14_200mm_fukt.HEIC",
+   "original_drive_id": "142qo3P9MxJTYf3NjIhzgQ6hg9aEvjbm9",
+   "processed": "20261211_080304.jpg",
+   "n": 1,
+   "boks": [
+    0.37,
+    0.32,
+    0.6,
+    0.34
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø14 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1p9mWRoyRKczG_xa6SCIlFib-xGH3MhH8"
+  },
+  {
+   "nr": 2032,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6785_Ø15_210mm_fukt.HEIC",
+   "original_drive_id": "1-OtJwsjwg6ohL9SCJpvAKucvptumpKgX",
+   "processed": "20261211_080320.jpg",
+   "n": 1,
+   "boks": [
+    0.27,
+    0.29,
+    0.71,
+    0.52
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø15 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1jDzGCzv9_902-8T_hDT7-jQeUwZJ9GKF"
+  },
+  {
+   "nr": 2033,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6786_Ø16_200mm_fukt.HEIC",
+   "original_drive_id": "1DeBml_tI7kod-6V_zVF9su1XL9pRWkTN",
+   "processed": "20261211_080339.jpg",
+   "n": 1,
+   "boks": [
+    0.4,
+    0.49,
+    0.57,
+    0.35
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø16 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1AxxDFV0-h3UoW226TMpdoexvHJzee6ZJ"
+  },
+  {
+   "nr": 2034,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6787_Ø17_240mm_fukt.HEIC",
+   "original_drive_id": "1l4UQO8zGAAxo6EUr0oIXInK_Jfrf17bd",
+   "processed": "20261211_080353.jpg",
+   "n": 1,
+   "boks": [
+    0.19,
+    0.41,
+    0.79,
+    0.39
+   ],
+   "diameter_cm": 24,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø17 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 240 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1ZbZdEL15chiiBBdfRaVdEAVbH2sxSDJ1"
+  },
+  {
+   "nr": 2035,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6788_Ø18_200mm_fukt.HEIC",
+   "original_drive_id": "1xPQlpCbbWs1Du6IJZsOXpLUvCKWEiCxG",
+   "processed": "20261211_080419.jpg",
+   "n": 1,
+   "boks": [
+    0.22,
+    0.35,
+    0.76,
+    0.34
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø18 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1RnSvhKGBQ_0F1EwUMPtnTUJVSonR3cE9"
+  },
+  {
+   "nr": 2036,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6789_Ø19_180mm_fukt.HEIC",
+   "original_drive_id": "1dgMIxSnuP_JQy8-dzpfd0Rk4XfQe7Dbj",
+   "processed": "20261211_080427.jpg",
+   "n": 1,
+   "boks": [
+    0.23,
+    0.35,
+    0.75,
+    0.5
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø19 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "104flF2icvBFLrBNvZiFSpnF5-w559Pwt"
+  },
+  {
+   "nr": 2037,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6790_Ø20_220mm_fukt.HEIC",
+   "original_drive_id": "1PtPjniY4M4pf_BGprouDnIKbEKdSAaTm",
+   "processed": "20261211_080444.jpg",
+   "n": 1,
+   "boks": [
+    0.21,
+    0.31,
+    0.79,
+    0.33
+   ],
+   "diameter_cm": 22,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø20 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 220 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dfrZnxTxQCFPoKXvb6I8se9teJCIq-rE"
+  },
+  {
+   "nr": 2038,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6791_Ø21_210mm_fukt.HEIC",
+   "original_drive_id": "1FS-JQV4oLw6jueUFZTIMYgHD9khGR6_7",
+   "processed": "20261211_080457.jpg",
+   "n": 1,
+   "boks": [
+    0.09,
+    0.35,
+    0.67,
+    0.37
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø21 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1m2smKHsUn4mkhIPzrtAM8x43ZI5L5g8w"
+  },
+  {
+   "nr": 2039,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6792_Ø22_200mm_fukt.HEIC",
+   "original_drive_id": "1_bVUzRDQAA8Txu6QKDFcMQqY6uWCYbRm",
+   "processed": "20261211_080511.jpg",
+   "n": 1,
+   "boks": [
+    0.14,
+    0.36,
+    0.59,
+    0.42
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø22 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1aZAWqZLONSoob_0MA5-GjLittTDQnE67"
+  },
+  {
+   "nr": 2040,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6793_Ø23_230mm_fukt.HEIC",
+   "original_drive_id": "1dG69klFlESTmhrdOkoXX6uuPzvhFhN5P",
+   "processed": "20261211_080528.jpg",
+   "n": 1,
+   "boks": [
+    0.17,
+    0.41,
+    0.58,
+    0.43
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø23 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1W1pezvz3uDwbxJf1m40-Oy3mQLaHVjZ1"
+  },
+  {
+   "nr": 2041,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6794_Ø24_170mm_fukt.HEIC",
+   "original_drive_id": "1MvtG3zurOGpEwrBRXTsN6BRm48xlQ1nI",
+   "processed": "20261211_080544.jpg",
+   "n": 1,
+   "boks": [
+    0.12,
+    0.39,
+    0.55,
+    0.31
+   ],
+   "diameter_cm": 17,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø24 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 170 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1lrTYLu8OnzBoeyT_WOjk27ccdxbbAACq"
+  },
+  {
+   "nr": 2042,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6795_Ø25_200mm_fukt.HEIC",
+   "original_drive_id": "10AjXlplDXqaXNo6asm256Dp_PX28Nujz",
+   "processed": "20261211_080601.jpg",
+   "n": 1,
+   "boks": [
+    0.1,
+    0.42,
+    0.59,
+    0.3
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø25 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1sEjdyjqd4IShw-m5TujJlQ_s9VObVtpJ"
+  },
+  {
+   "nr": 2043,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6796_Ø26_220mm_fukt.HEIC",
+   "original_drive_id": "1iGYpcvNzqNQP7FjqK5DPjeDYacHfP9d1",
+   "processed": "20261211_080628.jpg",
+   "n": 1,
+   "boks": [
+    0.45,
+    0.38,
+    0.37,
+    0.24
+   ],
+   "diameter_cm": 22,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø26 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 220 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1ioBoSFZzpASxNXesBUwc5dg5MJmdIre9"
+  },
+  {
+   "nr": 2044,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6797_Ø27_180mm_fukt.HEIC",
+   "original_drive_id": "167MCTU3FlRN_oF6d1EVaVJzce0iUPGHq",
+   "processed": "20261211_080651.jpg",
+   "n": 1,
+   "boks": [
+    0.29,
+    0.38,
+    0.69,
+    0.42
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø27 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1MUczaGyvOi5BB8OehtOMmXHtza3EG6UX"
+  },
+  {
+   "nr": 2045,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6798_Ø28_160mm_fukt.HEIC",
+   "original_drive_id": "1gZnlmYacUBySFVXc0B8mHtzuyFzIaINg",
+   "processed": "20261211_080702.jpg",
+   "n": 1,
+   "boks": [
+    0.35,
+    0.34,
+    0.65,
+    0.38
+   ],
+   "diameter_cm": 16,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø28 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 160 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1L0eQj1KFbt527v2aqX3RskNfDT7CV4hJ"
+  },
+  {
+   "nr": 2046,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6799_Ø29_210mm_fukt.HEIC",
+   "original_drive_id": "1G-TON27x0Sx9z3_f4_w7YFJIqYWRJzBZ",
+   "processed": "20261211_080726.jpg",
+   "n": 1,
+   "boks": [
+    0.31,
+    0.37,
+    0.68,
+    0.37
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø29 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dZA-vtwbLI_Npd14idXVneU7iqiUuFQI"
+  },
+  {
+   "nr": 2047,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6800_Ø30_200mm_fukt.HEIC",
+   "original_drive_id": "1UH7gXwaZDLS4fBQ_1EW3Gr6HDQw8TseB",
+   "processed": "20261211_080747.jpg",
+   "n": 1,
+   "boks": [
+    0.27,
+    0.36,
+    0.7,
+    0.39
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø30 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1o96uBMBY4QK3x9F-QShHCs8rm5kyY-MF"
+  },
+  {
+   "nr": 2048,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6801_Ø31_180mm_fukt.HEIC",
+   "original_drive_id": "1hC58OlKsN4PMSs1_RvrVuDJzRsXvzq5w",
+   "processed": "20261211_080755.jpg",
+   "n": 1,
+   "boks": [
+    0.37,
+    0.42,
+    0.63,
+    0.32
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø31 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1KYnkmWcf_qqE4zE2TH58KtzYS2HKIbWN"
+  },
+  {
+   "nr": 2049,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6802_Ø32_230mm_fukt.HEIC",
+   "original_drive_id": "1jVOWxOzFrg3Ity8AaOI7BFmd_-2OJ99j",
+   "processed": "20261211_080816.jpg",
+   "n": 1,
+   "boks": [
+    0.19,
+    0.3,
+    0.8,
+    0.39
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø32 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1yj9DSEeCx2DZ-3Cy-CpI_Iq2OaUy2Mv3"
+  },
+  {
+   "nr": 2050,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6803_Ø33_250mm_fukt.HEIC",
+   "original_drive_id": "1qyGZ6KhIN2cJWz4RvN0TUlTieVPYDqjH",
+   "processed": "20261211_080824.jpg",
+   "n": 1,
+   "boks": [
+    0.32,
+    0.33,
+    0.57,
+    0.24
+   ],
+   "diameter_cm": 25,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø33 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 250 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1cX48HcqMP3OcFRa69otbKLAhLe9dKjNR"
+  },
+  {
+   "nr": 2051,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6804_Ø34_180mm_fukt.HEIC",
+   "original_drive_id": "1ItXQXPKGRz9CMREOFPrmnNvtEUeZ8T-1",
+   "processed": "20261211_080846.jpg",
+   "n": 1,
+   "boks": [
+    0.35,
+    0.4,
+    0.65,
+    0.3
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø34 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1sgPTqwzT0eFjYsda2N9q-KAjSL_eXezW"
+  },
+  {
+   "nr": 2052,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6805_Ø35_200mm_fukt.HEIC",
+   "original_drive_id": "1tDdv_nq4uQNw0G-ZUc1ghbkkGMjnSaZN",
+   "processed": "20261211_080854.jpg",
+   "n": 1,
+   "boks": [
+    0.31,
+    0.42,
+    0.69,
+    0.3
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø35 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1Vvo7c6ci7b2cMLh8DRDsxqS_LesnuJS7"
+  },
+  {
+   "nr": 2053,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6806_Ø36_180mm_fukt.HEIC",
+   "original_drive_id": "1fyWJGOgwF7ovUlNVoPUCHeDq4MHSE9TH",
+   "processed": "20261211_080913.jpg",
+   "n": 1,
+   "boks": [
+    0.08,
+    0.35,
+    0.62,
+    0.37
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø36 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dATdBlwFyneFun4vsdsHgq53NzwO1mRv"
+  },
+  {
+   "nr": 2054,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6807_Ø37_190mm_fukt.HEIC",
+   "original_drive_id": "1bmMtQvI68wwATy3x2SNUAfTVXwu9urKh",
+   "processed": "20261211_080932.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.37,
+    0.81,
+    0.35
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø37 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1jGFzO_lj9cnCJggZVSGdizOmRDIPbfbB"
+  },
+  {
+   "nr": 2055,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6808_Ø38_180mm_fukt.HEIC",
+   "original_drive_id": "18xmXoKJuEH4ggd6pJGVMgxqWfFCtY6j3",
+   "processed": "20261211_080939.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.48,
+    0.69,
+    0.31
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø38 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1QmxZ4nmkLkFTTAeU9jGSHkwDcSyWbWpt"
+  },
+  {
+   "nr": 2056,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6809_Ø29_190mm_fukt.HEIC",
+   "original_drive_id": "1KL3IVPEeEhCb9Yvl3knn-QXtj7skXIjk",
+   "processed": "20261211_080958.jpg",
+   "n": 1,
+   "boks": [
+    0.14,
+    0.45,
+    0.6,
+    0.2
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø29 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Filnavnet sier Ø29, men Ø29 er også IMG_6799. Trolig Ø39 (Ø39 mangler ellers). Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dvSoVtVq1Y3HUf_fQOd66kL3-pETLLjR"
+  },
+  {
+   "nr": 2057,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6810_Ø40_200mm_fukt.HEIC",
+   "original_drive_id": "1SwHmblgxDh8qt7e_YISlJjUfrdyURdX0",
+   "processed": "20261211_081008.jpg",
+   "n": 1,
+   "boks": [
+    0.05,
+    0.35,
+    0.67,
+    0.29
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø40 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1TZO5uiWe5JwOY1sb5kycQk6cK5PeDagq"
+  },
+  {
+   "nr": 2058,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6811_Ø41_220mm_fukt.HEIC",
+   "original_drive_id": "1787kSsc57NnNl5ec_maLdl9MYqgocpKs",
+   "processed": "20261211_081032.jpg",
+   "n": 1,
+   "boks": [
+    0.13,
+    0.36,
+    0.64,
+    0.23
+   ],
+   "diameter_cm": 22,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø41 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 220 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1WW5ghAxF1AQ_h784BEyncAwY0BcGui99"
+  },
+  {
+   "nr": 2059,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6812_Ø42_180mm_fukt.HEIC",
+   "original_drive_id": "1tnnrJieLtqWcor8W9N3Mfj-M3hVkR25l",
+   "processed": "20261211_081049.jpg",
+   "n": 1,
+   "boks": [
+    0.06,
+    0.36,
+    0.7,
+    0.27
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø42 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1CJQ7Uh8HWNgr3jQK8vR08XlBzTvtwjIX"
+  },
+  {
+   "nr": 2060,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6813_Ø43_230mm_fukt.HEIC",
+   "original_drive_id": "1nFZDgN-Wg8_vdTT1FWKxU9rIepu7i-Y_",
+   "processed": "20261211_081059.jpg",
+   "n": 1,
+   "boks": [
+    0.19,
+    0.48,
+    0.57,
+    0.24
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø43 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1xvpcLJ4wt74HVk6EPatppIbqNhxRsCzg"
+  },
+  {
+   "nr": 2061,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6814_Ø44_200mm_fukt.HEIC",
+   "original_drive_id": "1VhMyLNANhpt8WEgMGQ2yzoFSkcnqLVfq",
+   "processed": "20261211_081119.jpg",
+   "n": 1,
+   "boks": [
+    0.06,
+    0.36,
+    0.71,
+    0.25
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø44 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1T43G5FHH1r7LtmrNCywNLmOh6vCHsQZq"
+  },
+  {
+   "nr": 2062,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6815_Ø45_160mm_fukt.HEIC",
+   "original_drive_id": "1Idk4_Gt44ceqiEmEN7Tabd--tSRPg6MK",
+   "processed": "20261211_081125.jpg",
+   "n": 1,
+   "boks": [
+    0.06,
+    0.38,
+    0.73,
+    0.24
+   ],
+   "diameter_cm": 16,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø45 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 160 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1r1a_IxF3KsIXJEbrKbkcIM3DX2iZ2cS9"
+  },
+  {
+   "nr": 2063,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6816_Ø46_290mm_fukt.HEIC",
+   "original_drive_id": "1ylCan3Lgcej6TEXM_ej8dXEIbDW0Jy2q",
+   "processed": "20261211_081145.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.45,
+    0.78,
+    0.27
+   ],
+   "diameter_cm": 29,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø46 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 290 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1NafALBvQ-9w4Up19yncFQSvjeAybtj73"
+  },
+  {
+   "nr": 2064,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6817_Ø47_170mm_fukt.HEIC",
+   "original_drive_id": "1eWxDjgB47CMFh1ZKA42_30tmr3rWcGdk",
+   "processed": "20261211_081207.jpg",
+   "n": 1,
+   "boks": [
+    0.04,
+    0.4,
+    0.63,
+    0.22
+   ],
+   "diameter_cm": 17,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø47 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 170 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1pMHBFeEHbloYh-sK41lVo7H8U3PCDp-t"
+  },
+  {
+   "nr": 2065,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6818_Ø48_240mm_fukt.HEIC",
+   "original_drive_id": "1Z9ek6SxotSesu77jK_PidhdhN55531GC",
+   "processed": "20261211_081230.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.36,
+    0.79,
+    0.32
+   ],
+   "diameter_cm": 24,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø48 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 240 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1Hp2HTbQdivUaG2FGbPiPX9c6kBxuXpvw"
+  },
+  {
+   "nr": 2066,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6819_Ø49_fukt.HEIC",
+   "original_drive_id": "1IAosIPcSqzexGzv0IqsUZxhRC0aX-H7-",
+   "processed": "20261211_081251.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.42,
+    0.68,
+    0.25
+   ],
+   "diameter_cm": "",
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø49 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Kristian: fuktig. Kristian har ikke skrevet diameter i filnavnet. Diameteren er ikke anslått. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1wf66CDXBKuF-hbejKTGSxaKVVwz7K8WT"
+  },
+  {
+   "nr": 2067,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6820_Ø50_190mm_fukt.HEIC",
+   "original_drive_id": "1GsUwhTNb-sX5RrNN1ExeLJXydhzlJHvP",
+   "processed": "20261211_081315.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.44,
+    0.76,
+    0.24
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø50 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1XEOwqOvarz0JS5vr-h1ERScQP9EfsGZx"
+  },
+  {
+   "nr": 2068,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6821_Ø51_190mm_fukt.HEIC",
+   "original_drive_id": "1aCIonwkpb7Oc0bpPRl6xxO9EWPrZCAnO",
+   "processed": "20261211_081321.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.48,
+    0.69,
+    0.21
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø51 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1sJ-0r6iTSjcM4_g7ntTJQ8DjhIT1pVFV"
+  },
+  {
+   "nr": 2069,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6822_Ø52_200mm_fukt.HEIC",
+   "original_drive_id": "1AIOnPxkExHdSm-KO8Os2kSr25RMdnVgy",
+   "processed": "20261211_081330.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.46,
+    0.81,
+    0.26
+   ],
+   "diameter_cm": 20,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø52 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 200 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dvAOkSKTE9kDGexFXbd-NUVICf266el-"
+  },
+  {
+   "nr": 2070,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6823_Ø53_160mm_fukt.HEIC",
+   "original_drive_id": "1XsvUubYBjIq5iDAOc2mFKdov8fm0_wvM",
+   "processed": "20261211_081344.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.48,
+    0.73,
+    0.24
+   ],
+   "diameter_cm": 16,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk Ø53 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 160 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1jGNer5JthOvnLYCvtDkpVTy_oaUwRaO0"
+  },
+  {
+   "nr": 2071,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6824_Ø54_190mm_fukt.HEIC",
+   "original_drive_id": "1h4ZETEvL68Je46Qk0OCCBUXpypMQ7yFq",
+   "processed": "20261211_081348.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.35,
+    0.8,
+    0.45
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk Ø54 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Bildet er uskarpt. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1fi_2v5AJbV1wNYNg6cELCuQ2vugHxHLj"
+  },
+  {
+   "nr": 2072,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6825_Pillar31_340mm_kort.HEIC",
+   "original_drive_id": "1FvuuNLQOXDZgQTPtXvfxNefdJSY37poz",
+   "processed": "20261211_081501.jpg",
+   "n": 1,
+   "boks": [
+    0.32,
+    0.42,
+    0.66,
+    0.31
+   ],
+   "diameter_cm": 34,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar31» (trolig søyle 31) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 340 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "16gdULRJfHALXj8pUIxhHg0fyyu3DP5ha"
+  },
+  {
+   "nr": 2073,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6826_Pillar32_360mm_kort_skadet.HEIC",
+   "original_drive_id": "1qj9Tie87W61yz8xsCaEyj7Dm080Tn71M",
+   "processed": "20261211_081533.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.34,
+    0.79,
+    0.39
+   ],
+   "diameter_cm": 36,
+   "lengde_cm": "",
+   "ombruk": "K",
+   "kommentar": "Stokk ved «Pillar32» (trolig søyle 32) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 360 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort, skadet. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. K fordi Kristian skriver at den er kort og skadet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1dxUlkUXelQSlCLesKNFX0O_UzlGMUjxQ"
+  },
+  {
+   "nr": 2074,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6827_Pillar33_360mm_kort.HEIC",
+   "original_drive_id": "1ESBzes4fZaXM-2GlTSyshO6yXuq3Pyt5",
+   "processed": "20261211_081615.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.29,
+    0.84,
+    0.41
+   ],
+   "diameter_cm": 36,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar33» (trolig søyle 33) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 360 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1wGLuLhkb26saU9VM6K3CScrVTJSDdQVk"
+  },
+  {
+   "nr": 2075,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6828_Pillar35_350mm_kort.HEIC",
+   "original_drive_id": "1alKDtuCkdXuCsEEbJFgPNiszAm4U25eq",
+   "processed": "20261211_081647.jpg",
+   "n": 1,
+   "boks": [
+    0.18,
+    0.5,
+    0.64,
+    0.26
+   ],
+   "diameter_cm": 35,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar35» (trolig søyle 35) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 350 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Tre bilder ved samme søyle (IMG_6828–6830) med ulike mål, trolig tre stokker. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "16g75Luqww-EeMBZLqPesMFJuhYAdjmHV"
+  },
+  {
+   "nr": 2076,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6829_Pillar35_180mm_fukt.HEIC",
+   "original_drive_id": "1qILUpOjCRLmEmN9Ogk3vNiEu6c498JDv",
+   "processed": "20261211_081700.jpg",
+   "n": 1,
+   "boks": [
+    0.16,
+    0.48,
+    0.36,
+    0.27
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk ved «Pillar35» (trolig søyle 35) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Målebåndet går over to stokker. Raden gjelder den venstre, som målebåndet starter på. Den høyre er IMG_6830. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "14BhUlOa1iTXEZGGi5maR0hMvyF6QbzAg"
+  },
+  {
+   "nr": 2077,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6830_Pillar35_230mm_kort.HEIC",
+   "original_drive_id": "16kd03YAhEo-KaT_m1hnZj7Kwcg83tWY7",
+   "processed": "20261211_081705.jpg",
+   "n": 1,
+   "boks": [
+    0.54,
+    0.47,
+    0.44,
+    0.28
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar35» (trolig søyle 35) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Den venstre stokken i bildet er IMG_6829. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1d1DTgv2L4TyW1OejYwG-ldYd3_uIIFJj"
+  },
+  {
+   "nr": 2078,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6831_N1_230mm_behold.HEIC",
+   "original_drive_id": "1h1g7aBtYv_PJL9nULTk3si7swFQTdEmV",
+   "processed": "20261211_081849.jpg",
+   "n": 1,
+   "boks": [
+    0.36,
+    0.42,
+    0.58,
+    0.21
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N1 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: beholdes. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "nei",
+   "crop_drive_id": "1kCdX3paQLOYcHnAtyQUOcM3oE9HY_lnr"
+  },
+  {
+   "nr": 2079,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6832_N2_230mm_beholde.HEIC",
+   "original_drive_id": "1zZ1v75eKcF0L-TzpLeMhgMtpZvQnwP9c",
+   "processed": "20261211_081907.jpg",
+   "n": 1,
+   "boks": [
+    0.43,
+    0.29,
+    0.47,
+    0.15
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N2 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: beholdes. Stokkenden er liten i bildet. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "nei",
+   "crop_drive_id": "1CEyNFh0eQvVpjrXNidZsLE8VnKH_FVmI"
+  },
+  {
+   "nr": 2080,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6833_N3_230mm_beholde.HEIC",
+   "original_drive_id": "1ALjBMWAZXZPwsVtRiuxGMOA2XwWudI0o",
+   "processed": "20261211_081931.jpg",
+   "n": 1,
+   "boks": [
+    0.1,
+    0.33,
+    0.38,
+    0.14
+   ],
+   "diameter_cm": 23,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N3 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 230 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: beholdes. Stokkenden er liten i bildet. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "nei",
+   "crop_drive_id": "1HnffgMS7OCt6iqKvtHLDO7-CZN9UfooK"
+  },
+  {
+   "nr": 2081,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6835_N4_180mm_fukt.HEIC",
+   "original_drive_id": "1b9aqgOPM-Clli_v6v8iKpCHIHYqdEfR-",
+   "processed": "20261211_082022.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.35,
+    0.7,
+    0.28
+   ],
+   "diameter_cm": 18,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N4 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 180 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1kkssxLwlh6p6VBpuHuenegoM4otMUCz4"
+  },
+  {
+   "nr": 2082,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6836_N6_150mm_fukt.HEIC",
+   "original_drive_id": "1LklSZrqYd_-7eRwkezyW8Gso1eZMP-ZR",
+   "processed": "20261211_082033.jpg",
+   "n": 1,
+   "boks": [
+    0.25,
+    0.55,
+    0.38,
+    0.23
+   ],
+   "diameter_cm": 15,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk N6 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 150 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Raden gjelder den venstre stokken, som målebåndet ligger på. Den høyre er ikke målt. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi diameteren er under 18 cm.",
+   "demonteres": "usikker",
+   "crop_drive_id": "13ZxWpqYVcAVSsww0EIMn90dMn99qWaNy"
+  },
+  {
+   "nr": 2083,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6837_N7_250mm_beholde.HEIC",
+   "original_drive_id": "1f0Yp84cZiShQMMXNMQxV4YDS4mto-ees",
+   "processed": "20261211_082039.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.34,
+    0.8,
+    0.35
+   ],
+   "diameter_cm": 25,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N7 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 250 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: beholdes. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "nei",
+   "crop_drive_id": "17sMoACNDxH1_1qlaSYEofugVKGfOjXFp"
+  },
+  {
+   "nr": 2084,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6839_N9_190_fukt.HEIC",
+   "original_drive_id": "1Qehc-ixjGfWlZE7ruThs6MFQCDeF3gea",
+   "processed": "20261211_082127.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.45,
+    0.62,
+    0.28
+   ],
+   "diameter_cm": 19,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N9 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 190 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Filnavnet har «190» uten enhet, lest som 190 mm. Enden er lite synlig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1Tw9-l9mCuAwVtYugLJKla6IOpU3WN398"
+  },
+  {
+   "nr": 2085,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6840_N210_fukt.HEIC",
+   "original_drive_id": "1lmOF7L3HnNcvmuWNUJiwINNhb-IgiTV6",
+   "processed": "20261211_082136.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.38,
+    0.65,
+    0.32
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk «N210» i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Filnavnet sier «N210», trolig N8 med 210 mm (N5 og N8 mangler ellers). Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1DQosvCFRlGayeIV_YFnlKxV1NplmDtY4"
+  },
+  {
+   "nr": 2086,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6841_N10_210mm_fukt.HEIC",
+   "original_drive_id": "15dfYjCtGdtOlR3obV1yhdIFfYeBaWXa-",
+   "processed": "20261211_082159.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.33,
+    0.8,
+    0.37
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "N",
+   "kommentar": "Stokk N10 i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1Z-ewrOfnvJsSugZ7faS-299UKVI7h1_V"
+  },
+  {
+   "nr": 2087,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6842_Pillar51_260mm_kort.HEIC",
+   "original_drive_id": "1vw_j9LdPet65huk9RA6cc7UTMoqKuv-P",
+   "processed": "20261211_082245.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.5,
+    0.52,
+    0.28
+   ],
+   "diameter_cm": 26,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar51» (trolig søyle 51) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 260 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1HcOIdq2IJv5upWXdwK62W73YolCKg75H"
+  },
+  {
+   "nr": 2088,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6843_Pillar51_210mm_kort_fukt.HEIC",
+   "original_drive_id": "1u_HNm9goMnQ26vRMWaWzAFS64PVvjEcn",
+   "processed": "20261211_082256.jpg",
+   "n": 1,
+   "boks": [
+    0.41,
+    0.38,
+    0.58,
+    0.29
+   ],
+   "diameter_cm": 21,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar51» (trolig søyle 51) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 210 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort, fuktig. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1cggh4UGmz3ksVURFOzPgGAmLhXXyh3eE"
+  },
+  {
+   "nr": 2089,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6844_Pillar51_170mm_kort.HEIC",
+   "original_drive_id": "1XxtLniePPXHvTNvAByxgB86J8TMzntXQ",
+   "processed": "20261211_082350.jpg",
+   "n": 1,
+   "boks": [
+    0.0,
+    0.38,
+    0.62,
+    0.26
+   ],
+   "diameter_cm": 17,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar51» (trolig søyle 51) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 170 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Raden gjelder den venstre stokken. Den høyre er IMG_6845. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1JkSubVtKlmnPOhwtH4ZhNqrWQ8v7Wceb"
+  },
+  {
+   "nr": 2090,
+   "original": "extracted/bilder1/Grunnmurstokker 2026 Desember/IMG_6845_Pillar51_270mm_kort.HEIC",
+   "original_drive_id": "17ZrsLTfA9Gy1OZKV6ayu6YHopZabrtor",
+   "processed": "20261211_082354.jpg",
+   "n": 1,
+   "boks": [
+    0.19,
+    0.34,
+    0.66,
+    0.45
+   ],
+   "diameter_cm": 27,
+   "lengde_cm": "",
+   "ombruk": "O",
+   "kommentar": "Stokk ved «Pillar51» (trolig søyle 51) i Kristians bildeserie «Grunnmurstokker» fra kjelleren, 11.12.2026. Endeflaten med målebånd. Diameteren 270 mm er Kristians mål fra filnavnet, ikke avlest av prosjektet. Kristian: kort. Raden gjelder den høyre stokken. Den venstre er IMG_6844. Lengden er ikke i bildet. Demontering og ombruk er anslått fra bildet, med lav sikkerhet. O fordi Kristian skriver at den er kort.",
+   "demonteres": "usikker",
+   "crop_drive_id": "1A3XuL-mfHa8nXn8NSWGVQ665yD-Hnnfg"
   }
  ]
 }

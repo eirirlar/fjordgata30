@@ -173,7 +173,7 @@ Last opp fra `temp/kmf_opplasting/4_vedlegg_kontroller/`:
 
 ## Side 2 og 3: Anmodning om sluttutbetaling, totaler og revisjon
 
-**Kilde for tallene:** prosjektregnskapet fra `../stotte`, `out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`, utarbeidet 10.12.2026. Avsnitt 2 gir regnskap og finansiering, avsnitt 3 det foreslåtte budsjettet og avsnitt 7 de andre tilskuddene. Leverandørlinjene er summert fra fakturaoversikten i avsnitt 5. Hvis prosjektregnskapet blir regnet på nytt, gjelder det nye, og tallene under må sjekkes mot det.
+**Kilde for tallene:** prosjektregnskapet fra `../stotte`, `out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`, utarbeidet 11.12.2026. Avsnitt 2 gir regnskap og finansiering, avsnitt 3 det foreslåtte budsjettet og avsnitt 7 de andre tilskuddene. Leverandørlinjene er summert fra fakturaoversikten i avsnitt 5. Hvis prosjektregnskapet blir regnet på nytt, gjelder det nye, og tallene under må sjekkes mot det.
 
 **Forutsetninger:**
 
@@ -260,11 +260,11 @@ Raden trengs bare hvis skjemaet krever en rad.
 | Legg til: Byggesaksgebyr, midlertidig brukstillatelse i rehabiliteringsperioden 2024 (Trondheim kommune) | 8 950 |
 | Legg til: Reisekostnad, KodeWorks AS | 2 984 |
 
-**Totale kostnader** (regnes ut): **2 500 151**. De dokumenterte kostnadene, med 2 631,5 dugnadstimer, er 2 499 976.
+**Totale kostnader** (regnes ut): **2 500 151**. De dokumenterte kostnadene, med 2 631,5 dugnadstimer, er 2 499 975.
 
-Hver rad er rundet til hele kroner. Radene summerer til postene i prosjektregnskapet: tjenester 1 354 470,62 og diverse 83 414,42.
+Hver rad er rundet til hele kroner for seg. Tjenesteradene summerer til 1 354 471, som er 0,62 kr over posten i prosjektregnskapet (1 354 470,38). Diverse summerer til 83 414 (83 414,42). Derfor viser skjemaet 2 500 151, og ikke 2 500 150, som er 2 499 975,49 pluss den halve dugnadstimen.
 
-**Vedlegg til kostnader:** se opplastingslisten, mappe 5.
+**Vedlegg til kostnader:** prosjektregnskapet fra stotte og fakturakopiene fra Tripletex. Se opplastingslisten.
 
 ### Finansiering
 
@@ -287,7 +287,7 @@ Ingenting å fylle inn.
 
 | Felt | Beløp |
 |---|--:|
-| Egenkapital og egne midler | 335 607 |
+| Egenkapital og egne midler | 334 361 |
 
 #### Lån (0)
 
@@ -299,11 +299,11 @@ Ingen rad legges til.
 |---|---|--:|
 | + Legg til mottatt tilskudd | Stiftelsen UNI, Brann- og bygningsvern av Fjordgata 30 | 13 720 |
 
-#### Offentlige tilskudd (479 631)
+#### Offentlige tilskudd (480 877)
 
 | Knapp / rad | Tekstfelt | Beløp |
 |---|---|--:|
-| Mottatt: Byantikvaren (forhåndsutfylt) | | 185 319 |
+| Mottatt: Byantikvaren (forhåndsutfylt) | | 186 565 |
 | Søkt: Stiftelsen UNI (forhåndsutfylt) | | 0 |
 | + Legg til mottatt tilskudd | Enova, energikartlegging (26/2548) | 241 803 |
 | + Legg til mottatt tilskudd | Enova, mulighetsstudie for ombruk (26/2555) | 798 |
@@ -330,14 +330,7 @@ Under offentlige og private tilskudd står bare den delen av hvert tilskudd som 
 
 Privat andel er over minstekravet på 30 %. Tilskuddet (749 993) er lavere enn kjøpet av varer og tjenester (1 442 084).
 
-**Merk: kolonnen «Delrapport 1» har fortsatt tall på finansieringssiden.** Skjermbildet viser egenkapital 216 273 og tilskudd fra Kulturminnefondet 334 697 der, til sammen 550 970. Kostnadssiden har 0 i samme kolonne. «Summert» tar med begge kolonnene, så finansieringen blir 550 970 høyere enn kostnadene hvis tallene i delrapport 1 blir stående.
-
-- **Hvis tallene i delrapport 1 kan fjernes:** bruk beløpene over.
-- **Hvis de blir stående:** før bare differansen i sluttrapport-kolonnen, så «Summert» blir riktig:
-  - egenkapital og egne midler: 335 607 − 216 273 = **119 334**
-  - ønsket beløp: 749 993 − 334 697 = **415 296**
-
-**Vedlegg til finansiering:** se opplastingslisten, mappe 6.
+**Vedlegg til finansiering:** Feltet står tomt. Kulturminnefondet er allerede informert om de andre tilskuddene. Hvis fondet ber om bekreftelse, sendes tilsagnsbrevene da.
 
 ### Totaler for sum av alle regnskap
 
@@ -355,23 +348,23 @@ Kjøp av tjenester er rådgivende ingeniører, arkitekt, håndverkere, innleid u
 
 Under offentlige og private tilskudd står den delen av de andre tilskuddene til Fjordgata 30 som ligger på de samme kostnadene. Offentlige tilskudd er fra Byantikvaren, Enova og SkatteFUNN. Stiftelsen UNI er en privat stiftelse, og tilskuddet derfra er ført som privat tilskudd. Kulturminnefondet er tidligere informert om de andre tilskuddene. Privat andel er 50,8 %.
 
-Vi ber om utbetaling av 749 993 kroner, som er 30 % av de dokumenterte kostnadene på 2 499 976 kroner, regnet med 2 631,5 dugnadstimer. Det er ikke utbetalt noe tidligere.
+Vi ber om utbetaling av 749 993 kroner, som er 30 % av de dokumenterte kostnadene på 2 499 975 kroner, regnet med 2 631,5 dugnadstimer. Det er ikke utbetalt noe tidligere.
 
 ### Regnskap og revisjon
 
 Hjelpeteksten i skjemaet (skjermbilde 10.12.2026) sier: «For tilsagn over kr. 250 000 skal sluttregnskap være revisorbekreftet.» Tilsagnet er 750 000, så sluttregnskapet må bekreftes av revisor.
 
-**Regnskap og revisjon er utført av navn/stilling:** Magnus [etternavn], revisor, Revisjonsselskapet Varder AS
+**Regnskap og revisjon er utført av navn/stilling:** Karolina Alvera, senior revisor / statsautorisert revisor, Revisjonsselskapet Varder AS
 
 **Adresse:** Henrik Ibsens gate 60A, 0255 Oslo
 
-- Varder AS (v/Magnus) bekreftet revisoroppdraget for KodeWorks Eiendom AS 14.10.2026. Etternavnet hans står ikke i repoet.
+- Karolina Alvera hos Varder gjør revisjonen. Hun er senior revisor og statsautorisert revisor, tlf. +47 986 37 213 (brukeren, 2026-12-11).
 - Adressen er forretningsadressen til Revisjonsselskapet Varder AS (org.nr. 983 535 712) i Enhetsregisteret, slått opp 10.12.2026.
-- «Varder AS» (org.nr. 926 448 005) er registrert med kontortjenester. Det er derfor revisjonsselskapet som er satt inn. Revisoren bør bekrefte navn og selskap.
+- «Varder AS» (org.nr. 926 448 005) er registrert med kontortjenester. Det er derfor revisjonsselskapet som er satt inn. Selskapsnavnet og adressen sjekkes mot revisors uttalelse.
 
 ### Revisjonsberetning
 
-Last opp revisors bekreftelse av sluttregnskapet, når den foreligger. Revisor trenger prosjektregnskapet fra stotte (`../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.xlsx`), når feilene der er rettet, og fakturakopiene.
+Last opp revisors bekreftelse av sluttregnskapet, når den foreligger. Revisor får revisorpakken (`temp/kmf_revisorpakke/`) og har lesetilgang til Tripletex og banken.
 
 ---
 
@@ -457,33 +450,28 @@ Begrunnelse: Tilskuddet har gjort det mulig med skånsom demontering for hånd, 
 
 ## Opplastingsliste
 
-Filene ligger i `temp/kmf_opplasting/`, som ikke er i git. Grensen er 100 vedlegg for hele skjemaet.
+Grensen er 100 vedlegg for hele skjemaet. Filene til de fire første feltene ligger i `temp/kmf_opplasting/`, som ikke er i git. Vedleggene til kostnader og finansiering hentes fra der de ligger (se under).
 
-| Mappe | Felt i skjemaet | Filer | Status |
+| Hvor | Felt i skjemaet | Filer | Status |
 |---|---|--:|---|
 | `1_vedlegg_utfort_arbeid/` | Vedlegg som beskriver det utførte arbeidet | 1 | Klar |
 | `2_fotodokumentasjon/` | Fotodokumentasjon* | 22 | Klar |
 | `3_rapport_fra_utforende_eller_radgivere/` | Rapport fra utførende håndverkere eller rådgivere | 2 | Klar |
 | `4_vedlegg_kontroller/` | Vedlegg - Kontroller | 1 | Klar |
-| `5_vedlegg_til_kostnader/` | Vedlegg til kostnader | Fakturakopier fra Tripletex. Prosjektregnskapet lastes opp fra stotte. | Venter |
-| `6_vedlegg_til_finansiering/` | Vedlegg til finansiering | 5 | Hentes fra Drive |
+| `../stotte` og Tripletex | Vedlegg til kostnader | 1 + fakturakopier | Prosjektregnskapet er klart. Fakturakopiene venter. |
+| – | Vedlegg til finansiering | 0 | Står tomt |
 
-**Mappe 5, vedlegg til kostnader:**
+**Vedlegg til kostnader:**
 
-Prosjektregnskapet lastes opp direkte fra stotte: `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.xlsx`. Det kopieres ikke hit. Det har feil som rettes i stotte før opplasting.
+- **Prosjektregnskapet** lastes opp direkte fra `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.pdf`. Brukeren godkjente det 11.12.2026. Det har fakturaoversikten med fakturanummer og betalingsbilag, timelisten for lønnstimene (vedlegg A), dugnadslisten per person og dag (vedlegg B) og avstemmingen mot hovedboken (vedlegg C). Dermed dekker det kravet om dugnadsliste.
+- **Fakturakopier** hentes fra Tripletex, én per faktura i fakturaoversikten (136). Til sammen med prosjektregnskapet er det over 100 filer, så fakturakopiene må samles i én eller noen få PDF-er, i samme rekkefølge som fakturaoversikten.
 
-- **Prosjektregnskapet** fra `../stotte` (`kmf_prosjektregnskap`, som PDF eller xlsx). Det har fakturaoversikten, timelisten for lønnstimene (vedlegg A) og dugnadslisten per person og dag (vedlegg B), og dekker dermed kravet om dugnadsliste. Det legges inn når stotte har rettet manglene i avsnitt 10:
-  - fakturanumre for 47 fakturaer
-  - beskrivelse av arbeidet på 448 rader i timelistene
-  - org.nr. i toppteksten
-
-  Betalingsbevis, som også står i avsnitt 10, krever ikke Kulturminnefondet.
-- **Fakturakopier**, én per faktura i fakturaoversikten (136), hentet fra Tripletex. Til sammen med prosjektregnskapet er det over 100 filer, så fakturakopiene må samles i én eller noen få PDF-er, i samme rekkefølge som fakturaoversikten.
-
-**Mappe 6, vedlegg til finansiering:** bekreftelse på de andre tilskuddene som står i finansieringen. Originalene ligger på Drive. Avskriftene i repoet har kildenavnet.
+**Vedlegg til finansiering:** Feltet står tomt. Kulturminnefondet er allerede informert om de andre tilskuddene, så vilkåret om bekreftelse på andre mottatte tilskudd er oppfylt (beslutning 2026-12-08). Hvis fondet likevel ber om det, sendes tilsagnsbrevene da:
 
 - Byantikvaren, tilsagnsbrev 02.05.2025 (`bakgrunn/stotte/bya/tilsagnsbrev.md`)
 - Stiftelsen UNI, tildelingsvedtak 03.09.2024 (`bakgrunn/stotte/uni/tildeling.md`)
 - Enova, tilskuddsbrev for energikartleggingen (`bakgrunn/stotte/enova_kl/tilskuddsbrev.md`)
 - Enova, tilskuddsbrev for ombrukskartleggingen (`bakgrunn/stotte/enova_om/tilskuddsbrev.md`)
 - SkatteFUNN, godkjenning av prosjekt 50175835 (ingen avskrift i repoet)
+
+Originalene ligger på Drive.

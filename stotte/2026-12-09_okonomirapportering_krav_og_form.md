@@ -1,6 +1,6 @@
 # Økonomirapportering til støtteordningene – krav og form
 
-> Arbeidsdokument, 2026-12-09. Gjelder hva hver ordning krever av økonomisk rapportering ved sluttrapport og utbetaling, og i hvilken form det skal leveres. Kostnadene og tallene er fra den reviderte beregningen i `../stotte` av 2026-12-09 (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12)). Vurderingen av kostnadene og beslutningene om dem står i `2026-12-03_okonomigjennomgang.md`.
+> Arbeidsdokument, 2026-12-09. Gjelder hva hver ordning krever av økonomisk rapportering ved sluttrapport og utbetaling, og i hvilken form det skal leveres. Kostnadene og tallene er fra beregningen i `../stotte`, som er master: `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (versjon 11.12) og, for Kulturminnefondet, `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`. Kulturminnefondets tall er oppdatert 2026-12-11. Vurderingen av kostnadene og beslutningene om dem står i `2026-12-03_okonomigjennomgang.md`.
 
 **Kilder:**
 - **Kulturminnefondet:** tilsagnsbrevet 18.03.2024 (`bakgrunn/stotte/kmf/tilsagnsbrev.md`), vedtaket om omdisponering og vedtaket om utsatt frist, begge 02.07.2026 (`bakgrunn/2026-07-02_kmf_*`), og siden «Jeg har fått tilskudd» på kulturminnefondet.no, hentet ordrett med curl 2026-12-09 (<https://kulturminnefondet.no/jeg-har-fatt-tilskudd/>).
@@ -21,7 +21,7 @@ Ingen av tilskuddene er utbetalt. SkatteFUNN er ikke med, fordi søknaden ikke e
 | **Bilag** | Kopi av kvitteringer og fakturaer | Kopi av betalte fakturaer og betalingsdokumentasjon | Fakturakopi og bankkvittering |
 | **Timer** | Dugnadsliste (timelister) | Ikke omtalt. Lønn dokumenteres med lønnsbilag | Lønnsbilag (står i omdisponeringssøknaden) |
 | **Frist** | Prosjektslutt 31.12.2026. Sluttrapport senest 31.03.2027 (absolutt frist) | Prosjektperioden er forlenget til 31.12.2026. Byantikvaren har sagt at det er greit (brukeren, 2026-12-09) | Ingen fast frist. Skjemaet sendes automatisk tre år etter oppstart |
-| **Tall i rapporten** | Kostnader 2 499 976, tilskudd 749 993 (30 %) | Kostnader 1 666 143, tilskudd 499 843 (30 %) | Kostnader 356 109, tilskudd 99 750 (28 %) |
+| **Tall i rapporten** | Kostnader 2 499 975, tilskudd 749 993 (30 %) | Kostnader 1 666 143, tilskudd 499 843 (30 %) | Kostnader 356 109, tilskudd 99 750 (28 %) |
 
 | | Enova energikartlegging | Enova ombrukskartlegging |
 |---|---|---|
@@ -58,9 +58,9 @@ Ingen av tilskuddene er utbetalt. SkatteFUNN er ikke med, fordi søknaden ikke e
 - ~~Det kreves ikke bekreftelse fra revisor.~~ **Rettet 2026-12-10:** Hjelpeteksten ved «Regnskap og revisjon» i webskjemaet sier: «For tilsagn over kr. 250 000 skal sluttregnskap være revisorbekreftet.» Tilsagnet er 750 000, så sluttregnskapet må bekreftes av revisor.
 
 **Hva dette betyr for våre tall:**
-- **Fullt tilskudd krever 2 500 000 i totale kostnader.** Kostnadene er 2 499 976, så tilskuddet blir 749 993.
+- **Fullt tilskudd krever 2 500 000 i totale kostnader.** Kostnadene er 2 499 975, så tilskuddet blir 749 993.
 - **Tilskuddet må ikke være større enn det som er kjøpt av varer og tjenester.** Fakturaene er 1 442 084, langt over 749 993. Markos lønn (136 867) og dugnaden (921 025) teller i totalen, men ikke i denne kontrollen.
-- **Privat andel:** dugnaden alene er 921 025, altså 37 % av 2 499 976. Kravet om minst 30 % er oppfylt uten å regne med egenkapitalen.
+- **Privat andel:** dugnaden alene er 921 025, altså 37 % av 2 499 975. Kravet om minst 30 % er oppfylt uten å regne med egenkapitalen.
 - **Dugnadslisten** er timelister per person, med dato, timer og hva som ble gjort. Den lages fra Werkz. Daglig leders og Lasse Holangers timer har ingen beskrivelse i Werkz. Beskrivelsen av arbeidet deres i `2026-12-03_okonomigjennomgang.md` (kapittel 6.2) må stå i listen, minst som en tekst per person.
 - **Andre tilskudd:** Kulturminnefondet er allerede informert.
 
