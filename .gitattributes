@@ -1,0 +1,23 @@
+# T213 (2026-12-11): every text file is stored and checked out with LF, on Windows
+# (Git Bash) and Linux alike. Both run with core.autocrlf=false, so without this rule
+# each tool's own line endings leaked into commits as whole-file diffs. Same rule as
+# in ../stotte. Git detects text vs binary; the binary lines below make sure.
+* text=auto eol=lf
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.heic binary
+*.webp binary
+*.tif  binary
+*.tiff binary
+*.pdf  binary
+*.docx binary
+*.xlsx binary
+*.xls  binary
+*.pptx binary
+*.zip  binary
+*.mp3  binary
+*.m4a  binary
+*.wav  binary
+*.mp4  binary
