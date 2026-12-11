@@ -30,7 +30,7 @@ ISY har ikke kapittel 01 (B8). Postene er grunnlag for kapittelet. Mengden følg
 | Åpning i dekke eller fasade for maskiner, masser og betong, og lukking etterpå | stk | 1–2 | Ny nedgang der kjøkkenet i 1. etasje var (e-post 05.10, 07.11) |
 | Transport av masser fra kjelleren til container (transportbånd, eller dumper og rampe) | m³ løs | B 634, A 535 | G-01 |
 | Stasjonær betongpumpe med rørledning 30–50 m, to pumper ved plata | dager | 1 (plate, 10–12 t) + 4–6 (vegger) | Bompumpe når ikke inn under dekket. 20–25 m³/t (AN31). |
-| Betong levert | billass à 7,5 m³ | B ca. 68, A ca. 55 | Plate, renseskikt, tenner, yttervegger, delevegger, trapperom, F-02 og understøping (ca. 511 m³ i B, med tennene 61 m³) |
+| Betong levert | billass à 7,5 m³ | B ca. 72, A ca. 58 | Plate, renseskikt, tenner, yttervegger, delevegger, trapperom, F-02 og understøping (ca. 535 m³ i B, med tennene 61 m³). F-02 økt fra 20 til 44 m³ 2026-12-10. |
 | Lensing: pumper 30–50 l/s, sedimentering og påslipp | uker | etter framdrift | Beregninger § 5, G9 |
 | Vintertiltak (tildekking, varme) | RS | 1 | Hvis støp etter oktober |
 | Kontroll: utførelsesklasse 3, uavhengig kontroll, tetthetskontroll av karet | RS | 1 | RIB |
@@ -114,9 +114,18 @@ ISY 05.15 «AUV-fundamenter, søndre del av kjeller, innenfor den eksisterende n
 
 | Post | Enhet | Mengde | Kilde |
 |---|---|---|---|
-| AUV-betong, fundamenter mot kanalen | m³ | 20 | ISY 05.18 |
-| Forskaling i vann, 1,0 × 1,0 × 0,5 m | stk | 20 | ISY 05.24 |
-| Graving under vann utenfor muren | m³ | 10 | Med i G-01 (ISY 03.3) |
+Revidert 2026-12-10: vangene og punktfundamentene bindes sammen med en armert plate i landkaret i stedet for å utvides (`notat_fundamenter_kanal.md`, AN86). ISY har 20 m³ AUV-betong (05.18) og 20 stk forskaling i vann 1,0 × 1,0 × 0,5 m (05.24).
+
+| Post | Enhet | Mengde | Formel / kilde | ISY |
+|---|---|---|---|---|
+| Fjerning av løst slam mellom vangene før støp | m² | 132 | Plateareal, `beregninger/fundamenter_kanal_resultat.json` | – |
+| Graving under vann for kantbjelken mot kanalen | m³ | 4,3 | 17,4 × 0,5 × 0,5. Innenfor de 10 m³ i G-01 | 03.3: 10 |
+| Betong som tåler å settes under vann, plate 0,3 m | m³ | 39,7 | 132,3 m² × 0,3 | 05.18: 20 (alt) |
+| Betong som tåler å settes under vann, kantbjelke 0,5 × 0,5 m | m³ | 4,3 | 17,4 × 0,5 × 0,5 | |
+| Armering, Ø12 c250 i to lag og begge retninger | kg | ca. 1 900 | 132 m² × 16 m/m² × 0,888 kg/m | – |
+| Innboret og innlimt armering i vangene, Ø12 c250 langs begge sider | stk | ca. 310 | 2 × 38,2 m / 0,25 (vangene fra muren til kanalkanten) | – |
+| Forskaling, kant mot kanalen og langs langveggene | m² | ca. 20 | 17,4 × (0,3 + 0,5) + 2 × 10,6 × 0,3 | 05.24: 20 stk |
+| Reparasjon av eksponert armering ytterst i vangene mot elva | stk | 4 | Én per vange (K69) | – |
 
 ## V-01 Yttervegg mot natursteinsmur og mot Fjordgata (ensidig)
 

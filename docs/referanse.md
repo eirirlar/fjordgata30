@@ -173,6 +173,7 @@ fjordgata30/
 │   ├── kjeller_soyler_lastvei.py – lastveien for de dype søylene i kjelleren (søylelast mot fundamentkapasitet)
 │   ├── kjeller_soyler_maal.py – Kristians mål av søylefundamentene regnet om til koter, tykkelse og volum, med estimat for søylene som ikke er målt
 │   ├── kjeller_murfot.py      – fot på murene rundt kjelleren og understøpingen som trengs
+│   ├── kjeller_fundamenter_kanal.py – fundamentene mot kanalen: tilbakeregning av lasten vangene har båret, kontroll med lastene etter ombyggingen og plate i landkaret
 │   ├── kjeller_oppdrift_tykkelse.py – oppdrift, glidning og gjennomlokking for flere platetykkelser
 │   ├── kjeller_tenner_figur.py – skisse K-103: bunnplate med tenner mot glidning (plan, snitt, detalj)
 │   ├── kjeller_tannformer.py  – sammenligning av tannformer (glidning, løft, volumer)

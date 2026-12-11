@@ -1,6 +1,6 @@
 ---
 title: "Fjordgata 30 – graveomfang for ny kjeller"
-subtitle: "Underlag til befaring med Riksantikvaren 14.12.2026 – UTKAST 2026-12-03 (revidert 2026-12-06)"
+subtitle: "Underlag til befaring med Riksantikvaren 14.12.2026 – UTKAST 2026-12-03 (revidert 2026-12-06 og 2026-12-11)"
 lang: nb
 geometry: margin=2cm
 ---
@@ -24,7 +24,7 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 | Graveomfang, fast masse | ca. 430 m³ | ca. 510–560 m³, av dette ca. 47 m³ i grøftene for tennene |
 
 - **Arealet** er ca. 324 m² innenfor muren og langveggene.
-- **Volumet** gjelder fra terrenget slik det var før arbeidet høsten 2026. Det inkluderer ca. 10 m³ graving under vann utenfor muren for fundamentene mot kanalen. Arbeidsrom kan gi opptil ca. 60 m³ til.
+- **Volumet** gjelder fra terrenget slik det var før arbeidet høsten 2026. Det inkluderer ca. 10 m³ graving under vann utenfor muren for fundamentene mot kanalen. Kantbjelken mot kanalen er ca. 4 m³ av dette (se avsnitt 2). Arbeidsrom kan gi opptil ca. 60 m³ til.
 - **Ikke med i volumet:** trappegangen, pumpekum og demontering av mur.
 - **Der det graves lite:** terrenget faller mot elva. I den ytterste delen mot muren er det bare noen centimeter igjen ned til bunnen av gropa.
 - **Grøfter for tenner under plata (løsning B):** for at kjelleren ikke skal kunne gli mot elva ved stormflo, får bunnplata tverrgående tenner. Det er elleve rette grøfter på tvers av hele gropa, parallelt med Fjordgata, ca. 0,5 m brede og 0,5 m under bunnen av gropa, med ca. 1,9 m mellom dem. De fylles med betong som støpes sammen med plata. Grøftene er det dypeste i graveomfanget, ned til ca. +0,35, og de går ned i masser under bunnen av gropa over hele arealet. Ca. 47 m³ til sammen.
@@ -36,7 +36,11 @@ Gulvet ligger på kote +1,70 (NN2000), som i rammesøknaden. Fri høyde er 2,80 
 
 ## 2. Der det graves utenfor eller under muren
 
-- **Fundamentene ut mot kanalen** skal repareres og forsterkes (ISY 05.18 og 05.24). Det innebærer ca. 10 m³ graving under vann utenfor muren (ISY 03.3).
+- **Fundamentene ut mot kanalen** (betongvangene fra 1983 mellom muren og kanalen) skal repareres og forsterkes. De bindes sammen med en armert betongplate, ca. 0,3 m tykk, mellom vangene i hele arealet mellom muren og kanalkanten, ca. 132 m² (detalj K-303).
+  - Løst slam fjernes mellom vangene før støp. Plata legges på terrenget, og det graves ikke ned i faste masser for selve plata.
+  - Mot kanalen får plata en kantbjelke ca. 0,5 × 0,5 m mot utvasking, med plastring med stein foran. Det er ca. 4 m³ graving under vann langs kanalkanten, innenfor de ca. 10 m³ som er satt av (ISY 03.3).
+  - Arbeidet gjøres ved lavvann. Terrenget mellom vangene ligger over middel lavvann.
+  - Plata erstatter utvidelsen av hver vange som ISY-beskrivelsen har (ISY 05.18 og 05.24). Utvidelsen ville ha krevd mer graving under vann.
 - **I akse E–G, mot Fjordgata 28,** fortsetter kjelleren og trappegangen forbi murlinja (E-16). Der må muren demonteres eller senkes på ca. 5,3 m. Terrenget ligger der under bunnen av gropa, så det blir lite graving i masser.
 - **Søylene i akse 4** står på eller rett ved muren. Hvordan de fundamenteres, er ikke avklart.
 
@@ -76,6 +80,8 @@ Slike tiltak kan berøre masser utenfor gravegrensa. Omfanget avgjøres av RIB o
 ![K-402 Snitt tvers med graveomfang (1:50)](../tegninger/K-402_snitt_tvers.png)
 
 ![K-103 Bunnplate med tenner mot glidning, plan og snitt (skisse)](../tegninger/K-103_plan_snitt_tenner.png)
+
+![K-303 Fundamentene mot kanalen: plate mellom vangene og kantbjelke mot kanalen (1:25)](../tegninger/K-303_detalj_fundament_kanal.png)
 
 ## 7. Grunnlag og forbehold
 

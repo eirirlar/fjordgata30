@@ -102,6 +102,14 @@
       "kilde": "RIB 10.02.2026: råteskadede søyler under brygga skiftes ut. Tilstandsanalysen regnet 5 stolper. Betong i ytre søylerekker (avgjort 02.10.2026). Antatt 5 × 0,4 × 0,4 × 2,5 m × 25 kN/m³ ≈ 50 kN."
     },
     {
+      "post": "Plate i landkaret med kantbjelke mot kanalen (fundamentene mot kanalen)",
+      "handling": "legg_til",
+      "kN": {
+        "landkar": 1101
+      },
+      "kilde": "AN86, notat_fundamenter_kanal.md: plate 0,3 m mellom vangene og kantbjelke 0,5 × 0,5 m, ca. 44 m³ × 25 kN/m³. Tallet er «plate_landkar.vekt_kN» i fundamenter_kanal_resultat.json, som regner det uten denne posten (lagt til 2026-12-10)."
+    },
+    {
       "post": "Cellevegger",
       "handling": "legg_til",
       "kPa": 0.4,

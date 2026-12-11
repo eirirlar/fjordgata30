@@ -58,25 +58,25 @@ Det er ingen overliggende masse ved siden av fundamentet (p′ = 0), fordi plata
 - **Leirlaget:** rapporten fra bryggerekken (K133) har silt med overgang til leire fra ca. kote 0 til −3 (eldre høydesystem), altså ca. 1–4 m under bunn grop. Boringen 31 m unna (K132) har ingen berg ned til −15,7, og lav motstand fra ca. 11 til 15 m under terreng. Leirlaget kan være tykt.
 - **Brudd i leira** er ikke dimensjonerende. Plata er 17–19 m bred, men nettolasten er liten.
 - **Setning, revidert 2026-12-06** med de opptalte lastene. Regnet med `scripts/kjeller_setning.py`, med inndata i `beregninger/setning.json` og resultatet i `beregninger/setning_resultat.json`. Det første anslaget (20–70 mm, med netto 15–25 kPa fra før lastene ble telt opp) er erstattet.
-  - **Nettolast mot grunnen** er last i drift minus last før ombyggingen minus massene som graves ut. Gjennomsnittlig gravedybde i kjellersonen er 1,36 m, som gir ca. 24,5 kPa med 18 kN/m³. Netto blir ca. **+7,6 kPa** i kjellersonen og **+10,9 kPa** i landkaret med faktisk last. Med tungt gods er det ca. +12,6 og +15,9 kPa, og med Eurokode-last +31,9 og +29,7 kPa.
+  - **Nettolast mot grunnen** er last i drift minus last før ombyggingen minus massene som graves ut. Gjennomsnittlig gravedybde i kjellersonen er 1,36 m, som gir ca. 24,5 kPa med 18 kN/m³. Netto blir ca. **+7,6 kPa** i kjellersonen og **+16,0 kPa** i landkaret med faktisk last. Med tungt gods er det ca. +12,6 og +21,0 kPa, og med Eurokode-last +31,9 og +34,8 kPa. Landkaret er revidert 2026-12-10 med plata som forsterker fundamentene mot kanalen (`notat_fundamenter_kanal.md`), ca. +5,1 kPa.
   - **Metode:** spenningsøkning under jevnt belastede rektangler (Boussinesq, Newmarks hjørneformel) for kjellersonen og landkaret, og setning s = Σ Δσ · Δz / M. Fyllet har M = 20 MPa, og leira M = 2, 3,5 eller 5 MPa ned til −15 (−10 og −20 som spenn). Laggrensen grus/leire er −1,5 (−0,5 til −3,0). Bare primærsetning er regnet. Kryp og en eventuell forbelastning fra eldre laster er ikke med. At forbelastningen ikke er med, er på den sikre siden. At kryp ikke er med, er det ikke, og heller ikke kryp under eldre fyll som fortsatt kan pågå. Oppdrift er ikke trukket fra: grunnvannet ligger normalt under underkant plate (+1,00), og bare ved flo over middel høyvann reduserer det lasten under karet.
 
   | Punkt | Faktisk last | Faktisk last, tungt gods | Eurokode-last (øvre grense) |
   |---|---|---|---|
-  | Midt i karet | 17–41 mm | 28–68 mm | 69–168 mm |
-  | Karet ved muren | 20–49 mm | 31–76 mm | 69–168 mm |
-  | Karet ved Fjordgata | 10–24 mm | 17–40 mm | 42–101 mm |
-  | Karet ved langveggen mot nabobygget | 10–25 mm | 17–41 mm | 42–101 mm |
-  | Under nabobygget, 3 m utenfor langveggen | 5–12 mm | 8–20 mm | 19–48 mm |
-  | Midt i landkaret | 22–53 mm | 32–78 mm | 62–150 mm |
-  | Landkaret ved kanalen | 14–34 mm | 21–50 mm | 40–95 mm |
+  | Midt i karet | 18–43 mm | 29–69 mm | 70–170 mm |
+  | Karet ved muren | 25–61 mm | 36–89 mm | 74–180 mm |
+  | Karet ved Fjordgata | 10–25 mm | 17–40 mm | 42–101 mm |
+  | Karet ved langveggen mot nabobygget | 11–26 mm | 17–42 mm | 43–103 mm |
+  | Under nabobygget, 3 m utenfor langveggen | 5–13 mm | 8–21 mm | 20–49 mm |
+  | Midt i landkaret | 31–75 mm | 42–100 mm | 71–173 mm |
+  | Landkaret ved kanalen | 21–50 mm | 27–66 mm | 46–111 mm |
 
-  Spennet i tabellen er M 2–5 MPa, med laggrensen på −1,5 og leira ned til −15. Med alle variantene av laggrensen og hvor dypt leira går, er spennet med faktisk last 11–54 mm midt i karet (`setning_resultat.json`).
+  Spennet i tabellen er M 2–5 MPa, med laggrensen på −1,5 og leira ned til −15. Med alle variantene av laggrensen og hvor dypt leira går, er spennet med faktisk last 11–56 mm midt i karet og 20–96 mm midt i landkaret (`setning_resultat.json`).
 
-  - **Vurdering:** med faktisk last blir setningen ca. 2–5 cm midt i karet og under landkaret, og ca. 1–2,5 cm ved kantene. **Differansesetningen** er ca. 1–2,5 cm over 8–9 m fra midten til kanten. Mot nabobyggene er den ca. 1–1,5 cm over de nærmeste 3 m. Det tåler en armert plate. Overgangen mellom kar og murer og langveggene mot naboene må likevel tåle at karet setter seg mer enn murene. Nabobyggene får et lite slep (ca. 0,5–1 cm).
+  - **Vurdering (revidert 2026-12-10 med plata i landkaret):** med faktisk last blir setningen ca. 2–4 cm midt i karet, ca. 2,5–6 cm ved muren og ca. 3–7,5 cm midt i landkaret, og ca. 1–2,5 cm ved kantene mot Fjordgata og nabobyggene. **Differansesetningen** i karet er ca. 1–3,5 cm over 8–9 m fra muren til kantene. Mot nabobyggene er den ca. 1–1,5 cm over de nærmeste 3 m. Det tåler en armert plate. Overgangen mellom kar og murer og langveggene mot naboene må likevel tåle at karet setter seg mer enn murene. Nabobyggene får et lite slep (ca. 0,5–1 cm).
   - **Eurokode-lasten** gir 7–17 cm midt i karet. Den er et dimensjoneringsgrunnlag og ikke den lasten grunnen faktisk får over tid (`beregninger.md` § 11). Den viser likevel at setningen er følsom for hvor mye som lagres. En vektgrense i driften holder setningen nede.
-  - **Helning:** karet setter seg mer mot muren (20–49 mm) enn mot Fjordgata (10–24 mm). Det gir en helning mot kanalen på ca. 1:700 til 1:1 800, som er uten betydning for et lager. Overgangen ved muren må tåle det.
-  - **Følsomhet:** nettolasten i kjellersonen er en differanse mellom store tall (41,0 − 8,9 − 24,5 kPa). Med tyngden av massene som graves ut på 17–19 kN/m³ blir den 6,2–9,0 kPa (`setning_resultat.json`, `utgravd_kPa`), og setningen endres tilsvarende, ca. ±20 %. Er leira normalkonsolidert og bløt (M ca. 1 MPa), blir setningen midt i karet 58–100 mm med faktisk last.
+  - **Helning:** karet setter seg mer mot muren (25–61 mm) enn mot Fjordgata (10–25 mm). Det gir en helning mot kanalen på ca. 1:500 til 1:1 300 over ca. 19 m, som er uten betydning for et lager. Overgangen ved muren må tåle det. Landkaret setter seg mer enn karet (31–75 mm midt i landkaret), så muren mellom dem får en liten skjevhet mot kanalen.
+  - **Følsomhet:** nettolasten i kjellersonen er en differanse mellom store tall (41,0 − 8,9 − 24,5 kPa). Med tyngden av massene som graves ut på 17–19 kN/m³ blir den 6,2–9,0 kPa (`setning_resultat.json`, `utgravd_kPa`), og setningen endres tilsvarende, ca. ±20 %. Er leira normalkonsolidert og bløt (M ca. 1 MPa), blir setningen midt i karet 59–105 mm med faktisk last, med laggrensen på −1,5 og leira ned til −10 til −20. Med alle variantene av laggrensen er den 48–112 mm (revidert 2026-12-11. Før plata i landkaret var tallene 58–100 og 47–107 mm, og forutsetningene sto ikke her).
   - **Usikkerheten er leira:** stivheten, tykkelsen og om den er forbelastet. Trykksonderingen og eventuelt et ødometerforsøk avgjør. Er leira forbelastet av eldre lagerlast (pakkhus, trolig kull), blir setningen vesentlig mindre.
 - **Kvikkleire** er ikke vurdert i NADAG for de nærmeste borehullene. NGU har «stor» mulighet for marin leire. Nettolasten er liten og terrenget flatt, så stabiliteten er neppe et problem for selve plata. Graving i tidevann nær kanalen bør likevel vurderes av en geotekniker.
 
@@ -84,7 +84,7 @@ Det er ingen overliggende masse ved siden av fundamentet (p′ = 0), fordi plata
 
 - **Bæreevnen for plata som såle er 180–650 kPa for hele plata,** og minst ca. 250 kPa lokalt under søylene med plata rundt som last. 80 kPa er svært konservativt for plata, og bæreevnen er ikke dimensjonerende.
 - **For punktfundamenter og vange** på +0,85 er bæreevnen derimot bare 18–50 kPa i fyllmasse uten attraksjon. Med RIBs parametre er den 117–134 kPa. ISY-løsningen med punktfundamenter, og vange, er derfor svært følsom for hva fyllet er. Det styrker valget av plate som såle.
-- **Det som kan bli dimensjonerende, er setning i leirlaget:** ca. 2–5 cm midt i karet med faktisk last, og 1–2,5 cm ved kantene (revidert 2026-12-06, se over). Det krever kunnskap om leira som ingen kilde gir.
+- **Det som kan bli dimensjonerende, er setning i leirlaget:** ca. 2–6 cm i karet og 3–7,5 cm i landkaret med faktisk last, og 1–2,5 cm ved kantene (revidert 2026-12-06 og 2026-12-10, se over). Det krever kunnskap om leira som ingen kilde gir.
 
 **Anbefaling:**
 

@@ -1,0 +1,94 @@
+{
+  "_om": "Inndata til fundamentene mot kanalen (vangene fra 1983 i akse C–F og punktfundamentene i akse B), brukt av scripts/kjeller_fundamenter_kanal.py. Tre spørsmål: (1) hvilken last vangene har båret i 40 år, og hva det beviser om grunnen (tilbakeregning), (2) om vangene og punktfundamentene bærer lasten etter ombyggingen, og (3) hvor brede de må bli. Lastene fra bygget og jordparametrene leses fra de andre beregningene (se «leses_fra»), så et tall står ett sted.",
+  "leses_fra": {
+    "v": {
+      "egenvekt_for": "prosjektering/kjeller/beregninger/egenvekt_for_resultat.json",
+      "egenvekt_etter": "prosjektering/kjeller/beregninger/egenvekt_etter_resultat.json",
+      "laster": "prosjektering/kjeller/beregninger/laster_resultat.json",
+      "laster_bygg": "prosjektering/kjeller/beregninger/laster_bygg.json",
+      "baereevne": "prosjektering/kjeller/beregninger/baereevne.json",
+      "vanger_ifc": "prosjektering/kjeller/beregninger/vanger_ifc.json"
+    },
+    "kilde": "Lastkjeden (beregninger § 8–11), bæreevnen (notat_baereevne.md) og vangene fra IFC (AN59)"
+  },
+  "fundamentenes_egen_betong": {
+    "v": {
+      "-1. etasje": "betong (pilarer, labanker, sokler)",
+      "Hav": "betong (pilarer, labanker, sokler)"
+    },
+    "kilde": "egenvekt_for_resultat.json: betongen i landkaret er vangene, pilarene og soklene selv. Den trekkes fra lasten fra bygget og regnes for seg per vange."
+  },
+  "egen_fundamentering_etter": {
+    "v": [
+      "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+      "Plate i landkaret med kantbjelke mot kanalen (fundamentene mot kanalen)"
+    ],
+    "kilde": "egenvekt_etter_resultat.json. Trappegangen får egen plate (oppgaven om heistype og trappegang) og står ikke på vangene. Plata i landkaret regnes for seg i dette scriptet og trekkes ut her, så den ikke telles to ganger."
+  },
+  "vanger": {
+    "v": {
+      "C": {"ifc_indeks": 0, "lastbredde_m": 3.5, "rib_bruddlast_kN_m": 128},
+      "D": {"ifc_indeks": 1, "lastbredde_m": 3.7, "rib_bruddlast_kN_m": 136},
+      "E": {"ifc_indeks": 2, "lastbredde_m": 3.0, "rib_bruddlast_kN_m": 110},
+      "F": {"ifc_indeks": 3, "lastbredde_m": 2.3, "rib_bruddlast_kN_m": 84}
+    },
+    "kilde": "Lastbredden og bruddlasten med kontorlast er RIBs (K14, regnearket «Banketter akse C, D, E og F»). Lastbredden stemmer med halve avstanden til nabovangene. Bredde og tykkelse leses fra vanger_ifc.json i samme rekkefølge (u stigende = C, D, E, F, AN59). IFC er fasit (S33)."
+  },
+  "plate_landkar": {
+    "v": {
+      "tykkelse_m": 0.3,
+      "bredde_m": 17.4,
+      "v_kanalkant": 32.2,
+      "kantbjelke_mot_kanalen": {"bredde_m": 0.5, "dybde_under_plata_m": 0.5},
+      "armering_fyd_MPa": 435,
+      "armering_senter_fra_kant_m": 0.06,
+      "momentkoeffisient": 0.1
+    },
+    "kilde": "Plate i landkaret som binder vangene og punktfundamentene sammen (AN86). Bredden er akse A–G (laster_bygg.json, minilager). Den starter ved muren (minste v for vangene i vanger_ifc.json) og går til kanalkanten (v ≈ 32,2, AN78). Kantbjelken mot kanalen hindrer utvasking (RIB K14: fundamentene er utvasket i randsonen). Armering B500NC (fyd = 500/1,15). Moment q·l²/10 for en kontinuerlig plate mellom vangene."
+  },
+  "lastbredde_B_m": {
+    "v": 2.7,
+    "kilde": "RIB (K14): lastbredden for punktfundamentene i akse B. Brukes når rekke B regnes som en stripe i plata."
+  },
+  "soyle_fra_kanten_m": {
+    "v": 0.25,
+    "kilde": "RIB (K14): søylene i C og D står «helt på kanten», 50 mm fra kanten med søyle 400 mm (senter 0,25 m fra kanten). E og F er «veldig eksentrisk», og er antatt likt (AN84)."
+  },
+  "punktfundament_B": {
+    "v": {"side_m": 1.4, "hoyde_m": 0.4, "lastareal_m2": 8.64},
+    "kilde": "RIB (K14): 1,4 × 1,4 m, h 0,4 m, lastareal 2,7 × 3,2 m. Sentrisk belastet."
+  },
+  "betong_kN_m3": {"v": 25.0, "kilde": "Armert betong"},
+  "vann_kN_m3": {"v": 10.0, "kilde": "Sjøvann avrundet"},
+  "gamma_jord_tilbakeregning_kN_m3": {
+    "v": 8.0,
+    "kilde": "Neddykket tyngde som i settene i baereevne.json. Underkant vangene ligger på ca. −0,5 til +0,6, mellom middel lavvann (−0,99) og middel høyvann (+0,86)."
+  },
+  "vekt_som_gunstig_last": {
+    "v": "neddykket",
+    "kilde": "Når betongen virker som last ved siden av bruddet (plata rundt en stripe) eller lasten er en nedre grense (tilbakeregningen), brukes neddykket tyngde (høyvann). Når betongen er ugunstig last, brukes tyngden i luft (lavvann)."
+  },
+  "overdekning_eksisterende_m": {
+    "v": 0.0,
+    "kilde": "RIB (K14): fundamentene «ligger med underkant på terrengnivå – de er ikke gravd ned»"
+  },
+  "lastfaktorer": {
+    "v": {
+      "6.10a": {"G": 1.35, "Q": 1.5, "psi0_Q": 1.0, "S": 1.5, "psi0_S": 0.7},
+      "6.10b": {"G": 1.2, "Q": 1.5, "psi0_Q": 1.0, "S": 1.5, "psi0_S": 0.7}
+    },
+    "kilde": "Eurokode 0 med nasjonalt tillegg, ligning 6.10a og 6.10b. Nyttelasten er dominerende last. ψ0 = 1,0 for lager (kategori E) og 0,7 for snø. 6.10a gir derfor størst last. RIB brukte 1,2 og 1,5 (K14)."
+  },
+  "overdekning_ny_m": {
+    "v": [0.0, 0.3, 0.5],
+    "kilde": "Utvidelsen støpes med underkant under elvebunnen, og plastres eller omfylles med stein mot utvasking (RIB K14: «omfylles med stabil masse»). Overdekningen over underkanten gir last ved siden av fundamentet. Antatt γ′ 8 kN/m³ (AN85)."
+  },
+  "dimensjonerende_sett": {
+    "v": "Fyll, svak",
+    "kilde": "Det svakeste settet for fyll i baereevne.json uten koks (AN85). Koksfyllet er funnet i gravingen inne i kjelleren (K29), ikke ute ved kanalen, der Kristian beskriver grus (K136). Tilbakeregningen utelukker settet med koks under vangene."
+  },
+  "dimensjonerende_overdekning_m": {
+    "v": 0.3,
+    "kilde": "AN85"
+  }
+}

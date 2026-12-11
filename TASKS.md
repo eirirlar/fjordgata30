@@ -137,7 +137,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.23 [ ]` Dimensjonering av understøpingen av sydveggen og langveggene
   - `T197.24 [ ]` Skal deleveggene regnes som bærende?
   - `T197.25 [x]` Langsgående tømmerstokker
-  - `T197.26 [ ]` Tilstanden til fundamentene
+  - `T197.26 [x]` Tilstanden til fundamentene
   - `T197.27 [x]` Permeabilitet og grunnvann i gropa
   - `T197.28 [x]` Fot på natursteinsmuren og langveggene
   - `T197.29 [ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
@@ -179,6 +179,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.65 [ ]` Tennene mot glidning ved veggene
   - `T197.66 [x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
   - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
+  - `T197.68 [ ]` Dybden på kantbjelken mot kanalkanten
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -205,7 +206,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T212 [~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling
   - `T212.01 [x]` Siden «Sluttrapport»: tekstfelt, hvem og kontroll
   - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
-  - `T212.03 [ ]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på regnskapet)
+  - `T212.03 [~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
   - `T212.04 [~]` Spørreskjemaet
 
 ## Nye oppgaver
@@ -6127,9 +6128,10 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.63 Kristians mål av søylefundamentene (løst 2026-12-09) | – |
 | T197.64 Fotokontroll av murfoten (sendt til Ain 2026-12-10) | T197.28 (løst). Venter på bildene. Endrer ikke resultatet før bildene er gjennomgått |
-| Neste etter 2026-12-10: T197.26 Fundamentenes tilstand, deretter T197.21 | T197.28 er løst, T197.43 er avklart med Kristians mål |
+| Neste etter 2026-12-10: T197.21 Heistype og trappegang (T197.26 Fundamentenes tilstand er løst 2026-12-10) | T197.26 og T197.28 er løst, T197.43 er avklart med Kristians mål |
 | T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
+| T197.68 Dybden på kantbjelken mot kanalkanten | – (T197.26 er løst). Trykksonderingen gir dybden på fyllet, men oppgaven kan regnes med de tre variantene |
 | Krever andre: T197.36, T197.45, T197.67 (T197.15 og T197.16 er lukket etter S39) | – |
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
@@ -7262,6 +7264,9 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Berørte filer:** `beskrivelse/V-04_trappegang.md`, `mengder.md` (V-04, P-01), K-101
 
+
+**Merknad 2026-12-11 (fundamentene mot kanalen):** fundamentene mot kanalen forsterkes med en armert plate i hele landkaret, fra muren til kanalkanten og fra langvegg til langvegg (`notat_fundamenter_kanal.md`, AN86). Trappegangen mot nordøst står i landkaret og har i dag egen plate og utstøping (V-04). Det skal vurderes om trappegangen kan stå på plata i landkaret, og hvordan de to platene skjøtes. Egenvekten av begge er med i lastkjeden hver for seg.
+
 ---
 
 ### T197.22 `[ ]` Plan for midlertidig oppstempling og rekkefølge
@@ -7380,7 +7385,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 ---
 
-### T197.26 `[ ]` Tilstanden til fundamentene
+### T197.26 `[x]` Tilstanden til fundamentene
 
 **Spørsmål:** Hvilken tilstand har fundamentene fra 1983 under krypkjelleren og mot kanalen, og hvilke må forsterkes (B4)? Kildene spriker: «ingen avvik» (2023), delvis undervasket og eksentrisk belastet (RIB 2025), «meget bra» (Kristian 2026).
 
@@ -7395,16 +7400,66 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Status:** ferdig 2026-12-10.
 
 **Kobling:** Avhenger av: T197.42, T197.43. Bygger på T197.05, gjennomgangen av bildene og bildene av hver søyle.
 
-**Berørte filer:** `beskrivelse/F-02_fundamenter_mot_kanalen.md`, K-303, `avklaringer.md` (B4)
+**Berørte filer:** `prosjektering/kjeller/notat_fundamenter_kanal.md`, `scripts/kjeller_fundamenter_kanal.py`, `prosjektering/kjeller/beregninger/fundamenter_kanal.json`, `prosjektering/kjeller/beregninger/fundamenter_kanal_resultat.json`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/avklaringer.md`, `prosjektering/kjeller/beskrivelse/F-02_fundamenter_mot_kanalen.md`, `prosjektering/kjeller/mengder.md`, `scripts/kjeller_tegninger.py`, `prosjektering/kjeller/tegninger/tegninger_grunnlag.json`, `prosjektering/kjeller/tegninger/tegningsliste.md`, `prosjektering/kjeller/notat_glidning.md`, `prosjektering/kjeller/README.md`, `docs/referanse.md`
 
 
 **Merknad 2026-12-09 (Kristians mål):** dimensjonene og dybden for fundamentene under de 20 søylene i akse 9–6 og de fire ubrukte er målt (K137, `prosjektering/kjeller/beregninger/soyler_maal_resultat.json`). Fundamentene i akse 9–6 brytes ut, så tilstanden deres betyr lite for den nye kjelleren. Spørsmålet gjelder nå bankettene mot kanalen og fundamentene langs murlinja.
 
 **Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet. RIB-notatet 13.06.2025 er en kilde, ikke en kontroll.
+
+**Utvidet omfang (byggherren 2026-12-10):** under arbeidet ble det klart at prosjektets fyllparametre gir en bæreevne under vangene som ser ut til å stride mot at de har stått i 40 år. Byggherren ba om at oppgaven også løser den motsetningen, ikke bare påpeker den.
+
+**Estimat:** 30–50 minutter (gitt før start). Bekreftet av byggherren med det utvidede omfanget.
+
+**Tidsbruk:** 12:09–12:26 etter klokka (`date`), ca. 17 minutter, mot estimert 30–50. Lesing og estimat 12:09–12:10, så kort venting på byggherrens bekreftelse og det utvidede omfanget. Arbeidet 12:11–12:26. Tegningen K-303 måtte lages to ganger, fordi detaljen ved kanalkanten overlappet hovedsnittet.
+
+**Løsning (2026-12-10):** `prosjektering/kjeller/notat_fundamenter_kanal.md`.
+
+- **Tilstanden er god.** Kildene er ikke i strid. Tilstandsanalysen 2023, hovedrapporten 2025 og Kristian beskriver betongen, som er god. RIB 2025 beregnet bæreevnen med kontorlast. Eksponert armering mot elva og utvasking i randsonen må utbedres.
+- **Motsetningen er løst med en tilbakeregning.** Lasten fra bygget over landkaret har vært ca. 9 kPa, ca. en tredjedel av RIBs kontorlast. At vangene har stått, krever bare ca. 22–26° med sentrisk last. Det stemmer med fyllparametrene og utelukker settet med koks under vangene. Det beviser ikke bedre parametre. RIBs eksentriske modell krever ca. 29–32°, så enten er grunnen bedre, eller søyletoppen tar momentet.
+- **Alle fundamentene mot kanalen må forsterkes.** I bruddgrense er lasten ca. 1,6 ganger RIBs. Uendret er utnyttelsen 3–5 med RIBs parametre. RIBs utvidelse på 0,4 m gir 1,1–1,9, og det er ikke nok. Med fyllparametrene måtte vangene bli 3,0–4,0 m brede, mer enn avstanden mellom dem.
+- **Valg (S36): armert plate 0,3 m i hele landkaret** som binder vangene og punktfundamentene i B sammen. Den har kantbjelke mot kanalen og er ca. 44 m³ (mot 20 m³ i ISY). Utnyttelsen er høyst ca. 0,5 for fyllsettene. Plata stopper utvaskingen, tar eksentrisiteten og trenger bare ca. 4 m³ graving, innenfor de 10 m³ i G-01. Den kan støpes tørt ved lavvann. Med plata blir det ca. 1 100 kN mer på den drivende siden mot kanalen, så FS synker med høyst ca. 0,1 (lest av vangetabellen i `notat_glidning.md`, ikke regnet på nytt).
+- **Alternativ:** er grunnen ved vangene vist å ha RIBs parametre (minst ca. 33° og noe attraksjon), kan vangene utvides 0,7–1,0 m med søylen midt på (ca. 30 m³). En sondering ved en vange kan avgjøre det, for eksempel sammen med trykksonderingen.
+- **Nytt:** `scripts/kjeller_fundamenter_kanal.py`, `prosjektering/kjeller/beregninger/fundamenter_kanal.json` og `fundamenter_kanal_resultat.json`, og `prosjektering/kjeller/notat_fundamenter_kanal.md`.
+- **Oppdatert:**
+  - `antakelser.md` (AN59, nye AN84–AN86) og `avklaringer.md` (B4, beslutningsloggen)
+  - `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `mengder.md` (F-02, betong levert)
+  - K-303 (`scripts/kjeller_tegninger.py`, `tegninger/tegninger_grunnlag.json`, `tegningsliste.md`)
+  - `notat_glidning.md`, `prosjektering/kjeller/README.md`, `docs/referanse.md`
+- **Ikke endret:** graveomfanget til befaringen med Riksantikvaren 14.12 (`prosjektering/kjeller/leveranser/`). Det viser fortsatt til ISY 05.18 og 05.24 og ca. 10 m³ graving under vann. Gravemengden står, men løsningen er endret.
+
+
+**Gjenåpnet 2026-12-10 (13:00), etter spørsmål fra byggherren:** stabiliteten var bare lest av vangetabellen («FS ca. 0,1 lavere»), ikke regnet på nytt, og plata lå ikke i lastkjeden. Lasten i landkaret var derfor for lav i stabiliteten og setningene. Byggherren ba om at det ble rettet. Oppgaven ble meldt ferdig for tidlig.
+
+- **Estimat:** 10–20 minutter. **Tidsbruk:** 13:00–13:08 etter klokka. Stabilitetsberegningen tok ca. 2,5 minutter å kjøre.
+- **Gjort:** plata og kantbjelken er lagt inn som en post i `beregninger/egenvekt_etter.json` (1 101 kN i landkaret). Beregningen av fundamentene mot kanalen trekker posten ut igjen (`fundamenter_kanal.json`), så den ikke telles to ganger. Etter det ble lastkjeden kjørt uten IFC-uttrekket, og stabiliteten, setningene og fundamentene mot kanalen ble regnet på nytt. Søylene, platetykkelsen og gjennomlokkingen leser bare kjellersonen, som er uendret.
+- **Resultat:**
+  - Landkaret i drift får 29,8 kPa egenvekt (før 24,7).
+  - FS under karet i drift synker med 0,02–0,13. Det er litt mer enn anslaget.
+  - Med middels leire er FS 1,38–1,80 med faktisk last og 1,16–1,43 med Eurokode-last.
+  - Med bløt leire er FS 0,77–1,01 og 0,64–0,81.
+  - En liten glideflate i kanalkanten med fyll til −3,0 går fra 0,65 til 0,57. Dybden på kantbjelken bør kontrolleres mot den.
+  - Setningen midt i landkaret er 31–75 mm (før 22–53), og ved muren 25–61 mm (før 20–49).
+  - Valget av plata står.
+- **Oppdatert:**
+  - `notat_glidning.md` (tabellene og vurderingen), `notat_baereevne.md` (setningene), `notat_fundamenter_kanal.md`
+  - `beregninger.md` § 10–11, `antakelser.md` (AN72, AN86)
+  - linjer om revisjonen i oppgavene om global stabilitet, om vangene og om kontrollen i prosjektet
+  - resultatfilene `egenvekt_etter_resultat.json`, `laster_resultat.json`, `skraaning_resultat.json`, `setning_resultat.json`, `fundamenter_kanal_resultat.json`, og figuren `skraaning_snitt`
+
+
+**Oppfølging 2026-12-11 (udokumentert fra chatten, ført inn på spørsmål fra byggherren):**
+
+- **Graveomfanget til befaringen 14.12** (`prosjektering/kjeller/leveranser/2026-12-14_graveomfang_befaring_riksantikvaren.md`) var feil om fundamentene mot kanalen. Det beskrev utvidelse etter ISY 05.18 og 05.24. Det er rettet til plata. Det sier nå at løst slam fjernes mellom vangene, at plata legges på terrenget uten graving i faste masser, og at kantbjelken med plastring graves ca. 4 m³ ned under vann, innenfor de ca. 10 m³. K-303 er lagt inn i tegningene. Resten av underlaget er ikke gjennomgått.
+- **Avvik i `notat_baereevne.md`:** setningen med bløt leire (58–100 mm) var riktig for laggrensen −1,5 med leira ned til −10 til −20, men forutsetningene sto ikke der. Den er rettet til 59–105 mm med plata, med forutsetningene, og 48–112 mm for alle variantene.
+- **`tegninger/tegninger_grunnlag.json`** ble skrevet ut på nytt av et script da K-303 ble endret 2026-12-10. Innholdet er det samme, men en diff kan vise formatendringer i hele fila. Bare `kanalfundament` og datoen for K-303 er endret.
+- **Nye oppfølgingspunkter:** dybden på kantbjelken er en egen deloppgave. Det står merknader i trykksonderingen (et punkt ved en vange) og i trappegangen (om den kan stå på plata).
+- **Tidsbruk:** 10:08–10:10 etter klokka, mot estimert 5–10 minutter.
+
 ---
 
 ### T197.27 `[x]` Permeabilitet og grunnvann i gropa
@@ -8139,6 +8194,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Berørte filer:** `notat_baereevne.md`, `antakelser.md` (AN72)
 
+
+**Merknad 2026-12-11 (fundamentene mot kanalen):** et punkt ved en av vangene i landkaret, mellom muren og kanalen, vil vise om grunnen der er like god som RIBs parametre (minst ca. 33° og noe attraksjon). Da kan plata i landkaret byttes mot en utvidelse av vangene på 0,7–1,0 m (ca. 30 m³ mot ca. 44 m³). Det gir også dybden på fyllet ved kanalkanten, som avgjør hvor dyp kantbjelken må være (`notat_fundamenter_kanal.md`). Det bør tas med når punktene for sonderingen avtales. Det er ikke formidlet til Kristian eller NTNU ennå. Det er ikke et krav for å bygge plata.
+
 ---
 
 ### T197.46 `[x]` Glidning og horisontal stabilitet av karet
@@ -8446,6 +8504,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Berørte filer:** `beregninger/skraaning.json`, `scripts/kjeller_skraaning.py` (figuren), `beregninger/skraaning_snitt.svg/png`, `notat_glidning.md`, `scripts/kjeller_setning.py` (ny), `beregninger/setning.json` (ny), `beregninger/setning_resultat.json` (ny), `notat_baereevne.md`, `antakelser.md` (AN72), `beregninger/beregninger.md` (vedlegg A.3), `README.md` (kjelleren), `docs/referanse.md`
 
+
+**Revidert 2026-12-10 (plata i landkaret):** plata som forsterker fundamentene mot kanalen (ca. 1 100 kN), er lagt inn i lastkjeden, og stabiliteten og setningene er regnet på nytt. FS under karet i drift synker med 0,02–0,13. Med middels leire er den nå 1,38–1,80 i drift og 1,16–1,43 med Eurokode-last. Med bløt leire er den 0,77–1,01 og 0,64–0,81. Setningen midt i landkaret er 31–75 mm med faktisk last. Tallene over i denne oppgaven er de gamle. Kilden er `notat_glidning.md` og `notat_baereevne.md`.
+
 ---
 
 ### T197.53 `[x]` Hvor mye betongvangene mot kanalen betyr for stabiliteten
@@ -8487,6 +8548,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 **Avgrensning mot oppgaven om global stabilitet og setninger:** lastene og vangene er lagt inn her. Laggrensen grus/leire som antatt med spenn i figuren, setningene og leirparametrene fra trykksonderingen gjenstår der.
 
 **Berørte filer:** `scripts/kjeller_vanger_ifc.py` (ny), `beregninger/vanger_ifc.json` (ny), `scripts/kjeller_skraaning.py`, `beregninger/skraaning.json`, `beregninger/skraaning_resultat.json`, `beregninger/skraaning_snitt.svg/png`, `notat_glidning.md`, `antakelser.md` (AN59), `beregninger/beregninger.md` (§ 7, vedlegg A.2), `README.md` (kjelleren), `docs/referanse.md`, `bakgrunn/kjeller/2026-12-04_epost_kristian_grus_leire_vanger.md`
+
+
+**Revidert 2026-12-10 (plata i landkaret):** vangetabellen i `notat_glidning.md` er regnet på nytt med plata i lasten i landkaret. IFC-raden er nå 0,77 / 1,67 / 1,38 / 1,16 / 1,97. Konklusjonen står: vangene er ikke avgjørende, og mer vekt i landkaret senker FS.
 
 ---
 
@@ -9067,6 +9131,22 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 ---
 
+
+### T197.68 `[ ]` Dybden på kantbjelken mot kanalkanten
+
+**Spørsmål:** Hvor dyp må kantbjelken mot kanalen være for at kanalkanten under plata i landkaret skal være stabil?
+
+**Bakgrunn:** fundamentene mot kanalen forsterkes med en plate i landkaret og en kantbjelke ca. 0,5 × 0,5 m mot kanalen (`notat_fundamenter_kanal.md`, AN86). Stabilitetsberegningen gir en liten glideflate i selve kanalkanten, fra v ≈ 32,2 ned til ca. −1,0 og ut i kanalen. Med fyll ned til −3,0 og middels leire har den FS 0,57 i drift, og 0,65 før plata ble lagt inn (`notat_glidning.md`, avsnittet «Global stabilitet»). Glideflaten kutter enden av vangene og kantbjelken, og modellen gir betongen ingen styrke. Den viser at kanalkanten må sikres lokalt, men ikke hvor dypt.
+
+**Løses av:** prosjektet selv. Glideflatene ved kanalkanten regnes med kantbjelken som en del av modellen (styrke eller lavere grense for glideflatene), for de tre dybdene på fyllet. Ut fra det velges dybden på kantbjelken og plastringen foran.
+
+**Forventet resultat** (vurdert 2026-12-11, ikke bekreftet): kantbjelken må trolig ned til ca. −1,0 eller dypere, eller plastringen må gå lenger ut i kanalen. Mer graving under vann langs kanalkanten må i så fall med i søknaden til Riksantikvaren.
+
+**Ferdig når:** dybden er regnet, K-303, F-02 og mengdene er rettet, og graveomfanget er kontrollert mot de ca. 10 m³ under vann.
+
+**Kobling:** T197.26 (fundamentene mot kanalen), T197.52 (global stabilitet), T197.45 (trykksonderingen gir dybden på fyllet).
+
+---
 
 ### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 
@@ -9983,7 +10063,7 @@ Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 t
 
 - **Reglene om igangsetting lastet ned** med `scripts/download_lovkapittel.py`: byggesaksforskriften §§ 5-1, 5-4, 5-5 og 6-4, og plan- og bygningsloven kapittel 21. Lagt inn i veiviseren. Plan- og bygningsloven § 21-4 avgjør tidspunktet: igangsettingstillatelse gis ikke før «ansvarsrett er tildelt og kontrollomfang er avgjort».
 - **Notatet skrevet om:** konklusjonen først, så en beslutningskjede med sju trinn i den rekkefølgen regelverket gir. Hvert fagområde går gjennom kjeden, og hvert utsagn er merket som faktum, vurdering, antakelse eller mangler. Til slutt kommer rekkefølge og avhengigheter (hva som blokkerer søknaden om igangsetting), og en tabell over hva som kan endre konklusjonene.
-- **Geoteknikk:** prosjektets vurdering er tiltaksklasse 3, og i alle fall minst 2. Grunnlaget er graving under grunnvannet inntil murene og nabobyggene, og den globale stabiliteten fra kjellergrunnlaget: laveste sikkerhetsfaktor i drift 0,67–1,08 med bløt leire, som ikke er målt. Kontrollen er dermed påbudt i begge klassene.
+- **Geoteknikk:** prosjektets vurdering er tiltaksklasse 3, og i alle fall minst 2. Grunnlaget er graving under grunnvannet inntil murene og nabobyggene, og den globale stabiliteten fra kjellergrunnlaget: sikkerhetsfaktor under 1 i drift med bløt leire, som ikke er målt (tallene står i `prosjektering/kjeller/notat_glidning.md`, avsnittet «Global stabilitet»). Kontrollen er dermed påbudt i begge klassene. *Revidert 2026-12-11:* tallene er erstattet med en henvisning, her og i `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`, etter at de ble endret av plata i landkaret 2026-12-10. Konklusjonen står. Tidsbruk ca. 1 minutt (10:05–10:06).
 - **Rettet fra versjon 1:** påstanden om at ansvarsretten for konstruksjon ble signert før karet ble prosjektert. RIB-notatet 10.02.2026 dimensjonerer karet.
 - Alle sitater er kontrollert ordrett mot kildene.
 
@@ -10315,8 +10395,14 @@ Prosjektperioden slutter 31.12.2026. Sluttrapporten skal være sendt senest 31.0
 3. **Ubesvart.** To alternativer er lagt fram. Begge balanserer og gir minst 30 % privat andel.
    - **A (anbefalt):** Byantikvarens og UNIs tilskudd føres under offentlige tilskudd, og egenkapitalen blir resten. Det gir samme fordeling som det godkjente budsjettet (46 % privat, 24 % offentlig og 30 % Kulturminnefondet). Kulturminnefondet har selv fylt ut linja «Mottatt: Byantikvaren», og 0 der kan leses som feil.
    - **B:** 0 under offentlige tilskudd, i tråd med beslutningen 2026-12-08 om ikke å spesifisere andre tilskudd i rapportene.
-4. **Ubesvart.** Anbefalingen er daglig leder under «Regnskap og revisjon er utført av», og ingen opplasting under «Revisjonsberetning».
+4. ~~Anbefalingen er daglig leder under «Regnskap og revisjon er utført av», og ingen opplasting under «Revisjonsberetning».~~ **Feil, rettet 2026-12-10:**
+   - Hjelpeteksten i skjemaet krever at sluttregnskapet er bekreftet av revisor når tilsagnet er over 250 000 kr.
+   - Under «utført av» står revisorens navn og stilling, og under «Adresse» revisorens adresse.
+   - Revisjonsberetningen lastes opp under «Revisjonsberetning».
+   - Kilden er `../stotte/background/laws/funders/kulturminnefondet/webskjema_revisjon_hjelpetekst.md` (stotte, oppgave T543).
 5. Forslag med begrunnelse står i leveransen og venter på at brukeren bekrefter dem (se spørreskjemadeloppgaven).
+
+**Oppdatert senere 2026-12-10:** Brukeren ba om at oppgaven gjøres ferdig ut fra at skjemaet tillater det som trengs. Avklaring 2 og 3 er løst med inndelingen og finansieringen fra `../stotte` (se deloppgaven for siden om sluttutbetaling). Det betyr støtten som ligger på de samme kostnadene, UNI som privat tilskudd, og Enova og SkatteFUNN på egne linjer. Alternativ A og B gjelder ikke lenger. Avklaring 4 er rettet: det kreves revisor (se over).
 
 **Regnskapet:** siden «Anmodning om sluttutbetaling» venter på at brukeren er ferdig med å sette opp regnskapet (brukeren, 2026-12-10). De andre sidene kan gjøres først.
 
@@ -10356,6 +10442,10 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - **Detaljert beskrivelse:** kortet ned fra «Prosjektets trinn» og «Gjennomførte tiltak», uten nye påstander. Ca. 525 ord (ca. 3 600 tegn). Personlig vurdering: ca. 230 ord (ca. 1 550 tegn).
 - **Personlig vurdering:** fra «Oppnådd og gjenstående», i vi-form. Den sier tydelig at istandsettingen med fundamenter, søyler og innkassing gjenstår.
 - **Arbeidet ble utført av:** alle fire alternativene, med grunnlag.
+  - Skjemaet ber om navn og postnummer og sted for hver av dem (skjermbilde fra brukeren 10.12.2026), så navnelistene ble lagt til senere samme dag.
+  - Listene er laget ut fra dugnadslisten, lønnstimene og tjenesteleverandørene i Kulturminnefondets regnskap.
+  - Firmaene har postnummer og sted fra Enhetsregisteret. Nidaros Elektro AS ble ikke funnet der.
+  - Postnummer for privatpersoner står tomt. Feltet er ikke obligatorisk.
 - **Faglig kontroll:** privat fagperson eller konsulent (kulturminneansvarlig og RIB) og kommune (Byantikvaren).
 - **Rapport fra rådgivere:** kulturminneansvarliges notat om bæresystemet i kjellergulvet (15.08.2026, originalen som docx fra den lokale Drive-kopien i `temp/drive_fjordgata30/`) og RIB-notatet 10.02.2026 (PDF fra `bakgrunn/nye/kjeller/`).
 - **Vedlegg til kontroll:** Byantikvarens uttalelse 04.09.2026, PDF fra DSB-pakka i `leveranser/brann/dsb/`.
@@ -10379,9 +10469,16 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - **Mappe:** `temp/kmf_opplasting/` har fire undermapper, én per opplastingsfelt, med 26 filer (65 MB). Listen står sist i leveransen.
 - **Ikke tatt med:** arbeidsinstruksen for kjelleren (01.09.2026) finnes bare som Markdown. Den kan bygges som PDF og legges under vedleggene om utført arbeid hvis brukeren vil.
 
-### T212.03 `[ ]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på regnskapet)
+### T212.03 `[~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
 
 - Fyll ut tabellene etter avklaring 1–3 i hovedoppgaven. Delrapport 1 er slettet (2026-12-10), så alt føres i kolonnen «Sluttrapport (denne perioden)». Avklaring 2–4 er ubesvart.
+- **Tilbakemelding fra `../stotte` (2026-12-10)**, limt inn av brukeren. Tallene står i `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md` og i xlsx-fila der, og de er ikke kopiert hit. Avsnitt 2 har regnskap og finansiering, avsnitt 3 forslaget til budsjett og avsnitt 7 hvor mye av hver av de andre tilskuddene som ligger på de samme kostnadene. Avsnitt 10 lister det som mangler før innsending (lest 2026-12-10).
+  - **UNI er privat, Byantikvaren er offentlig** (avgjort i stotte, `schemes.csv`, kolonnen FundingSource). UNI føres under «Private tilskudd» selv om «Søkt: Stiftelsen UNI» er forhåndsutfylt under «Offentlige tilskudd».
+  - **Kostnadspostene** følger fondets sju poster slik stotte har delt dem: dugnad, lønn, materialer (Øistein Holangers utlegg), kjøp av tjenester (også driftstjenestene) og diverse (gebyrene for bruksendring og brukstillatelse, og reisen fra KodeWorks AS). Dette erstatter anbefalingen i avklaring 2 om å føre driftstjenestene under diverse.
+  - **Forslag til endret budsjett** per post, med summen uendret på 2 500 000. Stotte foreslår at det kan brukes i en endringsmelding. Det må avgjøres med brukeren.
+  - **Finansieringen** i stotte er støtten som ligger på de samme kostnadene: dugnad, egne midler, UNI som privat tilskudd, Byantikvaren, Enova og SkatteFUNN som offentlige tilskudd, og Kulturminnefondet. Privat andel blir 50,8 %. Om skjemaet skal ha disse beløpene eller hele tilsagnene, avgjøres her med brukeren. Det erstatter alternativ A og B i avklaring 3.
+  - **Fakturanumre** mangler for 47 fakturaer i fakturalisten. Det rettes i stotte før vedlegget lastes opp.
+- **Merknad om MVA:** Budsjettdelen i søknaden til Kulturminnefondet (`bakgrunn/stotte/kmf/soeknad_ordinaer.md`) sier at kostnadene «skal oppgis inklusiv merverdiavgift». Beregningen i stotte er uten MVA, fordi MVA-en skal hentes tilbake. Det bør avklares at det er riktig før tallene settes inn.
 - **«Kommentar til regnskap»:** kort forklaring av hvordan kostnadene er satt sammen, og budsjettet på 2 500 000 etter omdisponeringen 02.07.2026.
 - **Vedlegg til kostnader:**
   - kopi av fakturaer og kvitteringer, som brukeren henter fra regnskapssystemet
@@ -10392,6 +10489,42 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - Kontroller at privat andel er minst 30 %, og at tilskuddet ikke er større enn kjøpet av varer og tjenester.
 
 **Estimat:** 20–30 min etter at regnskapet er satt opp.
+
+**Utført 10.12.2026:** Side 2 og 3 står i `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md`.
+
+- **Forutsetninger (brukeren, 10.12.2026):** Skjemaet tillater det som trengs. Det betyr at budsjettkolonnen kan endres, at UNI kan føres som privat tilskudd, og at Enova og SkatteFUNN kan få egne linjer under offentlige tilskudd. Det er ikke prøvd i skjemaet. Hvis det ikke går, står reserveløsningen i leveransen: Enova og SkatteFUNN føres i totalen for offentlige tilskudd.
+- **Tallene** er fra prosjektregnskapet i `../stotte` (utarbeidet 10.12.2026), rundet til hele kroner.
+  - Leverandørlinjene under kjøp av tjenester er summert fra fakturaoversikten i avsnitt 5. Restlinja er rundet slik at linjene summerer til posten.
+  - Budsjettkolonnen er forslaget i avsnitt 3.
+  - Linjene for de andre tilskuddene er fra avsnitt 7.
+  - Alle summene er kontrollregnet. Kostnader og finansiering gir 2 499 976, budsjettet gir 2 500 000, og privat andel er 50,8 %.
+- **MVA:** Beløpene er uten MVA, slik prosjektregnskapet er satt opp. Merknaden om søknadens «inklusiv merverdiavgift» står i leveransen som en forutsetning.
+- **Kommentar til regnskap:** forklarer perioden, MVA, at budsjettet er fordelt på postene med samme sum, dugnad og lønn, hva kjøp av tjenester og diverse kostnader er, og at andre tilskudd er den delen som ligger på de samme kostnadene.
+- **Regnskap og revisjon:** daglig leder, med forretningsadressen fra Enhetsregisteret (Beddingen 8, 7042 Trondheim, slått opp 10.12.2026). Det lastes ikke opp noen revisjonsberetning.
+  - **Rettet 2026-12-10:** Hjelpeteksten i skjemaet sier: «For tilsagn over kr. 250 000 skal sluttregnskap være revisorbekreftet.» Sluttregnskapet må derfor bekreftes av revisor.
+  - Feltet har nå revisor Magnus (etternavn mangler), Revisjonsselskapet Varder AS, Henrik Ibsens gate 60A, 0255 Oslo.
+  - Revisors bekreftelse skal lastes opp under «Revisjonsberetning».
+  - Kravdokumentet i `stotte/2026-12-09_okonomirapportering_krav_og_form.md` er rettet.
+  - **Gjenstår:** bestille bekreftelse fra Varder når prosjektregnskapet i stotte er rettet.
+- **Endringsmelding:** Det sendes ingen egen endringsmelding for budsjettet. Avvikene forklares i kommentaren, og budsjettkolonnen fylles med forslaget. Tilsagnsbrevet har ikke noe vilkår om omfordeling mellom postene.
+- **Rettet etter skjermbilde av kostnadssiden (brukeren, 2026-12-10):**
+  - Budsjettkolonnen, postlinjene og «Summert» er grå. Bare underlinjene i kolonnen «Sluttrapport (denne perioden)» kan fylles ut, og nye underlinjer legges til med «+ Legg til».
+  - Leverandørlinjene fra delrapport 1 finnes ikke lenger.
+  - Kostnadene står derfor nå som underlinjer per post. HRP, SAAHA, Harboe og Leganger og KMTE er samlet på den forhåndsutfylte linja «HRP/KMTE/SAHAA/HL/KWE». Rambøll, håndverkerne, avfallet, strømmen, vannet og avløpet, brannalarmen og Trondheim Management har egne linjer.
+  - Budsjettet kan ikke endres i skjemaet, så kommentaren til regnskap sier nå at kostnadene er ført på postene der de har kommet, innenfor den godkjente totalen. Brukerens fremgangsmåte er å føre inn så godt skjemaet tillater, og be om endring først hvis det ikke går.
+  - Dugnadsfeltet tar bare hele timer (brukeren). Dugnaden føres med 2 632 timer, rundet opp fra 2 631,5 (brukeren, 2026-12-10).
+    - Grunnen er at for lavt rapportert kan gi mindre utbetalt, mens for høyt rapportert i verste fall kuttes ned til det som er dokumentert.
+    - Det gir dugnad 921 200 og totale kostnader 2 500 151.
+    - Det bes om 749 993, som er 30 % av de dokumenterte kostnadene på 2 499 976. Egne midler blir da 335 607, som i stotte.
+    - Kommentaren til regnskap forklarer avrundingen.
+
+**Gjenstår (vedleggene, mappe 5 og 6 i `temp/kmf_opplasting/`, som er opprettet tomme):**
+
+- **Prosjektregnskapet fra stotte**, med fakturaoversikt, timeliste og dugnadsliste. Det legges inn når stotte har rettet fakturanumrene, beskrivelsene på timelisterader og org.nr.
+- **Fakturakopiene fra Tripletex**, samlet i én eller noen få PDF-er, fordi skjemaet har en grense på 100 vedlegg.
+- **Bekreftelsene på de andre tilskuddene** (Byantikvaren, UNI, Enova to ganger og SkatteFUNN). Originalene ligger på Drive, og det krever tillatelse å hente dem.
+
+**Tidsbruk:** 12:54–12:56 etter klokka, ca. 2 min. Det er urimelig kort for arbeidet, så klokka er trolig upålitelig, som i første del av oppgaven.
 
 ### T212.04 `[~]` Spørreskjemaet
 
