@@ -4,7 +4,8 @@
     "v": {
       "standard": "2026-12-03",
       "K-102": "2026-12-04",
-      "K-104": "2026-12-10"
+      "K-104": "2026-12-10",
+      "K-303": "2026-12-10"
     },
     "kilde": "Datoen i tittelfeltet per tegning, som tegningene sist ble utgitt med. Endres her når en tegning revideres, så tegningen kan lages på nytt likt (scripts/build_figures.py). --date overstyrer."
   },
@@ -381,12 +382,15 @@
     "kilde": "AN1: underkant bjelker og dragere under 1. etasje ca. +4,10. Dragerne er tegnet som 0,40 m høye under etasjeskillet (+4,50)."
   },
   "kanalfundament": {
-    "kilde": "RIB 13.06.2025 (K14): banketter utvides minimum 0,4 m, forankres med innboret armering. ISY 05.18 og 05.24: AUV-betong og forskaling i vann 1,0 × 1,0 × 0,5 m. IFC: stripefundamenter fra 1983 med topp ca. +1,05–1,35 og underkant ca. −0,3 til −0,5 (AN59).",
-    "bankett_bredde": 1.4,
-    "bankett_topp": 1.2,
-    "bankett_uk": -0.4,
-    "utvidelse": 0.4,
-    "terreng": 0.0
+    "kilde": "Plate i landkaret som binder vangene sammen (notat_fundamenter_kanal.md, AN86, revidert 2026-12-10). Tykkelsen på plata og kantbjelken står i beregninger/fundamenter_kanal.json og leses derfra. Snittet går på tvers av vangene midt i landkaret (v ≈ 27). Vangen er D fra IFC (AN59, vanger_ifc.json): 1,34 m bred og 1,0 m tykk, underkant +0,59 ved muren og −0,30 ved kanalen, topp +1,60 og +0,70, interpolert til v ≈ 27. Avstanden er lastbredden for D (K14). Søylen står 0,25 m fra kanten, 0,4 m bred (K14, AN84). Terrenget ca. +0,35 ved v ≈ 27 og ca. −0,18 ved kanalkanten v 32,2 (skraaning.json).",
+    "vange_bredde": 1.34,
+    "vange_uk": 0.15,
+    "vange_topp": 1.15,
+    "vangeavstand": 3.7,
+    "soyle_fra_kant": 0.25,
+    "soyle_bredde": 0.4,
+    "terreng": 0.35,
+    "kant_terreng": -0.18
   },
   "soyle_id": {
     "kilde": "IFC «eksisterende» (SAAHA 2023), søyler i −1. etasje innenfor den nye kjelleren (v < 20, og utvidelsen i E–G til v ≈ 23,9). ID = nærmeste akse for søylerekka og nærmeste tverrakse, med a/b/c der flere står ved samme tverrakse (fra Fjordgata mot elva). Søyler som ikke er i IFC, får ID N1, N2 … på stedet. Kryssjekket mot E-9 og E-16: de runde søylene der er B-4b, B-4c, B-5, B-6, E-4a/b, F-4a og F-6. T197.43. Rev. A 2026-12-04: Ole Mortens oppmåling (bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md) gir 4 søyler i hver rekke B–F mellom murlinja og Fjordgata. Søylene som bare finnes i oppmålingen, har u fra oppmålingen (målt fra langveggen på A-siden, AN67) og v = 19,1 minus målet langs bygget. Tverrakse 9 = innerste rad mot Fjordgata.",

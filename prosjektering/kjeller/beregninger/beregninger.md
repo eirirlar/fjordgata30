@@ -357,6 +357,7 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Karet: heisgrube og pumpekum | +6 | – | antatt |
 | Trappegangen mot nordøst (betong) | – | +121 | mengder.md V-04 |
 | Nye betongsøyler under brygga | – | +5 | RIB og tilstandsanalysen, antatt 5 stk. |
+| Plate i landkaret med kantbjelke mot kanalen (lagt til 2026-12-10) | – | +112 | AN86, `notat_fundamenter_kanal.md` |
 | Cellevegger, 0,4 kPa per lagerplan | +85 | +44 | AN75 |
 | Installasjoner, 0,3 kPa per lagerplan | +64 | +33 | AN75 |
 | Nytt bjelkelag i 2.–5. etasje, 0,27 kPa | +38 | +24 | RIB 10.02.2026, AN77 |
@@ -364,8 +365,10 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Heissjakt i betong nærmest Fjordgata, 1. etasje til ca. +17,5 | +69 | – | Byggherren 06.12.2026, AN77 |
 | Trappesjakter, lette, 0,05 kPa per etasje | +9 | +5 | Byggherren 06.12.2026, AN77 |
 | Nytt tak, 0,8 kPa | +28 | +17 | RIB 10.02.2026 |
-| **Etter ombyggingen** | **1 322** | **536** | |
-| **Trykk mot grunnen** | **37,3 kPa** (før 5,7) | **24,7 kPa** (før 14,1) | |
+| **Etter ombyggingen** | **1 322** | **648** | |
+| **Trykk mot grunnen** | **37,3 kPa** (før 5,7) | **29,8 kPa** (før 14,1) | |
+
+**Revidert 2026-12-10:** plata i landkaret som forsterker fundamentene mot kanalen (ca. 112 t) er lagt til. Landkaret gikk fra 536 til 648 t (24,7 til 29,8 kPa). Kjellersonen er uendret.
 
 **Vurdering:**
 
@@ -388,18 +391,20 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Egenvekt før ombyggingen | 5,7 kPa | 14,1 kPa |
 | Bruk før ombyggingen (antatt, AN75) | 3,2 kPa | 2,9 kPa |
 | **Sum før** | **8,9 kPa** | **17,0 kPa** |
-| Egenvekt etter ombyggingen | 37,3 kPa | 24,7 kPa |
+| Egenvekt etter ombyggingen | 37,3 kPa | 29,8 kPa |
 | Lagergods, faktisk, typisk (lett–tungt) | 3,7 (2,0–7,0) kPa | 3,2 (1,7–5,9) kPa |
-| **Sum i drift, faktisk** | **41,0 kPa** | **27,9 kPa** |
-| Sum i drift med Eurokode (0,8 × dimensjonerende) | 65,3 kPa | 46,7 kPa |
-| **Økning, faktisk** | **+32,1 kPa** | **+10,9 kPa** |
-| Økning med Eurokode | +56,4 kPa | +29,7 kPa |
+| **Sum i drift, faktisk** | **41,0 kPa** | **33,0 kPa** |
+| Sum i drift med Eurokode (0,8 × dimensjonerende) | 65,3 kPa | 51,8 kPa |
+| **Økning, faktisk** | **+32,1 kPa** | **+16,0 kPa** |
+| Økning med Eurokode | +56,4 kPa | +34,8 kPa |
+
+Landkaret er revidert 2026-12-10 med plata som forsterker fundamentene mot kanalen (§ 10).
 
 **Netto mot grunnen i kjellersonen,** når massene som graves ut (ca. 21–24 kPa) trekkes fra:
 - **med faktisk last:** ca. **+8 til +11 kPa** (typisk ca. +9,5). Med tungt gods blir det ca. +13 til +16 kPa.
 - **med Eurokode-last:** ca. **+32 til +35 kPa**
 
-**Landkaret** graves ikke ut. Der øker lasten med ca. +11 kPa med faktisk last. Mesteparten er trappegangen i betong, ca. 121 t over 213 m², som gir ca. 5,6 kPa i snitt, men lasten står samlet i hjørnet mot nordøst.
+**Landkaret** graves ikke ut. Der øker lasten med ca. +16 kPa med faktisk last. Mesteparten er trappegangen i betong, ca. 121 t over 213 m², som gir ca. 5,6 kPa i snitt, men lasten står samlet i hjørnet mot nordøst, og plata mot kanalen, ca. 112 t eller ca. 5,2 kPa jevnt fordelt (revidert 2026-12-10).
 
 **Faktisk last mot Eurokode-last:** faktisk minilagerlast er ca. en åttendedel av den vedvarende Eurokode-lasten. Et minilager er mest luft og lett husholdningsgods, og Eurokode-lasten er et dimensjoneringsgrunnlag med stor margin. For setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
 

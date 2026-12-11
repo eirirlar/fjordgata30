@@ -720,44 +720,81 @@ def k302(g, t, date):
 
 
 def k303(g, t, date):
+    """Plate in the landkar binding the 1983 strips together (notat_fundamenter_kanal.md), 1:25."""
     n = g["nivaaer"]
     k = t["kanalfundament"]
-    fig, ax = detail_sheet("K-303", "Detalj: fundament mot kanalen", "1:20", date, [
-        "Prinsipp etter RIB 13.06.2025 (K14): skjevt belastet bankett utvides minimum 0,4 m, armeres og forankres med innboret armering.",
-        "AUV-betong (ISY 05.18, 20 m³). Forskaling i vann 1,0 × 1,0 × 0,5 m, 20 stk (ISY 05.24). Arbeid i tidevannssonen i fjæra.",
-        "Gjelder bankettene markert på K-101. Erosjonssikring foran utvidelsen, utgraving av elvebunnen og innfesting av forskalingen i vann gjøres i fjæra. Bygger på: AN59; F-02; S20; B4. RIB fastsetter mål.",
+    fk = json.loads(Path("prosjektering/kjeller/beregninger/fundamenter_kanal.json").read_text(encoding="utf-8"))
+    pl = fk["plate_landkar"]["v"]
+    tp, kb = pl["tykkelse_m"], pl["kantbjelke_mot_kanalen"]
+    fig, ax = detail_sheet("K-303", "Detalj: fundamenter mot kanalen (plate i landkaret)", "1:25", date, [
+        "Vangene fra 1983 (C–F) og punktfundamentene i B bindes sammen med en armert plate mellom vangene i hele landkaret, fra muren til kanalkanten (AN86, notat_fundamenter_kanal.md).",
+        "Løst slam fjernes, og plata støpes på terrenget, tørt ved lavvann i seksjoner. Betongen må tåle å settes under vann etter noen timer. Eksponert armering i vangene mot elva repareres (K69).",
+        "Armering er et overslag (Ø12 c250 i to lag, ca. 440 mm²/m). Søylene blir stående. Plata tar eksentrisiteten. Bygger på: AN59, AN84–AN86; F-02; S20; B4.",
     ])
-    S = 50.0
-    X0, Y0 = 150.0, 60.0
+    S = 40.0
+    X0, Y0 = 52.0, 70.0
 
     def P(x, z):
-        return X0 + x * S, Y0 + (z + 1.0) * S
+        return X0 + x * S, Y0 + (z + 1.2) * S
 
     def box(x0, x1, z0, z1, **kw):
         a, b = P(x0, z0)
         c, d = P(x1, z1)
         ax.add_patch(Rectangle((a, b), c - a, d - b, **kw))
 
-    ax.add_patch(Polygon([P(-2.0, k["terreng"]), P(3.0, k["terreng"]), P(3.0, -1.0), P(-2.0, -1.0)], closed=True,
+    # Section across the strips, mid landkar
+    vb, sp = k["vange_bredde"], k["vangeavstand"]
+    x_l, x_r = -0.9, sp + vb + 0.9
+    ter, uk, top = k["terreng"], k["vange_uk"], k["vange_topp"]
+    ax.add_patch(Polygon([P(x_l, ter), P(x_r, ter), P(x_r, -1.2), P(x_l, -1.2)], closed=True,
                          facecolor="none", edgecolor="#9e9e9e", hatch="////", lw=0))
-    box(0.0, k["bankett_bredde"], k["bankett_uk"], k["bankett_topp"], facecolor="#9e9e9e", edgecolor="black", lw=0.6)
-    box(k["bankett_bredde"], k["bankett_bredde"] + k["utvidelse"] + 0.1, k["bankett_uk"], k["bankett_topp"] - 0.2,
-        facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
-    box(k["bankett_bredde"] + k["utvidelse"] + 0.1, k["bankett_bredde"] + k["utvidelse"] + 0.12, k["bankett_uk"],
-        k["bankett_uk"] + 0.5, facecolor="#8d6e63", lw=0)
-    for z in (0.0, 0.5):
-        ax.plot([P(k["bankett_bredde"] - 0.4, 0)[0], P(k["bankett_bredde"] + 0.35, 0)[0]], [P(0, z)[1]] * 2,
-                color="#c62828", lw=1.0)
-    box(0.15, 0.45, k["bankett_topp"], 2.9, facecolor="#424242", lw=0)
-    for z, lab, col in [(k["bankett_topp"], "Topp bankett (IFC, ca.)", "black"), (n["middel_hoyvann"]["z"], "Middel høyvann", gp.BLUE),
-                        (n["middel_lavvann"]["z"], "Middel lavvann", gp.BLUE), (k["terreng"], "Elvebunn (ca.)", "black")]:
-        gp.level_mark(ax, P(2.6, 0)[0], P(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
-    label(ax, *P(0.7, 0.4), X0 - 110, P(0, 0.6)[1], "Eksisterende bankett fra 1983 (IFC)")
-    label(ax, *P(1.6, 0.4), X0 - 110, P(0, 0.2)[1], "Utvidelse min. 0,4 m, AUV-betong (ISY 05.18)")
-    label(ax, *P(1.5, 0.5), X0 - 110, P(0, 1.0)[1], "Innboret og innlimt armering (K14)")
-    label(ax, *P(1.91, -0.2), X0 - 110, P(0, -0.3)[1], "Forskaling i vann (ISY 05.24)")
-    label(ax, *P(0.3, 2.2), X0 - 110, P(0, 2.2)[1], "Søyle (betong; tre i ytre rekker skiftes, K14)")
-    ax.text(X0 - 110, Y0 + 210, "Snitt gjennom bankett mot kanalen – 1:20", fontsize=7, weight="bold")
+    for x0 in (0.0, sp):
+        box(x0, x0 + vb, uk, top, facecolor="#9e9e9e", edgecolor="black", lw=0.6)
+        xs = x0 + vb - k["soyle_fra_kant"] - k["soyle_bredde"] / 2
+        box(xs, xs + k["soyle_bredde"], top, 3.0, facecolor="#424242", lw=0)
+    for xa, xb in ((x_l, 0.0), (vb, sp), (sp + vb, x_r)):
+        box(xa, xb, ter, ter + tp, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
+    for z in (ter + 0.06, ter + tp - 0.06):
+        ax.plot([P(x_l, 0)[0], P(x_r, 0)[0]], [P(0, z)[1]] * 2, color="#c62828", lw=0.8)
+    for x0 in (0.0, sp):
+        for xa, xb in ((x0 - 0.35, x0 + 0.3), (x0 + vb - 0.3, x0 + vb + 0.35)):
+            ax.plot([P(xa, 0)[0], P(xb, 0)[0]], [P(0, ter + 0.15)[1]] * 2, color="#c62828", lw=1.4)
+    for z, lab, col in [(top, "Topp vange (IFC, ca.)", "black"), (n["middel_hoyvann"]["z"], "Middel høyvann", gp.BLUE),
+                        (ter + tp, "Topp plate", "black"), (ter, "Terreng (ca.)", "black"),
+                        (n["middel_lavvann"]["z"], "Middel lavvann", gp.BLUE)]:
+        gp.level_mark(ax, P(x_r + 0.2, 0)[0], P(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
+    gp.dim_h(ax, P(0, 0)[0], P(sp, 0)[0], P(0, 2.7)[1], f"ca. {gp.fmt(sp)} (lastbredde)")
+    gp.dim_v(ax, P(x_l + 0.3, 0)[0], P(0, ter)[1], P(0, ter + tp)[1], gp.fmt(tp))
+    label(ax, *P(vb / 2, 0.6), P(0.2, 0)[0], P(0, -0.9)[1], "Eksisterende vange fra 1983 (IFC), betongen brukes videre")
+    label(ax, *P(sp / 2 + 0.6, ter + tp / 2), P(1.6, 0)[0], P(0, -0.55)[1], f"Ny armert plate {gp.fmt(tp)} m på terrenget, løst slam fjernet")
+    label(ax, *P(vb + 0.2, ter + 0.15), P(2.6, 0)[0], P(0, 2.0)[1], "Innboret og innlimt armering langs begge sider av vangen")
+    label(ax, *P(sp + vb - 0.45, 2.4), P(sp + vb + 0.2, 0)[0], P(0, 2.9)[1], "Søyle står skjevt på vangen (K14).\nBlir stående")
+    ax.text(P(x_l, 0)[0], P(0, 3.25)[1], "Snitt på tvers av vangene midt i landkaret (v ≈ 27) – 1:25", fontsize=7, weight="bold")
+
+    # Inset: edge beam towards the canal, section along a strip
+    SI = 25.0
+
+    def Q(x, z):
+        return 362.0 + x * SI, 185.0 + (z + 1.2) * SI
+
+    def qbox(x0, x1, z0, z1, **kw):
+        a, b = Q(x0, z0)
+        c, d = Q(x1, z1)
+        ax.add_patch(Rectangle((a, b), c - a, d - b, **kw))
+
+    kt = k["kant_terreng"]
+    ax.add_patch(Polygon([Q(-0.9, kt + 0.05), Q(0.0, kt), Q(1.1, kt - 0.35), Q(1.1, -1.2), Q(-0.9, -1.2)], closed=True,
+                         facecolor="none", edgecolor="#9e9e9e", hatch="////", lw=0))
+    qbox(-0.9, 0.0, kt, kt + tp, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
+    qbox(-kb["bredde_m"], 0.0, kt - kb["dybde_under_plata_m"], kt, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
+    ax.add_patch(Polygon([Q(0.0, kt - 0.3), Q(0.0, kt + 0.1), Q(0.9, kt - 0.3)], closed=True,
+                         facecolor="#8d6e63", edgecolor="black", lw=0.4))
+    for z, lab, col in [(n["middel_hoyvann"]["z"], "MHV", gp.BLUE), (n["middel_lavvann"]["z"], "MLV", gp.BLUE)]:
+        gp.level_mark(ax, Q(1.15, 0)[0], Q(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
+    label(ax, *Q(-0.25, kt - 0.3), Q(-1.0, 0)[0], Q(0, -1.6)[1],
+          f"Kantbjelke ca. {gp.fmt(kb['bredde_m'])} × {gp.fmt(kb['dybde_under_plata_m'])} m mot utvasking")
+    label(ax, *Q(0.35, kt - 0.15), Q(0.3, 0)[0], Q(0, 0.75)[1], "Plastring med stein")
+    ax.text(Q(-0.9, 0)[0], Q(0, 1.15)[1], "Snitt ved kanalkanten (v ≈ 32) – 1:40", fontsize=7, weight="bold")
     gp.save(fig, OUT / "K-303_detalj_fundament_kanal")
 
 

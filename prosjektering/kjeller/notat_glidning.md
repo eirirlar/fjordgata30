@@ -205,6 +205,8 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 ## Global stabilitet
 
+**Revidert 2026-12-10:** regnet på nytt med plata i landkaret (ca. 1 100 kN), som forsterker fundamentene mot kanalen (`notat_fundamenter_kanal.md`, AN86). Plata ligger i lastkjeden som en post i egenvekten etter ombyggingen, så lasten i landkaret i drift er ca. 5 kPa høyere. Tabellene under er rettet. Plata senker FS for glideflatene under karet med 0,02–0,13 i drift. Før ombyggingen er tallene uendret.
+
 **Revidert 2026-12-06:** regnet på nytt med de opptalte lastene og med betongvangene mot kanalen. Den første beregningen (2026-12-04) brukte RIBs generelle egenvekter, hadde ingen last fra bygget før ombyggingen og ingen nyttelast i kjelleren. Den står som historikk i `beregninger/beregninger.md`, vedlegg A. Figuren viser laggrensen grus/leire som antatt, med spenn fra −0,5 til −3,0, fordi den ikke er kjent (Kristian, e-post 04.12.2026). Setningene står i `notat_baereevne.md`.
 
 **Metode:** Bishops forenklede metode med sirkulære glideflater og et søk over sentrum og dybde. Inndata står i `beregninger/skraaning.json`, og resultatet i `beregninger/skraaning_resultat.json`.
@@ -223,17 +225,17 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 | Vannstand | Bløt leire | Middels leire | Fast leire |
 |---|---|---|---|
-| Middel lavvann −0,99, grunnvann ved middelvann | 1,03 / 0,88 / 0,71 | 1,78 / 1,57 / 1,28 | 2,51 / 2,24 / 1,82 |
-| 20-års lavvann −2,05, grunnvann 1 m høyere | 0,92 / **0,81** / **0,67** | 1,67 / 1,45 / 1,21 | 2,36 / 2,06 / 1,71 |
-| Middel høyvann +0,86 | 1,24 / 1,08 / 0,85 | 2,13 / 1,92 / 1,50 | 3,01 / 2,74 / 2,14 |
-| Fallende fra +3,20 til middel høyvann, grunnvann igjen på +3,20 | 1,17 / 1,02 / 0,81 | 2,04 / 1,85 / 1,45 | 2,59 / 2,66 / 2,08 |
-| Fallende fra +3,20 til middel lavvann, grunnvann igjen på +2,0 | 0,99 / 0,84 / 0,69 | 1,73 / 1,51 / 1,24 | 2,45 / 2,17 / 1,77 |
+| Middel lavvann −0,99, grunnvann ved middelvann | 1,03 / 0,83 / 0,69 | 1,78 / 1,49 / 1,23 | 2,51 / 2,13 / 1,75 |
+| 20-års lavvann −2,05, grunnvann 1 m høyere | 0,92 / **0,77** / **0,64** | 1,67 / 1,38 / 1,16 | 2,36 / 1,97 / 1,65 |
+| Middel høyvann +0,86 | 1,24 / 1,01 / 0,81 | 2,13 / 1,80 / 1,43 | 3,01 / 2,58 / 2,04 |
+| Fallende fra +3,20 til middel høyvann, grunnvann igjen på +3,20 | 1,17 / 0,96 / 0,77 | 2,04 / 1,74 / 1,38 | 2,59 / 2,51 / 1,98 |
+| Fallende fra +3,20 til middel lavvann, grunnvann igjen på +2,0 | 0,99 / 0,79 / 0,66 | 1,73 / 1,43 / 1,19 | 2,45 / 2,07 / 1,70 |
 
 - **Den kritiske glideflaten under karet i drift** går fra inne under karet (v ≈ 17, ved akse 5), under muren og landkaret, ned til ca. −7 til −8 (ca. 6 m ned i leira), og ut i kanalbunnen ca. 14 m utenfor akse 1. Sentrum ligger ca. 2 m utenfor akse 1. Før ombyggingen er den kritiske glideflaten dypere og lengre, fra under Fjordgata.
 - **Dybden på fyllet** (−0,5 til −3,0) endrer FS med opptil ca. ±0,1 for middels leire (`skraaning_resultat.json`, `fyll_bunn`).
 - **Grunnvannet ved lavvann:** modellen for grunnvannet (`notat_grunnvann.md`) gir inntil ca. 1,5 m høyere grunnvann enn sjøen ved Fjordgata. Tilstanden «20-års lavvann, grunnvann 1,5 m høyere» er lagt til (2026-12-07). Den endrer FS med høyst 0,01 mot 1,0 m, fordi glideflatene går i leira.
-- **Karet senker FS** med ca. 9–15 % med faktisk last, og med ca. 20–30 % med Eurokode-last, sammenlignet med før. Unntaket er fast leire ved fallende vannstand, der glideflaten under karet skifter form og FS øker litt.
-- **Glideflater nær overflaten ved kanalkanten** (v ≈ 31,6–33,5, rett ved akse 1) gir lavere FS enn glideflatene under karet når leira er fast: 1,6–1,7 før, 1,26–1,45 i drift og 1,18–1,21 med Eurokode-last. De går gjennom endene av vangene og fyllet under dem. Modellen gir betongen ingen styrke. Glideflatene viser derfor at kanalkanten under endene av vangene er det lokale svake punktet, ikke at kanten raser ut. Med bløt og middels leire styrer de dype glideflatene.
+- **Karet og plata i landkaret senker FS** med ca. 10–20 % med faktisk last, og med ca. 25–35 % med Eurokode-last, sammenlignet med før. Unntaket er fast leire ved fallende vannstand, der glideflaten under karet skifter form og FS endres lite (ca. −3 %).
+- **Glideflater nær overflaten ved kanalkanten** (v ≈ 31,6–33,5, rett ved akse 1) gir lavere FS enn glideflatene under karet når leira er fast: 1,6–1,7 før, 1,36–1,41 i drift og 1,14–1,16 med Eurokode-last (med plata i landkaret, 2026-12-10). De går gjennom endene av vangene og fyllet under dem. Modellen gir betongen ingen styrke. Glideflatene viser derfor at kanalkanten under endene av vangene er det lokale svake punktet, ikke at kanten raser ut. Med bløt og middels leire styrer de dype glideflatene. **Med fyll ned til −3,0** gir en liten glideflate i selve kanalkanten (radius ca. 1,5 m, fra v ≈ 32,2 ned til ca. −1,0 og ut i kanalen) FS 0,57 i drift med middels leire. Den var 0,65 før plata ble lagt inn. Den kutter enden av vangene og kantbjelken, som modellen ikke gir styrke. Den viser at kanalkanten må sikres lokalt. Det er kantbjelken og plastringen i F-02, og dybden på kantbjelken bør kontrolleres mot denne glideflaten når fyllet er kjent.
 
 ### Betongvangene mot kanalen
 
@@ -257,17 +259,17 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 | Vanger | Tverrsnitt i alt (m²) | Bløt, i drift | Middels, før | Middels, i drift | Middels, Eurokode | Fast, i drift |
 |---|---|---|---|---|---|---|
-| Ingen vanger | 0 | 0,84 | 1,67 | 1,52 | 1,24 | 2,14 |
-| Lite tverrsnitt, 4 × 1,0 × 0,6 m (anslaget fra stedet) | 2,4 | 0,83 | 1,67 | 1,48 | 1,23 | 2,10 |
-| **IFC (fire vanger)** | **4,8** | **0,81** | **1,67** | **1,45** | **1,21** | **2,06** |
-| Stort, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC) | 11,2 | 0,76 | 1,58 | 1,37 | 1,15 | 1,96 |
-| Svært stort, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC) | 22,4 | 0,69 | 1,42 | 1,26 | 1,07 | 1,83 |
-| Snitt gjennom én vange (IFC, vange 1), indikasjon | – | 0,73 | 1,51 | 1,33 | 1,12 | 1,92 |
+| Ingen vanger | 0 | 0,80 | 1,67 | 1,43 | 1,20 | 2,04 |
+| Lite tverrsnitt, 4 × 1,0 × 0,6 m (anslaget fra stedet) | 2,4 | 0,78 | 1,67 | 1,41 | 1,18 | 2,01 |
+| **IFC (fire vanger)** | **4,8** | **0,77** | **1,67** | **1,38** | **1,16** | **1,97** |
+| Stort, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC) | 11,2 | 0,72 | 1,58 | 1,32 | 1,11 | 1,90 |
+| Svært stort, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC) | 22,4 | 0,66 | 1,42 | 1,21 | 1,03 | 1,75 |
+| Snitt gjennom én vange (IFC, vange 1), indikasjon | – | 0,70 | 1,51 | 1,27 | 1,07 | 1,83 |
 
 **For alle faser, vannstander og leirvarianter** (FS under 2,0) endrer FS seg slik:
 - fra ingen vanger til IFC: −0,07 til +0,01
 - fra det lille tverrsnittet til IFC: −0,05 til +0,01
-- fra IFC til snittet gjennom én vange: −0,01 til −0,18
+- fra IFC til snittet gjennom én vange: −0,01 til −0,20
 
 **Hvorfor vangenes tyngde ikke stabiliserer de dype glideflatene:**
 - Sentrum i den kritiske glideflaten ligger ca. 2 m utenfor akse 1. Vangene ligger mellom muren og akse 1, altså på den siden der tyngden driver glidningen, ikke der den holder igjen.
@@ -286,14 +288,14 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 - **Det finnes ingen minstedimensjon for stabiliteten.** Tyngden av vangene øker ikke sikkerheten mot glidning gjennom leira. Tyngre vanger senker den litt.
 - **IFC-målene gjelder** (S33). Usikkerheten i IFC, også underkanten under vann, betyr ikke noe for stabiliteten, og **det trengs ingen måling av vangenes dimensjoner for stabiliteten.**
 - **Det som bør sjekkes, er endene av vangene mot kanalen.** Glideflatene nær overflaten går gjennom kanalkanten der, og vangene virker som fot og erosjonssikring for kanten. Ved befaring eller ved prøvehullet bør endene inspiseres for undergraving og utvasking, og det bør sjekkes hva de står på. Det er en kontroll av tilstanden, ikke en oppmåling.
-- **Vangene betyr noe for andre ting:** de bærer søylene i den ytre delen av brygga, og de er grunnlaget for detaljen ved muren (K-303). Det er RIBs spørsmål og ikke regnet her.
+- **Vangene betyr noe for andre ting:** de bærer søylene i den ytre delen av brygga. Det er regnet i `notat_fundamenter_kanal.md` (2026-12-10): vangene forsterkes med en plate i landkaret, ca. 1 100 kN. Plata ligger i lasten i landkaret i alle variantene i tabellen over (regnet på nytt 2026-12-10).
 - **Vekten sammenlignet med karet:** vangene veier ca. 1 230 kN etter IFC, og ca. 600 kN med anslaget fra stedet. Betongen i karet (plate, yttervegger og delevegger) veier brutto ca. 8 500 kN (`beregninger.md` § 10). Netto, etter at massene som graves ut er trukket fra, er økningen i kjellersonen mindre (`beregninger.md` § 11). Uansett veier vangene ikke i nærheten av like mye som det som skal støpes.
 - **Tiltak hvis leira er bløt:** en motvekt må ligge ute i kanalen, på den holdende siden av sentrum (motfylling eller erosjonssikring ved foten av skråningen). Å gjøre vangene større hjelper ikke.
 
 **Vurdering av den globale stabiliteten:**
 
-- **Med middels leire** er FS 1,45–1,92 i drift med faktisk last, og 1,21–1,50 med Eurokode-last. Med fast leire er den 2,1–2,7 med faktisk last og 1,7–2,1 med Eurokode-last for glideflatene under karet. Ved kanalkanten er den lavere (se over). Karet senker FS fordi det legger mer last på enn massene som graves ut.
-- **Med bløt leire** ligger FS allerede før ombyggingen bare rundt 0,9–1,25, og karet tar den under 1,0 (0,81–1,08 med faktisk last, 0,67–0,85 med Eurokode-last). At bygget og kanalskråningen har stått i over 150 år, tyder på at leira ikke er så bløt, men det er ikke bevis. Leira kan være sprø eller kvikk, og da gjelder strengere krav.
+- **Med middels leire** er FS 1,38–1,80 i drift med faktisk last, og 1,16–1,43 med Eurokode-last (med plata i landkaret, 2026-12-10). Med fast leire er den 2,0–2,6 med faktisk last og 1,65–2,0 med Eurokode-last for glideflatene under karet. Ved kanalkanten er den lavere (se over). Karet senker FS fordi det legger mer last på enn massene som graves ut.
+- **Med bløt leire** ligger FS allerede før ombyggingen bare rundt 0,9–1,25, og karet tar den under 1,0 (0,77–1,01 med faktisk last, 0,64–0,81 med Eurokode-last). At bygget og kanalskråningen har stått i over 150 år, tyder på at leira ikke er så bløt, men det er ikke bevis. Leira kan være sprø eller kvikk, og da gjelder strengere krav.
 - **Trykksonderingen avgjør.** Den gir su og om leira er sprø. Til den foreligger, kan ikke global stabilitet godkjennes.
 - **Hvis leira er bløt,** kan det kompenseres for den ekstra lasten:
   - en lettere oppbygging, eller mindre nyttelast i kjelleren

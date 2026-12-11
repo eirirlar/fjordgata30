@@ -2,7 +2,7 @@
 tittel: "Uavhengig kontroll i Fjordgata 30 – hvilke fagområder, hvorfor, hvem, hvordan og i hvilken rekkefølge"
 dato: 2026-12-09
 revisjon: 2 (2026-12-09). Versjon 1 listet fakta uten å trekke slutninger. Versjon 2 går gjennom hvert fagområde trinn for trinn og skiller mellom fakta, vurderinger, antakelser og manglende data.
-status: foreløpig. Revidert 2026-12-09 med gjennomføringsplanen versjon 1–3 og søknadsskjemaet fra SAAHA (avsnitt 1a). Rammetillatelsen er ikke gitt (byggherren, 2026-12-09).
+status: foreløpig. Revidert 2026-12-09 med gjennomføringsplanen versjon 1–3 og søknadsskjemaet fra SAAHA (avsnitt 1a). Revidert 2026-12-11: tallene for global stabilitet er erstattet med en henvisning til notatet om glidning, der de står. Tallene var endret 2026-12-10 med plata i landkaret, og konklusjonen er den samme. Rammetillatelsen er ikke gitt (byggherren, 2026-12-09).
 ---
 
 # Uavhengig kontroll i Fjordgata 30
@@ -97,7 +97,7 @@ Klassen settes per funksjon og fagområde (§ 9-3), og den står i erklæringen 
 2. **Står den i § 14-2?** Ja, bokstav c.
 3. **Tiltaksklasse?**
    - *Mangler:* ingen er fastsatt. Fagoversikten har «?» som utførende (`bakgrunn/kjeller/2026-01-23_oversikt_fag_og_ansvarlige.md`), og ingen har erklært ansvarsrett for geoteknikk.
-   - *Faktum:* prosjektets beregninger av global stabilitet gir laveste sikkerhetsfaktor for glideflater under karet i drift (med faktisk last og med Eurokode-last) på 0,67–1,08 med bløt leire, 1,21–1,92 med middels leire og 1,71–2,74 med fast leire. Med bløt leire er den under 1 i de fleste vannstandene (`prosjektering/kjeller/notat_glidning.md`, avsnittet «Global stabilitet»). Hvor fast leira er, er ikke målt. Trykksondering (CPTU) er foreslått for å finne det (`avklaringer.md`, punkt F4).
+   - *Faktum:* prosjektets beregninger av global stabilitet gir sikkerhetsfaktorer for glideflater under karet i drift under 1 med bløt leire i de fleste vannstandene, og godt over 1 med middels og fast leire. Tallene står i `prosjektering/kjeller/notat_glidning.md`, avsnittet «Global stabilitet». Hvor fast leira er, er ikke målt. Trykksondering (CPTU) er foreslått for å finne det (`avklaringer.md`, punkt F4).
    - *Vurdering:* tiltaksklasse 1 er utelukket. Den krever «mindre konsekvenser», men feil ved graving under grunnvannet inntil eksisterende murer og nabobygg kan gi setninger og skader hos naboene, og prosjektets egne tall viser at stabiliteten mot kanalen kan være for lav hvis leira er bløt. Konsekvensene kan altså bli store. Kompleksiteten er minst middels: graving i tidevann, ukjent leirstyrke og et eksisterende bygg som skal stå under hele arbeidet. Det peker mot **tiltaksklasse 3** etter § 9-4 tredje ledd bokstav a, og i alle fall mot minst tiltaksklasse 2.
    - *Støtte:* fagoversikten krysser av «Ja» for uavhengig kontroll på geoteknikk. Den som fylte den ut, regnet altså med minst tiltaksklasse 2.
 4. **Påbudt?** *Antakelse:* tillatelsen gir ikke unntak etter § 14-5, fordi unntak bare gis i særlige tilfeller og vi ikke har sett tillatelsen. *Slutning:* **påbudt**, enten klassen blir 2 eller 3. Valget mellom 2 og 3 påvirker kravene til kompetanse hos foretakene (kapittel 11), ikke om kontroll er påbudt.

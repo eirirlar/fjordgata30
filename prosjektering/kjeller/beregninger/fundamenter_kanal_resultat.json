@@ -1,0 +1,576 @@
+{
+ "laster_landkar": {
+  "betong_i_fundamentene_tonn": 174.6,
+  "fra_bygget_for_egenvekt_kPa": 6.11,
+  "fra_bygget_for_bruk_kPa": 2.9,
+  "fra_bygget_etter_egenvekt_kPa": 11.06,
+  "egen_fundamentering_etter_tonn": 233.3,
+  "nyttelast_faktisk_kPa": 3.2,
+  "nyttelast_psi2_kPa": 22.0,
+  "nyttelast_dimensjonerende_kPa": 27.5,
+  "snø_kPa": 2.8
+ },
+ "vanger": {
+  "C": {
+   "bredde_m": 1.54,
+   "tykkelse_m": 1.0,
+   "lastbredde_m": 3.5,
+   "soyle_eksentrisitet_m": 0.52,
+   "for": {
+    "last_fra_bygget_kN_m": 31.5,
+    "egenvekt_vange_neddykket_kN_m": 23.1,
+    "grunntrykk_sentrisk_kPa": 35.5,
+    "effektiv_bredde_m": 0.94,
+    "grunntrykk_eksentrisk_kPa": 58.1,
+    "phi_minst_sentrisk_grader": 24.0,
+    "phi_minst_eksentrisk_grader": 30.2,
+    "utnyttelse_uten_materialfaktor": {
+     "RIB": {
+      "sentrisk": 0.13,
+      "eksentrisk": 0.27
+     },
+     "Fyll, middels": {
+      "sentrisk": 0.38,
+      "eksentrisk": 1.03
+     },
+     "Fyll, svak": {
+      "sentrisk": 0.53,
+      "eksentrisk": 1.41
+     },
+     "Fyll, svak og lett (mye koks)": {
+      "sentrisk": 0.84,
+      "eksentrisk": 2.26
+     }
+    }
+   },
+   "etter_bruk": {
+    "last_fra_bygget_faktisk_kN_m": 49.9,
+    "last_fra_bygget_psi2_kN_m": 115.7,
+    "okning_faktisk_mot_for": 1.58,
+    "okning_psi2_mot_for": 3.67
+   },
+   "bruddgrense": {
+    "last_fra_bygget_kN_m": 206.9,
+    "rib_2025_kontorlast_kN_m": 128,
+    "mot_rib": 1.62,
+    "kontroll": {
+     "uendret": {
+      "bredde_m": 1.54,
+      "effektiv_bredde_m": 0.71,
+      "grunntrykk_kPa": 365.3,
+      "utnyttelse": {
+       "RIB": 4.43,
+       "Fyll, middels": 22.62,
+       "Fyll, svak": 29.92,
+       "Fyll, svak og lett (mye koks)": 47.88
+      }
+     },
+     "rib_0_4_m": {
+      "bredde_m": 1.94,
+      "effektiv_bredde_m": 1.45,
+      "grunntrykk_kPa": 187.4,
+      "utnyttelse": {
+       "RIB": 1.73,
+       "Fyll, middels": 5.66,
+       "Fyll, svak": 7.48,
+       "Fyll, svak og lett (mye koks)": 11.97
+      }
+     }
+    }
+   },
+   "nodvendig_bredde_sentrisk_m": {
+    "RIB": {
+     "0.0 m overdekning": 2.13,
+     "0.3 m overdekning": 1.79,
+     "0.5 m overdekning": 1.6
+    },
+    "Fyll, middels": {
+     "0.0 m overdekning": 3.85,
+     "0.3 m overdekning": 3.27,
+     "0.5 m overdekning": 2.92
+    },
+    "Fyll, svak": {
+     "0.0 m overdekning": 4.59,
+     "0.3 m overdekning": 3.92,
+     "0.5 m overdekning": 3.52
+    },
+    "Fyll, svak og lett (mye koks)": {
+     "0.0 m overdekning": 6.23,
+     "0.3 m overdekning": 5.11,
+     "0.5 m overdekning": 4.47
+    }
+   },
+   "dimensjonerende": {
+    "sett": "Fyll, svak",
+    "overdekning_m": 0.3,
+    "bredde_m": 3.92,
+    "utvidelse_m": 2.38
+   },
+   "alternativ_rib_sett": {
+    "bredde_for_baereevne_m": 1.79,
+    "bredde_for_sentrert_soyle_m": 2.58,
+    "utvidelse_m": 1.04
+   }
+  },
+  "D": {
+   "bredde_m": 1.34,
+   "tykkelse_m": 1.0,
+   "lastbredde_m": 3.7,
+   "soyle_eksentrisitet_m": 0.42,
+   "for": {
+    "last_fra_bygget_kN_m": 33.3,
+    "egenvekt_vange_neddykket_kN_m": 20.1,
+    "grunntrykk_sentrisk_kPa": 39.9,
+    "effektiv_bredde_m": 0.82,
+    "grunntrykk_eksentrisk_kPa": 65.5,
+    "phi_minst_sentrisk_grader": 25.6,
+    "phi_minst_eksentrisk_grader": 31.8,
+    "utnyttelse_uten_materialfaktor": {
+     "RIB": {
+      "sentrisk": 0.16,
+      "eksentrisk": 0.32
+     },
+     "Fyll, middels": {
+      "sentrisk": 0.49,
+      "eksentrisk": 1.33
+     },
+     "Fyll, svak": {
+      "sentrisk": 0.68,
+      "eksentrisk": 1.83
+     },
+     "Fyll, svak og lett (mye koks)": {
+      "sentrisk": 1.09,
+      "eksentrisk": 2.93
+     }
+    }
+   },
+   "etter_bruk": {
+    "last_fra_bygget_faktisk_kN_m": 52.8,
+    "last_fra_bygget_psi2_kN_m": 122.3,
+    "okning_faktisk_mot_for": 1.58,
+    "okning_psi2_mot_for": 3.67
+   },
+   "bruddgrense": {
+    "last_fra_bygget_kN_m": 218.8,
+    "rib_2025_kontorlast_kN_m": 136,
+    "mot_rib": 1.61,
+    "kontroll": {
+     "uendret": {
+      "bredde_m": 1.34,
+      "effektiv_bredde_m": 0.64,
+      "grunntrykk_kPa": 410.0,
+      "utnyttelse": {
+       "RIB": 5.11,
+       "Fyll, middels": 27.94,
+       "Fyll, svak": 36.97,
+       "Fyll, svak og lett (mye koks)": 59.15
+      }
+     },
+     "rib_0_4_m": {
+      "bredde_m": 1.74,
+      "effektiv_bredde_m": 1.39,
+      "grunntrykk_kPa": 199.2,
+      "utnyttelse": {
+       "RIB": 1.88,
+       "Fyll, middels": 6.28,
+       "Fyll, svak": 8.3,
+       "Fyll, svak og lett (mye koks)": 13.28
+      }
+     }
+    }
+   },
+   "nodvendig_bredde_sentrisk_m": {
+    "RIB": {
+     "0.0 m overdekning": 2.19,
+     "0.3 m overdekning": 1.85,
+     "0.5 m overdekning": 1.66
+    },
+    "Fyll, middels": {
+     "0.0 m overdekning": 3.93,
+     "0.3 m overdekning": 3.35,
+     "0.5 m overdekning": 3.01
+    },
+    "Fyll, svak": {
+     "0.0 m overdekning": 4.68,
+     "0.3 m overdekning": 4.01,
+     "0.5 m overdekning": 3.62
+    },
+    "Fyll, svak og lett (mye koks)": {
+     "0.0 m overdekning": 6.35,
+     "0.3 m overdekning": 5.24,
+     "0.5 m overdekning": 4.59
+    }
+   },
+   "dimensjonerende": {
+    "sett": "Fyll, svak",
+    "overdekning_m": 0.3,
+    "bredde_m": 4.01,
+    "utvidelse_m": 2.67
+   },
+   "alternativ_rib_sett": {
+    "bredde_for_baereevne_m": 1.85,
+    "bredde_for_sentrert_soyle_m": 2.18,
+    "utvidelse_m": 0.84
+   }
+  },
+  "E": {
+   "bredde_m": 1.2,
+   "tykkelse_m": 1.0,
+   "lastbredde_m": 3.0,
+   "soyle_eksentrisitet_m": 0.35,
+   "for": {
+    "last_fra_bygget_kN_m": 27.0,
+    "egenvekt_vange_neddykket_kN_m": 18.0,
+    "grunntrykk_sentrisk_kPa": 37.5,
+    "effektiv_bredde_m": 0.78,
+    "grunntrykk_eksentrisk_kPa": 57.7,
+    "phi_minst_sentrisk_grader": 25.9,
+    "phi_minst_eksentrisk_grader": 31.3,
+    "utnyttelse_uten_materialfaktor": {
+     "RIB": {
+      "sentrisk": 0.15,
+      "eksentrisk": 0.29
+     },
+     "Fyll, middels": {
+      "sentrisk": 0.52,
+      "eksentrisk": 1.23
+     },
+     "Fyll, svak": {
+      "sentrisk": 0.71,
+      "eksentrisk": 1.69
+     },
+     "Fyll, svak og lett (mye koks)": {
+      "sentrisk": 1.14,
+      "eksentrisk": 2.71
+     }
+    }
+   },
+   "etter_bruk": {
+    "last_fra_bygget_faktisk_kN_m": 42.8,
+    "last_fra_bygget_psi2_kN_m": 99.2,
+    "okning_faktisk_mot_for": 1.58,
+    "okning_psi2_mot_for": 3.67
+   },
+   "bruddgrense": {
+    "last_fra_bygget_kN_m": 177.4,
+    "rib_2025_kontorlast_kN_m": 110,
+    "mot_rib": 1.61,
+    "kontroll": {
+     "uendret": {
+      "bredde_m": 1.2,
+      "effektiv_bredde_m": 0.63,
+      "grunntrykk_kPa": 345.8,
+      "utnyttelse": {
+       "RIB": 4.34,
+       "Fyll, middels": 24.08,
+       "Fyll, svak": 31.86,
+       "Fyll, svak og lett (mye koks)": 50.98
+      }
+     },
+     "rib_0_4_m": {
+      "bredde_m": 1.6,
+      "effektiv_bredde_m": 1.37,
+      "grunntrykk_kPa": 168.9,
+      "utnyttelse": {
+       "RIB": 1.6,
+       "Fyll, middels": 5.41,
+       "Fyll, svak": 7.16,
+       "Fyll, svak og lett (mye koks)": 11.45
+      }
+     }
+    }
+   },
+   "nodvendig_bredde_sentrisk_m": {
+    "RIB": {
+     "0.0 m overdekning": 1.95,
+     "0.3 m overdekning": 1.62,
+     "0.5 m overdekning": 1.44
+    },
+    "Fyll, middels": {
+     "0.0 m overdekning": 3.63,
+     "0.3 m overdekning": 3.04,
+     "0.5 m overdekning": 2.7
+    },
+    "Fyll, svak": {
+     "0.0 m overdekning": 4.34,
+     "0.3 m overdekning": 3.66,
+     "0.5 m overdekning": 3.26
+    },
+    "Fyll, svak og lett (mye koks)": {
+     "0.0 m overdekning": 5.92,
+     "0.3 m overdekning": 4.79,
+     "0.5 m overdekning": 4.14
+    }
+   },
+   "dimensjonerende": {
+    "sett": "Fyll, svak",
+    "overdekning_m": 0.3,
+    "bredde_m": 3.66,
+    "utvidelse_m": 2.46
+   },
+   "alternativ_rib_sett": {
+    "bredde_for_baereevne_m": 1.62,
+    "bredde_for_sentrert_soyle_m": 1.9,
+    "utvidelse_m": 0.7
+   }
+  },
+  "F": {
+   "bredde_m": 1.43,
+   "tykkelse_m": 0.5,
+   "lastbredde_m": 2.3,
+   "soyle_eksentrisitet_m": 0.46,
+   "for": {
+    "last_fra_bygget_kN_m": 20.7,
+    "egenvekt_vange_neddykket_kN_m": 10.7,
+    "grunntrykk_sentrisk_kPa": 22.0,
+    "effektiv_bredde_m": 0.82,
+    "grunntrykk_eksentrisk_kPa": 38.5,
+    "phi_minst_sentrisk_grader": 21.6,
+    "phi_minst_eksentrisk_grader": 28.5,
+    "utnyttelse_uten_materialfaktor": {
+     "RIB": {
+      "sentrisk": 0.08,
+      "eksentrisk": 0.19
+     },
+     "Fyll, middels": {
+      "sentrisk": 0.26,
+      "eksentrisk": 0.78
+     },
+     "Fyll, svak": {
+      "sentrisk": 0.35,
+      "eksentrisk": 1.08
+     },
+     "Fyll, svak og lett (mye koks)": {
+      "sentrisk": 0.56,
+      "eksentrisk": 1.72
+     }
+    }
+   },
+   "etter_bruk": {
+    "last_fra_bygget_faktisk_kN_m": 32.8,
+    "last_fra_bygget_psi2_kN_m": 76.0,
+    "okning_faktisk_mot_for": 1.58,
+    "okning_psi2_mot_for": 3.67
+   },
+   "bruddgrense": {
+    "last_fra_bygget_kN_m": 136.0,
+    "rib_2025_kontorlast_kN_m": 84,
+    "mot_rib": 1.62,
+    "kontroll": {
+     "uendret": {
+      "bredde_m": 1.43,
+      "effektiv_bredde_m": 0.64,
+      "grunntrykk_kPa": 250.1,
+      "utnyttelse": {
+       "RIB": 3.13,
+       "Fyll, middels": 17.15,
+       "Fyll, svak": 22.69,
+       "Fyll, svak og lett (mye koks)": 36.3
+      }
+     },
+     "rib_0_4_m": {
+      "bredde_m": 1.83,
+      "effektiv_bredde_m": 1.4,
+      "grunntrykk_kPa": 119.4,
+      "utnyttelse": {
+       "RIB": 1.12,
+       "Fyll, middels": 3.75,
+       "Fyll, svak": 4.96,
+       "Fyll, svak og lett (mye koks)": 7.93
+      }
+     }
+    }
+   },
+   "nodvendig_bredde_sentrisk_m": {
+    "RIB": {
+     "0.0 m overdekning": 1.48,
+     "0.3 m overdekning": 1.21,
+     "0.5 m overdekning": 1.07
+    },
+    "Fyll, middels": {
+     "0.0 m overdekning": 2.85,
+     "0.3 m overdekning": 2.32,
+     "0.5 m overdekning": 2.02
+    },
+    "Fyll, svak": {
+     "0.0 m overdekning": 3.35,
+     "0.3 m overdekning": 2.75,
+     "0.5 m overdekning": 2.41
+    },
+    "Fyll, svak og lett (mye koks)": {
+     "0.0 m overdekning": 4.43,
+     "0.3 m overdekning": 3.45,
+     "0.5 m overdekning": 2.92
+    }
+   },
+   "dimensjonerende": {
+    "sett": "Fyll, svak",
+    "overdekning_m": 0.3,
+    "bredde_m": 2.75,
+    "utvidelse_m": 1.32
+   },
+   "alternativ_rib_sett": {
+    "bredde_for_baereevne_m": 1.21,
+    "bredde_for_sentrert_soyle_m": 2.36,
+    "utvidelse_m": 0.93
+   }
+  }
+ },
+ "punktfundament_B": {
+  "side_m": 1.4,
+  "for": {
+   "last_fra_bygget_kN": 77.8,
+   "grunntrykk_kPa": 45.7,
+   "phi_minst_grader": 26.2
+  },
+  "etter_bruk": {
+   "okning_faktisk_mot_for": 1.58,
+   "okning_psi2_mot_for": 3.67
+  },
+  "bruddgrense": {
+   "last_fra_bygget_kN": 510.8,
+   "grunntrykk_uendret_kPa": 274.1,
+   "utnyttelse_uendret": {
+    "RIB": 2.58,
+    "Fyll, middels": 8.59,
+    "Fyll, svak": 11.37,
+    "Fyll, svak og lett (mye koks)": 18.19
+   }
+  },
+  "nodvendig_side_m": {
+   "RIB": {
+    "0.0 m overdekning": 2.1,
+    "0.3 m overdekning": 1.91,
+    "0.5 m overdekning": 1.81
+   },
+   "Fyll, middels": {
+    "0.0 m overdekning": 3.04,
+    "0.3 m overdekning": 2.69,
+    "0.5 m overdekning": 2.51
+   },
+   "Fyll, svak": {
+    "0.0 m overdekning": 3.39,
+    "0.3 m overdekning": 2.99,
+    "0.5 m overdekning": 2.78
+   },
+   "Fyll, svak og lett (mye koks)": {
+    "0.0 m overdekning": 4.1,
+    "0.3 m overdekning": 3.46,
+    "0.5 m overdekning": 3.13
+   }
+  },
+  "dimensjonerende": {
+   "sett": "Fyll, svak",
+   "overdekning_m": 0.3,
+   "side_m": 2.99,
+   "utvidelse_per_side_m": 0.8
+  }
+ },
+ "plate_landkar": {
+  "lengde_m": 10.61,
+  "areal_m2": 132.3,
+  "tykkelse_m": 0.3,
+  "betong_plate_m3": 39.7,
+  "betong_kantbjelke_m3": 4.3,
+  "betong_i_alt_m3": 44.0,
+  "vekt_kN": 1101,
+  "hele_plata": {
+   "grunntrykk_kPa": 85.5,
+   "utnyttelse": {
+    "RIB": 0.2,
+    "Fyll, middels": 0.35,
+    "Fyll, svak": 0.47,
+    "Fyll, svak og lett (mye koks)": 0.75
+   }
+  },
+  "lokalt_per_rekke": {
+   "B": {
+    "grunntrykk_kPa": 72.3,
+    "utnyttelse_bare_plata_rundt": {
+     "RIB": 0.35,
+     "Fyll, middels": 0.69,
+     "Fyll, svak": 0.88,
+     "Fyll, svak og lett (mye koks)": 1.11
+    },
+    "utnyttelse_plata_og_egenvekt_rundt": {
+     "RIB": 0.21,
+     "Fyll, middels": 0.34,
+     "Fyll, svak": 0.42,
+     "Fyll, svak og lett (mye koks)": 0.47
+    }
+   },
+   "C": {
+    "grunntrykk_kPa": 84.1,
+    "utnyttelse_bare_plata_rundt": {
+     "RIB": 0.36,
+     "Fyll, middels": 0.69,
+     "Fyll, svak": 0.87,
+     "Fyll, svak og lett (mye koks)": 1.14
+    },
+    "utnyttelse_plata_og_egenvekt_rundt": {
+     "RIB": 0.22,
+     "Fyll, middels": 0.37,
+     "Fyll, svak": 0.45,
+     "Fyll, svak og lett (mye koks)": 0.52
+    }
+   },
+   "D": {
+    "grunntrykk_kPa": 81.5,
+    "utnyttelse_bare_plata_rundt": {
+     "RIB": 0.34,
+     "Fyll, middels": 0.64,
+     "Fyll, svak": 0.82,
+     "Fyll, svak og lett (mye koks)": 1.07
+    },
+    "utnyttelse_plata_og_egenvekt_rundt": {
+     "RIB": 0.21,
+     "Fyll, middels": 0.35,
+     "Fyll, svak": 0.43,
+     "Fyll, svak og lett (mye koks)": 0.49
+    }
+   },
+   "E": {
+    "grunntrykk_kPa": 82.7,
+    "utnyttelse_bare_plata_rundt": {
+     "RIB": 0.38,
+     "Fyll, middels": 0.74,
+     "Fyll, svak": 0.94,
+     "Fyll, svak og lett (mye koks)": 1.21
+    },
+    "utnyttelse_plata_og_egenvekt_rundt": {
+     "RIB": 0.23,
+     "Fyll, middels": 0.38,
+     "Fyll, svak": 0.47,
+     "Fyll, svak og lett (mye koks)": 0.53
+    }
+   },
+   "F": {
+    "grunntrykk_kPa": 79.7,
+    "utnyttelse_bare_plata_rundt": {
+     "RIB": 0.41,
+     "Fyll, middels": 0.84,
+     "Fyll, svak": 1.05,
+     "Fyll, svak og lett (mye koks)": 1.31
+    },
+    "utnyttelse_plata_og_egenvekt_rundt": {
+     "RIB": 0.24,
+     "Fyll, middels": 0.4,
+     "Fyll, svak": 0.49,
+     "Fyll, svak og lett (mye koks)": 0.53
+    }
+   }
+  },
+  "boyning": {
+   "spenn_m": 2.36,
+   "netto_grunntrykk_kPa": 74.0,
+   "M_Ed_kNm_per_m": 41.2,
+   "armering_mm2_per_m": 438
+  },
+  "tverrsnitt_i_stabilitetsmodellen_m2": {
+   "plata": 4.1,
+   "med_vangene_fra_ifc": 8.9
+  }
+ },
+ "utvidelse_av_vangene_betong_m3": 83.4,
+ "alternativ_rib_sett_betong_m3": 30.2
+}

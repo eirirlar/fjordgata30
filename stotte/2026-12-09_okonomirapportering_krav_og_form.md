@@ -55,7 +55,7 @@ Ingen av tilskuddene er utbetalt. SkatteFUNN er ikke med, fordi søknaden ikke e
 - Privat andel (dugnad, egenkapital og private tilskudd) skal være minst 30 %.
 - Dugnad og bruk av egne maskiner eller materialer: spesifiserte timelister og oversikt skal leveres ved rapportering.
 - Regnskapsbilag oppbevares i fem år etter siste utbetaling.
-- Det kreves ikke bekreftelse fra revisor.
+- ~~Det kreves ikke bekreftelse fra revisor.~~ **Rettet 2026-12-10:** Hjelpeteksten ved «Regnskap og revisjon» i webskjemaet sier: «For tilsagn over kr. 250 000 skal sluttregnskap være revisorbekreftet.» Tilsagnet er 750 000, så sluttregnskapet må bekreftes av revisor.
 
 **Hva dette betyr for våre tall:**
 - **Fullt tilskudd krever 2 500 000 i totale kostnader.** Kostnadene er 2 499 976, så tilskuddet blir 749 993.

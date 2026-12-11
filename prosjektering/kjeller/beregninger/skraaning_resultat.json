@@ -7,11 +7,11 @@
   },
   "drift": {
    "kjeller": 41.0,
-   "landkar_uten_vanger": 22.13
+   "landkar_uten_vanger": 27.23
   },
   "drift_psi2": {
    "kjeller": 65.3,
-   "landkar_uten_vanger": 40.93
+   "landkar_uten_vanger": 46.03
   }
  },
  "vanger_kPa_i_landkaret": 5.77,
@@ -2755,2256 +2755,6 @@
    "fase": "drift",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 0.92,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.92,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.9,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.9,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 0.88,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.88,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.83,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.83,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.75,
-    "vc": 33.5,
-    "zc": 8.5,
-    "R": 16.5,
-    "v_inn": 19.08,
-    "v_ut": 45.23,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.75,
-    "vc": 33.5,
-    "zc": 8.5,
-    "R": 16.5,
-    "v_inn": 19.08,
-    "v_ut": 45.23,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.8,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.8,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.63,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.63,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.6,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.6,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.57,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.57,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.33,
-    "vc": 33.0,
-    "zc": 9.5,
-    "R": 16.0,
-    "v_inn": 19.62,
-    "v_ut": 43.36,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.34,
-    "vc": 34.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 19.17,
-    "v_ut": 45.21,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.42,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.42,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.33,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.29,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.24,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.56,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.12,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.58,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.91,
-    "vc": 34.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 19.17,
-    "v_ut": 45.21,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 2.03,
-    "vc": 33.0,
-    "zc": 9.5,
-    "R": 16.0,
-    "v_inn": 19.62,
-    "v_ut": 43.36,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.03,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.84,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.84,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.83,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.83,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 0.81,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.81,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.76,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.76,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.69,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.69,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.73,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.73,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.52,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.52,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.45,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.26,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.26,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.33,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.33,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.14,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.1,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.06,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.56,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.96,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.58,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.83,
-    "vc": 33.5,
-    "zc": 10.0,
-    "R": 18.0,
-    "v_inn": 18.22,
-    "v_ut": 45.84,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.92,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.92,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.84,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.84,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.82,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.82,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 0.81,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.81,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.77,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.77,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.69,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.69,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.73,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.73,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.51,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.51,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.44,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.44,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.26,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.26,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.33,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.33,
-    "vc": 34.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 18.26,
-    "v_ut": 46.88,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.12,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.09,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.05,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.56,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.95,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.58,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.82,
-    "vc": 33.5,
-    "zc": 10.0,
-    "R": 18.0,
-    "v_inn": 18.22,
-    "v_ut": 45.84,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.91,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.91,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.12,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.12,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.11,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.11,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.08,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.08,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.0,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.0,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.89,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 14.5,
-    "v_inn": 19.69,
-    "v_ut": 41.58,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.9,
-    "vc": 33.5,
-    "zc": 8.5,
-    "R": 16.5,
-    "v_inn": 19.08,
-    "v_ut": 45.23,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.98,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.98,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.99,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.99,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.96,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.96,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.92,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.92,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.79,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.79,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.8,
-    "vc": 33.5,
-    "zc": 1.0,
-    "R": 2.0,
-    "v_inn": 31.8,
-    "v_ut": 34.32,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.59,
-    "vc": 34.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 19.17,
-    "v_ut": 45.21,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.74,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.74,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.84,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.8,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.26,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.74,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.55,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.8,
-    "vc": 33.5,
-    "zc": 1.0,
-    "R": 2.0,
-    "v_inn": 31.8,
-    "v_ut": 34.32,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.26,
-    "vc": 34.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 19.17,
-    "v_ut": 45.21,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.56,
-    "vc": 33.5,
-    "zc": 0.5,
-    "R": 1.5,
-    "v_inn": 32.17,
-    "v_ut": 34.25,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.5,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.06,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.06,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.04,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.04,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.02,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.02,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.95,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.95,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.85,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.85,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.92,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.92,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.91,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.91,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.89,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.89,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.85,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.85,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.72,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.72,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.56,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.56,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.68,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.68,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.76,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.72,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.26,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.66,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.37,
-    "vc": 37.0,
-    "zc": 13.5,
-    "R": 14.5,
-    "v_inn": 31.98,
-    "v_ut": 33.44,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.48,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.8,
-    "vc": 33.5,
-    "zc": 1.0,
-    "R": 2.0,
-    "v_inn": 31.8,
-    "v_ut": 34.32,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.26,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 2.43,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.43,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift",
-   "vanger": "ingen vanger",
-   "min": {
     "FS": 0.87,
     "vc": 33.5,
     "zc": 13.5,
@@ -5024,7 +2774,7 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift",
@@ -5049,13 +2799,13 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.84,
+    "FS": 0.83,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5064,7 +2814,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.84,
+    "FS": 0.83,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5074,7 +2824,7 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift",
@@ -5099,32 +2849,32 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.72,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
+    "FS": 0.71,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.72,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
+    "FS": 0.71,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift",
@@ -5149,63 +2899,63 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.57,
+    "FS": 1.55,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.57,
+    "FS": 1.55,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.54,
+    "FS": 1.52,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.54,
+    "FS": 1.52,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.51,
+    "FS": 1.49,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5214,7 +2964,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.51,
+    "FS": 1.49,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5224,13 +2974,13 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.43,
+    "FS": 1.41,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5239,7 +2989,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.43,
+    "FS": 1.41,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5249,63 +2999,63 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.31,
+    "FS": 1.27,
     "vc": 33.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "zc": 9.5,
+    "R": 16.0,
+    "v_inn": 19.62,
+    "v_ut": 43.36,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.31,
-    "vc": 33.0,
+    "FS": 1.28,
+    "vc": 34.0,
     "zc": 11.0,
     "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
     "kutter_vange": false
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "middels",
    "fase": "drift",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.35,
+    "vc": 33.0,
+    "zc": 9.5,
+    "R": 16.0,
+    "v_inn": 19.62,
+    "v_ut": 43.36,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.37,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.36,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
     "kutter_vange": false
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.54,
+    "FS": 1.45,
     "vc": 41.0,
     "zc": 29.0,
     "R": 30.5,
@@ -5314,7 +3064,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 2.25,
+    "FS": 2.21,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -5324,38 +3074,13 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.54,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.22,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
+    "FS": 1.46,
     "vc": 41.0,
     "zc": 29.0,
     "R": 30.5,
@@ -5374,13 +3099,438 @@
    }
   },
   {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.36,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.13,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
    "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.56,
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.02,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.81,
+    "vc": 34.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel lavvann, grunnvann ved middelvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.92,
+    "vc": 33.0,
+    "zc": 9.5,
+    "R": 16.0,
+    "v_inn": 19.62,
+    "v_ut": 43.36,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.93,
+    "vc": 34.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.8,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.8,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.78,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.78,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.77,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.77,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.72,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.72,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.7,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.7,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.43,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.43,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.41,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.41,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.38,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.38,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.32,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.32,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.21,
+    "vc": 34.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 20.08,
+    "v_ut": 46.23,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.21,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.27,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.27,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.45,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.04,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.46,
     "vc": 41.0,
     "zc": 29.0,
     "R": 30.5,
@@ -5389,7 +3539,1857 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 2.05,
+    "FS": 2.01,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.36,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 1.97,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.9,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 19.0,
+    "v_inn": 17.11,
+    "v_ut": 45.79,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.75,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.83,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.83,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.8,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.8,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.78,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.78,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.77,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.77,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.73,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.73,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.69,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.69,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.42,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.42,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.4,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.4,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.37,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.37,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.32,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.32,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.2,
+    "vc": 34.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 20.08,
+    "v_ut": 46.23,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.21,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.27,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.27,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.45,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.03,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.46,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.0,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.36,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 1.96,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.89,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 19.0,
+    "v_inn": 17.11,
+    "v_ut": 45.79,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.74,
+    "vc": 33.5,
+    "zc": 10.0,
+    "R": 18.0,
+    "v_inn": 18.22,
+    "v_ut": 45.84,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.83,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.83,
+    "vc": 34.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 18.26,
+    "v_ut": 46.88,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.05,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.05,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.04,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.04,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.01,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.01,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.94,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.94,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.84,
+    "vc": 32.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 19.69,
+    "v_ut": 41.58,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.84,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.92,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.92,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.87,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.87,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.84,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.84,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.8,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.8,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.69,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.69,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.49,
+    "vc": 32.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 19.69,
+    "v_ut": 41.58,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.5,
+    "vc": 33.5,
+    "zc": 11.0,
+    "R": 17.5,
+    "v_inn": 19.3,
+    "v_ut": 44.18,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.65,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.65,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.2,
+    "vc": 37.0,
+    "zc": 13.5,
+    "R": 14.5,
+    "v_inn": 31.98,
+    "v_ut": 33.44,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.67,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.2,
+    "vc": 37.0,
+    "zc": 13.5,
+    "R": 14.5,
+    "v_inn": 31.98,
+    "v_ut": 33.44,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.63,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.41,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.58,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.41,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.49,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.13,
+    "vc": 34.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.5,
+    "vc": 33.5,
+    "zc": 0.5,
+    "R": 1.5,
+    "v_inn": 32.17,
+    "v_ut": 34.25,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.34,
+    "vc": 34.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.99,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.99,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.98,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.98,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.96,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.96,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.89,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.89,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.81,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.81,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.87,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.87,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.8,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.8,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.77,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.77,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.74,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.74,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.62,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.62,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.48,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.59,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.59,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.2,
+    "vc": 37.0,
+    "zc": 13.5,
+    "R": 14.5,
+    "v_inn": 31.98,
+    "v_ut": 33.44,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.59,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.2,
+    "vc": 37.0,
+    "zc": 13.5,
+    "R": 14.5,
+    "v_inn": 31.98,
+    "v_ut": 33.44,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.56,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.41,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.51,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.35,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.49,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.13,
+    "vc": 34.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.5,
+    "vc": 33.5,
+    "zc": 0.5,
+    "R": 1.5,
+    "v_inn": 32.17,
+    "v_ut": 34.25,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.29,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.82,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.82,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.81,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.81,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.79,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.79,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.75,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.75,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.69,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.69,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.72,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.72,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.49,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.49,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.47,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.47,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.43,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.43,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.36,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.36,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.25,
+    "vc": 33.0,
+    "zc": 9.5,
+    "R": 16.0,
+    "v_inn": 19.62,
+    "v_ut": 43.36,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.25,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.31,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.31,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.45,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.14,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.46,
+    "vc": 41.0,
+    "zc": 29.0,
+    "R": 30.5,
+    "v_inn": 31.6,
+    "v_ut": 33.14,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.11,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.36,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
+   },
+   "tank": {
+    "FS": 2.07,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.48,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.96,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -5405,21 +5405,21 @@
    "fase": "drift",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.58,
-    "vc": 41.0,
-    "zc": 29.0,
-    "R": 30.5,
-    "v_inn": 31.6,
-    "v_ut": 33.14,
-    "kutter_vange": true
+    "FS": 0.66,
+    "vc": 33.5,
+    "zc": 0.5,
+    "R": 1.5,
+    "v_inn": 32.17,
+    "v_ut": 34.25,
+    "kutter_vange": false
    },
    "tank": {
-    "FS": 1.87,
-    "vc": 33.0,
+    "FS": 1.79,
+    "vc": 34.0,
     "zc": 11.0,
     "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "v_inn": 19.17,
+    "v_ut": 45.21,
     "kutter_vange": false
    }
   },
@@ -5430,7 +5430,7 @@
    "fase": "drift",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.98,
+    "FS": 1.89,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5439,7 +5439,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.98,
+    "FS": 1.89,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5455,21 +5455,21 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 0.75,
+    "FS": 0.71,
     "vc": 32.0,
-    "zc": 11.5,
-    "R": 20.5,
-    "v_inn": 14.59,
-    "v_ut": 46.31,
+    "zc": 10.0,
+    "R": 18.5,
+    "v_inn": 16.06,
+    "v_ut": 45.15,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.75,
+    "FS": 0.71,
     "vc": 32.0,
-    "zc": 11.5,
-    "R": 20.5,
-    "v_inn": 14.59,
-    "v_ut": 46.31,
+    "zc": 10.0,
+    "R": 18.5,
+    "v_inn": 16.06,
+    "v_ut": 45.15,
     "kutter_vange": false
    }
   },
@@ -5480,21 +5480,21 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 0.72,
+    "FS": 0.7,
     "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 17.58,
+    "v_ut": 43.93,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.72,
+    "FS": 0.7,
     "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 17.58,
+    "v_ut": 43.93,
     "kutter_vange": false
    }
   },
@@ -5505,21 +5505,21 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.71,
+    "FS": 0.69,
     "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 17.58,
+    "v_ut": 43.93,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.71,
+    "FS": 0.69,
     "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 17.58,
+    "v_ut": 43.93,
     "kutter_vange": false
    }
   },
@@ -5530,7 +5530,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 0.68,
+    "FS": 0.66,
     "vc": 32.0,
     "zc": 8.5,
     "R": 16.5,
@@ -5539,7 +5539,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.68,
+    "FS": 0.66,
     "vc": 32.0,
     "zc": 8.5,
     "R": 16.5,
@@ -5555,7 +5555,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.62,
+    "FS": 0.59,
     "vc": 32.5,
     "zc": 3.0,
     "R": 7.5,
@@ -5564,7 +5564,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.63,
+    "FS": 0.6,
     "vc": 33.5,
     "zc": 8.5,
     "R": 16.5,
@@ -5580,21 +5580,21 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 0.66,
-    "vc": 32.0,
+    "FS": 0.64,
+    "vc": 33.5,
     "zc": 8.5,
     "R": 16.5,
-    "v_inn": 17.58,
-    "v_ut": 43.93,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.66,
-    "vc": 32.0,
+    "FS": 0.64,
+    "vc": 33.5,
     "zc": 8.5,
     "R": 16.5,
-    "v_inn": 17.58,
-    "v_ut": 43.93,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    }
   },
@@ -5605,7 +5605,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.32,
+    "FS": 1.27,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5614,7 +5614,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.32,
+    "FS": 1.27,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5630,7 +5630,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.31,
+    "FS": 1.25,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5639,7 +5639,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.31,
+    "FS": 1.25,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5655,7 +5655,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.28,
+    "FS": 1.23,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5664,7 +5664,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.28,
+    "FS": 1.23,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5680,7 +5680,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.22,
+    "FS": 1.18,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5689,7 +5689,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.22,
+    "FS": 1.18,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5705,7 +5705,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.12,
+    "FS": 1.07,
     "vc": 32.0,
     "zc": 8.5,
     "R": 14.5,
@@ -5714,12 +5714,12 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.13,
+    "FS": 1.08,
     "vc": 33.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "zc": 10.0,
+    "R": 16.5,
+    "v_inn": 19.41,
+    "v_ut": 43.48,
     "kutter_vange": false
    }
   },
@@ -5730,16 +5730,16 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.18,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.14,
+    "vc": 33.0,
+    "zc": 9.5,
+    "R": 16.0,
+    "v_inn": 19.62,
+    "v_ut": 43.36,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5755,7 +5755,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -5764,12 +5764,12 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.88,
+    "FS": 1.81,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -5780,7 +5780,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -5789,7 +5789,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.86,
+    "FS": 1.78,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5805,7 +5805,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -5814,7 +5814,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.82,
+    "FS": 1.75,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5830,7 +5830,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -5839,7 +5839,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.74,
+    "FS": 1.68,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -5855,7 +5855,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.48,
+    "FS": 0.43,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -5864,7 +5864,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.6,
+    "FS": 1.54,
     "vc": 33.0,
     "zc": 10.0,
     "R": 16.5,
@@ -5880,7 +5880,7 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.69,
+    "FS": 1.61,
     "vc": 33.0,
     "zc": 9.5,
     "R": 16.0,
@@ -5889,7 +5889,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.69,
+    "FS": 1.62,
     "vc": 33.0,
     "zc": 11.0,
     "R": 18.0,
@@ -5905,21 +5905,21 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 0.69,
-    "vc": 32.5,
-    "zc": 11.5,
-    "R": 21.0,
-    "v_inn": 14.41,
-    "v_ut": 47.42,
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.69,
-    "vc": 32.5,
-    "zc": 11.5,
-    "R": 21.0,
-    "v_inn": 14.41,
-    "v_ut": 47.42,
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    }
   },
@@ -5930,21 +5930,21 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 0.68,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
+    "FS": 0.65,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.68,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
+    "FS": 0.65,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    }
   },
@@ -5955,7 +5955,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.67,
+    "FS": 0.64,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -5964,7 +5964,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.67,
+    "FS": 0.64,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -5980,21 +5980,21 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 0.64,
-    "vc": 33.0,
-    "zc": 8.0,
+    "FS": 0.62,
+    "vc": 33.5,
+    "zc": 8.5,
     "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.64,
-    "vc": 33.0,
-    "zc": 8.0,
+    "FS": 0.62,
+    "vc": 33.5,
+    "zc": 8.5,
     "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    }
   },
@@ -6005,7 +6005,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.59,
+    "FS": 0.57,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6014,7 +6014,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.59,
+    "FS": 0.57,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6030,7 +6030,7 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 0.61,
+    "FS": 0.59,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6039,7 +6039,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.61,
+    "FS": 0.59,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6055,21 +6055,21 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.24,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.2,
+    "vc": 33.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 17.26,
+    "v_ut": 46.1,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.24,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.2,
+    "vc": 33.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 17.26,
+    "v_ut": 46.1,
     "kutter_vange": false
    }
   },
@@ -6080,21 +6080,21 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.23,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
+    "FS": 1.18,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.23,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
+    "FS": 1.18,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
     "kutter_vange": false
    }
   },
@@ -6105,21 +6105,21 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.21,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
+    "FS": 1.16,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.21,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
+    "FS": 1.16,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -6130,21 +6130,21 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.15,
+    "FS": 1.11,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.15,
+    "FS": 1.11,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -6155,7 +6155,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.07,
+    "FS": 1.02,
     "vc": 33.5,
     "zc": 9.5,
     "R": 16.5,
@@ -6164,7 +6164,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.07,
+    "FS": 1.03,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6180,7 +6180,7 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.12,
+    "FS": 1.07,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6189,7 +6189,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.12,
+    "FS": 1.07,
     "vc": 33.0,
     "zc": 8.0,
     "R": 16.5,
@@ -6205,7 +6205,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -6214,7 +6214,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.76,
+    "FS": 1.69,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -6230,7 +6230,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -6239,7 +6239,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.74,
+    "FS": 1.67,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -6255,7 +6255,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -6264,7 +6264,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.71,
+    "FS": 1.65,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -6280,13 +6280,438 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
     "v_inn": 31.84,
     "v_ut": 33.54,
     "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.58,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.45,
+    "vc": 33.5,
+    "zc": 9.5,
+    "R": 16.5,
+    "v_inn": 19.49,
+    "v_ut": 44.4,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.46,
+    "vc": 33.5,
+    "zc": 10.0,
+    "R": 17.0,
+    "v_inn": 19.28,
+    "v_ut": 44.51,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.55,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.55,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.66,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.65,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.65,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.64,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.64,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.62,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.62,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.56,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.56,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.59,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.59,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.2,
+    "vc": 33.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 17.26,
+    "v_ut": 46.1,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.2,
+    "vc": 33.0,
+    "zc": 8.5,
+    "R": 17.5,
+    "v_inn": 17.26,
+    "v_ut": 46.1,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.17,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.17,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.15,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.15,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.11,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.11,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.02,
+    "vc": 33.5,
+    "zc": 9.5,
+    "R": 16.5,
+    "v_inn": 19.49,
+    "v_ut": 44.4,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.03,
+    "vc": 33.5,
+    "zc": 10.0,
+    "R": 17.0,
+    "v_inn": 19.28,
+    "v_ut": 44.51,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.07,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.07,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.19,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.68,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.19,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.66,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.14,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
    },
    "tank": {
     "FS": 1.64,
@@ -6299,13 +6724,13 @@
    }
   },
   {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
    "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -6314,299 +6739,49 @@
     "kutter_vange": false
    },
    "tank": {
+    "FS": 1.57,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.45,
+    "vc": 33.5,
+    "zc": 9.5,
+    "R": 16.5,
+    "v_inn": 19.49,
+    "v_ut": 44.4,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.46,
+    "vc": 33.5,
+    "zc": 10.0,
+    "R": 17.0,
+    "v_inn": 19.28,
+    "v_ut": 44.51,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
     "FS": 1.52,
     "vc": 33.5,
-    "zc": 10.0,
-    "R": 17.0,
-    "v_inn": 19.28,
-    "v_ut": 44.51,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.59,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.59,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.69,
-    "vc": 32.5,
-    "zc": 11.5,
-    "R": 21.0,
-    "v_inn": 14.41,
-    "v_ut": 47.42,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.69,
-    "vc": 32.5,
-    "zc": 11.5,
-    "R": 21.0,
-    "v_inn": 14.41,
-    "v_ut": 47.42,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.68,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.68,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 0.67,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.67,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.64,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.64,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.59,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.59,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.61,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.61,
-    "vc": 33.0,
-    "zc": 8.0,
-    "R": 16.5,
-    "v_inn": 18.16,
-    "v_ut": 45.14,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.23,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.23,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.23,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.23,
-    "vc": 32.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 16.26,
-    "v_ut": 45.1,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.21,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.21,
-    "vc": 33.0,
-    "zc": 8.5,
-    "R": 17.5,
-    "v_inn": 17.26,
-    "v_ut": 46.1,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.15,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.15,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.06,
-    "vc": 33.5,
     "zc": 9.5,
     "R": 16.5,
     "v_inn": 19.49,
@@ -6614,32 +6789,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.07,
-    "vc": 33.5,
-    "zc": 10.0,
-    "R": 17.0,
-    "v_inn": 19.28,
-    "v_ut": 44.51,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.11,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.11,
+    "FS": 1.53,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -6649,177 +6799,27 @@
    }
   },
   {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
+   "tilfelle": "Middel høyvann",
    "fyll_bunn": -1.5,
-   "leire": "fast",
+   "leire": "bløt",
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.24,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.75,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.24,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.73,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.18,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.7,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.24,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.63,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.51,
-    "vc": 33.5,
-    "zc": 9.5,
+    "FS": 0.83,
+    "vc": 33.0,
+    "zc": 8.0,
     "R": 16.5,
-    "v_inn": 19.49,
-    "v_ut": 44.4,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.51,
-    "vc": 33.5,
-    "zc": 10.0,
-    "R": 17.0,
-    "v_inn": 19.28,
-    "v_ut": 44.51,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.58,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.58,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.87,
-    "vc": 30.5,
-    "zc": 10.0,
-    "R": 19.0,
-    "v_inn": 13.89,
-    "v_ut": 44.24,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.87,
-    "vc": 30.5,
-    "zc": 10.0,
-    "R": 19.0,
-    "v_inn": 13.89,
-    "v_ut": 44.24,
+    "FS": 0.83,
+    "vc": 33.0,
+    "zc": 8.0,
+    "R": 16.5,
+    "v_inn": 18.16,
+    "v_ut": 45.14,
     "kutter_vange": false
    }
   },
@@ -6830,21 +6830,21 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 0.86,
-    "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "FS": 0.82,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.86,
-    "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
+    "FS": 0.82,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
     "kutter_vange": false
    }
   },
@@ -6855,32 +6855,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.85,
-    "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.85,
-    "vc": 32.0,
-    "zc": 10.0,
-    "R": 18.5,
-    "v_inn": 16.06,
-    "v_ut": 45.15,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Middel høyvann",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.8,
+    "FS": 0.81,
     "vc": 32.0,
     "zc": 8.5,
     "R": 16.5,
@@ -6889,7 +6864,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.8,
+    "FS": 0.81,
     "vc": 32.0,
     "zc": 8.5,
     "R": 16.5,
@@ -6903,9 +6878,34 @@
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.76,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.76,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Middel høyvann",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.72,
+    "FS": 0.68,
     "vc": 32.5,
     "zc": 3.0,
     "R": 7.5,
@@ -6914,7 +6914,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.73,
+    "FS": 0.69,
     "vc": 33.5,
     "zc": 8.5,
     "R": 16.5,
@@ -6930,21 +6930,21 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 0.79,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
+    "FS": 0.75,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.79,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
+    "FS": 0.75,
+    "vc": 33.5,
+    "zc": 8.5,
+    "R": 16.5,
+    "v_inn": 19.08,
+    "v_ut": 45.23,
     "kutter_vange": false
    }
   },
@@ -6955,7 +6955,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.55,
+    "FS": 1.47,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -6964,7 +6964,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.55,
+    "FS": 1.47,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -6980,7 +6980,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.53,
+    "FS": 1.46,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -6989,7 +6989,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.53,
+    "FS": 1.46,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7005,7 +7005,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.5,
+    "FS": 1.43,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7014,7 +7014,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.5,
+    "FS": 1.43,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7030,7 +7030,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.42,
+    "FS": 1.36,
     "vc": 33.0,
     "zc": 13.5,
     "R": 20.0,
@@ -7039,7 +7039,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.42,
+    "FS": 1.36,
     "vc": 33.0,
     "zc": 13.5,
     "R": 20.0,
@@ -7055,7 +7055,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.28,
+    "FS": 1.22,
     "vc": 32.0,
     "zc": 8.5,
     "R": 14.5,
@@ -7064,7 +7064,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.3,
+    "FS": 1.24,
     "vc": 33.5,
     "zc": 11.0,
     "R": 17.5,
@@ -7080,16 +7080,16 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.4,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.33,
+    "vc": 32.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 19.69,
+    "v_ut": 41.58,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.4,
+    "FS": 1.33,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7105,7 +7105,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.25,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -7114,7 +7114,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 2.19,
+    "FS": 2.09,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7130,7 +7130,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.25,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -7139,7 +7139,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 2.17,
+    "FS": 2.07,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7155,7 +7155,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.21,
+    "FS": 1.16,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -7164,7 +7164,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 2.14,
+    "FS": 2.04,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7180,7 +7180,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.25,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -7189,7 +7189,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 2.02,
+    "FS": 1.93,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7205,7 +7205,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.53,
+    "FS": 0.48,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -7214,7 +7214,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.85,
+    "FS": 1.76,
     "vc": 33.5,
     "zc": 11.0,
     "R": 17.5,
@@ -7230,13 +7230,388 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 0.38,
+    "FS": 0.35,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
     "v_inn": 32.17,
     "v_ut": 34.25,
     "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.9,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 0.79,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.79,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.78,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.78,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 0.77,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.77,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 0.73,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.73,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 0.67,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.67,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.71,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.71,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.42,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.42,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.41,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.41,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.38,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.38,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.31,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.31,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "min": {
+    "FS": 1.21,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.21,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "middels",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 1.29,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.29,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "ingen vanger",
+   "min": {
+    "FS": 1.19,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.04,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 1.19,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 2.01,
+    "vc": 33.5,
+    "zc": 12.5,
+    "R": 20.0,
+    "v_inn": 17.27,
+    "v_ut": 45.95,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.16,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": true
    },
    "tank": {
     "FS": 1.98,
@@ -7251,386 +7626,11 @@
   {
    "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
    "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.83,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.83,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.82,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.82,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 0.81,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.81,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 0.76,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.76,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 0.7,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.7,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 0.75,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.75,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.49,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.49,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.48,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.45,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.45,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.37,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.37,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
-   "min": {
-    "FS": 1.27,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.27,
-    "vc": 33.0,
-    "zc": 13.5,
-    "R": 20.0,
-    "v_inn": 17.53,
-    "v_ut": 44.45,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "middels",
-   "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
-   "min": {
-    "FS": 1.35,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 1.35,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "ingen vanger",
-   "min": {
-    "FS": 1.25,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.14,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 1.25,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 2.11,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.21,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": true
-   },
-   "tank": {
-    "FS": 2.08,
-    "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel høyvann, grunnvann henger igjen på +3,20",
-   "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.25,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -7639,7 +7639,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.97,
+    "FS": 1.88,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7655,7 +7655,7 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.53,
+    "FS": 0.48,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -7664,7 +7664,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.82,
+    "FS": 1.75,
     "vc": 33.0,
     "zc": 13.5,
     "R": 20.0,
@@ -7680,16 +7680,16 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.93,
+    "FS": 0.35,
     "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
+    "zc": 0.5,
+    "R": 1.5,
+    "v_inn": 32.17,
+    "v_ut": 34.25,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.93,
+    "FS": 1.85,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -7704,56 +7704,6 @@
    "leire": "bløt",
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
-   "min": {
-    "FS": 0.72,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.72,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
-   "min": {
-    "FS": 0.71,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   },
-   "tank": {
-    "FS": 0.71,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -1.5,
-   "leire": "bløt",
-   "fase": "drift_psi2",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
     "FS": 0.69,
     "vc": 33.5,
@@ -7778,7 +7728,32 @@
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
+   "min": {
+    "FS": 0.68,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.68,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
     "FS": 0.66,
     "vc": 33.5,
@@ -7803,9 +7778,9 @@
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift_psi2",
-   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 0.61,
+    "FS": 0.63,
     "vc": 33.0,
     "zc": 13.5,
     "R": 20.0,
@@ -7814,7 +7789,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.61,
+    "FS": 0.63,
     "vc": 33.0,
     "zc": 13.5,
     "R": 20.0,
@@ -7828,23 +7803,48 @@
    "fyll_bunn": -1.5,
    "leire": "bløt",
    "fase": "drift_psi2",
-   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.64,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 0.59,
+    "vc": 31.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 18.69,
+    "v_ut": 40.76,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 0.64,
-    "vc": 33.5,
+    "FS": 0.59,
+    "vc": 31.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 18.69,
+    "v_ut": 40.76,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "bløt",
+   "fase": "drift_psi2",
+   "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
+   "min": {
+    "FS": 0.61,
+    "vc": 33.0,
     "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 0.61,
+    "vc": 33.0,
+    "zc": 13.5,
+    "R": 20.0,
+    "v_inn": 17.53,
+    "v_ut": 44.45,
     "kutter_vange": false
    }
   },
@@ -7855,7 +7855,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.28,
+    "FS": 1.23,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7864,7 +7864,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.28,
+    "FS": 1.23,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7880,7 +7880,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.26,
+    "FS": 1.21,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7889,7 +7889,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.26,
+    "FS": 1.21,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7905,7 +7905,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7914,7 +7914,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7930,7 +7930,7 @@
    "fase": "drift_psi2",
    "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7939,7 +7939,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7955,21 +7955,21 @@
    "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 1.1,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "FS": 1.06,
+    "vc": 32.0,
+    "zc": 8.5,
+    "R": 14.5,
+    "v_inn": 19.69,
+    "v_ut": 41.58,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.1,
-    "vc": 33.0,
+    "FS": 1.06,
+    "vc": 32.5,
     "zc": 11.0,
-    "R": 18.0,
-    "v_inn": 18.17,
-    "v_ut": 44.43,
+    "R": 17.5,
+    "v_inn": 18.3,
+    "v_ut": 43.4,
     "kutter_vange": false
    }
   },
@@ -7980,7 +7980,7 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.15,
+    "FS": 1.1,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -7989,7 +7989,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.15,
+    "FS": 1.1,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -8005,7 +8005,7 @@
    "fase": "drift_psi2",
    "vanger": "ingen vanger",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -8014,12 +8014,12 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.83,
+    "FS": 1.75,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -8030,7 +8030,7 @@
    "fase": "drift_psi2",
    "vanger": "lite tverrsnitt, 4 × 1,0 × 0,6 m",
    "min": {
-    "FS": 1.24,
+    "FS": 1.19,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
@@ -8039,12 +8039,12 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.81,
+    "FS": 1.73,
     "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -8055,38 +8055,13 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 40.5,
     "zc": 25.5,
     "R": 27.0,
     "v_inn": 31.84,
     "v_ut": 33.54,
     "kutter_vange": true
-   },
-   "tank": {
-    "FS": 1.77,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -1.5,
-   "leire": "fast",
-   "fase": "drift_psi2",
-   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
-   "min": {
-    "FS": 1.24,
-    "vc": 40.5,
-    "zc": 25.5,
-    "R": 27.0,
-    "v_inn": 31.84,
-    "v_ut": 33.54,
-    "kutter_vange": false
    },
    "tank": {
     "FS": 1.7,
@@ -8103,9 +8078,34 @@
    "fyll_bunn": -1.5,
    "leire": "fast",
    "fase": "drift_psi2",
+   "vanger": "stort tverrsnitt, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC)",
+   "min": {
+    "FS": 1.19,
+    "vc": 40.5,
+    "zc": 25.5,
+    "R": 27.0,
+    "v_inn": 31.84,
+    "v_ut": 33.54,
+    "kutter_vange": false
+   },
+   "tank": {
+    "FS": 1.63,
+    "vc": 33.5,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -1.5,
+   "leire": "fast",
+   "fase": "drift_psi2",
    "vanger": "svært stort tverrsnitt, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC)",
    "min": {
-    "FS": 0.48,
+    "FS": 0.43,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8114,7 +8114,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.57,
+    "FS": 1.51,
     "vc": 33.0,
     "zc": 11.0,
     "R": 18.0,
@@ -8130,7 +8130,7 @@
    "fase": "drift_psi2",
    "vanger": "snitt gjennom én vange (IFC, vange 1), indikasjon",
    "min": {
-    "FS": 1.64,
+    "FS": 1.58,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -8139,7 +8139,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.64,
+    "FS": 1.58,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -8455,21 +8455,21 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.61,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.53,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.61,
-    "vc": 33.5,
-    "zc": 13.5,
-    "R": 20.5,
-    "v_inn": 17.38,
-    "v_ut": 45.49,
+    "FS": 1.53,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
     "kutter_vange": false
    }
   },
@@ -8480,7 +8480,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.65,
+    "FS": 0.57,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8489,12 +8489,12 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.53,
-    "vc": 32.0,
-    "zc": 9.5,
-    "R": 18.0,
-    "v_inn": 16.26,
-    "v_ut": 44.79,
+    "FS": 1.46,
+    "vc": 32.5,
+    "zc": 8.0,
+    "R": 17.0,
+    "v_inn": 17.21,
+    "v_ut": 45.22,
     "kutter_vange": false
    }
   },
@@ -8505,21 +8505,21 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.42,
+    "vc": 34.5,
+    "zc": 14.0,
+    "R": 21.0,
+    "v_inn": 18.25,
+    "v_ut": 46.52,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.42,
+    "vc": 34.5,
+    "zc": 14.0,
+    "R": 21.0,
+    "v_inn": 18.25,
+    "v_ut": 46.52,
     "kutter_vange": false
    }
   },
@@ -8530,7 +8530,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.42,
+    "FS": 1.35,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8539,7 +8539,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.42,
+    "FS": 1.35,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8555,21 +8555,21 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.42,
+    "vc": 34.5,
+    "zc": 14.0,
+    "R": 21.0,
+    "v_inn": 18.25,
+    "v_ut": 46.52,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.47,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.42,
+    "vc": 34.5,
+    "zc": 14.0,
+    "R": 21.0,
+    "v_inn": 18.25,
+    "v_ut": 46.52,
     "kutter_vange": false
    }
   },
@@ -8580,7 +8580,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.41,
+    "FS": 1.34,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8589,7 +8589,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.41,
+    "FS": 1.34,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8605,21 +8605,21 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.99,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.88,
+    "vc": 34.0,
+    "zc": 14.0,
+    "R": 20.5,
+    "v_inn": 18.4,
+    "v_ut": 45.22,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.99,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.88,
+    "vc": 34.0,
+    "zc": 14.0,
+    "R": 20.5,
+    "v_inn": 18.4,
+    "v_ut": 45.22,
     "kutter_vange": false
    }
   },
@@ -8630,7 +8630,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.74,
+    "FS": 0.66,
     "vc": 33.5,
     "zc": 1.0,
     "R": 2.0,
@@ -8639,12 +8639,12 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.87,
-    "vc": 33.0,
-    "zc": 11.0,
-    "R": 19.0,
-    "v_inn": 17.11,
-    "v_ut": 45.79,
+    "FS": 1.74,
+    "vc": 33.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 17.19,
+    "v_ut": 46.38,
     "kutter_vange": false
    }
   },
@@ -8655,21 +8655,21 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.95,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.85,
+    "vc": 34.0,
+    "zc": 14.0,
+    "R": 20.5,
+    "v_inn": 18.4,
+    "v_ut": 45.22,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.95,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.85,
+    "vc": 34.0,
+    "zc": 14.0,
+    "R": 20.5,
+    "v_inn": 18.4,
+    "v_ut": 45.22,
     "kutter_vange": false
    }
   },
@@ -8680,7 +8680,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.74,
+    "FS": 0.66,
     "vc": 33.5,
     "zc": 1.0,
     "R": 2.0,
@@ -8689,37 +8689,37 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.75,
-    "vc": 30.5,
+    "FS": 1.67,
+    "vc": 32.5,
+    "zc": 11.5,
+    "R": 19.5,
+    "v_inn": 16.19,
+    "v_ut": 45.38,
+    "kutter_vange": false
+   }
+  },
+  {
+   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
+   "fyll_bunn": -0.5,
+   "leire": "middels",
+   "fase": "drift",
+   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+   "min": {
+    "FS": 1.5,
+    "vc": 33.0,
     "zc": 11.0,
     "R": 18.0,
-    "v_inn": 15.67,
-    "v_ut": 42.39,
-    "kutter_vange": false
-   }
-  },
-  {
-   "tilfelle": "Fallende fra +3,20 til middel lavvann, grunnvann henger igjen på +2,0",
-   "fyll_bunn": -0.5,
-   "leire": "middels",
-   "fase": "drift",
-   "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
-   "min": {
-    "FS": 1.58,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.58,
-    "vc": 33.5,
-    "zc": 11.5,
-    "R": 19.5,
-    "v_inn": 17.19,
-    "v_ut": 46.38,
+    "FS": 1.5,
+    "vc": 33.0,
+    "zc": 11.0,
+    "R": 18.0,
+    "v_inn": 18.17,
+    "v_ut": 44.43,
     "kutter_vange": false
    }
   },
@@ -8730,7 +8730,7 @@
    "fase": "drift",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.65,
+    "FS": 0.57,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8739,7 +8739,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.43,
+    "FS": 1.37,
     "vc": 30.5,
     "zc": 8.0,
     "R": 15.5,
@@ -8755,7 +8755,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.3,
+    "FS": 1.25,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -8764,7 +8764,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.3,
+    "FS": 1.25,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -8780,7 +8780,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.43,
+    "FS": 0.39,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8789,7 +8789,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.26,
+    "FS": 1.21,
     "vc": 32.5,
     "zc": 8.0,
     "R": 17.0,
@@ -8805,7 +8805,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.21,
+    "FS": 1.16,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -8814,7 +8814,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.21,
+    "FS": 1.16,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -8830,7 +8830,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8839,7 +8839,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.18,
+    "FS": 1.14,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8855,7 +8855,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.21,
+    "FS": 1.16,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -8864,7 +8864,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.21,
+    "FS": 1.16,
     "vc": 33.5,
     "zc": 11.5,
     "R": 19.5,
@@ -8880,7 +8880,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.18,
+    "FS": 1.13,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8889,7 +8889,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.18,
+    "FS": 1.13,
     "vc": 33.0,
     "zc": 8.0,
     "R": 17.5,
@@ -8905,7 +8905,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.53,
+    "FS": 1.46,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -8914,7 +8914,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.53,
+    "FS": 1.46,
     "vc": 33.5,
     "zc": 12.5,
     "R": 20.0,
@@ -8930,7 +8930,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.49,
+    "FS": 0.45,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8939,7 +8939,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.48,
+    "FS": 1.41,
     "vc": 32.5,
     "zc": 8.0,
     "R": 17.0,
@@ -8955,21 +8955,21 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.5,
+    "FS": 1.43,
     "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.5,
+    "FS": 1.43,
     "vc": 33.5,
-    "zc": 12.5,
-    "R": 20.0,
-    "v_inn": 17.27,
-    "v_ut": 45.95,
+    "zc": 13.5,
+    "R": 20.5,
+    "v_inn": 17.38,
+    "v_ut": 45.49,
     "kutter_vange": false
    }
   },
@@ -8980,7 +8980,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.49,
+    "FS": 0.45,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -8989,12 +8989,12 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.39,
-    "vc": 30.0,
-    "zc": 8.5,
-    "R": 16.0,
-    "v_inn": 16.01,
-    "v_ut": 41.57,
+    "FS": 1.34,
+    "vc": 30.5,
+    "zc": 8.0,
+    "R": 15.5,
+    "v_inn": 16.75,
+    "v_ut": 41.91,
     "kutter_vange": false
    }
   },
@@ -9005,7 +9005,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 1.27,
+    "FS": 1.22,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -9014,7 +9014,7 @@
     "kutter_vange": false
    },
    "tank": {
-    "FS": 1.27,
+    "FS": 1.22,
     "vc": 33.5,
     "zc": 13.5,
     "R": 20.5,
@@ -9030,7 +9030,7 @@
    "fase": "drift_psi2",
    "vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
    "min": {
-    "FS": 0.43,
+    "FS": 0.39,
     "vc": 33.5,
     "zc": 0.5,
     "R": 1.5,
@@ -9039,7 +9039,7 @@
     "kutter_vange": true
    },
    "tank": {
-    "FS": 1.19,
+    "FS": 1.15,
     "vc": 30.5,
     "zc": 8.0,
     "R": 15.5,
