@@ -141,6 +141,10 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K137 | E-post fra Kristian (status 06.12): mål av 20 stolpefundamenter i rekke 1–4 (akse 9–6) og 4 ubrukte fundamenter (rekke 5): høyde fra taket til betongen, bunnen av betongen fra taket, og mål i plan. Regnet om til koter i `beregninger/soyler_maal_resultat.json` | 06.12.2026, mottatt 07.12.2026 | gjeldende, målt | `bakgrunn/2026-12-06_kristian_statusoppdatering.md` |
 | K138 | E-post fra Kristian: hvilke bilder fra 06.12 som hører til hvilken stolpe | 08.12.2026 | gjeldende | `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md` |
 | K139 | Kristians bilder av foten av murene i kjelleren: 55 bilder tatt med sola fra hjørnet mot nordøst, navngitt etter himmelretning (Øst1–19, Sør1–12, Vest1–12, Nord1–8 og fire hjørner), med tommestokk og målebånd. Ingen avmerket plan. | 11.12.2026 | gjeldende, høyder lest av bildene | ikke konvertert. På Drive i «98 bilder/Grunnmur 2026 desember», behandlet som `temp/bilder/processed/20261211_072814.jpg` til `20261211_075542.jpg`. Gjennomgått i `notat_natursteinsmur.md` |
+| K140 | TK Elevator, EOX produktbrosjyre: sjaktmål ≤1000 kg ved 1,0 m/s, og «EOX with extra-reduced shaft head and reduced pit» (grube ned til 450 mm i stedet for 1 000 mm, 450–1 000 kg, «type-tested and conform with EN 81-20/50 and EN 81-21») | lest 14.12.2026 | gjeldende (leverandørens opplysning) | https://digital.brochure.tkelevator.com/tke/brochure/eox1b/shaft-dimensions-8 og https://digital.brochure.tkelevator.com/brochure/eox1b/reduced-shaft-head-and-pit/ |
+| K141 | KONE MonoSpace 500: grube 1 050 mm ved 0,63 og 1,0 m/s (NBS-oppføringen). Mindre grube må avklares med KONE (konfigurasjonsarkene for MonoSpace 500 DX) | lest 14.12.2026 | gjeldende (leverandørens opplysning) | https://source.thenbs.com/product/monospace-500/6esHep72i93uoLJiheR99J |
+| K142 | Cibes A5000, plattformheis: «Lift pit : 50 mm or 0 mm with access ramp», «Rated load : 400/500 kg», «Speed : Max 0.15 m/s», «Max travel : 15 m», «Max number of stops : 6», EN 81-41 | lest 14.12.2026 | gjeldende (leverandørens opplysning) | https://cibeslift.com/products/platform-lifts/cibes-a5000/techspec |
+| K143 | KONE, planleggingsguider: MonoSpace 500 (finsk, «suunnitteluohje», og engelsk, «KONE MONOSPACE 500 PIT HEIGHT (PH)»: 1050 mm ved 0,63 og 1,0 m/s, 1200 mm ved 1,6 og 1,75 m/s, «Max 1550»), og MonoSpace 4 DX Core and Pro. Ingen laster i gruben er oppgitt | lest 14.12.2026 | gjeldende (leverandørens opplysning) | https://www.kone.fi/Images/MonoSpace500_suunnitteluohje_tcm36-84190.pdf, https://www.kone.co.il/he/Images/planning-guide-kone-elevator-monospace-500_tcm203-17968.pdf og https://www.kone.co.uk/Images/KONE-MonoSpace-4-DX-Core-and-Pro-Planning-Guide-GBIR_tcm45-139450.pdf |
 | K113 | Riksantikvarens svar: dispensasjon og befaring | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` |
 | K114 | Henvendelse til Riksantikvaren: oppstart av dialog om graving | 04.09.2026 | sendt, besvart i K113 | `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` |
 | K115 | Saksoversikt: kjeller og Riksantikvaren (indeks) | per oktober 2026 | indeks | `saker/kjeller-ra/OVERSIKT.md` |
@@ -156,7 +160,7 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K125 | Driftsbeskrivelse (vedlegg til Skatteetaten) | 05.08.2026 | gjeldende driftsforutsetning | `leveranser/2026-08-05_driftsbeskrivelse_fjordgata30.md` |
 | K90 | DWG-filer (plan -1 og snitt) | 2023 og 2025 | bare metadata | ikke konvertert |
 | K91 | IFC-modeller | 2022–2025 | «eksisterende» og «standard» (SAAHA 29.08.2023) brukes i prosjekteringen, resten bare metadata | leses med `scripts/ifc_inspect.py` |
-| K92 | Punktsky E57 (under brygga og U.etg) | 06.03.2023 | bare metadata | ikke konvertert |
+| K92 | Punktsky E57 (sju segmenter: under brygga, U.etg og 1.–5. etasje) | 06.03.2023 | bare metadata | ikke konvertert |
 | K93 | Bildemapper fra kjelleren | 2023–2026 | bare metadata | ikke konvertert |
 
 Filene i kolonnen «Konvertering» ligger i `bakgrunn/kjeller/` når ikke annet er angitt. Unntak: K24 (også `bakgrunn/`), K27 (også `bakgrunn/`), K28–K30, K34–K35 og K39–K41 ligger i `bakgrunn/`, K79–K80 i `bakgrunn/brann/` og K81 i `leveranser/kjeller/`. Referatene i seksjon J (K83–K89, K94–K103) ligger i `referat/`, K107–K108 i `leveranser/` og K109–K111 i `bakgrunn/`. For K113–K125 står full sti fra repoets rot i kolonnen. Full sti står i hver oppføring.
@@ -1372,6 +1376,11 @@ Filene lastes ikke ned som standard (kommentert ut i `drive_utvalg.txt`). Bruk o
 | K91 | `Arkiv/v2 modell.ifc` | 13.3 MB | 2022-09-21 | eldre konseptmodell, ikke undersøkt |
 | K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57` | 282.4 MB | 2023-03-06 | punktsky 10 mm, «UB» antakelig under brygga (K82) |
 | K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_Uetg.e57` | 515.2 MB | 2023-03-06 | punktsky 10 mm, underetasjen (K82) |
+| K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_1etg.e57` | 609.6 MB | 2023-03-06 | punktsky 10 mm, 1. etasje (K82) |
+| K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_2etg.e57` | 493.1 MB | 2023-03-06 | punktsky 10 mm, 2. etasje (K82) |
+| K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_3etg.e57` | 457.7 MB | 2023-03-06 | punktsky 10 mm, 3. etasje (K82) |
+| K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_4etg.e57` | 427.2 MB | 2023-03-06 | punktsky 10 mm, 4. etasje (K82) |
+| K92 | `Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_5etg.e57` | 345.0 MB | 2023-03-06 | punktsky 10 mm, 5. etasje (K82) |
 | K93 | `Bilder/HRP AS/Mats/Under brygga/` | 306.6 MB (86 filer) | 2023-01-26 | foto under brygga |
 | K93 | `Bilder/HRP AS/Mats/Underetasje/` | 42.7 MB (16 filer) | 2023-01-16 | foto underetasjen |
 | K93 | `Minilager/98 Bilder/Ole Morten 2026 minilager/Kjeller/` | 188.7 MB (38 filer) | 2025-01-29 – 2025-06-19 | foto kjeller |

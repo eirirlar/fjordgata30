@@ -134,6 +134,11 @@ Arkiv/Modell/20230929-Fjordgata standard.ifc
 # Arkiv/v2 modell.ifc
 # Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_UB.e57
 # Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_Uetg.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_1etg.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_2etg.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_3etg.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_4etg.e57
+# Arkiv/Modell/Punktsky_Segmentert/Fjordgata30_10mm_5etg.e57
 # Bilder/HRP AS/Mats/Under brygga/
 # Bilder/HRP AS/Mats/Underetasje/
 # Minilager/98 Bilder/Ole Morten 2026 minilager/Kjeller/

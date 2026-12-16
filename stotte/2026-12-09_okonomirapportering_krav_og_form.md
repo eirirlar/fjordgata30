@@ -1,6 +1,6 @@
 # Økonomirapportering til støtteordningene – krav og form
 
-> Arbeidsdokument, 2026-12-09. Gjelder hva hver ordning krever av økonomisk rapportering ved sluttrapport og utbetaling, og i hvilken form det skal leveres. Kostnadene og tallene er fra beregningen i `../stotte`, som er master: `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (versjon 11.12) og, for Kulturminnefondet, `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`. Kulturminnefondets tall er oppdatert 2026-12-11. Vurderingen av kostnadene og beslutningene om dem står i `2026-12-03_okonomigjennomgang.md`.
+> Arbeidsdokument, 2026-12-09. Gjelder hva hver ordning krever av økonomisk rapportering ved sluttrapport og utbetaling, og i hvilken form det skal leveres. Kostnadene og tallene er fra beregningen i `../stotte`, som er master. Tallene her er fra 09.–11.12 og er utdatert. Fordelingen er laget på nytt 15. og 16.12.2026, og forklaringsdokumentet fra 11.12 er slettet i `../stotte`. Gjeldende tall står i `../stotte/data/kodeworks_eiendom/allocs.json` (krav per ordning) og prosjektregnskapene i `../stotte/out/kodeworks_eiendom/reports/<ordning>/`. Vurderingen av kostnadene og beslutningene om dem står i `2026-12-03_okonomigjennomgang.md`.
 
 **Kilder:**
 - **Kulturminnefondet:** tilsagnsbrevet 18.03.2024 (`bakgrunn/stotte/kmf/tilsagnsbrev.md`), vedtaket om omdisponering og vedtaket om utsatt frist, begge 02.07.2026 (`bakgrunn/2026-07-02_kmf_*`), og siden «Jeg har fått tilskudd» på kulturminnefondet.no, hentet ordrett med curl 2026-12-09 (<https://kulturminnefondet.no/jeg-har-fatt-tilskudd/>).
@@ -233,7 +233,7 @@ Ett dokument per ordning på KodeWorks-malen. Oppbygningen er lik i alle tre, s�
    - **UNI:** UNIs tilskudd og «egenkapital og øvrig finansiering».
 5. **Vedleggsliste:** fakturaer med dato, leverandør, beløp eksklusive MVA og betalingsdato, og hvilke bilag som er lagt ved (fakturakopier, betalingsbekreftelser, lønnsbilag, dugnadsliste, bekreftelse fra regnskapsfører).
 
-**Fakturalisten** i vedlegget lages fra vedlegg A i `../stotte/docs/kodeworks_eiendom_split_2026-12.md`, filtrert på ordningen. Bilagene (fakturakopier og bankutskrifter) hentes fra regnskapssystemet. De finnes ikke i repoet.
+**Fakturalisten** i vedlegget lages fra kravene til ordningen i `../stotte/data/kodeworks_eiendom/allocs.json`, eller hentes fra prosjektregnskapet til ordningen når det er laget i `../stotte`. Bilagene (fakturakopier og bankutskrifter) hentes fra regnskapssystemet. De finnes ikke i repoet.
 
 ## 6. Avklaringer (svar fra brukeren 2026-12-09)
 

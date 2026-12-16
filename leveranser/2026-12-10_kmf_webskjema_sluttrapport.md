@@ -11,7 +11,7 @@ Skjemaets avskrift: `bakgrunn/stotte/kmf/webskjema_sluttutbetaling.md`.
 | Side | Status |
 |---|---|
 | 1. Sluttrapport | Klar til innliming og opplasting |
-| 2. Anmodning om sluttutbetaling | Tallene er klare. Vedleggene venter på rettinger i `../stotte` (se opplastingslisten). |
+| 2. Anmodning om sluttutbetaling | Tallene er oppdatert etter det låste prosjektregnskapet 16.12.2026. Fakturakopiene hentes fra Tripletex (se opplastingslisten). |
 | 3. Totaler, kommentar til regnskap, regnskap og revisjon | Klar til innliming |
 | 4. Spørreskjema | Forslag, som må bekreftes før de settes inn |
 
@@ -92,7 +92,7 @@ Kryss av for alle fire. Skjemaet ber da om navn og postnummer og sted for hver a
 
 - Navn er obligatorisk, men postnummer og sted er det ikke.
 - Firmaene har forretningsadressen fra Enhetsregisteret (slått opp 10.12.2026).
-- Postnummer og sted for Marko Kiivet er fra arbeidsavtalen (`leveranser/2026-10-01_arbeidsavtale_marko_kiivet.md`).
+- Postnummer og sted for Ain Hansumäe er fra arbeidsavtalen (`leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md`).
 - Hermod Brandsegg har postnummer og sted fra 1881.no (eneste treff, slått opp 10.12.2026).
 - Usikre treff på 1881.no, som ikke er satt inn før brukeren bekrefter dem:
   - «Kristian Bjarnøe Brandsegg», 0283 Oslo. Mellomnavnet passer med «Kristian B. Brandsegg» i repoet.
@@ -133,7 +133,8 @@ Dugnadslisten bruker gruppenavnene «Berg», «Bygg», «EirCo» (russegruppen) 
 | Snekker Per Bykvist Aune | 7562 Saksvik |
 | Blikkenslager Alfred Vikhals | 7350 Buvika |
 | Nidaros Elektro AS | 7056 Ranheim |
-| KMTE AS | 7045 Trondheim |
+| Elektrikerservice AS | 7045 Trondheim |
+| Ruta Entreprenør AS | 7079 Flatåsen |
 
 #### Navn på andre *
 
@@ -142,9 +143,9 @@ Dugnadslisten bruker gruppenavnene «Berg», «Bygg», «EirCo» (russegruppen) 
 | HRP AS |  7012 Trondheim |
 | Sivilingeniørene Harboe og Leganger AS | 7012 Trondheim |
 | Rambøll Norge AS | 0275 Oslo |
-| Marko Kiivet | 7027 Trondheim |
+| Ain Hansumäe | 7027 Trondheim |
 
-HRP AS har vært kulturminneansvarlig, prosjekterende leder og rådgivende brann. Harboe og Leganger AS har vært rådgivende ingeniør bygg, og Rambøll Norge AS har vært rådgivende ingeniør i 2024. Marko Kiivet er ansatt i KodeWorks Eiendom AS, og lønnstimene hans står i regnskapet.
+HRP AS har vært kulturminneansvarlig, prosjekterende leder og rådgivende brann. Harboe og Leganger AS har vært rådgivende ingeniør bygg, og Rambøll Norge AS har vært rådgivende ingeniør i 2024. Ain Hansumäe er ansatt i KodeWorks Eiendom AS, og lønnstimene hans står i regnskapet.
 
 ### Rapport fra utførende håndverkere eller rådgivere
 
@@ -173,7 +174,7 @@ Last opp fra `temp/kmf_opplasting/4_vedlegg_kontroller/`:
 
 ## Side 2 og 3: Anmodning om sluttutbetaling, totaler og revisjon
 
-**Kilde for tallene:** prosjektregnskapet fra `../stotte`, `out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`, utarbeidet 11.12.2026. Avsnitt 2 gir regnskap og finansiering, avsnitt 3 det foreslåtte budsjettet og avsnitt 7 de andre tilskuddene. Leverandørlinjene er summert fra fakturaoversikten i avsnitt 5. Hvis prosjektregnskapet blir regnet på nytt, gjelder det nye, og tallene under må sjekkes mot det.
+**Kilde for tallene:** prosjektregnskapet fra `../stotte`, `out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`, utarbeidet 16.12.2026 (kl. 11:31). Regnskapet er låst. Avsnitt 2 gir regnskap og finansiering, avsnitt 3 det foreslåtte budsjettet og avsnitt 7 de andre tilskuddene. Leverandørlinjene er summert fra fakturaoversikten i avsnitt 5. Hvis prosjektregnskapet blir regnet på nytt, gjelder det nye, og tallene under må sjekkes mot det.
 
 **Forutsetninger:**
 
@@ -217,32 +218,34 @@ Raden trengs bare hvis skjemaet krever en rad. Kan den stå tom eller fjernes, l
 |---|--:|
 | Legg til: Materialer, to utlegg (Øistein Holanger) | 4 199 |
 
-#### Lønn til egne ansatte (regnes ut: 136 867)
+#### Lønn til egne ansatte (regnes ut: 329 468)
 
 | Tekstfelt | Beløp |
 |---|--:|
-| Legg til: Marko Kiivet, 357 timer, september–desember 2026 | 136 867 |
+| Legg til: Ain Hansumäe, 750 timer, 14. juli–18. desember 2026 | 329 468 |
 
-#### Planlagte kjøp av tjenester (regnes ut: 1 354 471)
+#### Planlagte kjøp av tjenester (regnes ut: 1 161 757)
 
 | Tekstfelt | Beløp |
 |---|--:|
 | Riis Eiendom med Tradisjonsbygg (forhåndsutfylt) | 0 |
-| HRP/KMTE/SAHAA/HL/KWE (forhåndsutfylt) | 954 376 |
+| HRP/KMTE/SAHAA/HL/KWE (forhåndsutfylt) | 648 967 |
 | Legg til: Rambøll Norge AS, rådgivende ingeniør 2024 | 138 086 |
 | Legg til: Håndverkere 2024 (snekker, blikkenslager, elektriker) | 45 320 |
-| Legg til: Bortkjøring av sortert rive- og ryddeavfall (Franzefoss, Retura) | 40 686 |
-| Legg til: Strøm til oppvarming, frostsikring, lys og verktøy under arbeidet (TrøndelagKraft) | 153 690 |
-| Legg til: Vann og avløp til arbeidsplassen og toalett for arbeiderne (Trondheim kommune) | 13 978 |
-| Legg til: Brannvarsling av bygget under arbeidet, alarmoverføring (AddSecure) | 6 435 |
+| Legg til: Elektriker, el tilpasset byggeperioden 2026 (Elektrikerservice AS) | 17 267 |
+| Legg til: Midlertidig tilgang til kjelleren (Ruta Entreprenør AS) | 2 680 |
+| Legg til: Bortkjøring av sortert rive- og ryddeavfall (Franzefoss, Retura) | 95 094 |
+| Legg til: Strøm til oppvarming, frostsikring, lys og verktøy under arbeidet (TrøndelagKraft, Tensio) | 185 270 |
+| Legg til: Vann og avløp til arbeidsplassen og toalett for arbeiderne (Trondheim kommune) | 18 825 |
+| Legg til: Brannvarsling av bygget under arbeidet, alarmoverføring (AddSecure) | 8 348 |
 | Legg til: Arbeidslys under arbeidet (Trondheim Management AS) | 1 900 |
 
 Raden «HRP/KMTE/SAHAA/HL/KWE» har de fire leverandørene den er oppkalt etter:
 
-- HRP AS: 486 846
-- SAAHA AS: 380 430
+- HRP AS: 156 875
+- SAAHA AS: 444 992
 - Harboe og Leganger AS: 47 100
-- KMTE AS: 40 000
+- KMTE AS: 0 (faktura og kreditnota opphever hverandre)
 
 #### Fraktkostnader (0)
 
@@ -260,9 +263,9 @@ Raden trengs bare hvis skjemaet krever en rad.
 | Legg til: Byggesaksgebyr, midlertidig brukstillatelse i rehabiliteringsperioden 2024 (Trondheim kommune) | 8 950 |
 | Legg til: Reisekostnad, KodeWorks AS | 2 984 |
 
-**Totale kostnader** (regnes ut): **2 500 151**. De dokumenterte kostnadene, med 2 631,5 dugnadstimer, er 2 499 975.
+**Totale kostnader** (regnes ut): **2 500 038**. De dokumenterte kostnadene, med 2 631,5 dugnadstimer, er 2 499 863.
 
-Hver rad er rundet til hele kroner for seg. Tjenesteradene summerer til 1 354 471, som er 0,62 kr over posten i prosjektregnskapet (1 354 470,38). Diverse summerer til 83 414 (83 414,42). Derfor viser skjemaet 2 500 151, og ikke 2 500 150, som er 2 499 975,49 pluss den halve dugnadstimen.
+Hver rad er rundet til hele kroner for seg. Strømraden (185 269,42) er rundet opp til 185 270, slik at tjenesteradene summerer til posten i prosjektregnskapet (1 161 757,24). Lønnen er 329 467,50 og er rundet til 329 468. Diverse summerer til 83 414 (83 414,42). Skjemaet viser derfor 2 500 038, som er 2 499 863,19 pluss den halve dugnadstimen (175).
 
 **Vedlegg til kostnader:** prosjektregnskapet fra stotte og fakturakopiene fra Tripletex. Se opplastingslisten.
 
@@ -287,27 +290,27 @@ Ingenting å fylle inn.
 
 | Felt | Beløp |
 |---|--:|
-| Egenkapital og egne midler | 334 361 |
+| Egenkapital og egne midler | 219 779 |
 
 #### Lån (0)
 
 Ingen rad legges til.
 
-#### Private tilskudd (13 720)
+#### Private tilskudd (64 515)
 
 | Knapp | Tekstfelt | Beløp |
 |---|---|--:|
-| + Legg til mottatt tilskudd | Stiftelsen UNI, Brann- og bygningsvern av Fjordgata 30 | 13 720 |
+| + Legg til mottatt tilskudd | Stiftelsen UNI, Brann- og bygningsvern av Fjordgata 30 | 64 515 |
 
-#### Offentlige tilskudd (480 877)
+#### Offentlige tilskudd (544 585)
 
 | Knapp / rad | Tekstfelt | Beløp |
 |---|---|--:|
-| Mottatt: Byantikvaren (forhåndsutfylt) | | 186 565 |
+| Mottatt: Byantikvaren (forhåndsutfylt) | | 221 595 |
 | Søkt: Stiftelsen UNI (forhåndsutfylt) | | 0 |
-| + Legg til mottatt tilskudd | Enova, energikartlegging (26/2548) | 241 803 |
-| + Legg til mottatt tilskudd | Enova, mulighetsstudie for ombruk (26/2555) | 798 |
-| + Legg til mottatt tilskudd | SkatteFUNN, godkjent prosjekt 50175835 (skattefradrag) | 51 711 |
+| + Legg til mottatt tilskudd | Enova, energikartlegging (26/2548) | 36 417 |
+| + Legg til mottatt tilskudd | Enova, mulighetsstudie for ombruk (26/2555) | 280 205 |
+| + Legg til mottatt tilskudd | SkatteFUNN, godkjent prosjekt 50175835 (skattefradrag) | 6 368 |
 
 - UNI står under private tilskudd, så den forhåndsutfylte UNI-raden her får 0.
 - SkatteFUNN er et godkjent prosjekt. Beløpet er det beregnede skattefradraget på de samme kostnadene, og det kommer i skatteoppgjøret.
@@ -316,25 +319,25 @@ Ingen rad legges til.
 
 | Felt | Beløp |
 |---|--:|
-| Ønsket beløp | 749 993 |
+| Ønsket beløp | 749 959 |
 
-**Total finansiering, sluttrapport** (regnes ut): **2 500 151**, lik de totale kostnadene.
+**Total finansiering, sluttrapport** (regnes ut): **2 500 038**, lik de totale kostnadene. Egenkapital og egne midler (219 779) er resten etter de andre linjene, og avviker med 1 kr fra prosjektregnskapet (219 779,93) på grunn av avrundingen.
 
 Under offentlige og private tilskudd står bare den delen av hvert tilskudd som ligger på de samme kostnadene (prosjektregnskapet, avsnitt 7).
 
 **Andeler i kolonnen «Sluttrapport»:**
 
-- privat finansiering: 50,8 %
-- offentlige tilskudd: 19,2 %
+- privat finansiering: 48,2 %
+- offentlige tilskudd: 21,8 %
 - Kulturminnefondets finansiering: 30,0 %
 
-Privat andel er over minstekravet på 30 %. Tilskuddet (749 993) er lavere enn kjøpet av varer og tjenester (1 442 084).
+Privat andel er over minstekravet på 30 %. Tilskuddet (749 959) er lavere enn kjøpet av varer og tjenester (1 249 371).
 
 **Vedlegg til finansiering:** Feltet står tomt. Kulturminnefondet er allerede informert om de andre tilskuddene. Hvis fondet ber om bekreftelse, sendes tilsagnsbrevene da.
 
 ### Totaler for sum av alle regnskap
 
-Feltene regnes ut av skjemaet. De skal vise totale kostnader 2 500 151 kr og total finansiering 2 500 151 kr, og det skal ikke være noen melding om ubalanse eller om for lav privat finansiering.
+Feltene regnes ut av skjemaet. De skal vise totale kostnader 2 500 038 kr og total finansiering 2 500 038 kr, og det skal ikke være noen melding om ubalanse eller om for lav privat finansiering.
 
 ### Kommentar til regnskap
 
@@ -342,13 +345,13 @@ Regnskapet gjelder perioden 1. april 2024 til 31. desember 2026. Beløpene er ut
 
 Kulturminnefondet godkjente 2. juli 2026 omdisponering av tilskuddet med totale kostnader på 2 500 000 kroner. I det godkjente budsjettet står hele beløpet under kjøp av tjenester. Kostnadene er ført på de postene der de faktisk har kommet: dugnad, materialer, lønn til egne ansatte, kjøp av tjenester og diverse kostnader. De totale kostnadene er innenfor budsjettet.
 
-Dugnaden er ført med 2 632 timer à 350 kroner, både som kostnad og som privat finansiering. Dugnadslisten har 2 631,5 timer. Skjemaet tar bare hele timer, så tallet er rundet opp. Dugnadslisten per person og dag er lagt ved. Lønn til egne ansatte er 357 timer for en midlertidig ansatt fra september til desember 2026, regnet med faktisk timekostnad, det vil si lønn, feriepenger og arbeidsgiveravgift. Timelisten er lagt ved.
+Dugnaden er ført med 2 632 timer à 350 kroner, både som kostnad og som privat finansiering. Dugnadslisten har 2 631,5 timer. Skjemaet tar bare hele timer, så tallet er rundet opp. Dugnadslisten per person og dag er lagt ved. Lønn til egne ansatte er 750 timer for en midlertidig ansatt fra juli til desember 2026, regnet med faktisk timekostnad, det vil si lønn, feriepenger og arbeidsgiveravgift. Timelisten er lagt ved.
 
-Kjøp av tjenester er rådgivende ingeniører, arkitekt, håndverkere, innleid utstyr og ekspertbistand, og tjenestene som var nødvendige for å gjennomføre arbeidet i bygget. Bygget har ingen egen byggeplassrigg, så arbeidet har brukt byggets egne tjenester: strøm til oppvarming, lys og verktøy, vann og toalett for arbeiderne, bortkjøring av sortert rive- og ryddeavfall, og brannvarsling. Oppvarmingen hindret også frostsprengte rør mens bygget sto åpent. Uten disse tjenestene kunne arbeidet ikke vært utført forsvarlig. Diverse kostnader er to byggesaksgebyrer til Trondheim kommune fra 2024 og en reisekostnad. Etter befaring 5. april 2024 varslet kommunen pålegg og tvangsmulkt, fordi bruken av 1. og 2. etasje ikke var i samsvar med tillatelsene. Søknaden om bruksendring og den midlertidige brukstillatelsen, med branntettinger, var nødvendige for at bygget kunne brukes lovlig mens rehabiliteringen ble planlagt og satt i gang.
+Kjøp av tjenester er rådgivende ingeniører, arkitekt, håndverkere og tjenestene som var nødvendige for å gjennomføre arbeidet i bygget. Bygget har ingen egen byggeplassrigg, så arbeidet har brukt byggets egne tjenester: strøm til oppvarming, lys og verktøy, vann og toalett for arbeiderne, bortkjøring av sortert rive- og ryddeavfall, og brannvarsling. Oppvarmingen hindret også frostsprengte rør mens bygget sto åpent. Uten disse tjenestene kunne arbeidet ikke vært utført forsvarlig. Diverse kostnader er to byggesaksgebyrer til Trondheim kommune fra 2024 og en reisekostnad. Etter befaring 5. april 2024 varslet kommunen pålegg og tvangsmulkt, fordi bruken av 1. og 2. etasje ikke var i samsvar med tillatelsene. Søknaden om bruksendring og den midlertidige brukstillatelsen, med branntettinger, var nødvendige for at bygget kunne brukes lovlig mens rehabiliteringen ble planlagt og satt i gang.
 
-Under offentlige og private tilskudd står den delen av de andre tilskuddene til Fjordgata 30 som ligger på de samme kostnadene. Offentlige tilskudd er fra Byantikvaren, Enova og SkatteFUNN. Stiftelsen UNI er en privat stiftelse, og tilskuddet derfra er ført som privat tilskudd. Kulturminnefondet er tidligere informert om de andre tilskuddene. Privat andel er 50,8 %.
+Under offentlige og private tilskudd står den delen av de andre tilskuddene til Fjordgata 30 som ligger på de samme kostnadene. Offentlige tilskudd er fra Byantikvaren, Enova og SkatteFUNN. Stiftelsen UNI er en privat stiftelse, og tilskuddet derfra er ført som privat tilskudd. Kulturminnefondet er tidligere informert om de andre tilskuddene. Privat andel er 48,2 %.
 
-Vi ber om utbetaling av 749 993 kroner, som er 30 % av de dokumenterte kostnadene på 2 499 975 kroner, regnet med 2 631,5 dugnadstimer. Det er ikke utbetalt noe tidligere.
+Vi ber om utbetaling av 749 959 kroner, som er 30 % av de dokumenterte kostnadene på 2 499 863 kroner, regnet med 2 631,5 dugnadstimer. Det er ikke utbetalt noe tidligere.
 
 ### Regnskap og revisjon
 
@@ -463,8 +466,8 @@ Grensen er 100 vedlegg for hele skjemaet. Filene til de fire første feltene lig
 
 **Vedlegg til kostnader:**
 
-- **Prosjektregnskapet** lastes opp direkte fra `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.pdf`. Brukeren godkjente det 11.12.2026. Det har fakturaoversikten med fakturanummer og betalingsbilag, timelisten for lønnstimene (vedlegg A), dugnadslisten per person og dag (vedlegg B) og avstemmingen mot hovedboken (vedlegg C). Dermed dekker det kravet om dugnadsliste.
-- **Fakturakopier** hentes fra Tripletex, én per faktura i fakturaoversikten (136). Til sammen med prosjektregnskapet er det over 100 filer, så fakturakopiene må samles i én eller noen få PDF-er, i samme rekkefølge som fakturaoversikten.
+- **Prosjektregnskapet** lastes opp fra `temp/kmf_revisorpakke/kmf_prosjektregnskap.pdf`, laget 16.12.2026 fra det låste regnskapet. PDF-en i `../stotte` er fra 11.12 og skal ikke brukes. Det har fakturaoversikten med fakturanummer og betalingsbilag, timelisten for lønnstimene (vedlegg A), dugnadslisten per person og dag (vedlegg B) og avstemmingen mot hovedboken (vedlegg C). Dermed dekker det kravet om dugnadsliste.
+- **Fakturakopier** hentes fra Tripletex, én per faktura i fakturaoversikten (172). Til sammen med prosjektregnskapet er det over 100 filer, så fakturakopiene må samles i én eller noen få PDF-er, i samme rekkefølge som fakturaoversikten.
 
 **Vedlegg til finansiering:** Feltet står tomt. Kulturminnefondet er allerede informert om de andre tilskuddene, så vilkåret om bekreftelse på andre mottatte tilskudd er oppfylt (beslutning 2026-12-08). Hvis fondet likevel ber om det, sendes tilsagnsbrevene da:
 

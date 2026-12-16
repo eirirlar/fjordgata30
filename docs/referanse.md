@@ -163,6 +163,7 @@ fjordgata30/
 │   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
 │   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV, dublettliste, sletting av vurderte dubletter, Drive-ID-er for opplastede utsnitt og nye runder (`--from-nr`) (prosjektering/ombruk/)
 │   ├── aktivitet.py           – aktivitetsoversikt per støtteordning: timer og fakturaer per måned til annotering (stotte/aktivitet/), leser Werkz-eksporten og fordelingen i ../stotte
+│   ├── enova_prosjektregnskap.py – fyller ut Enovas mal for prosjektregnskap og timekostnader (XLSX) for én Enova-ordning, fra fordelingen, Tripletex- og Werkz-eksporten i ../stotte (bare lesing)
 │   ├── tasks_index.py         – innholdsfortegnelsen i TASKS.md og ARCHIVE.md fra oppgaveoverskriftene (--check melder avvik)
 │   ├── kjeller_graveplan.py   – graveplan K-400, snitt K-401/K-402 og gravevolum for kjelleren
 │   ├── kjeller_beregninger.py – oppdrift, fundamenter, tidevannsvindu, støpetrykk, innstrømning og glidning for kjelleren

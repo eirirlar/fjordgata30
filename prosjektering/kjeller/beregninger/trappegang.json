@@ -1,0 +1,71 @@
+{
+  "_om": "Fundamentering av trappegangen mot nordøst (T197.70). Koter i NN2000, u fra akse A, v fra akse 9. Tall som står i andre beregningsfiler, leses derfra (leses_fra).",
+  "leses_fra": {
+    "v": {
+      "vanger_ifc": "prosjektering/kjeller/beregninger/vanger_ifc.json",
+      "fundamenter_kanal": "prosjektering/kjeller/beregninger/fundamenter_kanal.json",
+      "fundamenter_kanal_resultat": "prosjektering/kjeller/beregninger/fundamenter_kanal_resultat.json",
+      "egenvekt_for": "prosjektering/kjeller/beregninger/egenvekt_for_resultat.json",
+      "egenvekt_etter": "prosjektering/kjeller/beregninger/egenvekt_etter.json",
+      "laster_bygg": "prosjektering/kjeller/beregninger/laster_bygg.json",
+      "baereevne": "prosjektering/kjeller/beregninger/baereevne.json",
+      "inndata": "prosjektering/kjeller/beregninger/inndata.json",
+      "setning": "prosjektering/kjeller/beregninger/setning.json",
+      "setning_resultat": "prosjektering/kjeller/beregninger/setning_resultat.json",
+      "graveplan": "prosjektering/kjeller/tegninger/graveplan_grunnlag.json"
+    }
+  },
+  "rom": {
+    "u": [12.09, 17.35],
+    "v": [24.12, 29.40],
+    "kilde": "E-16, lest av i V-04 og mengder.md (V-04): 5,26 × 5,28 = 27,8 m². Døra til kjelleren i veggen ved v ≈ 24."
+  },
+  "terreng_under_rommet": {
+    "v": [0.0, 0.3, 0.6],
+    "valgt": 0.3,
+    "kilde": "AN56: ca. 0 til +0,6 (E-23 gir +0,55–0,58 ved v 24–29 i snitt A, IFC-elvebunnen −0,2 til +0,1 lenger ut). Middel +0,3."
+  },
+  "karplate": {
+    "uk": 1.00,
+    "tykkelse_m": 0.70,
+    "kilde": "AN54 og P-01: plate 0,70 m som såle, gulv +1,70, underkant +1,00. Trapperommet er en del av karet opp til +3,20."
+  },
+  "bunn_renseskikt_utvidelsen": {
+    "v": 0.85,
+    "kilde": "Bunn grop med plate som såle (graveplan_grunnlag.json, nivåer): renseskikt 0,10 og XPS 0,05 under plata. Gjelder også utvidelsen i E–G, som er en del av hovedplata (P-01)."
+  },
+  "vegger_m3": {
+    "v": 11.0,
+    "kilde": "mengder.md V-04: (5,28 + 5,26 + 5,28) × 2,80 × 0,25 ≈ 11 m³, tosidige vegger i vest, nord og øst."
+  },
+  "trapp_kN": {
+    "v": 50,
+    "kilde": "egenvekt_etter.json (posten for trappegangen): trapp ca. 50 kN (antatt)."
+  },
+  "post_i_lastkjeden": {
+    "v": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+    "kilde": "Navnet på posten i egenvekt_etter.json. Den er smurt ut over landkaret i lastkjeden."
+  },
+  "vanger_under": {
+    "v": {"E": 2, "F": 3},
+    "kilde": "Indeks i vanger_ifc.json: vangen under søylerekke E (u 11,6–13,0) og F (u 14,6–16,1)."
+  },
+  "hoydesystem_usikkerhet_m": {
+    "v": 0.1,
+    "kilde": "IFC-modellens høydesystem er «nær NN2000» (AN20, AN59). Antatt ±0,1 m."
+  },
+  "setningspunkter": {
+    "v": {
+      "karet ved muren (innenfor)": [14.72, 19.0],
+      "utvidelsen ved veggen mot trapperommet": [14.72, 23.7],
+      "trapperommet ved døra": [14.72, 24.4],
+      "midt i trapperommet": [14.72, 26.76],
+      "trapperommet mot kanalen": [14.72, 29.2]
+    },
+    "kilde": "u midt i trapperommet. v: innenfor muren (19,45), veggen mellom utvidelsen og trapperommet (ca. 23,9–24,1), midt i rommet og ytterst."
+  },
+  "nyttelast": {
+    "v": "som landkaret",
+    "kilde": "Nyttelasten i trapperommet regnes som i landkaret (fundamenter_kanal_resultat.json, laster_landkar): faktisk, ψ2 og dimensjonerende. Det er på den sikre siden for en trapp."
+  }
+}

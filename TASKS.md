@@ -132,7 +132,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.18 [x]` Søyler som går dypere enn ca. +0,6
   - `T197.19 [x]` Plate som såle i stedet for punktfundamentene i ISY
   - `T197.20 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
-  - `T197.21 [ ]` Heistype og fundamentering av trappegangen
+  - `T197.21 [~]` Heistype og heisgrube
   - `T197.22 [ ]` Plan for midlertidig oppstempling og rekkefølge
   - `T197.23 [ ]` Dimensjonering av understøpingen av sydveggen og langveggene
   - `T197.24 [ ]` Skal deleveggene regnes som bærende?
@@ -181,6 +181,14 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
   - `T197.68 [ ]` Dybden på kantbjelken mot kanalkanten
   - `T197.69 [x]` Grunnlaget rettet etter fotokontrollen av murfoten
+  - `T197.70 [~]` Fundamentering av trappegangen
+  - `T197.71 [x]` Spørsmålene om heisen: stryke det prosjektet kan finne selv, og begrunne resten
+  - `T197.72 [x]` Lastene fra heisen i gruben fra leverandørenes planleggingsguider
+  - `T197.73 [x]` Kravene i TEK17 til heis og kabinstørrelse, og om plattformheis er nok
+  - `T197.74 [ ]` Plassering av prøvehullet for grunnundersøkelsen
+  - `T197.75 [ ]` Kan prøvehullet gi kunnskap om arkeologien? (research)
+  - `T197.76 [ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
+  - `T197.77 [~]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -199,7 +207,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T210 [~]` Hente gjennomføringsplan, søknadsskjema og status for rammetillatelsen fra SAAHA
 - `T211 [ ]` Aktivitetsoversikt per støtteordning – timer og fakturaer koblet til det som ble gjort
   - `T211.01 [x]` Kulturminnefondet
-  - `T211.02 [ ]` Byantikvaren
+  - `T211.02 [x]` Byantikvaren
   - `T211.03 [ ]` Stiftelsen UNI
   - `T211.04 [ ]` Enova energikartlegging
   - `T211.05 [ ]` Enova ombrukskartlegging
@@ -210,6 +218,15 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T212.03 [~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
   - `T212.04 [~]` Spørreskjemaet
 - `T213 [x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
+- `T214 [~]` Ny fordeling i `../stotte` 15. og 16.12.2026: oppdatere aktivitetslister, revisorpakke, webskjema og notater
+  - `T214.01 [x]` Aktivitetslista for timer: Ains lønnstimer i stedet for Markos (revidert etter fordelingen 16.12)
+  - `T214.02 [~]` Kostnadsredegjørelse for Enovas energikartlegging (frist 25.12.2026), på vent
+  - `T214.03 [ ]` Aktivitetslista for fakturaer til Kulturminnefondet
+  - `T214.04 [~]` Ny revisorpakke til Kulturminnefondet (venter på godkjenning)
+  - `T214.05 [x]` Nettskjemaet til Kulturminnefondet, side 2 og 3, med de nye tallene
+  - `T214.06 [ ]` Notatene med tall per ordning, og gjennomlesing av sluttrapporten til Kulturminnefondet
+  - `T214.07 [ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
+- `T215 [x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
 
 ## Nye oppgaver
 
@@ -2040,6 +2057,21 @@ Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert 
 - Nytt: befaringsreferat (`referat/`)
 
 **Kobling:** T146 (Riksantikvarens svar), T151 (RIB-avklaring — blokkerer rydding), T153 (dispensasjonssøknad).
+
+**Forberedelse til befaringen 14.12.2026 kl. 12:00 (bestilt av byggherren samme dag):** internt notat, `prosjektering/kjeller/leveranser/2026-12-14_befaring_intern_forberedelse.md`. Merket INTERNT, uten PDF. Innhold: målet med befaringen (seks spørsmål vi skal ha svar på), hovedbudskap med tallene fra underlaget med graveomfanget, spørsmål vi trolig får, og hva vi svarer, hva vi ikke tar opp selv og hvorfor, hva vi ber om til slutt, sjekkliste og oppfølging. Det vi ikke tar opp, bygger på beslutningene om kommunikasjonen med Riksantikvaren fra september 2026: ikke «overrasket», ingen eksakte datoer for eget arbeid, ingen åpne tilbud om dokumentasjon. Notatet sier at det som er gravd i høst, skal beskrives rett ut, og at direkte spørsmål besvares ærlig.
+- **Åpne beslutninger for byggherren:** om underlaget med graveomfanget skal deles ut (notatet anbefaler å vise tegningene uten å dele ut underlaget, siden det ikke er kontrollert av prosjekteringslederen eller RIB), og om vi vet hva prøvehullet viser.
+- **Estimat:** 15–20 min. **Tidsbruk:** 09:49–09:52 (klokkeslett fra `date`). Det er kortere enn arbeidet føltes. Forarbeidet og estimatet i chatten kom før start (fra ca. 09:17).
+- **Etter befaringen:** referat i `referat/`, oppdatering av den stående arbeidsinstruksen for kjelleren, og svarene inn i dispensasjonssøknaden.
+
+**Befaringen er holdt 14.12.2026. Referat (internt):** `referat/2026-12-14_befaring_riksantikvaren.md`, laget fra lydopptak (`Riksanti.srt`, slettet etterpå på bestilling fra byggherren). Opptaket starter mot slutten av den formelle delen, så det Riksantikvaren sa før det, er bare med der prosjektleder gjengir det. Det som ikke var relevant, er utelatt (omvisningen i etasjene over, småprat og personlige forhold).
+- **Hovedpunkter:**
+  - Ingen avgjørelser på stedet. Prosjektet sender et forslag med bilder og skisser, og Riksantikvaren kommenterer.
+  - Riksantikvaren vil ha en agenda før neste befaring.
+  - Riksantikvaren vil trolig se massene lenger ned og nærmere muren, så prosjektet skal foreslå ett eller flere prøvehull.
+  - Bilder av massene som er fjernet, skal sendes.
+  - Hva som skal gjøres med massene, er ikke avgjort. Referatet påpeker at spyling eller tipping i elva kan kreve tillatelse, og at det bør avklares med Riksantikvaren først.
+- **Usikkert:** deltakerlisten fra myndighetene, hvem SPEAKER_03 er, og hvilket område forslaget om å fjerne «20 cm» gjaldt. Oppfølgingspunktene står i referatet.
+- **Estimat:** 15–20 min. **Tidsbruk:** 18:48–18:51 (klokkeslett fra `date`). Forarbeidet og estimatet kom før start (fra 18:42).
 
 ---
 
@@ -6116,7 +6148,13 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.52 Global stabilitet og setninger på nytt | T197.48, T197.49, T197.50, T197.53 |
 | T197.46 Glidning og horisontal stabilitet (gjenåpnet) | T197.47 |
 | T197.19 Fundamentløsning (lukker B1) | T197.11, T197.12, T197.13, T197.14, T197.46 |
-| T197.21 Heistype og trappegang | T197.26, T197.28 |
+| T197.21 Heistype og heisgrube | – (delt 2026-12-14) |
+| T197.70 Fundamentering av trappegangen | T197.26, T197.28 (løst) |
+| T197.72 Lastene fra heisen i gruben, T197.73 Kravene i TEK17 til heis | – (T197.21 er løst) |
+| T197.71 Spørsmålene om heisen | T197.72, T197.73 |
+| T197.74 Plassering av prøvehullet, T197.75 Arkeologisk nytte av prøvehullet | – (kan startes nå) |
+| T197.76 Snittegninger til forslaget til Riksantikvaren | T197.74, byggherrens avklaring av «20 cm», bildene fra 14.12 |
+| T197.77 Tegning av forståelsen av trapperommet, til kommentar | – (haster: hindrer regning i T197.70) |
 | T197.22 Oppstempling | T197.18, T197.19 |
 | T197.23 Understøping | T197.11, T197.28 |
 | T197.24 Delevegger bærende | T197.19 |
@@ -6125,17 +6163,19 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.38 Rettinger i ISY | T197.19 |
 | T197.06, resten: K-306 heisgrube | T197.19, T197.21 |
 | T197.06, resten: K-307 endeparti av muren | T197.28 |
-| T197.06, resten: K-308 trapperom | T197.21, T197.26, T197.28 |
+| T197.06, resten: K-308 trapperom | T197.70, T197.26, T197.28 |
 | T197.06, resten: K-600 rigg og rekkefølge | T197.22, T197.23 |
 | T197.07–T197.09 sluttleveransene | alle over (og S27) |
 | T197.63 Kristians mål av søylefundamentene (løst 2026-12-09) | – |
 | T197.64 Fotokontroll av murfoten (løst 2026-12-11) | T197.28 (løst). Ingen fot er synlig, og estimatene står. Funnene står som merknader på T197.20, T197.23, T197.41 og T197.65 |
 | T197.69 Grunnlaget rettet etter fotokontrollen av murfoten (løst 2026-12-11) | – (T197.64 er løst). K-401 og K-402 til befaringen 14.12 er rettet |
-| Neste etter 2026-12-10: T197.21 Heistype og trappegang (T197.26 Fundamentenes tilstand er løst 2026-12-10) | T197.26 og T197.28 er løst, T197.43 er avklart med Kristians mål |
+| Neste etter 2026-12-10: T197.21 Heistype og heisgrube, deretter T197.70 Fundamentering av trappegangen (delt 2026-12-14) | T197.26 og T197.28 er løst, T197.43 er avklart med Kristians mål |
 | T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
 | T197.68 Dybden på kantbjelken mot kanalkanten | – (T197.26 er løst). Trykksonderingen gir dybden på fyllet, men oppgaven kan regnes med de tre variantene |
 | Krever andre: T197.36, T197.45, T197.67 (T197.15 og T197.16 er lukket etter S39) | – |
+
+**Utskrift 2026-12-14 (bestilt av byggherren til befaringen):** `prosjektering/kjeller/leveranser/2026-12-14_kjellerplan_utskrift.pdf`, 38 sider. PDF-en er ikke i git. Den har innhold og status på forsiden (utkast, ikke kontrollert av prosjekteringsleder eller RIB), de 16 beskrivelsene i A4 (23 sider, rekkefølgen fra `beskrivelse/README.md`), og 15 tegninger i A3 liggende (K-100, K-101, K-103, K-200, K-201, K-300–K-305, K-500 og K-400–K-402). Fotoinstruksene K-102 og K-104, notatene, beregningene, mengdene og underlaget til befaringen er ikke med. Laget i én kjøring: pandoc og xelatex for beskrivelsen, Pillow for tegningene (K-103 skalert til A3), satt sammen med `pdfunite`. Det finnes ikke noe script. Skal PDF-en lages på nytt, gjøres det på samme måte, eller med et script hvis byggherren ber om det. **Estimat:** ca. 10 min. **Tidsbruk:** 11:17–11:19 (klokkeslett fra `date`).
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
@@ -7249,30 +7289,67 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Merknad 2026-12-11 (fotokontrollen av murfoten):** bildene viser 0,75–1,15 m stein og jord over bunnen av gropa inntil tverrmuren, for det meste steinene langs foten (AN23). De kan brukes til å anslå steinmengden (i dag 5–15 m³) og til å kontrollere gravenivået ved muren (AN22). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
-### T197.21 `[ ]` Heistype og fundamentering av trappegangen
+### T197.21 `[~]` Heistype og heisgrube
 
-**Spørsmål:** Hvilken heistype og grubedybde skal legges til grunn (D11)? Hvordan fundamenteres trappegangen mot nordøst (A9), og hvilket nivå har rommet mot akse 1?
+**Spørsmål:** Hvilken heistype og grubedybde skal legges til grunn (tidligere D11)? Hva betyr valget for graving, oppdrift og plata, og kommer gruben i konflikt med søylen i akse C eller grøftene for tennene?
 
-**Løses av:** prosjektet selv, med beregning og kilder.
+**Delt 2026-12-14:** oppgaven gjaldt før både heisen og trappegangen. Fundamenteringen av trappegangen er skilt ut som egen deloppgave (T197.70), på bestilling fra byggherren.
 
-**Avgjøres av:** byggherren velger heistype etter prosjektets vurdering. Trappegangen prosjekteres av prosjektet (S39).
+**Løses av:** prosjektet selv, med datablad fra leverandørene og beregning.
 
-**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): Heistypen er ikke valgt. Han vil trolig foreslå en heis med lav grube (0,3–0,5 m), slik grunnlaget antar. Trappegangen regnes og tegnes av prosjektet. Bankettene fra 1983 under rommet kan trolig bære plata.
+**Avgjøres av:** byggherren velger heistype etter prosjektets vurdering. Det er ingen leverandør for heisen (byggherren 2026-12-14). Spørsmål som må avklares med en leverandør, føres under «Spørsmål til leverandør» i denne oppgaven, så de kan besvares.
 
-**Grunnlaget bruker til deloppgaven er løst:** AN10 (lav grube 0,5 m), AN54–AN56.
+**Forventet resultat** (vurdert 2026-12-03, ikke bekreftet): heis med lav grube (0,3–0,5 m), slik grunnlaget antar.
 
-**Hvis resultatet blir et annet:** En dypere grube gir bunn ca. −0,3, mer oppdrift og konflikt med søylen i akse C. Et annet nivå på rommet mot akse 1 kan trekke det inn i karet.
+**Grunnlaget bruker til deloppgaven er løst:** AN10 (lav grube 0,5 m).
 
-**Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
+**Hvis resultatet blir et annet:** en dypere grube gir bunn ca. −0,3, mer oppdrift og konflikt med søylen i akse C. Det gir også mer graving i masser som ikke er undersøkt (dispensasjonssøknaden til Riksantikvaren).
 
-**Status:** ikke startet.
+**Pumpekummen** er ikke med. Det tidligere punktet D11 sa at heisgrube og pumpekum er «fast post i malene». Malene har bare «Fundament for heisgrube». Pumpekummen er grunnlagets egen løsning (avløp, R-01), etter at Kristian tok opp «brønn og lensepumpe» i statusmøtet 24.11. D11 rettes i denne oppgaven.
 
-**Kobling:** Avhenger av: T197.26, T197.28. Leverer til detaljene av heisgruben (K-306) og trapperommet (K-308) i T197.06.
+**Ferdig når:** alternativene er hentet fra datablad, konsekvensene er regnet, anbefalingen er ført i `avklaringer.md`, grunnlaget er rettet (AN10, mengdene, K-101), og spørsmålene til leverandør står i oppgaven. Byggherrens valg kan komme etterpå. Grunnlaget bruker anbefalingen til valget er tatt.
 
-**Berørte filer:** `beskrivelse/V-04_trappegang.md`, `mengder.md` (V-04, P-01), K-101
+**Estimat:** 20–30 min, pluss ca. 5–10 min for å rette grunnlaget (gitt i chatten 2026-12-14).
 
+**Status:** gjenåpnet 2026-12-14 for research før tilbud (se «Research før tilbud» under). Den første runden ble ferdig 2026-12-14. Byggherrens valg av heistype gjenstår, og grunnlaget bygger på anbefalingen til valget er tatt. Arbeidet ble gjort før befaringen med Riksantikvaren og revideres etter tilbakemeldingen derfra (byggherren 2026-12-14).
 
-**Merknad 2026-12-11 (fundamentene mot kanalen):** fundamentene mot kanalen forsterkes med en armert plate i hele landkaret, fra muren til kanalkanten og fra langvegg til langvegg (`notat_fundamenter_kanal.md`, AN86). Trappegangen mot nordøst står i landkaret og har i dag egen plate og utstøping (V-04). Det skal vurderes om trappegangen kan stå på plata i landkaret, og hvordan de to platene skjøtes. Egenvekten av begge er med i lastkjeden hver for seg.
+**Løsning (2026-12-14):** `prosjektering/kjeller/notat_heis.md`. Tallene står der.
+- **Tre typer heis er sammenlignet ut fra leverandørenes datablad (K140–K142):** vanlig personheis med grube på 1 000–1 050 mm, personheis med lav grube på 450 mm, og plattformheis med grube på 50 mm. Lav grube er typeprøvd for nye heiser i eksisterende bygg, ifølge leverandøren.
+- **Anbefaling (rettet 2026-12-14):** personheis med lav grube, 1 000 kg, kabin 1100 × 2100 (TEK17). Grunnlaget beholder 0,5 m (AN10). Vanlig grube frarådes, fordi den gir bunn ca. −0,15 til −0,20, ca. 1 m under middel høyvann, og mer graving i masser som Riksantikvaren skal vurdere. ~~Plattformheis er et alternativ hvis bruken tillater det.~~ Plattformheis er ikke tillatt (TEK17).
+- **Nytt funn (rettet 2026-12-14):** ~~sjakta i grunnlaget (ca. 2,2 × 1,9 m innvendig) gir plass til kabin 1100 × 1400 eller 1600 × 1400, men ikke til 1100 × 2100.~~ Heisrommet i E-16 er ca. 2,45 × 2,38 m innvendig og gir plass til kabin 1100 × 2100, som TEK17 krever (T197.73). Søylene B-7 og C-7 står langs hver sin side av gruben, og to av tennene mot glidning går under gruben. Med lav grube virker gruben selv som tann på det stykket.
+- **Grunnlaget:** AN10 er vurdert og beholdt. D11 er rettet: pumpekummen sto som om den var hentet fra malene, men er grunnlagets egen løsning. Beslutningsloggen og README er oppdatert, og kildene K140–K142 er ført. Mengdene og K-101 er ikke endret, fordi grunnlaget beholder 0,5 m.
+
+**Spørsmål til leverandør** (revidert 2026-12-14, se spørsmålene om heisen i T197.71; det er ingen leverandør ennå). Begrunnelsene under («hvorfor ikke selv») ble svekket etter en ny vurdering samme dag. Det meste kan finnes med research, og bare den bindende bekreftelsen for et bestemt produkt hører til leverandøren (se «Research før tilbud»):
+1. Kan heis med lav grube (ca. 450 mm) brukes i dette eksisterende bygget, og hvilke vilkår gjelder for sikkerhetsrommet i gruben og over kabinen? *Hvorfor ikke selv:* kravene står i EN 81-20 og EN 81-21, som ikke er fritt tilgjengelige, og svaret avhenger av produktet.
+2. Hvilke laster går på bunnen av gruben (buffere, støt) og på veggene og etasjeskillet (føringsskinner)? *Hvorfor ikke selv:* leverandørene publiserer dem ikke (T197.72). Overslaget er ca. 40 kN per buffer, og det hindrer ikke grunnlaget.
+3. Hvilke krav gjelder for tetthet og vann i gruben, og kreves det sluk eller pumpesump i gruben? Innvendig bunn ligger på ca. +1,25, under høyeste astronomiske tidevann (+1,71). *Hvorfor ikke selv:* kravene står i EN 81-20, og leverandøren har egne krav.
+
+**Ingen spørsmål til SAAHA:** kabinstørrelsen (minst 1,1 × 2,1 m) og at plattformheis ikke er tillatt, følger av TEK17 § 12-3 (T197.73). Anbefalingen er rettet til personheis med lav grube, 1 000 kg, kabin 1100 × 2100.
+
+**Research før tilbud (lagt til 2026-12-14, ikke startet):** de tre spørsmålene over skal ikke sendes til en leverandør nå. Prosjektet er i planleggingsfasen, og planleggingen skal blant annet brukes til å be om tilbud fra heisleverandører senere. Grunnlaget og tilbudsforespørselen trenger svar på et nivå som research kan gi. Det bindende svaret kommer i tilbudet. Det de tre spørsmålene står igjen med etter researchen, går inn i tilbudsforespørselen (anbudsgrunnlaget, T197.07).
+
+1. **Lav grube i dette bygget, og vilkårene for sikkerhetsrommet.** *Tas først, fordi det kan endre anbefalingen.*
+   - *Hvordan:* finne åpne annenhåndskilder om EN 81-21, som veiledninger fra leverandører, bransjeforeninger og heisrådgivere, og det som gjelder i Norge (DSB og forskriften om heis). Sjekke hvilke vilkår som gjelder for å bruke EN 81-21, særlig om standarden bare gjelder der bygget gjør det umulig å oppfylle EN 81-20. Her *kan* vi grave dypere, det koster bare. Vurdere om arkeologiske hensyn, tidevannet og grunnvannet er en god nok begrunnelse. Finne hvilke tiltak som erstatter det fulle sikkerhetsrommet.
+   - *Hva research gir:* et begrunnet svar på om lav grube er en realistisk forutsetning for grunnlaget, og hvilke vilkår tilbudsforespørselen må stille.
+   - *Begrensning mot et bindende tilbud:* standarden kan ikke leses eller siteres ordrett, og annenhåndskilder kan ta feil eller gjelde en eldre utgave. Om et bestemt produkt oppfyller kravene i akkurat denne sjakta, avgjør leverandøren i sin samsvarsvurdering, og den kan ikke erstattes. Funnene merkes som annenhåndskilde.
+2. **Laster i gruben (buffere, støt) og på veggene og etasjeskillet (føringsskinner).**
+   - *Hvordan:* lese planleggingsdata fra flere leverandører enn KONE og TK Elevator (Otis, Schindler, Orona og andre), og åpne kilder som viser hvordan bufferlasten regnes ut. Erstatte overslaget på ca. 40 kN med et spenn av typiske verdier med kilde.
+   - *Hva research gir:* typiske verdier for 1 000 kg og 1,0 m/s, godt nok til grunnlaget, fordi lastene er små mot søylelastene.
+   - *Begrensning mot et bindende tilbud:* de nøyaktige lastene avhenger av produktet (vekt på kabin og motvekt, type buffer). Planleggingsverktøyene som gir tegninger med laster, krever registrering og interaktiv bruk, og kan ikke brukes i denne arbeidsformen. RIB kontrollerer plata med leverandørens tegninger i detaljen av heisgruben (K-306).
+3. **Vann i gruben, og om det kreves sluk eller pumpesump.**
+   - *Hvordan:* lese leverandørenes krav til bygningsarbeidene («builder's work», ofte publisert som PDF) og åpne veiledninger om gruben: tetthet, sluk, pumpe og tilbakeslag.
+   - *Hva research gir:* de generelle kravene, så heisgruben kan prosjekteres som en del av det vanntette karet, med eller uten pumpesump. Det henger sammen med pumpekummen (R-01).
+   - *Begrensning mot et bindende tilbud:* de særlige kravene til den valgte leverandøren, og detaljene om hvordan gruben kobles til pumpekummen.
+
+**Estimat for researchen:** ca. 20–30 min, med spørsmål 1 først. Startes bare på instruksjon fra byggherren.
+
+**Tidsbruk:** 10:49–10:54 (klokkeslett fra `date`). Det er under estimatet på 25–40 min. Ingen avbrudd.
+
+**Merknad 2026-12-14 (spørsmålene):** byggherren ba om en begrunnelse for hvert spørsmål. Spørsmål 4 og 5 kan prosjektet finne selv, og spørsmål 2, 6 og 7 delvis. Oppfølgingen er skilt ut i tre deloppgaver: spørsmålene (T197.71), lastene i gruben (T197.72) og kravene i TEK17 (T197.73). Spørsmålslista over gjelder til de er løst. Spørsmålet om pumpekummen ble besvart i chatten før start.
+
+**Kobling:** Leverer til detaljen av heisgruben (K-306) i T197.06. Henger sammen med T197.70 (trappegangen) og T153 (dispensasjonssøknaden).
+
+**Berørte filer:** `prosjektering/kjeller/notat_heis.md` (ny), `prosjektering/kjeller/antakelser.md` (AN10), `prosjektering/kjeller/avklaringer.md` (D11, beslutningsloggen), `prosjektering/kjeller/kilder.md` (K140–K142), `prosjektering/kjeller/README.md` (notatene, kildene)
 
 ---
 
@@ -9243,9 +9320,266 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 ---
 
+### T197.70 `[~]` Fundamentering av trappegangen
+
+**Spørsmål:** Hvordan fundamenteres trappegangen mot nordøst (tidligere A9), og hvilket nivå har rommet mot akse 1 (AN55)? Kan trappegangen stå på plata i landkaret, og hvordan skjøtes platene?
+
+**Bakgrunn:** skilt ut fra heistype og heisgrube 2026-12-14, på bestilling fra byggherren. Trapperommet (27,8 m²) ligger utenfor muren i landkaret. Det er en del av karet opp til +3,20, med plate 0,70 m og underkant +1,00, og med ca. 0,55 m utstøping ned til terrenget (AN54, AN56, V-04). IFC «eksisterende» viser stripefundamenter fra 1983 under rommet med topp ca. +1,05–1,35 «i modellens høydesystem». Det er over underkanten av plata, så høydesystemet må kontrolleres først.
+
+**Merknad 2026-12-11 (fundamentene mot kanalen, flyttet hit fra heistype og heisgrube):** fundamentene mot kanalen forsterkes med en armert plate i hele landkaret, fra muren til kanalkanten og fra langvegg til langvegg (`notat_fundamenter_kanal.md`, AN86). Trappegangen mot nordøst står i landkaret og har i dag egen plate og utstøping (V-04). Det skal vurderes om trappegangen kan stå på plata i landkaret, og hvordan de to platene skjøtes. Egenvekten av begge er med i lastkjeden hver for seg.
+
+**Løses av:** prosjektet selv, med beregning og kilder (S39).
+
+**Plan:** (1) geometri og høyder fra IFC (`beregninger/vanger_ifc.json`) og E-23, (2) valg av oppbygging (plata i landkaret under, utstøping, karplate), (3) beregning med script og inndatafil: oppdrift ved +3,20, grunntrykk på plata i landkaret, forskjell i setning mot karet innenfor muren, og kontroll av at trappegangen er med i stabiliteten mot kanalen, (4) nivået på rommet mot akse 1 fra SAAHAs tegninger, ellers spørsmål til SAAHA.
+
+**Ferdig når:** resultatet er regnet, ført i `avklaringer.md` og i notatet, V-04 og mengdene er rettet, og AN54–AN56 har status «bekreftet» eller «erstattet».
+
+**Estimat:** 40–60 min, pluss ca. 10 min for å rette grunnlaget (gitt i chatten 2026-12-14). **Revidert før start 2026-12-15:** 60–80 min totalt, fordi setningsforskjellen og en mulig ny kjøring av stabiliteten kommer i tillegg.
+
+**Status:** under arbeid fra 2026-12-15 08:44 (klokkeslett fra `date`). Planen er godkjent av byggherren («Sett igang»). **Stanset 08:50 for en beslutning:** setningsforskjellen ble stor, og planen sa at arbeidet skulle stanses og byggherren spørres i så fall.
+
+**Mellomresultat 2026-12-15** (`scripts/kjeller_trappegang.py`, `beregninger/trappegang.json`, `beregninger/trappegang_resultat.json`). Grunnlaget og notatene er ikke rettet ennå.
+- **Utstøpingen** mellom plata i landkaret (0,3 m på terrenget) og karplata (underkant +1,00) blir 0,1–0,7 m, med 0,4 m og ca. 11 m³ ved terrenget +0,3. V-04 har i dag ca. 15 m³.
+- **Vangene** (IFC, ±0,1 m): i trapperommet stikker vangen i akse E opp til ca. 0,14 m inn i karplata (ca. 0,1 m³). **Nytt funn:** i utvidelsen i E–G, som er en del av hovedplata, stikker vangen i akse E 0,4–0,5 m og vangen i akse F 0,1–0,2 m over bunnen av renseskiktet (+0,85). Det er til sammen ca. 0,8–1,1 m³ som må pigges bort eller støpes inn. Grunnlaget har ikke tatt med dette.
+- **Oppdrift** ved +3,20: forholdet er 1,19 når karplata alene er tett (karplate, vegger og trapp), og 1,36–1,52 når alt er støpt sammen ned til plata i landkaret. Kravet er oppfylt.
+- **Grunntrykket** i bruddgrense er 117–138 kPa. Utnyttelsen er 0,55–0,64 for «Fyll, svak» med egenvekten fra bygget rundt, og 0,93–1,09 med bare plata rundt (strengeste tilfelle). Det holder, men inndataene til fundamentene mot kanalen trekker i dag ut trappegangen med begrunnelsen at den «får egen plate … og står ikke på vangene». Det er ikke lenger riktig.
+- **Setningene** (faktisk last, leira 2–5 MPa, fyllet til −0,5/−1,5/−3,0):
+  - Med trapperommet: karet ved muren 22–65 mm, utvidelsen 35–110 mm, trapperommet ved døra 39–122 mm, midt i trapperommet 42–138 mm. Forskjellen fra karet til trapperommet ved døra er 17–57 mm over 5,4 m (ca. 1/95), og til utvidelsen 13–45 mm over 4,7 m (ca. 1/104).
+  - Uten den lokale lasten fra trapperommet: forskjellen er 5–15 mm (ca. 1/360).
+  - **Årsaken er at trapperommet er tungt:** ca. 39 kPa egenvekt (plate 0,70 m, utstøping, tosidige vegger), mot ca. 5,6 kPa som er smurt ut over landkaret i lastkjeden. Det gir en ekstra lokal last på ca. 34 kPa.
+- **Mulige løsninger** (lagt fram for byggherren): (A) bevegelsesfuge mellom karet og trapperommet, (B) lettere trapperom (tynnere karplate ned mot det oppdriften krever, og lettfyll i stedet for utstøping), (C) trapperommet utenfor karet med vanntett dør mot kjelleren, (D) forbelastning før skjøten lukkes, (E) peler. Se chatten 2026-12-15.
+
+**Tidsbruk så langt:** 08:44–08:50 (klokkeslett fra `date`).
+
+**Skisser for beslutningen (2026-12-15, bestilt av byggherren):** `scripts/kjeller_trappegang_figur.py` (ny, lagt inn i `build_figures.py`) lager tre ark i `prosjektering/kjeller/beregninger/`. De er ikke i git.
+- `trappegang_iso`: isometrisk, sett fra nordvest, med høyden overdrevet 2×. Matplotlibs 3D-modul sorterte boksene feil, så arket bruker en egen projeksjon med malerens metode.
+- `trappegang_riss`: plan, snitt langs sett fra Fjordgata 32 og snitt tvers sett fra Nidelva.
+- `trappegang_problem`: setningene med og uten trapperommet, og alternativene A–E med det som er problematisk ved hver.
+
+Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:56–11:02 (klokkeslett fra `date`). Venter på at byggherren velger alternativ.
+
+**Feil i grunnlaget funnet 2026-12-15 (byggherren spurte om trapperommet ligger høyere enn kjelleren):** grunnlaget (V-04, AN54, 2026-12-03) har hele trapperommet, 27,8 m², med gulv på +1,70 som en del av karet. Det ble lest ut av planen E-16 alene. Andre kilder viser at trapperommet har to høyder:
+- Statusmøtet 20.10, post 02 (K90): trapperommet «har to internhøyder. Nedre del krever at natursteinsmuren plukkes ned i trappsonen.»
+- IFC «standard» (kontor, 2023) har et dekke på +2,80–2,95 over hele landkaret (u 0–17,6, v 19–32,6) og en dør (FD) i murlinja ved u 15,0–16,6 med terskel ca. +2,95. IFC fase 1 (2025) har et dekke på +2,80–2,95 nettopp i trappehjørnet (u 12,8–17,6, v 22,1–32,2). Begge modellene er eldre enn minilageret (E-16, 2026), så de støtter tolkningen, men beviser den ikke. Uttrekket er gjort med et engangsscript i scratchpad.
+- Byggherren på befaringen 14.12: inngang fra brygga til en trappesone og et lavt lager, «under stormflo med 10–20 cm», altså ca. +3,0.
+
+**Følge:** trolig ligger bare den nedre delen (foten av trappa og døra mot kjelleren, ved muren og utvidelsen) på +1,70 i karet, mens resten ligger på ca. +3,0 (krypkjellernivået). Da blir trapperommet mye lettere, og setningsproblemet og alternativene A–E må vurderes på nytt. Mellomresultatet og skissene bygger på den feilaktige forutsetningen. AN54 og AN55 må revideres. Hvor nedre del slutter, må leses av E-16 eller avklares med SAAHA.
+
+**Kobling:** Avhenger av: T197.26, T197.28 (løst). Leverer til detaljen av trapperommet (K-308) i T197.06. Henger sammen med T197.21 (heisen), T197.68 (kanalkanten) og T197.52 (stabiliteten).
+
+**Berørte filer:** `beskrivelse/V-04_trappegang.md`, `mengder.md` (V-04), `antakelser.md` (AN54–AN56), `avklaringer.md`, nytt notat om heisen og trappegangen, nytt script og inndatafil i `beregninger/`
+
+---
+
+### T197.71 `[x]` Spørsmålene om heisen: stryke det prosjektet kan finne selv, og begrunne resten
+
+**Bakgrunn:** heistype og heisgrube (T197.21) har fem spørsmål til en heisleverandør og to til SAAHA eller byggherren. Ingen av dem sier hvorfor prosjektet ikke kan finne svaret selv, slik arbeidsmåten for oppfølgingsoppgavene krever. Byggherren ba 2026-12-14 om en vurdering av hvert spørsmål. Konklusjonen i chatten var:
+- **Spørsmål 4 (høyde over øverste stopp) og 5 (sjaktmål):** kan finnes i kildene som allerede er brukt (K140). De strykes som spørsmål. Målene bekreftes uansett i tilbudet når en leverandør er valgt.
+- **Spørsmål 1 (lav grube i eksisterende bygg, sikkerhetsrommet) og 3 (vann, sluk og pumpesump i gruben):** blir stående som spørsmål til leverandør. Begrunnelse: kravene står i EN 81-20 og EN 81-21, som ikke er fritt tilgjengelige, og svaret avhenger av produktet.
+- **Spørsmål 2 (laster i gruben):** avventer lastene fra planleggingsguidene (T197.72).
+- **Spørsmål 6 og 7 (kabinstørrelse og plattformheis):** avventer kravene i TEK17 (T197.73). Det som står igjen etter det, er spørsmål til byggherren om bruken.
+
+**Løses av:** prosjektet selv.
+
+**Ferdig når:** spørsmålslista i heistype og heisgrube og i `prosjektering/kjeller/notat_heis.md` er rettet, med begrunnelse for hvert spørsmål som blir stående.
+
+**Estimat:** ca. 5 min, etter T197.72 og T197.73.
+
+**Status:** ferdig 2026-12-14. Opprettet 2026-12-14 på bestilling fra byggherren («opprett oppgavene, ikke løs noe enda»). Løst samme dag («løs det du kan av heisgrubespørsmålene»).
+
+**Løsning:** spørsmålslista i `notat_heis.md` og i heistype og heisgrube er rettet. Tre spørsmål til leverandør står igjen, hvert med begrunnelse: (1) lav grube i dette bygget og vilkårene for sikkerhetsrommet, (2) lastene i gruben, og (3) vann, sluk og pumpesump i gruben. Begrunnelsen for 1 og 3 er at kravene står i EN 81-20 og EN 81-21, som ikke er fritt tilgjengelige, og at svaret avhenger av produktet. Begrunnelsen for 2 er at leverandørene ikke publiserer lastene (lastene i gruben, T197.72). Strøket: høyden over øverste stopp og sjaktmålene (står i K140), og kabinstørrelse og plattformheis (besvart av TEK17, T197.73). Det er ingen spørsmål igjen til SAAHA eller byggherren, bortsett fra valget mellom lav og vanlig grube.
+
+**Tidsbruk:** inngår i 11:29–11:30 (klokkeslett fra `date`).
+
+**Kobling:** T197.21 (heistype og heisgrube), T197.72, T197.73.
+
+**Berørte filer:** `TASKS.md` (heistype og heisgrube), `prosjektering/kjeller/notat_heis.md`
+
+---
+
+### T197.72 `[x]` Lastene fra heisen i gruben fra leverandørenes planleggingsguider
+
+**Spørsmål:** Hvilke laster går typisk fra en personheis med lav grube på bunnen av gruben (buffere, støt) og på veggene og etasjeskillet (føringsskinner), for 630–1 000 kg?
+
+**Hvorfor prosjektet kan finne det selv:** planleggingsguidene fra leverandørene oppgir ofte reaksjonskreftene. Søket 2026-12-14 fant blant annet KONEs planleggingsguide for MonoSpace 500 (finsk og engelsk PDF). De er ikke lest. Bare hvis guidene ikke oppgir lastene, blir det et spørsmål til leverandør (spørsmål 2 i heistype og heisgrube).
+
+**Løses av:** prosjektet selv. Guidene hentes med curl og leses. Verdiene føres som typiske verdier med kilde, og den endelige lasten bekreftes i tilbudet fra en leverandør.
+
+**Ferdig når:** lastene er ført i `prosjektering/kjeller/notat_heis.md` med kilde (ny K-ID i `kilder.md`), eller det er slått fast at guidene ikke har dem.
+
+**Estimat:** 10–15 min.
+
+**Status:** ferdig 2026-12-14.
+
+**Løsning:** guidene oppgir ikke lastene. Planleggingsguidene fra KONE for MonoSpace 500 (finsk og engelsk) og MonoSpace 4 DX, og planleggingssidene for EOX fra TK Elevator, gir grubehøyde og sjaktmål, men ingen laster i gruben (K143, ny K-ID). Ifølge diskusjoner mellom konstruktører kommer lastene i leverandørens tegninger for den bestilte heisen. Det er ikke brukt som kilde. `notat_heis.md` har et nytt avsnitt, «Laster fra heisen i gruben», med et overslag på ca. 40 kN per buffer (kabin og last ca. 2 × 1 000 kg, 100 % tillegg for støt). Det er lite mot en dimensjonerende søylelast på ca. 620 kN, så plata blir ikke dimensjonert av heisen. Spørsmål 2 til leverandør blir derfor stående, men det hindrer ikke grunnlaget. RIB kontrollerer de endelige lastene i detaljen av heisgruben (K-306).
+
+**Tidsbruk:** 11:25–11:27 (klokkeslett fra `date`), under estimatet på 10–15 min.
+
+**Kobling:** T197.21 (heistype og heisgrube), T197.71 (spørsmålene). Lastene brukes i detaljen av heisgruben (K-306) og i kontrollen av plata.
+
+**Berørte filer:** `prosjektering/kjeller/notat_heis.md` (nytt avsnitt), `prosjektering/kjeller/kilder.md` (K143), `prosjektering/kjeller/README.md` (K1–K143)
+
+---
+
+### T197.73 `[x]` Kravene i TEK17 til heis og kabinstørrelse, og om plattformheis er nok
+
+**Spørsmål:** Krever TEK17 heis i dette bygget, og i så fall hvor stor kabin? Kan en plattformheis oppfylle kravet? Det avgjør om sjakta i grunnlaget (ca. 2,2 × 1,9 m innvendig) er stor nok. Kabin 1100 × 2100 får ikke plass.
+
+**Hvorfor prosjektet kan finne det selv:** TEK17 er fritt tilgjengelig på Lovdata. Hva bruken trenger utover kravene, for eksempel traller eller båre, kan ikke regnes ut. Det blir et spørsmål til byggherren.
+
+**Løses av:** prosjektet selv. Paragrafene lastes ned ordrett med `/last-ned-paragraf` til `bakgrunn/lovverk/` før de siteres (arbeidsregelen om lovparagrafer). Kildene er TEK17 og eventuelt veiledningen fra DiBK.
+
+**Ferdig når:** kravet er funnet og sitert ordrett, konsekvensen for kabin og sjakt er ført i `prosjektering/kjeller/notat_heis.md`, og spørsmålet til byggherren om bruken er formulert.
+
+**Estimat:** 10–15 min.
+
+**Status:** ferdig 2026-12-14.
+
+**Løsning:** TEK17 § 12-3 og § 6-1 er lastet ned ordrett med curl fra Lovdata til `bakgrunn/lovverk/tek17_12-3_krav_om_heis.md` og `bakgrunn/lovverk/tek17_6-1_etasjeantall.md`. Paragraf 12-2 gjelder boenheter og er ikke lagret.
+- § 12-3 første ledd krever heis i byggverk for publikum og i arbeidsbygninger med to etasjer eller flere. Bokstav a krever minst én heisstol på 1,1 × 2,1 m i byggverk med tre etasjer eller flere. Løfteplattform kan bare erstatte heis i byggverk med inntil tre etasjer og liten persontrafikk.
+- Fjerde ledd sier at unntakene i § 6-1 bokstav a til c ikke gjelder når etasjetallet for krav om heis regnes ut, så kjelleren teller med. Bygget har planer fra −1 til 5. etasje. **Konklusjon: heisstol på minst 1,1 × 2,1 m, og plattformheis er ikke tillatt.**
+- **Retting:** første utgave av notatet sa at sjakta er ca. 2,2 × 1,9 m innvendig, og at kabin 1100 × 2100 ikke får plass. Det var feil. Graveplanen bruker heisrommets innvendige mål. Målt mot aksene på E-16 er heisrommet ca. 2,45 × 2,38 m (6,1 m²), og kabin 1100 × 2100 får plass med døra i nisje eller delvis i sjakta (sjakt 1 600 × 2 380–2 460 mm, K140). Med vegger blir utgravingen ca. 2,95 × 2,9 m, ca. 3,8 m³ med lav grube mot 3,2 m³ i graveplanen. Graveplanen rettes når heisgruben tegnes (K-306).
+- Plan- og bygningsloven § 31-4 (allerede lastet ned) gir kommunen adgang til unntak for eksisterende byggverk. Grunnlaget forutsetter ikke noe unntak.
+- Rettet: `notat_heis.md` (nye avsnitt «Kravene i TEK17» og «Plassen i sjakta», ny anbefaling), AN10, beslutningsloggen (ny rad, den forrige var feil om plassen og plattformheisen) og README.
+
+**Tidsbruk:** 11:27–11:30 (klokkeslett fra `date`), under estimatet på 10–15 min.
+
+**Kobling:** T197.21 (heistype og heisgrube), T197.71 (spørsmålene). Kan endre utgravingen for heisgruben (graveomfanget og dispensasjonssøknaden til Riksantikvaren).
+
+**Berørte filer:** `bakgrunn/lovverk/tek17_12-3_krav_om_heis.md` (ny), `bakgrunn/lovverk/tek17_6-1_etasjeantall.md` (ny), `prosjektering/kjeller/notat_heis.md`, `prosjektering/kjeller/antakelser.md` (AN10), `prosjektering/kjeller/avklaringer.md`, `prosjektering/kjeller/README.md`
+
+---
+
+### T197.74 `[ ]` Plassering av prøvehullet for grunnundersøkelsen
+
+**Bakgrunn:** trykksonderingen (T197.45) og prøvehullet (T197.41) trenger et sted. Det enkleste er rett under åpningen i dekket mellom kjelleren og 1. etasje. Da kan riggen stå over hullet i 1. etasje, eventuelt med forsterkning av dekket, siden riggen er tung (statusmøtet og befaringen 14.12). På befaringen 14.12 nevnte Riksantikvaren at de muligens vil ha et prøvehull nærmere natursteinsmuren (`referat/2026-12-14_befaring_riksantikvaren.md`). Det ble drøftet ett til tre hull.
+
+**Spørsmål:** hvor gir hullet mest kunnskap, særlig om leira under fyllet, og hvor er det praktisk mulig?
+
+**Kriterier som skal vurderes for hvert mulige sted:**
+- *Hva vi lærer:* dybden til laggrensen mellom fyll og leire og fastheten i leira. Det avgjør den globale stabiliteten mot kanalen (`notat_glidning.md`), bæreevnen og setningene (`notat_baereevne.md`) og dybden på kantbjelken (T197.68). Også grunnvannet og om stedet er representativt for arealet under karet eller i landkaret.
+- *Praktisk:* hvor riggen kan stå, adkomst, bæreevnen til dekket og behov for forsterkning, høyden til bjelkene (ca. 2,5 m), og avstanden til muren, nabobygget og fundamentene.
+- *Kulturminner:* graving og boring gjennom massene. Hva Riksantikvaren har sagt, og om stedet uansett ligger innenfor graveomfanget.
+
+**Mulige steder:** under åpningen i dekket, nær natursteinsmuren innenfor, i landkaret mot kanalkanten, og hjørnet mot Fjordgata og Fjordgata 28 der prøvehullet var planlagt. Kanskje to punkter, for eksempel ett under karet og ett i landkaret.
+
+**Løses av:** prosjektet. Plasseringen av åpningen i dekket hentes fra tegningene og befaringen. Kristian kjenner riggen og dekket. Riksantikvaren må godta stedet (forslaget, T197.76).
+
+**Ferdig når:** stedene er vurdert mot kriteriene i et kort notat eller avsnitt med anbefaling, og anbefalingen er ført i beslutningsloggen.
+
+**Estimat:** 20–30 min.
+
+**Status:** ikke startet. Opprettet 2026-12-15 på bestilling fra byggherren.
+
+**Kobling:** T197.45 (trykksonderingen), T197.41 (prøvehullet), T197.75 (arkeologisk nytte), T197.76 (snittene til forslaget), T197.68 (kantbjelken), T154 (befaringen).
+
+**Berørte filer:** `prosjektering/kjeller/` (notat eller avsnitt), `prosjektering/kjeller/avklaringer.md`
+
+---
+
+### T197.75 `[ ]` Kan prøvehullet gi kunnskap om arkeologien? (research)
+
+**Spørsmål:** kan prøvehullet eller boringen brukes til mer enn geotekniske undersøkelser? Kan vi lære noe om arkeologien, og hvordan?
+
+**Research skal svare på:**
+- Hvilke metoder gir arkeologisk informasjon fra et hull eller en boring: prøvestikk, kjerneboring med prøveserie, og hva trykksondering *ikke* gir (ingen prøver). Lagdeling (stratigrafi), kulturlag, datering (for eksempel C14 og makrofossiler), og om kulturlagene er bevart (vannmetning).
+- Hva Riksantikvaren og NIKU vanligvis gjør i middelalderbyen Trondheim. Om det finnes veiledere for undersøkelse og overvåking av kulturlag, og hva de krever (standarden for overvåking av kulturlag er ikke fritt tilgjengelig, så annenhåndskilder merkes som det).
+- Om en kombinasjon av geoteknikk og arkeologi i samme hull kan gi Riksantikvaren et bedre grunnlag for dispensasjonen, eller redusere omfanget av en arkeologisk undersøkelse etter § 10.
+- Hvordan det kan foreslås for Riksantikvaren: hvem som tar og vurderer prøvene, hva det koster, og om det må gjøres av eller under tilsyn av arkeolog.
+
+**Begrensning:** svaret er et grunnlag for forslaget. Hva som kreves, avgjør Riksantikvaren. Lovparagrafer siteres bare etter ordrett nedlasting (`/last-ned-paragraf`).
+
+**Ferdig når:** funnene er ført med kilder, med en anbefaling om hva prøvehullet kan brukes til, og hvordan det foreslås for Riksantikvaren.
+
+**Estimat:** 20–30 min.
+
+**Status:** ikke startet. Opprettet 2026-12-15 på bestilling fra byggherren.
+
+**Kobling:** T197.74 (plasseringen), T197.41 (prøvehullet), T197.45 (trykksonderingen), T153 (dispensasjonssøknaden), T197.76 (forslaget).
+
+**Berørte filer:** `prosjektering/kjeller/` (notat), `prosjektering/kjeller/kilder.md`
+
+---
+
+### T197.76 `[ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
+
+**Bakgrunn:** etter befaringen 14.12 skal prosjektet sende Riksantikvaren et forslag om hvor det skal graves videre, med bilder og skisser (oppfølgingspunkt 01 i `referat/2026-12-14_befaring_riksantikvaren.md`, frist før jul). **Forslaget eies av prosjektleder, ikke av AI.** Denne oppgaven gjelder bare tegningene som skal gjøre det tydelig hvor vi mener.
+
+**Leveranse:** snitt (langs og tvers) og eventuelt en enkel plan som viser:
+- massene slik de ligger nå (estimert gravenivå, steinene langs muren, dungen)
+- de ca. 20 cm som foreslås fjernet, og hvor
+- det løseste mot muren, skrått ned
+- plasseringen av prøvehullet eller prøvehullene (T197.74)
+- punktene der bildene med tommestokk ble tatt 14.12
+- tilnærmingen med grønt, gult og rødt, der den hører hjemme på tegningen
+
+Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbeholdene. Kotene merkes som estimert til modellen er ferdig (referatet, post 03).
+
+**Avhenger av:**
+- Byggherren avklarer hvilket område «20 cm» gjelder (referatet sier at det er uklart).
+- Plasseringen av prøvehullet (T197.74).
+- Hvor bildene fra 14.12 ligger (Drive eller telefon).
+
+**Løses av:** prosjektet (tegningene). Prosjektleder skriver og sender forslaget.
+
+**Ferdig når:** tegningene er laget, sett på og lagt i `prosjektering/kjeller/tegninger/` med dato og plass i tegningslista. Det lages ikke PDF før byggherren ber om det.
+
+**Estimat:** 30–45 min, når avklaringene er på plass.
+
+**Status:** ikke startet. Opprettet 2026-12-15 på bestilling fra byggherren.
+
+**Kobling:** T197.74 (plasseringen), T197.04 (graveplanen), T154 (befaringen), T153 (dispensasjonssøknaden).
+
+**Berørte filer:** `scripts/kjeller_graveplan.py` eller nytt script, `prosjektering/kjeller/tegninger/`, `prosjektering/kjeller/tegninger/tegningsliste.md`
+
+---
+
+### T197.77 `[~]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
+
+**Bakgrunn:** grunnlaget (V-04, AN54) har hatt hele trapperommet på +1,70. Det viste seg å være feil, og det ble oppdaget først etter beregning og skisser (fundamenteringen av trappegangen, T197.70). Byggherren kan ikke omsette tall i chatten til tekniske tegninger i hodet. Miskommunikasjon om geometri kan derfor føre til alvorlige regnefeil. **Arbeidsmåte (byggherren 2026-12-15):** prosjektet tegner hvordan det forstår geometrien, og stiller spørsmål ved å be byggherren kommentere tegningen. Det regnes ikke før tegningen er bekreftet.
+
+**Leveranse:** ett ark som viser prosjektets forståelse av trapperommet, med tegningen fra SAAHA (E-16) som underlag:
+- planen fra E-16 med prosjektets tolkning lagt oppå: hvilke flater som ligger på +1,70 og ca. +3,0, trappeløpene med retning, dørene og inngangen fra brygga
+- snitt gjennom trapperommet som viser nivåene og trappeløpene
+- hva som er sikkert (avlest) og hva som er usikkert, med nummererte spørsmål (?1, ?2 …) på tegningen
+- til sammenligning: det grunnlaget har lagt til grunn til nå (hele rommet på +1,70)
+
+**Ferdig når:** arket er laget og sett på, byggherren har svart på spørsmålene på tegningen, og svarene er ført i `prosjektering/kjeller/avklaringer.md`. Rettingen av grunnlaget og beregningene gjøres i fundamenteringen av trappegangen (T197.70).
+
+**Kan være påvirket av feilen (kontrolleres når geometrien er bekreftet):** AN54, AN55 og AN56, V-04 og mengdene for V-04, posten for trappegangen i `beregninger/egenvekt_etter.json` (1 188 kN, lagt inn i lastkjeden, og derfor i stabiliteten og setningene), unntaket for trappegangen i `beregninger/fundamenter_kanal.json`, mellomresultatet i `beregninger/trappegang_resultat.json` og skissene for trappegangen.
+
+**Estimat:** 25–35 min. Startet 2026-12-15 11:53 (klokkeslett fra `date`).
+
+**Levert til kommentar (2026-12-15):** `prosjektering/kjeller/beregninger/trappegang_forstaelse.png/.svg`, laget av `scripts/kjeller_trappegang_forstaelse.py` (lagt inn i `build_figures.py`). Arket er ikke i git. Underlaget er E-16 fra SAAHA (`tegninger/`), plassert med kalibreringen i `tegninger_grunnlag.json`.
+- **Plan** med tolkningen oppå. Grønt (sikkert avlest): gulv på +1,70 fra kjellerdøra til foten av den nedre trappa, og den nedre trappa (6 inntrinn og 7 opptrinn, opp mot Nidelva). Oransje (utledet): platået mot Nidelva på ca. +3,0 og den øvre trappa til 1. etasje. Rødt (usikkert): ?1–?5.
+- **Snitt** langs og tvers gjennom den nedre trappa. Snittet tvers viser tolkning A (hele bredden på +1,70) og tolkning B (bare trappa går ned).
+- **Spørsmålene på arket:** ?1 den sørlige delen ved siden av gangen, ?2 flatene ved siden av trappa (A eller B), ?3 kota på platået, ?4 inngangsrommet og inngangen fra brygga, ?5 den tynne streken ved toppen av trappa.
+- Fundamenteringen av trappegangen regnes ikke på nytt før svarene er ført.
+
+**Tidsbruk:** 11:53–11:56 (klokkeslett fra `date`). Venter på svar fra byggherren.
+
+**Revidert 2026-12-15 (byggherren spurte hvorfor ?1 ikke var klart av tegningen):** ?1 og ?2 er løst ved å lese planen etter tegnekonvensjonene. Et nivåsprang tegnes alltid som en kantlinje. Det er ingen kantlinje i den sørlige delen, og den eneste trappa der går opp mot platået. **Hele den sørlige delen av trapperommet, fra kjellerdøra (v 24,12) til toppen av den nedre trappa (v ca. 27,44), ligger på +1,70 i hele bredden.** Den nordlige delen (v ca. 27,44–29,40) er platået, utledet til ca. +3,0. Arket er rettet: planen og snittene viser dette, snittet på tvers har bare én tolkning, og spørsmålene ?3–?5 står igjen (kota på platået, inngangsrommet, og hva den tynne streken ved v 27,44 er).
+- **Årsaken til feilene:** tegningen ble lest etter påskrifter og tall i stedet for etter strekene og konvensjonene (snittplanet, kantlinjer, trappesymboler). Det ga først hele rommet på +1,70, og deretter spørsmål som tegningen allerede svarer på. E-16 er en tegning til rammesøknaden i 1:100 uten koter. Kotene står normalt i snitt, og ingen av snittene går gjennom trapperommet. ?3 og ?4 er derfor reelle hull i tegningsgrunnlaget.
+- **Tidsbruk, revisjonen:** 14:41–14:43 (klokkeslett fra `date`).
+
+**Revidert igjen 2026-12-15 (byggherren pekte på E-25):** ?3–?5 er løst ved å lese tegningene. Arket er nå til bekreftelse, uten spørsmål.
+- **?3:** «Krypkjeller 3,0» på E-25 er en *etasjekote* som gjelder hele krypkjellernivået, på samme måte som «−1. etasje 1,7». Den ble feilaktig lest som en punkthøyde langs snitt A. Platået ligger på +3,0.
+- **?4:** inngangsrommet ligger på +3,0. Det er bare en dør mellom platået og inngangsrommet, ingen trapp eller kantlinje.
+- **?5:** kanten mellom +1,70 og +3,0 går tvers over rommet ved toppen av den nedre trappa. At streken fortsetter gjennom krypkjelleren (+3,0 på begge sider), betyr bare at den der er noe annet.
+- **Tidsbruk:** 14:47–14:48 (klokkeslett fra `date`).
+- **Lærdom:** tegningene skal leses systematisk før byggherren spørres. Det gjelder etasjekotene i snittene, som gjelder hele etasjen, og tegnekonvensjonene i planene (kantlinjer, trappesymboler, snittplan). Byggherren skal ikke måtte kommentere det som allerede står på tegningene.
+
+**Revidert 2026-12-15 (byggherren: hulrom bak trappa slipper inn vann ved springflo):** under platået og under den nedre trappa skal det være massiv betong fra karplata og opp, som en del av karet (byggherren). Snittene er rettet. **Nytt spørsmål ?1 på arket**, som tegningene ikke svarer på: platået (+3,0) ligger under dimensjonerende vannstand (+3,20), og inngangsrommet har dør til brygga på samme nivå. Hvor er karet tett til +3,20: terskel eller flomdør i døra mellom platået og inngangsrommet, i døra mot brygga, eller noe annet? **Merk til beregningen:** betongen under platået gjør den nordlige delen tung (anslagsvis 5,26 × 1,96 × 2,0 m, ca. 20 m³, ikke regnet). Det kommer i fundamenteringen av trappegangen. **Tidsbruk:** 14:52–14:54 (klokkeslett fra `date`).
+
+**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.06 (tegningene, K-308).
+
+**Berørte filer:** nytt script i `scripts/`, ark i `prosjektering/kjeller/beregninger/` (ikke i git), `scripts/build_figures.py`
+
+---
+
 ### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 
-**Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`. En norsk kopi lå i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` til 2026-12-11, da den ble fjernet. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
+**Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026). En norsk kopi lå i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` til 2026-12-11, da den ble fjernet. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
 
 **Mål:** Den økonomiske delen av hver sluttrapport skal forklare kostnadene ut fra ordningens formål på en måte som er overbevisende og lett å forstå. Kostnadene skal vurderes kritisk. Hovedregelen er at svake poster heller tas ut enn at forklaringene strekkes, så lenge dekningen holder uten dem.
 
@@ -9284,7 +9618,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 **Status 2026-12-03, steg 1–4 utført (krav, matrise, avklaringer og arbeidsdokument):**
 
 - Kravene for de tre ordningene er hentet fra tilsagn, omdisponerings- og utsettelsesvedtak og omdisponeringssøknaden til UNI av 02.12.2026.
-- Matrisen er laget med beløp fra vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md`.
+- Matrisen er laget med beløp fra vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md` (slettet i `../stotte` 16.12.2026).
 - Løst:
   - «Minilager» på SAAHA-fakturaene er SAAHAs prosjektnavn.
   - Brannrådgivningen for UNI ligger i HRP-faktura 140366 (RIBr-timer januar–februar), ikke i 146510.
@@ -9299,7 +9633,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 - Endringene er noen hundre kroner per ordning (MVA på vanngebyrer og reisefaktura). Ingen vurderinger er endret.
 - Tallene i arbeidsdokumentet er oppdatert.
-- `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` er erstattet med den nye versjonen fra `../stotte`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`.)
+- `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` er erstattet med den nye versjonen fra `../stotte`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026).)
 - Den nye forklaringsfila har fortsatt to feil: SAAHA 1822/1823 beskrives som lagerleie, og brannrådgivningen for UNI ligger fortsatt på HRP 146510.
 - Estimat: ca. 5 min. Tidsbruk: ca. 2 min (11:57–11:59).
 - Steg 1–4 i første runde (03.12) ble ikke tidtatt. Arbeidet ble avbrutt av statusmeldinger i chatten.
@@ -9334,7 +9668,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 - Alle beslutninger om kostnadene er tatt. De står i `stotte/2026-12-03_okonomigjennomgang.md`, kapittel 6 og 7.1.
 - Formen er bestemt. Kulturminnefondet får webskjemaet i søknadssenteret, med egen task. De andre ordningene får én kostnadsredegjørelse hver, etter kapittel 5 i `stotte/2026-12-09_okonomirapportering_krav_og_form.md`.
 - Kostnadsredegjørelsene venter på regnskapsoppsettet brukeren arbeider med.
-- Kostnadsfordelingen per 09.12 er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`.) Fila har fortsatt to formuleringer som ikke stemmer med beslutningene:
+- Kostnadsfordelingen per 09.12 er kopiert til `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md`. (Kopien er fjernet 2026-12-11. Masteren er `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026).) Fila har fortsatt to formuleringer som ikke stemmer med beslutningene:
   - SAAHA 1822/1823 står som «lagerleie».
   - Brannrådgivningen for UNI står som en antakelse om HRP 146510.
 
@@ -9353,7 +9687,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
   - Byantikvaren krever en EHF-faktura til Trondheim kommune (TK-org.kode 525000) med anmodningen.
   - UNI bør ikke be om utbetaling før omdisponeringen er innvilget.
   - Fem avklaringer står i kapittel 6.
-- Den reviderte beregningen ligger i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`. Kopien i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12) er fjernet 2026-12-11.
+- Den reviderte beregningen ligger i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026). Kopien i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (versjon 09.12) er fjernet 2026-12-11.
 - Estimat: 10–15 min. Tidsbruk: 14:14–14:17 etter klokka (`date`).
 - Svar fra brukeren samme dag:
   - Redegjørelsene sendes når desember er bokført.
@@ -10364,7 +10698,7 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 
 **Bakgrunn:** Økonomirapportene skal begrunne kostnadene for hver ordning. Kulturminnefondet krever timelister for dugnaden. Enova krever timeoversikter som viser hvem som har gjort hvilke oppgaver, dato, timer og sats. I dag finnes ingen samlet oversikt som kobler timene og fakturaene til aktivitetene:
 
-- Rapporten fra `../stotte` (`../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`) gir timene per person og ordning, men ikke når de ble brukt.
+- Rapporten fra `../stotte` (`../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026)) gir timene per person og ordning, men ikke når de ble brukt.
 - Aktivitetene står spredt i sluttrapportene, `historikk.md`, møtereferatene, arbeidsøktloggene, mannskapslisten og bildedatoene.
 
 **Mål:** én annoteringsfil per ordning i `stotte/aktivitet/`, med så grov gruppering som kravene tillater, så brukeren kan kommentere hva tiden ble brukt til.
@@ -10387,7 +10721,7 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 **Datagrunnlag:**
 
 - **Timer per dag:** Werkz-eksporten i `../stotte/exports/`. Den leses, men endres ikke. Rapporten fra `../stotte` har bare totaler, så eksporten trengs for å se når timene ble brukt.
-- **Fordelingen på ordninger:** vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md`.
+- **Fordelingen på ordninger:** vedlegg A og B i `../stotte/docs/kodeworks_eiendom_split_2026-12.md` (slettet i `../stotte` 16.12.2026).
 
 Rekkefølge etter brukerens ønske: Kulturminnefondet først.
 
@@ -10436,11 +10770,22 @@ Dugnad: 2 631,5 t, Kristian Brandsegg, Ole Morten Lagmannssveen, daglig leder, L
   - Werkz-kommentarene
 - Tidsbruk: 20:04–20:06 etter klokka, i tillegg til lesing av kildene.
 
-### T211.02 `[ ]` Byantikvaren
+### T211.02 `[x]` Byantikvaren
 
 Lønnstimer for Ain og Marko i juli–desember 2026 (1 293,5 t) og fakturaene fra juni 2025 (1 128 669).
 
 **Estimat:** 10–15 min.
+
+**Timer utført 2026-12-16** (etter fordelingen 16.12, der Byantikvaren bare har lønn for Marko Kiivet 03.08.2026):
+
+- **`stotte/aktivitet/bya_timer.csv`** har én rad: 2026-08, Marko Kiivet, lønn, 6,5 t à 383,38 = 2 491,97, også ført på SkatteFUNN.
+  - Formatet er det samme som `kmf_timer.csv`.
+  - Lista er skrevet direkte med et engangsscript. `scripts/aktivitet.py` leser dokumentene som er slettet i `../stotte`, og kan ikke brukes som det er nå.
+- **Teksten** er ordrett den samme som Ains augustrad i den låste lista til Kulturminnefondet, kontrollert tegn for tegn. Ain og Marko arbeidet sammen 03.08, og begge rapportene skal beskrive dagen likt.
+  - I `forslag.json` er teksten lagt inn som `2026-08|Marko Kiivet`. Ains tekst er ikke endret, og `kmf_timer.csv` er kontrollert byte for byte som uendret.
+- **Neste:** `../stotte` leser inn lista og legger en timeliste med aktivitet i prosjektregnskapet til Byantikvaren. Deretter lages PDF-en i `temp/bya_anmodning/` på nytt.
+- **Fakturalista** for Byantikvaren er ikke laget.
+- **Tidsbruk:** 13:04–13:05.
 
 ### T211.03 `[ ]` Stiftelsen UNI
 
@@ -10500,7 +10845,7 @@ Prosjektperioden slutter 31.12.2026. Sluttrapporten skal være sendt senest 31.0
   - SAAHA beskrives med innholdet i arbeidet, ikke som «arkitektarbeid»
   - driftstjenestene er en del av rehabiliteringen
   - KMTE er leie av utstyr og innleid ekspertbistand
-- **Tallene:** beregningen i `../stotte`, som er master: `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` og prosjektregnskapet `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`. Tallene kopieres ikke hit. Det som gjelder, er det som står i stotte. Versjonen 2026-12-11 gir kostnader 2 499 975 og tilskudd 749 993.
+- **Tallene:** beregningen i `../stotte`, som er master: `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026) og prosjektregnskapet `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`. Tallene kopieres ikke hit. Det som gjelder, er det som står i stotte. Versjonen 2026-12-11 gir kostnader 2 499 975 og tilskudd 749 993.
   - Tilskudd 749 993.
 - **Aktivitetsoversikten:** `stotte/aktivitet/kmf_timer.csv` og `kmf_fakturaer.csv`, med brukerens annoteringer når de finnes. Dette er dugnadslisten og grunnlaget for kostnadsvedlegget.
 - **Bilder:** de 22 bildene i sluttrapporten ligger i `bilder/`. Arkivet med originaler er `temp/bilder/extracted/`, og de nedskalerte bildene ligger i `temp/bilder/processed/`. Scorene står i `data/scores_total.csv`, men de er bare informasjon og ikke et filter. Metoden for bildeutvalg står under bildedeloppgaven for Kulturminnefondets sluttrapport i `TASKS.md`.
@@ -10664,7 +11009,7 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - **Uendret:** tilskuddet (749 993), kostnadsradene i hele kroner og totalen i skjemaet (2 500 151).
 - **Leveransen er oppdatert.** Brukeren er bedt om å rette «Egenkapital og egne midler» og «Mottatt: Byantikvaren» i nettskjemaet.
 - **Varianten med delrapport 1 er tatt ut**, fordi brukeren har nullstilt delrapport 1 i skjemaet.
-- **Kopier fjernet:** Kopiene av stotte-dokumentet (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` og `temp/kodeworks_eiendom_fakturaer_og_timer_2026-12-09.md`) er slettet. Henvisningene peker nå til masteren `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md`, i `TASKS.md`, `stotte/README.md`, `stotte/2026-12-03_okonomigjennomgang.md` og `stotte/2026-12-09_okonomirapportering_krav_og_form.md`. Eldre oppføringer i `historikk.md` er ikke endret.
+- **Kopier fjernet:** Kopiene av stotte-dokumentet (`stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` og `temp/kodeworks_eiendom_fakturaer_og_timer_2026-12-09.md`) er slettet. Henvisningene peker nå til masteren `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026), i `TASKS.md`, `stotte/README.md`, `stotte/2026-12-03_okonomigjennomgang.md` og `stotte/2026-12-09_okonomirapportering_krav_og_form.md`. Eldre oppføringer i `historikk.md` er ikke endret.
 - **Tidsbruk:** 12:02–12:04, ca. 2 min etter klokka. Planleggingen før det skjedde i chatten.
 
 **Revisorpakken (2026-12-11, etter bestilling fra `../stotte`, der oppgaven er T536.1):**
@@ -10755,3 +11100,364 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 **Kobling:** T497 i `../stotte` (mønsteret).
 
 **Berørte filer:** `.gitattributes` (ny), `TASKS.md`, alle tekstfiler med CRLF (bare linjeskift)
+
+---
+
+### T214 `[~]` Ny fordeling i `../stotte` 15. og 16.12.2026: oppdatere aktivitetslister, revisorpakke, webskjema og notater
+
+**Bakgrunn:** KodeWorks Eiendoms kostnader og timer er fordelt på nytt i `../stotte` 15.12.2026, med Kulturminnefondet låst opp. Instruksen står i `../stotte/docs/handoff_fjordgata30_2026-12-15.md`. Vi leser status der og skriver ikke til `../stotte`.
+
+- Kulturminnefondet får samme tilskudd (750 000), men på andre kostnader. Lønnen er nå Ain Hansumäes timer 24.08–19.12.2026 (557,5 t à 442,39), i stedet for Marko Kiivets timer. Fakturaene er endret, og dugnaden er uendret.
+- Byantikvaren går ned fra 499 843 til 469 481. Tallene for de andre ordningene står i instruksen.
+
+**Steg (etter instruksen):**
+
+1. Aktivitetslista for timer til Kulturminnefondet (`stotte/aktivitet/kmf_timer.csv`). Deloppgave 01.
+2. Aktivitetslista for fakturaer til Kulturminnefondet (`stotte/aktivitet/kmf_fakturaer.csv`).
+3. Vente til prosjektregnskapet i `../stotte` er endelig.
+4. Revisorpakken (`leveranser/2026-12-11_kmf_revisorpakke.md`).
+5. Innholdet i webskjemaet, side 2 og 3 (`leveranser/2026-12-10_kmf_webskjema_sluttrapport.md`).
+6. Notatene med tall per ordning (`stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/2026-12-03_okonomigjennomgang.md`).
+7. Sluttrapporten til Kulturminnefondet: les gjennom for omtale av Markos lønn eller fakturaer som er flyttet.
+8. Kostnadsredegjørelsene for de andre ordningene, Enova energikartlegging først (frist 25.12.2026).
+9. Utkast til budsjettendringer til tilskuddsgiverne.
+
+Steg 2–9 tas etter steg 1, etter beskjed fra brukeren.
+
+**Kulturminnefondet er låst (brukeren 2026-12-16).**
+
+- `stotte/aktivitet/kmf_timer.csv`, tekstene for Kulturminnefondet i `stotte/aktivitet/forslag.json`, prosjektregnskapet og revisorpakken endres ikke.
+- Aktivitetsbeskrivelser til andre ordninger tilpasses den låste lista, ikke omvendt. Kulturminnefondet og Byantikvaren kan komme til å utveksle og sammenligne rapportene sine.
+- Aktivitetslistene i `stotte/aktivitet/` i dette repoet er master for aktivitetene. `../stotte` leser dem bare inn.
+
+**Fordelingen endret igjen 2026-12-16. Alle tall fra 15.12 over og i deloppgavene er utdatert.**
+
+Instruksfila er oppdatert 16.12. Alle 97,5 timer i juli er Ains. 45,5 av dem var feilaktig ført på Marko Kiivet. Ains satser er lavere fordi samme lønn fordeles på flere timer: faktisk kostnad 439,29 (var 442,39) og Enovas sats 788,20 (var 793,77). Prosjektregnskapet til Kulturminnefondet fra 15.12 er erstattet og må godkjennes på nytt. Tallene nå (instruksfila 16.12):
+
+| Ordning | 15.12 | 16.12 |
+|:---|---:|---:|
+| Kulturminnefondet | 750 000 | 749 959 |
+| Byantikvaren | 469 481 | 473 251 |
+| Stiftelsen UNI | 97 839 | 98 628 |
+| Enova energikartlegging | 399 968 | 399 999 |
+| Enova ombrukskartlegging | 500 011 | 499 947 |
+| SkatteFUNN | 92 522 | 86 149 |
+
+- **Kulturminnefondet:** kostnader 2 499 863,19, tilskudd 749 958,96 og privat andel 48 %. Fakturaene er 1 249 370,69 (172 fakturaer). Lønnen er 329 467,50: alle Ains timer 14.07–18.12.2026, 750 t à 439,29. Dugnaden er uendret, 921 025,00.
+- **Enova energikartlegging:** kostnader 799 999,00, tilskudd 399 999. Tjenester 653 429,20 og egne timer 146 569,80: Ain 39 t à 788,20 (14.–17.07) og Marko 165 t à 702,00 (11.08–19.09).
+- **Enova ombrukskartlegging:** kostnader 999 893,40, tilskudd 499 947. Egne timer er 821 554,20, mot godkjent 200 000.
+- **Byantikvaren** har 2 492 på lønn.
+- **Rekkefølgen nå:** aktivitetslista for timer (deloppgave 01, revideres). Deretter venter arbeidet til prosjektregnskapet til Kulturminnefondet er godkjent på nytt. Så følger fakturalista, revisorpakken, nettskjemaet, notatene og sluttrapporten, og til slutt de andre ordningene og budsjettendringene.
+
+**Bestilling 2026-12-16, første versjon (tallene er utdatert, se over):**
+
+- Steg 1 er importert i `../stotte`.
+- Prosjektregnskapet til Kulturminnefondet er ferdig og godkjent: kostnader 2 499 999,10, tilskudd 749 999,73, lønn 246 632,42, dugnad 921 025,00 og kjøp 1 332 341,68 (163 fakturaer). Kilden er `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md` og `.xlsx` (16.12). PDF-en og HTML-fila der er fra 11.12 og skal ikke brukes.
+- Ny rekkefølge: deloppgave 02–07. Tall og tekster legges fram for brukeren før noe sendes.
+
+**Kobling:** T211.01 (aktivitetslista til Kulturminnefondet), T212 (webskjemaet), T198 (økonomidelen), T552 i `../stotte`.
+
+### T214.01 `[x]` Aktivitetslista for timer: Ains lønnstimer i stedet for Markos (revidert etter fordelingen 16.12)
+
+**Mål:**
+
+- Markos lønnsrader for 2026-09 til 2026-12 fjernes.
+- Ains lønnsrader for 2026-08 til 2026-12 legges inn: 40,5, 136, 132, 144 og 105 t à 442,39.
+- Ains rader får aktivitetstekst, som brukeren godkjenner før den skrives.
+- Dugnadsradene er uendret.
+- Når lista er ferdig, importerer brukeren den i `../stotte`.
+
+**Estimat:** ca. 5 min for kildene og forslagene, ca. 3 min for å skrive fila etter godkjenning. Start 14:55.
+
+**Utført 2026-12-15:**
+
+- **`stotte/aktivitet/kmf_timer.csv`** har nå 156 rader.
+  - Markos fire lønnsrader (2026-09 til 2026-12: 125, 86, 116 og 30 t) er fjernet.
+  - Fem lønnsrader for «Ain Hansumäe» er lagt inn: 40,5, 136, 132, 144 og 105 t à 442,39. Det blir 557,5 t og 246 632,43 kr.
+  - `ogsaa_paa` er «Enova OM». Det er grunnlaget i `../stotte/data/kodeworks_eiendom/allocs.json`, der timene står som delt med ombrukskartleggingen.
+  - `werkz_kommentarer` er «Riving/rydding Fjordgata 30» for august–november og tom for desember.
+  - Kildene er de samme som de andre radene i samme måned har.
+  - Dugnadsradene er uendret (151 rader, 2 631,5 t, 921 025 kr).
+  - Formatet er uendret: UTF-8 med BOM og samme linjeskift og sitering. Det ble kontrollert med en lese- og skrivetest som ga byte-identisk resultat før endringen.
+- **Aktivitetstekstene** følger samme mønster som Markos rader: månedsteksten fra `stotte/aktivitet/forslag.json`, som alle radene i samme måned deler, pluss standardteksten «Lønnet arbeid i bygget: riving, rydding og demontering.» Den er lagt inn i `forslag.json` som `*|Ain Hansumäe`. For september–desember er teksten dermed den samme som Markos rader hadde.
+- **Øreavvik:** summen er 1 øre over `../stotte` (246 632,42), fordi augustraden (17 916,795) er avrundet opp per rad. Timene stemmer nøyaktig.
+- Raden «Timene i desember er planlagte.» fantes ikke, så det var ingenting å fjerne.
+- **Ikke gjort:** `scripts/aktivitet.py` leser den gamle fordelingen i `../stotte` og er ikke brukt eller endret. Endringen er gjort med et engangsscript utenfor repoet.
+- **Neste steg for brukeren:** kjør `python scripts/kodeworks_eiendom/import_activity.py ../fjordgata30/stotte/aktivitet/kmf_timer.csv` i `../stotte`.
+
+**Tidsbruk:**
+
+- Kilder og forslag: 14:55 til ca. 15:05 etter klokka, mot estimert ca. 5 min.
+- Skriving: 15:50–15:51, mot estimert ca. 3 min.
+- Ventetiden på godkjenning er ikke regnet med.
+
+**Revidert 2026-12-15 etter tilbakemelding fra brukeren:**
+
+- Første versjon hadde egne tekster for Ain per måned (`2026-MM|Ain Hansumäe`), skrevet ut fra e-poster og referater. De hadde mange detaljer som ikke hørte hjemme der.
+- Brukeren ba om at Ains arbeid skulle beskrives slik Markos var beskrevet. Månedsnøklene for Ain er fjernet fra `forslag.json`, og radene har fått månedsteksten pluss standardteksten.
+- Tidsbruk: 20:22–20:24.
+
+**Berørte filer:** `stotte/aktivitet/kmf_timer.csv`, `stotte/aktivitet/forslag.json`, `TASKS.md`
+
+**Revisjon etter fordelingen 16.12 (bestilt 2026-12-16):**
+
+- Ains lønnsrader skal være:
+  - 2026-07: 97,5 t (ny rad)
+  - 2026-08: 135,5 t (var 40,5)
+  - september–desember som før: 136, 132, 144 og 105 t
+- Satsen er 439,29, og beløpet er timer × sats.
+- Teksten for juli og august skal dekke hele måneden, med vekt på bæringen i kjelleren som de andre månedene.
+- Dugnadsradene endres ikke. Tekstforslagene legges fram før de skrives.
+
+**Estimat:** ca. 5 min for forslagene og ca. 2 min for å skrive. Start 10:30.
+
+**Revidert 2026-12-16:**
+
+- **`stotte/aktivitet/kmf_timer.csv`** har nå 157 rader, med seks lønnsrader for Ain à 439,29: 97,5, 135,5, 136, 132, 144 og 105 t. Det blir 750 t og 329 467,51 kr.
+  - Summen er 1 øre over `../stotte` (329 467,50), fordi juli og august er avrundet opp per rad. Timene stemmer nøyaktig.
+  - `ogsaa_paa`: «Enova KL, Enova OM» for juli (energikartleggingen 14.–17.07, ombrukskartleggingen 27.–31.07) og «Enova OM» for august–desember.
+  - Dugnadsradene er kontrollert som uendret.
+- **Tekstene:** juli og august har egne tekster for Ain (`2026-07|Ain Hansumäe` og `2026-08|Ain Hansumäe` i `forslag.json`), godkjent av brukeren.
+  - Juli: demontering i 1. etasje og avdekking av stål og rundtømmer i bærekonstruksjonen.
+  - August: kjellergulvet åpnet og bolverket med kavlegulv avdekket, befaringen 12.08 og notatet 15.08, og starten på rivingen i 2. etasje.
+  - Felles månedstekster for de to månedene ville også endret dugnadsradene, og derfor er de ikke brukt.
+  - Teksten for september–desember er månedsteksten pluss standardteksten, som før.
+- **Neste:** brukeren sier fra til `../stotte`, som importerer lista og lager prosjektregnskapet på nytt. Resten av stegene venter til det er godkjent.
+- **Tidsbruk:**
+  - Forslagene: 10:30–ca. 10:35, inkludert oppdatering av tallene i oppgaven.
+  - Skrivingen: 10:39.
+  - Ventetiden på godkjenning er ikke regnet med.
+
+### T214.02 `[~]` Kostnadsredegjørelse for Enovas energikartlegging (frist 25.12.2026), på vent
+
+- Prosjektregnskapet skal stå i Enovas egen mal (`mal_prosjektregnskap_og_timekostnader_2026-02-05.xlsx` i `../stotte/background/laws/funders/enova/`), uendret og utfylt. Tallene hentes fra ENOVA-KL-FG30 i `../stotte`.
+- I tillegg kommer en kostnadsredegjørelse som PDF, med avviket mot budsjettpostene og en anmodning om å endre budsjettet. Den skal ha timeoversikt per dag med arbeidsoppgaver.
+
+**Estimat:** 40–60 min.
+
+**Utkast 2026-12-16 (venter på brukerens godkjenning):**
+
+- **Grunnlag** (bare lest):
+  - `../stotte/data/kodeworks_eiendom/allocs.json` (ENOVA-KL-FG30)
+  - `out/kodeworks_eiendom/vouchers.csv` og `hour_alloc.csv`, kjørt 15.12 kl. 14:25
+  - Tripletex-eksporten (fakturanummer) og Werkz-eksporten (timer per dag)
+
+  Beregningen i `../stotte` er ikke kjørt på nytt (brukeren 16.12).
+- **Regnearket:** `leveranser/2026-12-16_enova_kl_prosjektregnskap.xlsx`, laget av det nye scriptet `scripts/enova_prosjektregnskap.py` i Enovas mal (5.2.2026). Det har 55 fakturaer (659 852,02) og 29 timerader (197,0 t, 140 083,51): Ain 19,5 t à 793,77 og Marko 177,5 t à 702,00.
+  - Malen har plass til 21 rader. Radene er lagt til, og formlene følger med.
+  - To tekniske avvik fra malen: kostnadspostene i oversikten står som verdier, fordi formelen med dynamisk matrise ikke kan skrives av openpyxl. Nedtrekkslista for perioden er lagt inn på nytt som vanlig liste.
+- **Redegjørelsen:** `stotte/2026-12-16_enova_kl_kostnadsredegjorelse.md`.
+  - Kostnader 799 935,53, tilskudd 50 % = 399 967,77.
+  - Avvik mot budsjettpostene: tjenester +159 852,02, egne timer −159 916,49. Anmodning om endret budsjett.
+  - Egne timer er 17,5 % av totalen.
+  - Ingen tabell over annen offentlig støtte, etter beslutningen 2026-12-08 for sluttrapportene.
+- **Dokumentasjon:** `docs/referanse.md` og `stotte/README.md` er oppdatert.
+- **Spørsmål til brukeren:**
+  - Markos timer før den formelle ansettelsen 01.08.2026
+  - teksten «2025» på HRP-faktura 140366
+  - aktivitetsteksten per dag
+  - PDF med Edge
+- **Tidsbruk så langt:** 09:33–09:40 etter klokka (`date`).
+- **Tallene i utkastet over er utdatert etter fordelingen 16.12.** Regnearket og redegjørelsen lages på nytt med scriptet når resten av stegene tas opp igjen.
+- **På vent 2026-12-16:**
+  - Brukeren meldte at timene i juli som `../stotte` har ført på Marko Kiivet, egentlig er Ains. Det rettes i `../stotte`.
+  - Spørsmålet om Markos timer før ansettelsen 01.08 faller dermed trolig bort.
+  - Regnearket og redegjørelsen må lages på nytt fra den rettede fordelingen.
+  - Det kan komme en bestilling om nye aktivitetstekster per måned.
+  - Brukeren sier fra når `../stotte` er ferdig.
+
+### T214.03 `[ ]` Aktivitetslista for fakturaer til Kulturminnefondet
+
+Bygges ut fra de 172 fakturaene i det nye prosjektregnskapet (fordelingen 16.12, var 163 per 15.12). Merknadene beholdes der fakturaen fortsatt er med, og det skrives nye for dem som er kommet til.
+
+**Estimat:** 15–25 min.
+
+### T214.04 `[~]` Ny revisorpakke til Kulturminnefondet (venter på godkjenning)
+
+- Ny `leveranser/<dato>_kmf_revisorpakke.md` og PDF. Den skal si at den erstatter pakken som ble levert før, og hva som er endret.
+- Ny `kmf_prosjektregnskap.pdf`, laget fra den nye `.md` i samme husstil.
+- `.xlsx` fra `../stotte`.
+
+**Estimat:** 15–20 min.
+
+**Utført 2026-12-16 (bestilling samme dag, bare Kulturminnefondet). Venter på brukerens godkjenning:**
+
+- **Grunnlag:**
+  - Prosjektregnskapet fra `../stotte` 16.12 kl. 11:15, godkjent i `../stotte`: kostnader 2 499 863,19, tilskudd 749 958,96, lønn 329 467,50, kjøp 1 249 370,69 (172 fakturaer) og dugnad 921 025,00.
+  - PDF-en og HTML-fila i `../stotte` (11.12) er ikke brukt.
+  - Ingenting er kjørt eller skrevet i `../stotte`.
+- **Pakken** ligger i `temp/kmf_revisorpakke/` (ikke i git):
+  - `2026-12-16_kmf_revisorpakke.pdf`: 7 sider, KodeWorks-malen (`scripts/build_kodeworks_pdf.py`).
+  - `kmf_prosjektregnskap.pdf`: 55 sider, laget med pandoc (`--embed-resources`, `profil.css` fra `../stotte`) og Edge headless, etter oppskriften i `../stotte/docs/report_templates/kulturminnefondet.md`. HTML-fila ligger i `temp/kmf_prosjektregnskap_2026-12-16.html`.
+  - `kmf_prosjektregnskap.xlsx`: kopi fra `../stotte`, byte-identisk.
+  - `2026-11-30_kmf_sluttrapport.pdf`: uendret og lik den som ble levert 11.12.
+  - Vedtaksdokumentene er ikke med.
+- **Dokumentet** `leveranser/2026-12-16_kmf_revisorpakke.md` bygger på pakken fra 11.12. Det har:
+  - et nytt avsnitt først, om at det erstatter pakken fra 11.12
+  - en tabell som sammenligner tallene i de to pakkene
+  - punkter om hva som er endret: lønnen er alle Ains timer 14.07–18.12 (750 t à 439,29) i stedet for Markos, det er 172 fakturaer mot 136, og dugnaden er uendret
+  - nye tall i faktaboksen
+  - vedtaksdokumentene merket «levert tidligere, ikke lagt ved på nytt»
+
+  Henvisningene til del 1–9 og vedlegg A–C stemmer med det nye prosjektregnskapet.
+- **Funn i prosjektregnskapet** (meldt til brukeren, ikke endret her): stillingen til Ain står på engelsk, «Employee (temporary, hourly)», i del 6.
+- **Rettet i `../stotte` samme dag:** stillingen er nå «Midlertidig ansatt, timelønnet».
+  - PDF-en av prosjektregnskapet er laget på nytt fra `.md` (11:31), 55 sider.
+  - Regnearket er kopiert på nytt fra `.xlsx` (11:32), byte-identisk.
+  - Tallene er uendret. Tidsbruk 11:33–11:34.
+- **Tidsbruk:** 11:19–11:23 etter klokka (`date`), mot estimert 20–30 min.
+
+### T214.05 `[x]` Nettskjemaet til Kulturminnefondet, side 2 og 3, med de nye tallene
+
+**Estimat:** 10–15 min.
+
+**Utført 2026-12-16** (brukeren ba om det etter at dokumentet viste seg å ha tallene fra 11.12): `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md` følger nå det låste prosjektregnskapet (16.12, kl. 11:31).
+
+- **Side 1, «Arbeidet ble utført av»** (utvalget er dem som står i regnskapet):
+  - Marko Kiivet er erstattet med Ain Hansumäe (7027 Trondheim, fra arbeidsavtalen).
+  - KMTE AS er tatt ut, fordi faktura og kreditnota opphever hverandre.
+  - Elektrikerservice AS (7045 Trondheim) og Ruta Entreprenør AS (7079 Flatåsen) er lagt til, med adresse fra Enhetsregisteret slått opp 16.12.2026.
+- **Kostnader:**
+  - lønn: Ain Hansumäe, 750 t, 14.07–18.12, 329 468
+  - tjenester: 1 161 757 (HRP/KMTE/SAAHA/HL/KWE 648 967, nye rader for Elektrikerservice 17 267 og Ruta 2 680)
+  - strømraden er rundet opp 1 kr, slik at radene summerer til posten
+  - totalen i skjemaet er 2 500 038 (2 499 863,19 + den halve dugnadstimen)
+- **Finansiering:**
+  - egne midler 219 779 (resten etter avrunding, 1 kr under regnskapet)
+  - UNI 64 515
+  - offentlige tilskudd 544 585: Byantikvaren 221 595, Enova energikartlegging 36 417, Enova ombrukskartlegging 280 205 og SkatteFUNN 6 368
+  - ønsket beløp 749 959
+  - privat andel 48,2 %
+- **Kommentar til regnskap og opplastingsliste:**
+  - Kommentaren har de nye tallene og 750 timer juli–desember. «Innleid utstyr og ekspertbistand» (KMTE) er tatt ut.
+  - Prosjektregnskapet lastes opp fra `temp/kmf_revisorpakke/kmf_prosjektregnskap.pdf`, og det er 172 fakturakopier.
+- **Tidsbruk:** 13:13–13:15 etter klokka. Arbeidet ble ikke tatt med i bestillingen for Kulturminnefondet 16.12, som bare gjaldt revisorpakken og sluttrapporten, og ble derfor oppdaget sent.
+
+### T214.06 `[ ]` Notatene med tall per ordning, og gjennomlesing av sluttrapporten til Kulturminnefondet
+
+**Sluttrapporten er lest gjennom 2026-12-16:**
+
+- Marko Kiivet og lønnen hans er ikke nevnt.
+- Ingen fakturaer eller leverandører omtales som kostnader.
+- Avsnittet om hvem som har utført arbeidet, nevner «egne ansatte» og innleid personell fra KMTE AS, HRP AS og SAAHA AS. KMTE har ingen faktura på Kulturminnefondet nå. Avsnittet sier hvem som gjorde arbeidet, ikke hva som er ført på tilskuddet, og er ikke endret.
+- PDF-en er nyere enn kilden og er ikke laget på nytt.
+- Notatene med tall per ordning er ikke oppdatert ennå.
+
+**Estimat:** 15–20 min.
+
+### T214.07 `[ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
+
+**Estimat:** 60–90 min.
+
+---
+
+### T215 `[x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
+
+**Bakgrunn:** Bestilling fra `../stotte` 2026-12-16, bare Byantikvaren. Tilsagnet er 2025/5928, «Fjordgata 30 – Stabilisering og istandsetting av bærende konstruksjoner», med frist 31.12.2026. Prosjektregnskapet er laget i `../stotte` (`out/kodeworks_eiendom/reports/BYA-FG30/bya_prosjektregnskap.md` og `.xlsx`, 16.12 kl. 12:12):
+
+- kostnader 1 577 501,97: 112 fakturaer på 1 575 010,00 og lønn til Marko Kiivet på 2 491,97 (6,5 t 03.08.2026)
+- tilskudd 30 % = 473 250,59
+- egenandel 30,0 % regnet i poeng, der Stiftelsen UNI regnes som egenkapital
+- alle fakturaene er betalt
+
+Det leses bare i `../stotte`, ingenting kjøres eller skrives der. Tall og tekster legges fram før noe sendes.
+
+**Deloppgaver (estimat):**
+
+1. PDF av prosjektregnskapet med pandoc, `profil.css` og Edge, i dette repoet. Ca. 5 min.
+2. Skriftlig rapport om tiltakene før, under og etter, med materialbruk, metoder og bilder. Sluttrapporten til Byantikvaren fra 30.11 (`stotte/2026-11-30_bya_sluttrapport.md`) finnes allerede og er rettet mot Byantikvarens tiltak. Den oppdateres med det som har skjedd etter 30.11, i stedet for at det skrives en ny rapport. Ca. 20–30 min.
+3. Vedlegg 2 utfylt, uten dato og signatur. Ca. 10 min.
+4. Liste over hva som skal sendes. Ca. 5 min.
+5. Opprydding: henvisninger til de tre dokumentene som er slettet i `../stotte/docs/` (`kodeworks_eiendom_split_2026-12.md`, `kodeworks_eiendom_invoices_and_hours_2026-12.md`, `kodeworks_eiendom_utilization_2026-12.md`), i `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/README.md` og `TASKS.md`. Ca. 10 min.
+
+**Estimat samlet:** 50–60 min.
+
+**Kobling:** T193 (sluttrapporten til Byantikvaren), T04 (utbetalingsanmodning til Byantikvaren), T214 (ny fordeling i `../stotte`)
+
+**Utført 2026-12-16 (venter på brukerens godkjenning, ingenting er sendt):**
+
+Pakken ligger i `temp/bya_anmodning/` (ikke i git).
+
+1. **Prosjektregnskapet:**
+   - `bya_prosjektregnskap.pdf` (16 sider), laget med pandoc (`--embed-resources`, `profil.css`) og Edge fra `.md`-fila i `../stotte` (12:12). HTML-fila ligger i `temp/bya_prosjektregnskap_2026-12-16.html`.
+   - `bya_prosjektregnskap.xlsx` er kopiert og byte-identisk.
+2. **Rapporten:** `stotte/2026-11-30_bya_sluttrapport.md` er oppdatert med det som har skjedd etter 30.11:
+   - befaringen med Riksantikvaren 14.12 og at prosjektet sender et forslag for videre graving
+   - forlengelsen er godtatt
+   - oppmålingen av stolpene og fundamentene i desember
+   - fotokontrollen av murfoten 11.12
+   - registreringen av stokkene for gjenbruk
+   - ny undertittel med tilsagnets navn, og dato 16.12
+
+   PDF: `2026-12-16_bya_rapport_gjennomforte_tiltak.pdf` (15 sider, KodeWorks-malen). PDF-en i `leveranser/2026-11-30_bya_sluttrapport.pdf` er ikke laget på nytt og er nå eldre enn kilden. «Fein-sag» står fortsatt, fordi brukeren ikke har bestemt det.
+3. **Vedlegg 2:** `leveranser/2026-12-16_bya_vedlegg2_anmodning_utbetaling.md`, med PDF `2026-12-16_bya_vedlegg2_anmodning_utbetaling.pdf` (pandoc og Edge).
+   - Oppsettet følger vår avskrift, som er kontrollert mot originalen (`bakgrunn/stotte/bya/utbetalingsskjema.md`). Avskriften i `../stotte/legacy/` har et annet oppsett.
+   - Utfylt: referanse 2025/5928, kr 473 250,59, KodeWorks Eiendom AS, Fjordgata 30, 7010 Trondheim, eiendommen gnr. 401, bnr. 149, org.nr. 920 478 506, telefon og e-post. Begge vedleggene er krysset av. Dato og signatur fylles inn av brukeren.
+   - **Kontonr. 1506.81.93556** er fra avskriften av akseptskjemaet og ikke verifisert. Brukeren må bekrefte det.
+4. **Hva som skal sendes:** EHF-faktura fra KodeWorks Eiendom AS til Trondheim kommune på 473 250,59, med TK-org.kode 525000 i «Deres ref.». Ved fakturaen legges vedlegg 2, prosjektregnskapet (PDF og regneark), rapporten, og kopi av de 112 betalte fakturaene med betalingsbevis fra Tripletex og banken. Vedleggene sendes også på e-post til byantikvaren.kart@trondheim.kommune.no.
+5. **Opprydding:**
+   - `stotte/2026-12-03_okonomigjennomgang.md` og `stotte/2026-12-09_okonomirapportering_krav_og_form.md` sier nå at tallene er utdatert, og viser til `allocs.json` og prosjektregnskapene i `../stotte/out/`.
+   - Fakturalisten i krav og form lages nå fra `allocs.json` eller prosjektregnskapet.
+   - I `stotte/README.md` er raden erstattet med de gjeldende kildene.
+   - I `TASKS.md` er de 9 henvisningene i eldre oppgavelogg merket «(slettet i `../stotte` 16.12.2026)».
+
+**Prosjektregnskapet med timeliste (2026-12-16, kl. 13:21):**
+
+- `../stotte` har lest inn `stotte/aktivitet/bya_timer.csv` og laget `bya_prosjektregnskap.md` og `.xlsx` på nytt kl. 13:19.
+- Nytt i regnskapet: vedlegg A med timelisten, der aktiviteten står én gang per person og måned. Teksten er lik Ains augusttekst hos Kulturminnefondet.
+- Tallene er uendret: kostnader 1 577 501,97 og tilskudd 473 250,59.
+- PDF-en i `temp/bya_anmodning/` er laget på nytt (16 sider), og regnearket er kopiert på nytt (byte-identisk).
+
+**Betalingsdokumentasjon og fakturakopier (brukeren 2026-12-16):**
+
+- Betalingene dokumenteres med en bankutskrift. Brukeren lager den i `../stotte` og sier fra når den er klar.
+- De 112 fakturakopiene legges ikke ved. De sendes bare hvis Byantikvaren ber om dem.
+
+**Bankutskriften (2026-12-16):** `../stotte/out/kodeworks_eiendom/reports/BYA-FG30/bya_kontoutskrift_betalinger.pdf` (13:59, 39 sider) er kopiert til `temp/bya_anmodning/` (byte-identisk).
+
+- Innhold: DNB-kontoutskrifter for 1506.81.93556, med en oversikt foran over de 112 betalingene (bilag, leverandør, dato, beløp, arkivreferanse og side).
+- Sladdingen er kontrollert:
+  - Tekstlaget på kontoutskriftsidene har bare de 112 beløpene og arkivreferansene fra oversikten, og ingen saldoer. Teksten under de sladdede radene er fjernet.
+  - De innebygde bildene er bare DNB-logoen og ikonene i bunnteksten.
+  - Side 4 er sjekket visuelt.
+- Ingen interne ord eller filstier på oversiktssidene.
+
+**Sendt til regnskapsfører 2026-12-16** (ifølge brukeren): e-posten om EHF-fakturaen med vedlegg 2 og prosjektregnskapet. Venter på EHF-faktura og fakturanummer. Deretter skal e-posten til Byantikvaren sendes med rapporten, regnskapet og bankutskriften.
+
+**Sendt 2026-12-16** (ifølge brukeren): e-posten til Silje Taftø Petersen (silje-tafto.petersen@trondheim.kommune.no), roy.age.hapnes@trondheim.kommune.no og elisabeth.kahrs@trondheim.kommune.no, med de fem vedleggene i `temp/bya_anmodning/`. Det ble bedt om 473 250,59 kr, med sluttavregning for resten av tilsagnet (26 749,41) når en faktura som ventes i 2027, er kommet. EHF-fakturaen er bestilt hos regnskapsføreren.
+
+**Gjenstår:**
+
+- svaret fra Byantikvaren
+- vurdere om e-posten også skal videresendes til byantikvaren.kart@trondheim.kommune.no, som tilsagnsbrevet oppgir, så den blir journalført
+- bekreftelse på at EHF-fakturaen er sendt
+- sluttavregningen i 2027 (fakturaen må gjelde arbeid innen prosjektperioden, eller perioden må forlenges)
+
+**E-post til Byantikvaren (utkast 2026-12-16):** `leveranser/2026-12-16_epost_byantikvaren_anmodning_utbetaling.md`. Brødteksten er ren tekst, og de fem vedleggene står i forsiden: vedlegg 2 (signert), rapporten, prosjektregnskapet som PDF og XLSX, og bankutskriften. Fakturakopiene legges ikke ved, og e-posten tilbyr dem ikke. Den sier at fakturaene er dokumentert med fakturaoversikten og kontoutskriften, og at kopiene er bokført i regnskapssystemet (brukeren 2026-12-16). Avsnittet om kostnadene sier at de foreløpig er lavere enn budsjettet (1 666 667), og at vi ber om sluttavregning for resten av tilsagnet (26 749,41) når en faktura som ventes i 2027, er kommet (brukeren 2026-12-16).
+
+**E-post til regnskapsfører om EHF-fakturaen (2026-12-16):** `leveranser/2026-12-16_epost_regnskapsforer_ehf_bya.md`. Brødteksten er ren tekst i en tekstblokk.
+
+- Mottaker: Trondheim kommune, org.nr. 942 110 464 (Enhetsregisteret 16.12.2026), med «Deres ref.» 525000.
+- Beløp: 473 250,59 uten MVA. At tilskuddet er utenfor MVA, må regnskapsfører bekrefte.
+- Vedlegg 2 og prosjektregnskapet legges ved EHF-fakturaen. Rapporten (ca. 11 MB) sendes på e-post.
+- Adressen i vedlegg 2 er rettet til Beddingen 8, 7042 Trondheim, som i Enhetsregisteret (brukeren 2026-12-16). Eiendommens adresse er fortsatt Fjordgata 30, og PDF-en er laget på nytt.
+
+**Timer med aktivitet (brukeren 2026-12-16):** Byantikvaren forventer trolig en månedlig oversikt over hva timene er brukt til, som Kulturminnefondet. Aktivitetslista `stotte/aktivitet/bya_timer.csv` er laget (se aktivitetslista til Byantikvaren, T211.02). Prosjektregnskapet til Byantikvaren må lages på nytt i `../stotte` med timelisten før pakken er klar.
+
+**Svar fra brukeren 2026-12-16:**
+
+- Kontonummeret 1506.81.93556 er riktig.
+- Egenandelen avrundes til 30 %. Avviket på 2,94 kr skal ikke tas opp.
+- Det skal bare finnes den nyeste pakken for hver ordning, og utdaterte dokumenter skal ikke tas vare på.
+
+Ryddet samme dag:
+
+- Pakken til Kulturminnefondet fra 11.12 er slettet, og den nye ligger i `temp/kmf_revisorpakke/`.
+- `leveranser/2026-12-11_kmf_revisorpakke.md` er slettet.
+- Vedtaksdokumentene er flyttet til `temp/kmf_vedtak/`, fordi de er gjeldende originaler. To av dem finnes ikke på Drive (fillista fra 11.12).
+- Pakken til Byantikvaren ligger i `temp/bya_anmodning/`.
+- `leveranser/2026-11-30_bya_sluttrapport.pdf` er laget på nytt fra den oppdaterte kilden.
+
+**Funn i prosjektregnskapet** (meldt til brukeren): egenkapitalen er 473 247,65, altså 2,94 kr under 30 % av kostnadene (473 250,59). Egenandelen er dermed 29,9998 %, selv om den vises som «30,0 %» mot kravet «minst 30,0 %».
+
+**Tidsbruk:** 12:20–12:22 etter klokka (`date`), mot estimert 50–60 min. Oppstarten med lesing og plan før det tok ca. 5 min (12:17–12:20).

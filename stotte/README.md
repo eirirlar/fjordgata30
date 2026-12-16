@@ -29,10 +29,11 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | `project_cards.json` | Tilskuddsprosjekter for KodeWorks Eiendom AS / Fjordgata 30 i malformatet fra `../stotte` |
 | `*_framdriftsrapport.md`, `*_endringsmelding*.md`, `*_omdisponering_*.md` | Framdriftsrapporter og endringsmeldinger til Kulturminnefondet og Byantikvaren (juni 2026) |
 | `2026-11-30_{bya,kmf,uni}_sluttrapport.md` | Sluttrapporter. PDF bygges med `scripts/build_kodeworks_pdf.py` til `leveranser/` |
+| `2026-12-16_enova_kl_kostnadsredegjorelse.md` | Prosjektregnskap og kostnadsredegjørelse til Enovas energikartlegging, med anmodning om endret budsjett. Regnearket i Enovas mal (`leveranser/2026-12-16_enova_kl_prosjektregnskap.xlsx`) lages med `uv run scripts/enova_prosjektregnskap.py --project ENOVA-KL-FG30 --out …` |
 | `aktivitet/` | Aktivitetsoversikt per ordning til annotering: `<ordning>_timer.csv` (person og måned) og `<ordning>_fakturaer.csv` (leverandør og måned), med forslag til aktivitet fra `forslag.json`. Lages med `uv run python scripts/aktivitet.py --grant KMF` (KMF, BYA, UNI, ENOVA-KL, ENOVA-OM, SF). Timene leses fra Werkz-eksporten i `../stotte`, som ikke kopieres hit. |
 | `2026-12-09_okonomirapportering_krav_og_form.md` | Hva Kulturminnefondet, Byantikvaren, UNI og de to Enova-ordningene krever av regnskap, bilag og form ved sluttrapport og utbetaling, og foreslått oppbygning av kostnadsredegjørelsene |
 | `2026-12-03_okonomigjennomgang.md` | Kritisk gjennomgang av kostnadene mot Kulturminnefondet, Byantikvaren og UNI: krav, vurderingsmatrise, avklaringer og beslutninger |
-| `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` | Grunnlag for økonomidelen av sluttrapportene: fakturagrupper, fordeling per ordning og timer. Master i `../stotte`, ikke kopiert hit. |
+| `../stotte/data/kodeworks_eiendom/allocs.json` og `../stotte/out/kodeworks_eiendom/reports/<ordning>/` | Grunnlag for økonomidelen av sluttrapportene: fakturaer og timer per ordning, og prosjektregnskapene (KMF-FG30, BYA-FG30). Master i `../stotte`, ikke kopiert hit. |
 | `2026-06-27_stotte_sammendrag.md` | Sammendrag av `../stotte`-prosjektet: datamodell, støttekoordinering og kumulering |
 | `2026-06-23_hrp_brev_stoetteordninger_ek.md` | Brev til HRP om støtteordninger og egenkapital |
 | `fg30_skattefunn_vurdering.md` | Intern vurdering av Skattefunn-egnethet |

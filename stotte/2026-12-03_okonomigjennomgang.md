@@ -1,6 +1,6 @@
 # Økonomigjennomgang for sluttrapportene – Kulturminnefondet, Byantikvaren og Stiftelsen UNI
 
-> Arbeidsdokument, 2026-12-03, oppdatert 2026-12-04 mot den rettede fordelingen. Kritisk gjennomgang av kostnadene som er fordelt på de tre ordningene i `../stotte` (fordeling rettet 2026-12-04, `../stotte/docs/kodeworks_eiendom_split_2026-12.md`, vedlegg A og B). Forklaringen av fordelingen ligger i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (master i `../stotte`). Dette dokumentet er grunnlag for beslutninger. Det er ikke rapporttekst.
+> Arbeidsdokument, 2026-12-03, oppdatert 2026-12-04 mot den rettede fordelingen. Kritisk gjennomgang av kostnadene som er fordelt på de tre ordningene i `../stotte` (fordeling rettet 2026-12-04). Tallene er fra fordelingen 04.12 og er utdatert. Fordelingen er laget på nytt 15. og 16.12.2026, og dokumentene som beløpene ble hentet fra, er slettet i `../stotte`. Gjeldende tall står i `../stotte/data/kodeworks_eiendom/allocs.json` (krav per ordning) og prosjektregnskapene i `../stotte/out/kodeworks_eiendom/reports/<ordning>/`. Beslutningene i kapittel 6 og 7 gjelder fortsatt. Dette dokumentet er grunnlag for beslutninger. Det er ikke rapporttekst.
 >
 > Beløp er i kroner eks. mva. **Sterk:** posten tjener ordningens formål direkte og er dokumentert. **Forsvarlig:** posten har en reell sammenheng, men trenger forklaring eller bedre underlag. **Svak:** posten er ordinær drift eller ligger utenfor formålet. Den bør tas ut med mindre det finnes et særskilt grunnlag.
 

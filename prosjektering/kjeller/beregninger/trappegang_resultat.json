@@ -1,0 +1,441 @@
+{
+ "_om": "Laget av scripts/kjeller_trappegang.py fra trappegang.json.",
+ "areal_m2": 27.8,
+ "utstøping": {
+  "0.0": {
+   "tykkelse_m": 0.7,
+   "volum_m3": 19.4
+  },
+  "0.3": {
+   "tykkelse_m": 0.4,
+   "volum_m3": 11.1
+  },
+  "0.6": {
+   "tykkelse_m": 0.1,
+   "volum_m3": 2.8
+  }
+ },
+ "vanger": {
+  "E": {
+   "trapperommet_over_uk_karplate": {
+    "bredde_i_rommet_m": 0.9,
+    "v": [
+     24.12,
+     29.4
+    ],
+    "topp_m": [
+     1.14,
+     0.71
+    ],
+    "maks_over_m": 0.14,
+    "volum_m3": 0.11
+   },
+   "utvidelsen_over_bunn_renseskikt": {
+    "bredde_i_rommet_m": 0.9,
+    "v": [
+     21.59,
+     23.92
+    ],
+    "topp_m": [
+     1.35,
+     1.16
+    ],
+    "maks_over_m": 0.5,
+    "volum_m3": 0.85
+   },
+   "utvidelsen_over_bunn_renseskikt_hoydesystem_minus": {
+    "bredde_i_rommet_m": 0.9,
+    "v": [
+     21.59,
+     23.92
+    ],
+    "topp_m": [
+     1.35,
+     1.16
+    ],
+    "maks_over_m": 0.4,
+    "volum_m3": 0.64
+   }
+  },
+  "F": {
+   "trapperommet_over_uk_karplate": {
+    "bredde_i_rommet_m": 1.56,
+    "v": [
+     24.12,
+     29.4
+    ],
+    "topp_m": [
+     0.97,
+     0.64
+    ],
+    "maks_over_m": 0.0,
+    "volum_m3": 0.0
+   },
+   "utvidelsen_over_bunn_renseskikt": {
+    "bredde_i_rommet_m": 1.56,
+    "v": [
+     22.83,
+     23.92
+    ],
+    "topp_m": [
+     1.05,
+     0.98
+    ],
+    "maks_over_m": 0.2,
+    "volum_m3": 0.28
+   },
+   "utvidelsen_over_bunn_renseskikt_hoydesystem_minus": {
+    "bredde_i_rommet_m": 1.56,
+    "v": [
+     22.83,
+     23.92
+    ],
+    "topp_m": [
+     1.05,
+     0.98
+    ],
+    "maks_over_m": 0.1,
+    "volum_m3": 0.11
+   }
+  }
+ },
+ "oppdrift": {
+  "0.0": {
+   "tett_ved_karplata": {
+    "G_kN": 811,
+    "U_kN": 611,
+    "forhold": 1.19
+   },
+   "tett_under_plata_i_landkaret": {
+    "G_kN": 1505,
+    "U_kN": 889,
+    "forhold": 1.52
+   }
+  },
+  "0.3": {
+   "tett_ved_karplata": {
+    "G_kN": 811,
+    "U_kN": 611,
+    "forhold": 1.19
+   },
+   "tett_under_plata_i_landkaret": {
+    "G_kN": 1297,
+    "U_kN": 805,
+    "forhold": 1.45
+   }
+  },
+  "0.6": {
+   "tett_ved_karplata": {
+    "G_kN": 811,
+    "U_kN": 611,
+    "forhold": 1.19
+   },
+   "tett_under_plata_i_landkaret": {
+    "G_kN": 1089,
+    "U_kN": 722,
+    "forhold": 1.36
+   }
+  }
+ },
+ "grunntrykk": {
+  "0.0": {
+   "egen_vekt_trapperommet_kPa": 46.7,
+   "grunntrykk_faktisk_kPa": 72.5,
+   "grunntrykk_bruddgrense_kPa": 137.7,
+   "utnyttelse_bare_plata_rundt": {
+    "RIB": 0.46,
+    "Fyll, middels": 0.85,
+    "Fyll, svak": 1.09,
+    "Fyll, svak og lett (mye koks)": 1.49
+   },
+   "utnyttelse_plata_og_egenvekt_rundt": {
+    "RIB": 0.32,
+    "Fyll, middels": 0.51,
+    "Fyll, svak": 0.64,
+    "Fyll, svak og lett (mye koks)": 0.76
+   }
+  },
+  "0.3": {
+   "egen_vekt_trapperommet_kPa": 39.2,
+   "grunntrykk_faktisk_kPa": 65.0,
+   "grunntrykk_bruddgrense_kPa": 127.6,
+   "utnyttelse_bare_plata_rundt": {
+    "RIB": 0.43,
+    "Fyll, middels": 0.78,
+    "Fyll, svak": 1.01,
+    "Fyll, svak og lett (mye koks)": 1.38
+   },
+   "utnyttelse_plata_og_egenvekt_rundt": {
+    "RIB": 0.29,
+    "Fyll, middels": 0.48,
+    "Fyll, svak": 0.59,
+    "Fyll, svak og lett (mye koks)": 0.7
+   }
+  },
+  "0.6": {
+   "egen_vekt_trapperommet_kPa": 31.7,
+   "grunntrykk_faktisk_kPa": 57.5,
+   "grunntrykk_bruddgrense_kPa": 117.4,
+   "utnyttelse_bare_plata_rundt": {
+    "RIB": 0.4,
+    "Fyll, middels": 0.72,
+    "Fyll, svak": 0.93,
+    "Fyll, svak og lett (mye koks)": 1.27
+   },
+   "utnyttelse_plata_og_egenvekt_rundt": {
+    "RIB": 0.27,
+    "Fyll, middels": 0.44,
+    "Fyll, svak": 0.55,
+    "Fyll, svak og lett (mye koks)": 0.65
+   }
+  }
+ },
+ "grunntrykk_hele_plata_i_landkaret_uten_trappegangen_kPa": 85.5,
+ "setning": {
+  "ekstra_lokal_last_kPa": 33.6,
+  "vekt_trapperommet_kN": 1089,
+  "posten_i_lastkjeden_kN": 1188,
+  "punkter": {
+   "faktisk": {
+    "karet ved muren (innenfor)": {
+     "min_mm": 22,
+     "maks_mm": 65
+    },
+    "utvidelsen ved veggen mot trapperommet": {
+     "min_mm": 35,
+     "maks_mm": 110
+    },
+    "trapperommet ved døra": {
+     "min_mm": 39,
+     "maks_mm": 122
+    },
+    "midt i trapperommet": {
+     "min_mm": 42,
+     "maks_mm": 138
+    },
+    "trapperommet mot kanalen": {
+     "min_mm": 36,
+     "maks_mm": 114
+    }
+   },
+   "eurokode_psi2": {
+    "karet ved muren (innenfor)": {
+     "min_mm": 60,
+     "maks_mm": 177
+    },
+    "utvidelsen ved veggen mot trapperommet": {
+     "min_mm": 68,
+     "maks_mm": 207
+    },
+    "trapperommet ved døra": {
+     "min_mm": 71,
+     "maks_mm": 218
+    },
+    "midt i trapperommet": {
+     "min_mm": 72,
+     "maks_mm": 228
+    },
+    "trapperommet mot kanalen": {
+     "min_mm": 62,
+     "maks_mm": 194
+    }
+   }
+  },
+  "forskjeller": {
+   "karet ved muren (innenfor) → utvidelsen ved veggen mot trapperommet": {
+    "faktisk": {
+     "avstand_m": 4.7,
+     "forskjell_mm": [
+      13,
+      45
+     ],
+     "helning": "1/104"
+    },
+    "eurokode_psi2": {
+     "avstand_m": 4.7,
+     "forskjell_mm": [
+      8,
+      30
+     ],
+     "helning": "1/157"
+    }
+   },
+   "karet ved muren (innenfor) → trapperommet ved døra": {
+    "faktisk": {
+     "avstand_m": 5.4,
+     "forskjell_mm": [
+      17,
+      57
+     ],
+     "helning": "1/95"
+    },
+    "eurokode_psi2": {
+     "avstand_m": 5.4,
+     "forskjell_mm": [
+      11,
+      41
+     ],
+     "helning": "1/132"
+    }
+   },
+   "utvidelsen ved veggen mot trapperommet → trapperommet ved døra": {
+    "faktisk": {
+     "avstand_m": 0.7,
+     "forskjell_mm": [
+      4,
+      12
+     ],
+     "helning": "1/58"
+    },
+    "eurokode_psi2": {
+     "avstand_m": 0.7,
+     "forskjell_mm": [
+      3,
+      11
+     ],
+     "helning": "1/64"
+    }
+   },
+   "karet ved muren (innenfor) → midt i trapperommet": {
+    "faktisk": {
+     "avstand_m": 7.76,
+     "forskjell_mm": [
+      20,
+      73
+     ],
+     "helning": "1/106"
+    },
+    "eurokode_psi2": {
+     "avstand_m": 7.76,
+     "forskjell_mm": [
+      12,
+      51
+     ],
+     "helning": "1/152"
+    }
+   }
+  },
+  "uten_trapperommet": {
+   "punkter": {
+    "faktisk": {
+     "karet ved muren (innenfor)": {
+      "min_mm": 19,
+      "maks_mm": 57
+     },
+     "utvidelsen ved veggen mot trapperommet": {
+      "min_mm": 24,
+      "maks_mm": 72
+     },
+     "trapperommet ved døra": {
+      "min_mm": 24,
+      "maks_mm": 72
+     },
+     "midt i trapperommet": {
+      "min_mm": 23,
+      "maks_mm": 71
+     },
+     "trapperommet mot kanalen": {
+      "min_mm": 21,
+      "maks_mm": 65
+     }
+    },
+    "eurokode_psi2": {
+     "karet ved muren (innenfor)": {
+      "min_mm": 57,
+      "maks_mm": 169
+     },
+     "utvidelsen ved veggen mot trapperommet": {
+      "min_mm": 57,
+      "maks_mm": 169
+     },
+     "trapperommet ved døra": {
+      "min_mm": 56,
+      "maks_mm": 168
+     },
+     "midt i trapperommet": {
+      "min_mm": 53,
+      "maks_mm": 161
+     },
+     "trapperommet mot kanalen": {
+      "min_mm": 48,
+      "maks_mm": 146
+     }
+    }
+   },
+   "forskjeller": {
+    "karet ved muren (innenfor) → utvidelsen ved veggen mot trapperommet": {
+     "faktisk": {
+      "avstand_m": 4.7,
+      "forskjell_mm": [
+       5,
+       15
+      ],
+      "helning": "1/313"
+     },
+     "eurokode_psi2": {
+      "avstand_m": 4.7,
+      "forskjell_mm": [
+       0,
+       0
+      ],
+      "helning": "1/4700"
+     }
+    },
+    "karet ved muren (innenfor) → trapperommet ved døra": {
+     "faktisk": {
+      "avstand_m": 5.4,
+      "forskjell_mm": [
+       5,
+       15
+      ],
+      "helning": "1/360"
+     },
+     "eurokode_psi2": {
+      "avstand_m": 5.4,
+      "forskjell_mm": [
+       -1,
+       -1
+      ],
+      "helning": "1/5400"
+     }
+    },
+    "utvidelsen ved veggen mot trapperommet → trapperommet ved døra": {
+     "faktisk": {
+      "avstand_m": 0.7,
+      "forskjell_mm": [
+       0,
+       0
+      ],
+      "helning": "1/700"
+     },
+     "eurokode_psi2": {
+      "avstand_m": 0.7,
+      "forskjell_mm": [
+       -1,
+       -1
+      ],
+      "helning": "1/700"
+     }
+    },
+    "karet ved muren (innenfor) → midt i trapperommet": {
+     "faktisk": {
+      "avstand_m": 7.76,
+      "forskjell_mm": [
+       4,
+       14
+      ],
+      "helning": "1/554"
+     },
+     "eurokode_psi2": {
+      "avstand_m": 7.76,
+      "forskjell_mm": [
+       -4,
+       -8
+      ],
+      "helning": "1/970"
+     }
+    }
+   }
+  }
+ }
+}

@@ -16,7 +16,7 @@ Oppgavene, med status, estimat, tidsbruk og løsningsnotat, står i `TASKS.md` u
 
 | Fil | Kode | Innhold | Slik slår du opp |
 |---|---|---|---|
-| `kilder.md` | K1–K136 | Alle kilder, med dato, om de gjelder, hva de sier om kjelleren og sitater | Oversiktstabellen øverst. Søk på K-nummer eller emne. Detaljene står i seksjoner sortert etter type (A gjeldende beskrivelser og tegninger, deretter tegninger, RIB, møter, priser osv.). |
+| `kilder.md` | K1–K143 | Alle kilder, med dato, om de gjelder, hva de sier om kjelleren og sitater | Oversiktstabellen øverst. Søk på K-nummer eller emne. Detaljene står i seksjoner sortert etter type (A gjeldende beskrivelser og tegninger, deretter tegninger, RIB, møter, priser osv.). |
 | `antakelser.md` | AN1–AN86 | Antakelser med grunnlag, hvor de brukes, konsekvens og status | Én tabell, sortert på nummer |
 | `avklaringer.md` | A/B/C/D/F + nummer, S + nummer | Forutsetninger (F), tidligere åpne punkter (A, B, C, D, R, lukket 2026-12-10 med henvisning til oppgaven som løste eller eier dem), svar fra byggherren (S) og beslutningslogg | F: rammer prosjektet ikke løser selv. A–D: historiske ID-er som antakelsene og notatene viser til. S: byggherrens svar. Nye åpne spørsmål blir deloppgaver i `TASKS.md`. |
 | `mengder.md` | Postene A-01 … N-01 | Mengder med formel og kilde, per post | Samme postnummer som i `beskrivelse/` |
@@ -36,6 +36,7 @@ Hvert notat svarer på ett spørsmål. **Notatet er stedet der vurderingen og ta
 | Analyse | `notat_soyler_dybde.md` | Hvilke søyler går dypere enn ca. +0,6? | AN66, AN67, AN79, AN80 | Revidert 2026-12-09 med Kristians mål: ingen av de 20 målte går under bunn grop. Bare søylene langs murlinja og i E–G går trolig dypt (estimat). Lastveien er avklart 2026-12-06: alle søyler fører lasten inn i plata. |
 | Analyse | `notat_foringer.md` | Hvor går føringene inn og ut, og hvordan holdes karet tett? | C1–C4, C7 | Ferdig |
 | Beslutning | `notat_fundamenter_kanal.md` | Hvilken tilstand har fundamentene mot kanalen, og hvilke må forsterkes? | B4, AN59, AN84–AN86 | Ferdig 2026-12-10. Betongen er god. Alle må forsterkes for lastene etter ombyggingen. Valgt: armert plate 0,3 m i landkaret som binder vangene sammen. |
+| Beslutning | `notat_heis.md` | Hvilken heistype og grubedybde, og hva betyr den for graving, plata og sjakta? | D11, AN10 | Anbefaling 2026-12-14: personheis med lav grube (ca. 0,45 m), kabin 1100 × 2100 (TEK17). Plattformheis er ikke tillatt. Byggherren velger. Tre spørsmål til leverandør står i notatet. |
 | Registrering | `notat_natursteinsmur.md` | Hvor står natursteinsmuren, hvor bred er den, og hvor dypt står murene? | A5, B2, B15, S6, S8, S9, AN11, AN81–AN83 | Ferdig. Foten estimert 2026-12-10: tverrmuren undergraves ikke, langveggene og sydveggen understøpes. |
 | Registrering | `notat_bilder_graving.md` | Hva viser bildene fra rivingen og gravingen? | AN11, AN12, AN14, AN22, AN66 | Ferdig. Bildene fra prøvehullet mangler. |
 | Verktøy | `verktoy.md` | Hvordan DWG, IFC og punktsky kan brukes til tegningene | A3, S7 | Ferdig |

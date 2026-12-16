@@ -1,7 +1,7 @@
 ---
 title: "Fjordgata 30: Rapport om gjennomførte tiltak"
-subtitle: "Tilskudd til rehabilitering av bærekonstruksjon, Byantikvaren i Trondheim, ref. 2025/5928"
-date: 2026-11-30
+subtitle: "Fjordgata 30 – Stabilisering og istandsetting av bærende konstruksjoner. Byantikvaren i Trondheim, ref. 2025/5928"
+date: 2026-12-16
 company: KodeWorks Eiendom AS
 contact:
   name: Eirik Larsen
@@ -19,7 +19,7 @@ Prosjektet har gått i trinn som bygger på hverandre. Først kom tilstandsvurde
 
 Arbeidet har gitt ny kunnskap om bygget. Da kjellergulvet ble åpnet i august 2026, viste det seg at det opprinnelige bolverket med kavlegulv fortsatt lå igjen innenfor landkaret, i motsetning til det som tidligere var lagt til grunn. Konstruksjonen er dokumentert, og tømmeret innenfor landkaret er nå fjernet. Råtne og brannskadde deler er kastet. Brukbart tømmer, også de tverrgående stokkene, er tatt vare på for gjenbruk. Stokkene ble fjernet etter bekreftelse fra rådgivende ingeniør. Natursteinsmuren er avdekket og bevares.
 
-Løse, omrørte masser er fjernet på to tredeler av kjellerarealet. Videre graving avventer befaring med Riksantikvaren, Vitenskapsmuseet og NIKU 14. desember 2026. Deretter gjenstår selve istandsettingen av bæringen med nye fundamenter og stolper.
+Løse, omrørte masser er fjernet på to tredeler av kjellerarealet. Riksantikvaren befarte kjelleren 14. desember 2026. Videre graving skjer etter Riksantikvarens føringer, på grunnlag av et forslag fra prosjektet med bilder og skisser. Deretter gjenstår selve istandsettingen av bæringen med nye fundamenter og stolper.
 
 ## Om tilskuddet
 
@@ -33,7 +33,7 @@ Løse, omrørte masser er fjernet på to tredeler av kjellerarealet. Videre grav
 **Formål:** Utbedring av råteskader og utbedring av konstruksjon med hensyn til skjevheter og stabilitet
 :::
 
-Det godkjente prosjektbudsjettet var kr 2 285 714. Etter endringsmelding i juni 2026 er budsjettet nedjustert til kr 1 666 667, slik at tilskuddet utgjør 30 % av totalsummen. Prosjektperioden er forlenget til 31. desember 2026. Byantikvaren bekreftet 1. juli 2026 at endringen av prosjektet fra kontor til minilager ikke har betydning for tilskuddet, så lenge det benyttes til istandsetting av opprinnelige konstruksjoner.
+Det godkjente prosjektbudsjettet var kr 2 285 714. Etter endringsmelding i juni 2026 er budsjettet nedjustert til kr 1 666 667, slik at tilskuddet utgjør 30 % av totalsummen. Prosjektperioden er forlenget til 31. desember 2026, og Byantikvaren har godtatt forlengelsen. Byantikvaren bekreftet 1. juli 2026 at endringen av prosjektet fra kontor til minilager ikke har betydning for tilskuddet, så lenge det benyttes til istandsetting av opprinnelige konstruksjoner.
 
 ## Kulturminnet og utgangspunktet
 
@@ -87,7 +87,7 @@ Materialene er sortert i fraksjoner som trevirke, gips, isolasjon og elektrisk a
 
 ### Avdekking og kartlegging av bæresystemet
 
-Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. I november 2026 ble åpningen utvidet ved å fjerne en gulvås, slik at masser og tømmer kunne tas inn og ut av kjelleren. Etasjeskillet er midlertidig stempet ved åpningen. Undersøkelsene avdekket strekkstag av jern i etasjeskillet mellom kjeller og 1. etasje, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt.
+Vegger, gulv og himlinger ble åpnet punktvis med Fein-sag, slik at bare nødvendig materiale ble fjernet. Det ble tatt hull i etasjeskillet mellom kjeller og 1. etasje for inspeksjon og materialtransport. I november 2026 ble åpningen utvidet ved å fjerne en gulvås, slik at masser og tømmer kunne tas inn og ut av kjelleren. Etasjeskillet er midlertidig stempet ved åpningen. Undersøkelsene avdekket strekkstag av jern i etasjeskillet mellom kjeller og 1. etasje, trolig fra 1980-tallet. Stagene tar strekkrefter mellom langveggene og er tatt inn i beregningene til rådgivende ingeniør. Fundamenteringen langs langveggene er i ok stand, men er støpt rundt rundtømmer i varierende tilstand. Den må vurderes nærmere. Søylene i kjelleren er laserscannet og tegnet opp. Der scanneren ikke kom til, er de målt opp manuelt. I desember 2026 ble stolpene og betongfundamentene målt opp der gulvet er fjernet: 20 stolper i bruk i fire rekker, og fire fundamenter som ble støpt, men aldri tatt i bruk. Foten av murene rundt kjelleren ble fotografert med tommestokk og målebånd 11. desember 2026. Ingen fot er synlig, fordi murene går ned i jord eller løs stein, og ingenting ble gravd eller flyttet for å se den.
 
 Det viktigste funnet kom da kjellergulvet innenfor landkaret ble åpnet i august 2026. Under gulvbordene lå det opprinnelige bolverket med kavlegulv fortsatt igjen. Konstruksjonen besto av tre lag:
 
@@ -127,7 +127,7 @@ Fjerningen er gjort etter disse føringene. Utførende har arbeidet etter en skr
 
 De grove tverrgående stokkene er det nederste laget i bolverket. De har ikke lenger bærende funksjon, fordi bygget i dag står på konstruksjonen fra 1980-tallet. Stokkene ligger an på muren uten innfesting, og strekkstagene i etasjeskillet mellom kjeller og 1. etasje tar strekkreftene i langveggene. De tekniske tegningene i den godkjente rammesøknaden for kontorombygging av bygget, som er lagt på is etter omleggingen til minilager, viser betongfundamenter som går dypere enn der stokkene ligger. Fjerning av stokkene er dermed en forutsetning for prosjektet, og vurdering av hva som er råttent og hva som kan brukes på nytt, inngår i ombrukskartleggingen. Rådgivende ingeniør bygg bekreftet 5. november 2026 at stokkene kan fjernes.
 
-Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundamentene. De lengste ble kappet til 2,60 m med 20 cm tillegg for tilpasning og tapping, kontrollmålt mot stolpehøyden, med sikte på gjenbruk som stolper når stolpene i de ytre stolperekkene skal skiftes. Stokkene i midten ble kortere på grunn av eksisterende søyler. Skadet og råttent tømmer ble skilt ut og fjernet. Det brukbare tømmeret er lagret i kjelleren mot kanalen i påvente av gjenbruk.
+Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundamentene. De lengste ble kappet til 2,60 m med 20 cm tillegg for tilpasning og tapping, kontrollmålt mot stolpehøyden, med sikte på gjenbruk som stolper når stolpene i de ytre stolperekkene skal skiftes. Stokkene i midten ble kortere på grunn av eksisterende søyler. Skadet og råttent tømmer ble skilt ut og fjernet. Det brukbare tømmeret er lagret i kjelleren mot kanalen i påvente av gjenbruk. I desember 2026 ble endeflatene på stokkene fotografert med målebånd, og hver stokk er registrert med nummer, diameter og tilstand, som grunnlag for å velge hva som kan gjenbrukes hvor.
 
 | ![](../bilder/20260928_013200.jpg) | ![](../bilder/20261112_062142.jpg) |
 |:---:|:---:|
@@ -139,7 +139,7 @@ Stokkene ble kappet i november 2026. De fleste ble kappet mellom betongfundament
 
 ### Masser i kjelleren
 
-For å komme til fundamentene og gi plass til nytt kjellergulv må løse masser i kjelleren fjernes. Inngrep i grunnen ligger under Riksantikvarens ansvarsområde. I svar 24. september 2026 tilbød Riksantikvaren befaring når løst materiale er ryddet, og ba om at det ikke graves ned i faste masser i arbeidet som pågår. Arbeidet i kjelleren har fulgt dette: bare løse, omrørte masser er fjernet, og videre graving avventer befaringen.
+For å komme til fundamentene og gi plass til nytt kjellergulv må løse masser i kjelleren fjernes. Inngrep i grunnen ligger under Riksantikvarens ansvarsområde. I svar 24. september 2026 tilbød Riksantikvaren befaring når løst materiale er ryddet, og ba om at det ikke graves ned i faste masser i arbeidet som pågår. Arbeidet i kjelleren har fulgt dette: bare løse, omrørte masser er fjernet. Riksantikvaren befarte kjelleren 14. desember 2026. Prosjektet sender et forslag med bilder og skisser for videre graving, og Riksantikvaren gir føringer for det videre arbeidet, blant annet om prøvehull nærmere natursteinsmuren.
 
 Det er utført en prøvegraving i hjørnet mot Fjordgata 28, for å forstå grunnmuren i dette hjørnet av eiendommen. En mindre seksjon er klargjort slik at sidesnittet av massene nedover kan ses. Prøvegravingen er utført etter samme skriftlige instruks som alt annet arbeid i kjelleren: arbeidet stanses hvis man treffer fast grunn eller gjør funn. Deretter er sagflis, løs grus og omrørte masser fjernet i november 2026. Gravingen er gjort for hånd med spade og trillebår og med en liten elektrisk dumper, med fast oppfølging på stedet. Arbeidet skulle stanses dersom det dukket opp lag som ikke var omrørt fyll.
 
@@ -181,7 +181,7 @@ Etter at den tidligere oppdelingen av bygget var revet, ble brannsikringen tilpa
 
 **Gjenstående, og hva det avhenger av:**
 
-- Videre graving i kjelleren, innenfor de rammene Riksantikvaren setter. Avhenger av Riksantikvarens befaring 14. desember 2026.
+- Videre graving i kjelleren, innenfor de rammene Riksantikvaren setter. Avhenger av Riksantikvarens føringer etter befaringen 14. desember 2026 og forslaget prosjektet sender.
 - Vurdering av fundamenteringen langs langveggene, der den er støpt rundt rundtømmer, og forsterking av fundamenter i utsatte hjørner. Avhenger av videre graving og prosjektering fra rådgivende ingeniør.
 - Midlertidig sikring av bæringen under utskifting av stolper og støping, etter anvisning fra rådgivende ingeniør. Avhenger av prosjekteringen.
 - Permanent løsning for åpningen i etasjeskillet mellom kjeller og 1. etasje, der en gulvås er fjernet og etasjeskillet er midlertidig stempet. Avhenger av anvisning fra rådgivende ingeniør.
@@ -209,8 +209,9 @@ Arbeidet er utført av egne ansatte, innleid personell (KMTE AS, HRP AS og SAAHA
 - **4. september 2026:** skriftlig uttalelse om håndtering av hovedkonstruksjonene i underetasje og kjeller.
 - **1. oktober 2026:** befaring. Byantikvaren bekreftet at det som til da var kappet bort, var i tråd med deres føringer.
 - **27. oktober og 27. november 2026:** befaringer om status i kjelleren.
+- **14. desember 2026:** befaring med Riksantikvaren i kjelleren. Prosjektet sender et forslag for videre graving, og Riksantikvaren gir føringer.
 
-Det er avtalt fast befaring annenhver uke. Riksantikvaren kommer på befaring 14. desember 2026 sammen med Vitenskapsmuseet og NIKU, eventuelt også fylkeskommunen.
+Det er avtalt fast befaring med Byantikvaren annenhver uke.
 
 ## Fotodokumentasjon
 
