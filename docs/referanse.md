@@ -91,7 +91,7 @@ Sjekksum (SHA256) av hver original → navnet i `processed/` og md5 fra Drive (`
 
 Én rad per bilde per tag. Et bilde kan ha 5–20 rader.
 
-### `scores_clip.csv` — long format, nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_clip.py`
+### `scores_clip.csv` — long format, nye rader legges til, rader for fjernede bilder tas ut, skrives av `score_clip.py`, lokal (ikke i git)
 
 | Kolonne | Beskrivelse |
 |---|---|
@@ -99,7 +99,7 @@ Sjekksum (SHA256) av hver original → navnet i `processed/` og md5 fra Drive (`
 | `tag` | Tag fra vokabularet (alle unike tags fra `scores_ram.csv`) |
 | `clip_score` | Cosine-similaritet mellom bilde og tag (ca. 0.1–0.4) |
 
-Hvert bilde har én rad per tag i hele vokabularet (719 tags × 1258 bilder = 904 502 rader).
+Hvert bilde har én rad per tag i hele vokabularet (826 tags × 1 998 bilder = 1 650 348 rader 2026-12-17, ca. 60 MB). Fila ligger ikke i git og lages av `score_clip.py` på hver maskin. Kalibreringen og totalscoren følger den ikke, men krever at den er fullstendig når de kjøres (se [bildescoring.md](bildescoring.md#kjør-hele-pipelinen)).
 
 ### `scores_total.csv` — regenereres fullt av `build_scores.py`
 
@@ -124,11 +124,11 @@ Ridge-regresjonskoeffisienter for alle 719 CLIP-tags + intercept.
 
 ### `scoring_state.json` — skrives av `calibrate_combined.py` og `build_scores.py`
 
-Sjekksum (SHA256) av hver fil steget leser og skriver, per steg, fra siste kjøring (`null` når filen mangler), og for kalibreringen også `alpha`. Er alt likt, hoppes steget over. Ligger i git, så sjekksummene følger dataene mellom maskinene.
+Sjekksum (SHA256) av hver fil steget leser og skriver, per steg, fra siste kjøring (`null` når filen mangler), og for kalibreringen også `alpha`. Er alt likt, hoppes steget over. Ligger i git, så sjekksummene følger dataene mellom maskinene. `scores_clip.csv` er ikke med, fordi den er lokal og kan avvike litt mellom maskiner. `scores_ram.csv` (taggene) og `scores_auto.csv` (bildene) står for den.
 
 ### `weights_combined.json` — skrives av `calibrate_combined.py`
 
-Ridge-regresjonskoeffisienter for alle 723 features (4 auto + 719 tags). Inneholder scaler-parametrene (`mean`, `std`) per feature siden features StandardScales før regresjon. Format:
+Ridge-regresjonskoeffisienter for alle features (4 auto + hver tagg i `scores_ram.csv`, 830 i alt 2026-12-17). Inneholder scaler-parametrene (`mean`, `std`) per feature siden features StandardScales før regresjon. Format:
 
 ```json
 {
@@ -213,7 +213,7 @@ fjordgata30/
 │   ├── scores_auto.csv
 │   ├── scores_manual.csv
 │   ├── scores_ram.csv
-│   ├── scores_clip.csv
+│   ├── scores_clip.csv          – lokal, ikke i git (score_clip.py)
 │   ├── scores_total.csv
 │   ├── weights_auto.json
 │   ├── weights_tags.json

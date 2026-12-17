@@ -203,8 +203,9 @@ def get_image_datetime(path: Path, fallback_dates: dict[Path, datetime]) -> date
 REGISTER = _cfg.DATA_DIR / "image_register.json"
 REGISTER_ABOUT = ("Navneregisteret for bildene (scripts/process_images.py): sjekksum (SHA256) av hver original "
                   "-> navnet i processed/ og md5 fra Drive. retired = pensjonerte navn (originalen er fjernet fra "
-                  "Drive); de gis aldri til et annet bilde. Ligger i git, så alle får samme navn og score-radene i "
-                  "data/ passer. Redigeres ikke for hånd.")
+                  "Drive, eller bildet var en kopi uten original av bildet i copy_of); de gis aldri til et annet "
+                  "bilde. Ligger i git, så alle får samme navn og score-radene i data/ passer. Redigeres ikke for "
+                  "hånd.")
 
 
 def _load_source_hashes() -> dict | None:

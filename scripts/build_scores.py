@@ -13,11 +13,15 @@ Dette er den eneste filen som regenereres fullt ut – alle kildefiler forblir u
 Valgfrie kildefiler (brukes automatisk hvis de finnes):
   weights_combined.json – kombinert modell, auto + tags (T50) – prioriteres
   weights_auto.json     – regresjonskoeffisienter for auto-metrikker (T41)
-  scores_clip.csv       – CLIP-scorer per tag per bilde (T46)
   weights_tags.json     – regresjonskoeffisienter per tag (T47)
 
-Hoppes over når kildefilene og scores_total.csv er uendret siden forrige
-kjøring (sjekksummer i data/scoring_state.json).
+scores_clip.csv (CLIP-scorer per tag per bilde, T46) ligger ikke i git og lages
+lokalt av score_clip.py. Når totalscoren bygges, må den finnes og ha en score for
+hvert bilde og hver tagg; ellers stopper scriptet uten å skrive noe.
+
+Hoppes over når kildefilene, scores_ram.csv (taggene) og scores_total.csv er
+uendret siden forrige kjøring (sjekksummer i data/scoring_state.json).
+scores_clip.csv følges ikke (se scoring_state.py).
 
 Bruk:
     python scripts/build_scores.py
@@ -40,6 +44,7 @@ import scoring_state
 from config import DATA_DIR  # noqa: E402
 SCORES_AUTO  = DATA_DIR / "scores_auto.csv"
 SCORES_CLIP   = DATA_DIR / "scores_clip.csv"
+SCORES_RAM    = DATA_DIR / "scores_ram.csv"
 SCORES_MANUAL = DATA_DIR / "scores_manual.csv"
 SCORES_TOTAL  = DATA_DIR / "scores_total.csv"
 WEIGHTS_JSON     = DATA_DIR / "weights_auto.json"
@@ -47,7 +52,8 @@ TAG_WEIGHTS_JSON = DATA_DIR / "weights_tags.json"
 WEIGHTS_COMBINED = DATA_DIR / "weights_combined.json"
 
 STEP = "build_scores"
-TRACKED = [SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL, WEIGHTS_JSON, TAG_WEIGHTS_JSON,
+# scores_clip.csv is local and not tracked; scores_ram.csv (the tags) stands in for it
+TRACKED = [SCORES_AUTO, SCORES_RAM, SCORES_MANUAL, WEIGHTS_JSON, TAG_WEIGHTS_JSON,
            WEIGHTS_COMBINED, SCORES_TOTAL]
 
 P_LOW, P_HIGH = 5, 95
@@ -85,9 +91,9 @@ def _read_manual() -> dict[str, str]:
         return {row["filnavn"]: row["score"] for row in csv.DictReader(f) if row.get("score", "").strip()}
 
 
-def _read_clip() -> dict[str, dict[str, float]]:
+def _read_clip() -> dict[str, dict[str, float]] | None:
     if not SCORES_CLIP.exists():
-        return {}
+        return None
     clip: dict[str, dict[str, float]] = {}
     with SCORES_CLIP.open(newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -113,6 +119,12 @@ def main() -> None:
             print(f"Endret siden forrige kjøring: {', '.join(changed)}")
         else:
             print("Ingen lagret sjekksum fra før – bygger og lagrer sjekksummen.")
+
+    clip_rows = _read_clip()
+    problem = scoring_state.clip_problem(clip_rows)
+    if problem:
+        print(f"FEIL: {problem} {SCORES_TOTAL.name} er ikke endret.")
+        sys.exit(1)
 
     print(f"Leser {SCORES_AUTO.name} …")
     rows = _read_auto()
@@ -146,8 +158,7 @@ def main() -> None:
     manual = _read_manual()
     print(f"Manuelle scores: {len(manual)} bilder ratet")
 
-    # Last CLIP og tag-vekter
-    clip_rows = _read_clip()
+    # Last tag-vekter
     tag_weights = None
     if TAG_WEIGHTS_JSON.exists() and clip_rows:
         tag_weights = json.loads(TAG_WEIGHTS_JSON.read_text(encoding="utf-8"))

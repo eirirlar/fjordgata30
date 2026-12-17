@@ -9,12 +9,16 @@
 T50 – Kombinert Ridge-regresjon på auto-metrikker + CLIP-tags → weights_combined.json.
 
 Auto-metrikker normaliseres til 1–10 med p5/p95 (samme som build_scores.py).
-Alle 723 features skaleres deretter med StandardScaler før Ridge, siden
-auto-metrikker (1–10) og CLIP-scores (~0.1–0.4) er på ulike skalaer.
+Alle features (4 auto + hver tagg i scores_ram.csv) skaleres deretter med
+StandardScaler før Ridge, siden auto-metrikker (1–10) og CLIP-scores (~0.1–0.4)
+er på ulike skalaer.
 
-Hoppes over når scores_auto.csv, scores_clip.csv, scores_manual.csv,
+Hoppes over når scores_auto.csv, scores_ram.csv, scores_manual.csv,
 weights_combined.json og alpha er uendret siden forrige kjøring (sjekksummer i
-data/scoring_state.json). Nye manuelle vurderinger fanges dermed opp automatisk.
+data/scoring_state.json). Nye manuelle vurderinger, nye bilder og nye tagger
+fanges dermed opp automatisk. scores_clip.csv ligger ikke i git og følges ikke
+(se scoring_state.py). Når kalibreringen kjøres, må den finnes lokalt og ha en
+score for hvert bilde og hver tagg; ellers stopper scriptet uten å skrive noe.
 
 Bruk:
     python scripts/calibrate_combined.py --dry-run
@@ -39,6 +43,7 @@ import scoring_state
 from config import DATA_DIR  # noqa: E402
 SCORES_AUTO      = DATA_DIR / "scores_auto.csv"
 SCORES_CLIP      = DATA_DIR / "scores_clip.csv"
+SCORES_RAM       = DATA_DIR / "scores_ram.csv"
 SCORES_MANUAL    = DATA_DIR / "scores_manual.csv"
 WEIGHTS_COMBINED = DATA_DIR / "weights_combined.json"
 
@@ -87,7 +92,9 @@ def _read_auto_normalized() -> dict[str, dict[str, float]]:
     return result
 
 
-def _read_clip() -> dict[str, dict[str, float]]:
+def _read_clip() -> dict[str, dict[str, float]] | None:
+    if not SCORES_CLIP.exists():
+        return None
     clip: dict[str, dict[str, float]] = {}
     with SCORES_CLIP.open(newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -115,12 +122,13 @@ def main() -> None:
                         help="Kalibrer selv om grunnlaget er uendret")
     args = parser.parse_args()
 
-    for f in (SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL):
+    for f in (SCORES_AUTO, SCORES_RAM, SCORES_MANUAL):
         if not f.exists():
             print(f"FEIL: {f.name} finnes ikke.")
             sys.exit(1)
 
-    tracked = [SCORES_AUTO, SCORES_CLIP, SCORES_MANUAL, WEIGHTS_COMBINED]
+    # scores_clip.csv is local and not tracked; scores_ram.csv (the tags) stands in for it
+    tracked = [SCORES_AUTO, SCORES_RAM, SCORES_MANUAL, WEIGHTS_COMBINED]
     params = {"alpha": args.alpha}
     print("Sjekker om grunnlaget er endret siden forrige kalibrering …", flush=True)
     fp = scoring_state.fingerprint(tracked, params)
@@ -138,11 +146,17 @@ def main() -> None:
     from sklearn.linear_model import Ridge
     from sklearn.preprocessing import StandardScaler
 
+    clip = _read_clip()
+    problem = scoring_state.clip_problem(clip)
+    if problem:
+        print(f"FEIL: {problem} Vektene er ikke endret.")
+        sys.exit(1)
     auto   = _read_auto_normalized()
-    clip   = _read_clip()
     manual = _read_manual()
 
-    all_tags = sorted({tag for tags in clip.values() for tag in tags})
+    # The tags in scores_ram.csv, not those in scores_clip.csv: a local CLIP file can
+    # hold tags that have since left the vocabulary, and would then give other features.
+    all_tags = scoring_state.vocabulary()
 
     joined = [fn for fn in manual if fn in auto and fn in clip]
     if len(joined) < 10:

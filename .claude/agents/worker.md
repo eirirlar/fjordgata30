@@ -15,3 +15,4 @@ Du utfører én avgrenset bestilling for prosjektet Fjordgata 30.
 - Ikke gjett. Er kilder uenige, eller mangler noe, stopp og meld fra.
 - Skriv norsk bokmål i dokumenter og engelsk i kode.
 - Svar kort, med fil og linje for hvert funn. Si hva du ikke fikk gjort.
+- Rydd etter deg: ikke la scripts gå i bakgrunnen når du leverer, og slett sandkasser og kladd du har laget. Si fra om det som må bli liggende. Bruker et script mye lenger tid enn ventet, stopp det og finn årsaken.

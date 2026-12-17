@@ -14,3 +14,4 @@ Du kontrollerer én bestemt ting for prosjektet Fjordgata 30. Du endrer ingen fi
 - Kjør bare scripts som bestillingen nevner.
 - For hvert funn: VESENTLIG eller SMÅTING, fil og linje, hva som står, hva fasiten sier, og forslag.
 - Oppgi hvor mange punkter du sjekket. «Ingen funn» er et gyldig svar. Ikke let etter noe å si.
+- Rydd etter deg: ikke la scripts gå i bakgrunnen når du leverer, og slett sandkasser og kladd du har laget. Si fra om det som må bli liggende. Bruker et script mye lenger tid enn ventet, stopp det og finn årsaken.

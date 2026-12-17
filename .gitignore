@@ -24,3 +24,7 @@ prosjektering/kjeller/tegninger/*.png
 prosjektering/kjeller/tegninger/*.svg
 prosjektering/kjeller/beregninger/*.png
 prosjektering/kjeller/beregninger/*.svg
+
+# CLIP-scorene (data/scores_clip.csv) er for store for git og lages lokalt av scripts/score_clip.py
+# (noen minutter). Kalibreringen og totalscoren følger ikke fila, se scripts/scoring_state.py.
+data/scores_clip.csv

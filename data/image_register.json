@@ -1,5 +1,5 @@
 {
- "_om": "Navneregisteret for bildene (scripts/process_images.py): sjekksum (SHA256) av hver original -> navnet i processed/ og md5 fra Drive. retired = pensjonerte navn (originalen er fjernet fra Drive); de gis aldri til et annet bilde. Ligger i git, så alle får samme navn og score-radene i data/ passer. Redigeres ikke for hånd.",
+ "_om": "Navneregisteret for bildene (scripts/process_images.py): sjekksum (SHA256) av hver original -> navnet i processed/ og md5 fra Drive. retired = pensjonerte navn (originalen er fjernet fra Drive, eller bildet var en kopi uten original av bildet i copy_of); de gis aldri til et annet bilde. Ligger i git, så alle får samme navn og score-radene i data/ passer. Redigeres ikke for hånd.",
  "images": {
   "0025021f47d31c98cda6bf12f96e45200763755d2f13d5de6b84ab0b54ea2966": {
    "name": "20230113_140913.jpg",
@@ -13427,6 +13427,30 @@
     "extracted/bilder2/processed/20201228_121146.jpg"
    ]
   },
+  "20221020_050156.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221020_050156.jpg",
+   "originals": [],
+   "copy_of": "20231211_105658.jpg"
+  },
+  "20221020_050220.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221020_050220.jpg",
+   "originals": [],
+   "copy_of": "20231211_105701.jpg"
+  },
+  "20221103_022936.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221103_022936.jpg",
+   "originals": [],
+   "copy_of": "20231211_105704.jpg"
+  },
+  "20221107_034938.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221107_034938.jpg",
+   "originals": [],
+   "copy_of": "20231211_105654.jpg"
+  },
   "20221111_095128.jpg": {
    "date": "2026-12-08",
    "sha256": "18b6a00c0e1be76b58b26fd366c35eef826e1547fe4aee6a110696bb90c12926",
@@ -13853,6 +13877,378 @@
    "originals": [
     "extracted/bilder2/processed/20221208_001248.jpg"
    ]
+  },
+  "20221116_230620.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230620.jpg",
+   "originals": [],
+   "copy_of": "20221111_095128_001.jpg"
+  },
+  "20221116_230622.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230622.jpg",
+   "originals": [],
+   "copy_of": "20221111_095301_001.jpg"
+  },
+  "20221116_230622_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230622_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_095441_001.jpg"
+  },
+  "20221116_230622_002.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230622_002.jpg",
+   "originals": [],
+   "copy_of": "20221111_095435_001.jpg"
+  },
+  "20221116_230622_003.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230622_003.jpg",
+   "originals": [],
+   "copy_of": "20221111_095236_001.jpg"
+  },
+  "20221116_230626.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230626.jpg",
+   "originals": [],
+   "copy_of": "20221111_095507_001.jpg"
+  },
+  "20221116_230626_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230626_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_095448_001.jpg"
+  },
+  "20221116_230628.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230628.jpg",
+   "originals": [],
+   "copy_of": "20221111_100434_001.jpg"
+  },
+  "20221116_230628_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230628_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_100441_001.jpg"
+  },
+  "20221116_230630.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230630.jpg",
+   "originals": [],
+   "copy_of": "20221111_100515_001.jpg"
+  },
+  "20221116_230630_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230630_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_100528_001.jpg"
+  },
+  "20221116_230632.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230632.jpg",
+   "originals": [],
+   "copy_of": "20221111_100533_001.jpg"
+  },
+  "20221116_230634.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230634.jpg",
+   "originals": [],
+   "copy_of": "20221111_100730_001.jpg"
+  },
+  "20221116_230634_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230634_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_100736_001.jpg"
+  },
+  "20221116_230636.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230636.jpg",
+   "originals": [],
+   "copy_of": "20221111_100829_001.jpg"
+  },
+  "20221116_230636_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230636_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_100944_001.jpg"
+  },
+  "20221116_230638.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230638.jpg",
+   "originals": [],
+   "copy_of": "20221111_101015_001.jpg"
+  },
+  "20221116_230638_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230638_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101031_001.jpg"
+  },
+  "20221116_230640.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230640.jpg",
+   "originals": [],
+   "copy_of": "20221111_101122_001.jpg"
+  },
+  "20221116_230640_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230640_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101114_001.jpg"
+  },
+  "20221116_230640_002.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230640_002.jpg",
+   "originals": [],
+   "copy_of": "20221111_101055_001.jpg"
+  },
+  "20221116_230642.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230642.jpg",
+   "originals": [],
+   "copy_of": "20221111_101141_001.jpg"
+  },
+  "20221116_230642_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230642_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101131_001.jpg"
+  },
+  "20221116_230642_002.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221116_230642_002.jpg",
+   "originals": [],
+   "copy_of": "20221111_101220_001.jpg"
+  },
+  "20221208_001158.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001158.jpg",
+   "originals": [],
+   "copy_of": "20221111_101233_001.jpg"
+  },
+  "20221208_001200.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001200.jpg",
+   "originals": [],
+   "copy_of": "20221111_101246_001.jpg"
+  },
+  "20221208_001202.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001202.jpg",
+   "originals": [],
+   "copy_of": "20221111_101343_001.jpg"
+  },
+  "20221208_001202_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001202_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101407_001.jpg"
+  },
+  "20221208_001204.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001204.jpg",
+   "originals": [],
+   "copy_of": "20221111_101425_001.jpg"
+  },
+  "20221208_001204_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001204_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101420_001.jpg"
+  },
+  "20221208_001206.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001206.jpg",
+   "originals": [],
+   "copy_of": "20221111_101447_001.jpg"
+  },
+  "20221208_001206_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001206_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101434_001.jpg"
+  },
+  "20221208_001208.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001208.jpg",
+   "originals": [],
+   "copy_of": "20221111_101520_001.jpg"
+  },
+  "20221208_001210.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001210.jpg",
+   "originals": [],
+   "copy_of": "20221111_101535_001.jpg"
+  },
+  "20221208_001212.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001212.jpg",
+   "originals": [],
+   "copy_of": "20221111_101614_001.jpg"
+  },
+  "20221208_001212_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001212_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101755_001.jpg"
+  },
+  "20221208_001214.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001214.jpg",
+   "originals": [],
+   "copy_of": "20221111_101811_001.jpg"
+  },
+  "20221208_001216.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001216.jpg",
+   "originals": [],
+   "copy_of": "20221111_101814_001.jpg"
+  },
+  "20221208_001216_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001216_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_101828_001.jpg"
+  },
+  "20221208_001220.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001220.jpg",
+   "originals": [],
+   "copy_of": "20221111_102115_001.jpg"
+  },
+  "20221208_001222.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001222.jpg",
+   "originals": [],
+   "copy_of": "20221111_102151_001.jpg"
+  },
+  "20221208_001222_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001222_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_102122_001.jpg"
+  },
+  "20221208_001224.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001224.jpg",
+   "originals": [],
+   "copy_of": "20221111_102215_001.jpg"
+  },
+  "20221208_001224_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001224_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_102201_001.jpg"
+  },
+  "20221208_001228.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001228.jpg",
+   "originals": [],
+   "copy_of": "20221111_102605_001.jpg"
+  },
+  "20221208_001228_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001228_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_102628_001.jpg"
+  },
+  "20221208_001230.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001230.jpg",
+   "originals": [],
+   "copy_of": "20221111_102647_001.jpg"
+  },
+  "20221208_001230_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001230_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_102653_001.jpg"
+  },
+  "20221208_001234.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001234.jpg",
+   "originals": [],
+   "copy_of": "20221111_103035_001.jpg"
+  },
+  "20221208_001236.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001236.jpg",
+   "originals": [],
+   "copy_of": "20221111_103214_001.jpg"
+  },
+  "20221208_001236_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001236_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_103235_001.jpg"
+  },
+  "20221208_001238.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001238.jpg",
+   "originals": [],
+   "copy_of": "20221111_103251_001.jpg"
+  },
+  "20221208_001238_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001238_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_103310_001.jpg"
+  },
+  "20221208_001240.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001240.jpg",
+   "originals": [],
+   "copy_of": "20221111_103501_001.jpg"
+  },
+  "20221208_001242.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001242.jpg",
+   "originals": [],
+   "copy_of": "20221111_103526_001.jpg"
+  },
+  "20221208_001242_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001242_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_103521_001.jpg"
+  },
+  "20221208_001244.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001244.jpg",
+   "originals": [],
+   "copy_of": "20221111_103637_001.jpg"
+  },
+  "20221208_001244_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001244_001.jpg",
+   "originals": [],
+   "copy_of": "20221111_103546_001.jpg"
+  },
+  "20221208_001244_002.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001244_002.jpg",
+   "originals": [],
+   "copy_of": "20221111_103630_001.jpg"
+  },
+  "20221208_001246.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001246.jpg",
+   "originals": [],
+   "copy_of": "20221111_103919_001.jpg"
+  },
+  "20221208_001248.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20221208_001248.jpg",
+   "originals": [],
+   "copy_of": "20221111_104021_001.jpg"
+  },
+  "20230112_015734.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20230112_015734.jpg",
+   "originals": [],
+   "copy_of": "20231215_090411.jpg"
   },
   "20230112_101228_001.jpg": {
    "date": "2026-12-08",
@@ -22058,6 +22454,18 @@
     "extracted/bilder2/processed/20260217_135057.jpg"
    ]
   },
+  "20260523_150000_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20260523_150000_001.jpg",
+   "originals": [],
+   "copy_of": "UNPARSABLE_DATE_057.jpg"
+  },
+  "20260523_150000_005.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:20260523_150000_005.jpg",
+   "originals": [],
+   "copy_of": "UNPARSABLE_DATE_063.jpg"
+  },
   "20260528_134537_001.jpg": {
    "date": "2026-12-08",
    "sha256": "db58d544fd715ab025ab9d173d70fb143a0738a301e8b272684ab19b807bdc6b",
@@ -22331,6 +22739,66 @@
     "extracted/bilder2/processed/20260523_150000_005.jpg"
    ]
   },
+  "20260620_000032.jpg": {
+   "date": "2026-12-17",
+   "sha256": "7d0edf17051a1a1c716dcea54cd9469799ac2d82a0143f17ddaa019b900e6757",
+   "originals": [],
+   "copy_of": "20260620_080001.jpg"
+  },
+  "20260620_080000.jpg": {
+   "date": "2026-12-17",
+   "sha256": "5bd686cd02d0cd0ff8130d1ca21eed397e4aba56c5b692f35e3d37ade9c048d3",
+   "originals": [],
+   "copy_of": "20260620_000024.jpg"
+  },
+  "20260624_100835_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "984e34b5e5cdb5056c63082fced226dcb3ebeebba33e87ac4f8a308e227e12a7",
+   "originals": [],
+   "copy_of": "20260624_100835.jpg"
+  },
+  "20260624_101715_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "7c88f58d3778a770c2a000c0d15f83f8424c79be506f51599b7f6fc2b0c4ca0b",
+   "originals": [],
+   "copy_of": "20260624_101715.jpg"
+  },
+  "20260624_102105_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "b4a71dd46df53d882a03e46bde103f6228f31ef44c8d8a03c1cf7929aa4d89d0",
+   "originals": [],
+   "copy_of": "20260624_102105.jpg"
+  },
+  "20260624_102758_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "654740f541dbd1c0749a46f89e609119e8c4fb944829b99ffae31cdffb0ebbbf",
+   "originals": [],
+   "copy_of": "20260624_102758.jpg"
+  },
+  "20260624_102900_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "355226a4e9fe1f2b05d2d09be9492527226c17e3bdde17d9ccbc87b87a4c5d1c",
+   "originals": [],
+   "copy_of": "20260624_102900.jpg"
+  },
+  "20260624_112909_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "b7ab1409d8a0f9bf7279f02896bd8d10b4b143282bac8e51b7b7f87cec7f5f60",
+   "originals": [],
+   "copy_of": "20260624_112909.jpg"
+  },
+  "20260624_114133_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "897cd1eea35ae23cc0368f9f8fec28ea4a9c3424c1260bebfda413d76f821cc7",
+   "originals": [],
+   "copy_of": "20260624_114133.jpg"
+  },
+  "20260624_114922_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "3514a303371f8b35f84af9c68b2964d3eea67a7e0dd47048ea9bc4793e00c6a6",
+   "originals": [],
+   "copy_of": "20260624_114922.jpg"
+  },
   "20260716_081049.jpg": {
    "date": "2026-12-08",
    "sha256": "02c94ec31d30f6fb07d9f4bc2a4a9c73291aadadc6865263bf5906b2c9e3c1d8",
@@ -22351,6 +22819,180 @@
    "originals": [
     "extracted/bilder1/Kristian 2026 minilager/image0.jpeg"
    ]
+  },
+  "20260727_063720.jpg": {
+   "date": "2026-12-17",
+   "sha256": "aa873c8cbebac41cfffd3ad05ecb4e1044d455e1b4e58da5887b68d483d20429",
+   "originals": [],
+   "copy_of": "20260707_125252.jpg"
+  },
+  "20260727_063724.jpg": {
+   "date": "2026-12-17",
+   "sha256": "db1f3f1c728efb1024e9e1fc941a79913d4a583f2770a1823a815beacd6036f3",
+   "originals": [],
+   "copy_of": "20260707_125256.jpg"
+  },
+  "20260727_063728.jpg": {
+   "date": "2026-12-17",
+   "sha256": "c66c54f35470f08749ad953450bf2c4166c29dc286fc99b23bfa3c6becb8facb",
+   "originals": [],
+   "copy_of": "20260707_125300.jpg"
+  },
+  "20260727_063732.jpg": {
+   "date": "2026-12-17",
+   "sha256": "c2b026a553e0aa9d2498f1372cefeeb5c82dbbaaa796f68849f1952f81793498",
+   "originals": [],
+   "copy_of": "20260707_125304.jpg"
+  },
+  "20260727_063734.jpg": {
+   "date": "2026-12-17",
+   "sha256": "dddaf97cb63c628cd14777eed938da0fa9b905d2523e651a54428736c5376c35",
+   "originals": [],
+   "copy_of": "20260707_125308.jpg"
+  },
+  "UNPARSABLE_DATE_001.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_001.jpg",
+   "originals": [],
+   "copy_of": "20260707_125300.jpg"
+  },
+  "UNPARSABLE_DATE_002.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_002.jpg",
+   "originals": [],
+   "copy_of": "20260707_125300.jpg"
+  },
+  "UNPARSABLE_DATE_003.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_003.jpg",
+   "originals": [],
+   "copy_of": "20260707_125252.jpg"
+  },
+  "UNPARSABLE_DATE_004.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_004.jpg",
+   "originals": [],
+   "copy_of": "20260707_125252.jpg"
+  },
+  "UNPARSABLE_DATE_005.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_005.jpg",
+   "originals": [],
+   "copy_of": "20260707_125256.jpg"
+  },
+  "UNPARSABLE_DATE_006.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_006.jpg",
+   "originals": [],
+   "copy_of": "20260707_125256.jpg"
+  },
+  "UNPARSABLE_DATE_007.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_007.jpg",
+   "originals": [],
+   "copy_of": "20260707_125304.jpg"
+  },
+  "UNPARSABLE_DATE_008.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_008.jpg",
+   "originals": [],
+   "copy_of": "20260707_125304.jpg"
+  },
+  "UNPARSABLE_DATE_009.jpg": {
+   "date": "2026-12-17",
+   "sha256": "01f451a781ba436694ccd09090ea8a255dd049ac37f6965d91e76e50da026390",
+   "originals": [],
+   "copy_of": "20260727_063738.jpg"
+  },
+  "UNPARSABLE_DATE_010.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_010.jpg",
+   "originals": [],
+   "copy_of": "20260707_125308.jpg"
+  },
+  "UNPARSABLE_DATE_011.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_011.jpg",
+   "originals": [],
+   "copy_of": "20260707_125308.jpg"
+  },
+  "UNPARSABLE_DATE_012.jpg": {
+   "date": "2026-12-17",
+   "sha256": "95889cc34a2780984040dfeb9d4f55119ce62058f3d1f792d1f81de7f02543c1",
+   "originals": [],
+   "copy_of": "20260821_024630.jpg"
+  },
+  "UNPARSABLE_DATE_013.jpg": {
+   "date": "2026-12-17",
+   "sha256": "f6578f2f5156fab3ea958e954aa0d4f95b55bd17a1c4a7d64a99e93960ffc42d",
+   "originals": [],
+   "copy_of": "20260821_024630_001.jpg"
+  },
+  "UNPARSABLE_DATE_014.jpg": {
+   "date": "2026-12-17",
+   "sha256": "ff7dfcf347b89de72b58d59f3a705d0fbbec2179b7b57a864a6a1e6dfc200ede",
+   "originals": [],
+   "copy_of": "20260821_024626.jpg"
+  },
+  "UNPARSABLE_DATE_015.jpg": {
+   "date": "2026-12-17",
+   "sha256": "726cf57236fb7d72c8cf0c9b1a01f9c6a6f9931db1b3fa16c08a16390c2fcfa1",
+   "originals": [],
+   "copy_of": "20260821_024624.jpg"
+  },
+  "UNPARSABLE_DATE_056.jpg": {
+   "date": "2026-12-17",
+   "sha256": "e2228d2223faa5bc9eedbf9054fe7086407cd968ea4eab0a0ec724d4dd7d8fb1",
+   "originals": [],
+   "copy_of": "20260523_150000_002.jpg"
+  },
+  "UNPARSABLE_DATE_058.jpg": {
+   "date": "2026-12-17",
+   "sha256": "87c0693e702c5094adf00b148ea1207b8a91eaa3b678359315f841864327b65e",
+   "originals": [],
+   "copy_of": "20260523_150000_006.jpg"
+  },
+  "UNPARSABLE_DATE_059.jpg": {
+   "date": "2026-12-17",
+   "sha256": "b906c56dbe5691ae0a843dde312dd5e2e234cccc734ba84fe0a5d5579c406660",
+   "originals": [],
+   "copy_of": "20260612_150000_001.jpg"
+  },
+  "UNPARSABLE_DATE_060.jpg": {
+   "date": "2026-12-17",
+   "sha256": "f3147add6da6ba4eaffb4fe474bd123dea3d35ecd6e84b475e080070db5bf641",
+   "originals": [],
+   "copy_of": "20260523_150000.jpg"
+  },
+  "UNPARSABLE_DATE_061.jpg": {
+   "date": "2026-12-17",
+   "sha256": "82dfcb0eec29eb29bd7ca2965c324e36b3848178fd21cf56626f39ea3e0810b3",
+   "originals": [],
+   "copy_of": "20260523_150000_004.jpg"
+  },
+  "UNPARSABLE_DATE_062.jpg": {
+   "date": "2026-12-17",
+   "sha256": "b5e6489d7f5ba9a49ae19cf10083654b27e5830896f8ce70c30989f240cdb5d1",
+   "originals": [],
+   "copy_of": "20260612_150000.jpg"
+  },
+  "UNPARSABLE_DATE_064.jpg": {
+   "date": "2026-12-17",
+   "sha256": "orphan:UNPARSABLE_DATE_064.jpg",
+   "originals": [],
+   "copy_of": "20260620_080001.jpg"
+  },
+  "UNPARSABLE_DATE_065.jpg": {
+   "date": "2026-12-17",
+   "sha256": "acbd719a14dffdaa1058bc055ea545b5aebee19af2d89f7303e53127ffcccf91",
+   "originals": [],
+   "copy_of": "20260523_150000_003.jpg"
+  },
+  "UNPARSABLE_DATE_066.jpg": {
+   "date": "2026-12-17",
+   "sha256": "d75617c497555ffd5f53a33e8682289b61d501fa03c4c787001ec79ab15c4486",
+   "originals": [],
+   "copy_of": "20260620_000024.jpg"
   }
  }
 }

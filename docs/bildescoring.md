@@ -53,12 +53,13 @@ Hvert steg ser selv om det har noe å gjøre, og avslutter med en gang hvis ikke
   - råscore: 0 nye bilder
   - tagging (RAM): 0 nye bilder
   - CLIP: 0 nye bilder, 0 å backfille
-  - kalibrering: kjørt, 455 manuelt vurderte bilder, R² 0.680
+  - kalibrering: kjørt, 384 manuelt vurderte bilder, R² 0.691
   - totalscore: oppdatert, 2784 bilder
 ```
 
 - **Bilder:** behandling, råscore, RAM og CLIP kjenner igjen bilder de har håndtert før (sjekksum av originalen, filnavn i CSV-ene), og laster ikke PyTorch eller modellene når det ikke er noe nytt.
 - **Manuelle vurderinger:** kalibreringen og totalscoren lagrer sjekksummen av filene de leser i `data/scoring_state.json`. Er `scores_manual.csv` (eller en annen av filene) endret siden sist, kjøres de automatisk. Ingenting må gjøres for hånd. `--force` kjører dem uansett.
+- **CLIP-scorene er lokale:** `data/scores_clip.csv` ligger ikke i git (fila er over 60 MB) og lages av `score_clip.py` på hver maskin. Verdiene kan avvike litt fra maskin til maskin, så kalibreringen og totalscoren følger ikke fila. De følger i stedet bildene (`scores_auto.csv`), taggene (`scores_ram.csv`), vurderingene, vektene og parameterne, som ligger i git. Må de kjøres, krever de at CLIP-fila finnes og har en score for hvert bilde og hver tagg. Ellers stopper de med feil uten å skrive noe, for eksempel når `score_clip.py` ble avbrutt.
 
 Stegene er: (`fetch_images.py` →) `process_images.py` → `score_auto.py` → `score_ram.py` → `score_clip.py` → `calibrate_combined.py` → `build_scores.py` → `check_image_refs.py`. `--dry-run` og `--confirm-removals` sendes videre til stegene som kan fjerne noe, se [Bilder som fjernes fra Drive](#bilder-som-fjernes-fra-drive).
 
@@ -75,9 +76,9 @@ uv run scripts/process_images.py --dry-run  # vis hva som ville blitt konvertert
 
 Pakker ut `.zip`-arkiver fra `temp/bilder/`, tar med bilder hentet fra Drive, og konverterer til prosesserte JPEG (~500 kB). Steg 3 i utskriften finner ut hvilke originaler som er nye (fremdrift per 250 bilder), og skriver antall kjente og nye før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)` per bilde. `--verbose` viser én `SKIP`-linje per kjent original. En original som står i sjekksum-registeret, brukes uten å se på filen, så sjekken går raskt også i WSL mot `/mnt/c`. Unntak: hentingsloggen fra Drive har ny `md5` for filen (bildet er endret på Drive), eller et zip-arkiv ble pakket ut på nytt. `--rescan` sjekker størrelse og endringstid for alle originalene, for eksempel etter at noe er endret for hånd i `extracted/`. Antallet originaler kan være høyere enn antallet bilder i `processed/`, fordi samme bilde kan ligge flere steder (for eksempel både i en zip og fra Drive); utskriften sier hvor mange slike kopier det er. Utpakkede/hentede originaler: `temp/bilder/extracted/`. Prosesserte bilder: `temp/bilder/processed/`. Krever ImageMagick (`magick` på Windows, `convert` på Linux).
 
-Navngiving er stabil og lik for alle: navneregisteret `data/image_register.json` ligger i git og kobler sjekksummen (SHA256) til hver original med filnavnet i `processed/` og md5-en på Drive, og har listen over pensjonerte navn. Score-CSV-ene i `data/` bruker filnavnet som nøkkel, så registeret og CSV-ene må committes sammen. `processed/.source_hashes.json` er bare en lokal hurtigbuffer (størrelse, endringstid og sjekksum per original). En original som er behandlet før, hoppes over. Nye bilder i samme sekund som et eksisterende får neste ledige løpenummer, i rekkefølge etter sjekksum (ikke filsystemets rekkefølge), og nye bilder uten dato får neste ledige `UNPARSABLE_DATE`-nummer. Dato leses fra EXIF (Pillow, deretter ImageMagick for HEIC), ellers fra zip-metadata eller Drive. Mangler registeret mens `processed/` har bilder, stopper scriptet i stedet for å dele ut navn på nytt. Hent det da fra git. Prosesserte bilder uten original (107 per 2026-12-08, fra eldre zip-filer og fra den slettede Drive-mappa `processed`) står i registeret med sjekksummen til den prosesserte fila. Når den sjekksummen alt har et navn, er nøkkelen `orphan:<navn>`. De pensjoneres aldri automatisk og beholder score-radene.
+Navngiving er stabil og lik for alle: navneregisteret `data/image_register.json` ligger i git og kobler sjekksummen (SHA256) til hver original med filnavnet i `processed/` og md5-en på Drive, og har listen over pensjonerte navn. Score-CSV-ene i `data/` bruker filnavnet som nøkkel, så registeret og CSV-ene må committes sammen. `processed/.source_hashes.json` er bare en lokal hurtigbuffer (størrelse, endringstid og sjekksum per original). En original som er behandlet før, hoppes over. Nye bilder i samme sekund som et eksisterende får neste ledige løpenummer, i rekkefølge etter sjekksum (ikke filsystemets rekkefølge), og nye bilder uten dato får neste ledige `UNPARSABLE_DATE`-nummer. Dato leses fra EXIF (Pillow, deretter ImageMagick for HEIC), ellers fra zip-metadata eller Drive. Mangler registeret mens `processed/` har bilder, stopper scriptet i stedet for å dele ut navn på nytt. Hent det da fra git. Prosesserte bilder uten original står i registeret med sjekksummen til den prosesserte fila. Når den sjekksummen alt har et navn, er nøkkelen `orphan:<navn>`. De pensjoneres aldri automatisk og beholder score-radene. De 107 slike bildene fra 2026-12-08 (fra eldre zip-filer og fra den slettede Drive-mappa `processed`) viste seg å være kopier av bilder som har original på Drive. De ble pensjonert 2026-12-17 og flyttet til `removed/2026-12-17/processed/`. I `retired` viser feltet `copy_of` hvilket bilde kopien hørte til. De manuelle vurderingene av kopiene står nå på dette bildet.
 
-**Frisk checkout:** `score_all.py --fetch` henter originalene, konverterer dem til de samme navnene (konverteringen er byte-identisk) og scorer ingenting på nytt, fordi radene finnes i `data/`. Kalibrering og totalscore hoppes over, fordi `data/scoring_state.json` er uendret.
+**Frisk checkout:** `score_all.py --fetch` henter originalene og konverterer dem til de samme navnene (konverteringen er byte-identisk). Råscore og RAM scorer ingenting på nytt, fordi radene finnes i `data/`. `score_clip.py` lager `scores_clip.csv` fra bunnen av (ca. 4 minutter for 2 000 bilder på CPU). Kalibrering og totalscore hoppes over, fordi filene de følger er uendret, så vektene og totalscorene er de samme som i git.
 
 **2. Råscore bilder – sharpness, exposure, BRISQUE, MUSIQ**
 
@@ -105,7 +106,7 @@ uv run scripts/score_clip.py --limit 10  # test
 uv run scripts/score_clip.py --force     # slett og re-score alt (sjeldent)
 ```
 
-Leser alle unike tags fra `scores_ram.csv`, scorer hvert bilde mot alle tags med CLIP. Skriver til `scores_clip.csv`. Inkrementell og idempotent: nye bilder scores mot hele vokabularet, eksisterende bilder backfilles automatisk mot tags de mangler (typisk pga. nye tags som dukker opp når nye bilder tags-es av RAM). Ingen manuell inngripen kreves når vokabularet vokser – `--force` trengs bare hvis du vil scrap-e alt (f.eks. bytte CLIP-modell).
+Leser alle unike tags fra `scores_ram.csv`, scorer hvert bilde mot alle tags med CLIP. Skriver til `scores_clip.csv`, som er lokal og ikke ligger i git (se over). Inkrementell og idempotent: nye bilder scores mot hele vokabularet, eksisterende bilder backfilles automatisk mot tags de mangler (typisk pga. nye tags som dukker opp når nye bilder tags-es av RAM). Ingen manuell inngripen kreves når vokabularet vokser – `--force` trengs bare hvis du vil scrap-e alt (f.eks. bytte CLIP-modell).
 
 **5. Kalibrer kombinert modell (anbefalt)**
 
@@ -117,7 +118,7 @@ uv run scripts/build_scores.py                   # oppdater scores_total.csv
 
 Begge hopper over kjøringen når filene de leser er uendret siden sist (se over). Bruk `--force` for å kjøre likevel.
 
-Ridge-regresjon på alle 723 features (4 auto-metrikker + 719 CLIP-tags) mot manuelle ratings. Krever `scores_manual.csv`. Skriver `weights_combined.json`. R²≈0.68 (alpha=100).
+Ridge-regresjon på 4 auto-metrikker og CLIP-scoren for hver tagg i `scores_ram.csv` (830 features per 2026-12-17) mot manuelle ratings. Taggene hentes fra `scores_ram.csv`, ikke fra CLIP-fila: en lokal CLIP-fil kan ha tagger som ikke lenger er i vokabularet, og de ville gitt andre features på hver maskin. Krever `scores_manual.csv` og en fullstendig `scores_clip.csv`. Skriver `weights_combined.json`. R²≈0.69 (alpha=100).
 
 **6. Kalibrer separate vekter (alternativ)**
 
@@ -172,10 +173,10 @@ Viser råscore og normalisert score (fra `scores_total.csv`) for ett bilde.
 ## Tester
 
 ```bash
-uv run --with pytest --with pillow pytest tests                       # enhetstester, under ett sekund
+uv run --with pytest --with pillow pytest tests                       # enhetstester, ca. 20 sekunder
 FG30_CHAIN=1 uv run --with pytest --with pillow pytest tests/test_chain.py -s   # hele kjeden, flere minutter
 ```
 
-Testene bruker aldri `temp/bilder`, `data/` eller Drive. `FG30_CONFIG` peker på en `config.json` i en midlertidig mappe (`bilder_dir`, `data_dir`), og `FG30_FAKE_DRIVE` gir hentingen en falsk listing. Enhetstestene dekker avstemmingen mot henteloggen, pensjonering av navn, opprydding i score-CSV-ene og terskelen. Kjedetesten kjører `score_all.py` med de ekte modellene på 30 testbilder: sletting, flytting, gjenoppretting, nytt bilde i samme sekund, listing som feiler, `--dry-run`, zip-fil, terskel og to like kjøringer på rad. Den krever ImageMagick.
+Testene bruker aldri `temp/bilder`, `data/` eller Drive. `FG30_CONFIG` peker på en `config.json` i en midlertidig mappe (`bilder_dir`, `data_dir`), og `FG30_FAKE_DRIVE` gir hentingen en falsk listing. Enhetstestene dekker avstemmingen mot henteloggen, pensjonering av navn, opprydding i score-CSV-ene og terskelen. `test_clip_local.py` kjører kalibreringen og totalscoren: frisk checkout uten CLIP-fil, CLIP-verdier fra en annen maskin, ny vurdering, avbrutt CLIP-kjøring, ny tagg og nytt bilde. Kjedetesten kjører `score_all.py` med de ekte modellene på 30 testbilder: sletting, flytting, gjenoppretting, nytt bilde i samme sekund, listing som feiler, `--dry-run`, zip-fil, terskel og to like kjøringer på rad, og frisk checkout uten CLIP-fila. Den krever ImageMagick.
 
 Samme oppsett kan kjøre pipelinen mot en kopi av ekte data: lag en `config.json` med `bilder_dir` og `data_dir` til kopien, og kjør med `FG30_CONFIG=<sti> uv run scripts/score_all.py --fetch --dry-run`.

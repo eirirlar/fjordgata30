@@ -189,6 +189,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.75 [ ]` Kan prøvehullet gi kunnskap om arkeologien? (research)
   - `T197.76 [ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
   - `T197.77 [~]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
+  - `T197.78 [ ]` Loggføre bildene av fundamentene i rad 5 fra 14.12
+  - `T197.79 [ ]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T199 [x]` PDF-er ut av git
 - `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
@@ -228,6 +230,10 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T214.07 [ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
   - `T214.08 [x]` Webskjemaet til Enovas sluttrapport for energikartleggingen
 - `T215 [x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
+- `T216 [~]` CLIP-scorene ut av git, og opprydding i kopiene uten original
+  - `T216.01 [x]` Rydde bort de 107 kopiene og flytte vurderingene til originalene
+  - `T216.02 [x]` Ta `scores_clip.csv` ut av git og lage den på nytt lokalt
+  - `T216.03 [~]` Rydde `scores_clip.csv` ut av git-historikken
 
 ## Nye oppgaver
 
@@ -6160,6 +6166,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.74 Plassering av prøvehullet, T197.75 Arkeologisk nytte av prøvehullet | – (kan startes nå) |
 | T197.76 Snittegninger til forslaget til Riksantikvaren | T197.74, byggherrens avklaring av «20 cm», bildene fra 14.12 |
 | T197.77 Tegning av forståelsen av trapperommet, til kommentar | – (haster: hindrer regning i T197.70) |
+| T197.78 Loggføre bildene av fundamentene i rad 5 | ingen, kan startes nå |
+| T197.79 Bildene av bakken i kjelleren | T197.78 |
 | T197.22 Oppstempling | T197.18, T197.19 |
 | T197.23 Understøping | T197.11, T197.28 |
 | T197.24 Delevegger bærende | T197.19 |
@@ -9582,6 +9590,124 @@ Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbe
 
 ---
 
+### T197.78 `[ ]` Loggføre bildene av fundamentene i rad 5 fra 14.12
+
+**Mål:** Vurdere de fem bildene av rad 5 og loggføre at det står fundamenter på denne raden, så prosjektet vet hvilke bilder det er snakk om og kan vise til dem.
+
+**Bakgrunn:** Byggherren fotograferte rad 5 rett ovenfra 14.12.2026, ett bilde per søylerekke, etter hverandre. Kristian har målt og fotografert fire fundamenter i rekke 5 (06.12). Byggherren mener det er fem.
+
+**Bildene:** originalene ligger i `temp/bilder/extracted/bilder1/Eirik 2026 minilager/`, og de roterte kopiene i `temp/bilder/processed/`. De er ikke i git, og det trengs ikke nytt oppslag på Drive.
+
+| Nr. | Original | Kopi i `processed/` | Foreløpig observasjon, ikke kontrollert |
+|---|---|---|---|
+| 1 | `20261214_115634` | `20261214_115635` | firkantet betongflate blant løs stein. Ligner 5-1 |
+| 2 | `20261214_115639` | `20261214_115640` | firkantet betongflate med en flat stein på. Ligner 5-2 |
+| 3 | `20261214_115647` | `20261214_115648` | nesten dekket av masse, rød teglbit ved siden av. Ligner 5-3 |
+| 4 | `20261214_115653` | `20261214_115654` | firkantet betongflate med en rørende i hjørnet. Ligner 5-4 |
+| 5 | `20261214_115700` | `20261214_115701` | flate med en strek eller skjøt på tvers, inntil en natursteinsmur. Står ikke i Kristians liste |
+
+**Les:** `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`, og Kristians bilder av 5-1 til 5-4 i `processed/`: `20261206_104359`, `_104405`, `_104414`, `_104420`, `_104443`, `_104449`, `_104500` og `_104506`.
+
+**Fremgangsmåte:**
+
+1. Se på de fem bildene, og vurder om hvert av dem viser et fundament: ja, trolig eller usikkert. Beskriv kort det som ses.
+2. Koble dem til Kristians 5-1 til 5-4 med felles kjennetegn. Det femte får nummer 5-5, merket som prosjektets egen nummerering.
+3. Før bildene inn i bildelista per stolpe og i kildelista, med filnavn, dato og hvem som tok dem.
+4. Legg en henvisning til bildene i antakelsen om rekke 5 (AN80). Er det fem fundamenter og ikke fire, noteres det der.
+
+**Ikke del av oppgaven:** høyder, nøyaktig plassering, riving, mengder og beregninger. 3D-modellen i `../3dscan` er ikke ferdig og brukes ikke som kilde.
+
+**Kontroll:** nivå 1. Én `checker` parer de fem bildene med Kristians åtte uten å få vite koblingen.
+
+**Stopp og spør:** hvis det er usikkert om bilde 5 viser et fundament. Før det som usikkert, og spør byggherren.
+
+**Ferdig når:** de fem bildene er vurdert og ført med filnavn og fundamentnummer i bildelista og kildelista, og AN80 viser til dem.
+
+**Estimat:** 3–5 min.
+
+**Status:** ikke startet. Opprettet 2026-12-17 på bestilling fra byggherren, og avgrenset samme dag til vurdering og loggføring.
+
+**Kobling:** T197.63 (Kristians mål), T197.43 (søyle-ID og bildene fra Kristian), T197.79 (bildene av bakken, samme runde).
+
+**Berørte filer:** `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md` (AN80)
+
+---
+
+### T197.79 `[ ]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
+
+**Mål:** Plassere de 34 bildene av bakken i kjelleren i aksesystemet, beskrive hva overflaten består av felt for felt, og vurdere hva det betyr for grunnlaget.
+
+**Bakgrunn:** Byggherren fotograferte bakken systematisk 14.12.2026, samme dag som befaringen med Riksantikvaren, for å kunne vurdere grunnen. Det er den første dekningen av hele gulvflaten med kjent rekkefølge. Bildene fra oktober og november har verken akse eller retning.
+
+**Avklart med byggherren (2026-12-17):**
+
+- Kameraet ble holdt høyt og rettet rett ned.
+- Feltene mellom søylerekkene ble tatt ett om gangen, og det første var feltet nærmest Fjordgata 28 (øst, akse G).
+- Hvert felt ble tatt rad for rad, fra Fjordgata (sør, akse 9) mot Nidelva (nord).
+- Bildene er hentet fra Drive. Det trengs ikke nytt oppslag der.
+
+**Bildene:** originalene ligger i `temp/bilder/extracted/bilder1/Eirik 2026 minilager/`, fra `20261214_115045` til `20261214_115616`. De roterte kopiene i `temp/bilder/processed/` har et klokkeslett som er 0–2 sekunder senere. De er ikke i git. Pausene mellom bildene tyder på fem felt. Inndelingen er **foreløpig** og skal kontrolleres:
+
+| Gruppe | Første og siste bilde | Antall | Foreløpig observasjon |
+|---|---|---|---|
+| 1 | `_115045` – `_115206` | 9 | grop langs tømmer, jord og sagflis, så løs stein og en firkantet betongflate |
+| 2 | `_115236` – `_115326` | 8 | jord og betong, så småstein og løs stein |
+| 3 | `_115420` – `_115452` | 6 | jord og sagflis, så løs stein |
+| 4 | `_115507` – `_115534` | 6 | mørk jord, steinmur i kanten av det siste bildet. To av bildene er delvis tåkete |
+| 5 | `_115549` – `_115616` | 5 | mørk jord, så småstein |
+
+De fem neste bildene (`_115634` – `_115700`) er fundamentene i rad 5 og hører til oppgaven om dem. Bildene fra kl. 13.44–13.46 er heller ikke med. De viser trolig de foreslåtte punktene for prøvehull.
+
+**Les:**
+
+- `prosjektering/kjeller/tegninger/K-102_plan_soyle_id.png` (akser, søyler og murer)
+- `prosjektering/kjeller/antakelser.md`: AN11, AN22, AN23, AN71 og AN82
+- `prosjektering/kjeller/notat_bilder_graving.md` og avsnittet «Fotokontroll 2026-12-11» i `prosjektering/kjeller/notat_natursteinsmur.md`
+- `prosjektering/kjeller/notat_gravedybde_koter.md` (dagens gravenivå)
+- `referat/2026-12-14_befaring_riksantikvaren.md`, post 02–04
+- resultatet av oppgaven om fundamentene i rad 5
+
+**Fremgangsmåte:**
+
+1. Kontroller inndelingen i felt og rekkefølgen i hvert felt. Fem søylerekker (B–F) og to langvegger gir seks mulige felt, men pausene gir fem grupper. Finn ut hvilket felt som mangler, eller om to felt er tatt sammen.
+2. Plasser hvert bilde med felt og rad (for eksempel «F–G, mellom 8 og 7»). Bruk kjente punkter: søyler, sokler, murer, tømmer, gropa og fundamentene i rad 5. Oppgi sikker, trolig eller ukjent.
+3. Beskriv hvert bilde etter samme mal: hovedmateriale (jord eller fyll, sagflis, småstein, stor løs stein, betong, tømmer), farge og om det ser vått ut, innslag (tegl, koks, kull, tre, bein, metall, søppel), gjenstander og konstruksjoner, og om bildet er brukbart.
+4. Lag et rutenett i tekst, felt mot rad, med hovedmaterialet i hver rute. Det viser hvor flaten er ensartet, hvor den skifter, og hvor det mangler bilder.
+5. Vurder hva det betyr for:
+   - steinene langs foten av muren: utbredelse og mengde (AN23)
+   - gravenivået: synlige høydeforskjeller (AN22). Koter kan ikke leses av bildene
+   - plasseringen av prøvehullet: hvor overflaten er fri for stein og konstruksjoner
+   - forslaget til Riksantikvaren: hvilke bilder som er egnet til å vise massene slik de ligger nå
+6. Skriv notatet, og rett antakelsene som påvirkes.
+
+**Grenser for hva bildene kan vise:** bare overflaten. 3D-modellen i `../3dscan` er ikke ferdig og brukes ikke som kilde. Bildene sier ikke noe om lagdelingen under, bæreevnen eller dybden til leira. Notatet tar ikke stilling til hvor grensen mellom omrørte og uomrørte masser går. Det avgjør Riksantikvaren. Mulige funn beskrives nøkternt og meldes til byggherren.
+
+**Arbeidsdeling:** Opus plasserer og tolker bildene selv, fordi plasseringen bygger på sammenhengen mellom dem. Ingen `worker`.
+
+**Kontroll:** nivå 2.
+
+- `reviewer` som geotekniker: holder tolkningene, og er noe slått fast som bildene ikke kan vise?
+- `checker` 1: plasserer minst ti av bildene på egen hånd ut fra rekkefølgen og K-102, uten å se resultatet.
+- `checker` 2: sjekker beskrivelsen av minst ti bilder mot bildene, og at notatet stemmer med antakelsene og de andre notatene.
+
+**Stopp og spør:**
+
+- Hvis det ikke lar seg avgjøre hvilke felt de fem gruppene er. Still ett samlet spørsmål til byggherren, med forslag til svar.
+- Hvis et bilde viser noe som kan være et funn. Si fra med en gang.
+- Ingenting sendes til Riksantikvaren. Byggherren eier forslaget.
+
+**Ferdig når:** alle 34 bildene står i en tabell med felt, rad, sikkerhet og beskrivelse, rutenettet er laget, følgene for de fire punktene i trinn 5 er vurdert, og AN22 og AN23 er bekreftet, rettet eller merket som uendret.
+
+**Estimat:** 10–20 min med kontrollen.
+
+**Status:** ikke startet. Opprettet 2026-12-17 på bestilling fra byggherren.
+
+**Kobling:** Avhenger av T197.78 (fundamentene i rad 5). Leverer til T197.74 (plasseringen av prøvehullet), T197.76 (snittene til forslaget til Riksantikvaren) og T197.22 (oppstempling og rekkefølge). Bygger på T197.42 (bildene fra gravingen) og T154 (befaringen).
+
+**Berørte filer:** nytt notat `prosjektering/kjeller/notat_bilder_grunn.md`, `prosjektering/kjeller/README.md`, `prosjektering/kjeller/kilder.md` (bildene som ny kilde), `prosjektering/kjeller/antakelser.md` (AN22, AN23)
+
+---
+
 ### T198 `[~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 
 **Bakgrunn:** Kostnadene for KodeWorks Eiendom er fordelt på støtteordningene i `../stotte` (eget git-prosjekt). Fordelingen er forklart i `../stotte/docs/kodeworks_eiendom_invoices_and_hours_2026-12.md` (slettet i `../stotte` 16.12.2026). En norsk kopi lå i `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` til 2026-12-11, da den ble fjernet. Forklaringen er skrevet uten kjennskap til detaljene i Fjordgata 30-arbeidet. Den beskriver hva fakturaene og timene *er*, men ikke hvorfor de er relevante for hver ordning. Kostnadene dekker nesten alle tilsagn. Byantikvaren mangler en liten rest, som KMTE-fakturaen i desember 2026 skal dekke.
@@ -10232,6 +10358,14 @@ Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten
 - de beskårne bildene i `temp/stokker_crop/`, ikke i git (lages av scriptet fra `crop_bokser.json`)
 
 **Kobling:** T197.44 (kartlegging av tømmeret som er igjen i bygget), T144 (SkatteFUNN, ombruk av rundtømmer), T22 og T98 (Enova ombrukskartlegging).
+
+**Merknad 2026-12-17 (rader på bilder som var kopier):** 87 rader i `stokker.json` står på 55 bilder som viste seg å være kopier av andre bilder, og som nå er pensjonert i bilderegisteret (koblingen står i feltet `copy_of` i `data/image_register.json`). Ingen av radene har svar i `stokker.json`. Før `stokker_bilder.py csv` kjøres neste gang, må de behandles, ellers faller alle 87 ut av `stokker_bilder.csv`:
+
+- 44 kopier har samme utsnitt som originalen: merkes `fjernet`.
+- Nr. 501, 505, 1815, 1898 og 1900 viser det samme tømmeret som en rad på originalen, med litt annet utsnitt: merkes `fjernet` (forslag).
+- Nr. 1896, 1897, 1901, 1902, 1904 og 1905 viser annet tømmer i samme bilde: flyttes til originalen med `overfort_fra` (forslag).
+
+Gjøres når svarene fra Kristian og Ole Morten hentes inn fra regnearket, så ingen svar går tapt.
 
 ### T205 `[x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
 
@@ -11570,3 +11704,131 @@ Ryddet samme dag:
 **Funn i prosjektregnskapet** (meldt til brukeren): egenkapitalen er 473 247,65, altså 2,94 kr under 30 % av kostnadene (473 250,59). Egenandelen er dermed 29,9998 %, selv om den vises som «30,0 %» mot kravet «minst 30,0 %».
 
 **Tidsbruk:** 12:20–12:22 etter klokka (`date`), mot estimert 50–60 min. Oppstarten med lesing og plan før det tok ca. 5 min (12:17–12:20).
+
+---
+
+### T216 `[~]` CLIP-scorene ut av git, og opprydding i kopiene uten original
+
+**Mål:** `data/scores_clip.csv` (62 MB) skal bare ligge lokalt og kunne lages på nytt. De manuelle vurderingene skal bevares, og resultatet skal bli det samme på alle maskiner.
+
+**Bakgrunn:** GitHub advarte om filen ved push 2026-12-17. Den har én rad per bilde og tagg (2 105 × 833) og når grensen på 100 MB ved ca. 3 500 bilder. Å lage den på nytt tok under 3,5 minutter 2026-12-17. Det som hindret det, var 107 bilder som ble regnet å mangle original.
+
+**Avklart med brukeren (2026-12-17):** filen skal ut av git, de manuelle vurderingene skal bevares, og ryddingen i git-historikken er en egen deloppgave som løses til slutt.
+
+**Kobling:** T205 (bilder som slettes fra Drive), T206 (samme tilstand ved frisk checkout), T200 (stegene i bildescoringen).
+
+---
+
+### T216.01 `[x]` Rydde bort de 107 kopiene og flytte vurderingene til originalene
+
+**Mål:** Bare bilder med original på Drive står igjen i `processed/`, registeret og scorene, og alle manuelle vurderinger er bevart.
+
+**Bakgrunn:** 107 bilder i `processed/` har ingen kjent original (opprettet under arbeidet med samme tilstand ved frisk checkout, 2026-12-08). Konklusjonen «ingen original noe sted» var feil. En sammenligning av bildeinnholdet 2026-12-17 viste at alle 107 har samme motiv som et bilde med original i henteloggen fra Drive (største avstand 0,34 av 255). De er behandlet flere ganger og har fått ulik dato i navnet. 50 av dem er vurdert manuelt, og de hører til 50 ulike originaler som ikke er vurdert fra før.
+
+**Les:** `scripts/process_images.py`, `scripts/removals.py`, `scripts/check_image_refs.py`, `docs/bildescoring.md`. Koblingen kopi → original ligger i `temp/t216/kopier.json`.
+
+**Fremgangsmåte:**
+
+1. Kontroller koblingen på nytt, uavhengig av `kopier.json`.
+2. Flytt de 50 vurderingene til originalens navn i `scores_manual.csv`.
+3. Pensjoner de 107 navnene i registeret, med henvisning til originalen, og flytt bildene til karantene i `temp/bilder/removed/`. Ingenting slettes.
+4. Fjern radene deres i score-CSV-ene, og kjør kalibrering og totalscore på nytt.
+5. Oppdater henvisninger til navnene der det er riktig (`prosjektering/ombruk/stokker.json`). Sendte rapporter endres ikke.
+
+**Kontroll:** én `checker`, etter brukerens valg. Gjelder også neste deloppgave.
+
+**Stopp og spør:** hvis en kopi ikke har en sikker original, eller en vurdering ikke kan flyttes uten konflikt. Alt prøves på en kopi av `data/` før de ekte filene endres.
+
+**Ferdig når:** 1 998 bilder står i registeret og scorene, alle 384 vurderinger finnes, og testene består.
+
+**Estimat:** 10–15 min sammen med neste deloppgave.
+
+**Berørte filer:** `data/` (register, scorer, vekter), `scripts/`, `tests/`, `prosjektering/ombruk/stokker.json`, `docs/bildescoring.md`
+
+**Løsning (2026-12-17):**
+
+- **Koblingen** ble kontrollert på nytt i full oppløsning. Alle 107 kopiene ga samme original, og ingen var tvetydig (95 ulike originaler).
+- **Vurderingene:** 69 rader i `scores_manual.csv` har fått originalens navn, 50 med poeng og 19 uten. Alle 384 vurderinger er bevart med samme poeng.
+- **Registeret:** de 107 navnene er pensjonert, med originalens navn i feltet `copy_of`. 1 998 bilder er aktive, alle med original på Drive (henteloggen 2026-12-17 kl. 14.51).
+- **Bildene** ligger i karantene i `temp/bilder/removed/2026-12-17/processed/`. Ingenting er slettet.
+- **Scorene:** radene til kopiene er fjernet, og vekter og totalscore er regnet på nytt (R² 0,691). Oppryddingen alene endret totalscorene med høyst 0,04.
+- **`stokker.json` er ikke endret.** 87 rader står på 55 av kopinavnene. Det er ført som merknad i oppgaven om tømmeroversikten, og tas når svarene fra Kristian og Ole Morten hentes inn.
+- Sendte rapporter og arkivet, som nevner noen av de gamle navnene, er ikke endret.
+
+**Kontroll:** én `checker` sammenlignet alle vurderingene, antallene og 15 bildepar. Ingen vesentlige funn.
+
+**Agenter:** 1 implementer og 1 checker, felles med neste deloppgave. Vesentlige funn: 0. Småting: 4, rettet i dokumentasjonen og løsningsteksten. Runder: 1. Ingen worktrees igjen.
+
+**Tidsbruk:** 21:43–22:07 etter klokka (`date`) for begge deloppgavene, mot estimert 10–15 min. Løsningen tok 21:44–22:00, kontrollen ca. 6 min.
+
+---
+
+### T216.02 `[x]` Ta `scores_clip.csv` ut av git og lage den på nytt lokalt
+
+**Mål:** CLIP-scorene er en lokal fil. Vurderingene og de ferdige vektene ligger i git, og en ny maskin får samme vekter og totalscorer.
+
+**Les:** `scripts/score_clip.py`, `scripts/scoring_state.py`, `scripts/calibrate_combined.py`, `scripts/calibrate_tags.py`, `scripts/build_scores.py`, `scripts/score_all.py`, `docs/bildescoring.md`, `docs/referanse.md`.
+
+**Fremgangsmåte:**
+
+1. Legg filen i `.gitignore`.
+2. Kalibrering og totalscore skal ikke starte fordi CLIP-filen er ulik fra maskin til maskin. De skal starte når vurderingene, bildene, taggene eller de andre scorene er endret.
+3. Mangler filen, lages den av `score_clip.py`. Mangler den når kalibrering eller totalscore kjøres alene, skal de si fra og ikke skrive resultater uten CLIP.
+4. Tester: frisk checkout uten CLIP-filen, ny vurdering, ny tagg og nytt bilde.
+5. Dokumentasjonen rettes.
+6. Brukeren slutter å spore filen i git og committer.
+
+**Stopp og spør:** git-kommandoer kjøres ikke uten tillatelse.
+
+**Ferdig når:** en simulert ny maskin uten CLIP-filen ikke endrer vekter eller totalscorer i `data/`, testene består, og kommandoene for git er lagt fram for brukeren.
+
+**Estimat:** se forrige deloppgave.
+
+**Kobling:** Avhenger av T216.01.
+
+**Berørte filer:** `.gitignore`, `scripts/`, `tests/`, `data/scoring_state.json`, `docs/bildescoring.md`, `docs/referanse.md`
+
+**Løsning (2026-12-17):**
+
+- **Lokal fil:** `data/scores_clip.csv` står i `.gitignore`. Formatet og plassen er uendret. Mangler den, lager `score_clip.py` den på nytt. Det tok 2,5 minutter for alle 1 998 bildene.
+- **Hva som starter beregningene:** kalibrering og totalscore følger bildelista, taggene (`scores_ram.csv`), vurderingene og vektene, ikke CLIP-filen. Er den borte eller ufullstendig når den trengs, stopper stegene uten å skrive noe (`clip_problem()` i `scripts/scoring_state.py`).
+- **Feil funnet og rettet:** 387 bilder hadde 0,3–3,3 poeng for lav totalscore (2,8 i snitt). Sju gamle tagger manglet for dem og ble regnet som 0. Kalibreringen bruker nå bare taggene i `scores_ram.csv`. De andre bildene endret seg høyst 0,12. Bildene det gjelder, er de sist behandlede, ikke de sist fotograferte.
+- **Ny maskin:** simulert uten CLIP-filen. Vektene og totalscorene var uendret byte for byte. En CLIP-fil laget på nytt avvek høyst 0,0001.
+- **Rettet ved commit 2026-12-17 kl. 22.18:** sjekksummene i `scoring_state.json` gjaldt filene med Windows-linjeskift, mens git leverer dem med vanlige linjeskift. En ny maskin ville derfor regnet vektene på nytt. Kontrollen fanget det ikke, fordi den kopierte filene i stedet for å hente dem fra git. Sjekksummen ser nå bort fra linjeskift, og det er prøvd med filene slik git leverer dem.
+- **Tester:** ny `tests/test_clip_local.py`, og kjedetesten dekker at filen mangler. 33 tester består. Kjedetesten besto før rettingen av linjeskift og er ikke kjørt på nytt etter den.
+- **Git:** filen spores ikke lenger. Committet og pushet 2026-12-17 etter ja fra brukeren.
+
+**Kontroll, agenter og tidsbruk:** felles med forrige deloppgave.
+
+---
+
+### T216.03 `[~]` Rydde `scores_clip.csv` ut av git-historikken
+
+**Skal løses til slutt,** når de to første deloppgavene er ferdige, committet og pushet.
+
+**Mål:** Avgjøre om det lønner seg å fjerne filen fra gamle commits, og i så fall gjøre det trygt.
+
+**Fremgangsmåte:**
+
+1. Mål hvor mye av `.git` (262 MB 2026-12-17) som skyldes filen, og list de andre største filene i historikken. Legg tallene fram for brukeren, som avgjør om og hva som skal fjernes.
+2. Ta en full sikkerhetskopi av repoet, og kontroller at alle kopiene på andre maskiner og i WSL er pushet.
+3. Fjern filen fra alle commits i en egen klone med `git-filter-repo`, og kontroller at dagens filer er uendret.
+4. Tvangspush til GitHub.
+5. Oppdater de andre kopiene. Filer utenfor git (`temp/`, `secrets/`, den lokale CLIP-filen) må ikke gå tapt. En gammel kopi må ikke pushes etterpå.
+6. Rett commit-ID-ene som står i `TASKS.md` (oppgaven om linjeskift).
+
+**Målt 2026-12-17:** historikken er på 262 MB i 93 commits. `scores_clip.csv` opptar 49 MB (12 versjoner) og to lydopptak, `referat/nye/Varder.m4a` og `referat/nye/Fg3012.m4a`, 81 MB. PDF-ene opptar 35 MB og blir liggende.
+
+**Avklart med brukeren (2026-12-17):** både CLIP-filen og de to lydopptakene fjernes fra historikken. Sikkerhetskopien legges i `C:\dev\backup\`. Tvangspush skjer først etter eget ja.
+
+**Stopp og spør:** hver git-kommando og nedlasting av `git-filter-repo` krever tillatelse. Tvangspush krever eget ja.
+
+**Kontroll:** hovedsesjonen gjør dette steg for steg med brukeren, uten agenter.
+
+**Ferdig når:** brukeren har valgt å la være ut fra målingen, eller filen er borte fra historikken og alle kopiene er oppdatert.
+
+**Estimat:** 2 min for målingen, 10–20 min for resten.
+
+**Kobling:** Avhenger av T216.01 og T216.02.
+
+---

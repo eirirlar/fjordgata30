@@ -2,34 +2,46 @@
 
 Utdyping av regelen om agenter i `CLAUDE.md`. Gjelder fra 2026-12-17. Filen er førende for arbeidsdeling, lesing, bruk av agenter og kontroll. Er `CLAUDE.md` uenig om dette, gjelder denne filen, og `CLAUDE.md` rettes. Reglene om tillatelser (git, Google Drive, sletting, installasjon og filer utenfor prosjektet) står i `CLAUDE.md` og gjelder fullt ut.
 
-**Avvik:** Brukeren kan når som helst avvike fra oppsettet, for eksempel la Fable løse en oppgave, hoppe over kontrollen eller bruke andre modeller. En beskjed i samtalen er nok, og den går foran denne filen. Claude avviker ikke på eget initiativ, men foreslår det når oppsettet passer dårlig til oppgaven. Avvik fra kontrollnivået noteres i løsningen. Oppsettet håndheves ikke teknisk.
+**Avvik:** Brukeren kan når som helst avvike fra oppsettet, for eksempel hoppe over kontrollen, bruke andre modeller eller la hovedsesjonen gjøre alt selv. En beskjed i samtalen er nok, og den går foran denne filen. Claude avviker ikke på eget initiativ, men foreslår det når oppsettet passer dårlig til oppgaven. Avvik fra kontrollnivået noteres i løsningen. Oppsettet håndheves ikke teknisk.
 
-## Kort oversikt
+## Slik brukes det
+
+Alt skjer i **én samtale**. Brukeren skriver med vanlige ord hva som skal gjøres. Hovedsesjonen foreslår hvem som gjør hva, tar imot endringer og setter i gang agentene selv.
+
+**Brukeren skal aldri måtte** starte Claude på nytt, bytte modell, velge agenttype eller skrive kommandoer. Claude ber heller ikke om det.
+
+> **Brukeren:** Jeg tenker å løse T<nr>. Beskriv hvordan du vil løse den.
+>
+> **Claude:** Jeg anbefaler én Opus-agent til å skrive redegjørelsene, tre Sonnet-agenter til å hente krav og tall fra hver ordning, og én Opus og to Sonnet til kontrollen. Estimat: 10 minutter. Skal SkatteFUNN være med?
+>
+> **Brukeren:** Ja. I kontrollen vil jeg bare ha to Sonnet. Gjør ellers som du foreslo, og løs oppgaven.
+>
+> **Claude:** *(setter i gang agentene, og melder fra når oppgaven er løst)*
 
 | Trinn | Hvem | Resultat |
 |---|---|---|
-| 1. Lage oppgaven | Fable, egen sesjon. Sonnet gjør brede søk | Ferdig beskrevet oppgave i `TASKS.md` |
-| 2. Godkjenne | Brukeren | Ber om at oppgaven løses |
-| 3. Løse | Opus, ny sesjon. Sonnet gjør avgrenset rutinearbeid | Ferdig utkast, beregning eller kode |
-| 4. Kontrollere | Én ny Opus-agent og normalt to Sonnet-agenter | Liste med funn, ingen endringer |
-| 5. Avslutte | Opus-sesjonen | Løsning og tidsbruk ført, indeksen kontrollert |
+| 1. Lage oppgaven | Hovedsesjonen, med Sonnet til brede søk | Beskrevet oppgave i `TASKS.md` |
+| 2. Foreslå | Hovedsesjonen | Kort plan med agenter, kontroll og estimat |
+| 3. Løse | `implementer` (Opus), med `worker` (Sonnet) til rutinearbeid | Ferdig utkast, beregning eller kode |
+| 4. Kontrollere | `reviewer` (Opus) og `checker` (Sonnet) | Liste med funn, ingen endringer |
+| 5. Avslutte | Hovedsesjonen | Oppgaven ført og lukket, kort svar til brukeren |
+
+Hovedsesjonen er den samtalen brukeren sitter i, normalt på Fable. Oppsettet virker likt uansett hvilken modell den kjører på.
 
 Fire prinsipper styrer resten:
 
-1. **Den dyreste modellen leser minst.** Fable får sammendrag og leser selv bare det som avgjør oppgaven.
-2. **Hovedsesjonen bestemmer.** Agentene leverer funn og avgrensede filer. De tar ingen beslutninger for prosjektet.
+1. **Hovedsesjonen planlegger, fordeler og avgjør.** Det tunge arbeidet gjøres av agentene. Da leser den dyreste modellen minst, og samtalen holdes kort.
+2. **Brukeren bestemmer oppsettet.** Antall, modell og kontroll i forslaget er anbefalinger.
 3. **Hver fil har én som skriver.**
 4. **Ingen agent uten grunn.** Det hovedsesjonen klarer med noen få oppslag, gjør den selv.
 
-## Trinn 1: Fable lager oppgaven
+## Trinn 1: Lage oppgaven
 
 1. Les indeksen i `TASKS.md` og søk i `ARCHIVE.md` etter tidligere arbeid med samme tema.
-2. Trengs et bredt søk i mange eller store filer, gjør en `worker` (Sonnet) det. Den svarer med fil, linje og ett kort sammendrag per treff. Den innebygde `Explore`-agenten brukes ikke til dette fra en Fable-sesjon, fordi den da kjører på Opus eller Fable.
+2. Trengs et bredt søk i mange eller store filer, gjør en `worker` det. Den svarer med fil, linje og ett kort sammendrag per treff. Den innebygde `Explore`-agenten brukes ikke til dette, fordi den kan kjøre på en dyrere modell.
 3. Les selv de få kildene som avgjør hva oppgaven går ut på.
 4. Still åpne spørsmål til brukeren i chatten, med anbefaling.
-5. Skriv oppgaven etter malen under, kjør `uv run scripts/tasks_index.py`, og stopp. Fable løser ikke oppgaven.
-
-Oppgaver som bygger på de samme kildene, lages i samme Fable-sesjon. Da leses kildene bare én gang.
+5. Skriv oppgaven etter malen under, og kjør `uv run scripts/tasks_index.py`. Oppgaven løses ikke før brukeren ber om det.
 
 ### Mal for oppgaven
 
@@ -54,35 +66,44 @@ Små oppgaver trenger bare mål, les, ferdig når og estimat.
 
 Oppgaven er god nok når Opus kan løse den uten samtalen den ble til i. Sletting, migrering og masseendring skal alltid stå under «Stopp og spør», med krav om prøvekjøring eller kopi først.
 
-## Trinn 2: Brukeren godkjenner
+## Trinn 2: Foreslå hvordan oppgaven løses
 
-Brukeren leser oppgaven og starter en ny sesjon:
+Når brukeren spør hvordan en oppgave kan løses, leser hovedsesjonen oppgaven og svarer med et kort forslag. Ingenting settes i gang. Forslaget har:
 
-```bash
-claude --model opus
-```
+- **hvordan** oppgaven løses, i noen få steg
+- **hvem** som gjør hva: antall agenter, modell, hva hver av dem leser og leverer
+- **kontrollen:** hvor mange, hvilken modell og hva de ser etter
+- **estimatet,** ut fra «Tidsbruk» på lignende oppgaver
+- **spørsmål og valg** som er brukerens, med anbefaling
 
-Deretter: «Løs T<nr>». Estimatet står i oppgaven, så bestillingen gjelder også som bekreftelse på tidsbruken. Opus spør på nytt bare hvis estimatet må økes vesentlig.
+Agentene omtales med modell og oppgave («to Sonnet-agenter som sjekker tallene»), så brukeren slipper å kjenne navnene på agentfilene.
 
-## Trinn 3: Opus løser oppgaven
+**Endringer fra brukeren** gjelder uten ny runde. Bare det brukeren nevner, endres, og resten av forslaget står. Er en endring uheldig, sies det i én setning før arbeidet starter, men brukerens valg følges.
 
-1. Noter starttid med `date`.
-2. Les oppgaven og filene under «Les», ikke hele `TASKS.md`.
-3. Sett i gang Sonnet-agentene som oppgaven beskriver. Uavhengige agenter startes i samme melding.
-4. Gjør vurderingene, beregningene og teksten selv.
-5. Se over det agentene leverer, før det brukes.
-6. Stemmer ikke en forutsetning i oppgaven, og endrer det målet eller fremgangsmåten: stopp, skriv hva som er funnet, og si fra til brukeren. Oppgaven rettes i en Fable-sesjon. Mindre avvik retter Opus selv og noterer i løsningen.
+**«Løs oppgaven»** er godkjenning av planen og estimatet. Spør på nytt bare hvis estimatet må økes vesentlig. Ber brukeren om å få en oppgave løst uten å ha sett et forslag, vises planen i to–tre linjer, og arbeidet starter med en gang, med mindre noe i «Stopp og spør» må avklares først.
 
-### Hva Sonnet kan gjøre
+Velger brukeren en annen modell enn den som står i agentfilen, settes `model` i bestillingen til agenten.
 
-| Passer for Sonnet | Blir hos Opus |
+## Trinn 3: Løse oppgaven
+
+1. Hovedsesjonen noterer starttid med `date` og starter agentene etter planen. Uavhengige agenter startes i samme melding.
+2. `worker`-agentene gjør ferdig det `implementer` trenger, først.
+3. `implementer` gjør vurderingene, beregningene og teksten, og skriver løsningsteksten til `temp/<oppgave>/losning.md`.
+4. Hovedsesjonen ser over resultatet før kontrollen. Den gjør ikke arbeidet på nytt.
+5. Stemmer ikke en forutsetning, eller trengs et valg: agenten stopper, og hovedsesjonen spør brukeren i chatten. Svaret sendes til samme agent med `SendMessage`.
+
+Små oppgaver uten behov for kontroll løser hovedsesjonen selv.
+
+### Hva Sonnet og Opus gjør
+
+| Passer for Sonnet (`worker`) | Krever Opus (`implementer`) |
 |---|---|
 | Hente krav, tall og sitater fra oppgitte filer | Avgjøre hvilken kilde som gjelder når kilder er uenige |
 | Konvertere PDF og laste ned lovtekst med prosjektets skills | Tolke lovtekst og tilskuddsvilkår |
 | Sortere bilder etter faste kriterier | Velge bilder til en rapport |
 | Finne alle steder et gammelt tall eller filnavn står | Bestemme forutsetninger og konklusjoner i beregninger |
 | Kjøre tester og scripts og melde resultatet | Tekst til tilskuddsgivere, myndigheter, bank og andre eksterne |
-| Oppdatere dokumentasjon etter nøyaktig beskrivelse | Oppgavelista og de andre fellesfilene |
+| Oppdatere dokumentasjon etter nøyaktig beskrivelse | Fellesfilene i grunnlaget, når de er tildelt i planen |
 
 Tegntelling, summer, lenkesjekk og søk etter tekst gjøres med script eller `grep`, uten agent.
 
@@ -135,9 +156,9 @@ Er det to fag som begge er avgjørende, for eksempel RIB og entreprenør, kan op
 
 ### Gjennomføring
 
-1. Start alle kontrollagentene samtidig. De får oppgaven, filene og kravene, men ikke hovedsesjonens egen begrunnelse for at løsningen er riktig.
+1. Start alle kontrollagentene samtidig. De får oppgaven, filene og kravene, men ikke begrunnelsen fra den som laget resultatet for at løsningen er riktig.
 2. Hvert funn har alvorlighet (VESENTLIG eller SMÅTING), fil og linje, hva som er galt, og et kort forslag. «Ingen funn» er et gyldig svar.
-3. Hovedsesjonen kontrollerer hvert vesentlige funn mot kilden, og retter det eller avviser det med begrunnelse. Påstander fra prosjektets egne folk svekkes ikke uten at brukeren er spurt.
+3. Hovedsesjonen kontrollerer hvert vesentlige funn mot kilden. Det som stemmer, sendes til den samme `implementer`-agenten for retting. Resten avvises med begrunnelse. Påstander fra prosjektets egne folk svekkes ikke uten at brukeren er spurt.
 4. Runde 2 tas bare når vesentlige funn er rettet, og gjelder bare rettelsene. En `checker` holder for tall og tekst. `reviewer` brukes igjen når metoden eller konklusjonen er endret.
 5. Stopp etter to runder. Det som fortsatt er uavklart, legges fram for brukeren.
 
@@ -145,15 +166,25 @@ I runde 2 fortsetter de samme agentene med `SendMessage`, så de slipper å lese
 
 ## Trinn 5: Avslutning
 
-Opus-sesjonen fører løsningen, tidsbruken og status på oppgaven, vurderer om `README.md` og `docs/` må oppdateres, og kjører `uv run scripts/tasks_index.py` og deretter `--check`. Er det brukt agenter, kontrolleres også `.claude/worktrees/` (se [Worktrees](#worktrees)). Brukeren tar seg av git.
+Hovedsesjonen setter løsningsteksten inn i oppgaven, fører tidsbruk og status, vurderer om `README.md` og `docs/` må oppdateres, og kjører `uv run scripts/tasks_index.py` og deretter `--check`. Er det brukt agenter, kontrolleres også `.claude/worktrees/` (se [Worktrees](#worktrees)). Brukeren tar seg av git.
+
+**Rydding hører med til oppgaven.** Før oppgaven meldes ferdig, sørger hovedsesjonen for at:
+
+- ingen agenter, shell eller scripts fra oppgaven kjører lenger. Meldingen om at en agent er ferdig, kan si at den fortsatt har arbeid i bakgrunnen. Da undersøkes det med en gang, og det som henger, stoppes
+- sandkasser, kladdescripts og mellomresultater fra oppgaven er slettet fra `temp/`. En sikkerhetskopi beholdes til brukeren har committet, og slettes deretter
+- det som med vilje blir liggende, er nevnt i svaret til brukeren
+
+Bare det som er laget i oppgaven, slettes. Mapper sjekkes for lenker til ekte data først.
+
+Brukeren får et kort svar: hva resultatet er, hva kontrollen fant, og hva som gjenstår.
 
 Løsningen får én linje om agentbruken, så det går an å se hva som lønner seg:
 
 ```markdown
-**Agenter:** 1 worker, 1 reviewer, 2 checkere. Vesentlige funn: 2 tatt inn, 1 avvist. Runder: 1. Ingen worktrees igjen.
+**Agenter:** 1 implementer, 2 workere, 1 reviewer, 2 checkere. Vesentlige funn: 2 tatt inn, 1 avvist. Runder: 1. Ingen worktrees igjen.
 ```
 
-En rolle som gjentatte ganger ikke finner noe vesentlig i en type oppgave, tas ut av kontrollen for den typen.
+En rolle som gjentatte ganger ikke finner noe vesentlig i en type oppgave, tas ut av forslaget for den typen.
 
 ## Lese minst mulig
 
@@ -181,12 +212,12 @@ Også andre store filer, som `kilder.md` og `avklaringer.md` for kjelleren, slå
 
 ## Hindre at agentene kommer i veien for hverandre
 
-- **Fellesfiler skrives bare av hovedsesjonen:** `TASKS.md`, `ARCHIVE.md`, `historikk.md`, `README.md`, `CLAUDE.md` og registrene `antakelser.md`, `avklaringer.md` og `kilder.md`.
-- **Nye numre deles bare ut av hovedsesjonen.** Det gjelder oppgaver (T), spørsmål og svar (S), antakelser (AN) og fotnoter.
+- **Fellesfiler skrives bare av hovedsesjonen:** `TASKS.md`, `ARCHIVE.md`, `historikk.md`, `README.md` og `CLAUDE.md`. Registrene `antakelser.md`, `avklaringer.md` og `kilder.md` skrives av hovedsesjonen eller av én `implementer` som har fått dem tildelt.
+- **Nye numre deles ut av den som skriver filen.** Arbeider flere `implementer`-agenter samtidig, deler hovedsesjonen ut numrene på forhånd. Det gjelder spørsmål og svar (S), antakelser (AN) og kilder (K). Oppgavenumre (T) deles bare ut av hovedsesjonen.
 - **Scripts som skriver mange filer, kjøres av én om gangen.** Det gjelder blant annet `build_figures.py` og `score_all.py`.
 - **Det som bygger på hverandre, går i rekkefølge.** Laster regnes før stabilitet og setninger. Adskilte støtteordninger og dokumenter kan gå samtidig.
 - **Trenger to agenter samme fil,** kjøres de etter hverandre, eller de leverer tekst som hovedsesjonen setter inn.
-- **Bare én sesjon skriver til `TASKS.md` om gangen.** Er en Opus-sesjon i gang, lagrer Fable utkastet i `temp/oppgaver/<navn>.md`. Det får T-nummer og settes inn når Opus er ferdig.
+- **Bare én sesjon skriver til `TASKS.md` om gangen.** Er flere samtaler åpne samtidig, lagres nye oppgaver i `temp/oppgaver/<navn>.md` til den andre er ferdig.
 - **Ingen worktree som standard.** Se [Worktrees](#worktrees).
 - **Agentene bruker ikke git, gh eller Google Drive,** og skriver aldri utenfor prosjektmappen. De starter heller ikke egne agenter.
 
@@ -206,7 +237,7 @@ Dette er API-priser. Med abonnement brukes de her bare til å sammenligne valgen
 
 | Valg | Dyrere variant | Valgt variant |
 |---|---|---|
-| Lage oppgaven | Fable leser alt selv: 1,84 | Fable leser det viktigste, Sonnet søker: 1,19 |
+| Lage oppgaven | Hovedsesjonen på Fable leser alt selv: 1,84 | Den leser det viktigste, og Sonnet søker: 1,19 |
 | Kontrollere | Fire Opus-agenter: 1,35 | Én Opus og to Sonnet: 0,55 |
 
 Forutsetninger (kontekst / kall / svar i tusen tokens): Fable 80/25/8 og 35/25/8, Sonnet-søk 50/15/3, `reviewer` 40/12/4, `checker` 25/10/3. Hovedsesjonen har lager på 1 time og agentene på 5 minutter. Hvert kall leser i snitt 60 % av konteksten fra lageret.
@@ -215,8 +246,8 @@ Forutsetninger (kontekst / kall / svar i tusen tokens): Fable 80/25/8 og 35/25/8
 
 Lageret gjenbruker bare en **lik begynnelse** på samtalen. At én agent har lest en fil, gjør den ikke billigere for en ny agent.
 
-- **Ikke bytt modell midt i en sesjon.** Da må hele samtalen behandles på nytt.
-- **Bruk én sesjon per oppgave.** Deloppgaver med samme kilder kan tas etter hverandre i samme sesjon.
+- **Hovedsesjonen bytter ikke modell.** Da må hele samtalen behandles på nytt. Andre modeller brukes gjennom agenter.
+- **Flere oppgaver kan tas i samme samtale.** Det tunge arbeidet ligger i agentene, så samtalen vokser lite.
 - **Ta runde 2 raskt.** Lageret til en agent varer som standard i 5 minutter etter siste bruk. Agenten husker samtalen også etterpå, men den må behandles på nytt til full pris.
 - **Bruk fork bare unntaksvis.** En fork arver hele samtalen og leser den fra lageret, men kjører på samme modell som hovedsesjonen. Den passer når en sidejobb trenger det meste av det som allerede er lest. Den brukes aldri til kontroll, fordi den arver resonnementet som skal kontrolleres.
 
@@ -248,10 +279,11 @@ Modell, verktøy og faste regler for hver agent står i `.claude/agents/`, og ba
 
 | Fil | Modell | Kan endre filer |
 |---|---|---|
+| `implementer.md` | Opus | Ja, filene den får tildelt |
 | `worker.md` | Sonnet | Ja, filene den får oppgitt |
 | `checker.md` | Sonnet | Nei. Den har ikke redigeringsverktøy, men har Bash for å kjøre tester, så der er det instruksen som gjelder |
 | `reviewer.md` | Opus | Nei, den har bare leseverktøy |
 
 Rollen til en `reviewer` (RIB, saksbehandler, entreprenør osv.) oppgis i bestillingen.
 
-Agentene laster ikke `CLAUDE.md` (`omitClaudeMd`), som er skrevet for hovedsesjonen. Trenger de en regel derfra, må den stå i bestillingen. Feltet krever Claude Code 2.1.271 eller nyere.
+`implementer` laster `CLAUDE.md`, fordi den skriver tekst og kode som skal følge prosjektreglene. De tre andre gjør det ikke (`omitClaudeMd`). Trenger de en regel derfra, må den stå i bestillingen. Feltet krever Claude Code 2.1.271 eller nyere.
