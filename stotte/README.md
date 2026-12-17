@@ -11,7 +11,7 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | Kulturminnefondet – tilbakeføring av bæring i kjeller og 1. etasje (prosjekt 240126) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/kmf/` | `stotte/*_kmf_*` |
 | Byantikvaren Trondheim – rehabilitering av bærekonstruksjon (ref. 2025/5928) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/bya/` | `stotte/*_bya_*` |
 | Stiftelsen UNI – brann- og bygningsvern (ref. UNI-38702) | Innvilget. Sluttrapport under arbeid | `bakgrunn/stotte/uni/` | `stotte/*_uni_*` |
-| Enova – energikartlegging (26/2548) | Innvilget | `bakgrunn/stotte/enova_kl/` | `stotte/2026-12-16_enova_kl_sluttrapport.md` |
+| Enova – energikartlegging (26/2548) | Innvilget. Sluttrapport levert 17.12.2026, prosjektet er avsluttet | `bakgrunn/stotte/enova_kl/` | `stotte/2026-12-16_enova_kl_sluttrapport.md` |
 | Enova – mulighetsstudie/ombrukskartlegging (26/2555) | Innvilget | `bakgrunn/stotte/enova_om/` | – |
 | Enova – forbedring av energitilstand i yrkesbygg | Innvilget | `bakgrunn/enova/` (vilkår og underlag) | `leveranser/2026-09-18_enova_soeknad_yrkesbygg_*.md` |
 | SkatteFUNN (Forskningsrådet) – «Fra gammel stokk til dokumentert bæreevne» (søknad 50175835) | Søkt. Mottatt av Forskningsrådet 01.12.2026 | `bakgrunn/stotte/skattefunn/` (sendt søknad og utkast) | `stotte/fg30_skattefunn_vurdering.md` |

@@ -19,7 +19,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T32  [ ]` Fisjon av KodeWorks Eiendom AS
 - `T66  [ ]` Komplett arbeidsøkt-logg – manglende datoer og Ole Mortens rapport
 - `T95  [ ]` Utbetalingsanmodning – Stiftelsen UNI
-- `T97  [ ]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
+- `T97  [x]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
 - `T98  [ ]` Framdriftsrapport / utbetalingsanmodning – Enova Ombrukskartlegging
 - `T109 [ ]` ESG-supplement: DNSH, klimatilpasning, energiattest-verifikasjon
 - `T110 [ ]` LOI-/pre-booking-kampanje for forhåndskunder
@@ -209,7 +209,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T211.01 [x]` Kulturminnefondet
   - `T211.02 [x]` Byantikvaren
   - `T211.03 [ ]` Stiftelsen UNI
-  - `T211.04 [ ]` Enova energikartlegging
+  - `T211.04 [x]` Enova energikartlegging
   - `T211.05 [ ]` Enova ombrukskartlegging
   - `T211.06 [ ]` SkatteFUNN
 - `T212 [~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling (venter på revisors beretning)
@@ -220,7 +220,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T213 [x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 - `T214 [~]` Ny fordeling i `../stotte` 15. og 16.12.2026: oppdatere aktivitetslister, revisorpakke, webskjema og notater
   - `T214.01 [x]` Aktivitetslista for timer: Ains lønnstimer i stedet for Markos (revidert etter fordelingen 16.12)
-  - `T214.02 [~]` Sluttrapport for Enovas energikartlegging (frist 25.12.2026), venter på godkjenning
+  - `T214.02 [x]` Sluttrapport for Enovas energikartlegging (levert 17.12.2026)
   - `T214.03 [ ]` Aktivitetslista for fakturaer til Kulturminnefondet
   - `T214.04 [~]` Ny revisorpakke til Kulturminnefondet (venter på godkjenning)
   - `T214.05 [x]` Nettskjemaet til Kulturminnefondet, side 2 og 3, med de nye tallene
@@ -302,11 +302,15 @@ Tilskuddet gjelder brannsikring. Utbetaling krever revisor/regnskapsfører-bekre
 
 ---
 
-### T97 `[ ]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
+### T97 `[x]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
 **Mottaker:** Enova (saksnr. 26/2548, 400 000 kr, 50% intensitet)
 
 Støtteordning for energikartlegging gjennomført av HRP/RiEn. Les `../stotte`-prosjektet og `stotte/project_cards.json` for krav til framdriftsrapportering og utbetaling. Rapport fra HRP er levert (se `bakgrunn/stotte/enova_kl/energikartleggingsrapport.md`).
 
+
+**Løst 2026-12-17:** sluttrapport med anmodning om utbetaling av hele tilskuddet (399 999,50 kroner) er levert i Enovas portal. Arbeidet er beskrevet under oppgaven for sluttrapporten.
+
+**Kobling:** T214.02.
 ---
 
 ### T98 `[ ]` Framdriftsrapport / utbetalingsanmodning – Enova Ombrukskartlegging
@@ -10794,11 +10798,15 @@ Ains timer i august og september 2026 (271,5 t) og de brannrelaterte fakturaene 
 
 **Estimat:** ca. 10 min.
 
-### T211.04 `[ ]` Enova energikartlegging
+### T211.04 `[x]` Enova energikartlegging
 
 Ains timer i juli–august 2026 (187,5 t) og fakturaene (651 167). Sluttrapporten har frist 25.12.2026. Timeoversikten med dato og arbeidsoppgaver per dag lages i tillegg til annoteringsfila.
 
 **Estimat:** 15 min.
+
+**Løst 2026-12-17:** aktivitetslista `stotte/aktivitet/enova_kl_timer.csv` ble laget etter fordelingen 16.12 (Ain 39,0 t i juli, Marko 165,0 t i august–september) og skrevet om til samme vinkling som sluttrapporten. Timelisten per dag står i vedlegg A i prosjektregnskapet fra `../stotte`. Sluttrapporten er levert.
+
+**Kobling:** T214.02.
 
 ### T211.05 `[ ]` Enova ombrukskartlegging
 
@@ -11251,7 +11259,7 @@ Instruksfila er oppdatert 16.12. Alle 97,5 timer i juli er Ains. 45,5 av dem var
   - Skrivingen: 10:39.
   - Ventetiden på godkjenning er ikke regnet med.
 
-### T214.02 `[~]` Sluttrapport for Enovas energikartlegging (frist 25.12.2026), venter på godkjenning
+### T214.02 `[x]` Sluttrapport for Enovas energikartlegging (levert 17.12.2026)
 
 Bestilt 2026-12-16 etter avsnitt 4 i `../stotte/docs/handoff_fjordgata30_2026-12-15.md`. Prosjektregnskapet og kontoutskriften er laget i `../stotte` (16.12 kl. 15:32): kostnader 799 999,00, tilskudd 399 999,50, ingenting utbetalt før. Kulturminnefondet og Byantikvaren er låst og ikke rørt. Ingenting er kjørt eller skrevet i `../stotte`.
 
@@ -11304,6 +11312,20 @@ Lønnsbilagene (3 stk., del 5 i regnskapet) er ikke krevd i vilkårene og står 
 **Aktivitetstekstene i `stotte/aktivitet/enova_kl_timer.csv` er skrevet om 2026-12-17** (brukeren: beskrivelsene i regnskapet må fortelle det samme som sluttrapporten). Tekstene fra 16.12 kom fra månedsforslagene til Kulturminnefondet (befaring med Byantikvaren og Kulturminnefondet, råte- og brannskader, Riksantikvaren, riving i 2. etasje). Nå beskriver de åpningen av bygget for å kontrollere forutsetningene i energikartleggingen, som i sluttrapporten. Lettveggene er tatt med der en del av timene gikk til det. Teksten står både i `forslag_aktivitet` og `annotering`. Timer og beløp er uendret (204,0 t, 146 569,80). `forslag.json` er ikke endret, fordi nøklene per person og måned også brukes av de andre ordningene. Fakturabeskrivelsene i regnskapet («Hva gjelder kostnaden») skal rettes i `../stotte`, og brukeren har fått en instruks til stotte-chatten. Tidsbruk 14:00–14:00 etter klokka.
 
 **Nytt prosjektregnskap fra `../stotte` 2026-12-17 kl. 14:04:** fakturabeskrivelsene følger kategoriene i sluttrapporten, og vedlegg A har de nye aktivitetstekstene. Hverken `.md` eller `.xlsx` har ordene «abonnement», «gebyr», «forprosjekt», «tømming» eller produktnavn. Tallene er uendret: 799 999,00 og 399 999,50. PDF-en i `temp/enova_kl/` er laget på nytt, 11 sider, og regnearket er kopiert på nytt (byte-identisk). Tidsbruk 14:08–14:08 etter klokka.
+
+**Fakturakopiene legges ikke ved (brukeren 2026-12-17).** Prosjektregnskapet fra `../stotte` 14:23 har nå beløpet med merverdiavgift for hver faktura i fakturaoversikten, og et avsnitt om at betalingene står i kontoutskriften, også at betalingene fra Trondheim kommune omfatter eiendomsskatt. Avstemmingen er gjort i stotte. Sluttrapporten har fått et avsnitt om at fakturaene er spesifisert i del 4, er betalt og dokumentert i kontoutskriften, og at kopi sendes på forespørsel. Prosjektregnskapet har ikke den siste setningen. «Kopi av de 52 fakturaene» er tatt ut av vedleggslisten. PDF-ene er laget på nytt: sluttrapporten 5 sider, prosjektregnskapet 11 sider. Regnearket er kopiert på nytt (byte-identisk), og kontoutskriften er uendret. Opplastingslisten i webskjemafila er oppdatert etter brukerens fordeling. Tidsbruk 14:24–14:25 etter klokka.
+
+**Vedleggene er lastet opp i Enovas portal 2026-12-17 (brukeren):** regnearket under prosjektregnskap, prosjektregnskapet som PDF i fakturafeltet, HRPs rapport versjon 2 i rapportfeltet, og kontoutskriften, energiattesten og sluttrapporten under andre vedlegg, med kommentarer under 100 tegn. HRPs rapport og energiattesten er lagt på Drive under `Søknader/Støtte/Enova/Energikartlegging i Yrkesbygg/` av brukeren. Drive er ikke sjekket herfra. Opplastingslisten i webskjemafila viser det som faktisk er lastet opp.
+
+**Levert 2026-12-17 (brukeren):** sluttrapporten er sendt inn i Enovas portal, og prosjektet er avsluttet. Det søkes om utbetaling av 399 999,50 kroner. Ført i `historikk.md`. Ingen `.docx` er laget.
+
+**Etterarbeid 2026-12-17** (brukeren ba om at det som var udokumentert fra chaten, skulle føres):
+
+- Ny arbeidsregel `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`, med en pekerlinje i `CLAUDE.md`: rapporter til tilskuddsgivere skrives fra tilskuddsmottakers ståsted, er sanne og ikke villedende, svarer ikke på innvendinger som ikke er reist, og forteller det samme i regnskap, rapport og webskjema. Risikoer tas opp med brukeren i chatten.
+- `docs/referanse.md`: `scripts/enova_prosjektregnskap.py` er merket som ikke i bruk, fordi `../stotte` lager prosjektregnskapet til Enova.
+- HRPs rapport versjon 2 og energiattesten er hentet fra Drive (`Søknader/Støtte/Enova/Energikartlegging i Yrkesbygg/`, med `drive_fetch.py --select` etter brukerens bestilling. Første forsøk ga «User rate limit exceeded», det andre gikk). `bakgrunn/enova/energikartlegging_v2/energikartlegging_v2.md` har fått forside med `kilde:` og `drive:`. Ny avskrift: `bakgrunn/enova/2026-07-06_energiattest.md` (Energiattest-2026-320087, 13 sider). Energikarakteren vises bare grafisk i PDF-en. Drive-ID-ene er ikke hentet.
+
+Tidsbruk: 14:39–14:43 etter klokka (`date`).
 
 **Utvidet med gjennomføringen 2026-12-17** (brukeren: rapporten var for tynn om arbeidet i bygget, og hvem og når er uten betydning): nytt avsnitt «Slik ble kartleggingen gjennomført» i to deler. «Kartlegging og rapport» bygger på HRPs timeliste for energikartleggingen, statusmøtene (hulltaking, grunnundersøkelser i kjelleren) og rapporten selv. «Kontroll av forutsetningene» dekker de egne timene. Rapporten kobles til arbeidet i bygget (grunnforholdene, figur 4, el-anlegget). Fire bilder uten dato: figur 4 fra kartleggingsrapporten og tre fra `bilder/`. Nytt avsnitt «Resultat og bruk». Navn på personer og leverandører, datoer for aktiviteter og timetabellen er tatt ut. Bevisst utelatt: HRPs timetall, datoer før 25.02, arbeidsøkter merket (E) og befaringene for ombrukskartleggingen. PDF-en er laget på nytt, 5 sider, og kontrollert. Tidsbruk 12:51–12:53 etter klokka.
 ### T214.03 `[ ]` Aktivitetslista for fakturaer til Kulturminnefondet

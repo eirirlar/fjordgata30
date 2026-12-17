@@ -73,11 +73,17 @@ HRP AS (60 %) og egne timer i KodeWorks Eiendom AS (18 %); resten (22 %) fordelt
 
 **Prosjektøkonomi, type prosjekt for avtalte kontrollhandlinger:** Utredningsprosjekter. Revisorrapport kreves ikke, fordi tilskuddet er under 1 000 000 kroner.
 
-## Opplasting
+## Opplasting (siden «Vedlegg», ett vedlegg per felt), lastet opp 2026-12-17
 
-1. Sluttrapport: `leveranser/2026-12-16_enova_kl_sluttrapport.pdf`
-2. Prosjektregnskap i Enovas mal: `temp/enova_kl/enova_kl_prosjektregnskap.xlsx`
-3. Prosjektregnskap som PDF: `temp/enova_kl/enova_kl_prosjektregnskap.pdf`
-4. Kontoutskrift med betalingene: `temp/enova_kl/enova_kl_kontoutskrift_betalinger.pdf`
-5. Kopi av de 52 fakturaene i fakturaoversikten, fra Tripletex
-6. Energikartlegging Fjordgata 30, versjon 2 (original-PDF, finnes ikke i repoet)
+Fakturakopiene legges ikke ved. Prosjektregnskapet ligger i fakturafeltet. Det har fakturaoversikten med beløp med og uten merverdiavgift og betalingsbilag, og sluttrapporten sier at kopi av fakturaene sendes på forespørsel.
+
+| Felt | Fil | Kommentar |
+|---|---|---|
+| Dokumentasjon av prosjektregnskap | `temp/enova_kl/enova_kl_prosjektregnskap.xlsx` (Enovas mal) | |
+| Kopi av fakturaer som dokumenterer kartleggingens totale kostnad | `temp/enova_kl/enova_kl_prosjektregnskap.pdf` | |
+| Rapport utarbeidet av rådgiver/konsulent, eller egenprodusert rapport | HRPs kartleggingsrapport, versjon 2 (original-PDF fra Drive) | |
+| Andre vedlegg | `temp/enova_kl/enova_kl_kontoutskrift_betalinger.pdf` | Betaling av alle 52 fakturaer, nummerert som i fakturaoversikten. Andre transaksjoner er sladdet. |
+| Andre vedlegg | Energiattest (fra Drive) | Energiattest for Fjordgata 30, utarbeidet som del av energikartleggingen. |
+| Andre vedlegg | `leveranser/2026-12-16_enova_kl_sluttrapport.pdf` | Sluttrapport: gjennomføring, undersøkelser i bygget, resultat og forklaring av kostnadene. |
+
+Kommentarene er under 100 tegn.

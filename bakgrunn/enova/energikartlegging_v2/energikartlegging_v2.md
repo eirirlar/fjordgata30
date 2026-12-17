@@ -1,3 +1,13 @@
+---
+tittel: "Energikartlegging Fjordgata 30, versjon 2"
+kilde: "Energikartlegging Fjordgt 30 v2.pdf"
+drive: "Fjordgata 30/Søknader/Støtte/Enova/Energikartlegging i Yrkesbygg/Energikartlegging Fjordgt 30 v2.pdf"
+dato: 2026-07-06
+avsender: HRP AS
+hentet: 2026-12-17 (drive_fetch.py --select). Teksten under er avskriften som lå her fra før, kontrollert mot PDF-en på Drive (dato, versjon og 32 sider).
+merknad: "Lastet opp i Enovas portal som kartleggingsrapporten i sluttrapporten for energikartleggingen 17.12.2026. Versjon 1 (05.05.2026) ligger som bank/08_energikartleggingsrapport.pdf og som avskrift i bakgrunn/stotte/enova_kl/energikartleggingsrapport.md."
+---
+
 Energikartlegging                                                                              HRP AS
                                                        Dronning Eufemias gate 16, 0191 Oslo
 Energikartlegging

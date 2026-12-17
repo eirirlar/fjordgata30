@@ -11,7 +11,7 @@ contact:
 lang: nb
 ---
 
-<!-- Grunnlag: Prosjektregnskapet fra ../stotte, 17.12.2026 kl. 12:28: out/kodeworks_eiendom/reports/ENOVA-KL-FG30/enova_kl_prosjektregnskap.md og .xlsx. Tallene her er hentet derfra og er ikke regnet på nytt. Gjennomføringen: timer/hrp_timeliste_aggregert.md (RiEn), historikk.md og statusmøtene mars–april 2026 (hulltaking, grunnundersøkelser), kartleggingsrapporten v2 (bakgrunn/enova/energikartlegging_v2/), referat/2026-10-22_statusmote_11.md (bruk i yrkesbygg-søknaden), prosjektering/kjeller/notat_xps.md. Begrunnelsene for byggets tjenester og timene: stotte/2026-12-03_okonomigjennomgang.md, kapittel 6 (punkt 8) og 7.1. Hvem og når er bevisst utelatt (brukeren 2026-12-17). -->
+<!-- Grunnlag: Prosjektregnskapet fra ../stotte, 17.12.2026 kl. 14:23: out/kodeworks_eiendom/reports/ENOVA-KL-FG30/enova_kl_prosjektregnskap.md og .xlsx. Tallene her er hentet derfra og er ikke regnet på nytt. Gjennomføringen: timer/hrp_timeliste_aggregert.md (RiEn), historikk.md og statusmøtene mars–april 2026 (hulltaking, grunnundersøkelser), kartleggingsrapporten v2 (bakgrunn/enova/energikartlegging_v2/), referat/2026-10-22_statusmote_11.md (bruk i yrkesbygg-søknaden), prosjektering/kjeller/notat_xps.md. Begrunnelsene for byggets tjenester og timene: stotte/2026-12-03_okonomigjennomgang.md, kapittel 6 (punkt 8) og 7.1. Hvem og når er bevisst utelatt (brukeren 2026-12-17). -->
 
 ## Sammendrag
 
@@ -93,7 +93,7 @@ Kartleggingen brukes også videre i prosjekteringen. Isolasjonen under den nye k
 | Egne timer | 300 000,00 | 146 569,80 |
 | **Sum** | **800 000,00** | **799 999,00** |
 
-Alle kostnadene har påløpt etter søknadstidspunktet 21.01.2026 og innen sluttdatoen 25.10.2026.
+Alle kostnadene har påløpt etter søknadstidspunktet 21.01.2026 og innen sluttdatoen 25.10.2026. Beløpene er uten den merverdiavgiften selskapet får fradrag for.
 
 Innkjøpte tjenester er 52 fakturaer:
 
@@ -106,6 +106,8 @@ Innkjøpte tjenester er 52 fakturaer:
 
 Undersøkelsene ble gjort i et eksisterende bygg uten egen byggeplassrigg. For et forsvarlig arbeidsmiljø trengs strøm til lys, varme og verktøy, vann og toalett, bortkjøring av avfall og en brannalarm som virker.
 
+Fakturaene er spesifisert i del 4 i prosjektregnskapet. Alle er betalt i sin helhet, og betalingene er dokumentert i vedlagt kontoutskrift fra nettbanken. Kontoutskriften viser betalte beløp med merverdiavgift, og prosjektregnskapet viser for hver faktura både beløpet med merverdiavgift og det som er ført på prosjektet. Kopi av fakturaene sendes på forespørsel.
+
 Egne timer er 204,0 timer, til sammen 146 569,80 kroner, for arbeidet med å åpne bygget og kontrollere forutsetningene. Timesatsen er Enovas sjablongsats på 1,2 ‰ av brutto årslønn. Timelisten per dag står i vedlegg A til prosjektregnskapet.
 
 ## Fordelingen mellom budsjettpostene
@@ -116,6 +118,5 @@ Samlet kostnad er som budsjettert. En større del av arbeidet ble kjøpt som tje
 
 1. Prosjektregnskap i Enovas mal (regneark)
 2. Prosjektregnskap som PDF, med fakturaoversikt, timer og vedlegg A (timeliste per dag)
-3. Kontoutskrift med betalingene
-4. Kopi av de 52 fakturaene i fakturaoversikten
-5. Energikartlegging Fjordgata 30, versjon 2
+3. Kontoutskrift fra nettbanken med betalingene
+4. Energikartlegging Fjordgata 30, versjon 2
