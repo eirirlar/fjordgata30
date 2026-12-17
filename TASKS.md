@@ -226,6 +226,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T214.05 [x]` Nettskjemaet til Kulturminnefondet, side 2 og 3, med de nye tallene
   - `T214.06 [ ]` Notatene med tall per ordning, og gjennomlesing av sluttrapporten til Kulturminnefondet
   - `T214.07 [ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
+  - `T214.08 [x]` Webskjemaet til Enovas sluttrapport for energikartleggingen
 - `T215 [x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
 
 ## Nye oppgaver
@@ -11299,6 +11300,12 @@ Lønnsbilagene (3 stk., del 5 i regnskapet) er ikke krevd i vilkårene og står 
 **Nytt prosjektregnskap fra `../stotte` 2026-12-17 kl. 12:28:** setningen om Stiftelsen UNI er tatt ut av del 3, fordi den er uten betydning for Enova (brukeren). Tallene er uendret. PDF-en er laget på nytt, 10 sider, og regnearket er kopiert på nytt (byte-identisk). Tidsbruk 12:30–12:30 etter klokka.
 
 **Gjennomgått formulering for formulering 2026-12-17** (brukeren pekte på «gjennom byggets egne avtaler», som signaliserer faste driftskostnader): setningen er strøket. Datoene for rapportversjonene og setningen om at de ansatte begynte i juli–august er tatt ut, så de ikke lager en tidslinje med timer etter rapporten. «Prosjektere» er erstattet med kontroll av forutsetningene. Søylene og «om det kan graves» er tatt ut, og grunnforholdene er knyttet til isolasjonen under kjellerplata. HRP-linja heter «Rådgivning og kartleggingsrapport», fordi fakturaene også har andre fag. Byggets tjenester er «Arbeidsplassen under undersøkelsene». Augustteksten handler om grunnforholdene, ikke om bolverket. Avvikskolonnen er fjernet fra budsjettabellen. Datoen i forsiden er 17.12.2026. PDF-en er laget på nytt, 4 sider. Tidsbruk 12:39–12:39 etter klokka.
+
+**Aktivitetstekstene i `stotte/aktivitet/enova_kl_timer.csv` er skrevet om 2026-12-17** (brukeren: beskrivelsene i regnskapet må fortelle det samme som sluttrapporten). Tekstene fra 16.12 kom fra månedsforslagene til Kulturminnefondet (befaring med Byantikvaren og Kulturminnefondet, råte- og brannskader, Riksantikvaren, riving i 2. etasje). Nå beskriver de åpningen av bygget for å kontrollere forutsetningene i energikartleggingen, som i sluttrapporten. Lettveggene er tatt med der en del av timene gikk til det. Teksten står både i `forslag_aktivitet` og `annotering`. Timer og beløp er uendret (204,0 t, 146 569,80). `forslag.json` er ikke endret, fordi nøklene per person og måned også brukes av de andre ordningene. Fakturabeskrivelsene i regnskapet («Hva gjelder kostnaden») skal rettes i `../stotte`, og brukeren har fått en instruks til stotte-chatten. Tidsbruk 14:00–14:00 etter klokka.
+
+**Nytt prosjektregnskap fra `../stotte` 2026-12-17 kl. 14:04:** fakturabeskrivelsene følger kategoriene i sluttrapporten, og vedlegg A har de nye aktivitetstekstene. Hverken `.md` eller `.xlsx` har ordene «abonnement», «gebyr», «forprosjekt», «tømming» eller produktnavn. Tallene er uendret: 799 999,00 og 399 999,50. PDF-en i `temp/enova_kl/` er laget på nytt, 11 sider, og regnearket er kopiert på nytt (byte-identisk). Tidsbruk 14:08–14:08 etter klokka.
+
+**Utvidet med gjennomføringen 2026-12-17** (brukeren: rapporten var for tynn om arbeidet i bygget, og hvem og når er uten betydning): nytt avsnitt «Slik ble kartleggingen gjennomført» i to deler. «Kartlegging og rapport» bygger på HRPs timeliste for energikartleggingen, statusmøtene (hulltaking, grunnundersøkelser i kjelleren) og rapporten selv. «Kontroll av forutsetningene» dekker de egne timene. Rapporten kobles til arbeidet i bygget (grunnforholdene, figur 4, el-anlegget). Fire bilder uten dato: figur 4 fra kartleggingsrapporten og tre fra `bilder/`. Nytt avsnitt «Resultat og bruk». Navn på personer og leverandører, datoer for aktiviteter og timetabellen er tatt ut. Bevisst utelatt: HRPs timetall, datoer før 25.02, arbeidsøkter merket (E) og befaringene for ombrukskartleggingen. PDF-en er laget på nytt, 5 sider, og kontrollert. Tidsbruk 12:51–12:53 etter klokka.
 ### T214.03 `[ ]` Aktivitetslista for fakturaer til Kulturminnefondet
 
 Bygges ut fra de 172 fakturaene i det nye prosjektregnskapet (fordelingen 16.12, var 163 per 15.12).
@@ -11383,6 +11390,51 @@ Bygges ut fra de 172 fakturaene i det nye prosjektregnskapet (fordelingen 16.12,
 ### T214.07 `[ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
 
 **Estimat:** 60–90 min.
+
+---
+
+### T214.08 `[x]` Webskjemaet til Enovas sluttrapport for energikartleggingen
+
+**Skal ikke løses før sluttrapporten er ferdig og godkjent av brukeren** (bestilling 2026-12-17).
+
+Lag `leveranser/<dato>_enova_kl_webskjema_sluttrapport.md` med teksten som limes inn på sluttrapportsiden i Enovas søknads- og rapporteringssenter. Formen følger `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md`: Enovas spørsmål ordrett, valgt svar og fritekst. Tekstene bygger på sluttrapporten (`stotte/2026-12-16_enova_kl_sluttrapport.md`) og bruker samme vinkling. Ingen tall eller formuleringer som ikke står i sluttrapporten eller prosjektregnskapet.
+
+**Skjemasiden (ordrett fra brukeren 2026-12-17):**
+
+> Sluttrapport\
+> Beskriv hvordan gjennomføring av prosjektet (tiltakene som omfattes av tilsagnet fra Enova) har gått.
+>
+> **Fremdrift**\
+> Var fremdriften i henhold til plan? (Ja / Nei)\
+> Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
+>
+> **Kostnader**\
+> Ble kostnadene i henhold til budsjett? (Ja / Nei)\
+> Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
+>
+> **Kvalitet**\
+> Ble kvalitet og funksjonalitet som tiltenkt? (Fungerer bedre enn forventet / Fungerer dårligere enn forventet / Fungerer som forventet)\
+> Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
+
+**Krav:**
+
+- Hvert fritekstfelt holdes under 1000 tegn. Tegnene telles med et script, og antallet står ved feltet.
+- Valget i hvert spørsmål begrunnes kort i fila, til brukeren, ikke i teksten som limes inn.
+- Andre sider i samme skjema som allerede er besvart i chatten 2026-12-17, føres i samme fil: hvilket selskap som gjennomførte kartleggingen (brukerens svar: «HRP AS (60 %) og egne timer i KodeWorks Eiendom AS (18 %); resten (22 %) fordelt på mindre leverandører»), energitiltak som planlegges (etterisolering, ventilasjon, belysning, solceller, vinduer og ytterdører, annet), og prosjekttype for kontrollhandlinger (utredningsprosjekt).
+
+**Estimat:** 15–20 min.
+
+**Kobling:** T214.02 (sluttrapporten).
+
+**Utført 2026-12-17** (brukeren godkjente sluttrapporten slik den var, og ba om at oppgaven løses): `leveranser/2026-12-17_enova_kl_webskjema_sluttrapport.md`.
+
+- Fremdrift: «Ja». Teksten handler om hvorfor bygget måtte åpnes, og om at forutsetningene ble kontrollert (718 tegn).
+- Kostnader: «Ja», fordi summen er 799 999 mot 800 000. Teksten forklarer forskyvningen mellom postene og hva tjenestene gikk til, med begrunnelsen om forsvarlig arbeidsmiljø (743 tegn).
+- Kvalitet: «Fungerer som forventet». Teksten beskriver resultatene og den innvilgede yrkesbygg-søknaden (848 tegn). «Bedre enn forventet» er ikke valgt, fordi det ikke er grunnlag for å si at resultatet gikk utover formålet.
+- Svarene fra chatten 2026-12-16 (selskap, energitiltak, prosjekttype) og opplastingslisten står til slutt i fila.
+- Tegnene er telt med et lite Python-snutt over kodeblokkene, med mellomrom.
+
+**Tidsbruk:** 12:58–12:59 etter klokka (`date`), mot estimert 15–20 min.
 
 ---
 
