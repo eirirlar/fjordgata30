@@ -1,10 +1,10 @@
 {
   "calibrate_combined": {
     "files": {
-      "scores_auto.csv": "810735d136c55adba1abdd8486d76fe173896eafbb33caa0dca67d63c41e0f91",
-      "scores_clip.csv": "45dbe10b1c1ce04c678c85216c293673906afa785152d1ef3fc3c8ae9b2db7e7",
+      "scores_auto.csv": "de25c601a7ad5e74adfe67bf05d7fd15148f1ed6312643da6ba1bea0418fc833",
+      "scores_clip.csv": "f86970c16d1c90cd91907ee95377793c6706bc48fbce0872041fdd8fd8fa3735",
       "scores_manual.csv": "2b174ef9d28cde726b04a3ae484c7dde459ecaf53a06a365bd87d2188e4381a2",
-      "weights_combined.json": "36f4785daf9224eb7ac7656ed25d168536b4a7272ab0d8f7217cee9d8bf4019b"
+      "weights_combined.json": "e30d5f4187f207342c54c2323365443c73a12dbcfcb9cd7e07b41ebf5da3a3b4"
     },
     "params": {
       "alpha": 100.0
@@ -12,13 +12,13 @@
   },
   "build_scores": {
     "files": {
-      "scores_auto.csv": "810735d136c55adba1abdd8486d76fe173896eafbb33caa0dca67d63c41e0f91",
-      "scores_clip.csv": "45dbe10b1c1ce04c678c85216c293673906afa785152d1ef3fc3c8ae9b2db7e7",
+      "scores_auto.csv": "de25c601a7ad5e74adfe67bf05d7fd15148f1ed6312643da6ba1bea0418fc833",
+      "scores_clip.csv": "f86970c16d1c90cd91907ee95377793c6706bc48fbce0872041fdd8fd8fa3735",
       "scores_manual.csv": "2b174ef9d28cde726b04a3ae484c7dde459ecaf53a06a365bd87d2188e4381a2",
       "weights_auto.json": "4a8b603ff446700641ef2fec73f88fa2a8df668baa068c5e6c0ebe757547bb4a",
       "weights_tags.json": "b8de136cc80efa5cd3f34b15a4ebc59e1baa210fff2c144e226d0eb2c1b21e88",
-      "weights_combined.json": "36f4785daf9224eb7ac7656ed25d168536b4a7272ab0d8f7217cee9d8bf4019b",
-      "scores_total.csv": "cbe0ab0d45c027c2fb5de2bef7f0dd1509e7c6d9bacc6c0bd23e74fd1e7a3f43"
+      "weights_combined.json": "e30d5f4187f207342c54c2323365443c73a12dbcfcb9cd7e07b41ebf5da3a3b4",
+      "scores_total.csv": "6d98abcd6ef9feddc954f1ff3cda979ccf1b568312f347e47a1981758134f26d"
     }
   }
 }
