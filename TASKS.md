@@ -230,10 +230,10 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T214.07 [ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
   - `T214.08 [x]` Webskjemaet til Enovas sluttrapport for energikartleggingen
 - `T215 [x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
-- `T216 [~]` CLIP-scorene ut av git, og opprydding i kopiene uten original
+- `T216 [x]` CLIP-scorene ut av git, og opprydding i kopiene uten original
   - `T216.01 [x]` Rydde bort de 107 kopiene og flytte vurderingene til originalene
   - `T216.02 [x]` Ta `scores_clip.csv` ut av git og lage den på nytt lokalt
-  - `T216.03 [~]` Rydde `scores_clip.csv` ut av git-historikken
+  - `T216.03 [x]` Rydde `scores_clip.csv` ut av git-historikken
 
 ## Nye oppgaver
 
@@ -11231,8 +11231,8 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 
 **Løsning (2026-12-11):** tre commits. Ingenting er pushet.
 
-1. `c759685`: oppgaven opprettet.
-2. `e84acc6`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
+1. `c613ce2`: oppgaven opprettet.
+2. `e0dbcb3`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
    - `git add --renormalize .` lagret om 476 filer.
    - `git diff --cached --ignore-cr-at-eol` viste ingen endring utenom `.gitattributes`.
 3. **Arbeidsfilene:** de 476 filene som fortsatt hadde CRLF eller blandede linjeskift på disk, ble slettet og hentet på nytt med `git checkout -- .`, på rent tre etter commit 2.
@@ -11707,7 +11707,7 @@ Ryddet samme dag:
 
 ---
 
-### T216 `[~]` CLIP-scorene ut av git, og opprydding i kopiene uten original
+### T216 `[x]` CLIP-scorene ut av git, og opprydding i kopiene uten original
 
 **Mål:** `data/scores_clip.csv` (62 MB) skal bare ligge lokalt og kunne lages på nytt. De manuelle vurderingene skal bevares, og resultatet skal bli det samme på alle maskiner.
 
@@ -11802,7 +11802,7 @@ Ryddet samme dag:
 
 ---
 
-### T216.03 `[~]` Rydde `scores_clip.csv` ut av git-historikken
+### T216.03 `[x]` Rydde `scores_clip.csv` ut av git-historikken
 
 **Skal løses til slutt,** når de to første deloppgavene er ferdige, committet og pushet.
 
@@ -11830,5 +11830,14 @@ Ryddet samme dag:
 **Estimat:** 2 min for målingen, 10–20 min for resten.
 
 **Kobling:** Avhenger av T216.01 og T216.02.
+
+**Løsning (2026-12-17):**
+
+- `data/scores_clip.csv` og de to lydopptakene er fjernet fra alle commits med `git-filter-repo`, i en egen kopi. Historikken er redusert fra 262 til 123 MB.
+- **Kontroll:** alle 94 commits er med. Hver commit er sammenlignet fil for fil med den gamle, og bare de tre filene mangler. Dato, forfatter og melding er uendret. 84 commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet.
+- **Tvangspush** til `main` på GitHub kl. 22.27 etter eget ja fra brukeren. Det finnes ingen andre kopier av repoet.
+- **Sikkerhetskopi:** `C:\dev\backup\fjordgata30_2026-12-17_before_history_rewrite\` har hele den gamle historikken og de to lydopptakene. Opptakene finnes ikke lenger i repoet.
+
+**Tidsbruk:** 22:15–22:29 etter klokka (`date`), mot estimert 12–22 min. Venting på svar fra brukeren er med.
 
 ---
