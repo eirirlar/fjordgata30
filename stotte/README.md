@@ -11,7 +11,7 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | Kulturminnefondet – tilbakeføring av bæring i kjeller og 1. etasje (prosjekt 240126) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/kmf/` | `stotte/*_kmf_*` |
 | Byantikvaren Trondheim – rehabilitering av bærekonstruksjon (ref. 2025/5928) | Innvilget. Sluttrapport utarbeidet 30.11.2026 | `bakgrunn/stotte/bya/` | `stotte/*_bya_*` |
 | Stiftelsen UNI – brann- og bygningsvern (ref. UNI-38702) | Innvilget. Sluttrapport under arbeid | `bakgrunn/stotte/uni/` | `stotte/*_uni_*` |
-| Enova – energikartlegging (26/2548) | Innvilget | `bakgrunn/stotte/enova_kl/` | – |
+| Enova – energikartlegging (26/2548) | Innvilget | `bakgrunn/stotte/enova_kl/` | `stotte/2026-12-16_enova_kl_sluttrapport.md` |
 | Enova – mulighetsstudie/ombrukskartlegging (26/2555) | Innvilget | `bakgrunn/stotte/enova_om/` | – |
 | Enova – forbedring av energitilstand i yrkesbygg | Innvilget | `bakgrunn/enova/` (vilkår og underlag) | `leveranser/2026-09-18_enova_soeknad_yrkesbygg_*.md` |
 | SkatteFUNN (Forskningsrådet) – «Fra gammel stokk til dokumentert bæreevne» (søknad 50175835) | Søkt. Mottatt av Forskningsrådet 01.12.2026 | `bakgrunn/stotte/skattefunn/` (sendt søknad og utkast) | `stotte/fg30_skattefunn_vurdering.md` |
@@ -29,11 +29,11 @@ Dette er stedet å se hvilke støtteordninger prosjektet har, har søkt eller ha
 | `project_cards.json` | Tilskuddsprosjekter for KodeWorks Eiendom AS / Fjordgata 30 i malformatet fra `../stotte` |
 | `*_framdriftsrapport.md`, `*_endringsmelding*.md`, `*_omdisponering_*.md` | Framdriftsrapporter og endringsmeldinger til Kulturminnefondet og Byantikvaren (juni 2026) |
 | `2026-11-30_{bya,kmf,uni}_sluttrapport.md` | Sluttrapporter. PDF bygges med `scripts/build_kodeworks_pdf.py` til `leveranser/` |
-| `2026-12-16_enova_kl_kostnadsredegjorelse.md` | Prosjektregnskap og kostnadsredegjørelse til Enovas energikartlegging, med anmodning om endret budsjett. Regnearket i Enovas mal (`leveranser/2026-12-16_enova_kl_prosjektregnskap.xlsx`) lages med `uv run scripts/enova_prosjektregnskap.py --project ENOVA-KL-FG30 --out …` |
+| `2026-12-16_enova_kl_sluttrapport.md` | Sluttrapport til Enovas energikartlegging: forklarer driftspostene, egne timer, fordelingen mellom budsjettpostene og HRP-fakturaen før oppstart. Prosjektregnskapet (`.md` og `.xlsx` i Enovas mal) og kontoutskriften lages i `../stotte` (`out/kodeworks_eiendom/reports/ENOVA-KL-FG30/`). PDF av regnskapet lages her med pandoc og Edge til `temp/enova_kl/` |
 | `aktivitet/` | Aktivitetsoversikt per ordning til annotering: `<ordning>_timer.csv` (person og måned) og `<ordning>_fakturaer.csv` (leverandør og måned), med forslag til aktivitet fra `forslag.json`. Lages med `uv run python scripts/aktivitet.py --grant KMF` (KMF, BYA, UNI, ENOVA-KL, ENOVA-OM, SF). Timene leses fra Werkz-eksporten i `../stotte`, som ikke kopieres hit. |
 | `2026-12-09_okonomirapportering_krav_og_form.md` | Hva Kulturminnefondet, Byantikvaren, UNI og de to Enova-ordningene krever av regnskap, bilag og form ved sluttrapport og utbetaling, og foreslått oppbygning av kostnadsredegjørelsene |
 | `2026-12-03_okonomigjennomgang.md` | Kritisk gjennomgang av kostnadene mot Kulturminnefondet, Byantikvaren og UNI: krav, vurderingsmatrise, avklaringer og beslutninger |
-| `../stotte/data/kodeworks_eiendom/allocs.json` og `../stotte/out/kodeworks_eiendom/reports/<ordning>/` | Grunnlag for økonomidelen av sluttrapportene: fakturaer og timer per ordning, og prosjektregnskapene (KMF-FG30, BYA-FG30). Master i `../stotte`, ikke kopiert hit. |
+| `../stotte/data/kodeworks_eiendom/allocs.json` og `../stotte/out/kodeworks_eiendom/reports/<ordning>/` | Grunnlag for økonomidelen av sluttrapportene: fakturaer og timer per ordning, og prosjektregnskapene (KMF-FG30, BYA-FG30, ENOVA-KL-FG30). Master i `../stotte`, ikke kopiert hit. |
 | `2026-06-27_stotte_sammendrag.md` | Sammendrag av `../stotte`-prosjektet: datamodell, støttekoordinering og kumulering |
 | `2026-06-23_hrp_brev_stoetteordninger_ek.md` | Brev til HRP om støtteordninger og egenkapital |
 | `fg30_skattefunn_vurdering.md` | Intern vurdering av Skattefunn-egnethet |

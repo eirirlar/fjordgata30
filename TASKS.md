@@ -212,15 +212,15 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T211.04 [ ]` Enova energikartlegging
   - `T211.05 [ ]` Enova ombrukskartlegging
   - `T211.06 [ ]` SkatteFUNN
-- `T212 [~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling
+- `T212 [~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling (venter på revisors beretning)
   - `T212.01 [x]` Siden «Sluttrapport»: tekstfelt, hvem og kontroll
   - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
-  - `T212.03 [~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
-  - `T212.04 [~]` Spørreskjemaet
+  - `T212.03 [x]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg
+  - `T212.04 [x]` Spørreskjemaet
 - `T213 [x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 - `T214 [~]` Ny fordeling i `../stotte` 15. og 16.12.2026: oppdatere aktivitetslister, revisorpakke, webskjema og notater
   - `T214.01 [x]` Aktivitetslista for timer: Ains lønnstimer i stedet for Markos (revidert etter fordelingen 16.12)
-  - `T214.02 [~]` Kostnadsredegjørelse for Enovas energikartlegging (frist 25.12.2026), på vent
+  - `T214.02 [~]` Sluttrapport for Enovas energikartlegging (frist 25.12.2026), venter på godkjenning
   - `T214.03 [ ]` Aktivitetslista for fakturaer til Kulturminnefondet
   - `T214.04 [~]` Ny revisorpakke til Kulturminnefondet (venter på godkjenning)
   - `T214.05 [x]` Nettskjemaet til Kulturminnefondet, side 2 og 3, med de nye tallene
@@ -10813,7 +10813,7 @@ Markos timer fra 9. september 2026 (432 t) og fakturaene fra januar–februar 20
 
 ---
 
-### T212 `[~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling
+### T212 `[~]` Kulturminnefondet: fylle ut webskjemaet for sluttrapport og anmodning om sluttutbetaling (venter på revisors beretning)
 
 **Bakgrunn:** Sluttrapporten og anmodningen om sluttutbetaling til Kulturminnefondet (prosjekt 240126) sendes i Kulturminnefondets søknadssenter. Skjemaet har fire sider. Brukerens avskrift ligger i `bakgrunn/stotte/kmf/webskjema_sluttutbetaling.md`, kopiert fra `temp/kmf_webskjema_sluttutbetaling.txt` 2026-12-10:
 
@@ -10942,7 +10942,9 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
 - **Mappe:** `temp/kmf_opplasting/` har fire undermapper, én per opplastingsfelt, med 26 filer (65 MB). Listen står sist i leveransen.
 - **Ikke tatt med:** arbeidsinstruksen for kjelleren (01.09.2026) finnes bare som Markdown. Den kan bygges som PDF og legges under vedleggene om utført arbeid hvis brukeren vil.
 
-### T212.03 `[~]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg (venter på vedleggene)
+### T212.03 `[x]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg
+
+**Utfylt av brukeren 2026-12-16** med tallene fra det låste prosjektregnskapet: kostnader og finansiering 2 500 038, ønsket beløp 749 959. Prosjektregnskapet er lastet opp som PDF og XLSX. Detaljer står under den nye fordelingen i `../stotte` (T214).
 
 - Fyll ut tabellene etter avklaring 1–3 i hovedoppgaven. Delrapport 1 er slettet (2026-12-10), så alt føres i kolonnen «Sluttrapport (denne perioden)». Avklaring 2–4 er ubesvart.
 - **Tilbakemelding fra `../stotte` (2026-12-10)**, limt inn av brukeren. Tallene står i `../stotte/out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md` og i xlsx-fila der, og de er ikke kopiert hit. Avsnitt 2 har regnskap og finansiering, avsnitt 3 forslaget til budsjett og avsnitt 7 hvor mye av hver av de andre tilskuddene som ligger på de samme kostnadene. Avsnitt 10 lister det som mangler før innsending (lest 2026-12-10).
@@ -11041,7 +11043,9 @@ Tekstene skal stemme med sluttrapporten. Er feltene begrenset i lengde, står de
     - Sitatet i dokumentet til revisor er rettet til originalens ordlyd.
     - Søknadsdatoen 22.01.2024 er tatt med, fra tilsagnsbrevet.
 
-### T212.04 `[~]` Spørreskjemaet
+### T212.04 `[x]` Spørreskjemaet
+
+**Utfylt av brukeren 2026-12-16.** Hele nettskjemaet er ferdig utfylt, bortsett fra revisors beretning. Den lastes opp under «Revisjonsberetning» når Varder har levert, og deretter sendes skjemaet.
 
 Svar med begrunnelse på hvert spørsmål, ut fra sluttrapporten og historikken. Brukeren bekrefter før svarene settes inn.
 
@@ -11123,6 +11127,24 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 9. Utkast til budsjettendringer til tilskuddsgiverne.
 
 Steg 2–9 tas etter steg 1, etter beskjed fra brukeren.
+
+**Bare den nyeste pakken (brukeren 2026-12-16):** For hver ordning skal det bare finnes én pakke, den nyeste. Utdaterte dokumenter tas ikke vare på, verken i `temp/` eller i `leveranser/`. Pakkene ligger i `temp/kmf_revisorpakke/` og `temp/bya_anmodning/`.
+
+**Slik lages pakkene på nytt** (for eksempel fra en ny klon, der `temp/` er tom):
+
+1. **`../stotte`** må lage prosjektregnskapene (`out/kodeworks_eiendom/reports/KMF-FG30/kmf_prosjektregnskap.md`/`.xlsx` og `BYA-FG30/bya_prosjektregnskap.md`/`.xlsx`) og bankutskriften (`BYA-FG30/bya_kontoutskrift_betalinger.pdf`). `out/**/reports/` er ignorert i git der. Det kjøres i `../stotte`, ikke herfra.
+2. **Prosjektregnskapene som PDF:** `pandoc <md> -s --embed-resources --css ../stotte/docs/report_templates/eksempel/profil.css -o temp/<navn>.html`, deretter `msedge --headless --no-pdf-header-footer --print-to-pdf=<pdf> <html>`. Edge ligger i `C:/Program Files (x86)/Microsoft/Edge/Application/`. Skrifttypen i stilarket er Segoe UI, som krever Windows for samme utseende. Regnearket kopieres fra `../stotte`. Vedlegg 2 til Byantikvaren (`leveranser/2026-12-16_bya_vedlegg2_anmodning_utbetaling.md`) lages på samme måte.
+3. **Med KodeWorks-malen** (`uv run python scripts/build_kodeworks_pdf.py <md> --output <pdf>`, krever at `../kodeworks/docs` er sjekket ut med Typst):
+   - `leveranser/2026-12-16_kmf_revisorpakke.md`
+   - `stotte/2026-11-30_kmf_sluttrapport.md`
+   - `stotte/2026-11-30_bya_sluttrapport.md` (i pakken heter den `2026-12-16_bya_rapport_gjennomforte_tiltak.pdf`)
+4. **Resultatet** har samme tekst og tall, men ikke samme bytes. PDF-ene har opprettelsestidspunkt, og `../stotte` skriver dagens dato i toppen av prosjektregnskapene. Følgedokumentet til revisor har tallene skrevet inn i teksten, så det må sjekkes mot prosjektregnskapet.
+
+**Kulturminnefondet og Byantikvaren er ferdige og låst (brukeren 2026-12-16).**
+
+- Kulturminnefondet: brukeren har fylt ut nettskjemaet etter `leveranser/2026-12-10_kmf_webskjema_sluttrapport.md` og lastet opp `kmf_prosjektregnskap.pdf` og `.xlsx` fra `temp/kmf_revisorpakke/` under «Vedlegg til kostnader». Skjemaet meldte først ubalanse, fordi «Ønsket beløp» sto som 749 993 (beløpet fra 11.12) og så som 74 959. Med 749 959 er kostnader og finansiering begge 2 500 038.
+- «Vedlegg til finansiering» står tomt (beslutning 2026-12-08).
+- Byantikvaren: anmodningen er sendt (se anmodningen til Byantikvaren, T215).
 
 **Kulturminnefondet er låst (brukeren 2026-12-16).**
 
@@ -11228,47 +11250,60 @@ Instruksfila er oppdatert 16.12. Alle 97,5 timer i juli er Ains. 45,5 av dem var
   - Skrivingen: 10:39.
   - Ventetiden på godkjenning er ikke regnet med.
 
-### T214.02 `[~]` Kostnadsredegjørelse for Enovas energikartlegging (frist 25.12.2026), på vent
+### T214.02 `[~]` Sluttrapport for Enovas energikartlegging (frist 25.12.2026), venter på godkjenning
 
-- Prosjektregnskapet skal stå i Enovas egen mal (`mal_prosjektregnskap_og_timekostnader_2026-02-05.xlsx` i `../stotte/background/laws/funders/enova/`), uendret og utfylt. Tallene hentes fra ENOVA-KL-FG30 i `../stotte`.
-- I tillegg kommer en kostnadsredegjørelse som PDF, med avviket mot budsjettpostene og en anmodning om å endre budsjettet. Den skal ha timeoversikt per dag med arbeidsoppgaver.
+Bestilt 2026-12-16 etter avsnitt 4 i `../stotte/docs/handoff_fjordgata30_2026-12-15.md`. Prosjektregnskapet og kontoutskriften er laget i `../stotte` (16.12 kl. 15:32): kostnader 799 999,00, tilskudd 399 999,50, ingenting utbetalt før. Kulturminnefondet og Byantikvaren er låst og ikke rørt. Ingenting er kjørt eller skrevet i `../stotte`.
 
-**Estimat:** 40–60 min.
+**Estimat:** 1–1¼ time for alle fem stegene (første estimat 40–60 min gjaldt utkastet fra morgenen).
 
-**Utkast 2026-12-16 (venter på brukerens godkjenning):**
+**Utført 2026-12-16 (venter på brukerens godkjenning):**
 
-- **Grunnlag** (bare lest):
-  - `../stotte/data/kodeworks_eiendom/allocs.json` (ENOVA-KL-FG30)
-  - `out/kodeworks_eiendom/vouchers.csv` og `hour_alloc.csv`, kjørt 15.12 kl. 14:25
-  - Tripletex-eksporten (fakturanummer) og Werkz-eksporten (timer per dag)
+1. **Aktivitetslista** `stotte/aktivitet/enova_kl_timer.csv`, med samme kolonner som `bya_timer.csv`: Ain Hansumäe 2026-07 39,0 t à 788,20; Marko Kiivet 2026-08 60,0 t og 2026-09 105,0 t à 702,00. Sum 204,0 t og 146 569,80, likt med del 5 og vedlegg A i regnskapet. `ogsaa_paa` er fra `../stotte/out/kodeworks_eiendom/hour_alloc.csv`, og aktivitetsteksten er månedsforslaget i `forslag.json`. Brukeren melder til `../stotte` når lista kan leses inn.
+2. **Sluttrapporten** `stotte/2026-12-16_enova_kl_sluttrapport.md` forklarer regnskapet uten å endre tallene (revidert samme kveld, se under):
+   - kartleggingen er gjort av et team: HRP som energirådgiver og forfatter av rapporten, rådgivende ingeniør bygg og egne ansatte som åpnet bygget
+   - undersøkelsene i bygget gjaldt antakelsene i HRP-rapporten: isolasjon i vegger og gulv, søylene, grunnforholdene og isolasjonen (XPS) under den nye kjellerplata
+   - innkjøpte tjenester er gruppert etter hva de gikk til. Strøm, vann og avløp, renovasjon og brannalarm (87 641,16, 38 fakturaer) står som arbeidsforhold i bygget under undersøkelsene, med begrunnelsen om forsvarlig arbeidsmiljø fra beslutningen 2026-12-09 i `stotte/2026-12-03_okonomigjennomgang.md`
+   - fordelingen mellom budsjettpostene er forklart kort, uten anmodning om endring
+   - alle kostnader er påløpt etter søknadstidspunktet. HRP-faktura 140366 (29.01.2026) nevnes ikke særskilt. Datoen står i fakturaoversikten, og teksten «2025» på fakturaen forklares ikke (brukeren: forklares bare hvis Enova spør).
+   - Energikarakteren er F etter versjon 2 av HRP-rapporten (versjon 1 sa G).
+3. **HRP-rapporten**, versjon 2 (06.07.2026), legges ved. Original-PDF-en finnes ikke i repoet eller i Drive-lista fra 11.12, bare avskriften i `bakgrunn/enova/energikartlegging_v2/`. Brukeren henter den.
+4. **Prosjektregnskapet som PDF** i `temp/enova_kl/` (ikke i git): `enova_kl_prosjektregnskap.pdf`, 9 sider, laget med pandoc (`--embed-resources`, `profil.css` fra `../stotte`, `pagetitle` så tittelen ikke står to ganger) og Edge headless. `enova_kl_prosjektregnskap.xlsx` og `enova_kl_kontoutskrift_betalinger.pdf` er kopiert uendret fra `../stotte` (xlsx byte-identisk).
+5. **Sendelista** står under.
+- **Erstattet:** utkastet fra morgenen (`stotte/2026-12-16_enova_kl_kostnadsredegjorelse.md`, 799 935,53 med anmodning om endret budsjett) og regnearket `leveranser/2026-12-16_enova_kl_prosjektregnskap.xlsx` er slettet etter avtale med brukeren. `scripts/enova_prosjektregnskap.py` er beholdt, men brukes ikke for energikartleggingen. `stotte/README.md` er oppdatert.
 
-  Beregningen i `../stotte` er ikke kjørt på nytt (brukeren 16.12).
-- **Regnearket:** `leveranser/2026-12-16_enova_kl_prosjektregnskap.xlsx`, laget av det nye scriptet `scripts/enova_prosjektregnskap.py` i Enovas mal (5.2.2026). Det har 55 fakturaer (659 852,02) og 29 timerader (197,0 t, 140 083,51): Ain 19,5 t à 793,77 og Marko 177,5 t à 702,00.
-  - Malen har plass til 21 rader. Radene er lagt til, og formlene følger med.
-  - To tekniske avvik fra malen: kostnadspostene i oversikten står som verdier, fordi formelen med dynamisk matrise ikke kan skrives av openpyxl. Nedtrekkslista for perioden er lagt inn på nytt som vanlig liste.
-- **Redegjørelsen:** `stotte/2026-12-16_enova_kl_kostnadsredegjorelse.md`.
-  - Kostnader 799 935,53, tilskudd 50 % = 399 967,77.
-  - Avvik mot budsjettpostene: tjenester +159 852,02, egne timer −159 916,49. Anmodning om endret budsjett.
-  - Egne timer er 17,5 % av totalen.
-  - Ingen tabell over annen offentlig støtte, etter beslutningen 2026-12-08 for sluttrapportene.
-- **Dokumentasjon:** `docs/referanse.md` og `stotte/README.md` er oppdatert.
-- **Spørsmål til brukeren:**
-  - Markos timer før den formelle ansettelsen 01.08.2026
-  - teksten «2025» på HRP-faktura 140366
-  - aktivitetsteksten per dag
-  - PDF med Edge
-- **Tidsbruk så langt:** 09:33–09:40 etter klokka (`date`).
-- **Tallene i utkastet over er utdatert etter fordelingen 16.12.** Regnearket og redegjørelsen lages på nytt med scriptet når resten av stegene tas opp igjen.
-- **På vent 2026-12-16:**
-  - Brukeren meldte at timene i juli som `../stotte` har ført på Marko Kiivet, egentlig er Ains. Det rettes i `../stotte`.
-  - Spørsmålet om Markos timer før ansettelsen 01.08 faller dermed trolig bort.
-  - Regnearket og redegjørelsen må lages på nytt fra den rettede fordelingen.
-  - Det kan komme en bestilling om nye aktivitetstekster per måned.
-  - Brukeren sier fra når `../stotte` er ferdig.
+**Sendes til Enova (søknads- og rapporteringssenteret):**
 
+| Nr. | Dokument | Fil | Hvem |
+|---:|---|---|---|
+| 1 | Sluttrapport | `leveranser/2026-12-16_enova_kl_sluttrapport.pdf` (4 sider, fra `stotte/2026-12-16_enova_kl_sluttrapport.md`) | Claude |
+| 2 | Prosjektregnskap i Enovas mal | `temp/enova_kl/enova_kl_prosjektregnskap.xlsx` | stotte |
+| 3 | Prosjektregnskap som PDF, med vedlegg A | `temp/enova_kl/enova_kl_prosjektregnskap.pdf` | Claude |
+| 4 | Kontoutskrift med betalingene | `temp/enova_kl/enova_kl_kontoutskrift_betalinger.pdf` | stotte |
+| 5 | Kopi av de 52 fakturaene i fakturaoversikten | Tripletex | brukeren |
+| 6 | Energikartlegging Fjordgata 30, HRP AS, versjon 2, 06.07.2026 | Original-PDF fra HRP | brukeren |
+
+Lønnsbilagene (3 stk., del 5 i regnskapet) er ikke krevd i vilkårene og står ikke på lista. Det kreves ikke revisor, fordi tilskuddet er under 1 000 000.
+
+**Tidsbruk:** 18:02–18:05 etter klokka (`date`), mot estimert 1–1¼ time. Før start gikk det ca. 15 minutter med lesing og spørsmål i chatten.
+
+**PDF av sluttrapporten 2026-12-16** (brukeren sa ja og ba om at rapporten gjøres ferdig uten flere spørsmål): `scripts/build_kodeworks_pdf.py` ga `leveranser/2026-12-16_enova_kl_sluttrapport.pdf`, 5 sider, kontrollert side for side. Malen godtar ikke feltet `grunnlag` i forsiden, så det står nå som HTML-kommentar under forsiden. Tidsbruk 18:11–18:11 etter klokka.
+
+**Revidert 2026-12-16 kveld etter brukerens tilbakemelding:** første versjon fremhevet postene som kan bli underkjent (egen seksjon og tabell for driftskostnadene, sitat om at vilkårene ikke godkjenner driftskostnader, setning om leietakere) og ga HRP æren for hele kartleggingen, selv om HRP står for ca. 60 % av kostnadene. Ny versjon: teamet beskrives samlet, byggets tjenester er én linje i tjenestetabellen med begrunnelsen om forsvarlig arbeidsmiljø, leietakersetningen er tatt ut, og XPS under kjellerplata er lagt til under grunnforholdene. Brukeren skrev «gips under betongen». Det er tolket som XPS-isolasjonen, fordi det er den som hører til grunnforholdene og energibruken (`prosjektering/kjeller/notat_xps.md`). PDF-en er laget på nytt, 4 sider, og kontrollert. Tidsbruk 21:00–21:01 etter klokka.
+
+**Avsnittet «Annen offentlig støtte» er tatt ut av sluttrapporten** (brukeren 2026-12-16): ingen mal krever det. Om del 3 i prosjektregnskapet skal stå, avgjør brukeren i `../stotte`. PDF-en er laget på nytt, 4 sider. Tidsbruk 21:31–21:31 etter klokka.
+
+**Gjennomlest fra tilskuddsmottakers ståsted 2026-12-17** (brukeren ba om det etter at første versjon trakk fram det Enova kan reagere på): setningene om HRP-faktura 140366 er tatt ut, så bare regelen om søknadstidspunktet står. Septemberteksten begynner med undersøkelsen av tømmeret, ikke med uttaket. Antakelsene begrunnes med at bygget må åpnes, ikke som en svakhet ved HRPs rapport. PDF-en er laget på nytt, 4 sider. Tidsbruk 12:10–12:10 etter klokka.
+
+**Nytt prosjektregnskap fra `../stotte` 2026-12-17 kl. 12:10** (del 3 er omskrevet: artikkel 49 om studier og rådgivning om miljøvern og energi, støttetiltaket i Støtteregisteret, artikkel 8 nr. 3 bokstav b og nr. 5, UNI som privat støtte). Tallene er uendret: 799 999,00 og 399 999,50. PDF-en i `temp/enova_kl/` er laget på nytt, 10 sider, og regnearket er kopiert på nytt (byte-identisk). Kontoutskriften er uendret. Sluttrapporten trengte ingen endring. Tidsbruk 12:17–12:17 etter klokka.
+
+**Nytt prosjektregnskap fra `../stotte` 2026-12-17 kl. 12:28:** setningen om Stiftelsen UNI er tatt ut av del 3, fordi den er uten betydning for Enova (brukeren). Tallene er uendret. PDF-en er laget på nytt, 10 sider, og regnearket er kopiert på nytt (byte-identisk). Tidsbruk 12:30–12:30 etter klokka.
+
+**Gjennomgått formulering for formulering 2026-12-17** (brukeren pekte på «gjennom byggets egne avtaler», som signaliserer faste driftskostnader): setningen er strøket. Datoene for rapportversjonene og setningen om at de ansatte begynte i juli–august er tatt ut, så de ikke lager en tidslinje med timer etter rapporten. «Prosjektere» er erstattet med kontroll av forutsetningene. Søylene og «om det kan graves» er tatt ut, og grunnforholdene er knyttet til isolasjonen under kjellerplata. HRP-linja heter «Rådgivning og kartleggingsrapport», fordi fakturaene også har andre fag. Byggets tjenester er «Arbeidsplassen under undersøkelsene». Augustteksten handler om grunnforholdene, ikke om bolverket. Avvikskolonnen er fjernet fra budsjettabellen. Datoen i forsiden er 17.12.2026. PDF-en er laget på nytt, 4 sider. Tidsbruk 12:39–12:39 etter klokka.
 ### T214.03 `[ ]` Aktivitetslista for fakturaer til Kulturminnefondet
 
-Bygges ut fra de 172 fakturaene i det nye prosjektregnskapet (fordelingen 16.12, var 163 per 15.12). Merknadene beholdes der fakturaen fortsatt er med, og det skrives nye for dem som er kommet til.
+Bygges ut fra de 172 fakturaene i det nye prosjektregnskapet (fordelingen 16.12, var 163 per 15.12).
+
+**Uavklart 2026-12-16:** Kulturminnefondet er ferdig og låst, og revisorpakken og nettskjemaet er laget uten denne lista. Den trengs trolig ikke. Brukeren må avgjøre om den skal lages. `stotte/aktivitet/kmf_fakturaer.csv` har fortsatt de 136 fakturaene fra før 15.12. Merknadene beholdes der fakturaen fortsatt er med, og det skrives nye for dem som er kommet til.
 
 **Estimat:** 15–25 min.
 
