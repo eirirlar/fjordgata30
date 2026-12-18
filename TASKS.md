@@ -11231,8 +11231,8 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 
 **Løsning (2026-12-11):** tre commits. Ingenting er pushet.
 
-1. `deb59e5`: oppgaven opprettet.
-2. `26a63f9`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
+1. `fb2505e`: oppgaven opprettet.
+2. `613d16a`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
    - `git add --renormalize .` lagret om 476 filer.
    - `git diff --cached --ignore-cr-at-eol` viste ingen endring utenom `.gitattributes`.
 3. **Arbeidsfilene:** de 476 filene som fortsatt hadde CRLF eller blandede linjeskift på disk, ble slettet og hentet på nytt med `git checkout -- .`, på rent tre etter commit 2.
@@ -11847,5 +11847,13 @@ Ryddet samme dag:
 - **Kontroll:** 95 commits før og etter, sammenlignet fil for fil. Ingen PDF eller DOCX er igjen i historikken. Alle commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet på nytt.
 - **Tvangspush** kl. 08.34 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_second_rewrite\`.
 - **Tidsbruk:** 08:30–08:35 etter klokka (`date`), mot estimert 2 min for forberedelsen. Det første forsøket måtte gjøres om.
+
+**Tredje runde 2026-12-18:** etter ja fra brukeren er også alle slettede tekstfiler fjernet, det vil si alle 400 stier som ikke finnes i repoet i dag. 118 av dem hadde innhold som ikke lenger er i bruk (1,1 MB). De øvrige 282 var tidligere navn på filer som er flyttet eller omdøpt.
+
+- **Resultat:** ca. 70 MB. Historikken inneholder nå bare filer som finnes i repoet i dag, med de eldre versjonene deres.
+- **Følge:** historikken til en fil som er flyttet eller omdøpt, starter der den fikk dagens navn. Eldre versjoner under det gamle navnet ligger bare i sikkerhetskopien.
+- **Kontroll:** 97 commits før og etter, sammenlignet fil for fil. Ingen sti i historikken mangler i dagens repo. Commit-ID-ene i oppgaven om linjeskift er rettet på nytt.
+- **Tvangspush** kl. 08.54 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_third_rewrite\`.
+- **Tidsbruk:** 08:53–08:54 etter klokka (`date`). Ikke estimert på forhånd.
 
 ---
