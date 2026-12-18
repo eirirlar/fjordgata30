@@ -11231,8 +11231,8 @@ Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`,
 
 **Løsning (2026-12-11):** tre commits. Ingenting er pushet.
 
-1. `c613ce2`: oppgaven opprettet.
-2. `e0dbcb3`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
+1. `deb59e5`: oppgaven opprettet.
+2. `26a63f9`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
    - `git add --renormalize .` lagret om 476 filer.
    - `git diff --cached --ignore-cr-at-eol` viste ingen endring utenom `.gitattributes`.
 3. **Arbeidsfilene:** de 476 filene som fortsatt hadde CRLF eller blandede linjeskift på disk, ble slettet og hentet på nytt med `git checkout -- .`, på rent tre etter commit 2.
@@ -11839,5 +11839,13 @@ Ryddet samme dag:
 - **Sikkerhetskopi:** `C:\dev\backup\fjordgata30_2026-12-17_before_history_rewrite\` har hele den gamle historikken og de to lydopptakene. Opptakene finnes ikke lenger i repoet.
 
 **Tidsbruk:** 22:15–22:29 etter klokka (`date`), mot estimert 12–22 min. Venting på svar fra brukeren er med.
+
+**Andre runde 2026-12-18:** historikken var fortsatt på 122 MB, mest filer som er slettet fra repoet. Etter ja fra brukeren ble 302 slettede binærfiler fjernet fra alle commits: 182 PDF, 76 PNG, 16 JPG, 16 SVG, 7 DOCX, 4 XLSX og den gamle plasseringen av CLIP-filen (`scripts/scoring/scores_clip.csv`), som ble oversett første gang. Slettede tekstfiler er beholdt.
+
+- **Resultat:** 73 MB. Det som står igjen, er i bruk: ca. 60 MB bilder og tegninger og ca. 10 MB tekst og kode.
+- **Feil underveis:** første forsøk fjernet bare 150 stier, fordi lista var laget med `git rev-list --objects`, som bare gir én sti per fil. Samme PDF hadde ligget under flere stier. Lista ble laget på nytt fra filtreet i hver commit.
+- **Kontroll:** 95 commits før og etter, sammenlignet fil for fil. Ingen PDF eller DOCX er igjen i historikken. Alle commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet på nytt.
+- **Tvangspush** kl. 08.34 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_second_rewrite\`.
+- **Tidsbruk:** 08:30–08:36 etter klokka (`date`), mot estimert 2 min for forberedelsen. Det første forsøket måtte gjøres om.
 
 ---
