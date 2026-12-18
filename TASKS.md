@@ -11846,6 +11846,6 @@ Ryddet samme dag:
 - **Feil underveis:** første forsøk fjernet bare 150 stier, fordi lista var laget med `git rev-list --objects`, som bare gir én sti per fil. Samme PDF hadde ligget under flere stier. Lista ble laget på nytt fra filtreet i hver commit.
 - **Kontroll:** 95 commits før og etter, sammenlignet fil for fil. Ingen PDF eller DOCX er igjen i historikken. Alle commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet på nytt.
 - **Tvangspush** kl. 08.34 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_second_rewrite\`.
-- **Tidsbruk:** 08:30–08:36 etter klokka (`date`), mot estimert 2 min for forberedelsen. Det første forsøket måtte gjøres om.
+- **Tidsbruk:** 08:30–08:35 etter klokka (`date`), mot estimert 2 min for forberedelsen. Det første forsøket måtte gjøres om.
 
 ---
