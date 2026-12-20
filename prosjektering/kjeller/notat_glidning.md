@@ -1,5 +1,7 @@
 # Glidning og horisontal stabilitet av karet
 
+> **Kjellerkonseptet er betinget av trykksonderingen (2026-12-20, revidert etter tredje kontrollrunde).** Svaret avhenger av hvordan leiras styrke tolkes. Er middels leire (20 + 1,5 kPa/m) midlere skjærstyrke, holder bare **kar på peler** 1,4 med karakteristisk nyttelast og γQ 1,3, og marginen er liten (1,46–1,51, med pelene under utvidelsen og stripen som armering). Det krever innspente pelehoder i plata. Er den aktiv skjærstyrke, slik trykksonderingen gir den, **holder ingen vei med middels leire**. Kar på peler trenger da aktiv su ca. 1,35 × middels (ca. 27 + 2,0 kPa/m ved laggrensen fyll/leire). Pelene ved kanten alene trenger ca. 1,8 × middels (ca. 36 + 2,7 kPa/m). Grensene hviler på anslåtte faktorer for anisotropi, som må måles i prøveserien. Kar på peler er fortsatt prisgrunnlaget. Trykksonderingen bør gjøres før mer detaljprosjektering. Se «Tiltak for de dype glideflatene».
+
 **Revidert 2026-12-04:** første versjon regnet bare glidning på et vannrett plan under plata. Geometrien mot kanalen og global stabilitet med glideflater gjennom leira er lagt til (avsnittene «Geometri» og «Global stabilitet» nederst). Vinklene 1,4° og 19,6° i E-25 er helningen på en landgang ned til en flytebrygge ved normal flo og fjære, ikke helningen på grunnen.
 
 Notat 2026-12-04. Spørsmålet er om karet, altså plata som såle med veggene, kan forskyve seg horisontalt mot elva, særlig ved stormflo og fallende tidevann, og hva som trengs for å hindre det. Byggherren har bedt om en grundig undersøkelse. Beregningen står i `beregninger/beregninger.md` § 7 og `scripts/kjeller_beregninger.py` (funksjonen `sliding`), med inndata i `beregninger/inndata.json` (`glidning`) og resultatene i `beregninger/resultat.json` (`7_glidning`). Koter i NN2000. Plata er 0,70 m som såle (alternativ B).
@@ -298,7 +300,7 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 ## Global stabilitet
 
-**Revidert 2026-12-20:** kantsonen fra 2026-12-19 er fjernet, og kanten holdes av peler (`notat_fundamenter_kanal.md`). Plata i landkaret er ca. 1 210 kN, og trappegangen 792 kN. Lasten i landkaret i drift er 31,7 kPa (50,5 kPa med Eurokode-last), og lastkjeden er kjørt på nytt. Tabellene er rettet. FS for glideflatene under karet er 0,01–0,04 høyere enn med kantsonen (1 470 kN, 2026-12-19).
+**Revidert 2026-12-20:** kantsonen fra 2026-12-19 er fjernet, og kanten holdes av peler (`notat_fundamenter_kanal.md`). Plata i landkaret er ca. 1 210 kN, og trappegangen 792 kN (hele trapperommet fra v 24,12. Tallet beholdes bevisst: kassen er 682 kN og stripen ca. 110 kN som en del av karet, så summen er den samme, og det skal ikke rettes til 682). Lasten i landkaret i drift er 31,7 kPa (50,5 kPa med Eurokode-last), og lastkjeden er kjørt på nytt. Tabellene er rettet. FS for glideflatene under karet er 0,01–0,04 høyere enn med kantsonen (1 470 kN, 2026-12-19).
 
 **Revidert 2026-12-10:** regnet på nytt med plata i landkaret (ca. 1 100 kN), som forsterker fundamentene mot kanalen (`notat_fundamenter_kanal.md`, AN86). Plata ligger i lastkjeden som en post i egenvekten etter ombyggingen, så lasten i landkaret i drift er ca. 5 kPa høyere. Tabellene under er rettet. Plata senker FS for glideflatene under karet med 0,02–0,13 i drift. Før ombyggingen er tallene uendret.
 
@@ -330,7 +332,7 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 - **Dybden på fyllet** (−0,5 til −3,0) endrer FS med opptil ca. ±0,1 for middels leire (`skraaning_resultat.json`, `fyll_bunn`).
 - **Grunnvannet ved lavvann:** modellen for grunnvannet (`notat_grunnvann.md`) gir inntil ca. 1,5 m høyere grunnvann enn sjøen ved Fjordgata. Tilstanden «20-års lavvann, grunnvann 1,5 m høyere» er lagt til (2026-12-07). Den endrer FS med høyst 0,01 mot 1,0 m, fordi glideflatene går i leira.
 - **Karet og plata i landkaret senker FS** med ca. 15–20 % med faktisk last, og med ca. 25–35 % med Eurokode-last, sammenlignet med før. Unntaket er fast leire ved fallende vannstand, der glideflaten under karet skifter form og FS endres lite (ca. −2 %).
-- **Glideflater nær overflaten ved kanalkanten** er regnet for seg (`notat_fundamenter_kanal.md`, avsnittet «Kanalkanten: kantbjelke, plastring og peler», `beregninger/kantsone_resultat.json`). Den lille glideflaten i selve kanalkanten, som dette søket fant med fyll −3,0 (FS 0,65 i drift før plata og 0,57 med plata), ligger i slammet og er et modellartefakt: lastkjeden legger lasten fra landkaret ut til v 32,6, på slammet. Det som tester kanten, er glideflatene som går under kantbjelken. Kanten i dag har 1,14–1,18 med faktisk last og 0,92–0,96 med samme lagerlast som etter. Etter ombyggingen, med kantbjelken og plastringen, er den 1,06–1,32 med Eurokode-last, altså bedre enn i dag, men under kravet 1,4. Kantsonen i plata med flyteledd (2026-12-19) holdt ikke (1,14–1,36). Med 60 peler under plata de siste 4 m er FS 1,64–1,95 for alle tre dybdene, også i snittet gjennom trapperommet. Med bløt leire holder pelene kanten (1,42–1,51), men den globale stabiliteten avgjøres av trykksonderingen.
+- **Glideflater nær overflaten ved kanalkanten** er regnet for seg (`notat_fundamenter_kanal.md`, avsnittet «Kanalkanten: kantbjelke, plastring og peler», `beregninger/kantsone_resultat.json`). Den lille glideflaten i selve kanalkanten, som dette søket fant med fyll −3,0 (FS 0,65 i drift før plata og 0,57 med plata), ligger i slammet og er et modellartefakt: lastkjeden legger lasten fra landkaret ut til v 32,6, på slammet. Det som tester kanten, er glideflatene som går under kantbjelken. Kanten i dag har 1,14–1,18 med faktisk last og 0,92–0,96 med samme lagerlast som etter. Etter ombyggingen, med kantbjelken og plastringen, er den 1,06–1,32 med Eurokode-last, altså bedre enn i dag, men under kravet 1,4. Kantsonen i plata med flyteledd (2026-12-19) holdt ikke (1,14–1,36). Med pelene som er valgt (60 Ø406×12,5 under de siste 6,4 m, revidert 2026-12-20) er FS ved kanten 1,69–1,95 for alle tre dybdene, også i snittet gjennom trapperommet, og 1,58–1,61 med bløt leire. De dype glideflatene står i «Tiltak for de dype glideflatene».
 
 ### Betongvangene mot kanalen
 
@@ -392,10 +394,247 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 - **Med middels leire** er FS 1,40–1,83 i drift med faktisk last, og 1,17–1,45 med Eurokode-last (med plata i landkaret, revidert 2026-12-20 med kantsonen fjernet, før 1,37–1,81 og 1,15–1,43). Med fast leire er den 1,99–2,62 med faktisk last og 1,66–2,06 med Eurokode-last for glideflatene under karet. I et snitt gjennom trapperommet mot nordøst er FS med middels leire i drift 1,30 i stedet for 1,39 (`notat_heis.md`, avsnittet «Trappegangen mot nordøst»). Kanalkanten er regnet for seg (se over). Karet senker FS fordi det legger mer last på enn massene som graves ut.
 - **Med bløt leire** ligger FS allerede før ombyggingen bare rundt 0,9–1,25, og karet tar den under 1,0 (0,78–1,03 med faktisk last, 0,65–0,82 med Eurokode-last). At bygget og kanalskråningen har stått i over 150 år, tyder på at leira ikke er så bløt, men det er ikke bevis. Leira kan være sprø eller kvikk, og da gjelder strengere krav.
 - **Trykksonderingen avgjør.** Den gir su og om leira er sprø. Til den foreligger, kan ikke global stabilitet godkjennes.
-- **Planen når ikke 1,4 for de dype glideflatene med middels leire** (2026-12-20). Under karet er de 1,17–1,45 med Eurokode-last, og fra muren gjennom landkaret 1,36–1,43 med pelene ved kanten. Ingen tiltak i planen løser det. Kanalkanten er pelet til minst 1,64, fordi den lokale mekanismen kan løses med kjente midler. Tiltak som løser den globale stabiliteten (lettere last, motfylling ved foten, jordforbedring), løser også kanten. Med faktisk lagerlast er glideflatene under karet 1,40–1,83. Pelene er valgt som prisgrunnlag, og valget låses etter trykksonderingen (`notat_fundamenter_kanal.md`, «Kravet brukes ikke likt for kanten og for de dype glideflatene»). NVE-veilederen (K169) gjelder sprøbruddmateriale, som ikke er påvist her. 1,4 er brukt som nivå for nye laster (AN92).
-- **Hvis leira er bløt,** kan det kompenseres for den ekstra lasten:
-  - en lettere oppbygging, eller mindre nyttelast i kjelleren
-  - motfylling eller erosjonssikring ved foten av kanalskråningen (krever tillatelser)
-  - kalk- og sementstabilisering (inngrep i grunnen, krever Riksantikvaren)
+- **De dype glideflatene (regnet om i tre kontrollrunder 2026-12-20):** med skyvet fra Fjordgata, den sammensatte flaten og karakteristisk nyttelast med γQ 1,3 holder pelene ved kanten alene ikke med middels leire (1,16–1,21, og 1,30–1,36 med ψ2). Kar på peler holder knapt hvis su er midlere skjærstyrke (1,46–1,51), og ikke hvis su er aktiv (1,10–1,11). Se «Tiltak for de dype glideflatene» under. NVE-veilederen (K169) gjelder sprøbruddmateriale, som ikke er påvist her. 1,4 er brukt som nivå for nye laster (AN92).
+- **Hvis leira er bløt,** holder ingen av tiltakene som er regnet. Da må kjellerkonseptet vurderes på nytt.
 - **Kravet:** global stabilitet ved kanaler og i områder med marin leire skal dokumenteres av geotekniker etter NVEs veiledning og byggteknisk forskrift. Kravene er ikke lastet ned og ikke sitert her.
 - **Beregningen er et overslag:** ett snitt, ingen tredimensjonale effekter, antatt leire og antatt kanalbunn. Den viser hvor følsomt resultatet er, men er ingen dokumentasjon.
+
+### Tiltak for de dype glideflatene (2026-12-20, regnet om i tre kontrollrunder samme dag)
+
+**Svar først (revidert etter tredje kontrollrunde 2026-12-20).** Middels leire er 20 + 1,5 kPa/m under laggrensen fyll/leire. Tallene er laveste FS med γQ 1,3, med ψ2 i parentes:
+
+| Vei | su er midlere skjærstyrke | su er aktiv skjærstyrke (CPTU), anisotropi 0,65 og 0,4 |
+|---|---|---|
+| A. Pelene ved kanten | 1,16–1,21 (1,30–1,36): holder ikke | 0,83–0,88 (0,92–0,99): holder ikke |
+| C. A, strekkpeler med sideveis motstand og lettere kar | 1,29–1,34 (1,46–1,53): holder bare med ψ2 | 0,94–0,99 (1,06–1,13): holder ikke |
+| E. Kar på peler og A | **1,46–1,51 (1,62–1,67): holder knapt** | 1,10–1,11 (1,22–1,25): holder ikke |
+
+- **Er su midlere skjærstyrke, holder bare E med γQ 1,3, og marginen er liten.** Med 20 % lavere kraft for pelene side om side blir FS 1,42. Med leddet pelehode blir den 1,27. E krever derfor pelehoder som er innspent i plata. C holder med ψ2, men ikke med γQ 1,3. A, A2, B og D holder ikke.
+- **Er su aktiv skjærstyrke, slik trykksonderingen gir den, holder ingen vei med middels leire.** Leira må da være fastere. E trenger ca. 1,35 × middels, C ca. 1,55 ×, B ca. 1,7 ×, D ca. 1,75 × og A og A2 ca. 1,8 × (tabellen under, med hvordan hver grense er funnet).
+- **Grensene hviler på anslåtte faktorer for anisotropi** (direkte skjær 0,65 og passiv 0,4 av aktiv su, AN196). De må måles i prøveserien. Med 0,7 og 0,5 blir grensene lavere, og med 0,6 og 0,35 blir de høyere.
+- Med bløt leire holder ingen løsning. G-D gir 0,68–0,71, og 0,75–0,77 med den laveste troverdige profilen. Den profilen er tilbakeregnet med isotrop su. Er su aktiv, er både profilen og FS for den for gunstige. Uten armeringsvirkning ved kanten er G-D 1,03–1,08 med γQ 1,3.
+- **Trykksonderingen avgjør derfor om kjellerkonseptet kan brukes, og hvilken løsning som trengs.** Den bør gjøres før mer detaljprosjektering.
+
+**Samkjøring etter trapperommet (2026-12-20), ikke kontrollert av reviewer:** de 15 pelene under utvidelsen i E–G og stripen (tre rader à 5 ved v 20,6, 22,8 og 25,0, AN147) er lagt inn i alternativene for E som armering (η 0,15, 5 peler per rad over bredden 17,4 m, `skraaning.json`, «peler_utvidelsen»). De gir ikke sideveis motstand, fordi de står forbi vt (18,25), og lasten over dem er ikke ført ned i dem (den ligger i muren og landkaret i snittet). Begge deler er på den sikre siden. FS for E øker med 0,02–0,05: med γQ 1,3 og midlere su fra 1,43–1,49 til 1,46–1,51, med aktiv su fra 1,05–1,08 til 1,10–1,11, og grensen for aktiv su går fra ca. 1,4 til ca. 1,35 × middels. Tallene for E under er regnet med dem. Uten dem gjelder de gamle tallene, som er på den sikre siden. A–D er ikke endret.
+
+**Tredje kontrollrunde (2026-12-20), det som er rettet** (AN137–AN139, AN199):
+
+- **Ingen dobbelttelling av pelene under karet på den sammensatte flaten.** Karet glir på +0,10 fram til vt, og flaten går over i en dyp bue. Bak vt står jorda under +0,10 i ro, og radene der gir sideveis motstand når karet skyver på hodene. Forbi vt følger jorda med karet ned til buen, og radene der virker bare som armering der buen krysser dem. Før fikk alle 105 pelene sideveis motstand (540 kN/m), og radene forbi vt fikk i tillegg armeringskraft. vt søkes nå også like foran og bak hver rad.
+- **Sideveis motstand per pel er regnet med p-y** som for pelene ved kanten (AN131). Hodet sitter i karbunnen (+0,85) og forskyves 10 mm mot kanalen, mens jorda under +0,10 står. Med middels leire og innspent hode gir det 67–81 kN per pel, avhengig av hvor dypt fyllet går (AN137). Momentet i hodet blir 137–156 kNm per pel. Det er et krav til plata (AN138). Med leddet hode er kraften 28–29 kN.
+- **Gruppevirkning rad for rad** som for pelene ved kanten (AN130). Radene står 2,8 m fra hverandre (6,9 D), og det gir p-multiplikatorene 1,0, 1,0 og 0,91. Pelene side om side (2,9 D) regnes uten reduksjon, som ved kanten. 20 % lavere er regnet som følsomhet. Med seks rader bak vt gir pelene 334–404 kN/m mot skyvet på 115–158 kN/m.
+- **Aktiv su også i pelene:** armeringskraften (p_u = 9 su D) bruker nå samme reduksjon for anisotropi som flaten der den krysser raden. Den sideveis motstanden under karet bruker direkte skjær (0,65), som den flate delen av flaten. Det senker FS for G-D med aktiv su med ca. 0,01–0,02, og grensen går fra ca. 1,75 til ca. 1,8 × middels.
+- **C er regnet med strekkpelenes sideveis motstand og armering,** og det er søkt etter minste antall og lengde (AN139).
+- **Grensene for aktiv su er regnet på nytt.** B, C og D er nå regnet med 1,75 og 2,0 × middels, så ingen grense er ekstrapolert.
+- Pelene under karet er ca. 23,35 m fra karbunnen (+0,85) til −22,5, ikke 22,8 m.
+
+**Andre kontrollrunde (2026-12-20), det som ble lagt til** (tallene for kar på peler og strekkpeler er erstattet av tredje runde):
+
+- **Anisotropi** (AN196): su-profilene i grunnlaget tolkes nå også som aktiv skjærstyrke fra CPTU. Langs flaten reduseres den mot direkte skjær (0,65) der flaten er flat, og mot passiv skjær (0,4) der den stiger. Faktorene er anslag (vanlige forhold er 0,6–0,7 og 0,35–0,5). Tabellene merket «isotrop» gjelder en profil som er midlere skjærstyrke.
+- **Kar på peler** er regnet ferdig (AN197):
+  - ca. 105 peler Ø406×12,5 til −22,5 under karet (sju rader à 15), og 6 kPa lettere kar fordi pelene tar oppdriften. Fra samkjøringen etter trapperommet kommer 15 under utvidelsen og stripen (AN147), til sammen ca. 120
+  - pelenes vertikale last går ned under glideflatene, og pelene gir armering der sirklene krysser dem (η 0,15)
+  - når hele karet glir, gir pelene sideveis motstand. Tallet fra andre runde (ca. 540 kN/m fra alle pelene) var regnet for gunstig og er rettet i tredje runde (334–404 kN/m fra radene bak vt).
+- **Bæreevnebrudd under plata («under_plata») for kar på peler** gir 0,00–0,97 i resultatfila. Det er et modellartefakt: pelene tar karets last, så friksjonen under karet faller bort, mens pelene ikke er med som motstand i de små flatene. De er ikke vurdert.
+- **Strekkpeler og lettere kar** (7,5 kPa lettere, ingen trykklast i pelene) og **kortere kjeller** (karet slutter ved v 15,45, 4 m kortere) er regnet. Strekkpelene er regnet om i tredje runde med sideveis motstand og armering.
+- **Grensen for aktiv su:** for hver løsning er FS regnet med su-profilen 1,0, 1,25, 1,5, 1,75 og 2,0 × middels, tolket som aktiv su (`skraaning_tiltak_resultat.json`, alternativene «aktiv su (ADP)»).
+
+**su-grensene etter tredje runde** (aktiv su, anisotropi 0,65 og 0,4):
+
+| Løsning | Midlere su, middels: γQ 1,3 / ψ2 | Aktiv su, middels: γQ 1,3 / ψ2 | Aktiv su for 1,4 med γQ 1,3 | Aktiv su for 1,4 med ψ2 |
+|---|---|---|---|---|
+| A. G-D (pelene ved kanten) | 1,16–1,21 / 1,30–1,36 | 0,83–0,88 / 0,92–0,99 | ca. 1,8 × middels, interpolert (1,75: 1,38–1,50; 2,0: 1,56–1,70) | ca. 1,55 ×, interpolert (1,5: 1,35–1,48; 1,75: 1,56–1,71) |
+| A2. G-D med spiss −28 | 1,17–1,22 / 1,31–1,39 | 0,85–0,90 / – | ca. 1,8 ×, interpolert (1,75: 1,38–1,50; 2,0: 1,56–1,70) | ikke regnet |
+| B. G-D og motfylling 1,5 m | 1,21–1,26 / 1,36–1,43 | 0,86–0,91 / 0,96–1,03 | ca. 1,7 ×, interpolert (1,5: 1,26–1,36; 1,75: 1,45–1,58) | ca. 1,5 ×, interpolert like under kjørt faktor (1,41–1,54) |
+| C. Strekkpeler med sideveis motstand, lettere kar og G-D (7 rader à 15 til −22,5) | 1,29–1,34 / 1,46–1,53 | 0,94–0,99 / 1,06–1,13 | ca. 1,55 ×, interpolert (1,5: 1,36–1,47; 1,75: 1,55–1,70) | ca. 1,35 ×, interpolert (1,25: 1,30–1,40; 1,5: 1,53–1,67) |
+| D. Kortere kjeller (til v 15,45) og G-D | 1,18–1,22 / 1,32–1,39 | 0,84–0,89 / 0,94–1,01 | ca. 1,75 ×, interpolert like under kjørt faktor (1,41–1,54) | ca. 1,55 ×, interpolert (1,5: 1,37–1,50; 1,75: 1,59–1,75) |
+| **E. Kar på peler og G-D** (med pelene under utvidelsen og stripen) | **1,46–1,51 / 1,62–1,67** | 1,10–1,11 / 1,22–1,25 | **ca. 1,35 ×, interpolert** (1,25: 1,32–1,35; 1,5: 1,54–1,60). Uten dem ca. 1,4 × | ca. 1,15 ×, interpolert (1,0: 1,22–1,25; 1,25: 1,49–1,55). Uten dem ca. 1,2 × |
+
+- Tallene er laveste FS av sirklene under karet, fra gata, fra muren og den sammensatte flaten, for de tre dybdene på fyllet og vannstandene 20-års lavvann og fallende vannstand.
+- «Regnet» betyr at FS er minst 1,4 ved den faktoren som er oppgitt. «Interpolert» betyr rett linje mellom de to regnede faktorene i parentes. Ingen grense er ekstrapolert.
+- I profil: 1,35 × middels er ca. 27 + 2,0 kPa/m, 1,4 × ca. 28 + 2,1, 1,55 × ca. 31 + 2,3, 1,7 × ca. 34 + 2,5, 1,75 × ca. 35 + 2,6 og 1,8 × ca. 36 + 2,7 kPa/m under laggrensen fyll/leire.
+- **Med aktiv su styres E av sirklene under karet** (1,10–1,11), ikke av den sammensatte flaten. Pelenes sideveis motstand avgjør derfor E når su er midlere, men ikke grensen for aktiv su.
+
+**Kar på peler, rettet i tredje runde** (middels leire, midlere su, γQ 1,3, fyll −0,5 / −1,5 / −3,0, regnet om i samkjøringen etter trapperommet med de 15 pelene under utvidelsen og stripen som armering):
+
+| Alternativ | Kar | Gata | Mur | Sammensatt |
+|---|---|---|---|---|
+| E, innspent hode (prisgrunnlaget) | 1,51 / 1,51 / 1,50 | 1,69 / 1,66 / 1,59 | 1,53–1,57 | **1,59 / 1,50 / 1,46** |
+| E, ψ2 | 1,67 / 1,66 / 1,64 | 1,85 / 1,80 / 1,72 | 1,66–1,69 | 1,77 / 1,66 / 1,62 |
+| E, pelene side om side 20 % lavere | 1,51 / 1,51 / 1,50 | 1,69 / 1,66 / 1,59 | 1,53–1,57 | 1,55 / 1,46 / 1,42 |
+| E, leddet hode | 1,51 / 1,51 / 1,50 | 1,69 / 1,66 / 1,59 | 1,53–1,57 | 1,41 / 1,32 / 1,27 |
+
+- Den sammensatte flaten som styrer, glir til like foran den nordligste raden under karet (vt 18,25) og har bunn ca. −10 til −12. Seks rader står bak vt og gir 334–404 kN/m.
+- Sirklene under karet styres av pelenes vertikale last og armeringen, og endres ikke av rettelsen.
+
+**Strekkpeler (C), søk etter minste antall og lengde** (middels leire, midlere su, laveste FS):
+
+| Strekkpeler under karet | γQ 1,3 | ψ2 | Pelemeter / stål (grovt) |
+|---|---|---|---|
+| 4 rader à 15 til −15 | 1,22–1,26 | 1,37–1,44 | ca. 950 m / 115 t |
+| 7 rader à 15 til −15 | 1,24–1,28 | 1,39–1,46 | ca. 1 660 m / 202 t |
+| **4 rader à 15 til −22,5 (minste som når 1,4 med ψ2)** | 1,25–1,30 | **1,41–1,48** | **ca. 1 400 m / 170 t** |
+| 7 rader à 15 til −22,5 | 1,29–1,34 | 1,46–1,53 | ca. 2 450 m / 297 t |
+| 13 rader à 15 til −22,5 | 1,35–1,40 | 1,50–1,57 | ca. 4 550 m / 552 t |
+
+- **Med γQ 1,3 når ingen C 1,4 med middels leire og midlere su.** Sirklene som starter under den nordre delen av karet (v ca. 15–17) og går ut i kanalen, stopper på 1,35–1,40 uansett antall. De bærer karets last, fordi strekkpelene ikke tar trykk. Den sammensatte flaten styres av en bue fra v ca. 1,5 med bunn ca. −22, der ingen rad står bak vt.
+- Med ψ2 holder C fra 4 rader à 15 til −22,5 (60 strekkpeler). Med 15 m peler holder den ikke. Mengdene er i tillegg til de 60 pelene ved kanten.
+- Mengdene er regnet med pelene fra karbunnen (+0,85) og 121 kg/m (Ø406×12,5).
+
+**Lengre peler endrer ikke konklusjonen:** G-D med spiss −28 er regnet. Spissen står da minst 3 m under den dypeste styrende flaten etter et nytt søk. Den sammensatte flaten har bunn −15 til −18 med γQ 1,3. Det gir 1,17–1,22 med γQ 1,3 og 1,31–1,39 med ψ2 (isotrop su), mot 1,16–1,21 og 1,30–1,36 med spiss −22,5. Med aktiv su trengs fortsatt ca. 1,8 × middels. Den sammensatte flaten styres av skyvet og karets last, ikke av pelelengden.
+
+**Den laveste troverdige profilen:** FS 1,0 i dag nås ved ca. 1,1–1,12 × bløt (AN194). Med 1,1 × bløt (11 + 1,1 kPa/m) gir G-D 0,75–0,77 med γQ 1,3. De andre løsningene er ikke regnet med denne profilen. Profilen er tilbakeregnet med isotrop su. Er su aktiv skjærstyrke, gir samme profil lavere FS langs flaten, så tallene er for gunstige.
+
+**Krav til trykksonderingen og tolkningen** (AN198):
+
+- su-grensene er **aktiv** skjærstyrke. Nkt kalibreres mot de uforstyrrede prøvene (treaksforsøk, aktiv), og direkte og passiv skjær måles eller anslås fra prøveserien.
+- Den karakteristiske profilen er en forsiktig verdi: under middelet av målingene, og ikke over den laveste av de to CPTU-ene ved kanten i noen dybde.
+- Profilen sammenlignes med grensen i hele dybden fra laggrensen til ca. −20.
+
+**Første kontrollrunde (resultatene under gjelder isotrop su, altså en profil som er midlere skjærstyrke):**
+
+**Hva kontrollen endret (2026-12-20):**
+
+- **Skyvet fra Fjordgata er lagt inn** (AN190). Karet holder igjen Fjordgata: jordtrykk i hvile mot sydveggen fra +4,6 til tennene på +0,10, med trafikk og overskytende vanntrykk, er 115–158 kN/m (158 med grunnvann på +2,0 og γQ 1,3). Det virker på bruddlegemet med den andelen av karets bunn som ligger i legemet. Skyvet regnes helt med for den sammensatte flaten.
+- **Glideflater som starter under Fjordgata** («gata», med trafikk på gata) og en **sammensatt flate** er tatt med. I den sammensatte flaten glir hele karet på +0,10 og går over i en sirkel gjennom leira (Janbu, uten korreksjonsfaktor). Den er dimensjonerende i nesten alle tilfellene.
+- **To lastnivåer:** vedvarende nyttelast (ψ2) som før, og karakteristisk nyttelast med γQ 1,3. Udrenert brudd skjer på kort tid, og da er den karakteristiske lasten riktigere (AN191). Grunnlaget bruker det strengeste. Hvilket lastnivå som gjelder, låses når NS-EN 1997-1 og NS-EN 1990 med nasjonalt tillegg er skaffet.
+- **Søket er utvidet:** sentrum fra v 0, laveste punkt ned til −30, og finsøk rundt minimum. Kanalbunnen er forlenget flat på −4 til v 80 (AN127) og regnet 0,5 m dypere som følsomhet.
+- **Armeringsvirkningen er vist med og uten:** FS er regnet med full armering (η per rad ved 20 mm, leddet hode), halv armering og ingen armering.
+- Tallene er laveste FS over 20-års lavvann og fallende vannstand (vannstandene som styrte før).
+
+**Beregningen:** `uv run scripts/kjeller_skraaning.py --global-measures`. Inndata står i `beregninger/skraaning.json` («globale_tiltak»), og resultatet i `beregninger/skraaning_tiltak_resultat.json`. Modellen ved kanten er den samme (kantbjelke 1,0 m, plastring 1,5 m). Pelenes armeringskraft er η · √(2 p_u M_pl) per pel der en glideflate krysser en rad (AN128–AN130).
+
+**Resultat, middels leire** (FS for fyll −0,5 / −1,5 / −3,0. «Kar» er sirkler som starter under karet, «mur» sirkler fra muren, «sammensatt» karet som glir og en dyp sirkel):
+
+| Alternativ | γQ 1,3: kar | γQ 1,3: mur | γQ 1,3: sammensatt | ψ2: kar | ψ2: sammensatt |
+|---|---|---|---|---|---|
+| G-D, full armering (valgt som prisgrunnlag) | 1,32 / 1,29 / 1,26 | 1,50–1,54 | **1,21 / 1,17 / 1,16** | 1,50 / 1,46 / 1,42 | **1,36 / 1,32 / 1,30** |
+| G-D, halv armering | 1,21 / 1,19 / 1,17 | 1,35–1,37 | 1,16 / 1,14 / 1,11 | 1,37 / 1,35 / 1,31 | 1,32 / 1,29 / 1,25 |
+| G-D, uten armering (bare vertikal last i pelene) | 1,08 / 1,07 / 1,03 | 1,18–1,20 | 1,10 / 1,09 / 1,05 | 1,22 / 1,21 / 1,16 | 1,25 / 1,24 / 1,18 |
+| G-D, armeringen 20 % lavere (pelene side om side) | 1,28 / 1,25 / 1,23 | 1,44–1,47 | 1,20 / 1,16 / 1,14 | – | – |
+| G-D, hele skyvet på sirklene under karet | 1,17 / 1,13 / 1,21 | 1,50–1,54 | 1,21 / 1,17 / 1,16 | – | – |
+| G-D, kanalbunnen 0,5 m dypere | 1,27 / 1,24 / 1,22 | 1,34–1,43 | 1,17 / 1,13 / 1,12 | – | – |
+| G-D, snitt gjennom trapperommet (stripe) | 1,30 / 1,28 / 1,25 | 1,44–1,47 | 1,20 / 1,16 / 1,16 | 1,48 / 1,44 / 1,40 | 1,35 / 1,31 / 1,29 |
+| G-D og motfylling 1,0 m (v 37–46) | 1,38 / 1,36 / 1,32 | 1,55–1,61 | 1,23 / 1,19 / 1,18 | – | – |
+| G-D og motfylling 1,5 m (v 35–48), reserve | 1,43 / 1,41 / 1,36 | 1,69–1,72 | 1,26 / 1,23 / 1,21 | 1,63 / 1,58 / 1,53 | 1,43 / 1,39 / 1,36 |
+| G-D uten armering og motfylling 1,5 m | 1,26 / 1,24 / 1,21 | 1,42–1,49 | 1,19 / 1,18 / 1,13 | – | – |
+| Kar på peler (ca. 100 peler til −22,5, 6 kPa lettere kar) og G-D | 1,49 / 1,49 / 1,46 | 1,50–1,54 | (1,37 / 1,11 / 1,16) | 1,65 / 1,63 / 1,60 | (1,53 / 1,27 / 1,29) |
+| Kar på peler og G-D uten armering | 1,17 / 1,17 / 1,16 | 1,17–1,19 | (1,10 / 0,96 / 0,90) | – | – |
+| Kar på peler, G-D og motfylling 1,5 m | 1,64 / 1,64 / 1,57 | 1,69–1,72 | (1,46 / 1,24 / 1,34) | – | – |
+
+- Tallene i parentes er for lave: når karet står på peler, bærer pelene lasten, og friksjonen under karet faller bort i modellen, men pelenes motstand mot at karet glir er ikke regnet med i disse radene. Med motstanden, rettet i tredje runde, står kar på peler i tabellen «Kar på peler, rettet i tredje runde» over.
+- **Fast leire** (G-D, γQ 1,3): kar 1,73–1,86, mur 1,66–2,15, sammensatt 1,61–1,71. Løsningen holder, og armeringen trengs ikke for kar og mur (se tabellen «Hva trykksonderingen låser»).
+- **Bløt leire** (G-D): 0,68–0,71 sammensatt og 0,74 under karet med γQ 1,3, og 0,77–0,80 sammensatt med ψ2.
+- **Den sammensatte flaten er regnet forsiktig:** jordtrykk i hvile (K0 0,5) selv om karet beveger seg bort fra gata, og ingen korreksjonsfaktor i Janbu (vanligvis ca. 1,05 for slike flater). Det er ikke brukt til å heve tallene.
+
+**Bløt leire og dagens tilstand (tilbakeregning):**
+
+| su-profil under fyllet | FS i dag (gata/kar, laveste) | G-D, γQ 1,3, sammensatt |
+|---|---|---|
+| Bløt, 10 + 1,0 kPa/m | 0,90–0,95 | 0,68–0,71 |
+| 1,1 × bløt, 11 + 1,1 kPa/m | 0,98–1,04 | – |
+| 1,2 × bløt, 12 + 1,2 kPa/m | 1,07–1,13 | 0,81–0,84 |
+| 1,3 × bløt, 13 + 1,3 kPa/m | 1,16–1,23 | 0,88–0,91 |
+| Middels, 20 + 1,5 kPa/m | 1,55–1,65 | 1,16–1,21 |
+
+- Dagens tilstand står med FS 1,0 ved ca. 1,1–1,12 × bløt (su ca. 11 + 1,1 kPa/m). Det er den laveste profilen som er troverdig, fordi skråningen har stått i over 150 år, også ved 20-års lavvann. Med 1,1 × bløt gir G-D 0,75–0,77 med γQ 1,3. De andre løsningene er ikke regnet med den profilen.
+
+**su-grensen for trykksonderingen, isotrop su** (G-D, full armering, laveste av kar, mur og sammensatt). Grensene for aktiv su står under «su-grensene etter tredje runde» over:
+
+| su-profil under laggrensen fyll/leire | γQ 1,3 | ψ2 |
+|---|---|---|
+| 0,9 × middels (18 + 1,35 kPa/m) | 1,05–1,09 | – |
+| Middels (20 + 1,5) | 1,16–1,21 | 1,30–1,36 |
+| 1,1 × middels (22 + 1,65) | 1,27–1,32 | – |
+| 1,2 × middels (24 + 1,8) | 1,37–1,44 | 1,54–1,63 |
+| 1,3 × middels (26 + 1,95) | 1,47–1,56 | 1,66–1,76 |
+
+- **Grensen med isotrop su:** med det strengeste lastnivået holder G-D 1,4 fra ca. 1,25 × middels (ca. 25 + 1,9 kPa/m, interpolert mellom 1,2 og 1,3). Med ψ2 er grensen anslått til ca. 1,05 × middels (ikke regnet). **For trykksonderingen gjelder grensene for aktiv su**: ca. 1,8 × middels for G-D og ca. 1,35 × middels for kar på peler (se «su-grensene etter tredje runde»).
+- **Uten armeringsvirkningen** trengs ca. 1,35–1,4 × middels (anslått ved forholdstall fra tabellen, ikke regnet).
+- Trykksonderingen leses direkte mot denne profilen: ligger su over den i hele dybden fra laggrensen til ca. −20, kan G-D brukes. Ligger den under, må lasten ned eller karet bæres på annen måte.
+
+**Byggefasene** (middels leire, ψ2, uten armering der pelene ikke er satt):
+
+| Fase | Kar / gata | Sammensatt |
+|---|---|---|
+| I dag | 1,55–1,65 | – |
+| Plata i landkaret (7,5 kPa) før pelene | 1,55–1,61 | – |
+| Plata og trapperommet før pelene | 1,39–1,44 | – |
+| Karet støpt før pelene, uten nyttelast | 1,38–1,44 (mur 1,23–1,49) | 1,42–1,56 |
+| Karet støpt med pelene, uten nyttelast | 1,65–1,77 | 1,59–1,70 |
+
+- **Rekkefølgen er fastsatt:** plata i landkaret, så pelene (presset mot plata) og koblingen til plata, så trapperommet og karet. Trapperommet og karet belastes ikke før pelene er satt og koblet. Da er ingen mellomfase lavere enn i dag for sirklene under karet og fra gata. Glideflatene fra muren er 1,23–1,49 hvis karet støpes før pelene, og det er en grunn til at karet ikke kan støpes før pelene. Pressutstyret er en lokal last på plata og ikke regnet med.
+- Gravingen for karet avlaster grunnen der de dype glideflatene starter, og er gunstig for dem. Bermfasen foran sydveggen står i `beskrivelse/G-02_midlertidig_sikring.md`.
+
+**Hva 20 mm og 50 mm forskyvning betyr** (armeringsvirkningen krever at jorda forskyves ved glideflaten, AN129). Kontrollplanen for geoteknikk (KG2) krever at elementberegningen viser at natursteinsmuren tåler forventet forskyvning og rotasjon, og at armeringsløsningen ellers ikke er akseptabel:
+
+- **Natursteinsmuren** står i bruddlegemet for sirklene fra muren og under karet. Følger den jorda, flytter foten seg 20 mm (50 mm) mot kanalen i forhold til karet. Om den tåler det, avhenger av om den roterer eller forskyves. Det er ikke vist. 20 mm i rotasjon over ca. 2,6 m høyde er ca. 1:130, som er mye for en tørrmur.
+- **Fugen mellom trapperommet og karet** er dimensjonert for 20–50 mm åpning og 10 mm lukking (AN144). Med peler også under utvidelsen og stripen (AN147) er utnyttelsen 0,63–0,99, og bevegelsen måles med tiltaksgrense (`notat_heis.md`).
+- Elementmetode med styrkereduksjon har ikke prosjektet. **Armeringsvirkningen må bekreftes av en geotekniker med en slik beregning før løsningen kan låses**, også at jorda flytter seg ca. 20 mm og stopper der.
+
+#### Alternativer og valg (revidert etter tredje kontrollrunde)
+
+Veiene videre stilt opp mot hverandre. FS er laveste flate med γQ 1,3 og middels leire tolket som midlere skjærstyrke, med ψ2 i parentes. «Holder for» er den aktive su-profilen fra CPTU som trengs for 1,4 med γQ 1,3 (se «su-grensene etter tredje runde» for hvordan hver grense er funnet).
+
+**Med middels leire tolket som aktiv skjærstyrke holder ingen vei 1,4.** Det er et gyldig resultat. Tabellen viser derfor hva hver vei krever av leira, og hva den koster i grove mengder.
+
+| Vei videre | FS, middels (midlere su) | Holder for (aktiv su) | Mengder (grove) | Krever |
+|---|---|---|---|---|
+| A. Pelene ved kanten (G-D) | 1,16–1,21 (ψ2 1,30–1,36) | ≥ ca. 1,8 × middels (36 + 2,7 kPa/m) | 60 Ø406×12,5, ca. 1 370 pelemeter, ca. 166 t stål | At armeringsvirkningen bekreftes med elementmetode |
+| A2. A med spiss −28 | 1,17–1,22 (ψ2 1,31–1,39) | ≥ ca. 1,8 × middels | 60 × 28,3 m, ca. 1 700 pelemeter, ca. 206 t stål | Som A. Gir ingenting. |
+| B. A og motfylling 1,5 m i kanalen | 1,21–1,26 (ψ2 1,36–1,43) | ≥ ca. 1,7 × middels (34 + 2,5) | A, ca. 420 m³ stein og ca. 165 m³ mudring | Tillatelse til tiltak i sjø og mudring (kommunen, havnemyndigheten, og Statsforvalteren ved forurenset sjøbunn) |
+| C. A, strekkpeler med sideveis motstand og 7,5 kPa lettere kar | 1,29–1,34 (ψ2 1,46–1,53) | ≥ ca. 1,55 × middels (31 + 2,3) med 7 rader à 15 | A og 60–105 strekkpeler Ø406×12,5 til −22,5: minst 60 med ψ2 og midlere su (ca. 1 400 pelemeter, ca. 170 t), 105 ved grensen for aktiv su (ca. 2 450 pelemeter, ca. 297 t). Ca. 100 m³ mindre betong i karet. | Innspente pelehoder. Oppdriften regnes på nytt. Holder ikke med γQ 1,3 og midlere su, uansett antall (høyst 1,35–1,40). |
+| D. A og kortere kjeller (karet slutter ved v 15,45) | 1,18–1,22 (ψ2 1,32–1,39) | ≥ ca. 1,75 × middels (35 + 2,6) | A, ca. 68 m² (ca. 21 %) mindre kjeller, ca. 100 m³ mindre betong | Endring av prosjektet og arealet |
+| **E. Kar på peler og A** | **1,46–1,51 (ψ2 1,62–1,67)** | **≥ ca. 1,35 × middels (27 + 2,0)** | **ca. 180 peler Ø406×12,5 (105 under karet og 15 under utvidelsen og stripen), ca. 4 170 pelemeter, ca. 506 t stål, ca. 75 m³ mindre betong i karet** | **Innspente pelehoder i plata (137–156 kNm per pel ved 10 mm). Det som står under «Følger for resten av kjelleren hvis karet står på peler».** |
+
+**Valgt som prisgrunnlag: E, kar på peler med pelene ved kanten.** Begrunnelsen:
+
+- Det er den eneste veien som holder 1,4 med γQ 1,3 når middels leire er midlere skjærstyrke, og den som krever minst av leira når su er aktiv (ca. 1,35 × middels, mot 1,55–1,8 × for de andre).
+- Den angriper årsaken: karets last føres ned under glideflatene, og pelene under karet tar skyvet fra Fjordgata (115–158 kN/m) med 334–404 kN/m.
+- Den avhenger mindre av armeringsvirkningen ved kanten. Uten den er A bare 1,03–1,08.
+- Marginen er liten (1,46). Den forutsetter innspente hoder, og faller til 1,42 hvis pelene side om side gir 20 % mindre. Med leddet hode holder den ikke (1,27).
+- Den er dyrest: ca. 340 t mer stål enn A (pelene under karet, utvidelsen og stripen). Det er prisen for at løsningen holder med middels leire når su er midlere.
+- **C er ikke valgt:** ved grensen for aktiv su (ca. 1,55 ×) trenger C like mange peler under karet som E (105), og den holder for et smalere spenn. Med midlere su holder C bare med ψ2. C sparer bare der leira er så fast at A nesten holder alene.
+
+**Reserve og besparelse:**
+
+- **Aktiv su minst ca. 1,8 × middels:** pelene under karet sløyfes, og A holder alene. Det er besparelsen mot prisgrunnlaget (ca. 120 peler og 340 t stål).
+- **Aktiv su mellom ca. 1,35 og 1,8 × middels:** E står. I den øvre delen av spennet kan antallet rader under karet regnes ned («Slik låses antallet»).
+- **Aktiv su under ca. 1,35 × middels:** ingen av veiene holder. Da må kjelleren i tillegg gjøres mindre eller lettere (D og C kan kombineres med E), og det regnes på nytt med den målte profilen. Holder ikke det heller, må kjellerkonseptet vurderes på nytt.
+- **Viser prøveserien mindre anisotropi** (direkte og passiv skjær nærmere aktiv), går grensene ned mot grensene for midlere su. Da holder E med middels leire.
+- B (motfylling) er ikke reserve. Den gir lite (ca. 0,05) og krever tillatelser.
+
+**Forbeholdene som betyr mest:**
+
+- Leira er ikke målt (AN74), og anisotropifaktorene er anslag (AN196). Alle grensene hviler på dem.
+- Lastnivået låses mot NS-EN 1997-1 og NS-EN 1990 med nasjonalt tillegg, som ikke er skaffet (AN191).
+- Armeringsvirkningen ved kanten må bekreftes av geotekniker med elementmetode (AN128–AN131).
+- Kar på peler er et overslag. Pelenes sideveis motstand under karet er regnet ved 10 mm forskyvning med innspent hode (AN137, AN138), og pelene under karet er ikke dimensjonert.
+- Skyvet er regnet med jordtrykk i hvile, og Janbu er regnet uten korreksjonsfaktor.
+
+#### Følger for resten av kjelleren hvis karet står på peler
+
+Det som står her, er ikke regnet. Det må gjøres før veien kan låses (AN199).
+
+**Peler under utvidelsen og stripen (AN147):** når karet står på peler, kommer 15 peler i tillegg: tre rader ved v ca. 20,6, 22,8 og 25,0, 5 per rad, samme type og spiss som pelene under karet, ca. 350 pelemeter. Antallet under karet går da fra ca. 105 til ca. 120. Pelene presses fra gropa før utvidelsen støpes, mellom vangene E og F eller gjennom dem. I stabiliteten er de regnet med som armering, men ikke med sideveis motstand eller last ned i dem (samkjøringen etter trapperommet, «Tiltak for de dype glideflatene»). Uten dem er FS for E 0,02–0,05 lavere, som er på den sikre siden. Uten dem holder ikke fugen (`notat_heis.md`). Pelemeter og tonn i «Alternativer og valg» er regnet med dem.
+
+- **Glidningen med tennene:** FS 1,70 og FSd 1,08 (avsnittet «Tennene ved veggene» over, og `notat_fundamentering.md`) bygger på normalkraften under plata. Når pelene bærer karet, faller den bort, helt eller delvis, fordi jorda under plata setter seg fra den. Glidningen må regnes på nytt med pelenes sideveis motstand som det som holder igjen (334–404 kN/m ved 10 mm) og uten friksjon under plata. Tennene kan da bli overflødige, eller de må beholdes for byggefasen før pelene er koblet.
+- **Oppdriften:** ved stormflo (+3,20) løfter vannet karet, og pelene får strekk. Med tidevannet veksler aksiallasten mellom trykk og strekk to ganger i døgnet. Skjøtene, koblingen til plata og friksjonen langs pelene må tåle vekslende last, og friksjonen i leire kan falle ved gjentatt last. Ballasten i karet (6 kPa lettere) bestemmes etter det.
+- **Plata som pelebåret:** plata blir en flatdekke på ca. 120 peler (105 under karet i ca. 2,8 × 1,16 m rutenett og 15 under utvidelsen og stripen). Gjennomlokking ved hvert pelehode og momentene fra de innspente hodene (137–156 kNm per pel ved 10 mm) må tas i plata. Det kan kreve tykkere plate eller forsterkning ved hodene, og det motvirker de 75 m³ som spares.
+- **Setningsforskjeller:** karet på peler setter seg lite. Langveggene mot naboene, natursteinsmuren og trapperommet (delvis på pelene ved kanten) står på jord eller på andre fundamenter. Fugene og overgangene må tåle forskjellen, og den må regnes når leira er målt.
+- **Pelesetting i gropa:** pelene ved kanten presses mot plata i landkaret. Pelene under karet må settes i gropa før plata er støpt, uten plate å ta mothold i. Mothold må da komme fra en ramme forankret i allerede satte peler, eller fra en plate støpt først med utsparinger. Pelene settes ved siden av understøpingene av nabobyggene, og fortrengningen (åpne rør med plugg, AN136) og eventuelle vibrasjoner må holdes innenfor grenser som kontrollplanen fastsetter.
+
+#### Hva trykksonderingen låser
+
+Kontrollplanen for geoteknikk (KG1–KG3) viser til denne tabellen.
+
+| Utfall (aktiv su under laggrensen fyll/leire, forsiktig karakteristisk verdi) | Tiltak |
+|---|---|
+| ≥ ca. 1,8 × middels (ca. 36 + 2,7 kPa/m) | A: pelene ved kanten alene. Pelene under karet sløyfes. |
+| Ca. 1,35–1,8 × middels | E: kar på peler og pelene ved kanten (prisgrunnlaget) |
+| Under ca. 1,35 × middels (ca. 27 + 2,0 kPa/m) | Ingen vei holder. Kjelleren gjøres mindre eller lettere i tillegg, og det regnes på nytt. |
+| Bløt (ca. 11 + 1,1 kPa/m, den laveste troverdige) | Ingen løsning holder. Kjellerkonseptet må vurderes på nytt. |
+| Sprø leire eller kvikkleire | Kravet økes med fs etter NVE (K169). Armering i sprø leire må vurderes av geotekniker. |
+| Fast grunn eller berg innen ca. 25 m | Spissbærende peler til fast grunn, også under karet |
+| Prøveserien gir andre forhold for direkte og passiv skjær enn 0,65 og 0,4 | Grensene regnes om med de målte forholdene før tabellen brukes |
+
+**Slik låses antallet:** su-profilen settes inn i `skraaning.json` og `kantsone.json`. Deretter kjøres `uv run scripts/kjeller_kantsone.py` (η per rad i `kantsone_resultat.json`, «peler» → «sideveis_jord_i_bevegelse» → «armering»), η settes inn i alternativene, og `uv run scripts/kjeller_skraaning.py --global-measures --only <navn>` kjøres, med «adp» og faktorene for anisotropi fra prøveserien. Det minste antallet rader à 15 som gir FS ≥ 1,4 for «kar», «gata», «mur», «sammensatt» og snittet gjennom trapperommet, velges.

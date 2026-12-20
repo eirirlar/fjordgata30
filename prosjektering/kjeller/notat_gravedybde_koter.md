@@ -141,6 +141,6 @@ Beskrevet i G-02 og i beregningene:
 2. **Sydveggen mot Fjordgata.** Gropa går 3,2–3,6 m ned rett innenfor fasaden. Det beskrives understøping i seksjoner eller en berm (G-02).
 3. **Langveggene er natursteinsmur.** Foten er ikke sett. Den er estimert til å følge terrenget, ca. 0,6 m under det (AN82, notatet om natursteinsmuren). De må understøpes eller avstives over vann, og det trengs setningsmåling hos naboene.
 4. **Natursteinsmuren mot elva:** se notatet om natursteinsmuren og beregninger § 4.
-5. **Grunnbrudd og utvasking** under murene, og senking av grunnvannet mot nabobryggene (G7, G8).
+5. **Grunnbrudd og utvasking** under murene, og senking av grunnvannet mot nabobryggene (G7, G8). Regnet 2026-12-20 (beregninger § 5).
 6. **Oppdrift:** flomåpninger på +2,30 i byggefasen. I ferdig tilstand er plata på 0,70 m OK med 5 etasjer, men blir marginal hvis 3.–5. etasje tas ned (beregninger § 1).
 7. **Heisgruben** kolliderer med søylen i akse C. En lav grube reduserer dybden og oppdriften.

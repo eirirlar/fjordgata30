@@ -8,7 +8,7 @@ Riving av det som står i veien for plata og karet.
 
 ## Løsning og krav
 
-- **Eksisterende søyler og fundamenter** som kolliderer med plata, rives etter oppstempling (G-02). Søyler som går dypere enn bunnen, beholdes og støpes inn etter RIBs vurdering (beregninger § 2).
+- **Eksisterende søyler og fundamenter** som kolliderer med plata, rives etter oppstempling (G-02). Søylen kappes over det gamle fundamentet, og fundamentet rives under renseskiktet (beslutningsloggen 2026-12-06). Rives felt for felt etter at søylene er avlastet (G-02).
 - **De fire ubrukte søylefundamentene fra 1980** inngår der de passer, og rives ellers (e-post 14.11).
 - **Betongrester** fjernes (betonghaugen ble fjernet 23.11).
 - **Tømmerstokkene** i den nye kjelleren er allerede fjernet (e-post 13.11–27.11). Stokkene på toppen av natursteinsmuren og i landkaret mot elva røres ikke uten avklaring med Riksantikvaren og Byantikvaren.

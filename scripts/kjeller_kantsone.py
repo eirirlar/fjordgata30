@@ -25,8 +25,14 @@ of the width that is plate (the strips cross the cut and are not counted).
 Inputs: prosjektering/kjeller/beregninger/kantsone.json (and the files it points to).
 Output: prosjektering/kjeller/beregninger/kantsone_resultat.json
 
+The piles under the plate towards the canal (piles(), T197.86): load, negative friction, shaft friction per clay,
+the chosen number (governed by the piles as dowels through the deep slip surfaces, kjeller_skraaning.py
+--global-measures), and the sideways load from soil that moves towards the canal (lateral(): beam on p-y springs,
+Matlock for clay, Broms for the fill, for slip depths, displacements and head conditions, and the mobilisation of
+the dowel force per row with the group effect).
+
 Usage (from the project root):
-    uv run scripts/kjeller_kantsone.py
+    uv run scripts/kjeller_kantsone.py [--stability [--workers <n>] [--only <name> ...]]
 """
 from __future__ import annotations
 
@@ -197,46 +203,155 @@ def piles(cfg, lr):
                               "antall_med_spiss_paa": {"kote": z_bot, "antall": n, "pelemeter": round(n * (0.3 - z_bot))},
                               "spiss_for_samme_antall_som_middels": {"antall": n_mid, "kote": zb, "lengde_m": round(0.3 - zb, 1)},
                               "blokkbrudd_utnyttelse": round(n_ed / (block / pc["motstandsfaktor"]), 2)}
-    # sideways load: ultimate pressure in the fill (about 3 Kp gamma' z D) and in the upper clay (9 su D) down to z_top
-    kp = np.tan(np.radians(45 + 15)) ** 2
-    h_fill = 0.3 - fb
-    f_fill = 3 * kp * 9.0 * D * h_fill ** 2 / 2
-    su0, k = pc["leire"]["middels"]
-    f_clay = 9 * (su0 + k * (fb - z_top) / 2) * D * max(fb - z_top, 0)
-    t = pc["vegg_mm"] / 1000
-    m_rd = (D ** 2 * t - (D - 2 * t) ** 2 * t) * 0 + (D ** 3 - (D - 2 * t) ** 3) / 6 * pc["fy_MPa"] * 1000 / 1.05
-    out["sideveis"] = {"F_fyll_bruddgrense_kN_per_pel": round(f_fill, 1), "F_leire_over_friksjonssonen_kN_per_pel": round(f_clay, 1),
-                       "M_innspent_hode_kNm": round(f_fill * h_fill / 3 + f_clay * (h_fill + max(fb - z_top, 0) / 2), 1),
-                       "M_Rd_pel_kNm": round(m_rd, 1), "vegg_mm": pc["vegg_mm"]}
-    out["antall"] = n_mid
+    # the chosen number is governed by the piles as dowels through the deep slip surfaces (T197.84), not by the load
+    n_sel = pc.get("antall_valgt", n_mid)
+    for name, r in out["leire"].items():
+        r["utnyttelse_vertikal_med_valgt_antall"] = round(n_ed / (n_sel * (r["R_d_per_pel_kN"] - nf_d)), 2)
+    t = (pc["vegg_mm"] - pc["sideveis"]["korrosjon_mm"]) / 1000
+    out["tverrsnitt"] = {"diameter_m": D, "vegg_mm": pc["vegg_mm"], "korrosjon_mm": pc["sideveis"]["korrosjon_mm"],
+                         "M_pl_Rd_kNm": round((D ** 3 - (D - 2 * t) ** 3) / 6 * pc["fy_MPa"] * 1000 / 1.05, 1),
+                         "kg_per_m": round(np.pi * (D - pc["vegg_mm"] / 1000) * pc["vegg_mm"] / 1000 * 7850, 1)}
+    out["antall_for_lasten_middels"] = n_mid
+    out["antall"] = n_sel
+    out["rader_v"] = pc.get("rader_v")
     out["lengde_m"] = round(0.3 - z_bot, 1)
-    out["pelemeter"] = round(n_mid * (0.3 - z_bot))
+    out["pelemeter"] = round(n_sel * (0.3 - z_bot))
+    out["stal_tonn"] = round(out["pelemeter"] * out["tverrsnitt"]["kg_per_m"] / 1000, 1)
     return out
 
 
-def relief_table(x, L, ei, share, ks, avals, q_char, gam, caps, zone, wlim):
-    """Largest relief q_r(a) (kPa over the whole width) that keeps every check: moment in the edge zone and in
-    the normal plate, shear (with stirrups), bearing and uplift behind the cut, the moment across (span between
-    the strips) from the higher contact pressure, and the tip deflection. The responses are linear in q_r as
-    long as nothing lifts, so one solve with q_r = 1 per cut and spring stiffness is enough."""
-    out = []
-    for a in avals:
-        best, why = q_char, "lasten"
-        for k in ks:
-            w, M, V, p = winkler(x, ei, k, L - a, 1.0, 1e6)
-            dp = p - 1e6
-            inz = x >= L - zone
-            cand = [(caps["M_zone"] / (gam * np.abs(M[inz]).max()), "moment i kantsonen"),
-                    (caps["M_plate"] / (gam * np.abs(M[~inz]).max()) if (~inz).any() else 1e9, "moment i plata bak kantsonen"),
-                    (caps["V"] / (gam * np.abs(V).max()), "skjær"),
-                    ((caps["bearing"] / gam - q_char) / np.nanmax(dp), "bæreevne bak kuttet"),
-                    (((caps["M_cross"] / (0.1 * caps["span"] ** 2) + 1.35 * caps["g_zone"]) / gam - q_char) / np.nanmax(dp), "moment på tvers"),
-                    (q_char / -np.nanmin(dp) if np.nanmin(dp) < 0 else 1e9, "oppløft"),
-                    (wlim / (w[-1] * 1000.0) if w[-1] > 0 else 1e9, "nedbøyning ved kanten")]
-            c = min(cand)
-            if c[0] < best:
-                best, why = c[0], f"{c[1]} (k {k:.0f} kN/m³)"
-        out.append({"a_m": round(float(a), 2), "q_r_kPa": round(float(max(best, 0.0)), 1), "styrer": why})
+def lateral_pile(pc, lat, clay, fb, z_slip, delta, head, pm=1.0):
+    """One pile in soil that moves (T197.86): beam elements on non-linear springs, p = p(y_pile - y_soil).
+    The soil above the slip surface moves delta (m) towards the canal, the soil below stands, with a linear
+    transition over lat["overgang_m"]. Fill: p_u = 3 Kp gamma' z D (Broms), p = A p_u tanh(n_h z y / (A p_u)).
+    Clay: Matlock (soft clay, static): p_u = min((3 + gamma' z / su + J z / D) su D, 9 su D),
+    p = 0.5 p_u (y / y50)^(1/3), y50 = 2.5 eps50 D, p_u from y = 8 y50. The pile head is held in the plate
+    against rotation; head "fast": no translation (the plate holds), "med_jorda": the head moves with the soil.
+    pm is the p-multiplier for a pile behind other piles in the direction of the movement (group effect).
+    Returns the moment, shear at the slip surface, head moment and shear, and the largest pile deflection."""
+    D, t = pc["diameter_m"], (pc["vegg_mm"] - lat["korrosjon_mm"]) / 1000.0
+    E = 210e6
+    I = np.pi / 64 * (D ** 4 - (D - 2 * t) ** 4)
+    EI = E * I
+    z_head, tip = lat["kote_pelehode"], lat["spiss_kote"]
+    dz = lat["elementlengde_m"]
+    z = np.arange(z_head, tip - 1e-9, -dz)
+    n = len(z)
+    g_top = lat["terreng_kote"]
+    depth = np.maximum(g_top - z, 0.0)
+    su0, k_su = lat["leire"][clay]["su"]
+    eps50 = lat["leire"][clay]["eps50"]
+    in_clay = z < fb
+    su = su0 + k_su * np.maximum(fb - z, 0.0)
+    gam = lat["gamma_marked_kN_m3"]
+    kp = np.tan(np.radians(45 + lat["fyll_phi"] / 2)) ** 2
+    pu_fill = 3.0 * kp * gam * np.maximum(depth, 0.05) * D
+    pu_clay = np.minimum((3.0 + gam * depth / su + 0.5 * depth / D) * su * D, 9.0 * su * D)
+    pu_fill, pu_clay = pm * pu_fill, pm * pu_clay
+    y50 = 2.5 * eps50 * D
+    kini_fill = pm * lat["n_h_kN_m3"] * np.maximum(depth, 0.05)
+    ys = np.where(z > z_slip + lat["overgang_m"] / 2, delta,
+                  np.where(z < z_slip - lat["overgang_m"] / 2, 0.0, delta * (z - (z_slip - lat["overgang_m"] / 2)) / lat["overgang_m"]))
+
+    def p_of(yr):
+        a = np.abs(yr)
+        pf = 0.9 * pu_fill * np.tanh(kini_fill * a / (0.9 * pu_fill))
+        pc_ = np.where(a < 8 * y50, 0.5 * pu_clay * np.cbrt(a / y50), pu_clay)
+        return np.sign(yr) * np.where(in_clay, pc_, pf)
+
+    ndof = 2 * n
+    K = np.zeros((ndof, ndof))
+    ke = EI / dz ** 3 * np.array([[12, 6 * dz, -12, 6 * dz], [6 * dz, 4 * dz ** 2, -6 * dz, 2 * dz ** 2],
+                                  [-12, -6 * dz, 12, -6 * dz], [6 * dz, 2 * dz ** 2, -6 * dz, 4 * dz ** 2]])
+    for e in range(n - 1):
+        idx = [2 * e, 2 * e + 1, 2 * e + 2, 2 * e + 3]
+        K[np.ix_(idx, idx)] += ke
+    trib = np.full(n, dz)
+    trib[0] = trib[-1] = dz / 2
+    y = ys.copy() if head.endswith("med_jorda") else np.zeros(n)
+    ks = np.full(n, 1e4)
+    for _ in range(200):
+        Kt = K.copy()
+        Kt[0::2, 0::2] += np.diag(ks * trib)
+        F = np.zeros(ndof)
+        F[0::2] = ks * trib * ys                       # spring from the moving soil: p = ks (ys - y)
+        # head: translation 0 (the plate holds) or delta (moves with the soil); rotation fixed or free (hinge)
+        fixed = [0] + ([] if head.startswith("ledd") else [1])
+        val = {0: (delta if head.endswith("med_jorda") else 0.0), 1: 0.0}
+        for dof in fixed:                              # prescribed head translation and rotation
+            F -= Kt[:, dof] * val[dof]
+            Kt[dof, :] = 0.0
+            Kt[:, dof] = 0.0
+            Kt[dof, dof] = 1.0
+            F[dof] = val[dof]
+        sol = np.linalg.solve(Kt, F)
+        y = sol[0::2]
+        rel = ys - y
+        p_true = p_of(rel)
+        err = np.max(np.abs(p_true - ks * rel)) / max(np.max(np.abs(p_true)), 1e-6)
+        if err < 0.005:                                # the secant springs give the p-y curves within 0.5 %
+            break
+        ks_new = np.where(np.abs(rel) > 1e-7, np.abs(p_true) / np.maximum(np.abs(rel), 1e-7), ks)
+        ks = 0.5 * ks + 0.5 * ks_new
+    p = ks * (ys - y) * trib                           # force from the soil on each node (kN), towards +v positive,
+    #                                                    the same springs as in the last solve, so equilibrium holds
+    # internal forces from equilibrium, from the tip upwards (free tip)
+    V = np.zeros(n)
+    M = np.zeros(n)
+    for i in range(n - 2, -1, -1):
+        V[i] = V[i + 1] + p[i + 1]
+        M[i] = M[i + 1] + V[i] * dz
+    head_V = V[0] + p[0]
+    head_M = M[0] + 0.0
+    i_s = int(np.argmin(np.abs(z - z_slip)))
+    return {"M_maks_kNm": round(float(np.abs(M).max()), 1), "kote_M_maks": round(float(z[np.argmax(np.abs(M))]), 2),
+            "M_hode_kNm": round(float(abs(head_M)), 1), "V_hode_kN": round(float(abs(head_V)), 1),
+            "V_glideflate_kN": round(float(abs(V[i_s])), 1), "y_pel_maks_mm": round(float(np.abs(y).max() * 1000), 1),
+            "_EI": EI, "_W_el": I / (D / 2), "_Z_pl": (D ** 3 - (D - 2 * t) ** 3) / 6}
+
+
+def lateral(cfg):
+    """Sideways load on the piles from soil that moves towards the canal, for the slip depths, displacements, clays
+    and the two head conditions, against the elastic and plastic moment of the tube (with corrosion), and the
+    displacement that mobilises the dowel force used in the stability (eta * T_pl, kjeller_skraaning.py)."""
+    pc, lat = cfg["peler"], cfg["peler"]["sideveis"]
+    out = {"tilfeller": []}
+    fy = pc["fy_MPa"] * 1000 / 1.05
+    for clay in lat["leire"]:
+        for z_slip in lat["glideflate_koter"]:
+            for delta in lat["forskyvning_mm"]:
+                for head in lat["hode"]:
+                    r = lateral_pile(pc, lat, clay, lat["fyll_bunn"], z_slip, delta / 1000.0, head)
+                    m_el, m_pl = r["_W_el"] * fy, r["_Z_pl"] * fy
+                    out["tilfeller"].append({"leire": clay, "glideflate_kote": z_slip, "forskyvning_mm": delta, "hode": head,
+                                             **{k: v for k, v in r.items() if not k.startswith("_")},
+                                             "M_el_Rd_kNm": round(m_el, 1), "M_pl_Rd_kNm": round(m_pl, 1),
+                                             "utnyttelse_M_el": round(r["M_maks_kNm"] / m_el, 2)})
+    # the piles as dowels (T197.84): the mobilisation eta = V(delta_d) / T_pl per row, with the p-multiplier for a
+    # row behind other rows (Rollins et al. 2006: 0.26 ln(s/D) + 0.5, 0.52 ln(s/D), 0.60 ln(s/D) - 0.25, at most 1)
+    D = pc["diameter_m"]
+    rows = pc["rader_v"]
+    s_d = float(np.mean(np.diff(rows))) / D
+    pms = [min(1.0, 0.26 * np.log(s_d) + 0.5), min(1.0, 0.52 * np.log(s_d))] + \
+        [min(1.0, 0.60 * np.log(s_d) - 0.25)] * (len(rows) - 2)
+    t = (pc["vegg_mm"] - lat["korrosjon_mm"]) / 1000.0
+    m_pl = (D ** 3 - (D - 2 * t) ** 3) / 6 * fy
+    arm = {"forskyvning_dim_mm": lat["armering_forskyvning_mm"], "s_over_D": round(s_d, 2),
+           "p_multiplikator_per_rad": [round(x, 2) for x in pms], "leire": {}}
+    for clay in lat["leire"]:
+        su0, k = lat["leire"][clay]["su"]
+        cell = {}
+        for z_slip in lat["glideflate_koter"][1:]:
+            t_pl = (2 * 9 * (su0 + k * (lat["fyll_bunn"] - z_slip)) * D * m_pl) ** 0.5
+            etas, mmax = [], 0.0
+            for pm in pms:
+                r = lateral_pile(pc, lat, clay, lat["fyll_bunn"], z_slip, lat["armering_forskyvning_mm"] / 1000.0, "ledd_med_jorda", pm)
+                etas.append(round(r["V_glideflate_kN"] / t_pl, 3))
+                mmax = max(mmax, r["M_maks_kNm"])
+            cell[f"glideflate {z_slip}"] = {"T_pl_kN": round(t_pl, 1), "eta_per_rad": etas, "M_maks_kNm": round(mmax, 1),
+                                           "utnyttelse_M_el": round(mmax / (np.pi / 64 * (D ** 4 - (D - 2 * t) ** 4) / (D / 2) * fy), 2)}
+        arm["leire"][clay] = cell
+    out["armering"] = arm
     return out
 
 
@@ -245,6 +360,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--stability", action="store_true", help="also run the stability at the canal edge for the alternatives")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--only", nargs="*", default=None,
+                    help="with --stability: run only these alternatives (names) and keep the others from the last run")
     args = ap.parse_args()
     cfg = load("kantsone.json")
     f = cfg["filer"]
@@ -306,12 +423,22 @@ def main() -> int:
            "baereevne_dim_kPa": round(bear, 1), "fjaerstivhet_kN_m3": ks, "nedboyning_grense_mm": wlim,
            "varianter": variants}
     out["peler"] = piles(cfg, lr)
+    out["peler"]["sideveis_jord_i_bevegelse"] = lateral(cfg)
+    prev = json.loads((BASE / "kantsone_resultat.json").read_text(encoding="utf-8")).get("stabilitet", {}) \
+        if (BASE / "kantsone_resultat.json").exists() else {}
     if args.stability:
-        out["stabilitet"] = stability(cfg, variants, args.workers)
-    elif (BASE / "kantsone_resultat.json").exists():          # keep the last stability run
-        old = json.loads((BASE / "kantsone_resultat.json").read_text(encoding="utf-8"))
-        if "stabilitet" in old:
-            out["stabilitet"] = old["stabilitet"]
+        res = stability(cfg, variants, args.workers, args.only)
+        merged = {**prev, **res} if args.only else res
+        out["stabilitet"] = {a["navn"]: merged[a["navn"]] for a in cfg["stabilitet"]["alternativer"] if a["navn"] in merged}
+    elif prev:                                                 # keep the last stability run
+        out["stabilitet"] = prev
+    # check of the shared model (alternative_model, 2026-12-20) against the edge study before the change: the cells
+    # in "kontroll_mot_forrige" in kantsone.json must be reproduced (difference in FS)
+    ref = cfg.get("kontroll_mot_forrige")
+    if ref and "stabilitet" in out and ref["alternativ"] in out["stabilitet"]:
+        cells = out["stabilitet"][ref["alternativ"]]
+        out["kontroll_mot_forrige"] = {"alternativ": ref["alternativ"], "kjort_med_stability_naa": bool(args.stability and (not args.only or ref["alternativ"] in args.only)),
+                                       "avvik": {c: {k: round(cells[c][k]["FS"] - v, 3) for k, v in ks.items()} for c, ks in ref["celler"].items() if c in cells}}
     (BASE / "kantsone_resultat.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("wrote", BASE / "kantsone_resultat.json")
     return 0
@@ -325,55 +452,23 @@ def _stab_job(args):
     import kjeller_skraaning as ksr
     alt, relief, fb, ci, clay, su, phase = args
     d = ksr.load_inputs(ksr.DATA)
-    if alt.get("fyll_phi"):                                   # sensitivity to the friction angle of the fill
-        d["lag"]["fyll"]["phi"] = alt["fyll_phi"]
-    var = next(v for v in ksr.strip_variants(d) if v["navn"] == d["vanger"]["plot_variant"])
     e = d["kanalkant"]
     case = d["vann"]["tilstander"][ci]
-    before = phase.startswith("for")
-    if phase == "for_psi2":                                   # today's building with the same use load as after
-        lr = json.loads((ksr.DATA.parent / d["laster"]["fil_laster"]).read_text(encoding="utf-8"))
-        r = d["_resolved"]
-        r["faser"]["for_psi2"] = {"kjeller": lr["kjeller"]["for_egenvekt_kPa"] + lr["kjeller"]["drift_nyttelast_vedvarende_psi2_kPa"],
-                                  "landkar_uten_vanger": lr["landkar"]["for_egenvekt_kPa"] + lr["landkar"]["drift_nyttelast_vedvarende_psi2_kPa"]
-                                  - r["vanger_kPa_i_landkaret"]}
-    t0 = np.array(d["terreng"]["punkter"], dtype=float)
-    vv = np.arange(32.2, 50.0, 0.1)
-    old = np.interp(vv, t0[:, 0], t0[:, 1])
-    stone = None if before else {"length": alt.get("plastring_m", 1.5), "thickness": 0.5, "phi": e["stein"]["phi"], "gamma": e["stein"]["gamma"]}
-    bm = alt.get("motfylling")
-    if bm:
-        top = np.where(vv <= bm["til_v"], -0.18, -0.18 - (vv - bm["til_v"]) / bm["helning"])
-        new = np.maximum(old, np.minimum(top, old + bm["hoyde_m"]))
-        d["terreng"]["punkter"] = [p for p in t0.tolist() if p[0] < 32.2] + [[float(a), float(b)] for a, b in zip(vv, new)] \
-            + [p for p in t0.tolist() if p[0] >= 50.0]
-        length = float(vv[new > old + 0.01].max() - 32.2)
-        dug = 32.2 + (length if bm["slam_graves_ut"] else alt["plastring_m"])
-        stone = {**stone, "length": length, "thickness": 0.0, "bottom": (vv, np.where(vv <= dug, old - 0.5, old))}
-    sec = ksr.Section(d, case, fb, *su, phase=phase, strips=var["strips"])
-    sec.with_tank = not before
-    boxes = [tuple(b) for b in alt.get("laster", [])]
-    if alt.get("trapperom"):
-        boxes.append(tuple(alt["trapperom"]))
-    if before or alt.get("uten_kantbjelke"):
-        bottom = None
-    else:
-        bottom = alt.get("barriere_bunn", -0.18 - alt.get("kantbjelke_m", 1.0))
-    edge = {"v_front": 32.2, "beam_width": alt.get("barriere_bredde_m", 0.5), "beam_bottom": bottom, "plate_v0": 21.6,
-            "plate_breaks": True, "load_to_front": True, "box": boxes or None, "stone": stone,
-            "piles": [tuple(x) for x in alt["peler"]] if alt.get("peler") else None,
-            "plate_relief": {"a": np.array([r["a_m"] for r in relief]), "q": np.array([r["q_r_kPa"] for r in relief])} if relief else None}
-    b = ksr.edge_search(ksr.EdgeModel(sec, edge), ksr.edge_circles(e["sok"]), 21.6, 31.7, 32.2 - e["lokalt_bak_kanten_m"]["v"])
+    # the same model as the global stability with measures (kjeller_skraaning.alternative_model, T197.84)
+    model = ksr.alternative_model(d, alt, case, fb, su, phase, relief=relief)
+    b = ksr.edge_search(model, ksr.edge_circles(e["sok"]), 21.6, 31.7, 32.2 - e["lokalt_bak_kanten_m"]["v"])
     return alt["navn"], phase, fb, clay, b
 
 
-def stability(cfg, variants, workers):
+def stability(cfg, variants, workers, only=None):
     from concurrent.futures import ProcessPoolExecutor
     sk = load(cfg["filer"]["skraaning"])
     L = sk["lag"]["leire"]
     clays = {n: (L["su_topp_kPa"][i], L["su_okning_kPa_per_m"][i]) for i, n in enumerate(("bløt", "middels", "fast"))}
     jobs = []
     for alt in cfg["stabilitet"]["alternativer"]:
+        if only and alt["navn"] not in only:
+            continue
         relief = None
         if alt.get("plata"):
             relief = variants[alt["plata"]]["avlastning"][alt.get("avlastning", "alle stivheter, nedbøyning begrenset")]

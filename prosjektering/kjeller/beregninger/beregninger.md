@@ -160,8 +160,8 @@ For plate som såle er lasten fra søylene i kjelleren og plata fordelt over hel
   - Grunnlaget forutsetter derfor at **gropa kan fylles ved springflo**. Arbeidet planlegges i nippperioder (13 tørre perioder på over 48 t mellom april og september 2027).
   - Renseskiktet av betong støpes tidlig, så bunnen tåler oversvømmelse.
   - Lensing er bare for restvann og regn.
-- **Støp av plata:** ca. 243 m³ (B: 347 × 0,70) tar 10–12 t med pumpe (20–25 m³/t gjennom 30–50 m rørledning, AN31), pluss glatting. Det brukes to pumper og leveranse fra to betongverk. XPS, membran og armering legges, og plata støpes, i samme nippperiode. XPS-en festes eller ballasteres så den ikke flyter opp hvis gropa fylles. Det kritiske er at vannet ikke kommer over overkant plate mens betongen er fersk. Gulvet (+1,70) ligger over all predikert vannstand. Ved stormflovarsel utsettes støpen.
-- **Heisgruben** (B: lav grube +0,35) står under vann 30–46 % av tiden. Den støpes for seg i fjæra, med lokal lensing eller en tett kassett.
+- **Støp av plata:** plata støpes i felt på 24–64 m³ (G-02), 1–3 t med én pumpe (20–25 m³/t gjennom 30–50 m rørledning, AN31), hvert i et tørt vindu, pluss glatting. XPS, membran og armering legges, og plata støpes, i samme nippperiode. XPS-en festes eller ballasteres så den ikke flyter opp hvis gropa fylles. Det kritiske er at vannet ikke kommer over overkant plate mens betongen er fersk. Gulvet (+1,70) ligger over all predikert vannstand. Ved stormflovarsel utsettes støpen.
+- **Heisgruben** (B: lav grube +0,35) står under vann 30–46 % av tiden. Den graves i tidevannsvinduet som tennene og støpes i ett med plata (`notat_heis.md`, valg 2).
 - **Plate og vegger (S18):** plata støpes først, deretter veggene. Det må gjøres før stormflosesongen, som regnes fra oktober. Karet sikres med flomåpninger (§ 1).
 
 ## 4. Støpetrykk mot natursteinsmuren (B2)
@@ -183,14 +183,14 @@ For plate som såle er lasten fra søylene i kjelleren og plata fordelt over hel
 - **Undergraving:** foten av tverrmuren er estimert til ca. +0,5 (AN81, 2026-12-10), under bunnen av gropa. Gropa undergraver den ikke. Grøfta for den siste tanna kan gjøre det (B15). Graving langs foten skjer i korte seksjoner med umiddelbar støp (G-02).
 - **Steinene som ble lagt langs foten** i høst (AN23), skal stabilisere muren. Om de skal fjernes, avgjøres med RIB.
 
-## 5. Innstrømning i gropa (C5, F4)
+## 5. Innstrømning i gropa, grunnbrudd og senking av grunnvannet mot naboene (C5, F4, G7, G8)
 
-**Metode:** Darcy (Q = k·i·A) langs hele omkretsen (81 m), gjennom to strømningsveier:
+**Metode for innstrømningen:** Darcy (Q = k·i·A) langs hele omkretsen (81 m), gjennom to strømningsveier:
 
 - gjennom og under murene: strømningslengde 3,1 m
 - opp gjennom bunnen i en 5 m bred sone langs murene: strømningslengde 5 m
 
-Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻³–10⁻² m/s, fordi tørrmur med hulrom og fyll av stein, tegl og koks er svært permeabelt (AN29, AN33).
+Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻³–10⁻² m/s, fordi tørrmur med hulrom og fyll av stein, tegl og koks er svært permeabelt (AN29, AN33). Grunnbruddet under er regnet med 10⁻⁴–3 · 10⁻², fordi lav permeabilitet gir størst gradient når gropa fylles.
 
 | Vannstand | A (bunn +1,10) | B (bunn +0,85) |
 |---|---|---|
@@ -203,29 +203,132 @@ Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻
 - **Grunnvannet (2026-12-07, `notat_grunnvann.md`):** innstrømningen er regnet med vannstanden i sjøen mot bunnen av gropa. Modellen for grunnvannet viser at grunnvannet i gropa er dempet og forsinket, så innstrømningen er trolig mindre. Med høy permeabilitet følger grunnvannet sjøen nær muren, og konklusjonen under står.
 - Gropa kan ikke holdes tørr ved springflo med vanlig lensing, siden innstrømningen er 0,1–1 m³/s.
 - Grunnlaget forutsetter derfor arbeid i nippperioder og at gropa kan fylles ved springflo (§ 3).
-- Lensepumpene dimensjoneres for å tømme gropa etter flo (ca. 30–50 l/s, slik at det tar noen timer) og for restvann, ikke for å holde gropa tørr mot springflo.
+- Lensepumpene er for å tømme gropa etter flo og for restvann, ikke for å holde gropa tørr mot springflo. Raten er satt fast til 15 l/s (revidert 2026-12-20, sedimenteringen i A-01). Gropa tømmer seg ellers selv gjennom murene når sjøen faller.
 - Alternativet er tetting av murene (injeksjon) eller spunt. Det er dyrt og berører muren og massene utenfor, som Riksantikvaren skal vurdere.
-- Lensevann fra fyll med koks og kull kan inneholde PAH og partikler. Det trengs sedimentering og påslippstillatelse (G9).
+- Lensevann fra fyll med koks og kull kan inneholde PAH og partikler. Hvor det slippes ut, og hvordan det renses, står i A-01 (G9).
+
+### Grunnbrudd og utvasking (G7, 2026-12-20, revidert etter kontrollen og etter heisvalget samme dag)
+
+Regnet med `scripts/kjeller_grunnbrudd_nabo.py`. Inndataene står med kilde i scriptet og gjentas i resultatet `grunnbrudd_nabo.json`. Scriptet bruker modellen for grunnvannet (`notat_grunnvann.md`, `kjeller_grunnvann.py`) og Kartverkets prognose for april–september 2027 i `temp/kartverket/`. Prognosen hentes med curl-kommandoen i innledningen, og scriptet stopper med en feilmelding hvis den mangler.
+
+**Grunnlaget og reserven:** grunnlaget bygger på lav grube for heisen. Bunnen av utgravingen er +0,35, og gruben graves og støpes tørt i tidevannsvinduet som tennene, i ett med plata og uten spunt (`notat_heis.md`, valg 1 og 2). Vanlig grube (bunn −0,35) i tett spuntkasse er reserve, og gjelder bare hvis lav grube ikke tillates. Reserven er regnet for seg og er merket «Reserve» under.
+
+**Metode:**
+- **Hydraulisk grunnbrudd:** den lokale gradienten der vannet går ut, mot kritisk gradient γ′/γw. Fyllet har koks og kull, så romvekten er regnet med 16, 17 og 19 kN/m³. Det gir kritisk gradient 0,6, 0,7 og 0,9, og tillatt gradient 0,40, 0,47 og 0,60 med faktor 1,35 på strømningskraften og 0,9 på vekten.
+- **Utvasking av finstoff:** tørrmuren har åpne fuger uten filter, og fyllet er trolig sprangsortert. Grensen er lokal gradient 0,2. Den lokale gradienten ved foten av en mur eller i hjørnet av en grøft er to ganger gjennomsnittet over strømningsveien, og den korteste veien er ca. 1 m (AN155).
+- **Gropa som fylles og tømmes med tidevannet:** gropa er åpent vann på 347 m², koblet gjennom murene og bunnsonen (som over) til vannet utenfor hver vegg. Utenfor muren mot nord står sjøen når floa går inn under brygga. Utenfor langveggene og sydveggen står grunnvannet fra modellen. Permeabiliteten er regnet fra 10⁻⁴ til 3 · 10⁻² m/s. Åpent vann tar 4–10 ganger mer vann per meter stigning enn fyllet gjorde (1/Sy).
+
+**Grunnlaget:**
+
+| Fase | Resultat | Holder |
+|---|---|---|
+| Gropa fylles og tømmes uten lensing | Det største hodet innover er 0,20–0,73 m, gjennom muren mot nord når sjøen stiger. Det er størst ved lav permeabilitet, der gropa henger etter. Gjennom langveggene og sydveggen er det høyst 0,12 m. Lokal gradient 0,13–0,47. Utvasking uten filter: utnyttelse 0,7–2,3. Grunnbrudd: 0,2–1,2 (1,17 ved k 10⁻⁴ og romvekt 16) | Med fiberduk og filterlag mot murene (under) |
+| Gropa lenset med 15 l/s | Ved k 10⁻⁴ kan pumpa holde et hode på 1,3 m (utnyttelse mot grunnbrudd 2,1). Ved k 10⁻³ og over er hodet høyst 0,18 m | Bare med startnivå: pumpa startes først når peilerørene utenfor står under ca. +0,96. Da er hodet høyst 0,31 m, uansett permeabilitet |
+| Grøftene for tennene og seksjonene for understøpingen, bunn +0,10, ved murene, under lensing | Tillatt hode 0,20–0,30 m mot grunnbrudd og 0,10 m mot utvasking uten filter | Ja, når grøfta lenses bare mens peilerøret utenfor står under ca. 0,0 |
+| Åpen grøft eller seksjon ved muren når gropa fylles (runde 2 i kontrollen) | Hodet fra gropa virker over ca. 1 m strømningsvei under foten. Lokal gradient 0,41–1,45, og 0,44–2,15 med værtillegg 0,4 m. Utnyttelse mot grunnbrudd opptil 3,6 (5,4 med vær). Fylt med pukk trengs 0,01–1,43 m fylling (opptil 2,38 m med vær) mot 0,75 m dybde | Nei, verken åpen eller bare fylt med pukk ved lav permeabilitet. Grøfta må være støpt før vannet utenfor når bunnen av gropa, eller gropa fylles fra kanalen før floa (under) |
+| Lav heisgrube, bunn +0,35, midt i gropa | Samme grenser som grøftene. Lensenivået +0,15 er 0,39 m over det laveste naturlige grunnvannet. Ca. 1 m³ per lensing pluss tilsiget | Ja, når gruben lenses bare mens peilerørene står under ca. +0,25. Det er de tørre vinduene den alt er planlagt i |
+
+**Vurdering for grunnlaget:**
+- **Det som styrer, er en åpen grøft eller seksjon ved muren når gropa fylles, og deretter utvasking gjennom muren mot nord når gropa fyller og tømmer seg selv.** Grøftene skal derfor aldri stå åpne over en flo: en grøft eller seksjon ved muren støpes i det samme tørre vinduet den graves i, før vannet utenfor når bunnen av gropa (+0,85). Rekker den ikke å bli støpt, fylles den med filter og pukk, og gropa fylles fra kanalen før floa, så hodet over muren ikke oppstår. Grøftene er den dypeste gravingen. Den lave gruben (+0,35) ligger 0,25 m høyere og ca. 2,4 m fra langveggen, og den styrer ikke.
+- Grensen for utvasking overskrides når gropa fyller seg, uansett hvordan det lenses. Tiltaket må derfor virke uavhengig av permeabiliteten: fiberduk mot innsiden av alle murene og ca. 1 m ut på bunnen langs foten. Duken og pukken legges parti for parti i det samme tørre vinduet som partiet langs muren graves. I grøftene og seksjonene legges de i bunnen og mot muren før støpen. Over duken langs foten legges renseskiktet eller minst 0,1 m filterlag av pukk. Laget holder grunnbruddet under grensen ved astronomisk tidevann også ved k 10⁻⁴ og romvekt 16 (krever 0,09 m). Med værtillegg 0,4 m blir hodet opptil 1,07 m, og laget måtte vært 0,40 m. Det går inn i sonen for plata. Derfor fylles gropa fra kanalen før floa når Kartverkets vannstandsvarsel ligger mer enn 0,1 m over tidevannet. Det samme gjelder ved hvert høyvann over +0,85 hvis bunnfasen havner i stormflosesongen (fra oktober). Volumene av lensevann er regnet med værtillegg, fordi de skal dekke det som faktisk pumpes. Duken blir stående bak den tapte forskalingen.
+- Startnivåene for lensing leses i peilerørene i fyllet utenfor hver vegg (under), ikke på sjøen.
+- Stormflo mens bunnen står åpen er ikke regnet. Bunnfasen ligger før stormflosesongen (S18). Ved stormflovarsel stanses lensingen, og gropa får fylles.
+- Det trengs verken tetting av murene eller spunt.
+
+**Reserve: vanlig grube (bunn −0,35) i tett spuntkasse.** Gjelder bare hvis lav grube ikke tillates.
+
+| Fase | Resultat | Holder |
+|---|---|---|
+| Tett kasse | Et vannførende lag under leira må ligge under ca. −3,0 med vann til toppen av kassen (+1,0), og under ca. −4,3 hvis kassen føres høyere. Bunnoppressing: sikkerhet 3,2 | Ja, med fotkoten under |
+| Kassen ikke tett | Utnyttelse mot grunnbrudd 0,6–1,4 og mot utvasking 1,3–3,3. Innstrømning 2,5–180 l/s | Nei |
+| Gruben støpt, plata ikke | Tom grube holder til vannet utenfor står på +1,81. Ved høyeste astronomiske tidevann er utnyttelsen 0,95, og med værtillegg (+2,11) 1,14. Fylt over toppen er den 0,78 og 0,93 ved +3,20 | Ja, når gruben ikke holdes tom med vann over ca. +1,5 utenfor og ikke lukkes før plata er støpt |
+
+Fot og stabilitet for spunten (`a3_heisgrube_tett.spuntfot`). Sikkerheten er regnet på styrken (tan φ og su), med søylene B-7 og C-7 som stripelast (AN156):
+
+| Overkant leire | Fot kreves | Nåler fra +1,0 | Én ramme, søylene står på | Én ramme, uten søylelast | To rammer, søylene avlastet |
+|---|---|---|---|---|---|
+| −0,5 | −2,9 | 3,9 m | 0,75–1,09 | 1,91 | 2,18 |
+| −1,5 | −2,9 | 3,9 m | 0,59–0,85 | 1,47 | 1,77 |
+| −2,0 | −3,0 | 4,0 m | 0,57–0,80 | 1,35 | 1,61 |
+| −2,5 | −3,5 | 4,5 m | 0,69–0,93 | 1,43 | 1,64 |
+| −3,0 | −4,0 | 5,0 m | 0,81–1,07 | 1,55 | 1,73 |
+
+**Krav til reserven:**
+- Foten står minst 1 m inn i leira og ned til koten løftet krever.
+- Kassen har to rammer (+0,85 og ca. −0,2), og søylene B-7 og C-7 avlastes mens kassen står. Fundamentkanten står ca. 0,1 m fra spunten. Med søylelasten på blir stiverkraften 86–196 kN/m og sikkerheten under 1,1. Avlastet blir sikkerheten 1,6–2,2 og stiverkraften 18–27 kN/m.
+- Kassen lenses ikke med vann over toppen utenfor, men fylles kontrollert. Den lenses høyst ca. 4 uker.
+- Gruben holdes ikke tom med vann over ca. +1,5 utenfor.
+- En CPTU i gruben går minst 3 m inn i leira og minst til −5,0 før reserven velges. Står foten i fyllet, holder kassen ikke.
+
+### Senking av grunnvannet mot naboene (G8, 2026-12-20, revidert etter kontrollen og etter heisvalget)
+
+**Metode:**
+- **Det naturlige spennet:** det laveste grunnvannet i gropa i modellen er −0,24 til −1,69 (det minst dype −0,24), og middelvannet i prognosen er −0,13.
+- **Gropa, grøftene og den lave gruben:** senkingen sprer seg fra kanten av gropa (endimensjonal diffusjon) i én lenseperiode på 6 t.
+- **Reserven:** kassen er regnet som en brønn med en speilbrønn for randen der sjøen holder vannstanden, stasjonært (0,3–25 t til nær stasjonær tilstand). Avstanden til Fjordgata 32 (yttersiden av muren) er 4,3 m fra midten av kassen, som er brukt i formelen, og ca. 2,6 m fra spuntveggen. Til Fjordgata 28 er den 13,9 og 12,1 m. Tett kasse: lekkasjen 0,1–2 l/s pumpes ut (AN157). Setningen er regnet med γw · Δh i fyllet (M 20 MPa) og i leira (M 1–5 MPa, cv 1–10 m²/år, AN159), over alle randene og hodetilfellene.
+
+| Fase | Lavest lensenivå | Senking ved naboene | Varighet | Setning ved Fjordgata 32 |
+|---|---|---|---|---|
+| Gropa (grunnlaget) | +0,65 | Høyst hodet ved startnivået, 0,31 m. 87–99 % av det når 3 m ut | Timer, etter flo | Ingen av betydning: nivået er over det laveste som skjer naturlig |
+| Grøftene og den lave gruben (grunnlaget) | −0,10 og +0,15 | Høyst 0,10 m, lokalt | Timer, ved lavvann | Som over |
+| Reserve, tett kasse | −0,55 inne i kassen | Fjordgata 32: 0,001–0,37 m. Fjordgata 28: høyst 0,19 m. Med lekkasje under 0,5 l/s: høyst 0,09 m og 0,05 m | 2–4 uker | 0–4 mm, høyst ca. 1 mm med lekkasje under 0,5 l/s |
+| Reserve, kassen ikke tett | −0,55 inne i kassen | Fjordgata 32: middelnivået senkes 0,28–0,31 m, og 1,04–1,15 m når vannet utenfor står ved toppen av kassen. Fjordgata 28: 0,11–0,59 m | 2–4 uker | 0,4–3,4 mm med senket middelnivå, opptil 12,5 mm med hodet mot toppen av kassen. Over stansgrensen på 10 mm |
+
+**Vurdering:**
+- I grunnlaget lenses det aldri under det laveste grunnvannet som skjer naturlig, og lensingen varer timer. Det gir ingen setning av betydning, og tømmeret hos naboene får ikke luft det ikke får i dag.
+- Det ferdige karet er tett og har ingen drenering rundt seg, så det blir ingen varig senking.
+- I reserven er det lensingen av kassen i uker som gir senking. Tett kasse med målt lekkasje under 0,5 l/s gir under 0,1 m og høyst ca. 1 mm setning. Kassen som ikke er tett, forkastes.
+- Nivået på tømmerfundamentene hos naboene er ukjent. Vurderingen bygger derfor på at lensingen holdes over det naturlige minimumet, målt i peilerørene.
+
+### Alternativer og valg (G7 og G8, 2026-12-20, revidert etter kontrollen og etter heisvalget)
+
+| Valg | Alternativene | Valgt og hvorfor |
+|---|---|---|
+| Utvasking når gropa fylles og tømmes | Fiberduk og filterlag mot murene. Kontrollert fylling av gropa fra kanalen før hver flo. Tetting av murene. | **Fiberduk mot innsiden av alle murene og ca. 1 m ut langs foten, med renseskikt eller minst 0,1 m pukk over.** Den virker uansett permeabilitet og uten at noen må handle ved hver flo. Fylling fra kanalen krever pumping ved hvert høyvann og et nytt vanninntak, og den svikter hvis strømmen går. Tetting berører muren, som Riksantikvaren skal vurdere. |
+| Lensing av gropa | Holde gropa tørr mot flo. Lense etter flo fra et startnivå. Ikke lense. | **Lense etter flo med fast rate 15 l/s, først når peilerørene utenfor står under ca. +0,96.** Å holde gropa tørr er umulig. Startnivået begrenser hodet uansett permeabilitet. |
+| Grøftene, seksjonene og den lave gruben | Lense mot stigende vann. Tørre vinduer. Grøfta fylt med pukk over floa. | **Tørre vinduer, med lensing bare mens peilerøret utenfor står under ca. 0,0 (grøftene og seksjonene) eller +0,25 (gruben). En grøft ved muren støpes før neste flo når bunnen av gropa, eller gropa fylles fra kanalen.** Pukk alene holder ikke ved lav permeabilitet (krever opptil 1,4 m). |
+| Vær over tidevannet | Tykkere filterlag (0,40 m). Fylling av gropa fra kanalen ved varslet oppstuving. | **Fylling fra kanalen når varselet ligger mer enn 0,1 m over tidevannet, og ved hvert høyvann over +0,85 i stormflosesongen.** Et tykkere lag går inn i sonen for plata. Fyllingen trengs bare noen ganger. |
+| Heisgruben | Lav grube tørt, i ett med plata. Vanlig grube i tett spuntkasse. | **Lav grube** (`notat_heis.md`, valg 1 og 2). Den krever ingen spunt, ingen lang lensing og ingen senking ved naboen. Reserven har kravene over. |
+| Referansen for grunnvannet | Ett referanserør utenfor påvirkningen. Regresjon mot sjøen. | **Regresjon mot Kartverkets målte vannstand i Trondheim, med et referanserør ca. 40 m bort i bryggerekka hvis en nabo tillater det.** Ingen rør på tomta står utenfor påvirkningen, fordi lensingen av gropa når 20 m ut. |
+| Reserven: toppen av kassen og gruben før plata | Kasse til ca. +2,0. Ca. +1,0 med kontrollert fylling. Holde gruben tom. La den fylles. | **Ca. +1,0, med kontrollert fylling, og gruben fylles når vannet utenfor står over ca. +1,5.** En høyere kasse krever tett lag under ca. −4,3. |
+| Reserven: lensetiden i kassen | Ubegrenset. Høyst ca. 4 uker. | **Høyst ca. 4 uker** (AN158). Varer den lenger, regnes setningen på nytt med den målte senkingen. |
+
+**Overvåking og grenseverdier i grunnlaget** (grunnlagets forslag, kontrollplanen for geoteknikk avgjør, se KG19):
+- **Peilerør med logger i fyllet utenfor hver vegg:** ved langveggen mot Fjordgata 32, ved langveggen mot Fjordgata 28, i landkaret utenfor muren mot nord og ved sydveggen. Rørene utenfor langveggene står i fyllet under nabobyggene. Det krever lov fra naboen, eller rør som bores skrått gjennom muren fra innsiden (det berører muren, som Riksantikvaren skal vurdere). Startnivåene for lensing leses bare her, rør for rør for den veggen det lenses ved. For den lave gruben gjelder røret mot Fjordgata 32 og røret mot nord.
+- **Nullmåling:** minst én hel springflo–nippflo-syklus (ca. 2 uker) før lensingen starter, i alle rørene, samtidig med Kartverkets målte vannstand. For hvert rør lages en regresjon mot sjøen (forsinkelse og demping). Den gir forventet nivå under arbeidet og spredningen σ. Det laveste nivået i nullmålingen, regnet om til den laveste fjæra i perioden, er rørets naturlige minimum.
+- **Grunnvannet hos naboene:**
+  - Varsel når røret står lavere enn forventet med mer enn 0,15 m eller 3σ, det største av dem, men høyst 0,25 m, i snitt over 12 t. Blir σ over ca. 0,08 m, forbedres regresjonen (vind og lufttrykk) før arbeidet starter.
+  - Tiltak når røret står under sitt naturlige minimum, uansett årsak. Da stanses lensingen som pågår.
+  - Lensingen logges med tid og sted, så et avvik kan knyttes til riktig lensing.
+- **Setning hos naboene:** samme punkter og grenser som for understøpingen (`notat_natursteinsmur.md`). Varsel ved ca. 5 mm, stans ved ca. 10 mm.
+- **Utvasking:** synlig sand eller økende slam i sedimenteringen fra én grøft eller seksjon betyr at duken eller filteret ikke virker der. Lensingen der stanses, og duken utbedres før den startes igjen.
+
+**I tillegg bare ved reserven:**
+- CPTU i gruben, minst 3 m inn i leira og minst til −5,0.
+- Lekkasjen i kassen måles én gang i døgnet som stigning med pumpa stanset i 30 minutter. 0,5 l/s gir 0,15 m/t og 2 l/s 0,61 m/t. Varsel over 0,15 m/t, tiltak over 0,6 m/t. Vannmåleren på pumpa er bare en kontroll, fordi hver ny tømming etter en fylling over toppen gir ca. 18 m³.
+- Tiltak når røret mot Fjordgata 32 står mer enn 0,3 m under forventet over 24 t. Da stanses lensingen av kassen og låsene tettes, eller kassen gis opp.
+
+**Ikke undersøkt i grunnlaget:** prøveboringen i gruben utgår. Lagdelingen rett under gruben, hvor leira begynner der, og om det finnes vannførende lag eller stein og tømmer under +0,35, er derfor ikke undersøkt på stedet. For lav grube betyr det lite: det er minst ca. 0,85 m fyll under bunnen (leira fra ca. −0,5 eller dypere, AN74), gruben lenses bare med et hode på høyst 0,10 m, og trykksonderingen i det samlede opplegget (`notat_plassering_provehull.md`) gir lagdelingen i gropa. Det betyr mye for reserven, som derfor krever CPTU i gruben.
 
 **Spørsmål som trenger data fra stedet (S14b), og hvor dataene kan hentes:**
 
 | Nr. | Spørsmål | Datakilde |
 |---|---|---|
-| G1 | Hvor permeable er fyllmassene og massene under? | Ingen nye data. Modellen for grunnvannet bruker k 10⁻³–10⁻² m/s (AN29), og resultatet er følsomt for k (`notat_grunnvann.md`). Kornfordeling av prøver fra dungen (fyllittskifer, koks, kull, tegl: e-post 14.11, statusmøte 24.11). Senere: prøvegrop og infiltrasjonsforsøk. |
+| G1 | Hvor permeable er fyllmassene og massene under? | Ingen nye data. Modellen for grunnvannet bruker k 10⁻³–10⁻² m/s (AN29), og resultatet er følsomt for k (`notat_grunnvann.md`). Grunnbruddet (over) er regnet med 10⁻⁴–3 · 10⁻². Kornfordeling av prøver fra dungen (fyllittskifer, koks, kull, tegl: e-post 14.11, statusmøte 24.11). Senere: prøvegrop og infiltrasjonsforsøk. |
 | G2 | Følger grunnvannet i gropa sjøen, og med hvor stor forsinkelse? | **Regnet 2026-12-07 (`notat_grunnvann.md`):** dempet og forsinket, 30–77 % av tidevannet ved muren, 0,5–2,3 t forsinket. Bilder av vann under brygga ved flo (e-post 27.10 og 29.10, og Ole Mortens bilder ved stormflo, e-post 05.11). Kontroll: vannloggen fra prøvehullet eller peilerør gjennom ett springflodøgn. |
 | G3 | Hvor dypt står natursteinsmuren og langveggene, og på hva? | Bilder (`bilder/202611*`), kontrollmål når arbeidet er tillatt (S26) |
 | G4 | Hvilke søyler går dypere enn bunnen? | Kristian (statusmøte 24.11, ikke skriftlig). Posisjonene er nå kjent fra Ole Mortens oppmåling (K135, AN67), dybden ikke. Fotorunden med søyle-ID skal gi hva hver søyle står på. |
 | G5 | Lagdeling og bæreevne under +1,0 | Delvis avklart 2026-12-03 fra kilder (K131–K133, AN65): sandig, grusig fyllmasse med tegl og trerester til minst +0,1 ved Jernbanebrua (31 m unna), friksjonsmasser ned til ca. kote 0 til −3 langs bryggerekken, deretter silt med overgang til leire. Ingen berg til −15,7. Bæreevnen er regnet 2026-12-04 (`notat_baereevne.md`, AN72): plata har minst ca. 150 kPa. Setning i leirlaget (grovt 20–70 mm) er det som er usikkert. |
 | G6 | Saltinnhold i grunnvannet | Avgjør lite, siden XS3 velges uansett |
-| G7 | Hydraulisk grunnbrudd og utvasking av finstoff under murene og nabofundamentene (gradient ca. 1 lokalt) | Ingen kilde. Geotekniker. |
-| G8 | Senking av grunnvannet mot tømmerfundamentene til nabobryggene | Ingen kilde. Begrenses ved å arbeide i nipp uten lensing mot flo. |
-| G9 | Påslipp av lensevann fra forurenset fyll (PAH) | Miljøprøvene (S22), kommunen |
+| G7 | Hydraulisk grunnbrudd og utvasking av finstoff under murene og nabofundamentene | **Regnet 2026-12-20 (over, revidert etter kontrollen):** holder med fiberduk og filterlag mot murene og startnivåer for lensing lest i peilerør. Den lave heisgruben graves tørt og styrer ikke. Reserven (vanlig grube i spuntkasse) har egne krav. Kontroll: overvåkingen og kontrollplanen for geoteknikk, og ved reserven trykksondering (CPTU) i gruben. |
+| G8 | Senking av grunnvannet mot tømmerfundamentene til nabobryggene | **Regnet 2026-12-20 (over):** innenfor det naturlige spennet i grunnlaget (gropa, grøftene og den lave gruben). Reserven: under 0,1 m med tett kasse. Kontroll: peilerørene ved naboene. |
+| G9 | Påslipp av lensevann fra forurenset fyll (PAH) | **Avklart 2026-12-20:** til kanalen etter sedimentering, filter og pH-justering, i tiltaksplanen for forurenset grunn (A-01). Miljøprøvene (S22) avgjør om det trengs mer rensing. |
 
 ## 6. Eksponeringsklasse, kloridklasse og tetthet (B5, B12)
 
 | Del | Miljø | Klasse |
 |---|---|---|
-| Bunnplate og yttervegger mot grunn og mur | Tidevannssone, saltvann | XS3, B45 M40 Cl 0,10 (ISY 05.12, 05.14) |
+| Bunnplate og yttervegger mot grunn og mur | Tidevannssone, saltvann | XS3, B45 MF40 Cl 0,10 (ISY 05.14, 05.16, 05.18) |
 | Delevegger inne | Innvendig | Samme resept som plata. Én resept for hele kjelleren (ISY har XC1 i 05.9 og Cl 1,0 i 05.17, B5). |
 
 - **Overdekning:** ca. 60 mm (nominell) i XS3 (AN50). Fastsettes av RIB.

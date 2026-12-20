@@ -71,7 +71,7 @@ Det er ingen overliggende masse ved siden av fundamentet (p′ = 0), fordi plata
   | Midt i landkaret | 29–70 mm | 39–95 mm | 69–167 mm |
   | Landkaret ved kanalen | 19–46 mm | 26–62 mm | 45–107 mm |
 
-  Tabellen gjelder plata i landkaret med kantbjelken mot kanalen (ca. 1 210 kN, uten kantsonen) og trappegangen med 792 kN, smurt ut over landkaret (lastkjeden kjørt 2026-12-20). Kantsonen fra 2026-12-19 er fjernet, og pelene ved kanalkanten er ikke med i setningen. Den lokale setningen under trappegangen står i `notat_heis.md`.
+  Tabellen gjelder plata i landkaret med kantbjelken mot kanalen (ca. 1 210 kN, uten kantsonen) og trappegangen med 792 kN (hele trapperommet fra v 24,12. Tallet beholdes bevisst: kassen er 682 kN og stripen ca. 110 kN som en del av karet, så summen er den samme, og det skal ikke rettes til 682), smurt ut over landkaret (lastkjeden kjørt 2026-12-20). Kantsonen fra 2026-12-19 er fjernet, og pelene ved kanalkanten er ikke med i setningen. Den lokale setningen under trappegangen står i `notat_heis.md`.
 
   Spennet i tabellen er M 2–5 MPa, med laggrensen på −1,5 og leira ned til −15. Med alle variantene av laggrensen og hvor dypt leira går, er spennet med faktisk last 11–57 mm midt i karet og 18–89 mm midt i landkaret (`setning_resultat.json`).
 

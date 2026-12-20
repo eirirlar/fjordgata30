@@ -1,0 +1,4019 @@
+{
+ "_om": "Midlertidig oppstempling av søylene i kjelleren (G-02, 2026-12-20, revidert etter kontrollen). Laget av scripts/kjeller_oppstempling.py. Inndata med kilde gjentas under «inndata».",
+ "inndata": {
+  "files": {
+   "columns": "prosjektering/kjeller/tegninger/tegninger_grunnlag.json (soyle_id, tenner)",
+   "loads": "prosjektering/kjeller/beregninger/laster_resultat.json (kjeller.for_egenvekt_kPa)",
+   "soil": "prosjektering/kjeller/beregninger/baereevne.json (sett, materialkoeffisient)",
+   "foundations": "prosjektering/kjeller/beregninger/soyler_maal_resultat.json (maalte: plan_m, bunn)"
+  },
+  "loads": {
+   "construction_load_kPa": {
+    "v": 2.0,
+    "kilde": "AN164 og kontraktskravet i G-02: høyst 1,0 kPa i høyst to etasjer samtidig, ingen lagring. Bygget er tømt (soyler_lastvei_resultat.json, byggefase_tomt_bygg)."
+   },
+   "snow_kPa": {
+    "v": 2.8,
+    "kilde": "Beregninger § 2 (RIB 10.02.2026). Tatt med fordi arbeidet kan gli inn i vinteren."
+   },
+   "psi0": {
+    "v": {
+     "construction": 1.0,
+     "snow": 0.7
+    },
+    "kilde": "NS-EN 1990 tabell NA.A1(1) (snø) og byggeplasslast med ψ0 = 1,0 (K195, AN164)"
+   },
+   "factors": {
+    "v": {
+     "G_610a": 1.35,
+     "G_610b": 1.2,
+     "Q": 1.5
+    },
+    "kilde": "NS-EN 1990 NA, likning 6.10a og 6.10b (K195)"
+   },
+   "jack_window": {
+    "v": 1.15,
+    "kilde": "G-02: jekkraften per søyle stanses ved 1,15 × beregnet egenvekt, og beregnet egenvekt settes til minst min_jack_kN"
+   },
+   "min_jack_kN": {
+    "v": 20.0,
+    "kilde": "G-02: minstelast for søyler med lite eller intet beregnet lastareal (langs murlinja og i veggene)"
+   }
+  },
+  "geometry": {
+   "walls": {
+    "v": {
+     "south_v": 0.45,
+     "west_u": 0.3,
+     "east_u": 17.35,
+     "quay_wall_inner_v": 19.45
+    },
+    "kilde": "G-01 (graveavgrensning), notat_natursteinsmur.md (tverrmuren v 19,45–21,6)"
+   },
+   "extension": {
+    "v": {
+     "u": [
+      12.09,
+      17.35
+     ],
+     "v": [
+      19.45,
+      23.92
+     ]
+    },
+    "kilde": "tegninger_grunnlag.json, utvidelse_vegger (innsiden av veggene i E–G)"
+   },
+   "levels": {
+    "v": {
+     "underside_beams": 4.1,
+     "slab_top": 1.7,
+     "pit_bottom": 0.85,
+     "ground_today": 1.6,
+     "teeth_bottom": 0.1,
+     "quay_wall_top": 2.9
+    },
+    "kilde": "AN1 (underkant bjelker), E-25 (gulv), G-01 (bunn grop), notat_gravedybde_koter.md (dagens nivå +1,60 fra v ca. 3–4), K-103 (tennene til +0,10), beregninger § 4 (murtopp)"
+   },
+   "band_rule": {
+    "v": "Sørkanten av et felt ligger 1,0–1,535 m sør for senteret av den sørligste tanna i feltet (valgt 1,30 m). Da står grøfta minst ca. 1,75 m fra putene, og neste tann ligger helt i neste felt.",
+    "kilde": "G-02, revidert etter kontrollen 2026-12-20"
+   },
+   "bands": {
+    "v": [
+     {
+      "id": "B4",
+      "v": [
+       16.7,
+       19.45
+      ],
+      "north_support": "quay_wall_top",
+      "north_v": 20.05
+     },
+     {
+      "id": "B3",
+      "v": [
+       13.13,
+       16.7
+      ],
+      "north_support": "slab_B4",
+      "north_v": 17.2
+     }
+    ],
+    "kilde": "G-02: B4 og B3 bæres av bjelker på to opplegg med pute i sør. B4 har bare toppen av tverrmuren i nord. B3 kan ikke krage ut fra B4, fordi B4 er for smal og lett til å ta strekkforankringene (ca. 1 200 kN mot ca. 820 kN egenvekt). Grensene etter band_rule (tann 18,00 og 14,43)."
+   },
+   "cantilevers": {
+    "v": [
+     {
+      "id": "B2",
+      "v": [
+       7.775,
+       13.13
+      ],
+      "slab": "B3",
+      "fulcrum_v": 13.53,
+      "anchor_v": 17.3,
+      "anchor_slab": "B4",
+      "trench_north_edge_v": 12.895,
+      "chain": [
+       "B3",
+       "B4"
+      ],
+      "slab_cols": [
+       "B3",
+       "B4"
+      ]
+     },
+     {
+      "id": "B1",
+      "v": [
+       5.76,
+       7.775
+      ],
+      "slab": "B2",
+      "fulcrum_v": 8.175,
+      "anchor_v": 11.675,
+      "anchor_slab": "B2",
+      "trench_north_edge_v": 7.54,
+      "chain": [
+       "B2"
+      ],
+      "slab_cols": [
+       "B2"
+      ]
+     },
+     {
+      "id": "Bermen (akse 9)",
+      "v": [
+       0.45,
+       5.76
+      ],
+      "slab": "B1",
+      "fulcrum_v": 6.16,
+      "anchor_v": 9.66,
+      "anchor_slab": "B2",
+      "trench_north_edge_v": 5.755,
+      "chain": [
+       "B1",
+       "B2"
+      ],
+      "slab_cols": [
+       "B1",
+       "B2"
+      ]
+     }
+    ],
+    "kilde": "G-02: grensene etter band_rule (tann 14,43 og 9,075, og nordkanten av tann 3). Vippepunktet 0,4 m inn på plata i forrige felt. Forankringen i B2 er flyttet fra v 17,03 til 17,30, 0,6 m inn i B4 fra skjøten mot B3 (kontrollen, runde 2). B1 og bermen: 3,5 m bak vippepunktet, minst 1,4 m fra en skjøt. trench_north_edge_v er nordkanten av den nærmeste tanngrøfta sør for plata med vippepunktene (tann 12,645, 7,29 og 5,505)."
+   },
+   "band_slabs": {
+    "v": {
+     "B1": [
+      5.76,
+      7.775
+     ],
+     "B2": [
+      7.775,
+      13.13
+     ],
+     "B3": [
+      13.13,
+      16.7
+     ],
+     "B4": [
+      16.7,
+      19.45
+     ]
+    },
+    "kilde": "G-02, «Feltene». Søylene med ny fot på plata i feltet regnes med (v inntil 19,45)."
+   },
+   "pad_edge_clearance_m": {
+    "v": 0.75,
+    "kilde": "G-02: puta står utenfor linja 1:1 fra bunnen av den forbaute feltkanten (0,75 m høy)"
+   },
+   "foundation_clearance_m": {
+    "v": 0.5,
+    "kilde": "G-02: en pute står minst 0,5 m fra kanten av et gammelt fundament som fortsatt bærer"
+   },
+   "min_pad_window_m": {
+    "v": 0.8,
+    "kilde": "Skjønn: smaleste pute på tvers av bjelken"
+   },
+   "max_pad_length_m": {
+    "v": 3.0,
+    "kilde": "Skjønn: lengste pute langs søylerekka (på tvers av bjelken)"
+   },
+   "unmeasured_foundation": {
+    "v": {
+     "plan_m": 0.76,
+     "bunn": 0.7
+    },
+    "kilde": "soyler_maal_resultat.json, ikke_maalt_estimat (plan 0,58 m², bunn ca. +0,6–1,0)"
+   },
+   "crosshead_jack_shims_m": {
+    "v": 0.2,
+    "kilde": "G-02: tverrstykke, flatjekk eller lastcelle og kiler mellom bjelken og drageren"
+   },
+   "pad_thickness_m": {
+    "v": 0.15,
+    "kilde": "Skjønn: puta av betong eller stålplate med treunderlag"
+   },
+   "tooth_half_width_m": {
+    "v": 0.25,
+    "kilde": "K-103, tennene 0,5 m brede"
+   }
+  },
+  "steel": {
+   "fy_MPa": {
+    "v": 355,
+    "kilde": "S355"
+   },
+   "gamma_M0": {
+    "v": 1.05,
+    "kilde": "NS-EN 1993-1-1 NA (K196)"
+   },
+   "gamma_M1": {
+    "v": 1.05,
+    "kilde": "NS-EN 1993-1-1 NA (K196)"
+   },
+   "E_MPa": {
+    "v": 210000,
+    "kilde": "NS-EN 1993-1-1 (K196)"
+   },
+   "chi_LT": {
+    "v": 0.8,
+    "kilde": "Skjønn: overflensen ligger an mot tverrstykkene og drageren, men er ikke holdt sammenhengende"
+   },
+   "variable_deflection_limit_mm": {
+    "v": 7.0,
+    "kilde": "G-02: nedbøyning fra byggeplasslast og snø høyst 1/500 av avstanden mellom søylene langs drageren (ca. 3,5 m, 7 mm). Egenvekten tas ut ved jekking. Overvåkingen måles mot forventet nedbøyning for lasten som står på."
+   },
+   "uneven_share": {
+    "v": 0.6,
+    "kilde": "Skjønn: hver av de to bjelkene i et par regnes for 60 % av lasten"
+   },
+   "prop_buckling_alpha": {
+    "v": 0.49,
+    "kilde": "NS-EN 1993-1-1 kurve c, valgt for stempel med skrujekk og løse ender"
+   },
+   "max_piece_m": {
+    "v": 4.5,
+    "kilde": "G-02: bjelkene leveres i deler på høyst ca. 4,5 m (tilkomståpningen)"
+   }
+  },
+  "slab": {
+   "t_m": {
+    "v": 0.7,
+    "kilde": "P-01 (B: plate 0,70 m)"
+   },
+   "d_m": {
+    "v": 0.62,
+    "kilde": "Skjønn: 0,70 m minus dekning og halve armeringen (AN188)"
+   },
+   "width_m": {
+    "v": 17.05,
+    "kilde": "G-01: u 0,30–17,35"
+   },
+   "gamma_c": {
+    "v": 25.0,
+    "kilde": "Armert betong"
+   },
+   "gamma_w": {
+    "v": 10.0,
+    "kilde": "Sjøvann avrundet"
+   },
+   "xps_m": {
+    "v": 0.05,
+    "kilde": "P-01: XPS 500, 50 mm, gir oppdrift når gropa er fylt"
+   },
+   "factors": {
+    "v": {
+     "stb": 0.9,
+     "geo": 1.35
+    },
+    "kilde": "NS-EN 1990 NA, EQU (gunstig egenvekt 0,9) og STR/GEO (1,35) (K195)"
+   },
+   "soil_lost_below_slab": {
+    "v": "Jorda under plata regnes ikke som bærende innenfor linja 1:1 fra bunnen av en åpen tanngrøft (0,75 m dyp, +0,85 til +0,10)",
+    "kilde": "G-02, regelen om 1:1 (AN189)"
+   }
+  },
+  "concrete": {
+   "fck_MPa": {
+    "v": 30.0,
+    "kilde": "AN168: plata brukes først ved 30 MPa målt med modenhet eller terninger. Regnet som fck (AN188)."
+   },
+   "fyk_MPa": {
+    "v": 500.0,
+    "kilde": "B500NC"
+   },
+   "gamma_c": {
+    "v": 1.5,
+    "kilde": "NS-EN 1992-1-1 NA (AN188)"
+   },
+   "gamma_s": {
+    "v": 1.15,
+    "kilde": "NS-EN 1992-1-1 NA (AN188)"
+   },
+   "plate_load_width_m": {
+    "v": 0.6,
+    "kilde": "G-02: lastfordelingsplate ca. 0,6 × 0,6 m under vippepunktet"
+   }
+  },
+  "anchor": {
+   "type": {
+    "v": "Innstøpt ankerstag: gjengestang 8.8 med ankerplate 150 × 150 × 20 mm på underkantarmeringen, skjøtehylse i plastkonus ca. 0,1 m under overflaten, svellering på stagets midte. Stanga over plata skrus i hylsa når bjelken settes, og skrus ut etterpå. Konusen støpes igjen med svellende mørtel. Ingenting bores.",
+    "kilde": "Valgt 2026-12-20 etter kontrollen, runde 2 (AN186). Limte stag er forkastet: godkjenningene krever ofte eldre betong enn de 5–7 døgnene 30 MPa tar, og hullene går inn i den vanntette plata."
+   },
+   "h_ef_m": {
+    "v": 0.55,
+    "kilde": "Skjønn: ankerplata på underkantarmeringen i plate 0,70 m (AN186)"
+   },
+   "pair_spacing_m": {
+    "v": 0.5,
+    "kilde": "Skjønn: senteravstand mellom de to bjelkene i et par (én på hver side av søylen)"
+   },
+   "min_edge_m": {
+    "v": 0.6,
+    "kilde": "Kontrollen, runde 2: minst ca. 0,6 m fra en skjøt"
+   },
+   "k_cr": {
+    "v": 8.9,
+    "kilde": "NS-EN 1992-4, betongkjegle for innstøpt anker i opprisset betong (AN188)"
+   },
+   "gamma_Mc": {
+    "v": 1.5,
+    "kilde": "NS-EN 1992-4 (AN188)"
+   },
+   "bolts": {
+    "v": [
+     [
+      "M24",
+      353
+     ],
+     [
+      "M27",
+      459
+     ],
+     [
+      "M30",
+      561
+     ],
+     [
+      "M36",
+      817
+     ]
+    ],
+    "kilde": "Spenningsareal mm², standard tabell"
+   },
+   "fub_MPa": {
+    "v": 800,
+    "kilde": "Fasthetsklasse 8.8"
+   },
+   "gamma_M2": {
+    "v": 1.25,
+    "kilde": "NS-EN 1993-1-8 NA (K196)"
+   }
+  },
+  "edge_shoring": {
+   "face_v": {
+    "v": 5.76,
+    "kilde": "G-02: sørkanten av B1"
+   },
+   "z_top_design": {
+    "v": 2.15,
+    "kilde": "Skjønn, øvre grense: bermtoppen (notat_natursteinsmur.md). Forventet terreng ved kanten er ca. +1,60 (notat_gravedybde_koter.md: +1,60 fra v ca. 3–4), som gir 0,75 m (AN187)."
+   },
+   "z_top_expected": {
+    "v": 1.6,
+    "kilde": "notat_gravedybde_koter.md"
+   },
+   "z_bottom": {
+    "v": 0.85,
+    "kilde": "G-01 (bunn grop)"
+   },
+   "z_prop": {
+    "v": 1.15,
+    "kilde": "Valgt: stiveren står i nedre del av plata i B1, over underkantarmeringen og 0,2 m under fugeblikket (+1,35) i skjøten mot B2, så den ikke trenger utsparing for blikket"
+   },
+   "z_water_behind": {
+    "v": 1.35,
+    "kilde": "Skjønn: lensing starter ved ca. +0,96 (beregninger § 5), med ca. 0,4 m etterslep i fyllet bak kanten (AN187). Gropa lenset til +0,85."
+   },
+   "surcharge_kPa": {
+    "v": 20.0,
+    "kilde": "AN112: 20 kPa på bermen i byggefasen"
+   },
+   "gamma_moist": {
+    "v": 18.0,
+    "kilde": "Skjønn: fyll over grunnvannet (AN187)"
+   },
+   "soldier_spacing_m": {
+    "v": 1.4,
+    "kilde": "Skjønn: stendere c/c 1,4 m"
+   },
+   "soldier_width_m": {
+    "v": 0.16,
+    "kilde": "HEB 160, flensbredde"
+   },
+   "passive_width_factor": {
+    "v": 3.0,
+    "kilde": "Skjønn: passivt trykk under bunnen virker på ca. 3 × flensbredden (vanlig for stendere), høyst c/c"
+   },
+   "embedment_factor": {
+    "v": 1.2,
+    "kilde": "Skjønn: innbindingen økes 20 % over likevektsdybden (fri jordstøtte)"
+   },
+   "z_toe_max": {
+    "v": 0.05,
+    "kilde": "Valgt: stenderne går ned under bunnen av grøfta for tann 3 (+0,10), så de kan holde planker på grøftesiden mot B1 i fase 5"
+   },
+   "strut_length_m": {
+    "v": 1.75,
+    "kilde": "B1 2,015 m minus stender og lastfordelingsplate"
+   },
+   "timber_fmd_MPa": {
+    "v": 13.4,
+    "kilde": "C24, kmod 0,7 (kortvarig, klimaklasse 3), γM 1,25 (AN187)"
+   },
+   "foundation_load_level": {
+    "v": "bunnen av de gamle fundamentene i akse 9 (+2,2–2,3, soyler_maal_resultat.json)",
+    "kilde": "soyler_maal_resultat.json"
+   },
+   "point_load_method": {
+    "v": "Terzaghi (Boussinesq for stiv vegg): σh = 1,77 Q/H² · m²n²/(m²+n²)³ for m > 0,4, fordelt langs veggen med cos²(1,1θ)",
+    "kilde": "Standard metode for punktlast bak avstivet vegg (AN187)"
+   }
+  }
+ },
+ "laster": {
+  "G_kPa": 5.7,
+  "Q_byggeplass_kPa": 2.0,
+  "snø_kPa": 2.8,
+  "sum_lastareal_soyler_m2": 244.3,
+  "lastareal_veggene_m2": 103.0,
+  "sum_G_soyler_kN": 1393,
+  "antall_soyler": 35,
+  "Ed_median_kN": 106.1,
+  "Ed_storste_kN": 210.0
+ },
+ "tenner_v": [
+  1.935,
+  3.72,
+  5.505,
+  7.29,
+  9.075,
+  10.86,
+  12.645,
+  14.43,
+  16.215,
+  18.0
+ ],
+ "per_soyle": {
+  "B-4c": {
+   "u": 3.03,
+   "v": 19.79,
+   "lastareal_m2": 0.0,
+   "G_k": 0.0,
+   "Q_k": 0.0,
+   "S_k": 0.0,
+   "char": 0.0,
+   "var": 0.0,
+   "Ed": 0.0,
+   "Ed_combo": "6.10a",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "B-4b": {
+   "u": 2.58,
+   "v": 19.19,
+   "lastareal_m2": 0.85,
+   "G_k": 4.9,
+   "Q_k": 1.7,
+   "S_k": 2.4,
+   "char": 9.0,
+   "var": 4.1,
+   "Ed": 12.0,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "B-4a": {
+   "u": 2.21,
+   "v": 19.0,
+   "lastareal_m2": 1.97,
+   "G_k": 11.2,
+   "Q_k": 3.9,
+   "S_k": 5.5,
+   "char": 20.7,
+   "var": 9.5,
+   "Ed": 27.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "B-5": {
+   "u": 2.27,
+   "v": 16.05,
+   "lastareal_m2": 7.36,
+   "G_k": 41.9,
+   "Q_k": 14.7,
+   "S_k": 20.6,
+   "char": 77.2,
+   "var": 35.3,
+   "Ed": 103.3,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 41.9,
+   "jekk_stopp_kN": 48.2
+  },
+  "B-6": {
+   "u": 2.27,
+   "v": 13.96,
+   "lastareal_m2": 6.68,
+   "G_k": 38.1,
+   "Q_k": 13.4,
+   "S_k": 18.7,
+   "char": 70.1,
+   "var": 32.1,
+   "Ed": 93.8,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 38.1,
+   "jekk_stopp_kN": 43.8
+  },
+  "B-7": {
+   "u": 2.29,
+   "v": 10.55,
+   "lastareal_m2": 8.49,
+   "G_k": 48.4,
+   "Q_k": 17.0,
+   "S_k": 23.8,
+   "char": 89.1,
+   "var": 40.8,
+   "Ed": 119.2,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 48.4,
+   "jekk_stopp_kN": 55.7
+  },
+  "B-8": {
+   "u": 2.29,
+   "v": 6.77,
+   "lastareal_m2": 8.67,
+   "G_k": 49.4,
+   "Q_k": 17.3,
+   "S_k": 24.3,
+   "char": 91.0,
+   "var": 41.6,
+   "Ed": 121.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 49.4,
+   "jekk_stopp_kN": 56.8
+  },
+  "B-9": {
+   "u": 2.29,
+   "v": 3.25,
+   "lastareal_m2": 7.3,
+   "G_k": 41.6,
+   "Q_k": 14.6,
+   "S_k": 20.4,
+   "char": 76.7,
+   "var": 35.1,
+   "Ed": 102.5,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 41.6,
+   "jekk_stopp_kN": 47.9
+  },
+  "C-4b": {
+   "u": 5.38,
+   "v": 19.2,
+   "lastareal_m2": 0.2,
+   "G_k": 1.2,
+   "Q_k": 0.4,
+   "S_k": 0.6,
+   "char": 2.1,
+   "var": 1.0,
+   "Ed": 2.8,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "C-4a": {
+   "u": 5.55,
+   "v": 18.95,
+   "lastareal_m2": 5.59,
+   "G_k": 31.9,
+   "Q_k": 11.2,
+   "S_k": 15.7,
+   "char": 58.7,
+   "var": 26.8,
+   "Ed": 78.5,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 31.9,
+   "jekk_stopp_kN": 36.7
+  },
+  "C-6": {
+   "u": 5.56,
+   "v": 13.98,
+   "lastareal_m2": 13.79,
+   "G_k": 78.6,
+   "Q_k": 27.6,
+   "S_k": 38.6,
+   "char": 144.8,
+   "var": 66.2,
+   "Ed": 193.6,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 78.6,
+   "jekk_stopp_kN": 90.4
+  },
+  "C-7": {
+   "u": 5.57,
+   "v": 10.39,
+   "lastareal_m2": 12.86,
+   "G_k": 73.3,
+   "Q_k": 25.7,
+   "S_k": 36.0,
+   "char": 135.1,
+   "var": 61.7,
+   "Ed": 180.6,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 73.3,
+   "jekk_stopp_kN": 84.3
+  },
+  "C-8": {
+   "u": 5.57,
+   "v": 6.4,
+   "lastareal_m2": 11.69,
+   "G_k": 66.6,
+   "Q_k": 23.4,
+   "S_k": 32.7,
+   "char": 122.7,
+   "var": 56.1,
+   "Ed": 164.1,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 66.6,
+   "jekk_stopp_kN": 76.6
+  },
+  "C-9": {
+   "u": 5.58,
+   "v": 3.54,
+   "lastareal_m2": 9.56,
+   "G_k": 54.5,
+   "Q_k": 19.1,
+   "S_k": 26.8,
+   "char": 100.4,
+   "var": 45.9,
+   "Ed": 134.2,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 54.5,
+   "jekk_stopp_kN": 62.6
+  },
+  "D-4": {
+   "u": 9.1,
+   "v": 19.28,
+   "lastareal_m2": 3.37,
+   "G_k": 19.2,
+   "Q_k": 6.7,
+   "S_k": 9.4,
+   "char": 35.4,
+   "var": 16.2,
+   "Ed": 47.3,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "D-6": {
+   "u": 9.07,
+   "v": 14.13,
+   "lastareal_m2": 14.96,
+   "G_k": 85.3,
+   "Q_k": 29.9,
+   "S_k": 41.9,
+   "char": 157.1,
+   "var": 71.8,
+   "Ed": 210.0,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 85.3,
+   "jekk_stopp_kN": 98.1
+  },
+  "D-7": {
+   "u": 9.07,
+   "v": 10.28,
+   "lastareal_m2": 13.29,
+   "G_k": 75.8,
+   "Q_k": 26.6,
+   "S_k": 37.2,
+   "char": 139.6,
+   "var": 63.8,
+   "Ed": 186.6,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 75.8,
+   "jekk_stopp_kN": 87.1
+  },
+  "D-8": {
+   "u": 9.07,
+   "v": 6.27,
+   "lastareal_m2": 11.28,
+   "G_k": 64.3,
+   "Q_k": 22.6,
+   "S_k": 31.6,
+   "char": 118.5,
+   "var": 54.2,
+   "Ed": 158.4,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 64.3,
+   "jekk_stopp_kN": 74.0
+  },
+  "D-9": {
+   "u": 9.07,
+   "v": 3.58,
+   "lastareal_m2": 8.96,
+   "G_k": 51.1,
+   "Q_k": 17.9,
+   "S_k": 25.1,
+   "char": 94.1,
+   "var": 43.0,
+   "Ed": 125.8,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 51.1,
+   "jekk_stopp_kN": 58.7
+  },
+  "E-3b": {
+   "u": 12.66,
+   "v": 23.84,
+   "lastareal_m2": 0.26,
+   "G_k": 1.5,
+   "Q_k": 0.5,
+   "S_k": 0.7,
+   "char": 2.8,
+   "var": 1.3,
+   "Ed": 3.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "E-3a": {
+   "u": 12.64,
+   "v": 21.34,
+   "lastareal_m2": 2.29,
+   "G_k": 13.1,
+   "Q_k": 4.6,
+   "S_k": 6.4,
+   "char": 24.1,
+   "var": 11.0,
+   "Ed": 32.2,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "E-4b": {
+   "u": 12.72,
+   "v": 19.3,
+   "lastareal_m2": 1.59,
+   "G_k": 9.1,
+   "Q_k": 3.2,
+   "S_k": 4.5,
+   "char": 16.7,
+   "var": 7.6,
+   "Ed": 22.4,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "E-4a": {
+   "u": 12.72,
+   "v": 18.89,
+   "lastareal_m2": 6.03,
+   "G_k": 34.4,
+   "Q_k": 12.1,
+   "S_k": 16.9,
+   "char": 63.3,
+   "var": 28.9,
+   "Ed": 84.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 34.4,
+   "jekk_stopp_kN": 39.5
+  },
+  "E-6": {
+   "u": 12.25,
+   "v": 14.16,
+   "lastareal_m2": 12.73,
+   "G_k": 72.6,
+   "Q_k": 25.5,
+   "S_k": 35.6,
+   "char": 133.7,
+   "var": 61.1,
+   "Ed": 178.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 72.6,
+   "jekk_stopp_kN": 83.4
+  },
+  "E-7": {
+   "u": 12.28,
+   "v": 10.5,
+   "lastareal_m2": 10.31,
+   "G_k": 58.7,
+   "Q_k": 20.6,
+   "S_k": 28.9,
+   "char": 108.2,
+   "var": 49.5,
+   "Ed": 144.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 58.7,
+   "jekk_stopp_kN": 67.5
+  },
+  "E-8": {
+   "u": 12.32,
+   "v": 6.27,
+   "lastareal_m2": 9.6,
+   "G_k": 54.7,
+   "Q_k": 19.2,
+   "S_k": 26.9,
+   "char": 100.8,
+   "var": 46.1,
+   "Ed": 134.8,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 54.7,
+   "jekk_stopp_kN": 62.9
+  },
+  "E-9": {
+   "u": 12.08,
+   "v": 3.35,
+   "lastareal_m2": 7.56,
+   "G_k": 43.1,
+   "Q_k": 15.1,
+   "S_k": 21.2,
+   "char": 79.4,
+   "var": 36.3,
+   "Ed": 106.1,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 43.1,
+   "jekk_stopp_kN": 49.5
+  },
+  "F-3b": {
+   "u": 14.96,
+   "v": 23.95,
+   "lastareal_m2": 0.0,
+   "G_k": 0.0,
+   "Q_k": 0.0,
+   "S_k": 0.0,
+   "char": 0.0,
+   "var": 0.0,
+   "Ed": 0.0,
+   "Ed_combo": "6.10a",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "F-3a": {
+   "u": 14.97,
+   "v": 21.36,
+   "lastareal_m2": 4.94,
+   "G_k": 28.1,
+   "Q_k": 9.9,
+   "S_k": 13.8,
+   "char": 51.8,
+   "var": 23.7,
+   "Ed": 69.3,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 28.1,
+   "jekk_stopp_kN": 32.3
+  },
+  "F-4b": {
+   "u": 15.0,
+   "v": 19.43,
+   "lastareal_m2": 2.77,
+   "G_k": 15.8,
+   "Q_k": 5.5,
+   "S_k": 7.8,
+   "char": 29.1,
+   "var": 13.3,
+   "Ed": 39.0,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 20.0,
+   "jekk_stopp_kN": 23.0
+  },
+  "F-4a": {
+   "u": 15.06,
+   "v": 18.94,
+   "lastareal_m2": 4.8,
+   "G_k": 27.4,
+   "Q_k": 9.6,
+   "S_k": 13.4,
+   "char": 50.4,
+   "var": 23.1,
+   "Ed": 67.4,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 27.4,
+   "jekk_stopp_kN": 31.5
+  },
+  "F-6": {
+   "u": 15.19,
+   "v": 14.63,
+   "lastareal_m2": 9.17,
+   "G_k": 52.3,
+   "Q_k": 18.3,
+   "S_k": 25.7,
+   "char": 96.3,
+   "var": 44.0,
+   "Ed": 128.7,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 52.3,
+   "jekk_stopp_kN": 60.1
+  },
+  "F-7": {
+   "u": 14.44,
+   "v": 10.71,
+   "lastareal_m2": 8.46,
+   "G_k": 48.2,
+   "Q_k": 16.9,
+   "S_k": 23.7,
+   "char": 88.8,
+   "var": 40.6,
+   "Ed": 118.8,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 48.2,
+   "jekk_stopp_kN": 55.5
+  },
+  "F-8": {
+   "u": 14.44,
+   "v": 7.45,
+   "lastareal_m2": 8.76,
+   "G_k": 49.9,
+   "Q_k": 17.5,
+   "S_k": 24.5,
+   "char": 92.0,
+   "var": 42.0,
+   "Ed": 123.0,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 49.9,
+   "jekk_stopp_kN": 57.4
+  },
+  "F-9": {
+   "u": 14.44,
+   "v": 3.57,
+   "lastareal_m2": 8.14,
+   "G_k": 46.4,
+   "Q_k": 16.3,
+   "S_k": 22.8,
+   "char": 85.4,
+   "var": 39.0,
+   "Ed": 114.2,
+   "Ed_combo": "6.10b_S",
+   "jekk_maal_kN": 46.4,
+   "jekk_stopp_kN": 53.3
+  }
+ },
+ "puter_paa_bunnen_forkastet": {
+  "_om": "Pute per stempel (to per søyle) på +0,85 under vann uten overlagring, dimensjonerende bæreevne som baereevne.json.",
+  "RIB": {
+   "B_m_median_soyle": 0.79,
+   "B_m_storste_soyle": 1.06,
+   "andel_av_bunnen_med_to_puter_per_soyle": 0.13
+  },
+  "Fyll, middels": {
+   "B_m_median_soyle": 1.33,
+   "B_m_storste_soyle": 1.67,
+   "andel_av_bunnen_med_to_puter_per_soyle": 0.36
+  },
+  "Fyll, svak": {
+   "B_m_median_soyle": 1.46,
+   "B_m_storste_soyle": 1.83,
+   "andel_av_bunnen_med_to_puter_per_soyle": 0.43
+  },
+  "Fyll, svak og lett (mye koks)": {
+   "B_m_median_soyle": 1.71,
+   "B_m_storste_soyle": 2.14,
+   "andel_av_bunnen_med_to_puter_per_soyle": 0.59
+  }
+ },
+ "utvekslingsbjelker_per_felt": [
+  {
+   "id": "B4",
+   "v": [
+    16.7,
+    19.45
+   ],
+   "tenner_i_feltet": [
+    18.0
+   ],
+   "avstand_sorligste_grøft_til_pute_m": 1.8,
+   "plateareal_m2": 46.9,
+   "platevolum_m3": 32.8,
+   "fundamenter_over_kanten_kanten_stiples_rundt": [],
+   "fundamenter_innenfor_1_1_fra_grofta_kort_forbaut_grøft": [],
+   "rader": {
+    "B": {
+     "soyler": [
+      "B-4c",
+      "B-4b",
+      "B-4a"
+     ],
+     "nord_v": 20.05,
+     "nord_stotte": "quay_wall_top",
+     "sor_v": 12.66,
+     "spenn_m": 7.39,
+     "bjelke": {
+      "profil": "2 × HEB 160",
+      "h_mm": 160,
+      "MEd_kNm_per_bjelke": 22.2,
+      "MRd_kNm": 95.7,
+      "utnyttelse": 0.23,
+      "nedboyning_variabel_mm": 5.3,
+      "nedboyning_egenvekt_bjelke_mm": 3.1,
+      "vekt_kg_per_bjelke": 315,
+      "R_sor_Ed_kN_par": 8.8,
+      "R_nord_Ed_kN_par": 37.8
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 8.7,
+      "maal_m_langs_x_tvers": [
+       0.8,
+       0.8
+      ],
+      "trykk_Ed_kPa": 13.6,
+      "kapasitet_Ed_kN": 11.7,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.36,
+       "Fyll, middels": 0.73,
+       "Fyll, svak": 0.8,
+       "Fyll, svak og lett (mye koks)": 0.94
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.99,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 274,
+        "utnyttelse": 0.03
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 532,
+        "utnyttelse": 0.02
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 906,
+        "utnyttelse": 0.01
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1179,
+        "utnyttelse": 0.01
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 0.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 410,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 694,
+        "utnyttelse": 0.05
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 1104,
+        "utnyttelse": 0.03
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1362,
+        "utnyttelse": 0.03
+       }
+      ]
+     }
+    },
+    "C": {
+     "soyler": [
+      "C-4b",
+      "C-4a"
+     ],
+     "nord_v": 20.05,
+     "nord_stotte": "quay_wall_top",
+     "sor_v": 15.46,
+     "spenn_m": 4.59,
+     "bjelke": {
+      "profil": "2 × HEB 160",
+      "h_mm": 160,
+      "MEd_kNm_per_bjelke": 41.5,
+      "MRd_kNm": 95.7,
+      "utnyttelse": 0.43,
+      "nedboyning_variabel_mm": 4.3,
+      "nedboyning_egenvekt_bjelke_mm": 0.5,
+      "vekt_kg_per_bjelke": 196,
+      "R_sor_Ed_kN_par": 21.5,
+      "R_nord_Ed_kN_par": 64.1
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 21.2,
+      "maal_m_langs_x_tvers": [
+       0.98,
+       0.98
+      ],
+      "trykk_Ed_kPa": 22.1,
+      "kapasitet_Ed_kN": 21.4,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.53,
+       "Fyll, middels": 0.98,
+       "Fyll, svak": 1.08,
+       "Fyll, svak og lett (mye koks)": 1.26
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.99,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 274,
+        "utnyttelse": 0.08
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 532,
+        "utnyttelse": 0.04
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 906,
+        "utnyttelse": 0.02
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1179,
+        "utnyttelse": 0.02
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 0.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 410,
+        "utnyttelse": 0.16
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 694,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 1104,
+        "utnyttelse": 0.06
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1362,
+        "utnyttelse": 0.05
+       }
+      ]
+     }
+    },
+    "D": {
+     "soyler": [
+      "D-4"
+     ],
+     "nord_v": 20.05,
+     "nord_stotte": "quay_wall_top",
+     "sor_v": 15.55,
+     "spenn_m": 4.5,
+     "bjelke": {
+      "profil": "2 × HEB 160",
+      "h_mm": 160,
+      "MEd_kNm_per_bjelke": 18.9,
+      "MRd_kNm": 95.7,
+      "utnyttelse": 0.2,
+      "nedboyning_variabel_mm": 1.8,
+      "nedboyning_egenvekt_bjelke_mm": 0.4,
+      "vekt_kg_per_bjelke": 192,
+      "R_sor_Ed_kN_par": 10.2,
+      "R_nord_Ed_kN_par": 41.3
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 10.1,
+      "maal_m_langs_x_tvers": [
+       0.8,
+       0.8
+      ],
+      "trykk_Ed_kPa": 15.8,
+      "kapasitet_Ed_kN": 11.7,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.38,
+       "Fyll, middels": 0.77,
+       "Fyll, svak": 0.84,
+       "Fyll, svak og lett (mye koks)": 0.98
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.99,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 274,
+        "utnyttelse": 0.04
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 532,
+        "utnyttelse": 0.02
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 906,
+        "utnyttelse": 0.01
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1179,
+        "utnyttelse": 0.01
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 0.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 410,
+        "utnyttelse": 0.1
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 694,
+        "utnyttelse": 0.06
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 1104,
+        "utnyttelse": 0.04
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1362,
+        "utnyttelse": 0.03
+       }
+      ]
+     }
+    },
+    "E": {
+     "soyler": [
+      "E-4b",
+      "E-4a"
+     ],
+     "nord_v": 20.05,
+     "nord_stotte": "quay_wall_top",
+     "sor_v": 15.48,
+     "spenn_m": 4.57,
+     "bjelke": {
+      "profil": "2 × HEB 160",
+      "h_mm": 160,
+      "MEd_kNm_per_bjelke": 52.5,
+      "MRd_kNm": 95.7,
+      "utnyttelse": 0.55,
+      "nedboyning_variabel_mm": 5.5,
+      "nedboyning_egenvekt_bjelke_mm": 0.5,
+      "vekt_kg_per_bjelke": 195,
+      "R_sor_Ed_kN_par": 27.3,
+      "R_nord_Ed_kN_par": 84.1
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 27.3,
+      "maal_m_langs_x_tvers": [
+       0.94,
+       1.39
+      ],
+      "trykk_Ed_kPa": 20.9,
+      "kapasitet_Ed_kN": 28.0,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.6,
+       "Fyll, middels": 1.07,
+       "Fyll, svak": 1.17,
+       "Fyll, svak og lett (mye koks)": 1.37
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.99,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 274,
+        "utnyttelse": 0.1
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 532,
+        "utnyttelse": 0.05
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 906,
+        "utnyttelse": 0.03
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1179,
+        "utnyttelse": 0.02
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 0.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 410,
+        "utnyttelse": 0.21
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 694,
+        "utnyttelse": 0.12
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 1104,
+        "utnyttelse": 0.08
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1362,
+        "utnyttelse": 0.06
+       }
+      ]
+     }
+    },
+    "F": {
+     "soyler": [
+      "F-4b",
+      "F-4a"
+     ],
+     "nord_v": 20.05,
+     "nord_stotte": "quay_wall_top",
+     "sor_v": 13.21,
+     "spenn_m": 6.84,
+     "bjelke": {
+      "profil": "2 × HEB 200",
+      "h_mm": 200,
+      "MEd_kNm_per_bjelke": 52.3,
+      "MRd_kNm": 173.9,
+      "utnyttelse": 0.3,
+      "nedboyning_variabel_mm": 4.9,
+      "nedboyning_egenvekt_bjelke_mm": 1.4,
+      "vekt_kg_per_bjelke": 419,
+      "R_sor_Ed_kN_par": 19.1,
+      "R_nord_Ed_kN_par": 96.6
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 18.4,
+      "maal_m_langs_x_tvers": [
+       0.94,
+       0.94
+      ],
+      "trykk_Ed_kPa": 20.8,
+      "kapasitet_Ed_kN": 18.9,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.5,
+       "Fyll, middels": 0.94,
+       "Fyll, svak": 1.03,
+       "Fyll, svak og lett (mye koks)": 1.2
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.95,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 279,
+        "utnyttelse": 0.07
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 538,
+        "utnyttelse": 0.04
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 914,
+        "utnyttelse": 0.02
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1186,
+        "utnyttelse": 0.02
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 0.77,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 414,
+        "utnyttelse": 0.23
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 699,
+        "utnyttelse": 0.14
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 1110,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1362,
+        "utnyttelse": 0.07
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B3",
+   "v": [
+    13.13,
+    16.7
+   ],
+   "tenner_i_feltet": [
+    14.43,
+    16.215
+   ],
+   "avstand_sorligste_grøft_til_pute_m": 1.8,
+   "plateareal_m2": 60.9,
+   "platevolum_m3": 42.6,
+   "fundamenter_over_kanten_kanten_stiples_rundt": [],
+   "fundamenter_innenfor_1_1_fra_grofta_kort_forbaut_grøft": [],
+   "rader": {
+    "B": {
+     "soyler": [
+      "B-5",
+      "B-6"
+     ],
+     "nord_v": 17.2,
+     "nord_stotte": "slab_B4",
+     "sor_v": 8.8,
+     "spenn_m": 8.39,
+     "bjelke": {
+      "profil": "2 × HEB 300",
+      "h_mm": 300,
+      "MEd_kNm_per_bjelke": 168.5,
+      "MRd_kNm": 505.5,
+      "utnyttelse": 0.33,
+      "nedboyning_variabel_mm": 6.2,
+      "nedboyning_egenvekt_bjelke_mm": 1.4,
+      "vekt_kg_per_bjelke": 982,
+      "R_sor_Ed_kN_par": 61.2,
+      "R_nord_Ed_kN_par": 157.6
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 60.4,
+      "maal_m_langs_x_tvers": [
+       1.39,
+       1.39
+      ],
+      "trykk_Ed_kPa": 31.3,
+      "kapasitet_Ed_kN": 61.2,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.84,
+       "Fyll, middels": 1.39,
+       "Fyll, svak": 1.52,
+       "Fyll, svak og lett (mye koks)": 1.78
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.85,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 291,
+        "utnyttelse": 0.21
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 553,
+        "utnyttelse": 0.11
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 931,
+        "utnyttelse": 0.07
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1203,
+        "utnyttelse": 0.05
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 1.87,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 288,
+        "utnyttelse": 0.55
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 550,
+        "utnyttelse": 0.29
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 928,
+        "utnyttelse": 0.17
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1200,
+        "utnyttelse": 0.13
+       }
+      ]
+     }
+    },
+    "C": {
+     "soyler": [
+      "C-6"
+     ],
+     "nord_v": 17.2,
+     "nord_stotte": "slab_B4",
+     "sor_v": 8.37,
+     "spenn_m": 8.83,
+     "bjelke": {
+      "profil": "2 × HEB 340",
+      "h_mm": 340,
+      "MEd_kNm_per_bjelke": 253.5,
+      "MRd_kNm": 651.3,
+      "utnyttelse": 0.39,
+      "nedboyning_variabel_mm": 6.7,
+      "nedboyning_egenvekt_bjelke_mm": 1.4,
+      "vekt_kg_per_bjelke": 1183,
+      "R_sor_Ed_kN_par": 83.7,
+      "R_nord_Ed_kN_par": 136.1
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 82.7,
+      "maal_m_langs_x_tvers": [
+       1.54,
+       1.54
+      ],
+      "trykk_Ed_kPa": 34.9,
+      "kapasitet_Ed_kN": 83.2,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.96,
+       "Fyll, middels": 1.54,
+       "Fyll, svak": 1.69,
+       "Fyll, svak og lett (mye koks)": 1.98
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 296,
+        "utnyttelse": 0.28
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 559,
+        "utnyttelse": 0.15
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 938,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1210,
+        "utnyttelse": 0.07
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 1.83,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 293,
+        "utnyttelse": 0.46
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 556,
+        "utnyttelse": 0.24
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 935,
+        "utnyttelse": 0.15
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1206,
+        "utnyttelse": 0.11
+       }
+      ]
+     }
+    },
+    "D": {
+     "soyler": [
+      "D-6"
+     ],
+     "nord_v": 17.2,
+     "nord_stotte": "slab_B4",
+     "sor_v": 8.45,
+     "spenn_m": 8.75,
+     "bjelke": {
+      "profil": "2 × HEB 340",
+      "h_mm": 340,
+      "MEd_kNm_per_bjelke": 266.0,
+      "MRd_kNm": 651.3,
+      "utnyttelse": 0.41,
+      "nedboyning_variabel_mm": 6.9,
+      "nedboyning_egenvekt_bjelke_mm": 1.3,
+      "vekt_kg_per_bjelke": 1172,
+      "R_sor_Ed_kN_par": 86.6,
+      "R_nord_Ed_kN_par": 149.3
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 85.9,
+      "maal_m_langs_x_tvers": [
+       1.56,
+       1.56
+      ],
+      "trykk_Ed_kPa": 35.3,
+      "kapasitet_Ed_kN": 86.5,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.97,
+       "Fyll, middels": 1.56,
+       "Fyll, svak": 1.71,
+       "Fyll, svak og lett (mye koks)": 2.0
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 296,
+        "utnyttelse": 0.29
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 559,
+        "utnyttelse": 0.15
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 938,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1210,
+        "utnyttelse": 0.07
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 1.83,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 293,
+        "utnyttelse": 0.51
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 556,
+        "utnyttelse": 0.27
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 935,
+        "utnyttelse": 0.16
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1206,
+        "utnyttelse": 0.12
+       }
+      ]
+     }
+    },
+    "E": {
+     "soyler": [
+      "E-6"
+     ],
+     "nord_v": 17.2,
+     "nord_stotte": "slab_B4",
+     "sor_v": 8.76,
+     "spenn_m": 8.44,
+     "bjelke": {
+      "profil": "2 × HEB 320",
+      "h_mm": 320,
+      "MEd_kNm_per_bjelke": 222.4,
+      "MRd_kNm": 581.3,
+      "utnyttelse": 0.38,
+      "nedboyning_variabel_mm": 6.4,
+      "nedboyning_egenvekt_bjelke_mm": 1.3,
+      "vekt_kg_per_bjelke": 1073,
+      "R_sor_Ed_kN_par": 76.2,
+      "R_nord_Ed_kN_par": 126.2
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 74.8,
+      "maal_m_langs_x_tvers": [
+       1.49,
+       1.49
+      ],
+      "trykk_Ed_kPa": 33.7,
+      "kapasitet_Ed_kN": 75.4,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.92,
+       "Fyll, middels": 1.49,
+       "Fyll, svak": 1.64,
+       "Fyll, svak og lett (mye koks)": 1.91
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.83,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 293,
+        "utnyttelse": 0.26
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 556,
+        "utnyttelse": 0.14
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 935,
+        "utnyttelse": 0.08
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1206,
+        "utnyttelse": 0.06
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 1.85,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 291,
+        "utnyttelse": 0.43
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 553,
+        "utnyttelse": 0.23
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 931,
+        "utnyttelse": 0.14
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1203,
+        "utnyttelse": 0.1
+       }
+      ]
+     }
+    },
+    "F": {
+     "soyler": [
+      "F-6"
+     ],
+     "nord_v": 17.2,
+     "nord_stotte": "slab_B4",
+     "sor_v": 9.08,
+     "spenn_m": 8.12,
+     "bjelke": {
+      "profil": "2 × HEB 280",
+      "h_mm": 280,
+      "MEd_kNm_per_bjelke": 145.2,
+      "MRd_kNm": 414.9,
+      "utnyttelse": 0.35,
+      "nedboyning_variabel_mm": 6.1,
+      "nedboyning_egenvekt_bjelke_mm": 1.4,
+      "vekt_kg_per_bjelke": 836,
+      "R_sor_Ed_kN_par": 50.0,
+      "R_nord_Ed_kN_par": 97.2
+     },
+     "pute_sor": {
+      "kraft_Ed_kN": 50.0,
+      "maal_m_langs_x_tvers": [
+       1.26,
+       1.41
+      ],
+      "trykk_Ed_kPa": 28.1,
+      "kapasitet_Ed_kN": 51.0,
+      "B_m_kvadrat_per_sett_under_vann": {
+       "RIB": 0.77,
+       "Fyll, middels": 1.3,
+       "Fyll, svak": 1.43,
+       "Fyll, svak og lett (mye koks)": 1.67
+      }
+     },
+     "stempel_sor": {
+      "lengde_m": 1.87,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 288,
+        "utnyttelse": 0.17
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 550,
+        "utnyttelse": 0.09
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 928,
+        "utnyttelse": 0.05
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1200,
+        "utnyttelse": 0.04
+       }
+      ]
+     },
+     "stempel_nord": {
+      "lengde_m": 1.89,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 286,
+        "utnyttelse": 0.34
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 547,
+        "utnyttelse": 0.18
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 924,
+        "utnyttelse": 0.11
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1196,
+        "utnyttelse": 0.08
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "utkragede_bjelker": [
+  {
+   "id": "B2",
+   "v": [
+    7.775,
+    13.13
+   ],
+   "plate": "B3",
+   "vippepunkt_v": 13.53,
+   "tenner_i_feltet": [
+    9.075,
+    10.86,
+    12.645
+   ],
+   "plateareal_m2": 91.3,
+   "platevolum_m3": 63.9,
+   "fundamenter_over_kanten_kanten_stiples_rundt": [
+    "F-8"
+   ],
+   "fundamenter_innenfor_1_1_fra_grofta_kort_forbaut_grøft": [
+    "B-8"
+   ],
+   "forankring_v": 17.3,
+   "forankring_i": "B4",
+   "bakre_arm_m": 3.77,
+   "rader": {
+    "B": {
+     "soyler": [
+      "B-7"
+     ],
+     "utkraging_m": 2.98,
+     "bjelke": {
+      "profil": "2 × HEB 340",
+      "h_mm": 340,
+      "MEd_kNm_per_bjelke": 222.7,
+      "MRd_kNm": 651.3,
+      "utnyttelse": 0.34,
+      "nedboyning_variabel_mm": 6.4,
+      "lengde_m": 7.35,
+      "vekt_kg_per_bjelke": 985,
+      "vippepunkt_Ed_kN_par": 217.6,
+      "strekkforankring_Ed_kN_par": 98.4
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.22,
+      "MEd_kNm_per_bjelke": 150.6,
+      "andel_av_MRd": 0.23
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.83,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 293,
+        "utnyttelse": 0.74
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 556,
+        "utnyttelse": 0.39
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 935,
+        "utnyttelse": 0.23
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1206,
+        "utnyttelse": 0.18
+       }
+      ]
+     }
+    },
+    "C": {
+     "soyler": [
+      "C-7"
+     ],
+     "utkraging_m": 3.14,
+     "bjelke": {
+      "profil": "2 × HEB 400",
+      "h_mm": 400,
+      "MEd_kNm_per_bjelke": 352.4,
+      "MRd_kNm": 874.2,
+      "utnyttelse": 0.4,
+      "nedboyning_variabel_mm": 6.9,
+      "lengde_m": 7.51,
+      "vekt_kg_per_bjelke": 1164,
+      "vippepunkt_Ed_kN_par": 336.4,
+      "strekkforankring_Ed_kN_par": 155.8
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.06,
+      "MEd_kNm_per_bjelke": 253.3,
+      "andel_av_MRd": 0.29
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.77,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 301,
+        "utnyttelse": 1.12
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 565,
+        "utnyttelse": 0.6
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 946,
+        "utnyttelse": 0.36
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1216,
+        "utnyttelse": 0.28
+       }
+      ]
+     }
+    },
+    "D": {
+     "soyler": [
+      "D-7"
+     ],
+     "utkraging_m": 3.25,
+     "bjelke": {
+      "profil": "2 × HEB 450",
+      "h_mm": 450,
+      "MEd_kNm_per_bjelke": 378.1,
+      "MRd_kNm": 1077.0,
+      "utnyttelse": 0.35,
+      "nedboyning_variabel_mm": 5.6,
+      "lengde_m": 7.62,
+      "vekt_kg_per_bjelke": 1303,
+      "vippepunkt_Ed_kN_par": 353.8,
+      "strekkforankring_Ed_kN_par": 167.2
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 0.95,
+      "MEd_kNm_per_bjelke": 282.8,
+      "andel_av_MRd": 0.26
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.72,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 307,
+        "utnyttelse": 1.15
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 572,
+        "utnyttelse": 0.62
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 954,
+        "utnyttelse": 0.37
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1225,
+        "utnyttelse": 0.29
+       }
+      ]
+     }
+    },
+    "E": {
+     "soyler": [
+      "E-7"
+     ],
+     "utkraging_m": 3.03,
+     "bjelke": {
+      "profil": "2 × HEB 360",
+      "h_mm": 360,
+      "MEd_kNm_per_bjelke": 273.5,
+      "MRd_kNm": 725.7,
+      "utnyttelse": 0.38,
+      "nedboyning_variabel_mm": 6.8,
+      "lengde_m": 7.4,
+      "vekt_kg_per_bjelke": 1051,
+      "vippepunkt_Ed_kN_par": 265.6,
+      "strekkforankring_Ed_kN_par": 120.9
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.17,
+      "MEd_kNm_per_bjelke": 188.6,
+      "andel_av_MRd": 0.26
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.81,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 296,
+        "utnyttelse": 0.9
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 559,
+        "utnyttelse": 0.47
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 938,
+        "utnyttelse": 0.28
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1210,
+        "utnyttelse": 0.22
+       }
+      ]
+     }
+    },
+    "F": {
+     "soyler": [
+      "F-7"
+     ],
+     "utkraging_m": 2.82,
+     "bjelke": {
+      "profil": "2 × HEB 320",
+      "h_mm": 320,
+      "MEd_kNm_per_bjelke": 209.2,
+      "MRd_kNm": 581.3,
+      "utnyttelse": 0.36,
+      "nedboyning_variabel_mm": 6.6,
+      "lengde_m": 7.19,
+      "vekt_kg_per_bjelke": 913,
+      "vippepunkt_Ed_kN_par": 211.3,
+      "strekkforankring_Ed_kN_par": 92.5
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.38,
+      "MEd_kNm_per_bjelke": 132.6,
+      "andel_av_MRd": 0.23
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.85,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 291,
+        "utnyttelse": 0.73
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 553,
+        "utnyttelse": 0.38
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 931,
+        "utnyttelse": 0.23
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1203,
+        "utnyttelse": 0.18
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "B1",
+   "v": [
+    5.76,
+    7.775
+   ],
+   "plate": "B2",
+   "vippepunkt_v": 8.175,
+   "tenner_i_feltet": [
+    7.29
+   ],
+   "plateareal_m2": 34.4,
+   "platevolum_m3": 24.0,
+   "fundamenter_over_kanten_kanten_stiples_rundt": [],
+   "fundamenter_innenfor_1_1_fra_grofta_kort_forbaut_grøft": [],
+   "forankring_v": 11.675,
+   "forankring_i": "B2",
+   "bakre_arm_m": 3.5,
+   "rader": {
+    "B": {
+     "soyler": [
+      "B-8"
+     ],
+     "utkraging_m": 1.41,
+     "bjelke": {
+      "profil": "2 × HEB 200",
+      "h_mm": 200,
+      "MEd_kNm_per_bjelke": 103.8,
+      "MRd_kNm": 173.9,
+      "utnyttelse": 0.6,
+      "nedboyning_variabel_mm": 6.7,
+      "lengde_m": 5.51,
+      "vekt_kg_per_bjelke": 337,
+      "vippepunkt_Ed_kN_par": 171.1,
+      "strekkforankring_Ed_kN_par": 49.4
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 2.79,
+      "MEd_kNm_per_bjelke": 20.9,
+      "andel_av_MRd": 0.12
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.97,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 276,
+        "utnyttelse": 0.62
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 535,
+        "utnyttelse": 0.32
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 910,
+        "utnyttelse": 0.19
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1183,
+        "utnyttelse": 0.14
+       }
+      ]
+     }
+    },
+    "C": {
+     "soyler": [
+      "C-8"
+     ],
+     "utkraging_m": 1.78,
+     "bjelke": {
+      "profil": "2 × HEB 260",
+      "h_mm": 260,
+      "MEd_kNm_per_bjelke": 177.4,
+      "MRd_kNm": 347.0,
+      "utnyttelse": 0.51,
+      "nedboyning_variabel_mm": 6.0,
+      "lengde_m": 5.88,
+      "vekt_kg_per_bjelke": 546,
+      "vippepunkt_Ed_kN_par": 248.6,
+      "strekkforankring_Ed_kN_par": 84.5
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 2.42,
+      "MEd_kNm_per_bjelke": 54.5,
+      "andel_av_MRd": 0.16
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.91,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 284,
+        "utnyttelse": 0.88
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 544,
+        "utnyttelse": 0.46
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 921,
+        "utnyttelse": 0.27
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1193,
+        "utnyttelse": 0.21
+       }
+      ]
+     }
+    },
+    "D": {
+     "soyler": [
+      "D-8"
+     ],
+     "utkraging_m": 1.91,
+     "bjelke": {
+      "profil": "2 × HEB 260",
+      "h_mm": 260,
+      "MEd_kNm_per_bjelke": 184.0,
+      "MRd_kNm": 347.0,
+      "utnyttelse": 0.53,
+      "nedboyning_variabel_mm": 6.8,
+      "lengde_m": 6.01,
+      "vekt_kg_per_bjelke": 558,
+      "vippepunkt_Ed_kN_par": 246.0,
+      "strekkforankring_Ed_kN_par": 87.6
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 2.29,
+      "MEd_kNm_per_bjelke": 63.3,
+      "andel_av_MRd": 0.18
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.91,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 284,
+        "utnyttelse": 0.87
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 544,
+        "utnyttelse": 0.45
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 921,
+        "utnyttelse": 0.27
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1193,
+        "utnyttelse": 0.21
+       }
+      ]
+     }
+    },
+    "E": {
+     "soyler": [
+      "E-8"
+     ],
+     "utkraging_m": 1.91,
+     "bjelke": {
+      "profil": "2 × HEB 260",
+      "h_mm": 260,
+      "MEd_kNm_per_bjelke": 157.1,
+      "MRd_kNm": 347.0,
+      "utnyttelse": 0.45,
+      "nedboyning_variabel_mm": 5.8,
+      "lengde_m": 6.01,
+      "vekt_kg_per_bjelke": 558,
+      "vippepunkt_Ed_kN_par": 209.6,
+      "strekkforankring_Ed_kN_par": 74.8
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 2.29,
+      "MEd_kNm_per_bjelke": 54.1,
+      "andel_av_MRd": 0.16
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.91,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 284,
+        "utnyttelse": 0.74
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 544,
+        "utnyttelse": 0.39
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 921,
+        "utnyttelse": 0.23
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1193,
+        "utnyttelse": 0.18
+       }
+      ]
+     }
+    },
+    "F": {
+     "soyler": [
+      "F-8"
+     ],
+     "utkraging_m": 0.73,
+     "bjelke": {
+      "profil": "2 × HEB 160",
+      "h_mm": 160,
+      "MEd_kNm_per_bjelke": 53.8,
+      "MRd_kNm": 95.7,
+      "utnyttelse": 0.56,
+      "nedboyning_variabel_mm": 3.6,
+      "lengde_m": 4.83,
+      "vekt_kg_per_bjelke": 206,
+      "vippepunkt_Ed_kN_par": 148.6,
+      "strekkforankring_Ed_kN_par": 25.6
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 3.47,
+      "MEd_kNm_per_bjelke": 0.4,
+      "andel_av_MRd": 0.0
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 2.01,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 271,
+        "utnyttelse": 0.55
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 529,
+        "utnyttelse": 0.28
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 903,
+        "utnyttelse": 0.16
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1176,
+        "utnyttelse": 0.13
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "Bermen (akse 9)",
+   "v": [
+    0.45,
+    5.76
+   ],
+   "plate": "B1",
+   "vippepunkt_v": 6.16,
+   "tenner_i_feltet": [
+    1.935,
+    3.72,
+    5.505
+   ],
+   "plateareal_m2": 90.5,
+   "platevolum_m3": 63.4,
+   "fundamenter_over_kanten_kanten_stiples_rundt": [],
+   "fundamenter_innenfor_1_1_fra_grofta_kort_forbaut_grøft": [],
+   "forankring_v": 9.66,
+   "forankring_i": "B2",
+   "bakre_arm_m": 3.5,
+   "rader": {
+    "B": {
+     "soyler": [
+      "B-9"
+     ],
+     "utkraging_m": 2.91,
+     "bjelke": {
+      "profil": "2 × HEB 320",
+      "h_mm": 320,
+      "MEd_kNm_per_bjelke": 187.6,
+      "MRd_kNm": 581.3,
+      "utnyttelse": 0.32,
+      "nedboyning_variabel_mm": 5.9,
+      "lengde_m": 7.01,
+      "vekt_kg_per_bjelke": 890,
+      "vippepunkt_Ed_kN_par": 191.8,
+      "strekkforankring_Ed_kN_par": 89.3
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.29,
+      "MEd_kNm_per_bjelke": 118.5,
+      "andel_av_MRd": 0.2
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.85,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 291,
+        "utnyttelse": 0.66
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 553,
+        "utnyttelse": 0.35
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 931,
+        "utnyttelse": 0.21
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1203,
+        "utnyttelse": 0.16
+       }
+      ]
+     }
+    },
+    "C": {
+     "soyler": [
+      "C-9"
+     ],
+     "utkraging_m": 2.62,
+     "bjelke": {
+      "profil": "2 × HEB 320",
+      "h_mm": 320,
+      "MEd_kNm_per_bjelke": 218.1,
+      "MRd_kNm": 581.3,
+      "utnyttelse": 0.38,
+      "nedboyning_variabel_mm": 6.0,
+      "lengde_m": 6.72,
+      "vekt_kg_per_bjelke": 853,
+      "vippepunkt_Ed_kN_par": 238.1,
+      "strekkforankring_Ed_kN_par": 103.9
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.58,
+      "MEd_kNm_per_bjelke": 119.6,
+      "andel_av_MRd": 0.21
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.85,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 291,
+        "utnyttelse": 0.82
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 553,
+        "utnyttelse": 0.43
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 931,
+        "utnyttelse": 0.26
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1203,
+        "utnyttelse": 0.2
+       }
+      ]
+     }
+    },
+    "D": {
+     "soyler": [
+      "D-9"
+     ],
+     "utkraging_m": 2.58,
+     "bjelke": {
+      "profil": "2 × HEB 300",
+      "h_mm": 300,
+      "MEd_kNm_per_bjelke": 201.2,
+      "MRd_kNm": 505.5,
+      "utnyttelse": 0.4,
+      "nedboyning_variabel_mm": 6.6,
+      "lengde_m": 6.68,
+      "vekt_kg_per_bjelke": 782,
+      "vippepunkt_Ed_kN_par": 221.6,
+      "strekkforankring_Ed_kN_par": 95.8
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.62,
+      "MEd_kNm_per_bjelke": 108.1,
+      "andel_av_MRd": 0.21
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.87,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 288,
+        "utnyttelse": 0.77
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 550,
+        "utnyttelse": 0.4
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 928,
+        "utnyttelse": 0.24
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1200,
+        "utnyttelse": 0.18
+       }
+      ]
+     }
+    },
+    "E": {
+     "soyler": [
+      "E-9"
+     ],
+     "utkraging_m": 2.81,
+     "bjelke": {
+      "profil": "2 × HEB 300",
+      "h_mm": 300,
+      "MEd_kNm_per_bjelke": 186.4,
+      "MRd_kNm": 505.5,
+      "utnyttelse": 0.37,
+      "nedboyning_variabel_mm": 6.8,
+      "lengde_m": 6.91,
+      "vekt_kg_per_bjelke": 808,
+      "vippepunkt_Ed_kN_par": 194.9,
+      "strekkforankring_Ed_kN_par": 88.8
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.39,
+      "MEd_kNm_per_bjelke": 112.4,
+      "andel_av_MRd": 0.22
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.87,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 288,
+        "utnyttelse": 0.68
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 550,
+        "utnyttelse": 0.35
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 928,
+        "utnyttelse": 0.21
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1200,
+        "utnyttelse": 0.16
+       }
+      ]
+     }
+    },
+    "F": {
+     "soyler": [
+      "F-9"
+     ],
+     "utkraging_m": 2.59,
+     "bjelke": {
+      "profil": "2 × HEB 300",
+      "h_mm": 300,
+      "MEd_kNm_per_bjelke": 183.9,
+      "MRd_kNm": 505.5,
+      "utnyttelse": 0.36,
+      "nedboyning_variabel_mm": 6.0,
+      "lengde_m": 6.69,
+      "vekt_kg_per_bjelke": 783,
+      "vippepunkt_Ed_kN_par": 201.8,
+      "strekkforankring_Ed_kN_par": 87.6
+     },
+     "skjot": {
+      "bak_vippepunktet_m": 1.61,
+      "MEd_kNm_per_bjelke": 99.3,
+      "andel_av_MRd": 0.2
+     },
+     "stempel_vippepunkt": {
+      "lengde_m": 1.87,
+      "kontroll": [
+       {
+        "profil": "CHS 88.9×5.0",
+        "NbRd_kN": 288,
+        "utnyttelse": 0.7
+       },
+       {
+        "profil": "CHS 114.3×6.3",
+        "NbRd_kN": 550,
+        "utnyttelse": 0.37
+       },
+       {
+        "profil": "CHS 139.7×8.0",
+        "NbRd_kN": 928,
+        "utnyttelse": 0.22
+       },
+       {
+        "profil": "CHS 168.3×8.0",
+        "NbRd_kN": 1200,
+        "utnyttelse": 0.17
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "betong_minimumsarmering": {
+  "fck_MPa": 30.0,
+  "fctm_MPa": 2.9,
+  "As_min_mm2_per_m": 934,
+  "MRd_As_min_kNm_per_m": 227,
+  "vRdc_MPa": 0.376,
+  "VRdc_kN_per_m": 233,
+  "d_mm": 620.0,
+  "fyd": 434.7826086956522
+ },
+ "forankring_og_plata": [
+  {
+   "id": "B2",
+   "vippepunkt_v": 13.53,
+   "vippepunkt_i": "B3",
+   "forankring_v": 17.3,
+   "forankring_i": "B4",
+   "sum_vippepunkt_Ed_kN": 1385,
+   "sum_forankring_Ed_kN": 635,
+   "toppfaktor_rad": 1.32,
+   "anker": {
+    "stag_per_bjelke": {
+     "stag": "M24 8.8",
+     "NRd_kN": 203,
+     "N_Ed_kN": 100.3,
+     "utnyttelse": 0.49
+    },
+    "T_Ed_kN_par": 167.2,
+    "kantavstand_m": 0.6,
+    "betongkjegle_NRd_kN_par": 433,
+    "utnyttelse_kjegle": 0.39,
+    "fck_som_trengs_MPa": 4.5
+   },
+   "linje_1_1_fra_grofta_v": 13.645,
+   "plater_som_samvirker": [
+    "B3",
+    "B4"
+   ],
+   "tilfeller": {
+    "EQU, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 2191.2,
+       "x_R": 14.14,
+       "holder": true,
+       "kontakt_m": 3.03,
+       "stottelengde_m": 6.32,
+       "B_eff_m": 2.02,
+       "q_eff_kPa": 63.6,
+       "M_maks_kNm_per_m": 35.0,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 4.3,
+         "M_kNm_per_m": 30.8
+        }
+       },
+       "kontroll_likevekt_kNm": -3.0,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 2264.4,
+        "x_R": 13.99,
+        "holder": true,
+        "kontakt_m": 2.58,
+        "stottelengde_m": 3.57,
+        "B_eff_m": 1.72,
+        "q_eff_kPa": 77.3,
+        "M_maks_kNm_per_m": 13.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -4.3,
+        "baereevne_utnyttelse": null
+       },
+       "B4": {
+        "R_kN": -73.2,
+        "holder": false,
+        "grunn": "løfter (resultanten oppover)",
+        "baereevne_utnyttelse": null
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 2191.2,
+       "x_R": 14.14,
+       "holder": true,
+       "kontakt_m": 1.48,
+       "stottelengde_m": 5.8,
+       "B_eff_m": 0.99,
+       "q_eff_kPa": 129.9,
+       "M_maks_kNm_per_m": 42.1,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 4.3,
+         "M_kNm_per_m": 30.8
+        }
+       },
+       "kontroll_likevekt_kNm": -3.0,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 2264.4,
+        "x_R": 13.99,
+        "holder": true,
+        "kontakt_m": 1.03,
+        "stottelengde_m": 3.05,
+        "B_eff_m": 0.69,
+        "q_eff_kPa": 193.1,
+        "M_maks_kNm_per_m": 28.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -4.3,
+        "baereevne_utnyttelse": null
+       },
+       "B4": {
+        "R_kN": -73.2,
+        "holder": false,
+        "grunn": "løfter (resultanten oppover)",
+        "baereevne_utnyttelse": null
+       }
+      }
+     }
+    },
+    "GEO, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 3117.4,
+       "x_R": 14.64,
+       "holder": true,
+       "kontakt_m": 4.53,
+       "stottelengde_m": 6.32,
+       "B_eff_m": 3.02,
+       "q_eff_kPa": 60.6,
+       "M_maks_kNm_per_m": 66.4,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 4.5,
+         "M_kNm_per_m": 65.3
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.88,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.37,
+        "Fyll, middels": 0.88,
+        "Fyll, svak": 1.17,
+        "Fyll, svak og lett (mye koks)": 1.86
+       }
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 2901.5,
+        "x_R": 14.09,
+        "holder": true,
+        "kontakt_m": 2.87,
+        "stottelengde_m": 3.57,
+        "B_eff_m": 1.91,
+        "q_eff_kPa": 89.1,
+        "M_maks_kNm_per_m": 13.8,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -5.7,
+        "baereevne_utnyttelse": 2.05
+       },
+       "B4": {
+        "R_kN": 215.9,
+        "x_R": 22.09,
+        "holder": false,
+        "grunn": "velter (resultanten utenfor jorda som bærer)",
+        "baereevne_utnyttelse": null
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 3117.4,
+       "x_R": 14.64,
+       "holder": true,
+       "kontakt_m": 2.98,
+       "stottelengde_m": 5.8,
+       "B_eff_m": 1.99,
+       "q_eff_kPa": 91.9,
+       "M_maks_kNm_per_m": 84.1,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 12.7,
+         "M_kNm_per_m": 67.9
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 2.03,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.72,
+        "Fyll, middels": 2.03,
+        "Fyll, svak": 2.68,
+        "Fyll, svak og lett (mye koks)": 4.29
+       }
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 2901.5,
+        "x_R": 14.09,
+        "holder": true,
+        "kontakt_m": 1.32,
+        "stottelengde_m": 3.05,
+        "B_eff_m": 0.88,
+        "q_eff_kPa": 193.3,
+        "M_maks_kNm_per_m": 32.1,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -5.7,
+        "baereevne_utnyttelse": 9.64
+       },
+       "B4": {
+        "R_kN": 215.9,
+        "x_R": 22.09,
+        "holder": false,
+        "grunn": "velter (resultanten utenfor jorda som bærer)",
+        "baereevne_utnyttelse": null
+       }
+      }
+     }
+    },
+    "GEO, tørr grop": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 4585.5,
+       "x_R": 15.17,
+       "holder": true,
+       "kontakt_m": 6.11,
+       "stottelengde_m": 6.32,
+       "B_eff_m": 4.08,
+       "q_eff_kPa": 66.0,
+       "M_maks_kNm_per_m": 80.4,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 3.6,
+         "M_kNm_per_m": 80.0
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.71,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.33,
+        "Fyll, middels": 0.71,
+        "Fyll, svak": 0.94,
+        "Fyll, svak og lett (mye koks)": 1.5
+       }
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 3730.8,
+        "x_R": 14.27,
+        "holder": true,
+        "kontakt_m": 3.42,
+        "stottelengde_m": 3.57,
+        "B_eff_m": 2.28,
+        "q_eff_kPa": 96.0,
+        "M_maks_kNm_per_m": 17.0,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -5.7,
+        "baereevne_utnyttelse": 1.85
+       },
+       "B4": {
+        "R_kN": 854.7,
+        "x_R": 19.09,
+        "holder": true,
+        "kontakt_m": 1.08,
+        "stottelengde_m": 2.75,
+        "B_eff_m": 0.72,
+        "q_eff_kPa": 69.6,
+        "M_maks_kNm_per_m": 6.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": 0.6,
+        "baereevne_utnyttelse": 4.24
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 4585.5,
+       "x_R": 15.17,
+       "holder": true,
+       "kontakt_m": 4.57,
+       "stottelengde_m": 5.8,
+       "B_eff_m": 3.05,
+       "q_eff_kPa": 88.3,
+       "M_maks_kNm_per_m": 115.3,
+       "skjot": {
+        "16.700": {
+         "V_kN_per_m": 20.6,
+         "M_kNm_per_m": 104.5
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 1.27,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.54,
+        "Fyll, middels": 1.27,
+        "Fyll, svak": 1.68,
+        "Fyll, svak og lett (mye koks)": 2.69
+       }
+      },
+      "hvert_felt_alene": {
+       "B3": {
+        "R_kN": 3730.8,
+        "x_R": 14.27,
+        "holder": true,
+        "kontakt_m": 1.87,
+        "stottelengde_m": 3.05,
+        "B_eff_m": 1.25,
+        "q_eff_kPa": 175.1,
+        "M_maks_kNm_per_m": 45.3,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -5.7,
+        "baereevne_utnyttelse": 6.15
+       },
+       "B4": {
+        "R_kN": 854.7,
+        "x_R": 19.09,
+        "holder": true,
+        "kontakt_m": 1.08,
+        "stottelengde_m": 2.75,
+        "B_eff_m": 0.72,
+        "q_eff_kPa": 69.6,
+        "M_maks_kNm_per_m": 6.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": 0.6,
+        "baereevne_utnyttelse": 4.24
+       }
+      }
+     }
+    }
+   },
+   "skjot_maa_overfore_per_m": {
+    "16.700": {
+     "V_kN_per_m": 5.9,
+     "M_kNm_per_m": 105.4
+    }
+   },
+   "plata_M_maks_kNm_per_m": 105.9,
+   "As_trengs_plata_mm2_per_m": 436,
+   "kant_ved_grøft": {
+    "utkraging_til_vippepunkt_m": 0.12,
+    "b_eff_m": 0.83,
+    "M_kNm_per_m": 49.2,
+    "As_trengs_mm2_per_m": 203,
+    "As_min_mm2_per_m": 934,
+    "skjaer_MPa": 0.172,
+    "vRdc_MPa": 0.376,
+    "holder": true
+   }
+  },
+  {
+   "id": "B1",
+   "vippepunkt_v": 8.175,
+   "vippepunkt_i": "B2",
+   "forankring_v": 11.675,
+   "forankring_i": "B2",
+   "sum_vippepunkt_Ed_kN": 1024,
+   "sum_forankring_Ed_kN": 322,
+   "toppfaktor_rad": 1.36,
+   "anker": {
+    "stag_per_bjelke": {
+     "stag": "M24 8.8",
+     "NRd_kN": 203,
+     "N_Ed_kN": 52.6,
+     "utnyttelse": 0.26
+    },
+    "T_Ed_kN_par": 87.6,
+    "kantavstand_m": 1.46,
+    "betongkjegle_NRd_kN_par": 546,
+    "utnyttelse_kjegle": 0.16,
+    "fck_som_trengs_MPa": 0.8
+   },
+   "linje_1_1_fra_grofta_v": 8.29,
+   "plater_som_samvirker": [
+    "B2"
+   ],
+   "tilfeller": {
+    "EQU, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 1797.7,
+       "x_R": 8.94,
+       "holder": true,
+       "kontakt_m": 3.49,
+       "stottelengde_m": 5.36,
+       "B_eff_m": 2.33,
+       "q_eff_kPa": 45.3,
+       "M_maks_kNm_per_m": 17.9,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -2.4,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 1797.7,
+        "x_R": 8.94,
+        "holder": true,
+        "kontakt_m": 3.49,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 2.33,
+        "q_eff_kPa": 45.3,
+        "M_maks_kNm_per_m": 17.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -2.4,
+        "baereevne_utnyttelse": null
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 1797.7,
+       "x_R": 8.94,
+       "holder": true,
+       "kontakt_m": 1.94,
+       "stottelengde_m": 4.84,
+       "B_eff_m": 1.3,
+       "q_eff_kPa": 81.4,
+       "M_maks_kNm_per_m": 32.7,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -2.4,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 1797.7,
+        "x_R": 8.94,
+        "holder": true,
+        "kontakt_m": 1.94,
+        "stottelengde_m": 4.84,
+        "B_eff_m": 1.3,
+        "q_eff_kPa": 81.4,
+        "M_maks_kNm_per_m": 32.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -2.4,
+        "baereevne_utnyttelse": null
+       }
+      }
+     }
+    },
+    "GEO, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 2364.9,
+       "x_R": 9.3,
+       "holder": true,
+       "kontakt_m": 4.58,
+       "stottelengde_m": 5.36,
+       "B_eff_m": 3.05,
+       "q_eff_kPa": 45.4,
+       "M_maks_kNm_per_m": 16.5,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -3.6,
+       "baereevne_utnyttelse": 0.65,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.28,
+        "Fyll, middels": 0.65,
+        "Fyll, svak": 0.86,
+        "Fyll, svak og lett (mye koks)": 1.38
+       }
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 2364.9,
+        "x_R": 9.3,
+        "holder": true,
+        "kontakt_m": 4.58,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 3.05,
+        "q_eff_kPa": 45.4,
+        "M_maks_kNm_per_m": 16.5,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -3.6,
+        "baereevne_utnyttelse": 0.65
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 2364.9,
+       "x_R": 9.3,
+       "holder": true,
+       "kontakt_m": 3.04,
+       "stottelengde_m": 4.84,
+       "B_eff_m": 2.02,
+       "q_eff_kPa": 68.5,
+       "M_maks_kNm_per_m": 37.6,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -3.6,
+       "baereevne_utnyttelse": 1.49,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.54,
+        "Fyll, middels": 1.49,
+        "Fyll, svak": 1.97,
+        "Fyll, svak og lett (mye koks)": 3.15
+       }
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 2364.9,
+        "x_R": 9.3,
+        "holder": true,
+        "kontakt_m": 3.04,
+        "stottelengde_m": 4.84,
+        "B_eff_m": 2.02,
+        "q_eff_kPa": 68.5,
+        "M_maks_kNm_per_m": 37.6,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -3.6,
+        "baereevne_utnyttelse": 1.49
+       }
+      }
+     }
+    },
+    "GEO, tørr grop": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 3608.9,
+       "x_R": 9.7,
+       "holder": true,
+       "kontakt_m": 5.36,
+       "stottelengde_m": 5.36,
+       "B_eff_m": 3.85,
+       "q_eff_kPa": 55.0,
+       "M_maks_kNm_per_m": 17.5,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -3.6,
+       "baereevne_utnyttelse": 0.63,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.29,
+        "Fyll, middels": 0.63,
+        "Fyll, svak": 0.83,
+        "Fyll, svak og lett (mye koks)": 1.33
+       }
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 3608.9,
+        "x_R": 9.7,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 3.85,
+        "q_eff_kPa": 55.0,
+        "M_maks_kNm_per_m": 17.5,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -3.6,
+        "baereevne_utnyttelse": 0.63
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 3608.9,
+       "x_R": 9.7,
+       "holder": true,
+       "kontakt_m": 4.23,
+       "stottelengde_m": 4.84,
+       "B_eff_m": 2.82,
+       "q_eff_kPa": 75.1,
+       "M_maks_kNm_per_m": 48.3,
+       "skjot": {},
+       "kontroll_likevekt_kNm": -3.6,
+       "baereevne_utnyttelse": 1.17,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.48,
+        "Fyll, middels": 1.17,
+        "Fyll, svak": 1.55,
+        "Fyll, svak og lett (mye koks)": 2.47
+       }
+      },
+      "hvert_felt_alene": {
+       "B2": {
+        "R_kN": 3608.9,
+        "x_R": 9.7,
+        "holder": true,
+        "kontakt_m": 4.23,
+        "stottelengde_m": 4.84,
+        "B_eff_m": 2.82,
+        "q_eff_kPa": 75.1,
+        "M_maks_kNm_per_m": 48.3,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -3.6,
+        "baereevne_utnyttelse": 1.17
+       }
+      }
+     }
+    }
+   },
+   "skjot_maa_overfore_per_m": {},
+   "plata_M_maks_kNm_per_m": 24.4,
+   "As_trengs_plata_mm2_per_m": 100,
+   "kant_ved_grøft": {
+    "utkraging_til_vippepunkt_m": 0.11,
+    "b_eff_m": 0.83,
+    "M_kNm_per_m": 34.6,
+    "As_trengs_mm2_per_m": 143,
+    "As_min_mm2_per_m": 934,
+    "skjaer_MPa": 0.121,
+    "vRdc_MPa": 0.376,
+    "holder": true
+   }
+  },
+  {
+   "id": "Bermen (akse 9)",
+   "vippepunkt_v": 6.16,
+   "vippepunkt_i": "B1",
+   "forankring_v": 9.66,
+   "forankring_i": "B2",
+   "sum_vippepunkt_Ed_kN": 1048,
+   "sum_forankring_Ed_kN": 465,
+   "toppfaktor_rad": 1.12,
+   "anker": {
+    "stag_per_bjelke": {
+     "stag": "M24 8.8",
+     "NRd_kN": 203,
+     "N_Ed_kN": 62.3,
+     "utnyttelse": 0.31
+    },
+    "T_Ed_kN_par": 103.9,
+    "kantavstand_m": 1.88,
+    "betongkjegle_NRd_kN_par": 546,
+    "utnyttelse_kjegle": 0.19,
+    "fck_som_trengs_MPa": 1.1
+   },
+   "linje_1_1_fra_grofta_v": 6.505,
+   "plater_som_samvirker": [
+    "B1",
+    "B2"
+   ],
+   "tilfeller": {
+    "EQU, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 2244.1,
+       "x_R": 7.66,
+       "holder": true,
+       "kontakt_m": 5.71,
+       "stottelengde_m": 7.37,
+       "B_eff_m": 3.81,
+       "q_eff_kPa": 34.6,
+       "M_maks_kNm_per_m": 61.8,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 18.1,
+         "M_kNm_per_m": 52.7
+        }
+       },
+       "kontroll_likevekt_kNm": -2.8,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 1613.8,
+        "x_R": 6.35,
+        "holder": true,
+        "kontakt_m": 1.76,
+        "stottelengde_m": 2.02,
+        "B_eff_m": 1.17,
+        "q_eff_kPa": 80.9,
+        "M_maks_kNm_per_m": 7.3,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -3.3,
+        "baereevne_utnyttelse": null
+       },
+       "B2": {
+        "R_kN": 630.3,
+        "x_R": 11.04,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 4.18,
+        "q_eff_kPa": 8.8,
+        "M_maks_kNm_per_m": 9.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": 0.5,
+        "baereevne_utnyttelse": null
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 2244.1,
+       "x_R": 7.66,
+       "holder": true,
+       "kontakt_m": 3.48,
+       "stottelengde_m": 6.63,
+       "B_eff_m": 2.32,
+       "q_eff_kPa": 56.8,
+       "M_maks_kNm_per_m": 85.1,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 15.9,
+         "M_kNm_per_m": 81.6
+        }
+       },
+       "kontroll_likevekt_kNm": -2.8,
+       "baereevne_utnyttelse": null
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 1613.8,
+        "x_R": 6.35,
+        "holder": false,
+        "grunn": "velter (resultanten utenfor jorda som bærer)",
+        "baereevne_utnyttelse": null
+       },
+       "B2": {
+        "R_kN": 630.3,
+        "x_R": 11.04,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 4.18,
+        "q_eff_kPa": 8.8,
+        "M_maks_kNm_per_m": 9.9,
+        "skjot": {},
+        "kontroll_likevekt_kNm": 0.5,
+        "baereevne_utnyttelse": null
+       }
+      }
+     }
+    },
+    "GEO, gropa fylt": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 3291.3,
+       "x_R": 7.99,
+       "holder": true,
+       "kontakt_m": 6.69,
+       "stottelengde_m": 7.37,
+       "B_eff_m": 4.46,
+       "q_eff_kPa": 43.3,
+       "M_maks_kNm_per_m": 73.1,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 23.9,
+         "M_kNm_per_m": 62.8
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.43,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.2,
+        "Fyll, middels": 0.43,
+        "Fyll, svak": 0.56,
+        "Fyll, svak og lett (mye koks)": 0.9
+       }
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 2093.8,
+        "x_R": 6.41,
+        "holder": true,
+        "kontakt_m": 1.94,
+        "stottelengde_m": 2.02,
+        "B_eff_m": 1.29,
+        "q_eff_kPa": 95.2,
+        "M_maks_kNm_per_m": 8.8,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -4.4,
+        "baereevne_utnyttelse": 3.24
+       },
+       "B2": {
+        "R_kN": 1197.5,
+        "x_R": 10.77,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 4.73,
+        "q_eff_kPa": 14.9,
+        "M_maks_kNm_per_m": 19.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -0.7,
+        "baereevne_utnyttelse": 0.14
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 3291.3,
+       "x_R": 7.99,
+       "holder": true,
+       "kontakt_m": 4.46,
+       "stottelengde_m": 6.63,
+       "B_eff_m": 2.97,
+       "q_eff_kPa": 64.9,
+       "M_maks_kNm_per_m": 113.2,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 28.3,
+         "M_kNm_per_m": 105.0
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.96,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.4,
+        "Fyll, middels": 0.96,
+        "Fyll, svak": 1.27,
+        "Fyll, svak og lett (mye koks)": 2.03
+       }
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 2093.8,
+        "x_R": 6.41,
+        "holder": false,
+        "grunn": "velter (resultanten utenfor jorda som bærer)",
+        "baereevne_utnyttelse": null
+       },
+       "B2": {
+        "R_kN": 1197.5,
+        "x_R": 10.77,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 4.73,
+        "q_eff_kPa": 14.9,
+        "M_maks_kNm_per_m": 19.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -0.7,
+        "baereevne_utnyttelse": 0.14
+       }
+      }
+     }
+    },
+    "GEO, tørr grop": {
+     "grøfta forbaut": {
+      "med_samvirke": {
+       "R_kN": 5003.4,
+       "x_R": 8.49,
+       "holder": true,
+       "kontakt_m": 7.37,
+       "stottelengde_m": 7.37,
+       "B_eff_m": 5.46,
+       "q_eff_kPa": 53.8,
+       "M_maks_kNm_per_m": 74.3,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 24.5,
+         "M_kNm_per_m": 63.5
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.43,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.22,
+        "Fyll, middels": 0.43,
+        "Fyll, svak": 0.57,
+        "Fyll, svak og lett (mye koks)": 0.92
+       }
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 2561.9,
+        "x_R": 6.47,
+        "holder": true,
+        "kontakt_m": 2.02,
+        "stottelengde_m": 2.02,
+        "B_eff_m": 1.42,
+        "q_eff_kPa": 105.6,
+        "M_maks_kNm_per_m": 8.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -4.4,
+        "baereevne_utnyttelse": 3.26
+       },
+       "B2": {
+        "R_kN": 2441.5,
+        "x_R": 10.61,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 5.05,
+        "q_eff_kPa": 28.4,
+        "M_maks_kNm_per_m": 19.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -0.7,
+        "baereevne_utnyttelse": 0.25
+       }
+      }
+     },
+     "uten jord innenfor 1:1": {
+      "med_samvirke": {
+       "R_kN": 5003.4,
+       "x_R": 8.49,
+       "holder": true,
+       "kontakt_m": 5.95,
+       "stottelengde_m": 6.63,
+       "B_eff_m": 3.97,
+       "q_eff_kPa": 74.0,
+       "M_maks_kNm_per_m": 136.6,
+       "skjot": {
+        "7.775": {
+         "V_kN_per_m": 38.1,
+         "M_kNm_per_m": 122.0
+        }
+       },
+       "kontroll_likevekt_kNm": -5.1,
+       "baereevne_utnyttelse": 0.82,
+       "baereevne_utnyttelse_per_sett": {
+        "RIB": 0.38,
+        "Fyll, middels": 0.82,
+        "Fyll, svak": 1.08,
+        "Fyll, svak og lett (mye koks)": 1.73
+       }
+      },
+      "hvert_felt_alene": {
+       "B1": {
+        "R_kN": 2561.9,
+        "x_R": 6.47,
+        "holder": false,
+        "grunn": "velter (resultanten utenfor jorda som bærer)",
+        "baereevne_utnyttelse": null
+       },
+       "B2": {
+        "R_kN": 2441.5,
+        "x_R": 10.61,
+        "holder": true,
+        "kontakt_m": 5.36,
+        "stottelengde_m": 5.36,
+        "B_eff_m": 5.05,
+        "q_eff_kPa": 28.4,
+        "M_maks_kNm_per_m": 19.7,
+        "skjot": {},
+        "kontroll_likevekt_kNm": -0.7,
+        "baereevne_utnyttelse": 0.25
+       }
+      }
+     }
+    }
+   },
+   "skjot_maa_overfore_per_m": {
+    "7.775": {
+     "V_kN_per_m": 27.3,
+     "M_kNm_per_m": 70.9
+    }
+   },
+   "plata_M_maks_kNm_per_m": 82.9,
+   "As_trengs_plata_mm2_per_m": 342,
+   "kant_ved_grøft": {
+    "utkraging_til_vippepunkt_m": 0.34,
+    "b_eff_m": 1.29,
+    "M_kNm_per_m": 65.1,
+    "As_trengs_mm2_per_m": 268,
+    "As_min_mm2_per_m": 934,
+    "skjaer_MPa": 0.083,
+    "vRdc_MPa": 0.376,
+    "holder": true
+   }
+  }
+ ],
+ "B3_utkraget_fra_B4_forkastet": {
+  "vippepunkt_v": 17.099999999999998,
+  "forankring_v": 18.849999999999998,
+  "bakre_arm_m": 1.75,
+  "sum_forankring_Ed_kN": 1457,
+  "B4_egenvekt_torr_kN": 821,
+  "B4_egenvekt_under_vann_kN": 469,
+  "B4_stabiliserende_EQU_kN": 562,
+  "merknad": "Forankringen er større enn det B4 og søylene på B4 holder nede, og B4 har ingen plate nord for seg (tverrmuren)."
+ },
+ "sorkant_B1": {
+  "design": {
+   "z_topp": 2.15,
+   "hoyde_m": 1.3,
+   "K0": 0.5,
+   "Kp_d": 2.37,
+   "phi_d_grader": 23.9,
+   "per_stender_ved_fundament": {
+    "u 2.29": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.53,
+     "P_stiver_kN": 75.1,
+     "M_maks_kNm": 15.5
+    },
+    "u 5.58": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.55,
+     "P_stiver_kN": 85.0,
+     "M_maks_kNm": 17.3
+    },
+    "u 9.07": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.55,
+     "P_stiver_kN": 81.2,
+     "M_maks_kNm": 16.7
+    },
+    "u 12.08": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.55,
+     "P_stiver_kN": 82.1,
+     "M_maks_kNm": 17.0
+    },
+    "u 14.44": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.57,
+     "P_stiver_kN": 84.8,
+     "M_maks_kNm": 17.6
+    }
+   },
+   "dimensjonerende": {
+    "u": 5.58,
+    "tann_skyves": "inn i bermen",
+    "D_likevekt_m": 0.55,
+    "P_stiver_kN": 85.0,
+    "M_maks_kNm": 17.3,
+    "D_valgt_m": 0.8
+   },
+   "stender": {
+    "profil": "HEB 160",
+    "utnyttelse": 0.14,
+    "lengde_m": 2.1,
+    "kg": 89
+   },
+   "trykk_maks_over_bunn_kPa": 49.0,
+   "planke_trengs_mm": 65,
+   "planke_valgt_mm": 73,
+   "stiver": {
+    "lengde_m": 1.75,
+    "valgt": {
+     "profil": "CHS 88.9×5.0",
+     "NbRd_kN": 303,
+     "utnyttelse": 0.28
+    }
+   },
+   "passiv_kile_foran_m": 1.23,
+   "antall_stendere": 14,
+   "stiverkraft_sum_kN": 994
+  },
+  "forventet": {
+   "z_topp": 1.6,
+   "hoyde_m": 0.75,
+   "K0": 0.5,
+   "Kp_d": 2.37,
+   "phi_d_grader": 23.9,
+   "per_stender_ved_fundament": {
+    "u 2.29": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.11,
+     "P_stiver_kN": 32.7,
+     "M_maks_kNm": 3.3
+    },
+    "u 5.58": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.13,
+     "P_stiver_kN": 40.6,
+     "M_maks_kNm": 4.2
+    },
+    "u 9.07": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.12,
+     "P_stiver_kN": 37.0,
+     "M_maks_kNm": 3.8
+    },
+    "u 12.08": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.13,
+     "P_stiver_kN": 37.9,
+     "M_maks_kNm": 3.9
+    },
+    "u 14.44": {
+     "tann_skyves": "inn i bermen",
+     "D_likevekt_m": 0.14,
+     "P_stiver_kN": 39.3,
+     "M_maks_kNm": 4.1
+    }
+   },
+   "dimensjonerende": {
+    "u": 5.58,
+    "tann_skyves": "inn i bermen",
+    "D_likevekt_m": 0.13,
+    "P_stiver_kN": 40.6,
+    "M_maks_kNm": 4.2,
+    "D_valgt_m": 0.8
+   },
+   "stender": {
+    "profil": "HEB 160",
+    "utnyttelse": 0.04,
+    "lengde_m": 1.55,
+    "kg": 66
+   },
+   "trykk_maks_over_bunn_kPa": 42.3,
+   "planke_trengs_mm": 60,
+   "planke_valgt_mm": 73,
+   "stiver": {
+    "lengde_m": 1.75,
+    "valgt": {
+     "profil": "CHS 88.9×5.0",
+     "NbRd_kN": 303,
+     "utnyttelse": 0.13
+    }
+   },
+   "passiv_kile_foran_m": 1.23,
+   "antall_stendere": 14,
+   "stiverkraft_sum_kN": 457
+  },
+  "fundamenter_bak": [
+   {
+    "u": 2.29,
+    "avstand_m": 2.01,
+    "bunn": 2.3,
+    "Q_Ed_kN": 102.5
+   },
+   {
+    "u": 5.58,
+    "avstand_m": 1.62,
+    "bunn": 2.2,
+    "Q_Ed_kN": 134.2
+   },
+   {
+    "u": 9.07,
+    "avstand_m": 1.9,
+    "bunn": 2.3,
+    "Q_Ed_kN": 125.8
+   },
+   {
+    "u": 12.08,
+    "avstand_m": 1.86,
+    "bunn": 2.3,
+    "Q_Ed_kN": 106.1
+   },
+   {
+    "u": 14.44,
+    "avstand_m": 1.64,
+    "bunn": 2.3,
+    "Q_Ed_kN": 114.2
+   }
+  ],
+  "glidning_B2": {
+   "sum_stiverkraft_kN": 994,
+   "friksjon_under_B2_kN": 639,
+   "passivt_mot_tennene_i_B2_kN": 272,
+   "friksjon_under_B2_til_B4_kN": 1392,
+   "utnyttelse_B2_med_tenner": 1.09,
+   "utnyttelse_B2_til_B4_med_tenner": 0.6,
+   "merknad": "Tørr egenvekt × 0,9 og tan φd (gropa er lenset når stiverne tar last). B2 alene med tennene holder ikke helt. Med skjøtene mot B3 og B4, som kreves uansett, holder det."
+  }
+ },
+ "aak_i_utvidelsen": {
+  "spenn_m": 1.8,
+  "bjelke": {
+   "profil": "2 × HEB 160",
+   "h_mm": 160,
+   "MEd_kNm_per_bjelke": 18.9,
+   "MRd_kNm": 95.7,
+   "utnyttelse": 0.2,
+   "nedboyning_variabel_mm": 0.3,
+   "nedboyning_egenvekt_bjelke_mm": 0.0,
+   "vekt_kg_per_bjelke": 77,
+   "R_sor_Ed_kN_par": 35.5,
+   "R_nord_Ed_kN_par": 35.5
+  }
+ },
+ "bjelkeliste": [
+  {
+   "felt": "B4",
+   "rad": "B",
+   "profil": "2 × HEB 160",
+   "lengde_m": 7.79,
+   "vekt_kg_per_bjelke": 332
+  },
+  {
+   "felt": "B4",
+   "rad": "C",
+   "profil": "2 × HEB 160",
+   "lengde_m": 4.99,
+   "vekt_kg_per_bjelke": 213
+  },
+  {
+   "felt": "B4",
+   "rad": "D",
+   "profil": "2 × HEB 160",
+   "lengde_m": 4.9,
+   "vekt_kg_per_bjelke": 209
+  },
+  {
+   "felt": "B4",
+   "rad": "E",
+   "profil": "2 × HEB 160",
+   "lengde_m": 4.97,
+   "vekt_kg_per_bjelke": 212
+  },
+  {
+   "felt": "B4",
+   "rad": "F",
+   "profil": "2 × HEB 200",
+   "lengde_m": 7.24,
+   "vekt_kg_per_bjelke": 444
+  },
+  {
+   "felt": "B3",
+   "rad": "B",
+   "profil": "2 × HEB 300",
+   "lengde_m": 8.79,
+   "vekt_kg_per_bjelke": 1029
+  },
+  {
+   "felt": "B3",
+   "rad": "C",
+   "profil": "2 × HEB 340",
+   "lengde_m": 9.23,
+   "vekt_kg_per_bjelke": 1237
+  },
+  {
+   "felt": "B3",
+   "rad": "D",
+   "profil": "2 × HEB 340",
+   "lengde_m": 9.15,
+   "vekt_kg_per_bjelke": 1226
+  },
+  {
+   "felt": "B3",
+   "rad": "E",
+   "profil": "2 × HEB 320",
+   "lengde_m": 8.84,
+   "vekt_kg_per_bjelke": 1124
+  },
+  {
+   "felt": "B3",
+   "rad": "F",
+   "profil": "2 × HEB 280",
+   "lengde_m": 8.52,
+   "vekt_kg_per_bjelke": 877
+  },
+  {
+   "felt": "B2",
+   "rad": "B",
+   "profil": "2 × HEB 340",
+   "lengde_m": 7.35,
+   "vekt_kg_per_bjelke": 985
+  },
+  {
+   "felt": "B2",
+   "rad": "C",
+   "profil": "2 × HEB 400",
+   "lengde_m": 7.51,
+   "vekt_kg_per_bjelke": 1164
+  },
+  {
+   "felt": "B2",
+   "rad": "D",
+   "profil": "2 × HEB 450",
+   "lengde_m": 7.62,
+   "vekt_kg_per_bjelke": 1303
+  },
+  {
+   "felt": "B2",
+   "rad": "E",
+   "profil": "2 × HEB 360",
+   "lengde_m": 7.4,
+   "vekt_kg_per_bjelke": 1051
+  },
+  {
+   "felt": "B2",
+   "rad": "F",
+   "profil": "2 × HEB 320",
+   "lengde_m": 7.19,
+   "vekt_kg_per_bjelke": 913
+  },
+  {
+   "felt": "B1",
+   "rad": "B",
+   "profil": "2 × HEB 200",
+   "lengde_m": 5.51,
+   "vekt_kg_per_bjelke": 337
+  },
+  {
+   "felt": "B1",
+   "rad": "C",
+   "profil": "2 × HEB 260",
+   "lengde_m": 5.88,
+   "vekt_kg_per_bjelke": 546
+  },
+  {
+   "felt": "B1",
+   "rad": "D",
+   "profil": "2 × HEB 260",
+   "lengde_m": 6.01,
+   "vekt_kg_per_bjelke": 558
+  },
+  {
+   "felt": "B1",
+   "rad": "E",
+   "profil": "2 × HEB 260",
+   "lengde_m": 6.01,
+   "vekt_kg_per_bjelke": 558
+  },
+  {
+   "felt": "B1",
+   "rad": "F",
+   "profil": "2 × HEB 160",
+   "lengde_m": 4.83,
+   "vekt_kg_per_bjelke": 206
+  },
+  {
+   "felt": "Bermen (akse 9)",
+   "rad": "B",
+   "profil": "2 × HEB 320",
+   "lengde_m": 7.01,
+   "vekt_kg_per_bjelke": 890
+  },
+  {
+   "felt": "Bermen (akse 9)",
+   "rad": "C",
+   "profil": "2 × HEB 320",
+   "lengde_m": 6.72,
+   "vekt_kg_per_bjelke": 853
+  },
+  {
+   "felt": "Bermen (akse 9)",
+   "rad": "D",
+   "profil": "2 × HEB 300",
+   "lengde_m": 6.68,
+   "vekt_kg_per_bjelke": 782
+  },
+  {
+   "felt": "Bermen (akse 9)",
+   "rad": "E",
+   "profil": "2 × HEB 300",
+   "lengde_m": 6.91,
+   "vekt_kg_per_bjelke": 808
+  },
+  {
+   "felt": "Bermen (akse 9)",
+   "rad": "F",
+   "profil": "2 × HEB 300",
+   "lengde_m": 6.69,
+   "vekt_kg_per_bjelke": 783
+  }
+ ],
+ "staalvekt_t_per_felt": {
+  "B4": 2.8,
+  "B3": 11.0,
+  "B2": 10.8,
+  "B1": 4.4,
+  "Bermen (akse 9)": 8.2
+ }
+}

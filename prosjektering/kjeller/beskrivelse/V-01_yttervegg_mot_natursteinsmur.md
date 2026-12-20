@@ -17,7 +17,7 @@ Ny bærende og vanntett betongvegg med ensidig forskaling:
   - mot langveggene: 42,5 m, samme høyde, fordi murtoppen er antatt lik (AN12)
   - mot Fjordgata: 17,05 m, i full høyde 2,80 m (B), ensidig mot jord eller avstivning
 - **Tykkelse:** 300 mm i gjennomsnitt (ISY 05.2).
-- **Betong:** B45 M40 Cl 0,10, XS3. Utførelsesklasse 2 for vegg og 3 for armering (ISY, B8).
+- **Betong:** B45 MF40 Cl 0,10, XS3. Utførelsesklasse 2 for vegg og 3 for armering (ISY, B8).
 - **Muren belastes ikke av støpetrykket** (beregninger § 4):
   - Mot muren settes en tapt bakforskaling med XPS-glidesjikt (ISY 05.27/05.28). Den går fra renseskiktet (+0,85) til murtoppen, også langs kanten av plata, og er stagt til innerforskalingen (K-300).
   - Veggen støpes i én høyde fra overkant plate til underkant etasjeskiller, per seksjon på ca. 8 m (V-01 og V-02 sammen). Stigehastigheten kontrolleres, og det blir ingen horisontale skjøter.

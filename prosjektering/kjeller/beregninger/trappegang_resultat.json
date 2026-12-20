@@ -1363,267 +1363,267 @@
   "lastfase_fugen": "eurokode_psi2",
   "totalt": {
    "U_leire": 0.0,
-   "sprang_mm": 60,
-   "samlet_mm": 71,
+   "sprang_mm": 0,
+   "samlet_mm": 58,
    "per_leire_og_fyll": {
-    "M 2.0 MPa, fyll til -0.5": 71,
-    "M 3.5 MPa, fyll til -0.5": 41,
-    "M 5.0 MPa, fyll til -0.5": 30,
-    "M 2.0 MPa, fyll til -1.5": 59,
-    "M 3.5 MPa, fyll til -1.5": 35,
-    "M 5.0 MPa, fyll til -1.5": 26,
+    "M 2.0 MPa, fyll til -0.5": 58,
+    "M 3.5 MPa, fyll til -0.5": 33,
+    "M 5.0 MPa, fyll til -0.5": 24,
+    "M 2.0 MPa, fyll til -1.5": 53,
+    "M 3.5 MPa, fyll til -1.5": 31,
+    "M 5.0 MPa, fyll til -1.5": 22,
     "M 2.0 MPa, fyll til -3.0": 45,
-    "M 3.5 MPa, fyll til -3.0": 28,
-    "M 5.0 MPa, fyll til -3.0": 21
+    "M 3.5 MPa, fyll til -3.0": 27,
+    "M 5.0 MPa, fyll til -3.0": 19
    }
   },
   "etter_at_fugen_lukkes": {
    "1.0": {
     "U_leire": 0.12,
-    "sprang_mm": 51,
-    "samlet_mm": 61,
+    "sprang_mm": 0,
+    "samlet_mm": 58,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 61,
-     "M 3.5 MPa, fyll til -0.5": 35,
-     "M 5.0 MPa, fyll til -0.5": 25,
-     "M 2.0 MPa, fyll til -1.5": 50,
-     "M 3.5 MPa, fyll til -1.5": 28,
-     "M 5.0 MPa, fyll til -1.5": 20,
-     "M 2.0 MPa, fyll til -3.0": 36,
-     "M 3.5 MPa, fyll til -3.0": 21,
-     "M 5.0 MPa, fyll til -3.0": 15
+     "M 2.0 MPa, fyll til -0.5": 58,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 31,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "3.0": {
     "U_leire": 0.2,
-    "sprang_mm": 47,
-    "samlet_mm": 56,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 56,
-     "M 3.5 MPa, fyll til -0.5": 32,
-     "M 5.0 MPa, fyll til -0.5": 22,
-     "M 2.0 MPa, fyll til -1.5": 45,
-     "M 3.5 MPa, fyll til -1.5": 26,
-     "M 5.0 MPa, fyll til -1.5": 18,
-     "M 2.0 MPa, fyll til -3.0": 33,
-     "M 3.5 MPa, fyll til -3.0": 19,
-     "M 5.0 MPa, fyll til -3.0": 13
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "10.0": {
     "U_leire": 0.37,
-    "sprang_mm": 38,
-    "samlet_mm": 45,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 45,
-     "M 3.5 MPa, fyll til -0.5": 26,
-     "M 5.0 MPa, fyll til -0.5": 18,
-     "M 2.0 MPa, fyll til -1.5": 37,
-     "M 3.5 MPa, fyll til -1.5": 21,
-     "M 5.0 MPa, fyll til -1.5": 15,
-     "M 2.0 MPa, fyll til -3.0": 27,
-     "M 3.5 MPa, fyll til -3.0": 15,
-     "M 5.0 MPa, fyll til -3.0": 11
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    }
   },
   "etter_at_doren_monteres": {
    "1.0": {
     "U_leire": 0.17,
-    "sprang_mm": 49,
-    "samlet_mm": 58,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 58,
+     "M 2.0 MPa, fyll til -0.5": 57,
      "M 3.5 MPa, fyll til -0.5": 33,
      "M 5.0 MPa, fyll til -0.5": 23,
-     "M 2.0 MPa, fyll til -1.5": 47,
-     "M 3.5 MPa, fyll til -1.5": 27,
-     "M 5.0 MPa, fyll til -1.5": 19,
-     "M 2.0 MPa, fyll til -3.0": 34,
-     "M 3.5 MPa, fyll til -3.0": 20,
-     "M 5.0 MPa, fyll til -3.0": 14
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "3.0": {
     "U_leire": 0.29,
-    "sprang_mm": 42,
-    "samlet_mm": 50,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 50,
-     "M 3.5 MPa, fyll til -0.5": 29,
-     "M 5.0 MPa, fyll til -0.5": 20,
-     "M 2.0 MPa, fyll til -1.5": 41,
-     "M 3.5 MPa, fyll til -1.5": 23,
-     "M 5.0 MPa, fyll til -1.5": 16,
-     "M 2.0 MPa, fyll til -3.0": 30,
-     "M 3.5 MPa, fyll til -3.0": 17,
-     "M 5.0 MPa, fyll til -3.0": 12
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "10.0": {
     "U_leire": 0.53,
-    "sprang_mm": 29,
-    "samlet_mm": 35,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 35,
-     "M 3.5 MPa, fyll til -0.5": 20,
-     "M 5.0 MPa, fyll til -0.5": 14,
-     "M 2.0 MPa, fyll til -1.5": 29,
-     "M 3.5 MPa, fyll til -1.5": 16,
-     "M 5.0 MPa, fyll til -1.5": 12,
-     "M 2.0 MPa, fyll til -3.0": 21,
-     "M 3.5 MPa, fyll til -3.0": 12,
-     "M 5.0 MPa, fyll til -3.0": 9
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    }
   },
   "etter_avretting": {
    "1.0": {
     "U_leire": 0.37,
-    "sprang_mm": 38,
-    "samlet_mm": 45,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 45,
-     "M 3.5 MPa, fyll til -0.5": 26,
-     "M 5.0 MPa, fyll til -0.5": 18,
-     "M 2.0 MPa, fyll til -1.5": 37,
-     "M 3.5 MPa, fyll til -1.5": 21,
-     "M 5.0 MPa, fyll til -1.5": 15,
-     "M 2.0 MPa, fyll til -3.0": 27,
-     "M 3.5 MPa, fyll til -3.0": 15,
-     "M 5.0 MPa, fyll til -3.0": 11
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "3.0": {
     "U_leire": 0.64,
-    "sprang_mm": 23,
-    "samlet_mm": 28,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 28,
-     "M 3.5 MPa, fyll til -0.5": 16,
-     "M 5.0 MPa, fyll til -0.5": 11,
-     "M 2.0 MPa, fyll til -1.5": 23,
-     "M 3.5 MPa, fyll til -1.5": 13,
-     "M 5.0 MPa, fyll til -1.5": 9,
-     "M 2.0 MPa, fyll til -3.0": 17,
-     "M 3.5 MPa, fyll til -3.0": 10,
-     "M 5.0 MPa, fyll til -3.0": 7
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    },
    "10.0": {
     "U_leire": 0.95,
-    "sprang_mm": 6,
-    "samlet_mm": 9,
+    "sprang_mm": 0,
+    "samlet_mm": 57,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 9,
-     "M 3.5 MPa, fyll til -0.5": 5,
-     "M 5.0 MPa, fyll til -0.5": 3,
-     "M 2.0 MPa, fyll til -1.5": 7,
-     "M 3.5 MPa, fyll til -1.5": 4,
-     "M 5.0 MPa, fyll til -1.5": 3,
-     "M 2.0 MPa, fyll til -3.0": 6,
-     "M 3.5 MPa, fyll til -3.0": 3,
-     "M 5.0 MPa, fyll til -3.0": 2
+     "M 2.0 MPa, fyll til -0.5": 57,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 22,
+     "M 2.0 MPa, fyll til -3.0": 45,
+     "M 3.5 MPa, fyll til -3.0": 27,
+     "M 5.0 MPa, fyll til -3.0": 19
     }
    }
   },
   "psi2_etter_at_doren_monteres": {
    "1.0": {
     "U_leire": 0.17,
-    "sprang_mm": 54,
-    "samlet_mm": 64,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 64,
-     "M 3.5 MPa, fyll til -0.5": 36,
-     "M 5.0 MPa, fyll til -0.5": 26,
-     "M 2.0 MPa, fyll til -1.5": 52,
-     "M 3.5 MPa, fyll til -1.5": 30,
-     "M 5.0 MPa, fyll til -1.5": 21,
-     "M 2.0 MPa, fyll til -3.0": 39,
-     "M 3.5 MPa, fyll til -3.0": 22,
-     "M 5.0 MPa, fyll til -3.0": 16
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    },
    "3.0": {
     "U_leire": 0.29,
-    "sprang_mm": 48,
-    "samlet_mm": 56,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 56,
-     "M 3.5 MPa, fyll til -0.5": 32,
-     "M 5.0 MPa, fyll til -0.5": 22,
-     "M 2.0 MPa, fyll til -1.5": 46,
-     "M 3.5 MPa, fyll til -1.5": 26,
-     "M 5.0 MPa, fyll til -1.5": 18,
-     "M 2.0 MPa, fyll til -3.0": 34,
-     "M 3.5 MPa, fyll til -3.0": 20,
-     "M 5.0 MPa, fyll til -3.0": 14
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    },
    "10.0": {
     "U_leire": 0.53,
-    "sprang_mm": 35,
-    "samlet_mm": 41,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 41,
-     "M 3.5 MPa, fyll til -0.5": 23,
-     "M 5.0 MPa, fyll til -0.5": 16,
-     "M 2.0 MPa, fyll til -1.5": 34,
-     "M 3.5 MPa, fyll til -1.5": 19,
-     "M 5.0 MPa, fyll til -1.5": 14,
-     "M 2.0 MPa, fyll til -3.0": 26,
-     "M 3.5 MPa, fyll til -3.0": 15,
-     "M 5.0 MPa, fyll til -3.0": 10
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    }
   },
   "psi2_etter_avretting": {
    "1.0": {
     "U_leire": 0.37,
-    "sprang_mm": 43,
-    "samlet_mm": 51,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 51,
-     "M 3.5 MPa, fyll til -0.5": 29,
-     "M 5.0 MPa, fyll til -0.5": 20,
-     "M 2.0 MPa, fyll til -1.5": 42,
-     "M 3.5 MPa, fyll til -1.5": 24,
-     "M 5.0 MPa, fyll til -1.5": 17,
-     "M 2.0 MPa, fyll til -3.0": 31,
-     "M 3.5 MPa, fyll til -3.0": 18,
-     "M 5.0 MPa, fyll til -3.0": 13
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    },
    "3.0": {
     "U_leire": 0.64,
-    "sprang_mm": 29,
-    "samlet_mm": 34,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 34,
-     "M 3.5 MPa, fyll til -0.5": 19,
-     "M 5.0 MPa, fyll til -0.5": 13,
-     "M 2.0 MPa, fyll til -1.5": 28,
-     "M 3.5 MPa, fyll til -1.5": 16,
-     "M 5.0 MPa, fyll til -1.5": 11,
-     "M 2.0 MPa, fyll til -3.0": 21,
-     "M 3.5 MPa, fyll til -3.0": 12,
-     "M 5.0 MPa, fyll til -3.0": 9
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    },
    "10.0": {
     "U_leire": 0.95,
-    "sprang_mm": 12,
-    "samlet_mm": 14,
+    "sprang_mm": 0,
+    "samlet_mm": 164,
     "per_leire_og_fyll": {
-     "M 2.0 MPa, fyll til -0.5": 14,
-     "M 3.5 MPa, fyll til -0.5": 8,
-     "M 5.0 MPa, fyll til -0.5": 6,
-     "M 2.0 MPa, fyll til -1.5": 12,
-     "M 3.5 MPa, fyll til -1.5": 7,
-     "M 5.0 MPa, fyll til -1.5": 5,
-     "M 2.0 MPa, fyll til -3.0": 10,
-     "M 3.5 MPa, fyll til -3.0": 6,
-     "M 5.0 MPa, fyll til -3.0": 4
+     "M 2.0 MPa, fyll til -0.5": 164,
+     "M 3.5 MPa, fyll til -0.5": 95,
+     "M 5.0 MPa, fyll til -0.5": 67,
+     "M 2.0 MPa, fyll til -1.5": 151,
+     "M 3.5 MPa, fyll til -1.5": 88,
+     "M 5.0 MPa, fyll til -1.5": 62,
+     "M 2.0 MPa, fyll til -3.0": 132,
+     "M 3.5 MPa, fyll til -3.0": 78,
+     "M 5.0 MPa, fyll til -3.0": 56
     }
    }
   }
@@ -1638,136 +1638,1249 @@
   },
   "vx_tillegg_mm": {
    "svinn": 2.0,
-   "glidning_av_karet": 5.0
+   "glidning_av_karet": 10.0
   },
   "uten_byggefolge": {
    "U_leire": 0.0,
-   "sprang_mm": 69,
-   "samlet_mm": 84,
+   "sprang_mm": 0,
+   "samlet_mm": 161,
    "per_leire_og_fyll": {
-    "M 2.0 MPa, fyll til -0.5": 84,
-    "M 3.5 MPa, fyll til -0.5": 52,
-    "M 5.0 MPa, fyll til -0.5": 39,
-    "M 2.0 MPa, fyll til -1.5": 71,
-    "M 3.5 MPa, fyll til -1.5": 45,
-    "M 5.0 MPa, fyll til -1.5": 35,
-    "M 2.0 MPa, fyll til -3.0": 57,
-    "M 3.5 MPa, fyll til -3.0": 38,
-    "M 5.0 MPa, fyll til -3.0": 30
+    "M 2.0 MPa, fyll til -0.5": 161,
+    "M 3.5 MPa, fyll til -0.5": 92,
+    "M 5.0 MPa, fyll til -0.5": 64,
+    "M 2.0 MPa, fyll til -1.5": 148,
+    "M 3.5 MPa, fyll til -1.5": 85,
+    "M 5.0 MPa, fyll til -1.5": 60,
+    "M 2.0 MPa, fyll til -3.0": 128,
+    "M 3.5 MPa, fyll til -3.0": 75,
+    "M 5.0 MPa, fyll til -3.0": 53
    }
   },
   "kassen_forst": {
    "U_leire": 0.12,
-   "sprang_mm": 61,
-   "samlet_mm": 74,
+   "sprang_mm": 0,
+   "samlet_mm": 161,
    "per_leire_og_fyll": {
-    "M 2.0 MPa, fyll til -0.5": 74,
-    "M 3.5 MPa, fyll til -0.5": 45,
-    "M 5.0 MPa, fyll til -0.5": 34,
-    "M 2.0 MPa, fyll til -1.5": 62,
-    "M 3.5 MPa, fyll til -1.5": 39,
-    "M 5.0 MPa, fyll til -1.5": 29,
-    "M 2.0 MPa, fyll til -3.0": 48,
-    "M 3.5 MPa, fyll til -3.0": 31,
-    "M 5.0 MPa, fyll til -3.0": 24
+    "M 2.0 MPa, fyll til -0.5": 161,
+    "M 3.5 MPa, fyll til -0.5": 92,
+    "M 5.0 MPa, fyll til -0.5": 64,
+    "M 2.0 MPa, fyll til -1.5": 148,
+    "M 3.5 MPa, fyll til -1.5": 85,
+    "M 5.0 MPa, fyll til -1.5": 60,
+    "M 2.0 MPa, fyll til -3.0": 128,
+    "M 3.5 MPa, fyll til -3.0": 75,
+    "M 5.0 MPa, fyll til -3.0": 53
    }
   },
   "uten_byggefolge_med_forhandsforskyvning": {
    "U_leire": 0.0,
-   "sprang_mm": 69,
-   "samlet_mm": 60,
+   "sprang_mm": 0,
+   "samlet_mm": 161,
    "per_leire_og_fyll": {
-    "M 2.0 MPa, fyll til -0.5": 60,
-    "M 3.5 MPa, fyll til -0.5": 47,
-    "M 5.0 MPa, fyll til -0.5": 43,
-    "M 2.0 MPa, fyll til -1.5": 55,
-    "M 3.5 MPa, fyll til -1.5": 45,
-    "M 5.0 MPa, fyll til -1.5": 41,
-    "M 2.0 MPa, fyll til -3.0": 49,
-    "M 3.5 MPa, fyll til -3.0": 42,
-    "M 5.0 MPa, fyll til -3.0": 40
+    "M 2.0 MPa, fyll til -0.5": 161,
+    "M 3.5 MPa, fyll til -0.5": 92,
+    "M 5.0 MPa, fyll til -0.5": 64,
+    "M 2.0 MPa, fyll til -1.5": 148,
+    "M 3.5 MPa, fyll til -1.5": 85,
+    "M 5.0 MPa, fyll til -1.5": 60,
+    "M 2.0 MPa, fyll til -3.0": 128,
+    "M 3.5 MPa, fyll til -3.0": 75,
+    "M 5.0 MPa, fyll til -3.0": 53
    }
   },
-  "forhandsforskyvning_mm": 35,
+  "forhandsforskyvning_mm": 0,
   "omega": {
    "produkt": "Sika Waterbar Omega Clamped Type OKB 41 (fiberarmert elastomer, klemt i vippeflens)",
    "kapasitet_mm": 65.0,
    "kapasitet_ved_bar": 3.0,
    "vanntrykk_her_bar": 0.19,
-   "utnyttelse_uten_byggefolge": 1.29,
-   "utnyttelse_kassen_forst": 1.14,
-   "utnyttelse_dimensjonerende": 0.92
+   "utnyttelse_uten_byggefolge": 2.48,
+   "utnyttelse_kassen_forst": 2.48,
+   "utnyttelse_dimensjonerende": 2.48
   },
   "peler_under_nordenden": {
-   "v_fra": 28.2,
-   "lengde_paa_grunnen_m": 4.08,
-   "setning_ved_fugen_ganger": 1.31,
-   "andel_av_kassens_last_paa_pelene": 0.52,
-   "last_paa_pelene_kN": 409
+   "v_fra": 25.8,
+   "lengde_paa_grunnen_m": 1.68,
+   "setning_ved_fugen_ganger": 0.0,
+   "andel_av_kassens_last_paa_pelene": 1.0,
+   "last_paa_pelene_kN": 792
   },
   "fm500_innstopt": {
    "kapasitet_mm": 48.2,
    "vanntrykk_m": 1.75,
-   "faktisk_last_kassen_forst_mm": 61
+   "faktisk_last_kassen_forst_mm": 58
   },
   "helning_av_kassen": {
    "hoyde_m": 3.1,
    "faktisk": {
     "M 2.0 MPa": {
-     "helning_rad": 0.015,
-     "helning_1_til": 67,
-     "vannrett_i_toppen_mm": 47
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     },
     "M 3.5 MPa": {
-     "helning_rad": 0.0088,
-     "helning_1_til": 114,
-     "vannrett_i_toppen_mm": 27
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     },
     "M 5.0 MPa": {
-     "helning_rad": 0.0063,
-     "helning_1_til": 159,
-     "vannrett_i_toppen_mm": 19
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     }
    },
    "eurokode_psi2": {
     "M 2.0 MPa": {
-     "helning_rad": 0.0181,
-     "helning_1_til": 55,
-     "vannrett_i_toppen_mm": 56
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     },
     "M 3.5 MPa": {
-     "helning_rad": 0.0106,
-     "helning_1_til": 95,
-     "vannrett_i_toppen_mm": 33
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     },
     "M 5.0 MPa": {
-     "helning_rad": 0.0075,
-     "helning_1_til": 133,
-     "vannrett_i_toppen_mm": 23
+     "helning_rad": 0.0,
+     "helning_1_til": null,
+     "vannrett_i_toppen_mm": 0
     }
    }
   },
   "beslutningsregel": {
    "M 2.0 MPa": {
     "samlet_mm": [
-     57,
-     84
+     128,
+     161
     ],
     "fm500_holder": false
    },
    "M 3.5 MPa": {
     "samlet_mm": [
-     38,
-     52
+     75,
+     92
     ],
     "fm500_holder": false
    },
    "M 5.0 MPa": {
     "samlet_mm": [
-     30,
-     39
+     53,
+     64
     ],
     "fm500_holder": false
+   }
+  },
+  "etter_kontrollen": {
+   "_om": "Kontrollen 2026-12-20: fugens plassering (c ved v 24,12, g ved v 25,4 og ved pelesonen), kassen på pelesonen med momentlikevekt for stagene, byggefasen, eksentrisk kryp og fast forhåndsforskyvning (0) med begge fortegn. Vangene og plata ved overgangen regnet som bjelke på fjærer med setningsprofilen. Feltene over fra før kontrollen (uten_byggefolge, kassen_forst, utnyttelse i omega, beslutningsregel, alternativer_med_pelesonen) har ikke disse rettingene.",
+   "pelesonen_fra_v": 25.8,
+   "plasseringer": {
+    "c_ved_doren": {
+     "fuge_v": 24.12,
+     "kassen_v": [
+      24.12,
+      29.65
+     ],
+     "fotavtrykk_m2": 31.9,
+     "pigging_av_vangene_under_stripen_m3": 0.0,
+     "utkraging_fra_pelesonen_m": 1.68,
+     "utkraging_fra_forste_pelerad_m": 2.08,
+     "vekt_kN": 792,
+     "tyngdepunkt_v": 27.29,
+     "oppdrift_U_kN": 876,
+     "bareflate_paa_pelesonen_v": [
+      25.8,
+      29.65
+     ],
+     "resultant_eksentrisitet_m": -0.43,
+     "kjernegrense_m": 0.64,
+     "resultant_i_kjernen": true,
+     "trykk_paa_xps_kPa": {
+      "sor": 59.9,
+      "nord": 11.6
+     },
+     "kryp_ved_fugen_mm": 7.2,
+     "last_paa_pelene": {
+      "karakteristisk_kN": 792,
+      "bruddgrense_1_35_kN": 1070,
+      "i_pelenotatet_bruddgrense_kN": 635,
+      "samme_basis_som_pelenotatet_kN": 910,
+      "_basis": "bruddgrense 1,35 av lasten over det som er smurt ut i landkaret (som tillegg_trapperom_kN i kantsone.json)"
+     },
+     "stag": {
+      "antall": 10,
+      "v": [
+       25.95,
+       26.84,
+       27.72,
+       28.61,
+       29.5,
+       25.95,
+       26.78,
+       27.62,
+       28.46,
+       29.29
+      ],
+      "F_dimensjonerende_kN": 162.4,
+      "angrepspunkt_v": 25.1,
+      "dreier_om_nordenden": true,
+      "N_maks_kN": 50.6,
+      "N_min_kN": 2.1,
+      "NRd_kN": 46.1,
+      "utnyttelse_maks": 1.1
+     },
+     "kassen_lofter_uten_stag_over_kote": 2.84,
+     "byggefase_karplata_uten_vegger": {
+      "vekt_kN": 344,
+      "flyter_uten_stag_over_kote": 1.57,
+      "hoyeste_astronomiske": {
+       "kote": 1.71,
+       "netto_oppdrift_dimensjonerende_kN": 41,
+       "utnyttelse_stag": 0.09
+      },
+      "aarlig_hoyvann": {
+       "kote": 1.87,
+       "netto_oppdrift_dimensjonerende_kN": 41,
+       "utnyttelse_stag": 0.09
+      },
+      "overlop_byggefase": {
+       "kote": 2.3,
+       "netto_oppdrift_dimensjonerende_kN": 41,
+       "utnyttelse_stag": 0.09
+      }
+     },
+     "fugen_karet_paa_peler": {
+      "vx 20 mm": {
+       "vy_mm": [
+        -12,
+        34
+       ],
+       "vx_apning_mm": 26,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 43,
+       "utnyttelse_OKB41": 0.66,
+       "storste_vy_ved_denne_vx_mm": 59,
+       "storste_vx_ved_denne_vy_mm": 55
+      },
+      "vx 50 mm": {
+       "vy_mm": [
+        -12,
+        34
+       ],
+       "vx_apning_mm": 56,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 66,
+       "utnyttelse_OKB41": 1.01,
+       "storste_vy_ved_denne_vx_mm": 33,
+       "storste_vx_ved_denne_vy_mm": 55
+      }
+     },
+     "fugen_karet_paa_peler_men_ikke_utvidelsen": {
+      "M 2.0 MPa": {
+       "setning_karets_side_mm": 85,
+       "vy_mm": 97,
+       "utnyttelse_vx_20": 1.54,
+       "utnyttelse_vx_50": 1.72
+      },
+      "M 3.5 MPa": {
+       "setning_karets_side_mm": 49,
+       "vy_mm": 61,
+       "utnyttelse_vx_20": 1.03,
+       "utnyttelse_vx_50": 1.28
+      },
+      "M 5.0 MPa": {
+       "setning_karets_side_mm": 35,
+       "vy_mm": 47,
+       "utnyttelse_vx_20": 0.83,
+       "utnyttelse_vx_50": 1.13
+      }
+     },
+     "fugen_karet_uten_peler": {
+      "faktisk": {
+       "M 2.0 MPa": {
+        "sprang_mm": 50,
+        "forhandsforskyvning_mm": 25,
+        "utnyttelse_d_vx_20": 0.58,
+        "utnyttelse_e_vx_20": 0.49,
+        "utnyttelse_d_vx_50": 0.98,
+        "utnyttelse_e_vx_50": 0.93
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 26,
+        "forhandsforskyvning_mm": 13,
+        "utnyttelse_d_vx_20": 0.47,
+        "utnyttelse_e_vx_20": 0.48,
+        "utnyttelse_d_vx_50": 0.91,
+        "utnyttelse_e_vx_50": 0.91
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 16,
+        "forhandsforskyvning_mm": 8,
+        "utnyttelse_d_vx_20": 0.44,
+        "utnyttelse_e_vx_20": 0.48,
+        "utnyttelse_d_vx_50": 0.89,
+        "utnyttelse_e_vx_50": 0.91
+       }
+      },
+      "eurokode_psi2": {
+       "M 2.0 MPa": {
+        "sprang_mm": 156,
+        "forhandsforskyvning_mm": 78,
+        "utnyttelse_d_vx_20": 1.29,
+        "utnyttelse_e_vx_20": 0.53,
+        "utnyttelse_d_vx_50": 1.52,
+        "utnyttelse_e_vx_50": 0.96
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 87,
+        "forhandsforskyvning_mm": 44,
+        "utnyttelse_d_vx_20": 0.8,
+        "utnyttelse_e_vx_20": 0.5,
+        "utnyttelse_d_vx_50": 1.13,
+        "utnyttelse_e_vx_50": 0.93
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 59,
+        "forhandsforskyvning_mm": 30,
+        "utnyttelse_d_vx_20": 0.63,
+        "utnyttelse_e_vx_20": 0.49,
+        "utnyttelse_d_vx_50": 1.0,
+        "utnyttelse_e_vx_50": 0.92
+       }
+      }
+     }
+    },
+    "g_v_25_4": {
+     "fuge_v": 25.4,
+     "kassen_v": [
+      25.4,
+      29.65
+     ],
+     "fotavtrykk_m2": 24.5,
+     "pigging_av_vangene_under_stripen_m3": 0.86,
+     "utkraging_fra_pelesonen_m": 0.4,
+     "utkraging_fra_forste_pelerad_m": 0.8,
+     "vekt_kN": 682,
+     "tyngdepunkt_v": 27.82,
+     "oppdrift_U_kN": 673,
+     "bareflate_paa_pelesonen_v": [
+      25.8,
+      29.65
+     ],
+     "resultant_eksentrisitet_m": 0.09,
+     "kjernegrense_m": 0.64,
+     "resultant_i_kjernen": true,
+     "trykk_paa_xps_kPa": {
+      "sor": 26.3,
+      "nord": 35.2
+     },
+     "kryp_ved_fugen_mm": 4.0,
+     "last_paa_pelene": {
+      "karakteristisk_kN": 682,
+      "bruddgrense_1_35_kN": 921,
+      "i_pelenotatet_bruddgrense_kN": 635,
+      "samme_basis_som_pelenotatet_kN": 798,
+      "_basis": "bruddgrense 1,35 av lasten over det som er smurt ut i landkaret (som tillegg_trapperom_kN i kantsone.json)"
+     },
+     "stag": {
+      "antall": 10,
+      "v": [
+       25.95,
+       26.84,
+       27.72,
+       28.61,
+       29.5,
+       25.95,
+       26.78,
+       27.62,
+       28.46,
+       29.29
+      ],
+      "F_dimensjonerende_kN": 58.8,
+      "angrepspunkt_v": 24.47,
+      "dreier_om_nordenden": true,
+      "N_maks_kN": 20.9,
+      "N_min_kN": 0.8,
+      "NRd_kN": 46.1,
+      "utnyttelse_maks": 0.45
+     },
+     "kassen_lofter_uten_stag_over_kote": 3.11,
+     "byggefase_karplata_uten_vegger": {
+      "vekt_kN": 279,
+      "flyter_uten_stag_over_kote": 1.63,
+      "hoyeste_astronomiske": {
+       "kote": 1.71,
+       "netto_oppdrift_dimensjonerende_kN": 18,
+       "utnyttelse_stag": 0.04
+      },
+      "aarlig_hoyvann": {
+       "kote": 1.87,
+       "netto_oppdrift_dimensjonerende_kN": 18,
+       "utnyttelse_stag": 0.04
+      },
+      "overlop_byggefase": {
+       "kote": 2.3,
+       "netto_oppdrift_dimensjonerende_kN": 18,
+       "utnyttelse_stag": 0.04
+      }
+     },
+     "fugen_karet_paa_peler": {
+      "vx 20 mm": {
+       "vy_mm": [
+        -12,
+        31
+       ],
+       "vx_apning_mm": 27,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 41,
+       "utnyttelse_OKB41": 0.63,
+       "storste_vy_ved_denne_vx_mm": 59,
+       "storste_vx_ved_denne_vy_mm": 57
+      },
+      "vx 50 mm": {
+       "vy_mm": [
+        -12,
+        31
+       ],
+       "vx_apning_mm": 57,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 65,
+       "utnyttelse_OKB41": 0.99,
+       "storste_vy_ved_denne_vx_mm": 32,
+       "storste_vx_ved_denne_vy_mm": 57
+      }
+     },
+     "fugen_karet_paa_peler_men_ikke_utvidelsen": {
+      "M 2.0 MPa": {
+       "setning_karets_side_mm": 70,
+       "vy_mm": 82,
+       "utnyttelse_vx_20": 1.32,
+       "utnyttelse_vx_50": 1.53
+      },
+      "M 3.5 MPa": {
+       "setning_karets_side_mm": 40,
+       "vy_mm": 52,
+       "utnyttelse_vx_20": 0.9,
+       "utnyttelse_vx_50": 1.19
+      },
+      "M 5.0 MPa": {
+       "setning_karets_side_mm": 29,
+       "vy_mm": 41,
+       "utnyttelse_vx_20": 0.75,
+       "utnyttelse_vx_50": 1.07
+      }
+     },
+     "fugen_karet_uten_peler": {
+      "faktisk": {
+       "M 2.0 MPa": {
+        "sprang_mm": 55,
+        "forhandsforskyvning_mm": 27,
+        "utnyttelse_d_vx_20": 0.61,
+        "utnyttelse_e_vx_20": 0.5,
+        "utnyttelse_d_vx_50": 1.0,
+        "utnyttelse_e_vx_50": 0.93
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 30,
+        "forhandsforskyvning_mm": 15,
+        "utnyttelse_d_vx_20": 0.49,
+        "utnyttelse_e_vx_20": 0.49,
+        "utnyttelse_d_vx_50": 0.92,
+        "utnyttelse_e_vx_50": 0.92
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 20,
+        "forhandsforskyvning_mm": 10,
+        "utnyttelse_d_vx_20": 0.45,
+        "utnyttelse_e_vx_20": 0.48,
+        "utnyttelse_d_vx_50": 0.9,
+        "utnyttelse_e_vx_50": 0.91
+       }
+      },
+      "eurokode_psi2": {
+       "M 2.0 MPa": {
+        "sprang_mm": 157,
+        "forhandsforskyvning_mm": 78,
+        "utnyttelse_d_vx_20": 1.3,
+        "utnyttelse_e_vx_20": 0.53,
+        "utnyttelse_d_vx_50": 1.53,
+        "utnyttelse_e_vx_50": 0.97
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 89,
+        "forhandsforskyvning_mm": 44,
+        "utnyttelse_d_vx_20": 0.82,
+        "utnyttelse_e_vx_20": 0.5,
+        "utnyttelse_d_vx_50": 1.14,
+        "utnyttelse_e_vx_50": 0.94
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 61,
+        "forhandsforskyvning_mm": 31,
+        "utnyttelse_d_vx_20": 0.64,
+        "utnyttelse_e_vx_20": 0.49,
+        "utnyttelse_d_vx_50": 1.02,
+        "utnyttelse_e_vx_50": 0.93
+       }
+      }
+     }
+    },
+    "g_ved_pelesonen": {
+     "fuge_v": 25.8,
+     "kassen_v": [
+      25.8,
+      29.65
+     ],
+     "fotavtrykk_m2": 22.2,
+     "pigging_av_vangene_under_stripen_m3": 1.07,
+     "utkraging_fra_pelesonen_m": 0.0,
+     "utkraging_fra_forste_pelerad_m": 0.4,
+     "vekt_kN": 648,
+     "tyngdepunkt_v": 27.97,
+     "oppdrift_U_kN": 610,
+     "bareflate_paa_pelesonen_v": [
+      25.8,
+      29.65
+     ],
+     "resultant_eksentrisitet_m": 0.25,
+     "kjernegrense_m": 0.64,
+     "resultant_i_kjernen": true,
+     "trykk_paa_xps_kPa": {
+      "sor": 17.9,
+      "nord": 40.6
+     },
+     "kryp_ved_fugen_mm": 4.0,
+     "last_paa_pelene": {
+      "karakteristisk_kN": 648,
+      "bruddgrense_1_35_kN": 875,
+      "i_pelenotatet_bruddgrense_kN": 635,
+      "samme_basis_som_pelenotatet_kN": 764,
+      "_basis": "bruddgrense 1,35 av lasten over det som er smurt ut i landkaret (som tillegg_trapperom_kN i kantsone.json)"
+     },
+     "stag": {
+      "antall": 10,
+      "v": [
+       25.95,
+       26.84,
+       27.72,
+       28.61,
+       29.5,
+       25.95,
+       26.78,
+       27.62,
+       28.46,
+       29.29
+      ],
+      "F_dimensjonerende_kN": 26.4,
+      "angrepspunkt_v": 22.22,
+      "dreier_om_nordenden": true,
+      "N_maks_kN": 13.4,
+      "N_min_kN": 0.5,
+      "NRd_kN": 46.1,
+      "utnyttelse_maks": 0.29
+     },
+     "kassen_lofter_uten_stag_over_kote": 3.23,
+     "byggefase_karplata_uten_vegger": {
+      "vekt_kN": 258,
+      "flyter_uten_stag_over_kote": 1.65,
+      "hoyeste_astronomiske": {
+       "kote": 1.71,
+       "netto_oppdrift_dimensjonerende_kN": 11,
+       "utnyttelse_stag": 0.02
+      },
+      "aarlig_hoyvann": {
+       "kote": 1.87,
+       "netto_oppdrift_dimensjonerende_kN": 11,
+       "utnyttelse_stag": 0.02
+      },
+      "overlop_byggefase": {
+       "kote": 2.3,
+       "netto_oppdrift_dimensjonerende_kN": 11,
+       "utnyttelse_stag": 0.02
+      }
+     },
+     "fugen_karet_paa_peler": {
+      "vx 20 mm": {
+       "vy_mm": [
+        -12,
+        31
+       ],
+       "vx_apning_mm": 27,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 41,
+       "utnyttelse_OKB41": 0.63,
+       "storste_vy_ved_denne_vx_mm": 59,
+       "storste_vx_ved_denne_vy_mm": 57
+      },
+      "vx 50 mm": {
+       "vy_mm": [
+        -12,
+        31
+       ],
+       "vx_apning_mm": 57,
+       "vx_lukking_mm": 10,
+       "samlet_mm": 65,
+       "utnyttelse_OKB41": 0.99,
+       "storste_vy_ved_denne_vx_mm": 32,
+       "storste_vx_ved_denne_vy_mm": 57
+      }
+     },
+     "fugen_karet_paa_peler_men_ikke_utvidelsen": {
+      "M 2.0 MPa": {
+       "setning_karets_side_mm": 62,
+       "vy_mm": 74,
+       "utnyttelse_vx_20": 1.21,
+       "utnyttelse_vx_50": 1.44
+      },
+      "M 3.5 MPa": {
+       "setning_karets_side_mm": 36,
+       "vy_mm": 48,
+       "utnyttelse_vx_20": 0.85,
+       "utnyttelse_vx_50": 1.14
+      },
+      "M 5.0 MPa": {
+       "setning_karets_side_mm": 25,
+       "vy_mm": 37,
+       "utnyttelse_vx_20": 0.71,
+       "utnyttelse_vx_50": 1.05
+      }
+     },
+     "fugen_karet_uten_peler": {
+      "faktisk": {
+       "M 2.0 MPa": {
+        "sprang_mm": 55,
+        "forhandsforskyvning_mm": 28,
+        "utnyttelse_d_vx_20": 0.61,
+        "utnyttelse_e_vx_20": 0.5,
+        "utnyttelse_d_vx_50": 1.0,
+        "utnyttelse_e_vx_50": 0.93
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 30,
+        "forhandsforskyvning_mm": 15,
+        "utnyttelse_d_vx_20": 0.49,
+        "utnyttelse_e_vx_20": 0.49,
+        "utnyttelse_d_vx_50": 0.92,
+        "utnyttelse_e_vx_50": 0.92
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 20,
+        "forhandsforskyvning_mm": 10,
+        "utnyttelse_d_vx_20": 0.45,
+        "utnyttelse_e_vx_20": 0.48,
+        "utnyttelse_d_vx_50": 0.9,
+        "utnyttelse_e_vx_50": 0.92
+       }
+      },
+      "eurokode_psi2": {
+       "M 2.0 MPa": {
+        "sprang_mm": 156,
+        "forhandsforskyvning_mm": 78,
+        "utnyttelse_d_vx_20": 1.29,
+        "utnyttelse_e_vx_20": 0.53,
+        "utnyttelse_d_vx_50": 1.52,
+        "utnyttelse_e_vx_50": 0.97
+       },
+       "M 3.5 MPa": {
+        "sprang_mm": 88,
+        "forhandsforskyvning_mm": 44,
+        "utnyttelse_d_vx_20": 0.81,
+        "utnyttelse_e_vx_20": 0.51,
+        "utnyttelse_d_vx_50": 1.14,
+        "utnyttelse_e_vx_50": 0.94
+       },
+       "M 5.0 MPa": {
+        "sprang_mm": 61,
+        "forhandsforskyvning_mm": 31,
+        "utnyttelse_d_vx_20": 0.64,
+        "utnyttelse_e_vx_20": 0.5,
+        "utnyttelse_d_vx_50": 1.02,
+        "utnyttelse_e_vx_50": 0.93
+       }
+      }
+     }
+    }
+   },
+   "vangene_paa_fjaerende_grunn": {
+    "E": {
+     "bredde_m": 1.39,
+     "tykkelse_m": 1.0,
+     "lengde_m": 4.2,
+     "V_Rd_c_min_kN": 364,
+     "per_leire": {
+      "M 2.0 MPa": {
+       "setning_i_midten_mm": 83,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 165,
+        "M_kNm": 362,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 166,
+        "M_kNm": 364,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      },
+      "M 3.5 MPa": {
+       "setning_i_midten_mm": 49,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 165,
+        "M_kNm": 359,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 166,
+        "M_kNm": 363,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      },
+      "M 5.0 MPa": {
+       "setning_i_midten_mm": 35,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 164,
+        "M_kNm": 357,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 166,
+        "M_kNm": 363,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 36,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      }
+     }
+    },
+    "F": {
+     "bredde_m": 1.56,
+     "tykkelse_m": 0.5,
+     "lengde_m": 4.2,
+     "V_Rd_c_min_kN": 236,
+     "per_leire": {
+      "M 2.0 MPa": {
+       "setning_i_midten_mm": 72,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 174,
+        "M_kNm": 372,
+        "mistet_kontakt_m": 2.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 175,
+        "M_kNm": 376,
+        "mistet_kontakt_m": 2.95
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      },
+      "M 3.5 MPa": {
+       "setning_i_midten_mm": 43,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 169,
+        "M_kNm": 356,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 175,
+        "M_kNm": 376,
+        "mistet_kontakt_m": 2.85
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      },
+      "M 5.0 MPa": {
+       "setning_i_midten_mm": 31,
+       "E 10.0 GPa, innspent": {
+        "V_kN": 163,
+        "M_kNm": 340,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 10.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 175,
+        "M_kNm": 375,
+        "mistet_kontakt_m": 2.45
+       },
+       "E 30.0 GPa, leddet": {
+        "V_kN": 40,
+        "M_kNm": 0,
+        "mistet_kontakt_m": 0.0
+       }
+      }
+     }
+    },
+    "plata_per_m": {
+     "tykkelse_m": 0.3,
+     "V_Rd_c_min_kN_per_m": 102,
+     "per_leire": {
+      "M 2.0 MPa": {
+       "E 10.0 GPa, innspent": {
+        "V_kN": 95,
+        "M_kNm": 191,
+        "mistet_kontakt_m": 1.7
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 102,
+        "M_kNm": 216,
+        "mistet_kontakt_m": 3.7
+       }
+      },
+      "M 3.5 MPa": {
+       "E 10.0 GPa, innspent": {
+        "V_kN": 87,
+        "M_kNm": 164,
+        "mistet_kontakt_m": 0.75
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 101,
+        "M_kNm": 211,
+        "mistet_kontakt_m": 2.75
+       }
+      },
+      "M 5.0 MPa": {
+       "E 10.0 GPa, innspent": {
+        "V_kN": 81,
+        "M_kNm": 145,
+        "mistet_kontakt_m": 0.0
+       },
+       "E 30.0 GPa, innspent": {
+        "V_kN": 98,
+        "M_kNm": 201,
+        "mistet_kontakt_m": 2.1
+       }
+      }
+     }
+    }
+   },
+   "peler_under_utvidelsen": {
+    "rader_v": [
+     20.6,
+     22.8,
+     25.0
+    ],
+    "per_rad": 5,
+    "topp": 0.85,
+    "spiss": -22.5,
+    "antall": 15,
+    "pelemeter": 350
+   }
+  },
+  "alternativer_med_pelesonen": {
+   "pelesonen_fra_v": 25.8,
+   "kassen_paa_pelene": true,
+   "armering_forskyvning_vx_mm": 20.0,
+   "vx_tillegg_mm": 12.0,
+   "senkes_ved_mm": 30.0,
+   "dreiepunkt_hengslet_v": 29.4,
+   "faktisk": {
+    "M 2.0 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 26,
+      "forhandsforskyvning_mm": 13,
+      "samlet_med_forhandsforskyvning_mm": 47,
+      "utnyttelse_OKB41": 0.72,
+      "helning_1_til": 807,
+      "vannrett_i_toppen_mm": 4,
+      "sprang_ved_nordre_dor_mm": 95
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 57,
+      "forhandsforskyvning_mm": 28,
+      "samlet_med_forhandsforskyvning_mm": 44,
+      "utnyttelse_OKB41": 0.68,
+      "sprang_ved_sondre_dor_mm": 57,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 34,
+      "samlet_mm": 37,
+      "utnyttelse_OKB41": 0.57,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 57,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 9.7
+       },
+       "3.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 3.2
+       },
+       "10.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 1.0
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 93,
+      "vannrett_i_toppen_mm": 33,
+      "vx_mm": 51,
+      "utnyttelse_OKB41": 0.78
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    },
+    "M 3.5 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 17,
+      "forhandsforskyvning_mm": 9,
+      "samlet_med_forhandsforskyvning_mm": 41,
+      "utnyttelse_OKB41": 0.63,
+      "helning_1_til": 1412,
+      "vannrett_i_toppen_mm": 2,
+      "sprang_ved_nordre_dor_mm": 55
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 33,
+      "forhandsforskyvning_mm": 16,
+      "samlet_med_forhandsforskyvning_mm": 37,
+      "utnyttelse_OKB41": 0.57,
+      "sprang_ved_sondre_dor_mm": 33,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 33,
+      "samlet_mm": 36,
+      "utnyttelse_OKB41": 0.56,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 33,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 41.3
+       },
+       "3.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 13.8
+       },
+       "10.0": {
+        "antall_senkinger": 1,
+        "forste_etter_aar": 4.1
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 161,
+      "vannrett_i_toppen_mm": 19,
+      "vx_mm": 43,
+      "utnyttelse_OKB41": 0.66
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    },
+    "M 5.0 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 13,
+      "forhandsforskyvning_mm": 7,
+      "samlet_med_forhandsforskyvning_mm": 38,
+      "utnyttelse_OKB41": 0.59,
+      "helning_1_til": 2017,
+      "vannrett_i_toppen_mm": 2,
+      "sprang_ved_nordre_dor_mm": 39
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 23,
+      "forhandsforskyvning_mm": 12,
+      "samlet_med_forhandsforskyvning_mm": 35,
+      "utnyttelse_OKB41": 0.54,
+      "sprang_ved_sondre_dor_mm": 23,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 33,
+      "samlet_mm": 36,
+      "utnyttelse_OKB41": 0.56,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 23,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 0,
+        "forste_etter_aar": null
+       },
+       "3.0": {
+        "antall_senkinger": 0,
+        "forste_etter_aar": null
+       },
+       "10.0": {
+        "antall_senkinger": 0,
+        "forste_etter_aar": null
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 228,
+      "vannrett_i_toppen_mm": 14,
+      "vx_mm": 40,
+      "utnyttelse_OKB41": 0.61
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    }
+   },
+   "eurokode_psi2": {
+    "M 2.0 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 31,
+      "forhandsforskyvning_mm": 16,
+      "samlet_med_forhandsforskyvning_mm": 48,
+      "utnyttelse_OKB41": 0.73,
+      "helning_1_til": 230,
+      "vannrett_i_toppen_mm": 14,
+      "sprang_ved_nordre_dor_mm": 187
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 164,
+      "forhandsforskyvning_mm": 82,
+      "samlet_med_forhandsforskyvning_mm": 90,
+      "utnyttelse_OKB41": 1.38,
+      "sprang_ved_sondre_dor_mm": 164,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 36,
+      "samlet_mm": 39,
+      "utnyttelse_OKB41": 0.61,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 164,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 5,
+        "forste_etter_aar": 1.1
+       },
+       "3.0": {
+        "antall_senkinger": 5,
+        "forste_etter_aar": 0.4
+       },
+       "10.0": {
+        "antall_senkinger": 5,
+        "forste_etter_aar": 0.1
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 32,
+      "vannrett_i_toppen_mm": 97,
+      "vx_mm": 97,
+      "utnyttelse_OKB41": 1.49
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    },
+    "M 3.5 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 20,
+      "forhandsforskyvning_mm": 10,
+      "samlet_med_forhandsforskyvning_mm": 41,
+      "utnyttelse_OKB41": 0.63,
+      "helning_1_til": 402,
+      "vannrett_i_toppen_mm": 8,
+      "sprang_ved_nordre_dor_mm": 108
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 95,
+      "forhandsforskyvning_mm": 47,
+      "samlet_med_forhandsforskyvning_mm": 59,
+      "utnyttelse_OKB41": 0.9,
+      "sprang_ved_sondre_dor_mm": 95,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 35,
+      "samlet_mm": 38,
+      "utnyttelse_OKB41": 0.58,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 95,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 2,
+        "forste_etter_aar": 3.3
+       },
+       "3.0": {
+        "antall_senkinger": 3,
+        "forste_etter_aar": 1.1
+       },
+       "10.0": {
+        "antall_senkinger": 3,
+        "forste_etter_aar": 0.3
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 56,
+      "vannrett_i_toppen_mm": 56,
+      "vx_mm": 70,
+      "utnyttelse_OKB41": 1.07
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    },
+    "M 5.0 MPa": {
+     "a_fri_fra_pelene": {
+      "sprang_mm": 16,
+      "forhandsforskyvning_mm": 8,
+      "samlet_med_forhandsforskyvning_mm": 38,
+      "utnyttelse_OKB41": 0.59,
+      "helning_1_til": 574,
+      "vannrett_i_toppen_mm": 5,
+      "sprang_ved_nordre_dor_mm": 77
+     },
+     "d_paa_pelene_fugen_tar_alt": {
+      "sprang_mm": 67,
+      "forhandsforskyvning_mm": 33,
+      "samlet_med_forhandsforskyvning_mm": 48,
+      "utnyttelse_OKB41": 0.73,
+      "sprang_ved_sondre_dor_mm": 67,
+      "helning": 0
+     },
+     "e_paa_pelene_senkbar": {
+      "spenn_i_fugen_vy_mm": 15,
+      "vx_mm": 34,
+      "samlet_mm": 37,
+      "utnyttelse_OKB41": 0.57,
+      "sprang_ved_sondre_dor_mm": "±15",
+      "samlet_senking_mm": 67,
+      "senkinger_paa_levetiden_per_cv": {
+       "1.0": {
+        "antall_senkinger": 2,
+        "forste_etter_aar": 6.7
+       },
+       "3.0": {
+        "antall_senkinger": 2,
+        "forste_etter_aar": 2.2
+       },
+       "10.0": {
+        "antall_senkinger": 2,
+        "forste_etter_aar": 0.7
+       }
+      }
+     },
+     "f_hengslet_i_karet": {
+      "helning_1_til": 79,
+      "vannrett_i_toppen_mm": 39,
+      "vx_mm": 58,
+      "utnyttelse_OKB41": 0.9
+     },
+     "c_kar_og_kasse_paa_peler": {
+      "vy_mm": 14,
+      "vx_mm": 32,
+      "samlet_mm": 33,
+      "storste_vy_som_holder_mm": 113,
+      "utnyttelse_OKB41": 0.5
+     }
+    }
+   },
+   "senkbar_kasse": {
+    "vekt_kN": 716,
+    "oppdrift_U_kN": 621,
+    "oppdrift_forhold_uten_stag": 1.04,
+    "forankringskraft_dimensjonerende_kN": 0,
+    "kassen_loftes_over_kote": 3.65,
+    "opplegg_antall": 6,
+    "last_per_opplegg_kN": 119,
+    "last_paa_pelene_kN": 716,
+    "last_paa_pelene_i_pelenotatet_kN": 635,
+    "hulrom_hoyde_m": 0.8
+   },
+   "vangene_ved_overgangen": {
+    "E": {
+     "bredde_m": 1.39,
+     "tykkelse_m": 1.0,
+     "last_kN_per_m": 125,
+     "lengde_paa_grunnen_m": 4.2,
+     "V_Ed_fritt_opplagt_kN": 262,
+     "M_Ed_innspent_kNm": 275,
+     "V_Ed_utkrager_kN": 525,
+     "M_Ed_utkrager_kNm": 1102,
+     "V_Rd_c_min_kN": 364
+    },
+    "F": {
+     "bredde_m": 1.56,
+     "tykkelse_m": 0.5,
+     "last_kN_per_m": 113,
+     "lengde_paa_grunnen_m": 4.2,
+     "V_Ed_fritt_opplagt_kN": 236,
+     "M_Ed_innspent_kNm": 248,
+     "V_Ed_utkrager_kN": 473,
+     "M_Ed_utkrager_kNm": 993,
+     "V_Rd_c_min_kN": 236
+    }
    }
   }
  },
@@ -1793,37 +2906,41 @@
   "leire_og_fyll": "M 2.0 MPa, fyll til -0.5"
  },
  "forankring": {
+  "_merknad": "Forankringen slik den var før kontrollen 2026-12-20: hele fotavtrykket fra v 24,12, stagene regnet med lik fordeling. Gjelder ikke lenger. Se fuge.etter_kontrollen.plasseringer (momentlikevekt).",
   "krav": "NS-EN 1997-1 UPL: 1.0 · U ≤ 0.9 · G (inndata.json, partialfaktorer, AN27), vannstand +3.35",
   "U_kN": 876,
   "G_kassen_kN": 792,
   "forankringskraft_dimensjonerende_kN": 162,
-  "holdes_av": "plata i landkaret og vangene E og F under fotavtrykket, neddykket",
-  "neddykket_betong_m3": 15.7,
-  "motstand_dimensjonerende_kN": 212,
-  "utnyttelse_vekt": 0.77,
+  "holdes_av": "plata i landkaret og vangene E og F under fotavtrykket nord for v 25.8, neddykket, og pelene under",
+  "stag_fra_v": 25.8,
+  "neddykket_betong_m3": 10.9,
+  "neddykket_betong_hele_fotavtrykket_m3": 15.7,
+  "motstand_dimensjonerende_kN": 147,
+  "utnyttelse_vekt": 1.1,
+  "resten_til_pelene_kN": 15,
   "stag": {
    "type": "gjengestang M16 A4-70 i fischer FIS EM Plus (eller tilsvarende med ETA)",
-   "antall": 12,
+   "antall": 10,
    "hef_mm": 250,
    "NRd_s_kN": 58.8,
    "NRd_p_kN": 46.1,
    "NRd_c_kN": 64.8,
    "NRd_kN": 46.1,
-   "kapasitet_kN": 553,
-   "utnyttelse": 0.29,
-   "per_stag_NEd_kN": 13.5,
+   "kapasitet_kN": 461,
+   "utnyttelse": 0.35,
+   "per_stag_NEd_kN": 16.2,
    "krav_avstand_m": 0.75,
    "krav_kantavstand_m": 0.38,
    "vanger": [
     {
-     "lengde_m": 5.53,
-     "avstand_m": 0.92,
+     "lengde_m": 3.85,
+     "avstand_m": 0.77,
      "kantavstand_m": 0.58,
      "tykkelse_m": 1.0
     },
     {
-     "lengde_m": 5.32,
-     "avstand_m": 0.89,
+     "lengde_m": 3.64,
+     "avstand_m": 0.73,
      "kantavstand_m": 0.78,
      "tykkelse_m": 0.5
     }
@@ -1831,265 +2948,5 @@
    "vedvarende_strekk": "ingen: kassen løftes først når vannet står over ca. +3.09, så stagene har strekk bare ved stormflo"
   }
  },
- "stabilitet_gjennom_trapperommet": {
-  "lokal_tilleggslast_kPa": 21.2,
-  "v": [
-   24.12,
-   29.65
-  ],
-  "laveste": {
-   "drift, bløt": {
-    "min_uten": {
-     "FS": 0.77,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "tank_uten": {
-     "FS": 0.77,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "min_med": {
-     "FS": 0.72,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    },
-    "tank_med": {
-     "FS": 0.72,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    }
-   },
-   "drift, middels": {
-    "min_uten": {
-     "FS": 1.39,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "tank_uten": {
-     "FS": 1.39,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "min_med": {
-     "FS": 1.3,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "tank_med": {
-     "FS": 1.3,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    }
-   },
-   "drift, fast": {
-    "min_uten": {
-     "FS": 1.16,
-     "vc": 37.0,
-     "zc": 13.5,
-     "R": 14.5,
-     "v_inn": 31.98,
-     "v_ut": 33.44,
-     "kutter_vange": true,
-     "tilfelle": "Middel høyvann"
-    },
-    "tank_uten": {
-     "FS": 1.98,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "min_med": {
-     "FS": 1.16,
-     "vc": 37.0,
-     "zc": 13.5,
-     "R": 14.5,
-     "v_inn": 31.98,
-     "v_ut": 33.44,
-     "kutter_vange": true,
-     "tilfelle": "Middel høyvann"
-    },
-    "tank_med": {
-     "FS": 1.88,
-     "vc": 33.0,
-     "zc": 11.0,
-     "R": 19.0,
-     "v_inn": 17.11,
-     "v_ut": 45.79,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    }
-   },
-   "drift_psi2, bløt": {
-    "min_uten": {
-     "FS": 0.65,
-     "vc": 33.0,
-     "zc": 8.0,
-     "R": 16.5,
-     "v_inn": 18.16,
-     "v_ut": 45.14,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    },
-    "tank_uten": {
-     "FS": 0.65,
-     "vc": 33.0,
-     "zc": 8.0,
-     "R": 16.5,
-     "v_inn": 18.16,
-     "v_ut": 45.14,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    },
-    "min_med": {
-     "FS": 0.61,
-     "vc": 33.5,
-     "zc": 3.5,
-     "R": 10.0,
-     "v_inn": 24.0,
-     "v_ut": 41.61,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    },
-    "tank_med": {
-     "FS": 0.61,
-     "vc": 34.0,
-     "zc": 8.5,
-     "R": 17.5,
-     "v_inn": 18.26,
-     "v_ut": 46.88,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    }
-   },
-   "drift_psi2, middels": {
-    "min_uten": {
-     "FS": 1.16,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "tank_uten": {
-     "FS": 1.16,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "min_med": {
-     "FS": 1.1,
-     "vc": 33.5,
-     "zc": 13.5,
-     "R": 20.5,
-     "v_inn": 17.38,
-     "v_ut": 45.49,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    },
-    "tank_med": {
-     "FS": 1.1,
-     "vc": 33.5,
-     "zc": 13.5,
-     "R": 20.5,
-     "v_inn": 17.38,
-     "v_ut": 45.49,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
-    }
-   },
-   "drift_psi2, fast": {
-    "min_uten": {
-     "FS": 1.15,
-     "vc": 40.5,
-     "zc": 25.5,
-     "R": 27.0,
-     "v_inn": 31.84,
-     "v_ut": 33.54,
-     "kutter_vange": true,
-     "tilfelle": "Middel lavvann, grunnvann ved middelvann"
-    },
-    "tank_uten": {
-     "FS": 1.65,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    },
-    "min_med": {
-     "FS": 1.15,
-     "vc": 40.5,
-     "zc": 25.5,
-     "R": 27.0,
-     "v_inn": 31.84,
-     "v_ut": 33.54,
-     "kutter_vange": true,
-     "tilfelle": "Middel lavvann, grunnvann ved middelvann"
-    },
-    "tank_med": {
-     "FS": 1.56,
-     "vc": 33.5,
-     "zc": 11.5,
-     "R": 19.5,
-     "v_inn": 17.19,
-     "v_ut": 46.38,
-     "kutter_vange": false,
-     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
-    }
-   }
-  }
- }
+ "stabilitet_gjennom_trapperommet": null
 }

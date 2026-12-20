@@ -178,6 +178,17 @@ Kildelista samler alt skriftlig grunnlag for den nye vanntette betongkjelleren i
 | K174 | Trelleborg Ridderkerk, «Omega 09/06» (Omega-fugebånd for tunneler og setningsfuger): bevegelse i alle retninger, «can be mounted with pre-compression», klemt flens, relaksasjon 5–6 % per tiår, OS-360/100 −100/+90 mm med sikkerhetsfaktor 2,5 på trykket. Avskrift: `bakgrunn/2026-12-20_trelleborg_omega_seal.md` | rev. 6, 2009, hentet 20.12.2026 | historisk (prinsipper, ikke kapasitet i grunnlaget) | https://www.trelleborg.com/engineered-products/~/media/engineered-products/solutions-and-products/tunnel-seals/omega/omega_okt-09-rev-6.pdf |
 | K175 | Statens vegvesen, håndbok N200 Vegbygging (2018), 205.6 «Trafikklaster ved geoteknisk prosjektering»: «en jevnt fordelt karakteristisk last på 15 kPa over hele vegbredden», «10 kPa for gang- og sykkelveger», «partialfaktor for trafikklast på γQ = 1,3». Avskrift: `bakgrunn/2026-12-20_statens_vegvesen_n200_trafikklast_geoteknikk.md` | 07.2018 | gjeldende (nyere utgave fra 2022 ikke kontrollert) | `bakgrunn/2026-12-20_statens_vegvesen_n200_trafikklast_geoteknikk.md` |
 | K176 | Statens vegvesen, håndbok N400 Bruprosjektering (2015), 5.2.4, 5.3.2, 5.4.1, 6.3.5–6.3.6 og 7.7.1: jordtrykk etter NS-EN 1997-1 og V220. Anleggstrafikk i byggefasen med «et dynamisk tillegg på 20 % av kjøretøyets totallast». Karakteristisk naturlast med 50 års returperiode, og «Unormale naturlaster har returperiode tilsvarende ulykkeslaster». I ulykkessituasjon: «Dersom det er avhengighet mellom ulykkeslasten og trafikklasten, settes ψ2,i = 0,5 for trafikklast. ψ2,i settes lik 0,0 for øvrige variable laster.» Ofte forekommende kombinasjon: ψ1,1 = 0,7 for trafikk. Avskrift: `bakgrunn/2026-12-20_statens_vegvesen_n400_laster_og_kombinasjoner.md` | 29.04.2015 | gjeldende for prinsippene (nyere utgaver ikke kontrollert) | `bakgrunn/2026-12-20_statens_vegvesen_n400_laster_og_kombinasjoner.md` |
+| K177 | NS-EN 1992-1-1 med nasjonalt tillegg, Eurokode 2: Prosjektering av betongkonstruksjoner. Brukt: minimumsarmering 0,26 fctm/fyk · b · d, skjærkapasitet uten skjærarmering (vmin), fck 30 MPa (AN188). | ikke angitt | gjeldende, ikke lastet ned (standarden må kjøpes) | – |
+| K178 | NS-EN 1992-4, Eurokode 2: Prosjektering av betongkonstruksjoner, del 4: Festemidler i betong. Brukt: betongkjegle for innstøpt anker med k 8,9 (opprisset betong) og γMc 1,5 (AN188). | ikke angitt | gjeldende, ikke lastet ned (standarden må kjøpes) | – |
+| K186 | HRP, brannkonsept «Fjordgata 30 – minilager» (BKL 3, TEK17), dato 16.02.2026: «Korridorer/rømningsveier, trapperom, sjakter og risikoutsatte hulrom utføres fullsprinklet iht. NS-EN 12845», heissjakter er egne brannceller med klassifiserte heisdører, røykkontroll: «heissjakt vurderes separat». Ingen krav om brannheis eller evakueringsheis funnet i dokumentet. | 16.02.2026, lest 20.12.2026 | gjeldende brannkonsept | `bakgrunn/brann/2026-02-16_brannkonsept_bkl3_tek17.txt` |
+| K189 | Trondheim kommune, Sanitærreglementet del 2, norm T-16 «Påslipp av industrielt avløpsvann og tilsvarende på kommunal ledning»: normen gjelder blant annet «bygg- og anleggsindustri». Grenseverdier for påslipp til kommunalt spillvannsnett/AF-nett, blant annet klorid 2 500 mg/l, konduktivitet 500 mS/m, suspendert stoff 400 mg/l, pH 6–10 | 24.07.2024 | gjeldende | `2026-12-20_trondheim_sanitaerreglement_paslipp_utdrag.md` |
+| K190 | Trondheim kommune, Sanitærreglementet del 1, punkt 3.15 «Påslippenes beskaffenhet»: «Kommunen kan stille krav til påslipp av overvann til kommunalt avløpsanlegg, blant annet innhold, mengde, sandfang, fordrøyningsbasseng med mer.» | januar 2023 | gjeldende | `2026-12-20_trondheim_sanitaerreglement_paslipp_utdrag.md` |
+| K195 | NS-EN 1990:2002+A1:2005+NA:2016, Eurokode: Grunnlag for prosjektering av konstruksjoner. Brukt: likning 6.10a og 6.10b, ψ0 for snø (0,7) og byggeplasslast (1,0). | 2016 | gjeldende, ikke lastet ned (standarden må kjøpes) | – |
+| K196 | NS-EN 1993-1-1:2005+NA:2015, Eurokode 3: Prosjektering av stålkonstruksjoner. Brukt: γM0 og γM1 1,05, knekkurve c, S355. Tverrsnittsverdiene for HEB og CHS er standard tabellverdier. | 2015 | gjeldende, ikke lastet ned (standarden må kjøpes) | – |
+| K197 | Byggherrens bilder av bakken i kjelleren, tatt rett ovenfra felt for felt fra akse G og fra Fjordgata mot elva: 34 bilder i fem grupper. Plassert og beskrevet i `notat_bilder_grunn.md`. Ingen mål eller koter | 14.12.2026 | gjeldende, bare bilder | ikke konvertert. Originalene `20261214_115045` til `20261214_115616` i `temp/bilder/extracted/bilder1/Eirik 2026 minilager/`, roterte kopier i `temp/bilder/processed/` med klokkeslett 0–2 s senere |
+| K198 | Byggherrens bilder med en hvit list lagt på bakken ved de foreslåtte prøvehullene, kl. 13.44–13.46: `_134437` og `_134454` viser lista foran en tørrmur (trolig sørveggen, AN172), `_134635` viser lista og steiner sett på skrå. Ingen tommestokk | 14.12.2026 | gjeldende, bare bilder | ikke konvertert. Originalene i `temp/bilder/extracted/bilder1/Eirik 2026 minilager/`, kopier i `temp/bilder/processed/` |
+| K200 | TEK17 § 13-5 (radon), ordrett fra Lovdata. Første ledd: årsmiddelverdi høyst 200 Bq/m³ i bygning med rom for varig opphold. Annet ledd: radonsperre mot grunnen (a) og tilrettelegging for trykkreduserende tiltak i grunnen (b). Tredje ledd: «Annet ledd gjelder ikke dersom det kan dokumenteres at tiltakene er unødvendige for å tilfredsstille kravet i første ledd.» | hentet 20.12.2026 | gjeldende lovtekst | `bakgrunn/lovverk/tek17_13-5_radon.md` |
+| K201 | DiBK, veiledning til TEK17 § 13-5, ordrett: «Radonsperre er et sperresjikt, for eksempel radonmembran». Preakseptert unntak fra annet ledd for bygning «som står i vann», med godt ventilerte kryperom, eller «med et ventilert grunnplan som ikke har rom for varig opphold, der grunnplanet er avgrenset mot øvrige plan med betong eller annet skille med tilsvarende lufttetthet, inkludert tetthet ved gjennomføringer, sjakter, trapperom og dører» | hentet 20.12.2026 | gjeldende veiledning | `bakgrunn/lovverk/dibk_veiledning_tek17_13-5_radon.md` |
 | K113 | Riksantikvarens svar: dispensasjon og befaring | 24.09.2026 | gjeldende | `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md` |
 | K114 | Henvendelse til Riksantikvaren: oppstart av dialog om graving | 04.09.2026 | sendt, besvart i K113 | `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` |
 | K115 | Saksoversikt: kjeller og Riksantikvaren (indeks) | per oktober 2026 | indeks | `saker/kjeller-ra/OVERSIKT.md` |
@@ -793,6 +804,24 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Tall og løsninger:** «Brevet til Riksantikvaren ble sendt 4. september.»; «Dette er avklart: vi går videre med betongløsning i ytre del»; «Harboe & Legangers notat av 10.02.2026 har tegnet og beregnet videreføring av betongløsningen med ny vanntett bunnplate og forsterkede stripefundamenter.»; «Vi beholder gjerne tømmer som synlige elementer der det gir mening, men ikke som bærende.»; «I lys av det over foreslår jeg at vi dropper møtet med RIB mandag.»; «Ingen ny prosjektering, ingen nye spor åpne.»
 - **Avvik:** Står mot Byantikvarens ønske om rundtømmer på granittfot (K98) og primæranbefalingen i K28. Byantikvaren tok opp en mer reversibel kjellerløsning igjen 27.10 (K29). At RIB-notatet dekker fundamenteringen, står mot at armerings- og fundamenttegninger mangler (F1). Ny informasjon til B13: se avklaringer.md.
 
+### K189 Sanitærreglementet for Trondheim kommune, del 2, norm T-16
+- **Forfatter/avsender:** Trondheim kommune
+- **Plasseringer:** nett: `https://www.trondheim.kommune.no/globalassets/10-bilder-og-filer/10-byutvikling/trondheim-bydrift/sanitarreglementet-del-2-redigert-4.09.2024.pdf` (hentet 2026-12-20). bakgrunn: `bakgrunn/kjeller/2026-12-20_trondheim_sanitaerreglement_paslipp_utdrag.md`
+- **Dato:** revidert 24.07.2024 (filnavnet sier 04.09.2024)
+- **Status:** gjeldende
+- **Om kjelleren:** Kravene til påslipp av lensevann hvis det skulle gå på kommunalt nett.
+- **Tall og løsninger:** normen er «basert på forskrift om begrensing av forurensning (forurensningsforskriften), kapittel 15A- påslipp». Virksomhetene den gjelder, omfatter «bygg- og anleggsindustri». Grenseverdiene (avlest, se forbeholdet i utdraget): klorid 2 500 mg/l, konduktivitet 500 mS/m, sulfat 300 mg/l, suspendert stoff 400 mg/l, pH 6–10.
+- **Avvik:** ingen. Tabellen kommer forskjøvet ut av pdftotext. Tallene må kontrolleres mot PDF-en før de brukes i en søknad. Grenseverdiene er avlest og ikke ordrette. Klorid og konduktivitet må kontrolleres mot original-PDF-en før søknaden.
+
+### K190 Sanitærreglementet for Trondheim kommune, del 1, punkt 3.15
+- **Forfatter/avsender:** Trondheim kommune
+- **Plasseringer:** nett: `https://www.trondheim.kommune.no/globalassets/10-bilder-og-filer/10-byutvikling/trondheim-bydrift/sanitarreglement-del-1-revidert-jan-2023.pdf` (hentet 2026-12-20). bakgrunn: som K189
+- **Dato:** revidert januar 2023
+- **Status:** gjeldende
+- **Om kjelleren:** Generelle krav til påslipp på kommunalt avløpsanlegg.
+- **Tall og løsninger:** «Til kommunalt avløpsanlegg må det ikke føres væsker, stoffer, gasser eller produkter som kan være brann- eller eksplosjonsfarlige, miljø- eller helsefarlige eller skadelige for kommunalt avløpsanlegg.»; «Kommunen kan stille krav til påslipp av overvann til kommunalt avløpsanlegg, blant annet innhold, mengde, sandfang, fordrøyningsbasseng med mer.»
+- **Avvik:** ingen
+
 ## E. Rør, el og vann
 
 ### K40 F-05 Notat VA (2026)
@@ -1102,6 +1131,14 @@ ID-ene K90–K93 var allerede brukt i seksjon H. Derfor hopper nummereringen fra
 - **Om kjelleren:** Kjelleren har boder og en krypkjeller for spesiallagring av båt- og padleutstyr, med tilgang fra elva.
 - **Tall og løsninger:** «478 individuelle boder, fordelt på kjeller og 1.–5. etasje»; «Krypkjeller (spesiallagring) | ~152 | I kjeller.»; «Eiendommen har direkte tilgang fra Nidelven, hvilket gjør denne delen særlig relevant for båt- og padlesegmentet i Trondheim.»; «Driftsstart forventes september–november 2027.»
 - **Avvik:** ~152 stemmer med 151.6 i K67 og krypkjelleren i K09. Antall boder og bodareal i kjelleren er ikke oppgitt, så tallet kan ikke avstemmes mot 322 m² minilager i K48. Se avklaringer.md (A3).
+
+### K195 NS-EN 1990 med nasjonalt tillegg
+- **Om kjelleren:** lastkombinasjonene for stemplene og utvekslingsbjelkene i byggefasen (G-02, `scripts/kjeller_oppstempling.py`).
+- **Tall og løsninger:** største av 6.10a (1,35 G) og 6.10b (1,2 G og 1,5 Q som dominerende), ψ0 0,7 for snø og 1,0 for byggeplasslast. Verdiene er de vanlige og er ikke kontrollert mot teksten.
+
+### K196 NS-EN 1993-1-1 med nasjonalt tillegg
+- **Om kjelleren:** kapasiteten til utvekslingsbjelkene og stemplene (G-02).
+- **Tall og løsninger:** γM0 = γM1 = 1,05, fy 355 MPa, E 210 GPa, knekkurve c (α 0,49) for stemplene. Verdiene er de vanlige og er ikke kontrollert mot teksten.
 
 ## G. Eldre planer og historikk
 

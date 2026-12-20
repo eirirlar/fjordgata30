@@ -782,8 +782,9 @@ def k303(g, t, date):
         "Vangene fra 1983 (C–F) og punktfundamentene i B bindes sammen med en armert plate mellom vangene i hele landkaret, fra muren til kanalkanten (AN86, notat_fundamenter_kanal.md).",
         "Løst slam fjernes, og plata støpes på terrenget, tørt ved lavvann i seksjoner. Betongen må tåle å settes under vann etter noen timer. Eksponert armering i vangene mot elva repareres (K69).",
         "Armering er et overslag (Ø12 c250 i to lag, ca. 440 mm²/m). Søylene blir stående. Plata tar eksentrisiteten. Bygger på: AN59, AN84–AN86; F-02; S20; B4.",
-        "Peler under plata de siste 4 m mot kanalen (ca. 60 stk. stålrør Ø273×10, ca. 16,8 m, presset, pelehodene støpt inn i plata) tar lasten forbi glideflatene ved kanten "
-        "(notat_fundamenter_kanal.md, «Alternativer og valg»; AN91–AN93, AN106, AN120, AN126).",
+        "Peler under plata de siste 6,4 m: 60 stk. stålrør Ø406×12,5 til ca. −22,5 (ca. 22,8 m), fire rader à 15 (v 26,2, 28,0, 29,85 og 31,7, ca. 1,16 m langs kanten).",
+        "Åpne rør, forboret gjennom fyllet og presset i lengder på 1–1,5 m (fri høyde måles). De tar lasten forbi glideflatene ved kanten og er armering gjennom de dype glideflatene (betinget, notat_glidning.md).",
+        "Leddet pelehode: toppen betongfylt 1,5 m, 4 Ø20 ført 0,25 m opp i plata, pelen 0,1 m inn i plata (notat_fundamenter_kanal.md; notat_glidning.md; AN91–AN93, AN106, AN126–AN134).",
     ])
     S = 40.0
     X0, Y0 = 52.0, 70.0
@@ -829,7 +830,7 @@ def k303(g, t, date):
     SI = 25.0
 
     def Q(x, z):
-        return 338.0 + x * SI, 185.0 + (z + 1.2) * SI
+        return 326.0 + x * SI, 185.0 + (z + 1.2) * SI
 
     def qbox(x0, x1, z0, z1, **kw):
         a, b = Q(x0, z0)
@@ -850,17 +851,53 @@ def k303(g, t, date):
                          facecolor="none", edgecolor="#9e9e9e", hatch="////", lw=0))
     qbox(-0.9, 0.0, kt, kt + tp, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
     qbox(-kb["bredde_m"], 0.0, zb, kt, facecolor=CONC, edgecolor="black", hatch="..", lw=0.6)
-    # piles under the plate in the last 4 m (notat_fundamenter_kanal.md, «Alternativer og valg»), the first row shown
-    qbox(-0.85, -0.85 + 0.273, zlow, kt, facecolor="#9e9e9e", edgecolor="black", lw=0.4)
-    label(ax, *Q(-0.71, zlow + 0.2), Q(-0.2, 0)[0], Q(0, zlow - 0.8)[1],
-          "Peler Ø273 til ca. −16,5 under plata de siste 4 m (ca. 60 stk.)")
+    # piles under the plate in the last 6.4 m (notat_fundamenter_kanal.md, «Pelene»), the row nearest the edge shown
+    # (v 31.7, 0.5 m behind the edge, under the back of the edge beam)
+    pc = json.loads(Path("prosjektering/kjeller/beregninger/kantsone.json").read_text(encoding="utf-8"))["peler"]
+    dp, xp = pc["diameter_m"], pc["rader_v"][-1] - pl["v_kanalkant"]
+    nf = lambda x: f"{round(x, 3):g}".replace(".", ",").replace("-", "−")   # noqa: E731
+    qbox(xp - dp / 2, xp + dp / 2, zlow, kt + 0.1, facecolor="#9e9e9e", edgecolor="black", lw=0.4)
+    # break line at the bottom of the inset: the pile goes on to the tip
+    bx, by = Q(xp, zlow)
+    ax.plot([bx - 8, bx - 3, bx - 1, bx + 1, bx + 3, bx + 8], [by, by, by + 1.5, by - 1.5, by, by], color="black", lw=0.6)
+    label(ax, *Q(xp, zlow + 0.15), Q(-0.9, 0)[0] - 4, Q(0, zlow - 0.55)[1],
+          f"Pel Ø{nf(dp * 1000)}×{nf(pc['vegg_mm'])}, fortsetter til ca. {nf(pc['spiss_kote'])} (ca. {nf(round(0.3 - pc['spiss_kote'], 1))} m)")
+
+    # plan of the piles (1:250) and a pile from head to tip (not to scale)
+    SP = 3.5
+
+    def R(u, v):
+        return 343.0 + u * SP, 140.0 - (v - pc["rader_v"][0] + 0.6) * SP
+    width = pc["bredde_m"]
+    ax.add_patch(Rectangle(R(0.0, pl["v_kanalkant"])[:1] + (R(0.0, pl["v_kanalkant"])[1],), width * SP,
+                           (pl["v_kanalkant"] - pc["rader_v"][0] + 0.6) * SP, facecolor=CONC, edgecolor="black", lw=0.5))
+    ax.add_patch(Rectangle(R(0.0, pl["v_kanalkant"]), width * SP, kb["bredde_m"] * SP, facecolor="#757575", lw=0))
+    step = width / pc["per_rad"]
+    for vr in pc["rader_v"]:
+        for i in range(pc["per_rad"]):
+            ax.add_patch(Circle(R(step * (i + 0.5), vr), dp * SP / 2 * 1.6, facecolor="#424242", lw=0))
+    ax.text(R(0, 0)[0], R(0, pc["rader_v"][0] - 0.6)[1] + 4.5,
+            f"Pelene i plan – ca. 1:285: {pc['antall_valgt']} stk.,\nrader à {pc['per_rad']} på v "
+            + ", ".join(nf(v) for v in pc["rader_v"]) + f",\nca. {nf(round(step, 2))} m langs kanten (prikkene forstørret)", fontsize=5.5, weight="bold")
+    ax.text(R(width / 2, 0)[0], R(0, pl["v_kanalkant"])[1] - 3.5, "Kanalkanten og kantbjelken", fontsize=5, ha="center")
+    # pile column, schematic
+    x0, ytop, ybot = 345.0, 100.0, 52.0
+    ax.add_patch(Rectangle((x0, ybot), 3.0, ytop - ybot, facecolor="#9e9e9e", edgecolor="black", lw=0.4))
+    for yy in np.linspace(ybot + 3, ytop - 3, 9):
+        ax.plot([x0 - 1, x0 + 4], [yy, yy], color="#c62828", lw=0.5)
+    ax.add_patch(Rectangle((x0 - 4, ytop - 1), 11, 3, facecolor=CONC, edgecolor="black", hatch="..", lw=0.4))
+    for t_, y_ in (("Leddet hode: pelen 0,1 m inn i plata, toppen\nbetongfylt 1,5 m, 4 Ø20 ført 0,25 m opp i plata", ytop),
+                   ("Skjøter hver 1–1,5 m (rød): full gjennomsveis\nmed bakstykke, eller skrudd/boltet med\ndokumentert momentkapasitet", ytop - 14),
+                   ("Forboret gjennom fyllet. Presset med åpen\nspiss (ikke lukket) mot ramme i plata\nog peler som alt er presset ned", ytop - 30),
+                   (f"Åpen spiss ca. {nf(pc['spiss_kote'])}.\nPel fra hode til spiss, ikke i målestokk", ybot + 2)):
+        ax.text(x0 + 7, y_, t_, fontsize=5, va="center")
     if L > 0:
         ax.add_patch(Polygon([Q(0.0, kt), Q(L, kt - slope * L), Q(L, kt - slope * L - ts), Q(0.0, kt - ts)], closed=True,
                              facecolor="#8d6e63", edgecolor="black", lw=0.4))
     for z, lab, col in [(n["middel_hoyvann"]["z"], "MHV", gp.BLUE), (n["middel_lavvann"]["z"], "MLV", gp.BLUE),
                         (k["middel_spring_lavvann"], "MLWS", gp.BLUE), (zb, "UK kantbjelke", "black")]:
         gp.level_mark(ax, Q(xr + 0.05, 0)[0], Q(0, z)[1], f"{gp.kote(z)} {lab}", color=col)
-    label(ax, *Q(-0.25, zb + 0.2), Q(-0.2, 0)[0], Q(0, zlow - 0.3)[1],
+    label(ax, *Q(-0.25, zb + 0.2), Q(0.45, 0)[0], Q(0, zlow - 0.3)[1],
           f"Kantbjelke {gp.fmt(kb['bredde_m'])} × {gp.fmt(kb['dybde_under_plata_m'])} m under plata, "
           f"støpt tørt ved springlavvann")
     if L > 0:

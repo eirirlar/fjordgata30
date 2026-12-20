@@ -753,72 +753,1791 @@
   }
  },
  "peler": {
-  "sone_m": 4.0,
-  "lastareal_m2": 69.6,
+  "sone_m": 6.4,
+  "lastareal_m2": 111.4,
   "q_bruddgrense_kPa": 79.7,
-  "N_Ed_kN": 5799,
-  "negativ_friksjon_k_kN_per_pel": 27.1,
-  "negativ_friksjon_d_kN_per_pel": 36.6,
+  "N_Ed_kN": 9676,
+  "negativ_friksjon_k_kN_per_pel": 40.3,
+  "negativ_friksjon_d_kN_per_pel": 54.4,
   "leire": {
    "middels": {
-    "su_middel_kPa": 33.9,
-    "R_k_per_pel_kN": 200,
-    "R_d_per_pel_kN": 134,
+    "su_middel_kPa": 38.4,
+    "R_k_per_pel_kN": 514,
+    "R_d_per_pel_kN": 343,
     "antall_med_spiss_paa": {
-     "kote": -16.5,
-     "antall": 60,
-     "pelemeter": 1008
+     "kote": -22.5,
+     "antall": 34,
+     "pelemeter": 775
     },
     "spiss_for_samme_antall_som_middels": {
-     "antall": 60,
-     "kote": -16.5,
-     "lengde_m": 16.8
-    },
-    "blokkbrudd_utnyttelse": 0.2
-   },
-   "bløt": {
-    "su_middel_kPa": 19.2,
-    "R_k_per_pel_kN": 114,
-    "R_d_per_pel_kN": 76,
-    "antall_med_spiss_paa": {
-     "kote": -16.5,
-     "antall": 148,
-     "pelemeter": 2486
-    },
-    "spiss_for_samme_antall_som_middels": {
-     "antall": 60,
+     "antall": 34,
      "kote": -22.5,
      "lengde_m": 22.8
     },
-    "blokkbrudd_utnyttelse": 0.35
+    "blokkbrudd_utnyttelse": 0.17,
+    "utnyttelse_vertikal_med_valgt_antall": 0.56
    },
-   "fast": {
-    "su_middel_kPa": 48.5,
-    "R_k_per_pel_kN": 287,
-    "R_d_per_pel_kN": 191,
+   "bløt": {
+    "su_middel_kPa": 22.2,
+    "R_k_per_pel_kN": 298,
+    "R_d_per_pel_kN": 199,
     "antall_med_spiss_paa": {
-     "kote": -16.5,
-     "antall": 38,
-     "pelemeter": 638
+     "kote": -22.5,
+     "antall": 68,
+     "pelemeter": 1550
     },
     "spiss_for_samme_antall_som_middels": {
-     "antall": 60,
-     "kote": -16.5,
-     "lengde_m": 16.8
+     "antall": 34,
+     "kote": -30.5,
+     "lengde_m": 30.8
     },
-    "blokkbrudd_utnyttelse": 0.14
+    "blokkbrudd_utnyttelse": 0.29,
+    "utnyttelse_vertikal_med_valgt_antall": 1.12
+   },
+   "fast": {
+    "su_middel_kPa": 54.5,
+    "R_k_per_pel_kN": 730,
+    "R_d_per_pel_kN": 487,
+    "antall_med_spiss_paa": {
+     "kote": -22.5,
+     "antall": 23,
+     "pelemeter": 524
+    },
+    "spiss_for_samme_antall_som_middels": {
+     "antall": 34,
+     "kote": -22.5,
+     "lengde_m": 22.8
+    },
+    "blokkbrudd_utnyttelse": 0.12,
+    "utnyttelse_vertikal_med_valgt_antall": 0.37
    }
   },
-  "sideveis": {
-   "F_fyll_bruddgrense_kN_per_pel": 35.8,
-   "F_leire_over_friksjonssonen_kN_per_pel": 194.6,
-   "M_innspent_hode_kNm": 712.2,
-   "M_Rd_pel_kNm": 234.0,
-   "vegg_mm": 10.0
+  "tverrsnitt": {
+   "diameter_m": 0.406,
+   "vegg_mm": 12.5,
+   "korrosjon_mm": 2.0,
+   "M_pl_Rd_kNm": 555.4,
+   "kg_per_m": 121.3
   },
+  "antall_for_lasten_middels": 34,
   "antall": 60,
-  "lengde_m": 16.8,
-  "pelemeter": 1008
+  "rader_v": [
+   26.2,
+   28.0,
+   29.85,
+   31.7
+  ],
+  "lengde_m": 22.8,
+  "pelemeter": 1368,
+  "stal_tonn": 165.9,
+  "sideveis_jord_i_bevegelse": {
+   "tilfeller": [
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 41.0,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 41.0,
+     "V_hode_kN": 49.0,
+     "V_glideflate_kN": 11.3,
+     "y_pel_maks_mm": 0.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.1
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 65.5,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 65.5,
+     "V_hode_kN": 15.2,
+     "V_glideflate_kN": 29.6,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.15
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 34.9,
+     "kote_M_maks": -1.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 37.4,
+     "V_glideflate_kN": 21.1,
+     "y_pel_maks_mm": 1.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.08
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 30.2,
+     "kote_M_maks": -5.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 7.6,
+     "V_glideflate_kN": 20.1,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.07
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 48.5,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 48.5,
+     "V_hode_kN": 55.8,
+     "V_glideflate_kN": 13.1,
+     "y_pel_maks_mm": 0.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.11
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 116.6,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 116.6,
+     "V_hode_kN": 26.6,
+     "V_glideflate_kN": 46.0,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.27
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 42.6,
+     "kote_M_maks": -1.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 43.7,
+     "V_glideflate_kN": 24.3,
+     "y_pel_maks_mm": 2.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.1
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 50.7,
+     "kote_M_maks": -5.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 11.5,
+     "V_glideflate_kN": 29.0,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.12
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 58.6,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 58.6,
+     "V_hode_kN": 63.2,
+     "V_glideflate_kN": 15.7,
+     "y_pel_maks_mm": 1.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 243.2,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 243.2,
+     "V_hode_kN": 52.9,
+     "V_glideflate_kN": 82.0,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.57
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 52.6,
+     "kote_M_maks": -1.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 49.6,
+     "V_glideflate_kN": 28.7,
+     "y_pel_maks_mm": 2.9,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.12
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 100.6,
+     "kote_M_maks": -5.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 13.6,
+     "V_glideflate_kN": 46.3,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.24
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 132.4,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 132.4,
+     "V_hode_kN": 83.2,
+     "V_glideflate_kN": 36.2,
+     "y_pel_maks_mm": 8.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.31
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 34.7,
+     "kote_M_maks": -10.2,
+     "M_hode_kNm": 5.4,
+     "V_hode_kN": 3.6,
+     "V_glideflate_kN": 32.0,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.08
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 57.5,
+     "kote_M_maks": -3.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 45.3,
+     "V_glideflate_kN": 33.9,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 34.7,
+     "kote_M_maks": -10.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 1.4,
+     "V_glideflate_kN": 31.9,
+     "y_pel_maks_mm": 10.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.08
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 189.4,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 189.4,
+     "V_hode_kN": 108.4,
+     "V_glideflate_kN": 52.1,
+     "y_pel_maks_mm": 13.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.45
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 55.4,
+     "kote_M_maks": -10.4,
+     "M_hode_kNm": 11.7,
+     "V_hode_kN": 10.1,
+     "V_glideflate_kN": 45.6,
+     "y_pel_maks_mm": 20.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 103.1,
+     "kote_M_maks": -3.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 65.9,
+     "V_glideflate_kN": 51.8,
+     "y_pel_maks_mm": 19.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.24
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 55.4,
+     "kote_M_maks": -10.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 5.4,
+     "V_glideflate_kN": 45.5,
+     "y_pel_maks_mm": 20.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 285.5,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 285.5,
+     "V_hode_kN": 146.2,
+     "V_glideflate_kN": 76.1,
+     "y_pel_maks_mm": 22.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.67
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 102.2,
+     "kote_M_maks": -10.8,
+     "M_hode_kNm": 18.2,
+     "V_hode_kN": 27.8,
+     "V_glideflate_kN": 72.6,
+     "y_pel_maks_mm": 50.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.24
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 191.4,
+     "kote_M_maks": -4.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 94.2,
+     "V_glideflate_kN": 86.1,
+     "y_pel_maks_mm": 38.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.45
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 102.5,
+     "kote_M_maks": -10.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 19.7,
+     "V_glideflate_kN": 72.6,
+     "y_pel_maks_mm": 50.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.24
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 127.2,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 127.2,
+     "V_hode_kN": 77.6,
+     "V_glideflate_kN": 37.4,
+     "y_pel_maks_mm": 10.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.3
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 38.5,
+     "kote_M_maks": -14.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.1,
+     "V_glideflate_kN": 37.6,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.09
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 46.3,
+     "kote_M_maks": -2.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 41.6,
+     "V_glideflate_kN": 37.1,
+     "y_pel_maks_mm": 10.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.11
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 38.5,
+     "kote_M_maks": -14.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 37.6,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.09
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 201.6,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 201.6,
+     "V_hode_kN": 104.9,
+     "V_glideflate_kN": 53.9,
+     "y_pel_maks_mm": 20.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.47
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 61.2,
+     "kote_M_maks": -14.2,
+     "M_hode_kNm": 0.5,
+     "V_hode_kN": 0.5,
+     "V_glideflate_kN": 53.4,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 73.4,
+     "kote_M_maks": -2.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 57.1,
+     "V_glideflate_kN": 52.9,
+     "y_pel_maks_mm": 21.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.17
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 61.2,
+     "kote_M_maks": -14.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.3,
+     "V_glideflate_kN": 53.4,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 381.9,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 381.9,
+     "V_hode_kN": 159.8,
+     "V_glideflate_kN": 91.0,
+     "y_pel_maks_mm": 49.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.9
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 113.2,
+     "kote_M_maks": -14.6,
+     "M_hode_kNm": 0.9,
+     "V_hode_kN": 2.3,
+     "V_glideflate_kN": 85.0,
+     "y_pel_maks_mm": 50.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.27
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 142.8,
+     "kote_M_maks": -3.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 81.2,
+     "V_glideflate_kN": 86.1,
+     "y_pel_maks_mm": 51.9,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.34
+    },
+    {
+     "leire": "bløt",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 113.2,
+     "kote_M_maks": -14.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 2.7,
+     "V_glideflate_kN": 85.0,
+     "y_pel_maks_mm": 50.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.27
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 55.5,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 55.5,
+     "V_hode_kN": 61.7,
+     "V_glideflate_kN": 23.2,
+     "y_pel_maks_mm": 0.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 77.3,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 77.3,
+     "V_hode_kN": 17.3,
+     "V_glideflate_kN": 47.7,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 46.0,
+     "kote_M_maks": -1.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 44.2,
+     "V_glideflate_kN": 37.7,
+     "y_pel_maks_mm": 1.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.11
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 42.3,
+     "kote_M_maks": -4.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 11.2,
+     "V_glideflate_kN": 36.2,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.1
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 68.4,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 68.4,
+     "V_hode_kN": 72.9,
+     "V_glideflate_kN": 27.5,
+     "y_pel_maks_mm": 1.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.16
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 144.8,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 144.8,
+     "V_hode_kN": 34.5,
+     "V_glideflate_kN": 73.3,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.34
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 58.7,
+     "kote_M_maks": -1.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 53.1,
+     "V_glideflate_kN": 45.5,
+     "y_pel_maks_mm": 2.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 70.3,
+     "kote_M_maks": -4.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 15.4,
+     "V_glideflate_kN": 50.9,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.17
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 88.2,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 88.2,
+     "V_hode_kN": 87.9,
+     "V_glideflate_kN": 34.1,
+     "y_pel_maks_mm": 1.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.21
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 316.7,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 316.7,
+     "V_hode_kN": 76.4,
+     "V_glideflate_kN": 130.9,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.74
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 80.9,
+     "kote_M_maks": -2.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 65.1,
+     "V_glideflate_kN": 55.5,
+     "y_pel_maks_mm": 3.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.19
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 139.4,
+     "kote_M_maks": -4.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 15.5,
+     "V_glideflate_kN": 79.2,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.33
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 177.1,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 177.1,
+     "V_hode_kN": 108.3,
+     "V_glideflate_kN": 61.0,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.42
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 51.8,
+     "kote_M_maks": -9.8,
+     "M_hode_kNm": 0.4,
+     "V_hode_kN": 1.1,
+     "V_glideflate_kN": 58.5,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.12
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 64.7,
+     "kote_M_maks": -2.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 50.1,
+     "V_glideflate_kN": 58.1,
+     "y_pel_maks_mm": 10.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.15
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 51.8,
+     "kote_M_maks": -9.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 1.3,
+     "V_glideflate_kN": 58.5,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.12
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 285.1,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 285.1,
+     "V_hode_kN": 156.3,
+     "V_glideflate_kN": 92.1,
+     "y_pel_maks_mm": 18.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.67
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 82.5,
+     "kote_M_maks": -10.0,
+     "M_hode_kNm": 7.5,
+     "V_hode_kN": 3.3,
+     "V_glideflate_kN": 83.3,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.19
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 117.1,
+     "kote_M_maks": -3.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 75.8,
+     "V_glideflate_kN": 85.0,
+     "y_pel_maks_mm": 20.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.28
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 82.5,
+     "kote_M_maks": -10.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.2,
+     "V_glideflate_kN": 83.2,
+     "y_pel_maks_mm": 20.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.19
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 490.4,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 490.4,
+     "V_hode_kN": 239.4,
+     "V_glideflate_kN": 153.8,
+     "y_pel_maks_mm": 36.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 1.15
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 152.7,
+     "kote_M_maks": -10.2,
+     "M_hode_kNm": 29.8,
+     "V_hode_kN": 22.4,
+     "V_glideflate_kN": 132.9,
+     "y_pel_maks_mm": 50.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.36
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 266.0,
+     "kote_M_maks": -4.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 125.4,
+     "V_glideflate_kN": 147.7,
+     "y_pel_maks_mm": 48.9,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.63
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 152.7,
+     "kote_M_maks": -10.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 10.5,
+     "V_glideflate_kN": 132.5,
+     "y_pel_maks_mm": 51.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.36
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 163.0,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 163.0,
+     "V_hode_kN": 100.9,
+     "V_glideflate_kN": 66.5,
+     "y_pel_maks_mm": 10.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.38
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 56.6,
+     "kote_M_maks": -13.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 66.9,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 61.2,
+     "kote_M_maks": -2.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 49.0,
+     "V_glideflate_kN": 66.8,
+     "y_pel_maks_mm": 10.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.14
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 56.6,
+     "kote_M_maks": -13.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 66.9,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 260.1,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 260.1,
+     "V_hode_kN": 140.5,
+     "V_glideflate_kN": 94.4,
+     "y_pel_maks_mm": 20.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.61
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 90.0,
+     "kote_M_maks": -13.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 95.3,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.21
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 97.2,
+     "kote_M_maks": -2.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 69.2,
+     "V_glideflate_kN": 94.6,
+     "y_pel_maks_mm": 20.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.23
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 90.0,
+     "kote_M_maks": -13.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 95.3,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.21
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 493.8,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 493.8,
+     "V_hode_kN": 221.4,
+     "V_glideflate_kN": 152.5,
+     "y_pel_maks_mm": 51.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 1.16
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 166.4,
+     "kote_M_maks": -14.2,
+     "M_hode_kNm": 0.3,
+     "V_hode_kN": 0.1,
+     "V_glideflate_kN": 152.0,
+     "y_pel_maks_mm": 50.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.39
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 180.9,
+     "kote_M_maks": -3.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 102.3,
+     "V_glideflate_kN": 150.4,
+     "y_pel_maks_mm": 52.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.43
+    },
+    {
+     "leire": "middels",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 166.4,
+     "kote_M_maks": -14.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.1,
+     "V_glideflate_kN": 152.0,
+     "y_pel_maks_mm": 50.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.39
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 74.9,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 74.9,
+     "V_hode_kN": 78.9,
+     "V_glideflate_kN": 40.9,
+     "y_pel_maks_mm": 1.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 76.7,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 76.7,
+     "V_hode_kN": 12.1,
+     "V_glideflate_kN": 70.3,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 62.7,
+     "kote_M_maks": -1.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 53.7,
+     "V_glideflate_kN": 60.8,
+     "y_pel_maks_mm": 2.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.15
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 54.6,
+     "kote_M_maks": -4.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 17.1,
+     "V_glideflate_kN": 57.2,
+     "y_pel_maks_mm": 10.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.13
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 95.6,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 95.6,
+     "V_hode_kN": 96.5,
+     "V_glideflate_kN": 48.9,
+     "y_pel_maks_mm": 1.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.22
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 156.7,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 156.7,
+     "V_hode_kN": 34.0,
+     "V_glideflate_kN": 103.6,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.37
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 82.5,
+     "kote_M_maks": -2.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 66.6,
+     "V_glideflate_kN": 75.3,
+     "y_pel_maks_mm": 3.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.19
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 89.3,
+     "kote_M_maks": -4.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 22.6,
+     "V_glideflate_kN": 79.0,
+     "y_pel_maks_mm": 20.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.21
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 123.8,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 123.8,
+     "V_hode_kN": 118.2,
+     "V_glideflate_kN": 59.9,
+     "y_pel_maks_mm": 2.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.29
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 365.1,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 365.1,
+     "V_hode_kN": 89.4,
+     "V_glideflate_kN": 181.6,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.86
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 116.7,
+     "kote_M_maks": -2.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 84.8,
+     "V_glideflate_kN": 92.6,
+     "y_pel_maks_mm": 4.9,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.27
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -3.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 175.2,
+     "kote_M_maks": -4.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 23.6,
+     "V_glideflate_kN": 120.4,
+     "y_pel_maks_mm": 50.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.41
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 204.4,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 204.4,
+     "V_hode_kN": 128.8,
+     "V_glideflate_kN": 89.5,
+     "y_pel_maks_mm": 10.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.48
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 69.5,
+     "kote_M_maks": -9.6,
+     "M_hode_kNm": 0.7,
+     "V_hode_kN": 1.0,
+     "V_glideflate_kN": 90.6,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.16
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 73.8,
+     "kote_M_maks": -2.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 55.7,
+     "V_glideflate_kN": 89.7,
+     "y_pel_maks_mm": 10.4,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.17
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 69.5,
+     "kote_M_maks": -9.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.6,
+     "V_glideflate_kN": 90.6,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.16
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 344.8,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 344.8,
+     "V_hode_kN": 193.8,
+     "V_glideflate_kN": 132.7,
+     "y_pel_maks_mm": 20.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.81
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 110.7,
+     "kote_M_maks": -9.6,
+     "M_hode_kNm": 1.0,
+     "V_hode_kN": 3.4,
+     "V_glideflate_kN": 129.3,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.26
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 129.0,
+     "kote_M_maks": -2.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 85.0,
+     "V_glideflate_kN": 128.5,
+     "y_pel_maks_mm": 20.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.3
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 110.7,
+     "kote_M_maks": -9.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 2.9,
+     "V_glideflate_kN": 129.3,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.26
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 666.1,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 666.1,
+     "V_hode_kN": 329.0,
+     "V_glideflate_kN": 228.8,
+     "y_pel_maks_mm": 45.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 1.57
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 204.8,
+     "kote_M_maks": -10.0,
+     "M_hode_kNm": 19.4,
+     "V_hode_kN": 8.9,
+     "V_glideflate_kN": 206.3,
+     "y_pel_maks_mm": 50.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.48
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 285.7,
+     "kote_M_maks": -3.2,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 145.3,
+     "V_glideflate_kN": 212.1,
+     "y_pel_maks_mm": 50.7,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.67
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -8.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 204.7,
+     "kote_M_maks": -10.0,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.7,
+     "V_glideflate_kN": 206.0,
+     "y_pel_maks_mm": 50.9,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.48
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "fast",
+     "M_maks_kNm": 198.0,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 198.0,
+     "V_hode_kN": 126.0,
+     "V_glideflate_kN": 102.4,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.47
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 75.6,
+     "kote_M_maks": -13.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 102.4,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd",
+     "M_maks_kNm": 75.6,
+     "kote_M_maks": -13.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 56.4,
+     "V_glideflate_kN": 102.5,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 10.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 75.6,
+     "kote_M_maks": -13.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 102.4,
+     "y_pel_maks_mm": 10.1,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.18
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "fast",
+     "M_maks_kNm": 319.2,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 319.2,
+     "V_hode_kN": 180.4,
+     "V_glideflate_kN": 145.7,
+     "y_pel_maks_mm": 20.5,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.75
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 120.2,
+     "kote_M_maks": -13.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 146.2,
+     "y_pel_maks_mm": 20.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.28
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd",
+     "M_maks_kNm": 122.8,
+     "kote_M_maks": -2.4,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 82.9,
+     "V_glideflate_kN": 146.2,
+     "y_pel_maks_mm": 20.3,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.29
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 20.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 120.2,
+     "kote_M_maks": -13.6,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 146.2,
+     "y_pel_maks_mm": 20.2,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.28
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "fast",
+     "M_maks_kNm": 604.8,
+     "kote_M_maks": 0.0,
+     "M_hode_kNm": 604.8,
+     "V_hode_kN": 289.9,
+     "V_glideflate_kN": 231.9,
+     "y_pel_maks_mm": 52.0,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 1.42
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "med_jorda",
+     "M_maks_kNm": 221.9,
+     "kote_M_maks": -13.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 234.0,
+     "y_pel_maks_mm": 50.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.52
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd",
+     "M_maks_kNm": 227.2,
+     "kote_M_maks": -2.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 127.4,
+     "V_glideflate_kN": 232.2,
+     "y_pel_maks_mm": 51.8,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.53
+    },
+    {
+     "leire": "fast",
+     "glideflate_kote": -12.0,
+     "forskyvning_mm": 50.0,
+     "hode": "ledd_med_jorda",
+     "M_maks_kNm": 221.9,
+     "kote_M_maks": -13.8,
+     "M_hode_kNm": 0.0,
+     "V_hode_kN": 0.0,
+     "V_glideflate_kN": 234.0,
+     "y_pel_maks_mm": 50.6,
+     "M_el_Rd_kNm": 425.1,
+     "M_pl_Rd_kNm": 555.4,
+     "utnyttelse_M_el": 0.52
+    }
+   ],
+   "armering": {
+    "forskyvning_dim_mm": 20.0,
+    "s_over_D": 4.52,
+    "p_multiplikator_per_rad": [
+     0.89,
+     0.78,
+     0.65,
+     0.65
+    ],
+    "leire": {
+     "bløt": {
+      "glideflate -8.0": {
+       "T_pl_kN": 258.8,
+       "eta_per_rad": [
+        0.162,
+        0.147,
+        0.129,
+        0.129
+       ],
+       "M_maks_kNm": 52.4,
+       "utnyttelse_M_el": 0.12
+      },
+      "glideflate -12.0": {
+       "T_pl_kN": 288.5,
+       "eta_per_rad": [
+        0.17,
+        0.155,
+        0.135,
+        0.135
+       ],
+       "M_maks_kNm": 57.8,
+       "utnyttelse_M_el": 0.14
+      }
+     },
+     "middels": {
+      "glideflate -8.0": {
+       "T_pl_kN": 347.5,
+       "eta_per_rad": [
+        0.22,
+        0.2,
+        0.175,
+        0.175
+       ],
+       "M_maks_kNm": 78.1,
+       "utnyttelse_M_el": 0.18
+      },
+      "glideflate -12.0": {
+       "T_pl_kN": 380.9,
+       "eta_per_rad": [
+        0.23,
+        0.209,
+        0.183,
+        0.183
+       ],
+       "M_maks_kNm": 85.0,
+       "utnyttelse_M_el": 0.2
+      }
+     },
+     "fast": {
+      "glideflate -8.0": {
+       "T_pl_kN": 417.8,
+       "eta_per_rad": [
+        0.284,
+        0.259,
+        0.226,
+        0.226
+       ],
+       "M_maks_kNm": 104.7,
+       "utnyttelse_M_el": 0.25
+      },
+      "glideflate -12.0": {
+       "T_pl_kN": 455.0,
+       "eta_per_rad": [
+        0.296,
+        0.269,
+        0.236,
+        0.236
+       ],
+       "M_maks_kNm": 113.6,
+       "utnyttelse_M_el": 0.27
+      }
+     }
+    }
+   }
+  }
  },
  "stabilitet": {
   "i dag, før ombyggingen": {
@@ -5756,17 +7475,17 @@
   "motfylling 1,0 m til v 36 på slammet": {
    "drift_psi2, bløt, fyll -0.5": {
     "foran": {
-     "FS": 1.602,
-     "vc": 39.5,
-     "zc": 4.0,
-     "R": 5.75,
-     "v_inn": 35.56,
-     "v_ut": 39.1,
+     "FS": 1.471,
+     "vc": 38.5,
+     "zc": -0.25,
+     "R": 1.5,
+     "v_inn": 37.08,
+     "v_ut": 38.98,
      "bunn": -1.75,
      "kutter_vange": false
     },
     "under_lokalt": {
-     "FS": 0.793,
+     "FS": 0.792,
      "vc": 35.5,
      "zc": 4.25,
      "R": 8.25,
@@ -5788,12 +7507,12 @@
    },
    "drift_psi2, middels, fyll -0.5": {
     "foran": {
-     "FS": 1.602,
-     "vc": 39.5,
-     "zc": 4.0,
-     "R": 5.75,
-     "v_inn": 35.56,
-     "v_ut": 39.1,
+     "FS": 1.471,
+     "vc": 38.5,
+     "zc": -0.25,
+     "R": 1.5,
+     "v_inn": 37.08,
+     "v_ut": 38.98,
      "bunn": -1.75,
      "kutter_vange": false
     },
@@ -5808,7 +7527,7 @@
      "kutter_vange": true
     },
     "under": {
-     "FS": 1.32,
+     "FS": 1.321,
      "vc": 35.0,
      "zc": 9.25,
      "R": 15.75,
@@ -5820,17 +7539,17 @@
    },
    "drift_psi2, bløt, fyll -1.5": {
     "foran": {
-     "FS": 1.602,
-     "vc": 39.5,
-     "zc": 4.0,
-     "R": 5.75,
-     "v_inn": 35.56,
-     "v_ut": 39.1,
+     "FS": 1.471,
+     "vc": 38.5,
+     "zc": -0.25,
+     "R": 1.5,
+     "v_inn": 37.08,
+     "v_ut": 38.98,
      "bunn": -1.75,
      "kutter_vange": false
     },
     "under_lokalt": {
-     "FS": 0.798,
+     "FS": 0.796,
      "vc": 35.75,
      "zc": 2.25,
      "R": 7.75,
@@ -5841,38 +7560,38 @@
     },
     "under": {
      "FS": 0.718,
-     "vc": 35.25,
+     "vc": 36.0,
      "zc": 6.75,
-     "R": 14.5,
-     "v_inn": 22.21,
-     "v_ut": 45.92,
-     "bunn": -7.75,
+     "R": 14.0,
+     "v_inn": 23.58,
+     "v_ut": 45.95,
+     "bunn": -7.25,
      "kutter_vange": false
     }
    },
    "drift_psi2, middels, fyll -1.5": {
     "foran": {
-     "FS": 1.602,
-     "vc": 39.5,
-     "zc": 4.0,
-     "R": 5.75,
-     "v_inn": 35.56,
-     "v_ut": 39.1,
+     "FS": 1.471,
+     "vc": 38.5,
+     "zc": -0.25,
+     "R": 1.5,
+     "v_inn": 37.08,
+     "v_ut": 38.98,
      "bunn": -1.75,
      "kutter_vange": false
     },
     "under_lokalt": {
-     "FS": 1.363,
-     "vc": 32.75,
-     "zc": 0.5,
-     "R": 2.0,
-     "v_inn": 30.8,
-     "v_ut": 34.62,
-     "bunn": -1.5,
-     "kutter_vange": true
+     "FS": 1.459,
+     "vc": 36.0,
+     "zc": 3.75,
+     "R": 8.5,
+     "v_inn": 28.36,
+     "v_ut": 41.83,
+     "bunn": -4.75,
+     "kutter_vange": false
     },
     "under": {
-     "FS": 1.297,
+     "FS": 1.298,
      "vc": 35.0,
      "zc": 9.25,
      "R": 15.25,
@@ -5884,59 +7603,59 @@
    },
    "drift_psi2, bløt, fyll -3.0": {
     "foran": {
-     "FS": 1.461,
-     "vc": 38.5,
-     "zc": 1.25,
-     "R": 3.25,
+     "FS": 1.462,
+     "vc": 39.5,
+     "zc": 1.5,
+     "R": 4.25,
      "v_inn": 35.62,
-     "v_ut": 39.42,
-     "bunn": -2.0,
+     "v_ut": 41.45,
+     "bunn": -2.75,
      "kutter_vange": false
     },
     "under_lokalt": {
-     "FS": 0.825,
-     "vc": 35.5,
-     "zc": 1.0,
-     "R": 7.25,
-     "v_inn": 28.34,
-     "v_ut": 41.84,
-     "bunn": -6.25,
+     "FS": 0.822,
+     "vc": 36.5,
+     "zc": 1.75,
+     "R": 8.5,
+     "v_inn": 28.21,
+     "v_ut": 43.72,
+     "bunn": -6.75,
      "kutter_vange": false
     },
     "under": {
-     "FS": 0.722,
-     "vc": 34.25,
-     "zc": 6.5,
-     "R": 13.5,
-     "v_inn": 22.11,
-     "v_ut": 44.01,
-     "bunn": -7.0,
+     "FS": 0.723,
+     "vc": 35.5,
+     "zc": 8.0,
+     "R": 15.25,
+     "v_inn": 22.17,
+     "v_ut": 45.95,
+     "bunn": -7.25,
      "kutter_vange": false
     }
    },
    "drift_psi2, middels, fyll -3.0": {
     "foran": {
-     "FS": 1.461,
-     "vc": 38.5,
-     "zc": 1.25,
-     "R": 3.25,
+     "FS": 1.462,
+     "vc": 39.5,
+     "zc": 1.5,
+     "R": 4.25,
      "v_inn": 35.62,
-     "v_ut": 39.42,
-     "bunn": -2.0,
+     "v_ut": 41.45,
+     "bunn": -2.75,
      "kutter_vange": false
     },
     "under_lokalt": {
-     "FS": 1.363,
-     "vc": 32.75,
-     "zc": 0.5,
-     "R": 2.0,
-     "v_inn": 30.8,
-     "v_ut": 34.62,
-     "bunn": -1.5,
-     "kutter_vange": true
+     "FS": 1.447,
+     "vc": 35.75,
+     "zc": 2.0,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 42.04,
+     "bunn": -5.75,
+     "kutter_vange": false
     },
     "under": {
-     "FS": 1.26,
+     "FS": 1.259,
      "vc": 35.5,
      "zc": 8.0,
      "R": 15.25,
@@ -6719,6 +8438,1191 @@
      "bunn": -0.25,
      "kutter_vange": true
     }
+   }
+  },
+  "valgt: peler Ø406 i fire rader fra v 26,2, også armering": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.612,
+     "vc": 37.75,
+     "zc": 5.0,
+     "R": 10.75,
+     "v_inn": 28.22,
+     "v_ut": 44.85,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.096,
+     "vc": 34.5,
+     "zc": 10.25,
+     "R": 16.0,
+     "v_inn": 21.72,
+     "v_ut": 43.66,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.006,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.392,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.578,
+     "vc": 37.75,
+     "zc": 4.0,
+     "R": 10.25,
+     "v_inn": 28.27,
+     "v_ut": 45.16,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.09,
+     "vc": 34.0,
+     "zc": 6.0,
+     "R": 13.5,
+     "v_inn": 21.69,
+     "v_ut": 44.1,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.581,
+     "vc": 38.0,
+     "zc": 5.25,
+     "R": 11.0,
+     "v_inn": 28.25,
+     "v_ut": 45.13,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.149,
+     "vc": 33.25,
+     "zc": 4.25,
+     "R": 12.25,
+     "v_inn": 21.62,
+     "v_ut": 43.34,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.557,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, valgt: peler Ø406 i fire rader": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.612,
+     "vc": 37.75,
+     "zc": 5.0,
+     "R": 10.75,
+     "v_inn": 28.22,
+     "v_ut": 44.85,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.989,
+     "vc": 25.75,
+     "zc": 0.0,
+     "R": 1.25,
+     "v_inn": 24.5,
+     "v_ut": 27.0,
+     "bunn": -1.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.006,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.392,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.578,
+     "vc": 37.75,
+     "zc": 4.0,
+     "R": 10.25,
+     "v_inn": 28.27,
+     "v_ut": 45.16,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.006,
+     "vc": 35.25,
+     "zc": 6.75,
+     "R": 14.5,
+     "v_inn": 22.21,
+     "v_ut": 45.92,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.581,
+     "vc": 38.0,
+     "zc": 5.25,
+     "R": 11.0,
+     "v_inn": 28.25,
+     "v_ut": 45.13,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.057,
+     "vc": 33.25,
+     "zc": 4.25,
+     "R": 12.25,
+     "v_inn": 21.62,
+     "v_ut": 43.34,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.338,
+     "vc": 26.25,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.11,
+     "v_ut": 27.3,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, kassen på pelesonen, stripen på grunnen": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.612,
+     "vc": 37.75,
+     "zc": 5.0,
+     "R": 10.75,
+     "v_inn": 28.22,
+     "v_ut": 44.85,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.065,
+     "vc": 34.5,
+     "zc": 10.25,
+     "R": 16.0,
+     "v_inn": 21.72,
+     "v_ut": 43.66,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.006,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.392,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.578,
+     "vc": 37.75,
+     "zc": 4.0,
+     "R": 10.25,
+     "v_inn": 28.27,
+     "v_ut": 45.16,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.054,
+     "vc": 34.0,
+     "zc": 6.0,
+     "R": 13.5,
+     "v_inn": 21.69,
+     "v_ut": 44.1,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.581,
+     "vc": 38.0,
+     "zc": 5.25,
+     "R": 11.0,
+     "v_inn": 28.25,
+     "v_ut": 45.13,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.106,
+     "vc": 33.25,
+     "zc": 4.25,
+     "R": 12.25,
+     "v_inn": 21.62,
+     "v_ut": 43.34,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.489,
+     "vc": 26.25,
+     "zc": 1.5,
+     "R": 1.75,
+     "v_inn": 24.81,
+     "v_ut": 27.52,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, kassen på pelesonen, stripen i pelene": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.612,
+     "vc": 37.75,
+     "zc": 5.0,
+     "R": 10.75,
+     "v_inn": 28.22,
+     "v_ut": 44.85,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.096,
+     "vc": 34.5,
+     "zc": 10.25,
+     "R": 16.0,
+     "v_inn": 21.72,
+     "v_ut": 43.66,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.006,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.392,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.578,
+     "vc": 37.75,
+     "zc": 4.0,
+     "R": 10.25,
+     "v_inn": 28.27,
+     "v_ut": 45.16,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.083,
+     "vc": 34.0,
+     "zc": 6.0,
+     "R": 13.5,
+     "v_inn": 21.69,
+     "v_ut": 44.1,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.043,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.581,
+     "vc": 38.0,
+     "zc": 5.25,
+     "R": 11.0,
+     "v_inn": 28.25,
+     "v_ut": 45.13,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.138,
+     "vc": 33.25,
+     "zc": 4.25,
+     "R": 12.25,
+     "v_inn": 21.62,
+     "v_ut": 43.34,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.691,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.655,
+     "vc": 26.5,
+     "zc": 2.0,
+     "R": 2.25,
+     "v_inn": 24.82,
+     "v_ut": 27.93,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  }
+ },
+ "kontroll_mot_forrige": {
+  "alternativ": "b1 peler under plata, siste 4 m",
+  "kjort_med_stability_naa": false,
+  "avvik": {
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": 0.0,
+    "under_lokalt": 0.0,
+    "under": 0.0
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": 0.0,
+    "under_lokalt": 0.0,
+    "under": 0.0
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": 0.0,
+    "under_lokalt": 0.0,
+    "under": 0.0
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": 0.0,
+    "under_lokalt": 0.0
    }
   }
  }

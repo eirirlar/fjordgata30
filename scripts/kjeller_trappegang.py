@@ -15,7 +15,7 @@ no voids below +3.0: the platform and the flight are either solid concrete or XP
 
 For each alternative (trappegang.json, "alternativer": 0, B, B thin, A, A+B):
   1. weights and quantities
-  2. uplift (NS-EN 1997-1 UPL) of the stairwell alone at the dimensioning water level (+3.20), and the
+  2. uplift (NS-EN 1997-1 UPL) of the stairwell alone at the water level of the tank (+3.35, oppdrift_vannstand), and the
      thinnest tank slab that holds
   3. ground pressure under the stairwell (ULS) against the bearing capacity of the fill sets, same
      method as kjeller_fundamenter_kanal.py
@@ -26,14 +26,21 @@ For each alternative (trappegang.json, "alternativer": 0, B, B thin, A, A+B):
          and the tank itself (extension in E-G) still within 1/500
 Then, for the chosen alternative:
   5. the strips under the stairwell and the E-G extension: what must be chipped
-  6. global stability towards the canal in a section through the stairwell, with the stairwell as a
-     local load on top of the smeared outer-zone load (kjeller_skraaning.Section and search)
+  6. (only with --stability, the old model without the piles, kept for history) global stability towards
+     the canal in a section through the stairwell, with the stairwell as a local load on top of the smeared
+     outer-zone load (kjeller_skraaning.Section and search). The section through the stairwell with the piles
+     is run by kjeller_skraaning.py --global-measures ("trapperommet som stripe, G-D") and kjeller_kantsone.py.
+  7. (T197.85, 2026-12-20) the alternatives with the pile zone from v 25.8 ("pelesonen" in trappegang.json):
+     (a) the box free of the piles, (d) the box on the piles with the joint taking the whole step, (e) the box
+     on the piles on adjustable bearings that are lowered as the tank settles (chosen), (f) the box hinged on
+     the tank and turning about the piles, (c) the tank and the box on piles; and a check of the strips E and F
+     at the transition v 25.8 as far as their reinforcement is known.
 
 Inputs: prosjektering/kjeller/beregninger/trappegang.json (and the files it names).
 Output: prosjektering/kjeller/beregninger/trappegang_resultat.json.
 
 Usage (from the project root):
-    uv run scripts/kjeller_trappegang.py [--no-stability]
+    uv run scripts/kjeller_trappegang.py [--stability]
 """
 from __future__ import annotations
 
@@ -57,6 +64,26 @@ G_ACC = 9.81
 
 def load(path) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def pile_zone_start(path: Path) -> float:
+    """Start (v) of the pile zone under the outer-zone slab, from the chosen alternative in kantsone.json."""
+    k = load(path)
+    found = []
+
+    def walk(x):
+        if isinstance(x, dict):
+            if str(x.get("navn", "")).startswith("valgt") and x.get("peler"):
+                found.append(float(x["peler"][0][0]))
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    walk(k)
+    if not found:
+        raise SystemExit(f"no chosen pile zone in {path}")
+    return found[0]
 
 
 def strip_top(st: dict, v: float) -> float:
@@ -162,10 +189,12 @@ def run_stability(job):
 def main(argv=None) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--no-stability", action="store_true", help="skip the global stability (slow part)")
+    ap.add_argument("--stability", action="store_true", help="also run the old global stability without the piles (slow, history)")
     args = ap.parse_args(argv)
 
     d = load(DATA)
+    pile_v0 = pile_zone_start(Path(d["leses_fra"]["v"]["kantsone"]))      # read, not hard-coded (T197.85)
+    first_row = load(d["leses_fra"]["v"]["kantsone"])["peler"]["rader_v"][0]
     src = d["leses_fra"]["v"]
     vi, fk, fkr, ef, ee, lb, br, inn, sj, sr, gp = (load(src[k]) for k in (
         "vanger_ifc", "fundamenter_kanal", "fundamenter_kanal_resultat", "egenvekt_for", "egenvekt_etter",
@@ -459,7 +488,8 @@ def main(argv=None) -> int:
         def s(p, q, inv):
             return float(np.sum(sum(q[k] * infl[p][k] for k in q) * dz * inv) * 1000)
         out = {}
-        for name, q, inv in (("box_fill", q_box, inv_f), ("box_clay", q_box, inv_c), ("zone", q_zone, inv_m[combo])):
+        for name, q, inv in (("box_fill", q_box, inv_f), ("box_clay", q_box, inv_c), ("zone", q_zone, inv_m[combo]),
+                             ("zone_fill", q_zone, inv_f), ("zone_clay", q_zone, inv_c)):
             coef, *_ = np.linalg.lstsq(A, np.array([s(p, q, inv) for p in grid]), rcond=None)
             ext = {u: s((u, sp["v_utvidelsen"]), q, inv) for u in sp["u"]}
             mur = {u: s((u, sp["v_muren"]), q, inv) for u in sp["u"]}
@@ -481,10 +511,14 @@ def main(argv=None) -> int:
     pile_ratio = pile_a = None
     if pile_cfg:
         L_box = geo.fp_v[1] - geo.fp_v[0]
-        pile_a = pile_cfg["v_fra"] - geo.fp_v[0]
-        if 0 < pile_a < L_box:
+        pile_a = pile_v0 - geo.fp_v[0]
+        if L_box / 2 < pile_a < L_box:
             pile_ratio = 3 * L_box * (pile_a - L_box / 2) / pile_a ** 2
             pile_share = 1 - 3 * (pile_a - L_box / 2) / (2 * pile_a)
+        elif 0 < pile_a <= L_box / 2:
+            # the resultant of the box lies over the pile zone (pile zone from v 25.8, 2026-12-20): the rigid box
+            # rests on the piled slab and leaves the settling ground south of it, so it does not settle (T197.85)
+            pile_ratio, pile_share = 0.0, 1.0
 
     def after(t: float, cv: float, phase: str = "faktisk", extras: bool = False, preset: float = 0.0) -> dict:
         """Largest step and resulting movement at the joint that come after time t (box loaded at 0, zone
@@ -498,7 +532,10 @@ def main(argv=None) -> int:
                     coef, ext, mur = pt[name]
                     box = coef[0] + coef[1] * (u - uc) + coef[2] * (v_joint - vc)
                     tilt_box = coef[2]
-                    if pile_ratio is not None and name.startswith("box"):
+                    if pile_ratio == 0.0:
+                        # box on the piles: neither its own load nor the zone loads move it
+                        box, tilt_box = 0.0, 0.0
+                    elif pile_ratio is not None and name.startswith("box"):
                         # the box is held by the piles at its north end and turns about them (rigid body)
                         box = pile_ratio * (coef[0] + coef[1] * (u - uc))
                         tilt_box = -box / pile_a
@@ -515,7 +552,7 @@ def main(argv=None) -> int:
                 if extras:
                     vy = step + creep
                     vx = opening + vx_extra
-                vy_eff = max(preset, abs(vy - preset))
+                vy_eff = max(abs(preset), abs(vy - preset))
                 tot = math.hypot(vy_eff, vx)
                 worst, worst_tot = max(worst, vy), max(worst_tot, tot)
                 key = f"M {c[1]} MPa, fyll til {c[0]}"
@@ -540,7 +577,7 @@ def main(argv=None) -> int:
     pre = jd["forhandsforskyvning_mm"]
     no_seq = after(0.0, cvs[0], ph, extras=True)
     seq = after(t_close, cvs[0], ph, extras=True)
-    no_seq_pre = after(0.0, cvs[0], ph, extras=True, preset=pre)
+    no_seq_pre = after(0.0, cvs[0], ph, extras=True, preset=(-pre if pile_ratio == 0.0 else pre))
     head_omega = w_up - z_band
     joint = {
         "lastfase": ph,
@@ -556,7 +593,7 @@ def main(argv=None) -> int:
                   "utnyttelse_kassen_forst": round(seq["samlet_mm"] / cap, 2),
                   "utnyttelse_dimensjonerende": round(no_seq_pre["samlet_mm"] / cap, 2)},
         "peler_under_nordenden": None if pile_ratio is None else {
-            "v_fra": pile_cfg["v_fra"], "lengde_paa_grunnen_m": round(pile_a, 2), "setning_ved_fugen_ganger": round(pile_ratio, 2),
+            "v_fra": pile_v0, "lengde_paa_grunnen_m": round(pile_a, 2), "setning_ved_fugen_ganger": round(pile_ratio, 2),
             "andel_av_kassens_last_paa_pelene": round(pile_share, 2), "last_paa_pelene_kN": round(pile_share * wch["G_alt_kN"])},
         "fm500_innstopt": {"kapasitet_mm": round(cap_fm, 1), "vanntrykk_m": round(head, 2),
                            "faktisk_last_kassen_forst_mm": timing["etter_at_fugen_lukkes"][str(cvs[0])]["samlet_mm"]},
@@ -567,6 +604,8 @@ def main(argv=None) -> int:
         tilt = 0.0
         for name in ("box_fill", "box_clay", "zone"):
             coef, ext, mur = pt[name]
+            if pile_ratio == 0.0:
+                continue                                      # box on the piles: it does not tilt
             if pile_ratio is not None and name.startswith("box"):
                 tilt += -pile_ratio * (coef[0] + coef[1] * (u - uc)) / pile_a
             else:
@@ -590,6 +629,441 @@ def main(argv=None) -> int:
         vals = [v for k, v in no_seq["per_leire_og_fyll"].items() if k.startswith(f"M {mc} MPa")]
         rule[f"M {mc} MPa"] = {"samlet_mm": [min(vals), max(vals)], "fm500_holder": bool(max(vals) <= 0.8 * cap_fm)}
     joint["beslutningsregel"] = rule
+
+    # ---- the alternatives with the pile zone from v 25.8 (T197.85, 2026-12-20) -------------------------------
+    # Every value is the worst over fill bottom and the three lines u, per clay modulus, with the load phase of
+    # the joint (psi2) and with actual load. Signs: vy > 0 when the tank settles more than the box.
+    pz = d["pelesonen"]
+    arm = pz["armering_forskyvning_mm"]                       # soil displacement that mobilises the dowel force
+    h_open = w_up - uk_ch
+    height_top = jd["helning"]["topp_vegg"] - uk_ch
+    v_north = geo.fp_v[1]
+    lever_f = pz["hengslet"]["v_dreiepunkt"] - v_joint
+    trig = pz["senkbar"]["senkes_ved_mm"]
+    dpile = pz["kar_paa_peler"]["setningsforskjell_mm"]
+
+    def comps(combo, u, phase):
+        pt = splits[phase][combo]
+        def plane(name, v):
+            coef = pt[name][0]
+            return coef[0] + coef[1] * (u - uc) + coef[2] * (v - vc)
+        ext_all = sum(pt[n][1][u] for n in ("box_fill", "box_clay", "zone"))
+        mur_all = sum(pt[n][2][u] for n in ("box_fill", "box_clay", "zone"))
+        dv = sp["v_utvidelsen"] - sp["v_muren"]
+        return {
+            "free_joint": sum(plane(n, v_joint) for n in ("box_fill", "box_clay", "zone")),
+            "free_north": sum(plane(n, v_north) for n in ("box_fill", "box_clay", "zone")),
+            "free_tilt": sum(pt[n][0][2] for n in ("box_fill", "box_clay", "zone")),
+            "ext_all": ext_all, "tilt_ext_all": (ext_all - mur_all) / dv,
+            "ext_zone": pt["zone"][1][u], "tilt_ext_zone": (pt["zone"][1][u] - pt["zone"][2][u]) / dv,
+            "zone_fill": pt["zone_fill"][1][u], "zone_clay": pt["zone_clay"][1][u],
+        }
+
+    def alt_rows(phase):
+        rows = []
+        for c in combos:
+            for u in sp["u"]:
+                k = comps(c, u, phase)
+                ex = vx_extra + arm
+                # (a) free of the piles: rigid box on the ground (soft layer or cut slab over the piles)
+                vy_a = k["ext_all"] - k["free_joint"] - creep
+                vx_a = abs(k["free_tilt"] - k["tilt_ext_all"]) * h_open + ex
+                # (d) on the piles, the joint takes the whole step (preset half of it, the other way)
+                vy_d = k["ext_zone"]
+                vx_d = abs(k["tilt_ext_zone"]) * h_open + ex
+                # (f) hinged on the tank at the joint, pivot on the piles near the north wall
+                tilt_f = k["ext_zone"] / lever_f
+                vx_f = abs(tilt_f - k["tilt_ext_zone"]) * h_open + ex
+                rows.append({"M": c[1], "a_vy": vy_a, "a_vx": vx_a, "a_tilt": abs(k["free_tilt"]),
+                             "a_north": k["free_north"],
+                             "d_vy": vy_d, "d_vx": vx_d, "f_tilt": tilt_f, "f_vx": vx_f,
+                             "zone_fill": k["zone_fill"], "zone_clay": k["zone_clay"]})
+        return rows
+
+    def lowerings(fill, clay, cv, years):
+        """Number of lowerings of the box (each when the step has grown by trig) within `years`, and the first."""
+        total = fill + clay * consolidation(cv, years, h_dr)
+        n = int(total // trig)
+        first = None
+        if n >= 1:
+            lo, hi = 0.0, years
+            for _ in range(60):
+                mid = 0.5 * (lo + hi)
+                if fill + clay * consolidation(cv, mid, h_dr) >= trig:
+                    hi = mid
+                else:
+                    lo = mid
+            first = round(hi, 1)
+        return n, first
+
+    alt_out = {}
+    for phase in ("faktisk", jd["lastfase"]):
+        rows = alt_rows(phase)
+        res = {}
+        for mc in sorted({r["M"] for r in rows}):
+            rr = [r for r in rows if r["M"] == mc]
+            a_vy = max(abs(r["a_vy"]) for r in rr)
+            a_pre = a_vy / 2
+            a_tot = max(math.hypot(abs(r["a_vy"]) / 2, r["a_vx"]) for r in rr)
+            d_vy = max(r["d_vy"] for r in rr)
+            d_tot = max(math.hypot(r["d_vy"] / 2, r["d_vx"]) for r in rr)
+            f_tilt = max(r["f_tilt"] for r in rr)
+            e_tot = max(math.hypot(trig / 2, r["d_vx"]) for r in rr)
+            c_vy = dpile + creep                              # pile groups differ; XPS creep under the box
+            c_tot = math.hypot(c_vy / 2, vx_extra + arm)      # preset half of the step
+            vy_limit = 2 * math.sqrt(max(cap ** 2 - (vx_extra + arm) ** 2, 0.0))
+            low = {}
+            for cv in cvs:
+                worst_r = max(rr, key=lambda r: r["zone_fill"] + r["zone_clay"])
+                n50, first = lowerings(worst_r["zone_fill"], worst_r["zone_clay"], cv, pz["senkbar"]["levetid_aar"])
+                low[str(cv)] = {"antall_senkinger": n50, "forste_etter_aar": first}
+            res[f"M {mc} MPa"] = {
+                "a_fri_fra_pelene": {"sprang_mm": round(a_vy), "forhandsforskyvning_mm": round(a_pre),
+                                     "samlet_med_forhandsforskyvning_mm": round(a_tot),
+                                     "utnyttelse_OKB41": round(a_tot / cap, 2),
+                                     "helning_1_til": round(1000 / max(r["a_tilt"] for r in rr)),
+                                     "vannrett_i_toppen_mm": round(max(r["a_tilt"] for r in rr) * height_top),
+                                     "sprang_ved_nordre_dor_mm": round(max(r["a_north"] for r in rr))},
+                "d_paa_pelene_fugen_tar_alt": {"sprang_mm": round(d_vy), "forhandsforskyvning_mm": round(d_vy / 2),
+                                               "samlet_med_forhandsforskyvning_mm": round(d_tot),
+                                               "utnyttelse_OKB41": round(d_tot / cap, 2),
+                                               "sprang_ved_sondre_dor_mm": round(d_vy), "helning": 0},
+                "e_paa_pelene_senkbar": {"spenn_i_fugen_vy_mm": round(trig / 2), "vx_mm": round(max(r["d_vx"] for r in rr)),
+                                         "samlet_mm": round(e_tot), "utnyttelse_OKB41": round(e_tot / cap, 2),
+                                         "sprang_ved_sondre_dor_mm": f"±{trig / 2:.0f}",
+                                         "samlet_senking_mm": round(d_vy),
+                                         "senkinger_paa_levetiden_per_cv": low},
+                "f_hengslet_i_karet": {"helning_1_til": round(1000 / f_tilt) if f_tilt > 0 else None,
+                                       "vannrett_i_toppen_mm": round(f_tilt * height_top),
+                                       "vx_mm": round(max(r["f_vx"] for r in rr)),
+                                       "utnyttelse_OKB41": round(max(r["f_vx"] for r in rr) / cap, 2)},
+                "c_kar_og_kasse_paa_peler": {"vy_mm": round(c_vy), "vx_mm": round(vx_extra + arm), "samlet_mm": round(c_tot),
+                                             "storste_vy_som_holder_mm": round(vy_limit),
+                                             "utnyttelse_OKB41": round(c_tot / cap, 2)},
+            }
+        alt_out[phase] = res
+
+    # the box on bearings over the pile zone, with a void under it instead of XPS (chosen alternative e)
+    th = d["forankring"]["fortykning_ved_fugen"]
+    w_void = weights(ch["t_slab"], {"fylling": ch["fylling"], "forankret": False}, t_sel)
+    thick = (max(th["tykkelse_m"] - ch["t_slab"], 0.0) * th["bredde_m"] * (geo.fp_u[1] - geo.fp_u[0])
+             + 2 * (th["tykkelse_m"] - d["vegger"]["tykkelse_m"]) * th["pilaster_lengde_m"] * geo.wall_h)
+    g_e = w_void["G_kar_kN"] + thick * gc
+    u_e = gw * (w_up - uk_ch) * geo.fp_area
+    f_ed_e = f_dst * u_e - f_stb * g_e
+    nb = pz["senkbar"]["opplegg_antall"]
+    bearings_e = {
+        "vekt_kN": round(g_e), "oppdrift_U_kN": round(u_e), "oppdrift_forhold_uten_stag": round(f_stb * g_e / (f_dst * u_e), 2),
+        "forankringskraft_dimensjonerende_kN": round(max(f_ed_e, 0.0)),
+        "kassen_loftes_over_kote": round(uk_ch + g_e / (gw * geo.fp_area), 2),
+        "opplegg_antall": nb, "last_per_opplegg_kN": round(g_e / nb),
+        "last_paa_pelene_kN": round(g_e), "last_paa_pelene_i_pelenotatet_kN": pz["last_i_pelenotatet_kN"],
+        "hulrom_hoyde_m": round(uk_ch - (t_sel + t_outer), 2),
+    }
+
+    # (3) the strips E and F at the transition v 25.8: demand if the strip south of it loses the ground under it
+    vt = pz["vangene"]
+    strips_check = {}
+    q_l = uls(g_after + g_walls, ll["nyttelast_dimensjonerende_kPa"], ll["snø_kPa"])
+    for name, idx in d["vanger_under"]["v"].items():
+        st = vi["vanger"][idx]
+        b_s, t_s = st["u"][1] - st["u"][0], st["tykkelse_m"]
+        dd = t_s - vt["overdekning_m"]
+        w_ed = vt["gamma_G"] * (gc - gw) * b_s * t_s + q_l * vt["lastbredde_m"]
+        ln = vt["v_overgang"] - vt["v_muren"]
+        k_v = min(1 + math.sqrt(0.2 / dd), 2.0)
+        v_min = 0.035 * k_v ** 1.5 * math.sqrt(vt["fck_MPa"]) * 1000 * b_s * dd     # kN, no stirrups, no rho
+        strips_check[name] = {"bredde_m": round(b_s, 2), "tykkelse_m": t_s, "last_kN_per_m": round(w_ed),
+                              "lengde_paa_grunnen_m": round(ln, 2),
+                              "V_Ed_fritt_opplagt_kN": round(w_ed * ln / 2), "M_Ed_innspent_kNm": round(w_ed * ln ** 2 / 8),
+                              "V_Ed_utkrager_kN": round(w_ed * ln), "M_Ed_utkrager_kNm": round(w_ed * ln ** 2 / 2),
+                              "V_Rd_c_min_kN": round(v_min)}
+    # ---- after the control 2026-12-20 (T197.85): where the joint lies, the box on the pile zone checked fully ---
+    # For each joint position v_j: the box from v_j to the north wall rests on the pile zone (and cantilevers over
+    # a soft layer south of it). Weight and its centre, uplift and the stays by moment equilibrium, the stays and
+    # the uplift in the construction phase, eccentric XPS creep, and the movement in the joint with a FIXED preset.
+    fp = d["fugeplassering"]
+    stc = d["forankring"]["stag"]
+    g_mc_s = stc["gamma_c"] * stc["gamma_inst"]
+    n_rd_s = min(stc["NRk_s_kN"] / stc["gamma_Ms"],
+                 stc["psi_sus"] * stc["tau_Rk_cr_MPa"] * math.pi * stc["diameter_mm"] * stc["hef_mm"] / 1000 / g_mc_s,
+                 stc["k_cr_N"] * math.sqrt(stc["fck_MPa"]) * stc["hef_mm"] ** 1.5 / 1000 / g_mc_s)
+    v_n = geo.fp_v[1]
+    z_out = t_sel + t_outer                                    # top of the outer-zone slab under the XPS
+    mv = fp["bevegelse"]
+
+    def box_at(vj: float) -> dict:
+        nonlocal geo
+        dj = json.loads(json.dumps(d))
+        dj["rom"]["v"][0] = vj
+        g_j = Geometry(dj)
+        saved, geo = geo, g_j
+        w = weights(ch["t_slab"], ch, t_sel)
+        geo = saved
+        vol = w["vol"]
+        area = g_j.fp_area
+        bw = g_j.fp_u[1] - g_j.fp_u[0]
+        th_j = d["forankring"]["fortykning_ved_fugen"]
+        thick_slab = max(th_j["tykkelse_m"] - ch["t_slab"], 0.0) * th_j["bredde_m"] * bw
+        thick_pil = 2 * (th_j["tykkelse_m"] - d["vegger"]["tykkelse_m"]) * th_j["pilaster_lengde_m"] * g_j.wall_h
+        edge = vol.get("kant_og_fortykning_m3", 0.0) - thick_slab - thick_pil
+        side = 2 * (v_n - vj) / g_j.wall_len
+        mid = 0.5 * (vj + v_n)
+        plat_c = 0.5 * (g_j.edge_v + g_j.room_v[1])
+        fl = d["nedre_trapp"]["v"]
+        parts_w = [                                               # (kN, centre v)
+            ((vol["karplate_m3"] + edge) * gc + vol["utstoping_m3"] * g_xps, mid),
+            (thick_slab * gc, vj + th_j["bredde_m"] / 2), (thick_pil * gc, vj + th_j["pilaster_lengde_m"] / 2),
+            (vol["vegger_m3"] * side * gc, mid), (vol["vegger_m3"] * (1 - side) * gc, v_n - d["vegger"]["tykkelse_m"] / 2),
+            (vol["plataa_betong_m3"] * gc + vol["plataa_xps_m3"] * g_xps + w_upper, plat_c),
+            (vol["trapp_betong_m3"] * gc + vol["trapp_xps_m3"] * g_xps, 0.5 * (fl[0] + fl[1])),
+        ]
+        G = sum(p[0] for p in parts_w)
+        xg = sum(p[0] * p[1] for p in parts_w) / G
+        U = gw * (w_up - z_out) * area
+        # support on the pile zone (v_p0 .. north end); the resultant must lie inside it
+        v_p0 = max(vj, pile_v0)
+        ls = v_n - v_p0
+        e = xg - 0.5 * (v_p0 + v_n)
+        p_mean = G / (bw * ls)
+        p_south = p_mean * (1 - 6 * e / ls)
+        p_north = p_mean * (1 + 6 * e / ls)
+        h_x = max(uk_ch - z_out, 0.0)
+        cr = lambda p: h_x * 1000 * xk["cc_deformasjon"] * max(p, 0.0) / xk["cc_kPa"]
+        c_s, c_n = cr(p_south), cr(p_north)
+        creep_j = max(c_s + (c_s - c_n) / ls * (v_p0 - vj), xk["minst_mm"])   # rigid rotation to the joint
+        # stays: 5 per strip, evenly between the pile-zone start (or the joint) and the strip end, 0.15 m margin
+        pos = []
+        for idx in d["vanger_under"]["v"].values():
+            sv = vi["vanger"][idx]
+            a0 = max(v_p0, sv["v"][0]) + fp["stag_kantmargin_m"]
+            a1 = min(v_n, sv["v"][1]) - fp["stag_kantmargin_m"]
+            n = fp["stag_per_vange"]
+            pos += [a0 + (a1 - a0) * i / (n - 1) for i in range(n)]
+        pos = np.array(pos)
+        xbar = pos.mean()
+        F = f_dst * U - f_stb * G
+        x_F = (f_dst * U * (0.5 * (vj + v_n)) - f_stb * G * xg) / F if F > 0 else xbar
+        Nst = F / len(pos) + F * (x_F - xbar) * (pos - xbar) / np.sum((pos - xbar) ** 2) if F > 0 else np.zeros_like(pos)
+        pivot = False
+        if F > 0 and Nst.min() < 0:
+            # stays cannot take compression: the box turns about its north end, which bears on the XPS, and every
+            # stay takes tension in proportion to its distance from it (moment about the north end)
+            arm_i = v_n - pos
+            kk = F * (v_n - x_F) / np.sum(arm_i ** 2)
+            Nst = kk * arm_i
+            pivot = True
+        # water level where the whole box (no stays) starts to lift
+        lift = z_out + f_stb * G / (gw * area * f_dst)
+        # construction phase: tank slab cast on the XPS, no walls yet; buoyancy of everything below the water
+        g_c = (vol["karplate_m3"] + edge + thick_slab) * gc + vol["utstoping_m3"] * g_xps
+        top_c = uk_ch + ch["t_slab"]
+        phase = {}
+        for nm in fp["byggefase_vannstander"]:
+            h = inn["vannstander"][nm]["v"]
+            sub_v = area * max(min(h, top_c) - z_out, 0.0)
+            f_net = f_dst * gw * sub_v - f_stb * g_c
+            phase[nm] = {"kote": h, "netto_oppdrift_dimensjonerende_kN": round(max(f_net, 0.0)),
+                         "utnyttelse_stag": round(max(f_net, 0.0) / (len(pos) * n_rd_s), 2)}
+        float_lvl = z_out + f_stb * g_c / (f_dst * gw * area)
+        # the joint, with the tank on piles (preset 0, both signs) and without (reserve d, preset after the CPTU)
+        d_lo, d_hi = mv["setningsforskjell_pelegrupper_mm"]
+        tide = mv["tidevann_mm"]
+        vy_pos = d_hi + creep_j + tide
+        vy_neg = -(abs(d_lo) + tide)
+        vy_eff = max(abs(vy_pos), abs(vy_neg))
+        shrink_tank = mv["svinn_karet_promille"] * 1e-3 * (vj - mv["karets_faste_punkt_v"]) * 1000
+        piled = {}
+        for a_mm in mv["armering_mm"]:
+            v_open = mv["svinn_kassen_mm"] + shrink_tank + a_mm
+            v_close = mv["karet_mot_kanalen_mm"]
+            vx_eff = max(v_open, v_close)
+            tot = math.hypot(vy_eff, vx_eff)
+            piled[f"vx {a_mm:.0f} mm"] = {"vy_mm": [round(vy_neg), round(vy_pos)], "vx_apning_mm": round(v_open),
+                                         "vx_lukking_mm": round(v_close), "samlet_mm": round(tot),
+                                         "utnyttelse_OKB41": round(tot / cap, 2),
+                                         "storste_vy_ved_denne_vx_mm": round(math.sqrt(max(cap ** 2 - vx_eff ** 2, 0.0))),
+                                         "storste_vx_ved_denne_vy_mm": round(math.sqrt(max(cap ** 2 - vy_eff ** 2, 0.0)))}
+        # the tank on piles, but the extension and the strip (v 19.45 .. v_j) without: the tank side of the joint
+        # then settles with the ground under the outer-zone load (upper bound, the stiff tank holds some of it)
+        u_mid = 0.5 * (g_j.fp_u[0] + g_j.fp_u[1])
+        q_zl = sr["netto_kPa"][jd["lastfase"]]["landkar"] - w_post / area_l
+        rect_zl = (zl["u"][0], zl["u"][1], zl["v"][0], min(zl["v"][1], pile_v0))
+        unpiled_ext = {}
+        for mc in sj["leire"]["M_MPa"]["v"]:
+            worst = 0.0
+            for fbv in sn["lag"]["fyll_bunn"]["verdier"]:
+                inv = np.where(zc > fbv, 1.0 / m_fill, 1.0 / (mc * 1000))
+                s_t = float(np.sum(q_zl * np.array([rect_factor(u_mid, vj, *rect_zl, bottom - z) for z in zc]) * dz * inv)) * 1000
+                worst = max(worst, s_t)
+            vy_u = worst + abs(d_lo) + tide                       # tank side lower; the box may also lift a little
+            row_u = {"setning_karets_side_mm": round(worst), "vy_mm": round(vy_u)}
+            for a_mm in mv["armering_mm"]:
+                vx_u = max(mv["svinn_kassen_mm"] + shrink_tank + a_mm, mv["karet_mot_kanalen_mm"])
+                row_u[f"utnyttelse_vx_{a_mm:.0f}"] = round(math.hypot(vy_u, vx_u) / cap, 2)
+            unpiled_ext[f"M {mc} MPa"] = row_u
+        reserve = {}
+        for phase_name in ("faktisk", jd["lastfase"]):
+            rr = {}
+            for c in combos:
+                for u in sp["u"]:
+                    pt = splits[phase_name][c]
+                    dv = sp["v_utvidelsen"] - sp["v_muren"]
+                    tz = (pt["zone"][1][u] - pt["zone"][2][u]) / dv
+                    s_t = pt["zone"][1][u] + tz * (vj - sp["v_utvidelsen"])
+                    key = c[1]
+                    rr.setdefault(key, []).append((s_t - creep_j, abs(tz) * h_open))
+            res_m = {}
+            for mc, vals in sorted(rr.items()):
+                vy_d = max(v[0] for v in vals)
+                out_m = {"sprang_mm": round(vy_d), "forhandsforskyvning_mm": round(vy_d / 2)}
+                for a_mm in mv["armering_mm"]:
+                    vx_d = max(v[1] for v in vals) + mv["svinn_kassen_mm"] + shrink_tank + a_mm
+                    out_m[f"utnyttelse_d_vx_{a_mm:.0f}"] = round(math.hypot(vy_d / 2, vx_d) / cap, 2)
+                    out_m[f"utnyttelse_e_vx_{a_mm:.0f}"] = round(math.hypot(trig / 2, vx_d) / cap, 2)
+                res_m[f"M {mc} MPa"] = out_m
+            reserve[phase_name] = res_m
+        return {
+            "fuge_v": vj, "kassen_v": [vj, round(v_n, 2)], "fotavtrykk_m2": round(area, 1),
+            "pigging_av_vangene_under_stripen_m3": round(sum(above(vi["vanger"][ix], geo.fp_u, (geo.fp_v[0], vj), d["bunn_renseskikt_utvidelsen"]["v"] - d["pigging_under_renseskiktet_m"]["v"])["volum_m3"] for ix in d["vanger_under"]["v"].values()), 2),
+            "utkraging_fra_pelesonen_m": round(max(pile_v0 - vj, 0.0), 2),
+            "utkraging_fra_forste_pelerad_m": round(first_row - vj, 2),
+            "vekt_kN": round(G), "tyngdepunkt_v": round(xg, 2), "oppdrift_U_kN": round(U),
+            "bareflate_paa_pelesonen_v": [round(v_p0, 2), round(v_n, 2)],
+            "resultant_eksentrisitet_m": round(e, 2), "kjernegrense_m": round(ls / 6, 2),
+            "resultant_i_kjernen": bool(abs(e) <= ls / 6),
+            "trykk_paa_xps_kPa": {"sor": round(p_south, 1), "nord": round(p_north, 1)},
+            "kryp_ved_fugen_mm": round(creep_j, 1),
+            "last_paa_pelene": {"karakteristisk_kN": round(G), "bruddgrense_1_35_kN": round(1.35 * G),
+                                "i_pelenotatet_bruddgrense_kN": pz["last_i_pelenotatet_kN"],
+                                "samme_basis_som_pelenotatet_kN": round(1.35 * (G - wch["G_alt_kN"] / area_l * area)),
+                                "_basis": "bruddgrense 1,35 av lasten over det som er smurt ut i landkaret (som tillegg_trapperom_kN i kantsone.json)"},
+            "stag": {"antall": len(pos), "v": [round(x, 2) for x in pos], "F_dimensjonerende_kN": round(F, 1),
+                     "angrepspunkt_v": round(x_F, 2), "dreier_om_nordenden": pivot, "N_maks_kN": round(float(Nst.max()), 1),
+                     "N_min_kN": round(float(Nst.min()), 1), "NRd_kN": round(n_rd_s, 1),
+                     "utnyttelse_maks": round(float(Nst.max()) / n_rd_s, 2)},
+            "kassen_lofter_uten_stag_over_kote": round(lift, 2),
+            "byggefase_karplata_uten_vegger": {"vekt_kN": round(g_c), "flyter_uten_stag_over_kote": round(float_lvl, 2), **phase},
+            "fugen_karet_paa_peler": piled,
+            "fugen_karet_paa_peler_men_ikke_utvidelsen": unpiled_ext,
+            "fugen_karet_uten_peler": reserve,
+        }
+
+    placements = {name: box_at(v) for name, v in fp["v"].items()}
+
+    # ---- the strips E and F and the 0.3 m slab at the transition: beam on springs with the settlement profile ---
+    vb = d["pelesonen"]["vangene"]
+
+    def beam_on_springs(EI, kb, L, sg, q0, clamped, n=85):
+        """Beam 0..L (free at 0, held at L), springs kb whose base settles sg(x); returns the support shear and
+        moment from the settlement (springs that would pull are capped by the original contact q0)."""
+        x = np.linspace(0.0, L, n)
+        h = x[1] - x[0]
+        ndof = 2 * n
+        K0 = np.zeros((ndof, ndof))
+        ke = EI / h ** 3 * np.array([[12, 6 * h, -12, 6 * h], [6 * h, 4 * h * h, -6 * h, 2 * h * h],
+                                     [-12, -6 * h, 12, -6 * h], [6 * h, 2 * h * h, -6 * h, 4 * h * h]])
+        for i in range(n - 1):
+            ix = [2 * i, 2 * i + 1, 2 * i + 2, 2 * i + 3]
+            K0[np.ix_(ix, ix)] += ke
+        trib = np.full(n, h)
+        trib[[0, -1]] = h / 2
+        s = np.array([sg(xx) for xx in x])
+        active = np.ones(n, bool)
+        for _ in range(30):
+            K = K0.copy()
+            f = np.zeros(ndof)
+            for i in range(n):
+                if active[i]:
+                    K[2 * i, 2 * i] += kb * trib[i]
+                    f[2 * i] += kb * trib[i] * s[i]
+                else:
+                    f[2 * i] += q0 * trib[i]                      # contact lost: the original load hangs on the beam
+            fixed = [2 * (n - 1)] + ([2 * (n - 1) + 1] if clamped else [])
+            free = [k for k in range(ndof) if k not in fixed]
+            wv = np.zeros(ndof)
+            wv[free] = np.linalg.solve(K[np.ix_(free, free)], f[free])
+            w = wv[0::2]
+            spring = np.where(active, kb * trib * (s - w), q0 * trib)  # load handed to the beam (down)
+            new = kb * (s - w) < q0                                  # stays in contact
+            if np.array_equal(new, active):
+                break
+            active = new
+        V = float(np.sum(spring))
+        M = float(np.sum(spring * (L - x)))
+        return {"V_kN": round(V), "M_kNm": round(M) if clamped else 0, "mistet_kontakt_m": round(float(np.sum(~active) * h), 2)}
+
+    q_zone_l = sr["netto_kPa"][jd["lastfase"]]["landkar"] - w_post / area_l
+    rect_l = (zl["u"][0], zl["u"][1], zl["v"][0], min(zl["v"][1], pile_v0))
+    strips_fe = {}
+    for name, idx in d["vanger_under"]["v"].items():
+        stv = vi["vanger"][idx]
+        b_s, t_s = stv["u"][1] - stv["u"][0], stv["tykkelse_m"]
+        u_s = 0.5 * (stv["u"][0] + stv["u"][1])
+        L = pile_v0 - vb["v_muren"]
+        out_s = {}
+        for mc in sj["leire"]["M_MPa"]["v"]:
+            inv = np.where(zc > vb["fyll_bunn"], 1.0 / m_fill, 1.0 / (mc * 1000))
+            def sg(xx, inv=inv):
+                vv = vb["v_muren"] + xx
+                return float(np.sum(q_zone_l * np.array([rect_factor(u_s, vv, *rect_l, bottom - z) for z in zc]) * dz * inv))
+            s_mid = sg(L / 2)
+            kb = q_zone_l / max(s_mid, 1e-4) * b_s               # secant subgrade, kN/m per m of beam
+            q0 = (gc - gw) * b_s * t_s + vb["kontakt_kPa"] * b_s
+            row = {"setning_i_midten_mm": round(s_mid * 1000)}
+            for E in vb["E_GPa"]:
+                EI = E * 1e6 * b_s * t_s ** 3 / 12
+                for bc in ("innspent", "leddet"):
+                    r = beam_on_springs(EI, kb, L, sg, q0, bc == "innspent")
+                    row[f"E {E} GPa, {bc}"] = r
+            out_s[f"M {mc} MPa"] = row
+        dd = t_s - vb["overdekning_m"]
+        k_v = min(1 + math.sqrt(0.2 / dd), 2.0)
+        strips_fe[name] = {"bredde_m": round(b_s, 2), "tykkelse_m": t_s, "lengde_m": round(L, 2),
+                           "V_Rd_c_min_kN": round(0.035 * k_v ** 1.5 * math.sqrt(vb["fck_MPa"]) * 1000 * b_s * dd),
+                           "per_leire": out_s}
+    # the 0.3 m slab between the strips, per metre width
+    t_p = t_outer
+    out_p = {}
+    for mc in sj["leire"]["M_MPa"]["v"]:
+        inv = np.where(zc > vb["fyll_bunn"], 1.0 / m_fill, 1.0 / (mc * 1000))
+        u_p = 0.5 * (vi["vanger"][d["vanger_under"]["v"]["E"]]["u"][1] + vi["vanger"][d["vanger_under"]["v"]["F"]]["u"][0])
+        L = pile_v0 - vb["v_muren"]
+        def sgp(xx, inv=inv):
+            vv = vb["v_muren"] + xx
+            return float(np.sum(q_zone_l * np.array([rect_factor(u_p, vv, *rect_l, bottom - z) for z in zc]) * dz * inv))
+        kb = q_zone_l / max(sgp(L / 2), 1e-4)
+        q0 = (gc - gw) * t_p + vb["kontakt_kPa"]
+        row = {}
+        for E in vb["E_GPa"]:
+            EI = E * 1e6 * 1.0 * t_p ** 3 / 12
+            row[f"E {E} GPa, innspent"] = beam_on_springs(EI, kb, L, sgp, q0, True)
+        out_p[f"M {mc} MPa"] = row
+    dd = t_p - 0.05
+    k_v = min(1 + math.sqrt(0.2 / dd), 2.0)
+    strips_fe["plata_per_m"] = {"tykkelse_m": t_p, "V_Rd_c_min_kN_per_m": round(0.035 * k_v ** 1.5 * math.sqrt(vb["fck_MPa"]) * 1000 * dd),
+                                "per_leire": out_p}
+
+    joint["etter_kontrollen"] = {
+        "_om": "Kontrollen 2026-12-20: fugens plassering (c ved v 24,12, g ved v 25,4 og ved pelesonen), kassen på pelesonen med "
+               "momentlikevekt for stagene, byggefasen, eksentrisk kryp og fast forhåndsforskyvning (0) med begge fortegn. "
+               "Vangene og plata ved overgangen regnet som bjelke på fjærer med setningsprofilen. Feltene over fra før kontrollen "
+               "(uten_byggefolge, kassen_forst, utnyttelse i omega, beslutningsregel, alternativer_med_pelesonen) har ikke disse rettingene.",
+        "pelesonen_fra_v": pile_v0,
+        "plasseringer": placements,
+        "vangene_paa_fjaerende_grunn": strips_fe,
+        "peler_under_utvidelsen": {**{k: v for k, v in fp["peler_under_utvidelsen"].items() if k != "kilde"},
+                                   "antall": len(fp["peler_under_utvidelsen"]["rader_v"]) * fp["peler_under_utvidelsen"]["per_rad"],
+                                   "pelemeter": round(len(fp["peler_under_utvidelsen"]["rader_v"]) * fp["peler_under_utvidelsen"]["per_rad"]
+                                                      * (fp["peler_under_utvidelsen"]["topp"] - fp["peler_under_utvidelsen"]["spiss"]))},
+    }
+
+    joint["alternativer_med_pelesonen"] = {
+        "pelesonen_fra_v": pile_v0, "kassen_paa_pelene": pile_ratio == 0.0,
+        "armering_forskyvning_vx_mm": arm, "vx_tillegg_mm": vx_extra, "senkes_ved_mm": trig,
+        "dreiepunkt_hengslet_v": pz["hengslet"]["v_dreiepunkt"],
+        **alt_out, "senkbar_kasse": bearings_e, "vangene_ved_overgangen": strips_check,
+    }
 
     # ---- the extension (part of the tank) next to the box: does it bend with the trough? ---------------------
     ex = d["utvidelsen_stivhet"]
@@ -622,7 +1096,12 @@ def main(argv=None) -> int:
         st = d["forankring"]["stag"]
         g_box = wch["G_alt_kN"]
         f_ed = f_dst * wch["U_kN"] - f_stb * g_box
-        r_hold = f_stb * (gc - gw) * v_under
+        # the stays only where the box stands over the pile zone (T197.85): the holding mass is the slab and the
+        # strips north of v_fra, and what it lacks is taken by the piles under it (tied to the slab)
+        v_a = max(pile_v0, geo.fp_v[0])
+        frac_n = (geo.fp_v[1] - v_a) / (geo.fp_v[1] - geo.fp_v[0])
+        v_under_n = v_under * frac_n
+        r_hold = f_stb * (gc - gw) * v_under_n
         hef = st["hef_mm"]
         g_mc = st["gamma_c"] * st["gamma_inst"]
         n_s = st["NRk_s_kN"] / st["gamma_Ms"]
@@ -633,18 +1112,22 @@ def main(argv=None) -> int:
         spacing = []
         for idx in d["vanger_under"]["v"].values():
             sv = vi["vanger"][idx]
-            ln = max(0.0, min(sv["v"][1], geo.fp_v[1]) - max(sv["v"][0], geo.fp_v[0]))
+            ln = max(0.0, min(sv["v"][1], geo.fp_v[1]) - max(sv["v"][0], v_a))
             w = max(0.0, min(sv["u"][1], geo.fp_u[1]) - max(sv["u"][0], geo.fp_u[0]))
             spacing.append({"lengde_m": round(ln, 2), "avstand_m": round(ln / (st["antall"] / 2), 2),
                             "kantavstand_m": round(w / 2, 2), "tykkelse_m": sv["tykkelse_m"]})
         anchoring = {
+            "_merknad": "Forankringen slik den var før kontrollen 2026-12-20: hele fotavtrykket fra v 24,12, stagene regnet med lik fordeling. Gjelder ikke lenger. Se fuge.etter_kontrollen.plasseringer (momentlikevekt).",
             "krav": f"NS-EN 1997-1 UPL: {f_dst} · U ≤ {f_stb} · G (inndata.json, partialfaktorer, AN27), vannstand +{w_up:.2f}",
             "U_kN": round(wch["U_kN"]), "G_kassen_kN": round(g_box),
             "forankringskraft_dimensjonerende_kN": round(f_ed),
-            "holdes_av": "plata i landkaret og vangene E og F under fotavtrykket, neddykket",
-            "neddykket_betong_m3": round(v_under, 1),
+            "holdes_av": f"plata i landkaret og vangene E og F under fotavtrykket nord for v {v_a}, neddykket, og pelene under",
+            "stag_fra_v": v_a,
+            "neddykket_betong_m3": round(v_under_n, 1),
+            "neddykket_betong_hele_fotavtrykket_m3": round(v_under, 1),
             "motstand_dimensjonerende_kN": round(r_hold),
             "utnyttelse_vekt": round(f_ed / r_hold, 2),
+            "resten_til_pelene_kN": round(max(f_ed - r_hold, 0.0)),
             "stag": {"type": st["type"], "antall": st["antall"], "hef_mm": hef,
                      "NRd_s_kN": round(n_s, 1), "NRd_p_kN": round(n_p, 1), "NRd_c_kN": round(n_c, 1),
                      "NRd_kN": round(n_rd, 1), "kapasitet_kN": round(r_anchor), "utnyttelse": round(f_ed / r_anchor, 2),
@@ -706,7 +1189,7 @@ def main(argv=None) -> int:
 
     # ---- 6. global stability through the stairwell ----------------------------------------------------------
     stability = None
-    if not args.no_stability:
+    if args.stability:
         sd = sk.load_inputs(Path(src["skraaning"]))
         st_cfg = d["stabilitet"]
         L = sd["lag"]

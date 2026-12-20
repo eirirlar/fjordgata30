@@ -65,7 +65,7 @@ Med fyllsettene må vangene C–E bli 3,0–4,0 m brede. Avstanden mellom dem er
 
 ## Valg: plate i landkaret som binder vangene sammen
 
-Grunnlaget velger en **armert plate, 0,3 m, mellom vangene i hele landkaret**, fra muren til kanalkanten og fra langvegg til langvegg (AN86). Plata støpes mot vangene med innboret armering. Punktfundamentene i B støpes inn. Mot kanalen får plata en kantbjelke 0,5 × 1,0 m under plata mot utvasking, plastring foran og peler under plata de siste 4 m (revidert 2026-12-20, se «Kanalkanten: kantbjelke, plastring og peler»). Søylene blir stående der de står. Plata tar eksentrisiteten, så de trenger ikke flyttes.
+Grunnlaget velger en **armert plate, 0,3 m, mellom vangene i hele landkaret**, fra muren til kanalkanten og fra langvegg til langvegg (AN86). Plata støpes mot vangene med innboret armering. Punktfundamentene i B støpes inn. Mot kanalen får plata en kantbjelke 0,5 × 1,0 m under plata mot utvasking, plastring foran og peler under plata de siste 6,4 m (revidert 2026-12-20, se «Kanalkanten: kantbjelke, plastring og peler»). Søylene blir stående der de står. Plata tar eksentrisiteten, så de trenger ikke flyttes.
 
 | Kontroll | Resultat |
 |---|---|
@@ -87,8 +87,8 @@ Grunnlaget velger en **armert plate, 0,3 m, mellom vangene i hele landkaret**, f
 
 **Stabiliteten mot kanalen og setningene** (regnet på nytt 2026-12-10): plata veier ca. 1 100 kN (ca. 1 210 kN med den dypere kantbjelken, 2026-12-20, lastkjeden kjørt på nytt samme dag) og ligger på den drivende siden av glideflatene. Den er lagt inn i lastkjeden som en post i egenvekten etter ombyggingen (`beregninger/egenvekt_etter.json`), så stabiliteten og setningene regnes med den. Beregningen i dette notatet trekker den ut igjen og regner den for seg.
 
-- **Global stabilitet:** FS for glideflatene under karet synker med 0,02–0,13 i drift. Med middels leire er den 1,40–1,83 med faktisk last og 1,17–1,45 med Eurokode-last. Med bløt leire er den 0,78–1,03 og 0,65–0,82, og trykksonderingen avgjør som før (`notat_glidning.md`, revidert 2026-12-20).
-- **Kanalkanten:** den globale beregningen fant en liten glideflate i slammet i selve kanalkanten (FS 0,57, og 0,65 før plata). Det er et modellartefakt, og den gjelder alle dybdene på fyllet. **Regnet for seg 2026-12-19 og 2026-12-20:** kantbjelken og plastringen gjør kanten bedre enn i dag, men holder ikke kravet 1,4 alene (1,06–1,32 med Eurokode-last). Med peler under plata de siste 4 m er FS 1,64–1,95. Se «Kanalkanten: kantbjelke, plastring og peler».
+- **Global stabilitet:** FS for glideflatene under karet synker med 0,02–0,13 i drift. Regnet om etter kontrollen 2026-12-20, med skyvet fra Fjordgata og en sammensatt flate: med middels leire og karakteristisk nyttelast med γQ 1,3 gir den valgte løsningen (pelene som armering) 1,16–1,21, og 1,30–1,36 med vedvarende last. Ingen løsning når 1,4 med middels leire. Med bløt leire holder ingen løsning. Trykksonderingen avgjør (`notat_glidning.md`, «Tiltak for de dype glideflatene», med su-grensen).
+- **Kanalkanten:** den globale beregningen fant en liten glideflate i slammet i selve kanalkanten (FS 0,57, og 0,65 før plata). Det er et modellartefakt, og den gjelder alle dybdene på fyllet. **Regnet for seg 2026-12-19 og 2026-12-20:** kantbjelken og plastringen gjør kanten bedre enn i dag, men holder ikke kravet 1,4 alene (1,06–1,32 med Eurokode-last). Med pelene som er valgt (60 Ø406×12,5 under de siste 6,4 m, revidert 2026-12-20) er FS 1,69–1,95. Se «Kanalkanten: kantbjelke, plastring og peler».
 - **Setninger:** midt i landkaret blir setningen ca. 29–70 mm med faktisk last, mot 22–53 mm uten plata, og ved muren 24–59 mm mot 20–49 mm (`notat_baereevne.md`, revidert 2026-12-20).
 
 ## Kanalkanten: kantbjelke, plastring og peler (2026-12-19, revidert 2026-12-20)
@@ -98,7 +98,7 @@ Grunnlaget velger en **armert plate, 0,3 m, mellom vangene i hele landkaret**, f
 **Revidert 2026-12-20:**
 
 - Kantsonen i plata med flyteledd (2026-12-19, FS 1,43–1,50) holder ikke kanten. Flyteleddet hadde ingen lastvei. Regnet som plate på fjærende grunn gir kantsonen bare 0,04–0,09 bedre FS enn uten plata.
-- Kantsonen er fjernet. Kanten holdes nå av **peler under plata de siste 4 m mot kanalen**, sammen med kantbjelken og plastringen.
+- Kantsonen er fjernet. Kanten holdes nå av **peler under plata mot kanalen** (fra 2026-12-20 de siste 6,4 m, «Pelene»), sammen med kantbjelken og plastringen.
 - Alternativene og valget står under, med det trykksonderingen og prøvehullene kan endre.
 
 **Beregningene:**
@@ -133,14 +133,16 @@ Grunnlaget velger en **armert plate, 0,3 m, mellom vangene i hele landkaret**, f
 | Etter, kantbjelke og plastring, uten hjelp fra plata | faktisk | 1,78 | 1,33 | 1,21 |
 | Etter, samme | Eurokode | 1,32 | 1,16 | 1,06 |
 | Etter, med kantsonen (forkastet) | Eurokode | 1,36 | 1,24 | 1,14 |
-| **Etter, valgt: peler de siste 4 m** | Eurokode | **1,95** | **1,81** | **1,64** |
+| Etter, peler Ø273 de siste 4 m (valgt først 2026-12-20) | Eurokode | 1,95 | 1,81 | 1,64 |
+| **Etter, valgt: 60 peler Ø406×12,5 de siste 6,4 m, også armering (revidert 2026-12-20)** | Eurokode | **1,95** | **1,81** | **1,69** |
 
 Tallene er for middels leire. Fast leire gir det samme med fyll −1,5 og −3,0, der fyllet styrer.
 
 - **Prosjektet gjør kanten bedre enn i dag, også uten pelene.** Med samme last stiger FS fra 0,92–0,96 til 1,06–1,32. Det er kantbjelken, plastringen og at lasten føres ned på plata og ikke på slammet foran kanten.
-- **Med bløt leire** er kanten 1,12–1,14 i dag med faktisk last, 0,71–0,81 etter uten pelene og 1,42–1,51 med pelene.
-- **Snittet gjennom trapperommet** (21,2 kPa ekstra over v 24,12–29,65): uten pelene 1,06–1,18, med pelene 1,64–1,95.
-- **De dype glideflatene fra muren** er 1,36–1,43 med pelene (middels leire), regnet med lasten langs skaftet. De er en del av den globale stabiliteten (glideflatene under karet er 1,17–1,45), og trykksonderingen avgjør dem.
+- **Med bløt leire** er kanten 1,12–1,14 i dag med faktisk last, 0,71–0,81 etter uten pelene, 1,42–1,51 med pelene Ø273 og 1,58–1,61 med pelene som er valgt.
+- **Snittet gjennom trapperommet** (21,2 kPa ekstra over v 24,12–29,65): uten pelene 1,06–1,18, med pelene 1,64–1,95, og med pelene som er valgt 1,69–1,95. Med kassen bare i pelesonen (fugen ved v 25,4, regnet 2026-12-20) er tallene for pelene som er valgt de samme.
+- **Små glideflater som starter og slutter under plata** (bæreevnebrudd under plata, ikke en mekanisme mot kanalen): 1,56 med pelene som er valgt, og 1,49 under kanten av trapperommet ved v 24,8–27,5, der pelesonen begynner (regnet om 2026-12-20, før 1,34). Plata og kassen i trapperommet spenner over dem. Bæreevnen under plata er kontrollert over (utnyttelse høyst 0,53), og bæreevnen under kassen ved overgangen til pelesonen må kontrolleres med trapperommet (`notat_heis.md`). Bæreevnebruddet ved v 25,1–27,3 (FS 1,34) var regnet med lasten fra hele trapperommet på grunnen fra v 24,12. Regnet på nytt 2026-12-20 med fugen ved v 25,4: kassen (682 kN) bare i pelesonen (v 25,8–29,65, 27,05 kPa over de 3,7 kPa i landkaret, AN140), ingen last fra kassen på det myke sjiktet mellom v 25,4 og 25,8, og stripen v 24,12–25,4 (ca. 110 kN, 11,2 kPa ekstra) enten på grunnen eller i pelene under utvidelsen og stripen (karet på peler, AN147). Det gir **1,49** med stripen på grunnen (v 24,8–27,5, alle dybdene på fyllet, middels og fast leire) og 1,66 med stripen i pelene, mot kravet 1,4 (`kantsone_resultat.json`, `stabilitet`, «trapperommet, kassen på pelesonen, stripen på grunnen» og «… stripen i pelene»). Glideflatene som når ut mot kanalen i snittet, er uendret (1,69–1,95).
+- **De dype glideflatene fra muren og under karet** hører til den globale stabiliteten (`notat_glidning.md`, «Tiltak for de dype glideflatene»). Med pelene som er valgt og γQ 1,3 er de 1,50–1,54 fra muren og 1,26–1,32 under karet med middels leire, og den sammensatte flaten 1,16–1,21.
 
 ### Kravet
 
@@ -165,16 +167,16 @@ FS er med Eurokode-last, lokale glideflater, for fyll −0,5 / −1,5 / −3,0. 
 | Kantsone i plata (8,5 m, 0,4 m, Ø20 c140) | 1,36 / 1,24 / 1,14 | 0,73 / 0,78 / 0,83 | 10,5 m³ betong, 3,7 t armering | – | – |
 | a1/a2 lettfylling 1 m under plata, siste 4 eller 6 m | 1,74 / 1,32 / 1,20 | 0,93 / 0,96 / 0,98 | 70–104 m³ XPS | 70–104 m³ graving, ned til ca. −1,2 ved kanten | Graving utenfor muren, under dagens terreng |
 | a3 lettfylling 2 m, siste 4 m | 1,95 / 1,64 / 1,42 | 1,27 / 1,25 / 1,22 | 139 m³ XPS | 139 m³, ned til ca. −2,2 | Som a1, dypere |
-| **b1 peler under plata, siste 4 m (valgt)** | **1,95 / 1,81 / 1,64** | **1,51 / 1,47 / 1,42 (med 148 peler eller spiss −22,5)** | **60 stålrør Ø273×10, ca. 16,8 m (ca. 1 010 pelemeter)** | **Ingen** | Pelene går gjennom urørte masser, men ingenting graves ut. Arbeidet skjer i krypkjelleren, med lav høyde. |
+| b1 peler under plata, siste 4 m (valgt først, revidert samme dag) | 1,95 / 1,81 / 1,64 | 1,51 / 1,47 / 1,42 (med 148 peler eller spiss −22,5) | 60 stålrør Ø273×10, ca. 16,8 m (ca. 1 010 pelemeter) | Ingen | Pelene går gjennom urørte masser, men ingenting graves ut. Arbeidet skjer i krypkjelleren, med lav høyde. |
 | c1 spunt langs kanten til −4 | 1,42 / 1,40 / 1,35 | 0,75 / 0,75 / 0,79 | ca. 70 m² | Ingen graving. Rammes eller vibreres ved kanten, i tidevannssonen. | Gjennom urørte masser. Vibrasjon nær naboene. |
 | c2 spunt til −6 | 1,69 / 1,64 / 1,47 (trapperommet 1,55 / 1,50 / 1,37) | 0,90 / 0,87 / 0,80 | ca. 105 m² og forankring i plata | Som c1 | Som c1 |
 | d1/d2 jordforbedring (jetinjeksjon) 2 m bred til −4 / −6 | 1,42 / 1,38 / 1,31 og 1,64 / 1,59 / 1,48 | – | 150–220 m³ behandlet jord | Retur av slam og masser | Gjennom og i urørte masser |
 | e1 spunt til −6 og kantsonen | 1,72 / 1,67 / 1,49 | – | c2 og kantsonen | Som c1 | Som c1 |
 | e2 peler siste 4 m og spunt til −4 | 1,95 / 1,81 / 1,80 | 1,43 / 1,39 / 1,34 | b1 og c1 | Som c1 | Som b1 og c1 |
-| Motfylling 1,0 m på kanalbunnen til v 36 | 1,48 / 1,36 / 1,36 | 0,79 / 0,80 / 0,82 | ca. 60 m³ stein | Utfylling i kanalen | Endrer kanalprofilet |
+| Motfylling 1,0 m på kanalbunnen til v 36 | 1,47 / 1,46 / 1,45 (rettet 2026-12-20: steinen var regnet som slam, før 1,48 / 1,36 / 1,36) | 0,79 / 0,80 / 0,82 | ca. 60 m³ stein | Utfylling i kanalen | Endrer kanalprofilet |
 | Fyllet har φ 35° (ikke et tiltak) | 1,34 / 1,37 / 1,28 | – | – | – | – |
 
-**Valgt: b1, peler under plata de siste 4 m.** Begrunnelsen:
+**Valgt 2026-12-20 (første versjon): b1, peler under plata de siste 4 m.** Valget er revidert samme dag etter den globale stabiliteten: pelene er nå 60 Ø406×12,5 til −22,5 i fire rader fra v 26,2 (raden «valgt» i tabellen under «Før og etter», og avsnittet «Pelene»). Begrunnelsen for peler framfor de andre tiltakene ved kanten gjelder fortsatt:
 
 - Det er det eneste alternativet som holder kravet 1,4 med margin for alle tre dybdene på fyllet. Marginen er minst 0,24, mer enn usikkerheten i modellen og følsomheten for lasten (ca. 0,05–0,1 per 5 kPa).
 - Det holder også i snittet gjennom trapperommet og med bløt leire.
@@ -185,66 +187,92 @@ FS er med Eurokode-last, lokale glideflater, for fyll −0,5 / −1,5 / −3,0. 
 - **Motfylling** holder ikke, og endrer kanalen.
 - Spunt til −8 er regnet, men søket når ikke under spissen. Det er derfor ikke med.
 
-**Pelene** (`kantsone_resultat.json`, `peler`, AN120, AN126):
+**Pelene** (revidert 2026-12-20, `kantsone_resultat.json`, `peler`, AN120, AN126–AN134):
 
-- **Lasten:** pelene tar lasten fra plata i sonen ned forbi bruddlegemet: bruddgrense 79,7 kPa over 4 × 17,4 m, og ca. 250 kN fra trapperommet, til sammen ca. 5 800 kN.
-- **Negativ friksjon:** fyllet og leira over −5 setter seg og drar pelene ned, ca. 27 kN per pel (37 kN dimensjonerende, β 0,25).
-- **Bæreevnen:** stålrør Ø273×10 med friksjon i leira under −5, α 0,6 og motstandsfaktor 1,5. Antallet avhenger av leira:
+- **Pelene er også tiltaket for de dype glideflatene under karet** (`notat_glidning.md`, «Tiltak for de dype glideflatene»). Med 60 Ø273 til −16,5 var de dype glideflatene 1,15–1,20 under karet og 1,25 fra muren. Pelene er derfor gjort grovere og lengre og står over en bredere sone, så de virker som armering gjennom glideflatene. Etter kontrollen 2026-12-20 (skyvet fra Fjordgata, sammensatt flate, γQ 1,3) når de ikke 1,4 for de dype glideflatene med middels leire (1,16–1,21), men de er den beste løsningen på land, og de holder når su er over grensen i `notat_glidning.md`.
+- **Valgt:** 60 stålrør Ø406×12,5 (S355) i fire rader à 15 under de siste 6,4 m av plata (v 26,2, 28,0, 29,85 og 31,7, ca. 1,85 m mellom radene og ca. 1,16 m langs kanten), spiss ca. −22,5, ca. 22,8 m lange. Det er ca. 1 370 pelemeter og ca. 166 t stål. Den siste raden står under bakkant av kantbjelken.
+- **Lasten:** pelene tar lasten fra plata i sonen ned forbi bruddlegemet: bruddgrense 79,7 kPa over 6,4 × 17,4 m og trapperommet, som hviler på pelesonen fra fugen ved v 25,4: 682 kN karakteristisk, 798 kN i bruddgrense på samme basis som `tillegg_trapperom_kN` (1,35 av lasten over de 3,7 kPa som er smurt ut i landkaret, `notat_heis.md`, «Lasten på pelene», AN140), til sammen ca. 9 700 kN (`kantsone_resultat.json`, `peler.N_Ed_kN`, regnet om 2026-12-20 med 798 kN for trapperommet, før 635 kN og ca. 9 500 kN).
+- **Negativ friksjon:** fyllet og leira over −5 drar pelene ned, ca. 40 kN per pel (54 kN dimensjonerende, β 0,25).
+- **Bæreevnen** (friksjon i leira under −5, α 0,6, motstandsfaktor 1,5):
 
-| Leire | su i middel, −5 til −16,5 | R_d per pel | Antall med spiss −16,5 | Eller 60 peler med spiss | Blokkbrudd |
+| Leire | su i middel, −5 til −22,5 | R_d per pel | Antall for lasten | Utnyttelse med 60 | Blokkbrudd |
 |---|---|---|---|---|---|
-| Middels (grunnlaget) | 33,9 kPa | 134 kN | **60** (ca. 1 010 pelemeter) | −16,5 | 0,20 |
-| Bløt | 19,2 kPa | 76 kN | 148 | −22,5 | 0,35 |
-| Fast | 48,5 kPa | 191 kN | 38 | −16,5 | 0,14 |
+| Middels (grunnlaget) | 38,4 kPa | 343 kN | 34 | 0,56 | 0,17 |
+| Bløt | 22,2 kPa | 199 kN | 68 | 1,12 | 0,29 |
+| Fast | 54,5 kPa | 487 kN | 23 | 0,37 | 0,12 |
 
-- **Valgt for grunnlaget:** 60 peler med spiss på ca. −16,5 (lengde ca. 16,8 m fra underkant plate). De står i fire rader (v ca. 28,7, 29,9, 31,0 og 31,9) med ca. 1,2 m avstand langs kanten, også under endene av vangene. Med bløt leire blir pelene ca. 22,8 m lange. Blokkbrudd for gruppa er ikke styrende (0,14–0,35), så gruppa har samme kapasitet som enkeltpelene.
-- **I stabiliteten** går lasten ned i pelene og ut i leira jevnt langs skaftet fra −5 til spissen. Den delen av skaftet som ligger over en glideflate, gir sin del av lasten tilbake til bruddlegemet. De lokale glideflatene ved kanten (over −5) får hele avlastningen. De dype glideflatene fra muren får en del av lasten tilbake.
-- **Sideveis last:** jorda over glideflatene beveger seg lite når FS ≥ 1,4. Med grensetrykket i fyllet (Broms, ca. 3 Kp γ′ z D) blir det ca. 36 kN per pel, med et moment ved det innspente pelehodet som Ø273×10 tåler (M_Rd ca. 234 kNm). Skulle leira over −5 strømme forbi pelene (9 su D), blir momentet ca. 710 kNm. Pelene er ikke dimensjonert for det, fordi kanten da allerede har gått til brudd (AN126). **Det som gjenstår:** når su-profilen fra trykksonderingen foreligger, regnes pelene for sideveis last fra leira over glideflatene med p-y-kurver for bløt leire (Matlock), med jordforskyvningen fra stabilitetsberegningen og innspent pelehode, og grensetrykket 9 su D som øvre grense. Holder ikke Ø273×10, velges grovere rør.
-- **Plata over pelene:** pelehodene støpes inn i plata. Plata er 0,3 m (Ø12 c250) også der. Spennet mellom pelene er ca. 1,2 m, og gjennomlokking ved pelehodene (ca. 130 kN per pel) er ikke styrende. Kantsonen trengs ikke.
-- **Metoden:**
-  - *Boring* omrører leira og gir lavere friksjon (α ca. 0,4–0,5, ca. 20–50 % flere peler).
-  - *Ramming* gir vibrasjoner ved natursteinsmuren, tømmerkassen og nabobryggene.
-  - *Nedpressing* av skjøtbare stålrør gir α 0,6 og ingen vibrasjoner. Den krever ca. 300–400 kN mothold per pel (2–3 ganger R_d). Plata i landkaret støpes først med utsparinger, og pelene presses mot plata, vangene og midlertidige stag i grunnen. Det er valgt.
-  - Arbeidet skjer i krypkjelleren. Fri høyde fra terrenget (ca. 0,0–0,7) til undersiden av gulvet over (ca. +3,0, egenvekt_ifc.json) er ca. 2,0–2,5 m over plata, så pelene presses i korte lengder (ca. 1–1,5 m). Den frie høyden og vibrasjonsgrensene for naboene må måles før metoden låses.
-- **Pelene og trapperommet:** pelene står under de nordligste 1,45 m av kassen. Kassen roterer om dem, og fugen er regnet på nytt (`notat_heis.md`, AN125): 84 mm uten og 60 mm med 35 mm forhåndsforskyvning (utnyttelse 0,92). Å flytte pelene ut av kassen (fra v 29,65) holder ikke kanten: FS 1,29 i snitt A og 1,12–1,13 gjennom trapperommet (middels leire, Eurokode-last, varianten «b3» i `kantsone_resultat.json`).
-- **Overgangen i plata ved v 28,2:** plata over pelene setter seg nesten ikke, mens plata bak setter seg 19–46 mm nær kanten med faktisk last. På grunn av forskjellen flyter plata langs overgangen. Med plata som bjelke på fjærende grunn (k 275–10 000 kN/m³) blir momentet større enn M_Rd 42,5 kNm/m for alle stivhetene. Plata danner da et flyteledd. Rotasjonen er omtrent setningsforskjellen delt på overgangslengden (2–5 m), ca. 0,01–0,02 rad, og det tåler en plate med så lite armering (x/d 0,05, B500NC). Armeringen føres gjennomgående over overgangen. Vangene får en tilsvarende knekk ved overgangen. De bærer søyler, og armeringen i dem er ikke kjent. **Det som gjenstår:** armeringen i vangene E og F (og C og D) skannes, og skjær og moment i vangene ved overgangen kontrolleres med den målte armeringen.
+- **Antallet styres av armeringen,** ikke av lasten. Med middels leire trengs 34 peler for lasten og 60 for de dype glideflatene.
+- **Sideveis last fra jord som beveger seg** (punkt 1, AN131–AN133): pelen er regnet som en bjelke på fjærer (p-y-kurver etter Matlock for leira og Broms for fyllet), og jorda over glideflaten forskyves 10, 20 og 50 mm mot kanalen. Glideflatene er regnet på −3 (lokal ved kanten), −8 og −12 (de dype). Korrosjon 2 mm er trukket fra veggen. M_el,Rd er 425 kNm og M_pl,Rd 555 kNm. Med middels leire:
 
-### Kravet brukes ikke likt for kanten og for de dype glideflatene
+| Glideflate | Forskyvning | Hodet følger jorda: M_maks / skjær ved glideflaten | Plata holder hodet: M_maks / skjær ved hodet | Utnyttelse (elastisk) |
+|---|---|---|---|---|
+| −3 (lokal) | 20 mm | 70 kNm / 51 kN | 59 kNm / 53 kN | 0,14–0,17 |
+| −8 | 20 mm | 83 kNm / 83 kN | 117 kNm / 76 kN | 0,19–0,28 |
+| −12 | 20 mm | 90 kNm / 95 kN | 97 kNm / 69 kN | 0,21–0,23 |
+| −8 | 50 mm | 153 kNm / 133 kN | 266 kNm / 125 kN | 0,36–0,63 |
+| −12 | 50 mm | 166 kNm / 152 kN | 181 kNm / 102 kN | 0,39–0,43 |
 
-1. **Planen når ikke 1,4 for de dype glideflatene med middels leire.** Under karet er FS 1,17–1,45 med Eurokode-last (`notat_glidning.md`), og de dype glideflatene fra muren gjennom landkaret er 1,36–1,43 med pelene. Med bløt leire er de 0,65–1,03. Ingen tiltak i planen løser det. Kanten er pelet til minst 1,64, fordi den lokale mekanismen kan løses lokalt og med kjente midler. Den globale stabiliteten avgjøres av leira, og den er ikke målt.
-2. **Tiltakene som kan løse den globale stabiliteten, løser også kanten:**
-   - *Lettere last:* med faktisk lagerlast er de dype glideflatene under karet 1,40–1,83. Kanten uten peler er 1,21 / 1,33 / 1,78 for fyll −3,0 / −1,5 / −0,5. Pelene trengs da fortsatt når fyllet går dypt.
-   - *Motfylling* ved foten av kanalskråningen: for kanten gir 1,0 m stein til v 36 FS 1,36–1,48 (tabellen over). For de dype glideflatene må den ligge ca. 14 m ut, der de kommer opp. Den er ikke regnet, fordi kanalbunnen der er antatt (AN74).
-   - *Jordforbedring* (kalk- og sementpeler i leira): ingen data i grunnlaget gir styrken eller dybden. Den er ikke regnet.
-3. **Lavere nyttelast i landkaret** (alternativet som manglet): uten peler og med faktisk last er kanten 1,21–1,78. Kravet 1,4 med Eurokode-last forutsetter lagerlast etter Eurokode (22 kPa vedvarende i landkaret). Begrenses lagerlasten i bygget over landkaret til det som faktisk lagres (ca. 3 kPa), holder kanten med fyll ned til ca. −1,5 bare uten pelene hvis kravet settes for faktisk last. Det krever en vektgrense i driften for cellene i den nordlige delen av bygget, og den må følges opp. Med fyll til −3,0 holder det ikke uansett (1,21).
-4. **Pelene er valgt som prisgrunnlag.** Valget låses etter trykksonderingen (tabellen under). Viser den bløt eller sprø leire, må den globale stabiliteten løses først, og pelene vurderes da sammen med det tiltaket.
+  - Pelene tåler 50 mm forskyvning elastisk med leddet hode. Med innspent hode og plata som holder, blir momentet ved hodet ca. 490 kNm ved 50 mm (260–285 kNm ved 20 mm), over den elastiske kapasiteten. Hodet gjøres derfor leddet (AN133).
+  - Leira som strømmer forbi pelene (grensetrykket 9 su D over hele lengden), er ikke en dimensjonerende tilstand. Den betyr at FS er under 1, og det er det stabiliteten skal hindre.
+  - For de dype glideflatene følger plata jorda (bruddlegemet starter under karet), og pelen holder igjen under glideflaten. Ved den lokale glideflaten holder plata bak hodet.
+- **Armeringen** (AN128–AN130): ved 20 mm forskyvning gir pelene 0,18–0,23 av T_pl per rad med middels leire (T_pl 348–381 kN), med leddet hode. Radene bak har p-multiplikator 0,78 og 0,65 (s/D 4,5), altså 0,88 og 0,73 av den første raden. Det tilsvarer ca. 230 kN per meter bredde ved glideflaten på −8 og ca. 264 kN ved −12. Armeringsvirkningen er ikke vist med en deformasjonsberegning. Den må bekreftes av geotekniker med elementmetode før løsningen låses (`notat_glidning.md`).
+- **Forbindelsen mellom pel og plate** (punkt 3): leddet hode. Pelen står 0,1 m inn i plata. Toppen fylles med betong 1,5 m, med 4 Ø20 som føres 0,25 m opp i plata, for skjær (høyst ca. 75 kN ved 20 mm og 125 kN ved 50 mm) og strekk. Plata tar ikke moment fra pelen. Gjennomlokking for ca. 160 kN per pel i bruddgrense gir utnyttelse ca. 0,4 i plata på 0,3 m. Der pelene står under vangene, bærer vangene direkte.
+- **Settemetoden** (punkt 2, revidert etter kontrollen 2026-12-20, AN134, AN192–AN194):
+  - *Åpne rør, presset (valgt):* stålrørene presses med åpen spiss, slik at leira går inn i røret. Uten plugg fortrenger de bare stålet, ca. 21 m³ for alle 60. Ø406 i leire plugger ofte etter noen meter og fortrenger da som et lukket rør, så fortrengningen er 21–175 m³ (AN136). Plugghøyden registreres i hvert rør. Henger jordsøylen inne i røret mer enn ca. 1 m etter, eller stiger pressekraften mot motholdet, bores eller spyles pluggen ut før pressingen fortsetter (stoppkriterium). Lukket spiss er ikke tillatt.
+  - *Forboring gjennom fyllet* til laggrensen (ca. −0,5 til −3,0), med en skrue litt mindre enn røret. Det fjerner hindringer (stein, tre fra bryggene) og fortrengning i fyllet.
+  - *Rekkefølgen (snudd i andre kontrollrunde):* fra raden ved kanalkanten (v 31,7) og innover mot muren, og annenhver pel i hver rad. Hver ny pel presser da jorda innover mot den delen som ikke er pelet, og ikke ut mot den frie flaten i kanalen. Kanten får de første pelene og blir stivere først. Poretrykksmålere og inklinometer ved kanten (kontrollplanen). Arbeidet stanses hvis poreovertrykket i leira overstiger ca. 20 % av effektivspenningen, eller hvis bevegelsen ved kanten overstiger ca. 5 mm, og fortsetter først når poretrykket har sunket.
+  - *Skjøtene:* sveis med full gjennomsveis og bakstykke, fordi skjøtene kan ligge der glideflatene krysser og må ta moment. Det er ca. 14 skjøter per pel, ca. 840 til sammen. Det er varmt arbeid under en vernet trebrygge, og krever brannvakt, plan for varmt arbeid og avskjerming. Skrudde eller boltede skjøter med dokumentert momentkapasitet kan erstatte sveisen og er å foretrekke hvis entreprenøren har dem for Ø406.
+  - *Mothold:* minst ca. 650 kN per pel med middels leire og ca. 850 kN med fast leire. Det er R_k for skaftet pluss spissmotstand hvis røret plugger (ca. 9 su A, 60–85 kN), med margin. Plata på 0,3 m på fyll gir det ikke alene. Motholdet tas av en ramme som er forankret i plata og i 2–4 peler som alt er presset ned og kan ta strekk. Den første pelen i hvert felt presses mot midlertidige forankringer.
+  - *Prøvepeler:* to prøvepeler presses først, med registrert pressekraft og plugghøyde per meter og en statisk prøvebelastning. Motholdet kontrolleres med plugg i prøvepelene før de andre settes.
+  - *Fri høyde* over plata er ca. 2,0–2,5 m etter IFC og ikke målt. Den måles, og entreprenøren vurderer utstyret, lengdene og motholdet, før metoden låses.
+  - *Andre peletyper:* borede stålkjernepeler og borede stålrør passer godt under lav høyde, men de bærer på berg og gir lite friksjon i leire. De er det beste alternativet hvis totalsonderingen viser berg innen ca. 25 m. Flere mindre rør (Ø273) gir mindre armeringskraft per pel og større gruppevirkning, og holdt ikke de dype glideflatene. Ramming og vibrering gir vibrasjoner ved natursteinsmuren, tømmerkassen og nabobryggene, og er ikke tillatt.
+- **I stabiliteten** går lasten ned i pelene og ut i leira jevnt langs skaftet fra −5 til spissen, og pelene gir armeringskraften der en glideflate krysser en rad (`kjeller_skraaning.py`, `alternative_model`).
+- **Pelene og trapperommet:** pelene står nå under kassen fra v 25,8 til 29,65 (radene v 26,2 og 28,0), ikke bare de nordligste 1,45 m. Kassen hviler på pelene med resultanten innenfor kjernen, og fugen er flyttet til v 25,4 (AN140, AN125 erstattet, `notat_heis.md`).
+- **Pelene under karet og oppstemplingen:** Hvis karet får peler: de må plasseres minst ca. 0,9 m fra senterlinja til hver søylerekke (u ca. 2,3, 5,6, 9,1, 12,2 og 14,6), og helst nord for stripa foran sydveggen og innenfor bermfoten langs langveggene, så de kan presses fra bunnen av feltet mellom bjelkeparene (AN169). Motholdet for de første pelene i felt B4 (midlertidige forankringer i gropa) er ikke dimensjonert. Fri høyde i gropa er ca. 3,2 m fra +0,85. Planen virker også uten peler under karet.
+- **Overgangen i plata ved v 25,8** (flyttet fra v 28,2): plata over pelene setter seg nesten ikke, mens plata bak setter seg. Momentet og rotasjonen ved overgangen er som regnet for v 28,2 (flyteledd, ca. 0,01–0,02 rad, som plata tåler, armeringen gjennomgående). Vangene får en tilsvarende knekk ved overgangen. **Det som gjenstår:** armeringen i vangene skannes, og skjær og moment i vangene ved overgangen kontrolleres med den målte armeringen.
+  - Vangene og plata ved overgangen er regnet som bjelke på fjærer (AN145, `notat_heis.md`, «Utvidelsen, vangene og plata ved overgangen»).
+  - Vange E holder i skjær (0,45) og risser ikke. Vange F krever ca. 2 100 mm² overkantarmering ved overgangen, ellers blir den et ledd.
+  - Plata 0,3 m får innspent et skjær opp til minsteverdien (102 kN/m) og blir et flyteledd. Kontroller skjæret i plata ved overgangen med flyteleddet og den kjente armeringen.
+  - Vangene sages ikke over.
 
-**NVE-veilederen** (K169) gjelder områder med kvikkleire og jordarter med sprøbruddegenskaper. Sprøbrudd er ikke påvist her. Grunnlaget bruker likevel 1,4 som nivå for nye laster (AN92). For de dype glideflatene er nivået ikke nådd, og trykksonderingen må vise om leira er sprø.
+### Kravet for kanten og for de dype glideflatene (revidert 2026-12-20)
+
+- Kontrollen 2026-12-20 viste at kanten var pelet til minst 1,64, mens de dype glideflatene hadde 1,17–1,45 under karet og 1,36–1,43 fra muren med middels leire, uten tiltak.
+- Søket er utvidet til glideflater som starter under selve muren, og der var FS 1,25 med pelene fra 2026-12-20.
+- Tiltaket er regnet i `notat_glidning.md`, «Tiltak for de dype glideflatene», og regnet om etter kontrollen samme dag med skyvet fra Fjordgata, glideflater fra gata, en sammensatt flate og to lastnivåer. Pelene ved kanten gjøres grovere og lengre (60 Ø406×12,5 til −22,5 i fire rader fra v 26,2) og virker som armering gjennom glideflatene. **Med middels leire når de ikke 1,4 for de dype glideflatene:** 1,16–1,21 med γQ 1,3 og 1,30–1,36 med ψ2. Ved kanten holder de (1,69–1,95). Prisgrunnlaget er **kar på peler** (revidert etter tredje kontrollrunde): ca. 120 peler under karet, utvidelsen og stripen i tillegg til disse 60 (105 under karet og 15 under utvidelsen og stripen, AN147). Det holder knapt med middels leire når su er midlere skjærstyrke, og med aktiv su fra ca. 1,35 × middels (tallene i `notat_glidning.md`, «Alternativer og valg», vei E). Med middels leire tolket som aktiv su holder ingen vei. Pelene ved kanten alene holder først fra ca. 1,8 × middels (`notat_glidning.md`, «Alternativer og valg»).
+- Lavere nyttelast, lettfylling, motfylling, jordforbedring, kar på peler og peler under større deler av karet er regnet. Ingen gjør pelene ved kanten overflødige. Motfylling 1,5 m i kanalen gir lite (1,21–1,26 med γQ 1,3) og er ikke reserve. Strekkpeler under et lettere kar er regnet med sideveis motstand og når ikke 1,4 med γQ 1,3 og middels leire.
+- **NVE-veilederen** (K169) gjelder områder med kvikkleire og jordarter med sprøbruddegenskaper. Sprøbrudd er ikke påvist her. Trykksonderingen må vise om leira er sprø.
 
 ### Hva trykksonderingen og prøvehullene kan endre
 
-Med samme krav (1,4 med Eurokode-last) er dette det minste tiltaket som holder for hvert utfall:
+Med samme krav (1,4 med Eurokode-last) er dette det minste tiltaket som holder for hvert utfall, for kanten og de dype glideflatene sammen:
 
 | Utfall | Minste tiltak som holder |
 |---|---|
-| Fyllet slutter høyere enn ca. −0,5, og leira er fast (su ≥ ca. 30 kPa) | Kantbjelke og plastring (1,89). Pelene sløyfes. |
-| Fyllet slutter høyere enn ca. −0,5, og leira er middels | Spunt eller jordforbedring til −4 gir 1,42, nesten uten margin. Pelene beholdes. |
-| Fyllet går til −1,5 eller dypere, uansett leire | Pelene (1,64–1,81). Spunt til −6 bare hvis trapperommet ikke ligger i snittet. |
-| Fyllet har høyere friksjon (φ 35°) | Endrer lite (1,28–1,37 uten tiltak). Pelene beholdes. |
-| Leira er bløt eller sprø (St høy, kvikkleire) | Pelene holder kanten (1,42–1,51), men den globale stabiliteten (0,65–0,82) gjør at hele grunnlaget må vurderes på nytt, med fs etter NVE. |
-| Fast grunn eller berg innenfor ca. 20 m | Spissbærende peler, færre eller kortere enn overslaget |
+| Leira er fast (su ≥ ca. 30 + 2 kPa/m), og fyllet slutter høyere enn ca. −0,5 | Kantbjelke og plastring. Pelene sløyfes (de dype glideflatene er 1,49–1,80 uten armering). |
+| Leira er fast, og fyllet går til −1,5 eller dypere | Peler for kanten og lasten, uten armering: ca. 23 Ø406 eller 38 Ø273 i sonen. |
+| Leira er middels | Pelene som valgt (60 Ø406×12,5 til −22,5) holder kanten, men ikke de dype glideflatene med γQ 1,3 (1,16–1,21). Karet bæres på peler (prisgrunnlaget, holder knapt med midlere su, `notat_glidning.md`, vei E). Tolkes su som aktiv, holder ingen vei med middels leire (`notat_glidning.md`). |
+| Aktiv su er minst ca. 36 + 2,7 kPa/m under laggrensen (ca. 25 + 1,9 kPa/m hvis su er midlere skjærstyrke) | Pelene som valgt holder kanten og de dype glideflatene. Pelene under karet sløyfes. |
+| Aktiv su er ca. 27 + 2,0 til 36 + 2,7 kPa/m | Kar på peler og pelene ved kanten (prisgrunnlaget). |
+| Leira er bløt (den laveste troverdige profilen er ca. 11 + 1,1 kPa/m) | Ingen løsning holder (ca. 0,7–0,85). Kjellerkonseptet må vurderes på nytt. |
+| Leira er sprø (St høy, kvikkleire) | Kravet økes med fs etter NVE. Hele grunnlaget, også armeringen, må vurderes av geotekniker. |
+| Fyllet har høyere friksjon (φ 35°) | Endrer lite for de dype glideflatene, som går i leira. Pelene beholdes. |
+| Fast grunn eller berg innen ca. 25 m | Spissbærende peler (borede eller pressede) til fast grunn, med samme rader |
+
+**Slik låses antallet og lengden:** `notat_glidning.md`, «Hva trykksonderingen låser».
 
 **Det som må måles før valget kan låses:**
 
-- **Ved kanalkanten**, i landkaret mellom vangene C–D og E–F ved v ca. 31–32, to punkter:
-  - CPTU til ca. −20 eller stopp. Den gir laggrensen fyll/leire (±0,2 m), qc i fyllet (friksjonsvinkel), su-profilen i leira (Nkt), Bq og antydning til sprøhet, og poretrykket.
-  - Én prøveserie med uforstyrrede prøver fra laggrensen til ca. −10. Den gir su, sensitivitet (St, kvikkleire), vanninnhold og densitet.
-  - Én totalsondering til berg eller fast grunn, for pelelengden.
-- **Ved muren eller under karet**, v ca. 17–22 (der de dype glideflatene går), ett punkt: CPTU med prøveserie ned til ca. −8 eller dypere, for su og sprøhet i leira.
-- **Fri høyde i krypkjelleren** over landkaret (til undersiden av gulvet over) og **vibrasjonsgrenser** for naboene og natursteinsmuren, før pelemetoden låses.
-- **Foran kanten fra kanalen ved lavvann:** lodding av slammet (tykkelse) og hva skråningen ved kanten består av (stang eller lett sondering langs 2–3 profiler ut til v ca. 38). Modellen har 0,5 m slam med su 3 kPa (AN74).
+- **Ved kanalkanten**, i landkaret mellom vangene C–D og E–F ved v ca. 29–32, to punkter:
+  - CPTU til ca. −25 eller stopp (revidert 2026-12-20, før −20, fordi pelene går til −22,5 og de dype glideflatene til −12 til −17). Den gir laggrensen fyll/leire (±0,2 m), qc i fyllet (friksjonsvinkel), su-profilen i leira (Nkt), Bq og antydning til sprøhet, og poretrykket.
+  - Én prøveserie med uforstyrrede prøver fra laggrensen til ca. −12. Den gir su, sensitivitet (St, kvikkleire), vanninnhold, densitet og ε50 for p-y-kurvene.
+  - Én totalsondering til berg eller fast grunn, for pelelengden og om pelene kan stå på berg.
+- **Ved muren eller under karet**, v ca. 15–20 (der de dype glideflatene starter), ett punkt: CPTU med prøveserie ned til ca. −20, for su og sprøhet i leira.
+- **Fri høyde i krypkjelleren** over landkaret (til undersiden av gulvet over) og **vibrasjonsgrenser** for naboene og natursteinsmuren, før pelemetoden låses. Fri høyde, vibrasjonsgrensene og loddingen står i arbeidsbeskrivelsen (M4, M6, M10, M15), og stoppkriteriene og prøvepelene i kontrollplanen for geoteknikk (KG12–KG15).
+- **Åpen seksjon av kantbjelken og plastringen (ikke regnet):** stabiliteten for en åpen seksjon er ikke regnet. Den graves under middel lavvann uten spunt, ved foten av skråningen der de dype glideflatene kommer ut (F-02, «Utførelse»). Den må regnes, og seksjonslengden og tiden en seksjon kan stå åpen settes etter det. Kontrollplanen (KG20) og G-02 (fase 1) sier at arbeidet ikke starter før det er gjort.
+- **Foran kanten fra kanalen ved lavvann:** lodding av slammet (tykkelse) og hva skråningen ved kanten består av (stang eller lett sondering langs 2–3 profiler ut til v ca. 38). Modellen har 0,5 m slam med su 3 kPa (AN74). Dybden i kanalen ut til v ca. 60–80 loddes også, fordi de dype glideflatene kommer ut der (AN127).
 - **Ved trapperommet**, u ca. 12–17, v ca. 24–30, ett punkt: CPTU til ca. −20 med dissipasjonsforsøk. Den gir su, M og cv for setningen, fugen og helningen av kassen, og laggrensen i snittet gjennom trapperommet. cv avgjør hvor ofte gulvet ved døra til trapperommet må justeres (`notat_heis.md`).
-- **Leses ut:** dybden på fyllet, φ i fyllet, su og St i leira, M og cv, og dybden til fast grunn. Med disse settes de nye verdiene inn i `skraaning.json` og `kantsone.json`, og `kjeller_kantsone.py --stability` kjøres på nytt.
+- **Leses ut:** dybden på fyllet, φ i fyllet, su og St i leira, M og cv, ε50, og dybden til fast grunn. Med disse settes de nye verdiene inn i `skraaning.json` og `kantsone.json`, og `kjeller_kantsone.py --stability` og `kjeller_skraaning.py --global-measures` kjøres på nytt.
 
 ### Graving under vann langs kanalkanten
 
@@ -262,7 +290,7 @@ Med samme krav (1,4 med Eurokode-last) er dette det minste tiltaket som holder f
 ### Forbehold
 
 - Grunnen er ikke målt. Leira, fyllet og slammet er antatt (AN74). Trykksonderingen avgjør hvilket alternativ som trengs (tabellen over).
-- **Pelene** er et overslag (AN120). Friksjonen i leira, dybden til fast grunn og negativ friksjon fra fyllet som setter seg, er ikke målt. Pelenes bidrag som armering gjennom glideflatene er ikke regnet med, og det er en reserve.
+- **Pelene** er et overslag (AN126–AN134). Friksjonen i leira, ε50, dybden til fast grunn og negativ friksjon fra fyllet som setter seg, er ikke målt. Pelenes bidrag som armering gjennom glideflatene er regnet med fra 2026-12-20, ved 20 mm forskyvning og med gruppevirkning (AN128–AN130). Ved den lokale kanten er armeringen ikke avgjørende.
 - **Spunt og jordforbedring** er regnet som en barriere som glideflatene ikke går gjennom. Forankring og kapasitet er ikke dimensjonert.
 - Det er regnet i ett snitt (snitt A), og i snittet gjennom trapperommet med trapperommet som en uendelig lang stripe.
 - Søyleposisjonene er ikke brukt. Lastene er snittet over landkaret.
@@ -290,5 +318,5 @@ Med samme krav (1,4 med Eurokode-last) er dette det minste tiltaket som holder f
 - **Tilstanden er god.** Betongen kan brukes videre. Det trengs reparasjon av eksponert armering mot elva og stans av utvaskingen.
 - **Alle fundamentene mot kanalen må forsterkes,** fordi lasten etter ombyggingen er ca. 1,6 ganger den RIB regnet med, og opptil 3,7 ganger det de har båret. Det gjelder vangene C–F og punktfundamentene i B. RIBs utvidelse på 0,4 m er ikke nok.
 - **Forsterkningen er en armert plate på 0,3 m i landkaret** som binder vangene og punktfundamentene sammen, med kantbjelke mot kanalen, ca. 48 m³ (revidert 2026-12-20, før 44). Den holder uansett hva fyllet er, innenfor settene i grunnlaget.
-- **Kanalkanten holdes av kantbjelken (0,5 × 1,0 m under plata), plastringen (1,5 m ut) og 60 peler under plata de siste 4 m** (2026-12-20). FS er 1,64–1,95 med Eurokode-last for alle tre dybdene på fyllet, også i snittet gjennom trapperommet, mot 0,92–1,18 for kanten i dag. Kantsonen med flyteledd (2026-12-19) holdt ikke og er fjernet. Gravingen under vann blir ca. 22 m³, ca. 12 m³ mer enn de 10 m³ som er beskrevet. Trykksonderingen kan gjøre pelene unødvendige (tabellen i avsnittet om kanalkanten).
+- **Kanalkanten holdes av kantbjelken (0,5 × 1,0 m under plata), plastringen (1,5 m ut) og 60 peler Ø406×12,5 til ca. −22,5 under plata de siste 6,4 m** (revidert 2026-12-20). FS ved kanten er 1,69–1,95 med Eurokode-last for alle tre dybdene på fyllet, også i snittet gjennom trapperommet, mot 0,92–1,18 for kanten i dag. Pelene er også armering gjennom de dype glideflatene under karet, men **med middels leire når de ikke 1,4 der** (1,16–1,21 med γQ 1,3, `notat_glidning.md`). Hele kjellerkonseptet er betinget av trykksonderingen. Kantsonen med flyteledd (2026-12-19) holdt ikke og er fjernet. Gravingen under vann blir ca. 22 m³, ca. 12 m³ mer enn de 10 m³ som er beskrevet.
 - **At vangene har stått i 40 år,** stemmer med fyllparametrene og utelukker settet med koks under vangene. Det beviser ikke bedre parametre, fordi lasten har vært ca. en tredjedel av RIBs.

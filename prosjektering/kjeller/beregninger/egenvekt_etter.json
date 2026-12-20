@@ -91,7 +91,7 @@
       "kN": {
         "landkar": 792
       },
-      "kilde": "trappegang_resultat.json (scripts/kjeller_trappegang.py), alternativet «A+B lettest», terreng +0,3: karplate 0,30 m med fortykning ved fugen, betongkant rundt XPS-en, vegger, platå og nedre trapp i betong på XPS, øvre trapp 50 kN (AN96, V-04). Står lokalt på u 11,84–17,60, v 24,12–29,65 (24,9 kPa). Rettet 2026-12-19 fra 1 188 kN (hele trapperommet på +1,70 med plate 0,70 m og utstøping i betong)."
+      "kilde": "trappegang_resultat.json (scripts/kjeller_trappegang.py), alternativet «A+B lettest», terreng +0,3: karplate 0,30 m med fortykning ved fugen, betongkant rundt XPS-en, vegger, platå og nedre trapp i betong på XPS, øvre trapp 50 kN (AN96, V-04). Står lokalt på u 11,84–17,60, v 24,12–29,65 (24,9 kPa). Rettet 2026-12-19 fra 1 188 kN (hele trapperommet på +1,70 med plate 0,70 m og utstøping i betong). Merknad 2026-12-20: 792 kN beholdes bevisst og skal ikke rettes til 682. Etter at fugen er flyttet til v 25,4, er det summen av kassen (682 kN, v 25,4–29,65, på pelesonen, AN140) og stripen v 24,12–25,4 (ca. 110 kN, en del av karet), så lasten i landkaret er den samme (notat_heis.md, «Trappegangen mot nordøst»)."
     },
     {
       "post": "Nye betongsøyler under brygga",

@@ -19,10 +19,10 @@ Hvordan søylelastene føres ned i grunnen inne i kjelleren.
 
   Alternativ A er beregnet med punktfundamenter, slik prosjekteringslederen har regnet. Beregningen viser at de må være større enn i ISY.
 - **Eksisterende fundamenter:** de kan ikke regnes som bærende (`../notat_soyler_dybde.md`, 2026-12-06). Søyler som går dypere enn bunnen, kappes over det gamle fundamentet og støpes inn i plata. Fundamentet rives under renseskiktet. De fire ubrukte fundamentene fra 1980 rives (G-03).
-- **Byggefasen:** alle søyler stemples opp før det graves ned til bunn grop rundt dem, også de dype (G-02).
+- **Byggefasen:** alle søyler avlastes med utvekslingsbjelker før feltet deres graves, også de dype, og får ny fot på plata (G-02).
 - **Søylene i akse 4** står på eller ved natursteinsmuren (AN11) og fundamenteres etter RIBs vurdering (B1, B2).
 - **Søyler mot plata** (K-301): søyler som kappes eller er nye, står på fotplate med ankerbolter i plata, uten gjennomføring. Eksisterende betongsøyler som går dypere, støpes inn med dybler, svellering (ISY 05.8) og injeksjonsslange. Tresøyler skiftes. Den innerste søyleraden mot Fjordgata er av stål (statusmøte 13, post 04), og den trenger en tetning som passer for stålprofil.
-- **Betong og XPS:** B45 M40 Cl 0,10, XS3. Trykkfast XPS under plata (AN49).
+- **Betong og XPS:** B45 MF40 Cl 0,10, XS3. Trykkfast XPS under plata (AN49).
 
 ## Endringer mot ISY
 

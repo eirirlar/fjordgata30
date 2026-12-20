@@ -203,7 +203,7 @@ Når en seksjon graves, står jorda under gata (eller under naboen) som en loddr
 - *Foten av langveggene i dag* (mur 0,6 m, fot 0,6 m under terrenget): utnyttelse 0,60 med det svakeste fyllsettet. Annenhver 1,20, én av tre 0,90, én av fire 0,80, én av fem 0,75. Står foten bare 0,3 m under terrenget, er tallene 0,89 / 1,79 / 1,34 / 1,19 / 1,12, men 0,35 / 0,69 / 0,52 / 0,46 / 0,43 med RIBs sett.
 - *Det som ikke er vist:* at muren står i dag, viser bare at den karakteristiske kapasiteten er minst dagens last. Det viser ikke en dimensjonerende margin. Arbeidsgropa foran en åpen seksjon tar også noe av støtten foran nabo-seksjonene, og det er ikke regnet (AN89). Én av fire under sydveggen hviler derfor på RIBs jordsett og på observasjon.
 - *Buen over en åpen seksjon:* tørrmuren må bære seg selv over seksjonen med en bue på ca. L/2 · tan 60°. Under sydveggen er det 1,75 m fra foten til bjelkene. En seksjon på 1,0 m krever 0,87 m (49 %), 1,2 m krever 1,04 m (59 %), 1,5 m krever 74 % og 2,0 m hele høyden. Langveggene har svillen på toppen av en lav mur, og den bærer over 1,0–1,2 m.
-- *Observasjonsmetoden:* sydveggen og nabobyggene måles (setning og helning) før og etter hver seksjon. Utløsende verdier, som grunnlaget foreslår og kontrollplanen for geoteknikk avgjør (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, uendret): varsel ved ca. 5 mm setning av muren over en seksjon eller nye riss, og stans ved ca. 10 mm eller riss som vokser. Når en utløsende verdi nås, går arbeidet over til én av fem, med kortere seksjoner (0,8 m).
+- *Observasjonsmetoden:* sydveggen og nabobyggene måles (setning og helning) før og etter hver seksjon. Utløsende verdier, som grunnlaget foreslår og kontrollplanen for geoteknikk avgjør (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, KG9): varsel ved ca. 5 mm setning av muren over en seksjon eller nye riss, og stans ved ca. 10 mm eller riss som vokser. Når en utløsende verdi nås, går arbeidet over til én av fem, med kortere seksjoner (0,8 m).
 - *Slutning:* seksjoner på 1,0 m, maks 1,2 m. **Sydveggen én av fire** (17 seksjoner i fire runder), **langveggene én av tre** (ca. 15 seksjoner per vegg i tre runder). **Én av fem er prisopsjon** (fem runder), og den brukes også under langveggene hvis de første seksjonene viser at foten ligger høyere enn antatt. Annenhver seksjon, som grunnlaget hadde før, er ikke forsvarlig under sydveggen.
 
 ### Langveggene
@@ -326,8 +326,8 @@ Her er alternativene for understøpingen samlet, med konsekvens og begrunnelse. 
 
 1. Nullmåling av setningspunktene på sydveggen og nabobyggene (D13). Kontroll av at etasjeskillet holder toppen av sydveggen, eller plan for skråstivere (AN87).
 2. Understøping i seksjoner fra dagens nivå, før gropa graves ned forbi foten: sydveggen én av fire, langveggene én av tre. Seksjonen graves med en arbeidsgrop foran og under muren. Jordveggen forbaues etter hvert som det graves. Seksjonen støpes mot forbauingen på yttersiden, med forskaling inne, og en spalte på ca. 50–75 mm tørrpakkes tidligst ett døgn etter. Neste runde starter tidligst ett døgn etter tørrpakkingen. Seksjonene ned til +0,10 graves og støpes i tørre vinduer ved lavvann (+0,10 er tørt 52–72 % av tiden med 0,2 m margin i vanlig vær, 0–35 % med værtillegg, `grunnvann_resultat.json`). Målingene følges etter hver seksjon (observasjonsmetoden over).
-3. Gropa graves til bunnen, med berm langs sydveggen og langveggene (målene over).
-4. Plata støpes i midten.
+3. Gropa graves og plata støpes i felt fra tverrmuren mot Fjordgata (G-02), med berm langs sydveggen og langveggene (målene over).
+4. Bermen langs langveggene står i hvert felt til midten av feltet er støpt.
 5. Bermen langs langveggene tas bort først, i lengder på ca. 1,4 m, én av fem om gangen, og stripene langs langveggene støpes. Så tas bermen foran sydveggen bort i lengder på ca. 2,1 m, én av fem om gangen, med stivere mot plata. Tennene støpes rett i grøftene i tidevannsvinduet, og platestripen etterpå (avsnittet «Fasen der bermen tas bort»). Skråstiverne mot toppen, om de trengs, står på plata.
 6. V-01 støpes mot understøpingen. Toppstøtten kan fjernes når V-01 har fått styrke.
 
@@ -338,14 +338,14 @@ Her er alternativene for understøpingen samlet, med konsekvens og begrunnelse. 
 - Om etasjeskillet tåler 1,6–2,2 ganger dagens toppstøtte, er ikke kjent. Bjelkenes retning og forbindelsen til sydveggen må ses før gravingen. Ellers trengs skråstivere.
 - Terrenget og lasten hos naboene er antatt (AN88). Fjordgata 32 har betongkjeller mot Fjordgata (K134), og står den lavere, blir bermen mindre.
 - Bermen er regnet med Rankine passivt trykk og en toppbredde som rommer bruddkilen.
-- Stabiliteten under grunnvannet (F4) og hydraulisk grunnbrudd mot naboene hører til en egen oppgave (grunnbrudd og senking av grunnvannet mot nabobyggene).
+- Hydraulisk grunnbrudd mot naboene er regnet 2026-12-20 (beregninger § 5). Stabiliteten under grunnvannet (F4) hører til en egen oppgave.
 
 ### Punktene fra kontrollen (2026-12-19)
 
 Kontrollen (RIB-vurdering og tallsjekk, to runder) fant tre forhold som ikke var regnet. Byggherren har bestemt at prosjektet regner alt selv (2026-12-19).
 
 1. **Fasen der bermen tas bort: løst.** Stivere i platas nivå, lengder på 2,1 m, én av fem, og stripene langs langveggene støpt først (avsnittet «Fasen der bermen tas bort», revidert 2026-12-20).
-2. **Understøpingen er varig: ført.** Den er den første nøkkelen mot glidning (FSd 1,08 med den, 1,00 uten, med trafikklasten og γQ fra 2026-12-20, `notat_glidning.md`). Den er derfor varig konstruksjon, ikke midlertidig sikring, og støpes med samme betong- og bestandighetskrav som karet i samme eksponering: B45 M40, XS3 (beregninger § 6), uarmert. Kontrollplanen for geoteknikk (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`) må få et punkt om at hver seksjon når +0,10 og har god kontakt i bunnen, fordi FSd uten understøpingen er 1,00, og et punkt om at hver lengde i bermfasen graves og støpes i ett tørt vindu. Planen er ikke endret her (2026-12-20, før +0,35).
+2. **Understøpingen er varig: ført.** Den er den første nøkkelen mot glidning (FSd 1,08 med den, 1,00 uten, med trafikklasten og γQ fra 2026-12-20, `notat_glidning.md`). Den er derfor varig konstruksjon, ikke midlertidig sikring, og støpes med samme betong- og bestandighetskrav som karet i samme eksponering: B45 M40, XS3 (beregninger § 6), uarmert. Kontrollplanen for geoteknikk (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`) må få et punkt om at hver seksjon når +0,10 og har god kontakt i bunnen, fordi FSd uten understøpingen er 1,00, og et punkt om at hver lengde i bermfasen graves og støpes i ett tørt vindu. Punktene står i kontrollplanen som KG7 og KG10 (2026-12-20).
 3. **Langveggene og jernstagene: løst.** Bermen i grunnlaget holder også om veggene er holdt i toppen (avsnittet «Langveggene»).
 
 **Det som gjenstår, og som bare kan avklares ved å se eller måle:**
@@ -354,6 +354,7 @@ Kontrollen (RIB-vurdering og tallsjekk, to runder) fant tre forhold som ikke var
 - Om etasjeskillet er festet til sydveggen og kan holde toppen (AN87). Kan det ikke vises på stedet, brukes skråstivere fra plata.
 - Fyllet under foten og bak veggene (AN65, AN73). Observasjonsmetoden og de første seksjonene viser om det oppfører seg som antatt.
 - Terrenget eller kjelleren hos naboene (AN88).
+- Målingene står i `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` (M3, M12, M17, M18).
 
 ## Det som ikke er målt
 

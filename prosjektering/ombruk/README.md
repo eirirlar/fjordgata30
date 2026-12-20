@@ -1,8 +1,54 @@
-# Ombruk – bilder av tømmerstokker
+# Ombruk – grunnlaget for mulighetsstudien og bildene av tømmerstokker
 
-Oversikt over bildene av tømmerstokker, som grunnlag for å klassifisere stokkene for ombruk. Den henger sammen med ombrukskartleggingen (Enova) og SkatteFUNN-søknaden om konstruktivt ombruk av rundtømmer.
+Mappen er arbeidsgrunnlaget for Enova-studien «Mulighetsstudie ombruk og fleksibilitet». Studien selv ligger i `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`. Første del av denne filen viser grunnlagsfilene. Resten beskriver oversikten over bildene av tømmerstokker, som henger sammen med studien og med SkatteFUNN-søknaden om konstruktivt ombruk av rundtømmer.
 
-## Filer
+## Grunnlaget for mulighetsstudien
+
+| Fil | Innhold | Lages med |
+|---|---|---|
+| `krav_og_disposisjon.md` | Hvert krav fra Enova og hvert løfte i søknaden med ordrett sitat og kilde, og disposisjonen for studien | Skrevet for hånd |
+| `stokker.csv`, `stokker.md` | De 73 målte kjellerstokkene med diameter, tilstand og klasse, kriteriene for klassene, og mengdene for tømmeret i bygget | `uv run scripts/stokker_klassifisering.py` |
+| `stokker_bilder_drive_2026-12-20.csv` | Regnearket med stokkene slik det sto på Drive 2026-12-20, med gjennomgangen til prosjekteringsgruppelederen fra HRP AS | Utskrift fra Drive, endres ikke |
+| `inventar.md` | Bygningsdeler utenom tømmer: mengde, tilstand og planlagt bruk | Skrevet for hånd, tall fra `uv run scripts/ombruk_inventar.py count` og `areas` |
+| `rehabilitering_mot_nytt.md` | Hvert sted prosjektet har valgt mellom å la stå, reparere, ombruke eller erstatte, med begrunnelse og kilde | Skrevet for hånd |
+| `fleksibilitet.md` | Fleksibilitet og flerbruk, og arealtallene klimagassberegningen bruker | Skrevet for hånd |
+| `strategi.md` | Ombruksanalyse og strategi for demontering, merking, lagring og gjenbruk | Skrevet for hånd |
+| `stokker_bilder_endringer_drive.csv` | Hvem som har endret hvilke celler i regnearket, fra revisjonshistorikken på Drive | Engangsuttrekk 2026-12-20, endres ikke |
+| `avfall/` | Leveransene til Franzefoss med transport og Franzefoss sitt klimaregnskap (`franzefoss.csv`, `franzefoss_uttrekk.md`, rådata i `portal/`), figurene (`figurer/`), bildene av avfall, sortering, avdekking og ombruk (`bilder.csv`, `bildeklassifisering/`) og redegjørelsen (`README.md`) | `uv run scripts/franzefoss_fetch.py` (innlogging fra miljøvariabler, `--offline` uten), `uv run scripts/ombruk_avfall_figurer.py` og `uv run scripts/ombruk_avfallsbilder.py` |
+| `klimagass/metode.md` | Metoden for klimagassberegningen, med alternativer og valg | Skrevet for hånd |
+| `klimagass/faktorer.csv` | Utslippsfaktorer fra EPD-er, én rad per modul. CSV-en er kilden og rettes direkte | Hentet 2026-12-20 |
+| `klimagass/referanse.md` | Nøkkeltall for nybygg, riving, avfall, strøm og biogent karbon | Skrevet for hånd |
+| `klimagass/kilder/` | Kildene til metode, faktorer og nøkkeltall som tekst med `kilde:`, `url:` og `hentet:` i forsiden | Lastet ned 2026-12-20 |
+| `klimagass/mengder.csv`, `mengder_inndata.json`, `mengder.md` | Mengdene beregningen bruker | `uv run scripts/ombruk_mengder.py` (`--check`) |
+| `klimagass/beregning_inndata.json`, `resultat.json`, `resultat.md` | Valg og nøkkeltall, og resultatet av beregningen | `uv run scripts/ombruk_klimagass.py` (`--check`) |
+
+Rekkefølgen når noe endres: `stokker_klassifisering.py`, så `ombruk_mengder.py`, så `ombruk_klimagass.py`. Tallene i studien hentes fra `resultat.md` og de andre grunnlagsfilene og rettes der, ikke i studien.
+
+## Hentet fra Drive 2026-12-20
+
+Oppslaget på Drive gjelder fillista fra 2026-12-20 (`temp/drive_fjordgata30_ls-R_2026-12-20.txt`, ikke i git).
+
+| Hentet | Ligger i repoet som | Innhold |
+|---|---|---|
+| `Minilager/Ombruk/Bilder/stokker_bilder` (Google Regneark, sist endret 2026-12-16) | `stokker_bilder_drive_2026-12-20.csv` | 2 230 rader, de samme som i `stokker_bilder.csv`. Revisjonshistorikken på Drive (hentet 2026-12-20, se under) viser hvem som har gjort hva: Kristian gikk gjennom 242 rader 11.12.2026 og rettet i prosjektets kolonner, ikke i sine egne. Ole Morten fylte ut sine kolonner for alle radene 14.–16.12.2026 |
+| `Arkiv/Dokumentasjon/230622 Ombrukskartlegging.pdf` | `bakgrunn/2023-06-22_ombrukskartlegging.md` | Ombrukskartlegging fra 2023: tabell etter NS 3451 med mengder per bygningsdel og tenkt ombruk. Regner ikke klimagevinst. Forfatter står ikke i dokumentet |
+| `Minilager/98 Bilder/Kristian 2026 minilager/Fjordgata30Tømmer` (2026-12-03) | `bakgrunn/2026-12-03_kristian_tommer.md` | Dokumentet er tomt, uten tekst og bilder |
+| `Arkiv/Referat/2023.06.21 Syllstokken` | `bakgrunn/2023-06-21_referat_syllstokken.md` | Kort notat fra kontakt med et tømrerfirma i 2023. Sier ingenting om stokkene |
+
+**Revisjonshistorikken til regnearket** (Drive-API-et, `revisions`, lesetoken, 2026-12-20). Arket har seks lagrede revisjoner. Endringene celle for celle står i `stokker_bilder_endringer_drive.csv` (tidspunkt, hvem, lenke til utsnittet, kolonne, før og etter). Radene er koblet på lenken til utsnittet, fordi arket ble sortert om 16.12.
+
+- **Kristian, 11.12.2026 kl. 14–23 (UTC):** 242 rader, alle i prosjektets kolonner. Demonteres er endret i 178 rader (usikker til nei 92, usikker til ja 71, nei til ja 9, ja til nei 6), ombruk i 87 (O til K 38, O til N 35, N til O 13, N til K 1), diameter i 74 og kommentar i 188. Hans egne kolonner er tomme. Prosjektets kolonner i arket inneholder derfor hans vurdering for disse radene.
+- **Ole Morten, 14.12 og 16.12.2026:** egne kolonner for alle 2 230 rader: demonteres og ombruk for alle, diameter for 1 941 og kommentar for 27. Ombruk og diameter er like prosjektets kolonner (med Kristians rettelser) i alle rader. Demonteres avviker i 2 rader (og i 35 rader bare ved stor eller liten forbokstav).
+- Siste revisjon (16.12) lot seg ikke eksportere (for mange forespørsler), så tilstanden etter den er lest fra arket slik det ble hentet 20.12.
+
+**Mangler:**
+
+- Lengde er ikke målt for noen stokk. Kjellerstokkene har bare diameter i én ende.
+- Dokumentet til Kristian fra 2026-12-03 er tomt.
+- Det er ikke funnet lister eller målinger utenom regnearket og filnavnene på bildene.
+- Notater fra befaringene 11.03.2026 og 11.04.2026 ligger ikke i repoet.
+
+## Filer for bildene av tømmerstokker
 
 | Fil | Innhold |
 |---|---|

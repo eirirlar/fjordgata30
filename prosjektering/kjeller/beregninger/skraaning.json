@@ -164,6 +164,1445 @@
       "kilde": "Rutenett for sentrum (vc, zc) og laveste punkt (zlow), fra, til og steg. Bare glideflater som starter foran muren (v 21,6) tas med. Glideflatene under karet står i skraaning_resultat.json."
     }
   },
+  "globale_tiltak": {
+    "_om": "Tiltak for de dype glideflatene under karet og fra muren (global stabilitet under karet), revidert etter kontrollen 2026-12-20. Hvert alternativ regnes med samme modell som kanalkanten (kantbjelke 1,0 m og plastring 1,5 m når ikke annet står, lasten i landkaret ført ut til kanten). Søket går over glideflater som starter under Fjordgata eller karet («kar», «gata» er de som starter sør for karet) eller mellom muren og kantbjelken («mur»), og som kommer ut i kanalen, med et grovt rutenett og finsøk rundt minimum. «under_plata»: glideflater som starter og slutter under karet, muren eller plata (bæreevnebrudd for plata). «sammensatt»: karet glir på nivået for tennene og flaten går videre som sirkel gjennom leira (Janbu, uten korreksjonsfaktor). Skyvet fra Fjordgata (jordtrykk i hvile, trafikk og overskytende vanntrykk mot sydveggen) virker på bruddlegemet med den andelen av karets bunn som ligger i legemet, eller helt («skyv_fullt»), og trafikken ligger på gata. Fasene: «drift_psi2» vedvarende nyttelast (ψ2), «drift_q13» karakteristisk nyttelast med γQ 1,3, «for» dagens bygg. Nøklene i alternativene er de samme som i kantsone.json, og i tillegg «forbedring», «nyttelast_kPa», «peleskjaer» (med «eta_faktor»), «kanalbunn_dypere_m», «uten_skyv», «skyv_fullt» og «kar_peler_sideveis» (pelene under karet presses sideveis av karet på den sammensatte flaten: p-y ved «forskyvning_mm» med hodet i karbunnen, «hode» innspent eller ledd, p-multiplikator per rad etter AN130 og «side_om_side»; bare radene bak vt, radene forbi vt er armering, tredje kontrollrunde AN137–AN139). «spiss_per_rad» i «peleskjaer»: egen spiss for radene under karet (strekkpeler). Motfylling med «fra_v»: steinfylling på kanalbunnen der slammet under graves ut først. Alternativene før kontrollen står under «alternativer_for_kontrollen» (regnet uten skyv og bare med ψ2, resultatene er erstattet).",
+    "sok": {
+      "vc": [
+        0.0,
+        50.0,
+        1.0
+      ],
+      "zc": [
+        -1.0,
+        26.0,
+        1.0
+      ],
+      "zlow": [
+        -30.0,
+        -1.0,
+        1.0
+      ],
+      "kilde": "Grovt rutenett for sentrum (vc, zc) og laveste punkt (zlow), fra, til og steg, og finsøk med 0,25 m rundt minimum for hver klasse. Glideflatene kan starte fra v −11 (under Fjordgata). Utvidet etter kontrollen 2026-12-20 (før vc fra 20, zlow til −24)."
+    },
+    "rutenett_m": 0.05,
+    "z_min": -32.0,
+    "kanalbunn_forlenget": {
+      "v": 80.0,
+      "kote": -4.0,
+      "kilde": "Kanalbunnen er antatt flat på ca. −4 fra v 60 og ut til v 80 (AN74 og AN127), slik at de lange, dype glideflatene ikke stoppes av enden av snittet. Brukes bare i dette søket."
+    },
+    "ytre_krefter": {
+      "trafikk_kPa": {
+        "drift_psi2": 10.5,
+        "drift_q13": 19.5,
+        "for": 10.5,
+        "standard": 10.5
+      },
+      "skyv": {
+        "z_top": 4.6,
+        "z_bot": 0.1,
+        "K0": 0.5,
+        "v0": 0.45,
+        "v1": 19.45
+      },
+      "kilde": "Trafikk på Fjordgata etter N200 (K175, AN113): 10,5 kPa (ψ0 · 15) med vedvarende last, 15 · 1,3 = 19,5 kPa med γQ 1,3. Jordtrykk i hvile mot sydveggen fra terrenget i Fjordgata (+4,6) ned til tennene (+0,10), K0 = 1 − sin 30° (fyllet), med trafikken og det overskytende vanntrykket (grunnvannet på land over kanalnivået). Vanntrykket mot nordveggen virker inne i bruddlegemet. AN190."
+    },
+    "sammensatt": {
+      "vt": [
+        2.0,
+        20.0,
+        3.0
+      ],
+      "vc": [
+        2.0,
+        50.0,
+        1.0
+      ],
+      "zlow": [
+        -25.0,
+        -1.0,
+        1.0
+      ],
+      "z_glir": 0.1,
+      "kilde": "Karet glir på +0,10 fra sydveggen til vt, og flaten fortsetter som sirkel gjennom (vt, +0,10). vc regnes fra vt + 2."
+    },
+    "su_profiler": {
+      "bløt × 1,1": [
+        11.0,
+        1.1
+      ],
+      "bløt × 1,2": [
+        12.0,
+        1.2
+      ],
+      "bløt × 1,3": [
+        13.0,
+        1.3
+      ],
+      "middels × 0,8": [
+        16.0,
+        1.2
+      ],
+      "middels × 0,9": [
+        18.0,
+        1.35
+      ],
+      "middels × 1,1": [
+        22.0,
+        1.65
+      ],
+      "middels × 1,2": [24.0, 1.8],
+      "middels × 1,3": [26.0, 1.95],
+      "middels × 1,4": [28.0, 2.1],
+      "middels × 1,25": [25.0, 1.875],
+      "middels × 1,5": [30.0, 2.25],
+      "middels × 1,75": [35.0, 2.625],
+      "middels × 2,0": [40.0, 3.0]
+    },
+    "anisotropi": {"D": 0.65, "P": 0.4, "kilde": "Anslag (AN196): su fra CPTU tolket med Nkt er aktiv skjærstyrke. Langs glideflaten reduseres den mot direkte skjær (0,65) der flaten er flat og passiv skjær (0,4) der den stiger, f = D + (1 − D) sin 2α og D + (D − P) sin 2α. Vanlige forhold for norsk marin leire er 0,6–0,7 og 0,35–0,5. Brukes i alternativene med «adp»."},
+    "faser": [
+      "drift_psi2",
+      "drift_q13"
+    ],
+    "vannstander": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "alternativer": [
+      {
+        "navn": "i dag (tilbakeregning)",
+        "uten_kant": true,
+        "faser": [
+          "for"
+        ],
+        "leire": [
+          "bløt",
+          "bløt × 1,1",
+          "bløt × 1,2",
+          "bløt × 1,3",
+          "middels"
+        ]
+      },
+      {
+        "navn": "G-D (valgt)",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-D, halv armeringsvirkning",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ],
+          "eta_faktor": 0.5
+        },
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, uten armeringsvirkning",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, armeringen redusert 20 % for pelene side om side",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ],
+          "eta_faktor": 0.8
+        },
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, hele skyvet på bruddlegemet",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "skyv_fullt": true,
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, kanalbunnen 0,5 m dypere",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "kanalbunn_dypere_m": 0.5,
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, su-profiler",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "faser": [
+          "drift_q13"
+        ],
+        "leire": [
+          "bløt × 1,2",
+          "bløt × 1,3",
+          "middels × 0,8",
+          "middels × 0,9",
+          "middels × 1,1"
+        ]
+      },
+      {
+        "navn": "trapperommet som stripe, G-D",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D og motfylling 1,0 m v 37–46",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "motfylling": {
+          "fra_v": 37.0,
+          "til_v": 46.0,
+          "hoyde_m": 1.0,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D og motfylling 1,5 m v 35–48 (reserve)",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "motfylling": {
+          "fra_v": 35.0,
+          "til_v": 48.0,
+          "hoyde_m": 1.5,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "G-D, uten armeringsvirkning, og motfylling 1,5 m",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "motfylling": {
+          "fra_v": 35.0,
+          "til_v": 48.0,
+          "hoyde_m": 1.5,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "kar på peler, lettere kar, og G-D",
+        "peler": [
+          [
+            0.45,
+            19.45,
+            -5.0,
+            -22.5
+          ],
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "laster": [
+          [
+            0.45,
+            19.45,
+            -6.0
+          ]
+        ],
+        "faser": [
+          "drift_psi2",
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "kar på peler, lettere kar, og G-D uten armeringsvirkning",
+        "peler": [
+          [
+            0.45,
+            19.45,
+            -5.0,
+            -22.5
+          ],
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "laster": [
+          [
+            0.45,
+            19.45,
+            -6.0
+          ]
+        ],
+        "faser": [
+          "drift_q13"
+        ]
+      },
+      {
+        "navn": "byggefase: plata i landkaret før pelene",
+        "uten_kant": true,
+        "faser": [
+          "for"
+        ],
+        "laster": [
+          [
+            21.6,
+            32.2,
+            7.5
+          ]
+        ]
+      },
+      {
+        "navn": "byggefase: plata og trapperommet før pelene",
+        "uten_kant": true,
+        "faser": [
+          "for"
+        ],
+        "laster": [
+          [
+            21.6,
+            32.2,
+            7.5
+          ],
+          [
+            24.12,
+            29.65,
+            21.2
+          ]
+        ]
+      },
+      {
+        "navn": "byggefase: karet støpt, pelene virker, ingen nyttelast",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "nyttelast_kPa": {
+          "kjeller": 0.0,
+          "landkar": 0.0
+        },
+        "faser": [
+          "drift_psi2"
+        ]
+      },
+      {
+        "navn": "byggefase: karet støpt før pelene, ingen nyttelast",
+        "nyttelast_kPa": {
+          "kjeller": 0.0,
+          "landkar": 0.0
+        },
+        "faser": [
+          "drift_psi2"
+        ]
+      },
+      {"navn": "G-D, su-grensen", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_psi2", "drift_q13"], "leire": ["middels × 1,2", "middels × 1,3", "middels × 1,4"]},
+      {"navn": "kar på peler, lettere kar, G-D og motfylling 1,5 m", "peler": [[0.45, 19.45, -5.0, -22.5], [25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "laster": [[0.45, 19.45, -6.0]], "motfylling": {"fra_v": 35.0, "til_v": 48.0, "hoyde_m": 1.5, "helning": 2.0, "slam_graves_ut": true}, "faser": ["drift_q13"]},
+      {"navn": "aktiv su (ADP): G-D", "adp": true, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,25", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "aktiv su (ADP): G-D og motfylling 1,5 m", "adp": true, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "motfylling": {"fra_v": 35.0, "til_v": 48.0, "hoyde_m": 1.5, "helning": 2.0, "slam_graves_ut": true}, "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,25", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "aktiv su (ADP): kar på peler med sideveis motstand og G-D", "adp": true, "peler": [[0.45, 19.45, -5.0, -22.5], [25.8, 32.2, -5.0, -22.5]], "peler_utvidelsen": "Tre rader à 5 under utvidelsen i E–G og stripen (v 20,6, 22,8 og 25,0, AN147) er lagt inn som armering (η 0,15) i samkjøringen etter trapperommet 2026-12-20. De gir ikke sideveis motstand (de står forbi vt) og tar ikke last ned (lasten der ligger i landkaret og muren i snittet), som er på den sikre siden.", "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 20.6, 22.8, 25.0, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 5, 5, 5, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -6.0]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,25", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "aktiv su (ADP): strekkpeler med sideveis motstand, lettere kar og G-D", "adp": true, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,25", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "aktiv su (ADP): kortere kar (til v 15,45) og G-D", "adp": true, "kar_v": [0.45, 15.45], "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,25", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "kar på peler med sideveis motstand og G-D", "peler": [[0.45, 19.45, -5.0, -22.5], [25.8, 32.2, -5.0, -22.5]], "peler_utvidelsen": "Tre rader à 5 under utvidelsen i E–G og stripen (v 20,6, 22,8 og 25,0, AN147) er lagt inn som armering (η 0,15) i samkjøringen etter trapperommet 2026-12-20. De gir ikke sideveis motstand (de står forbi vt) og tar ikke last ned (lasten der ligger i landkaret og muren i snittet), som er på den sikre siden.", "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 20.6, 22.8, 25.0, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 5, 5, 5, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -6.0]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "strekkpeler med sideveis motstand, lettere kar og G-D", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "kortere kar (til v 15,45) og G-D", "kar_v": [0.45, 15.45], "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "G-D med spiss −28", "peler": [[25.8, 32.2, -5.0, -28.0]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -28.0, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "aktiv su (ADP): G-D med spiss −28", "adp": true, "peler": [[25.8, 32.2, -5.0, -28.0]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -28.0, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_q13"], "vannstander": [1, 2, 5], "leire": ["middels", "middels × 1,5", "middels × 1,75", "middels × 2,0"]},
+      {"navn": "G-D, laveste troverdige profil", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}, "faser": ["drift_q13"], "vannstander": [1, 2, 5], "leire": ["bløt × 1,1"]},
+      {"navn": "kar på peler, leddet pelehode", "peler": [[0.45, 19.45, -5.0, -22.5], [25.8, 32.2, -5.0, -22.5]], "peler_utvidelsen": "Tre rader à 5 under utvidelsen i E–G og stripen (v 20,6, 22,8 og 25,0, AN147) er lagt inn som armering (η 0,15) i samkjøringen etter trapperommet 2026-12-20. De gir ikke sideveis motstand (de står forbi vt) og tar ikke last ned (lasten der ligger i landkaret og muren i snittet), som er på den sikre siden.", "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 20.6, 22.8, 25.0, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 5, 5, 5, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "ledd", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -6.0]], "faser": ["drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "kar på peler, pelene side om side 20 % lavere", "peler": [[0.45, 19.45, -5.0, -22.5], [25.8, 32.2, -5.0, -22.5]], "peler_utvidelsen": "Tre rader à 5 under utvidelsen i E–G og stripen (v 20,6, 22,8 og 25,0, AN147) er lagt inn som armering (η 0,15) i samkjøringen etter trapperommet 2026-12-20. De gir ikke sideveis motstand (de står forbi vt) og tar ikke last ned (lasten der ligger i landkaret og muren i snittet), som er på den sikre siden.", "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 20.6, 22.8, 25.0, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 5, 5, 5, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 0.8}, "laster": [[0.45, 19.45, -6.0]], "faser": ["drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "strekkpeler: 7 rader à 15, spiss −15", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-15.0, -15.0, -15.0, -15.0, -15.0, -15.0, -15.0, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 4.3, 7.1, 9.9, 12.7, 15.5, 18.3], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -15.0, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "strekkpeler: 4 rader à 15, spiss −22,5", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 7.1, 12.7, 18.3, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 7.1, 12.7, 18.3], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "strekkpeler: 4 rader à 15, spiss −15", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 7.1, 12.7, 18.3, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-15.0, -15.0, -15.0, -15.0, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 7.1, 12.7, 18.3], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -15.0, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]},
+      {"navn": "strekkpeler: 13 rader à 15, spiss −22,5", "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [1.5, 2.9, 4.3, 5.699999999999999, 7.1, 8.5, 9.899999999999999, 11.299999999999999, 12.7, 14.1, 15.5, 16.9, 18.299999999999997, 26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "spiss_per_rad": [-22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5, -22.5], "eta": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.22, 0.2, 0.176, 0.176]}, "kar_peler_sideveis": {"v_rader": [1.5, 2.9, 4.3, 5.699999999999999, 7.1, 8.5, 9.899999999999999, 11.299999999999999, 12.7, 14.1, 15.5, 16.9, 18.299999999999997], "antall_per_rad": [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "spiss": -22.5, "forskyvning_mm": 10.0, "hode": "innspent", "side_om_side": 1.0}, "laster": [[0.45, 19.45, -7.5]], "faser": ["drift_psi2", "drift_q13"], "vannstander": [1, 2, 5]}
+    ],
+    "alternativer_for_kontrollen": [
+      {
+        "navn": "kontroll: snittet uten tiltak ved kanten",
+        "uten_kant": true,
+        "fyll_bunn": [
+          -1.5
+        ],
+        "leire": [
+          "middels"
+        ]
+      },
+      {
+        "navn": "grunnlaget før: peler Ø273 siste 4 m, bare vertikal last",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "vektgrense 10 kPa",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "nyttelast_kPa": {
+          "kjeller": 10.0,
+          "landkar": 10.0
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "vektgrense 5 kPa",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "nyttelast_kPa": {
+          "kjeller": 5.0,
+          "landkar": 5.0
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "lettfylling 1 m under landkaret",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "laster": [
+          [
+            21.6,
+            28.2,
+            -18.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "motfylling 1,0 m v 37–46",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "motfylling": {
+          "fra_v": 37.0,
+          "til_v": 46.0,
+          "hoyde_m": 1.0,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "motfylling 1,5 m v 35–48",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "motfylling": {
+          "fra_v": 35.0,
+          "til_v": 48.0,
+          "hoyde_m": 1.5,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "jordforbedring under landkaret",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "forbedring": [
+          [
+            21.6,
+            32.2,
+            0.0,
+            -12.0,
+            0.25,
+            100.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "peler under hele landkaret",
+        "peler": [
+          [
+            21.6,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "peler under landkaret og nordre 4 m av karet",
+        "peler": [
+          [
+            15.45,
+            19.45,
+            -5.0,
+            -16.5
+          ],
+          [
+            21.6,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "armering Ø273×10, spiss −22,5, η 0,25, uten gruppevirkning",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.7,
+            29.9,
+            31.0,
+            31.9
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.273,
+          "t_mm": 10.0,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": 0.25
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "trapperommet som stripe, grunnlaget før",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "leire": [
+          "middels"
+        ]
+      },
+      {
+        "navn": "armering Ø323,9×12,5, spiss −22,5, η 0,25, uten gruppevirkning",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.7,
+            29.9,
+            31.0,
+            31.9
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.3239,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": 0.25
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "armering Ø406×12,5, spiss −22,5, η 0,25, uten gruppevirkning",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.7,
+            29.9,
+            31.0,
+            31.9
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": 0.25
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-A Ø406×12,5, 3 rader à 15, spiss −22,5, gruppevirkning",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.6,
+            30.15,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.21,
+            0.18,
+            0.155
+          ]
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-B som G-A og lettfylling 1 m under landkaret",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.6,
+            30.15,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.21,
+            0.18,
+            0.155
+          ]
+        },
+        "laster": [
+          [
+            21.6,
+            28.2,
+            -18.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-C som G-A og motfylling 1,0 m v 37–46",
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.6,
+            30.15,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.21,
+            0.18,
+            0.155
+          ]
+        },
+        "motfylling": {
+          "fra_v": 37.0,
+          "til_v": 46.0,
+          "hoyde_m": 1.0,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-D Ø406×12,5, 4 rader à 15 fra v 26,2, spiss −22,5 (valgt)",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "G-E som G-A og peler under nordre 4 m av karet",
+        "peler": [
+          [
+            15.45,
+            19.45,
+            -5.0,
+            -16.5
+          ],
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            28.6,
+            30.15,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.21,
+            0.18,
+            0.155
+          ]
+        },
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "trapperommet som stripe, G-D",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "trapperommet fordelt over bredden, G-D",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "trapperom": [
+          24.12,
+          29.65,
+          7.0
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "bløt leire: G-D, motfylling 1,5 m og vektgrense 5 kPa",
+        "peler": [
+          [
+            25.8,
+            32.2,
+            -5.0,
+            -22.5
+          ]
+        ],
+        "peleskjaer": {
+          "v_rader": [
+            26.2,
+            28.0,
+            29.85,
+            31.7
+          ],
+          "antall_per_rad": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "bredde_m": 17.4,
+          "D_m": 0.406,
+          "t_mm": 12.5,
+          "korrosjon_mm": 2.0,
+          "fy_MPa": 355.0,
+          "spiss": -22.5,
+          "eta": [
+            0.22,
+            0.2,
+            0.176,
+            0.176
+          ]
+        },
+        "motfylling": {
+          "fra_v": 35.0,
+          "til_v": 48.0,
+          "hoyde_m": 1.5,
+          "helning": 2.0,
+          "slam_graves_ut": true
+        },
+        "nyttelast_kPa": {
+          "kjeller": 5.0,
+          "landkar": 5.0
+        },
+        "leire": [
+          "bløt"
+        ]
+      }
+    ]
+  },
   "vann": {
     "tilstander": [
       {

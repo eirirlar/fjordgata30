@@ -89,7 +89,7 @@ Ole Mortens håndskrevne oppmåling på E-16 (K135, trolig 21.10.2026) gir posis
 ## Følger for grunnlaget (2026-12-03, se avsnittet «Kristians mål» for de målte søylene)
 
 - **K-301:** detalj B (eksisterende søyle støpt inn) for de 9 sannsynlig dype søylene. For de grunne og ukjente søylene trengs oppstempling og ny bæring ned i plata. Detalj A (søyle på fotplate) passer for stålsøylene i den innerste raden. For betong- og eikesøylene trengs en forlengelse ned til plata, eller at de erstattes. Lastveien er avklart 2026-12-06: alle søyler fører lasten inn i plata.
-- **Oppstempling (mengder, G-02):** minst de 10 grunne søylene og den innerste raden. `mengder.md` har ca. 30–35 etter søyleoppmålingen (K135, AN67).
+- **Oppstempling (mengder, G-02):** alle 35 søylene avlastes med utvekslingsbjelker (G-02), etter søyleoppmålingen (K135, AN67).
 - **Riving (G-03):** de grunne søylenes fundamenter og de 4 ubrukte fundamentene fra 1980 kolliderer trolig med plata.
 - **Kontroll:** Kristian og Ole Morten bekrefter eller retter klassen for hver søyle. Bildene fra gravingen kan også vise det. De vurderes som egen deloppgave.
 

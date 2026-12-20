@@ -285,6 +285,22 @@ Med tillatelse, og etter at sesjonen som laget dem er avsluttet:
 
 Kjør oppryddingen i Git Bash, ikke Cygwin.
 
+## Erfaringer fra kjøringen 2026-12-20
+
+Femten åpne kjelleroppgaver ble tatt samlet i én samtale, autonomt etter byggherrens bestilling, med rundt femti agentkjøringer. Dette er erfaringene som bør styre neste kjøring av samme slag.
+
+- **Kontrollen fant vesentlige feil i samtlige oppgaver.** `reviewer` fant feil i metode og forutsetninger i alle, også der tallkontrollen var feilfri. `checker` fant vesentlige feil i noen få (følgefeil mellom filer, et tall brukt på feil grunnlag). Ingen av rollene bør tas ut for konstruksjon og grunn.
+- **En rettingsrunde lager ofte en ny løsning, ikke en rettet.** Flere rettinger endret løsningen vesentlig (fugen flyttet, utkragede bjelker, peler under hele karet). Det nye er da ikke kontrollert, og runde 2 fant vesentlige feil i det nesten hver gang. Regelen om stopp etter to runder holder, men det som er nytt etter siste runde, skal stå under «Ikke kontrollert» i løsningen.
+- **Oppgaver som bygger på hverandre, må samkjøres til slutt.** En sen retting i trapperommet la til peler etter at stabiliteten var ført, og lasten fra trapperommet sto med to ulike tall i to beregninger. Når en rettingsrunde endrer et tall eller et valg som en annen oppgave bygger på, sendes endringen til den som har den andre oppgaven, og kjøringen avsluttes med en samkjøring av tallene og et søk etter gamle tall.
+- **Registerrader via bestillingsfiler virket.** Agenter som ikke hadde registrene tildelt, skrev ferdige rader med numre fra egen serie til `temp/<oppgave>/register.md`, og en `worker` førte dem inn mellom bølgene. Ingen numre ble doble. Ulempen er at beregninger og notater viser til numre som ikke finnes i registeret før innføringen, og kontrollen melder det som funn. Bestillingen til kontrollen må si at radene er ventende.
+- **Felles regler i én fil sparer bestillinger.** Reglene alle agentene trengte (valg etter S45, forbud, registrene, numrene, leveransen), lå i én fil i `temp/`, og hver bestilling viste dit.
+- **Kontrollagenter må få beskjed om ikke å kjøre scripts som overskriver resultatfiler.** De kopierer script og inndata til en kladdemappe og kjører kopien. Uten den beskjeden lar noen være å etterregne, og andre overskriver filen som kontrolleres.
+- **Hovedsesjonen kontrollerte ikke hvert vesentlige funn mot kilden selv,** slik trinn 4 sier. Funnene ble sendt til agenten som rettet, med krav om å kontrollere mot kilden først og avvise med begrunnelse. Det holdt samtalen kort nok til å koordinere femten oppgaver, men er et avvik som skal nevnes for brukeren.
+- **To samtaler skrev til `TASKS.md` samme dag,** i strid med regelen om én sesjon om gangen. Det gikk bra fordi hver innføring var kort og ble fulgt av `tasks_index.py --check`, men regelen står. Er en annen samtale åpen, lages det en kopi av `TASKS.md` i `temp/` før første innføring.
+- **Status settes etter målet, ikke etter innsatsen.** To oppgaver ble regnet ferdig uten å nå målet (ingen løsning ga nok sikkerhet). De står som påbegynt, med teksten «regnet, ikke løst», og det åpne valget er ført som åpent punkt i avklaringsregisteret.
+- **Klokka var upålitelig.** Flere agenter målte tider som var for korte for arbeidet. Tidsbruken er ført som usikker.
+- **Små avvik hos agentene:** én brukte `sleep 1`, én lot `uv` hente en pakke i et midlertidig miljø for å lage kontaktark, og én `checker` etterlot en kommando som hang og måtte stoppes av hovedsesjonen.
+
 ## Agentfilene
 
 Modell, verktøy og faste regler for hver agent står i `.claude/agents/`, og bare der:

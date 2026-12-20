@@ -1,0 +1,1843 @@
+{
+ "_om": "Resultat av scripts/kjeller_grunnbrudd_nabo.py (beregninger.md § 5). Revidert etter kontrollen 2026-12-20.",
+ "inndata": {
+  "gamma_w": {
+   "v": 10.0,
+   "kilde": "kN/m³"
+  },
+  "gamma_fyll_mettet": {
+   "v": 17.0,
+   "spenn": [
+    16.0,
+    17.0,
+    19.0
+   ],
+   "kilde": "Sandig, grusig fyll med koks, kull og tegl (AN65, AN71). Koks og kull er lette, så 16–19 kN/m³ er regnet som følsomhet, og 17 brukes i stabiliteten (AN155)."
+  },
+  "gamma_fyll_umettet": {
+   "v": 16.0,
+   "kilde": "Over den senkede vannflaten. Antatt."
+  },
+  "gamma_leire_mettet": {
+   "v": 17.0,
+   "kilde": "Bløt til middels fast silt og leire (AN74). Lav verdi er på den sikre siden for løft. Antatt."
+  },
+  "gamma_betong": {
+   "v": 25.0,
+   "kilde": "kN/m³"
+  },
+  "gamma_filter_neddykket": {
+   "v": 11.0,
+   "kilde": "Filterlag av pukk eller grus under vann. Antatt."
+  },
+  "su_leire": {
+   "v": [
+    10.0,
+    1.0
+   ],
+   "kilde": "AN74: su = 10 + 1 kPa/m under overkant leire (bløt). Den faste varianten (30 + 2) er ikke brukt."
+  },
+  "phi_fyll_grader": {
+   "v": 30.0,
+   "kilde": "AN73, den svakere varianten."
+  },
+  "faktorer": {
+   "v": {
+    "UPL_stb": 0.9,
+    "UPL_dst": 1.0,
+    "HYD_stb": 0.9,
+    "HYD_dst": 1.35,
+    "FS_spunt": 1.5
+   },
+   "kilde": "Vanlige verdier i Eurokode 7 for løft (UPL) og hydraulisk grunnbrudd (HYD). UPL som i § 1 (AN27). Ikke kontrollert mot det nasjonale tillegget (AN27). For spunten: sikkerhet 1,5 på styrken (tan φ og su) for momentlikevekt om stiveren, vanlig krav i et overslag."
+  },
+  "i_kritisk_utvasking": {
+   "v": 0.2,
+   "kilde": "Lokal gradient der finstoff kan begynne å vaskes ut av et indre ustabilt, sprangsortert fyll uten filter (vanlig nedre verdi i litteraturen, 0,2–0,3). Antatt (AN155)."
+  },
+  "faktor_lokal_gradient": {
+   "v": 2.0,
+   "kilde": "Lokal gradient ved foten av en mur eller i hjørnet av en grøft mot gjennomsnittet over strømningsveien. Antatt (AN155)."
+  },
+  "prisme_dybde_m": {
+   "v": 1.0,
+   "kilde": "Dybden av jordprismet foran foten som løftes ved grunnbrudd, lik den korteste strømningsveien (AN155)."
+  },
+  "gropa": {
+   "v": {
+    "bunn": 0.85,
+    "omkrets_m": 81.0,
+    "areal_m2": 347.0,
+    "L_mur_m": 3.1,
+    "L_bunn_m": 5.0,
+    "bredde_bunnsone_m": 5.0,
+    "pumpe_l_s": [
+     15.0,
+     50.0
+    ],
+    "pumpe_valgt_l_s": 15.0
+   },
+   "kilde": "Beregninger § 5 (strømningsveiene, AN33) og innledningen (areal, omkrets). Pumperaten er satt fast til 15 l/s etter kontrollen 2026-12-20 (sedimenteringen, c). 50 l/s er den gamle øvre verdien, vist til sammenligning."
+  },
+  "vegglengder_m": {
+   "v": {
+    "muren (nord)": 26.0,
+    "langveggene": 38.0,
+    "sydveggen": 17.0
+   },
+   "kilde": "Langveggene 2 × 19,0 m (v 0,45–19,45) og sydveggen 17,05 m (graveplan_grunnlag.json). Resten av omkretsen (81 m) mot nord, med utvidelsen i E–G."
+  },
+  "utenfor_punkt": {
+   "v": {
+    "muren (nord)": "sjøen",
+    "langveggene": "midt i gropa",
+    "sydveggen": "gropa ved Fjordgata"
+   },
+   "kilde": "Utenfor muren mot nord står sjøen rett mot muren når floa står inn under brygga (AN36), den ugunstige for gropa. Utenfor langveggene og sydveggen tas grunnvannet fra modellen for grunnvannet i punktet på samme v (randen ved muren). Modellen regner fyllet uten gropa, så den overvurderer etterslepet utenfor og er på den sikre siden for gradienten innover."
+  },
+  "k_fylling_m_s": {
+   "v": [
+    0.0001,
+    0.001,
+    0.01,
+    0.03
+   ],
+   "kilde": "Som AN29, med 10⁻⁴ lagt til etter kontrollen 2026-12-20: lav permeabilitet gir størst etterslep og størst gradient når gropa fylles og tømmes."
+  },
+  "lav_grube": {
+   "v": {
+    "bunn_utgraving": 0.35,
+    "L_min_m": 1.0,
+    "areal_m2": 8.4
+   },
+   "kilde": "Grunnlaget (notat_heis.md, valg 1 og 2, revidert 2026-12-20): lav grube 0,5 m, bunn av utgravingen +0,35, gravd og støpt tørt i tidevannsvinduet og i ett med plata, uten spunt. Areal med vegger 4,2 m³ / 0,5 m (heisgrube.json). Korteste strømningsvei som for grøftene (AN155)."
+  },
+  "groefter": {
+   "v": {
+    "bunn": 0.1,
+    "L_min_m": 1.0
+   },
+   "kilde": "Bunnen av grøftene for tennene og understøpingen (notat_glidning.md, grunnvann.json). L_min: korteste strømningsvei under murfoten og opp i en smal grøft. Antatt (AN155)."
+  },
+  "heisgrube": {
+   "v": {
+    "bunn_utgraving": -0.35,
+    "innvendig_bunn": 0.5,
+    "topp_vegger": 1.0,
+    "kasse_bredde_m": 3.5,
+    "kasse_lengde_m": 3.4,
+    "kasse_topp": 1.0,
+    "spunt_fot": [
+     -2.0,
+     -3.5
+    ],
+    "senter_u": 4.05,
+    "senter_v": 10.8,
+    "grube_utvendig_m": [
+     2.95,
+     2.9
+    ],
+    "grube_innvendig_m": [
+     2.45,
+     2.38
+    ],
+    "betong_bunn_m": 0.8,
+    "avstivning_kote": 0.85,
+    "nedre_ramme_kote": -0.2
+   },
+   "kilde": "notat_heis.md (vanlig grube: innvendig bunn +0,50, bunn av utgravingen −0,35; kasse ca. 3,5 × 3,4 m, nåler 3–4,5 m fra ca. +1,0; utgravingen ca. 2,95 × 2,9 m med vegger 250 mm; heisrommet ca. 2,45 × 2,38 m). Bunnplata i gruben: 0,85 m minus XPS 0,05 m = 0,80 m betong med renseskiktet. Veggene til underkant plate +1,00 (beregninger, innledningen). Senter fra graveplan_grunnlag.json. Avstivningsramme på bunnen av gropa (+0,85), og en nedre ramme på ca. −0,2 som settes når det er gravd ned dit. Antatt (AN156)."
+  },
+  "soyler_ved_kassen": {
+   "v": {
+    "last_kN": [
+     300.0,
+     620.0
+    ],
+    "fundament_m": 1.5,
+    "avstand_senter_til_kasse_m": 0.85,
+    "kote_fundament": 0.85
+   },
+   "kilde": "B-7 og C-7 står ved kanten av kassen (akse 7 v 8,5, kassen fra ca. v 9,35). Last i byggefasen: egenvekt, 300 kN, opp til dimensjonerende søylelast ca. 620 kN (notat_heis.md, «Laster fra heisen i gruben»). Fundament 1,5 × 1,5 m på ca. +0,85. Antatt (AN156)."
+  },
+  "margin_m": {
+   "v": 0.2,
+   "kilde": "Vannet holdes minst 0,2 m under bunnen ved lensing (grunnvann.json)."
+  },
+  "leire_topp": {
+   "v": [
+    -0.5,
+    -1.0,
+    -1.5,
+    -2.0,
+    -2.5,
+    -3.0
+   ],
+   "kilde": "AN74: fyll og friksjonsmasser ned til ca. −1,5 (−0,5 til −3,0)."
+  },
+  "leire_topp_setning": {
+   "v": -1.5,
+   "kilde": "Overkant leire brukt i setningen hos naboene (midt i spennet i AN74)."
+  },
+  "spunt_min_i_leire_m": {
+   "v": 1.0,
+   "kilde": "Foten minst ca. 1 m inn i leira for å stenge vannet (kontrollen 2026-12-20). Antatt (AN156)."
+  },
+  "vann_utenfor": {
+   "v": {
+    "kassens topp": 1.0,
+    "høyeste astronomiske tidevann": 1.71
+   },
+   "kilde": "Over toppen av kassen (+1,0) fylles kassen over kanten. +1,71 gjelder hvis kassen føres høyere. Beregninger § 1."
+  },
+  "vann_grube_alene": {
+   "v": {
+    "middel høyvann": 0.86,
+    "toppen av veggene": 1.0,
+    "høyeste astronomiske tidevann": 1.71,
+    "med værtillegg": 2.11,
+    "dimensjonerende": 3.2
+   },
+   "kilde": "Beregninger § 1 og § 3 (værtillegg 0,4 m)."
+  },
+  "lekkasje_tett_kasse_l_s": {
+   "v": [
+    0.1,
+    0.5,
+    2.0
+   ],
+   "kilde": "Lekkasje gjennom låsene i en upakket spunt og under foten i leira, hele kassen. Ingen kilde. Antatt spenn (AN157)."
+  },
+  "faktor_3d_smal_kasse": {
+   "v": 1.3,
+   "kilde": "Smal, kvadratisk kasse: gradienten ved bunnen 30 % over den todimensjonale. Antatt (AN156)."
+  },
+  "naboer": {
+   "v": {
+    "Fjordgata 32, ytterside mur": -0.3,
+    "Fjordgata 32, 3 m inn under bygget": -3.6,
+    "Fjordgata 28, ytterside mur": 17.95,
+    "Fjordgata 28, 3 m inn under bygget": 20.95
+   },
+   "kilde": "u-koordinater. Vest: setning.json. Øst: innsiden av langveggen u 17,35 pluss mur 0,6 m, og 3 m til."
+  },
+  "rand_v": {
+   "v": [
+    21.6,
+    32.2
+   ],
+   "kilde": "Der sjøen møter fyllet: ved muren eller ved kanalkanten (grunnvann.json)."
+  },
+  "lensetid_kasse_doegn": {
+   "v": [
+    14.0,
+    28.0
+   ],
+   "kilde": "2–4 uker. Antatt (AN158)."
+  },
+  "lensetid_gropa_t": {
+   "v": 6.0,
+   "kilde": "Én lenseperiode ved lavvann (grunnvann.json, 3–6 t)."
+  },
+  "avstand_stasjonaer_m": {
+   "v": 17.0,
+   "kilde": "Lengste avstand fra kassen til et nabopunkt, for tiden til nær stasjonær tilstand (10 · r²·Sy / 4T)."
+  },
+  "cv_leire_m2_aar": {
+   "v": [
+    1.0,
+    10.0
+   ],
+   "kilde": "Lærebokspenn, ingen målinger. Antatt (AN159)."
+  },
+  "bunnfase_uker": {
+   "v": [
+    6.0,
+    10.0
+   ],
+   "kilde": "Tiden bunnen av gropa står åpen. Antatt (AN161)."
+  },
+  "vann_viskositet_tetthet": {
+   "v": [
+    0.0013,
+    1020.0
+   ],
+   "kilde": "Brakkvann ved ca. 10 °C: dynamisk viskositet (Pa·s) og tetthet (kg/m³)."
+  },
+  "sedimentering_partikler": {
+   "v": {
+    "fin sand 0,06 mm": [
+     0.06,
+     2650.0
+    ],
+    "grov silt 0,02 mm": [
+     0.02,
+     2650.0
+    ],
+    "kull og koks 0,06 mm": [
+     0.06,
+     1400.0
+    ]
+   },
+   "kilde": "Kornstørrelse (mm) og korndensitet (kg/m³). Kull og koks ca. 1 300–1 500 (porøse). Antatt (AN162)."
+  },
+  "sedimentering_dimensjonerende": {
+   "v": "kull og koks 0,06 mm",
+   "kilde": "PAH sitter på kull- og kokspartiklene (AN163), så sedimenteringen dimensjoneres for dem (kontrollen 2026-12-20)."
+  },
+  "sedimentering_rater_l_s": {
+   "v": [
+    10.0,
+    15.0,
+    30.0,
+    50.0
+   ],
+   "kilde": "Ratene arealet vises for."
+  }
+ },
+ "naturlig": {
+  "middelvann_prognose": -0.13,
+  "laveste_grunnvann_i_gropa_spenn": {
+   "gropa ved muren": [
+    -1.69,
+    -0.63
+   ],
+   "midt i gropa": [
+    -1.62,
+    -0.36
+   ],
+   "gropa ved Fjordgata": [
+    -1.57,
+    -0.24
+   ]
+  },
+  "_om": "Laveste grunnvann april–september 2027 i modellen for grunnvannet, over alle varianter."
+ },
+ "gradienter": {
+  "i_kritisk": {
+   "16": 0.6,
+   "17": 0.7,
+   "19": 0.9
+  },
+  "i_tillatt_HYD": {
+   "16": 0.4,
+   "17": 0.47,
+   "19": 0.6
+  },
+  "i_utvasking": 0.2,
+  "_om": "Kritisk gradient γ′/γw og tillatt gradient med faktorene, for romvekt 16, 17 og 19 kN/m³."
+ },
+ "a1_gropa_lenset": {
+  "tillatt_hode_utvasking_uten_filter_m": 0.31,
+  "start_lensing_uten_filter": 0.96,
+  "tillatt_hode_HYD_med_filter_m": 0.62,
+  "varianter": [
+   {
+    "k_m_s": 0.0001,
+    "pumpe_l_s": 15.0,
+    "hode_maks_m": 1.3,
+    "i_lokal": 0.84,
+    "utnyttelse_HYD_lokal_romvekt_16": 2.1,
+    "utnyttelse_utvasking_lokal": 4.21
+   },
+   {
+    "k_m_s": 0.0001,
+    "pumpe_l_s": 50.0,
+    "hode_maks_m": 3.09,
+    "i_lokal": 1.99,
+    "utnyttelse_HYD_lokal_romvekt_16": 4.99,
+    "utnyttelse_utvasking_lokal": 9.97
+   },
+   {
+    "k_m_s": 0.001,
+    "pumpe_l_s": 15.0,
+    "hode_maks_m": 0.18,
+    "i_lokal": 0.11,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.28,
+    "utnyttelse_utvasking_lokal": 0.57
+   },
+   {
+    "k_m_s": 0.001,
+    "pumpe_l_s": 50.0,
+    "hode_maks_m": 0.53,
+    "i_lokal": 0.34,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.85,
+    "utnyttelse_utvasking_lokal": 1.7
+   },
+   {
+    "k_m_s": 0.01,
+    "pumpe_l_s": 15.0,
+    "hode_maks_m": 0.02,
+    "i_lokal": 0.01,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.03,
+    "utnyttelse_utvasking_lokal": 0.06
+   },
+   {
+    "k_m_s": 0.01,
+    "pumpe_l_s": 50.0,
+    "hode_maks_m": 0.06,
+    "i_lokal": 0.04,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.1,
+    "utnyttelse_utvasking_lokal": 0.2
+   },
+   {
+    "k_m_s": 0.03,
+    "pumpe_l_s": 15.0,
+    "hode_maks_m": 0.01,
+    "i_lokal": 0.0,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.01,
+    "utnyttelse_utvasking_lokal": 0.02
+   },
+   {
+    "k_m_s": 0.03,
+    "pumpe_l_s": 50.0,
+    "hode_maks_m": 0.02,
+    "i_lokal": 0.01,
+    "utnyttelse_HYD_lokal_romvekt_16": 0.03,
+    "utnyttelse_utvasking_lokal": 0.07
+   }
+  ],
+  "_om": "Største hode pumpa kan holde mot innstrømningen i § 5. Med filter mot murene er grensen grunnbrudd (romvekt 16), ikke utvasking."
+ },
+ "a1b_gropa_fylles_og_tommes": {
+  "varianter": [
+   {
+    "k_m_s": 0.0001,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.73,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.47,
+    "innstromning_maks_l_s": 2,
+    "gropa_henger_etter_muren_maks_m": 0.18,
+    "utnyttelse_utvasking_uten_filter": 2.34,
+    "utnyttelse_HYD": {
+     "16": 1.17,
+     "17": 1.0,
+     "19": 0.78
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.09,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.45,
+     "utnyttelse_HYD": {
+      "16": 3.63,
+      "17": 3.09,
+      "19": 2.42
+     },
+     "utnyttelse_utvasking": 7.26,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.43
+    }
+   },
+   {
+    "k_m_s": 0.0001,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 1.07,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.69,
+    "innstromning_maks_l_s": 3,
+    "gropa_henger_etter_muren_maks_m": 0.52,
+    "utnyttelse_utvasking_uten_filter": 3.46,
+    "utnyttelse_HYD": {
+     "16": 1.73,
+     "17": 1.47,
+     "19": 1.15
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.4,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 2.15,
+     "utnyttelse_HYD": {
+      "16": 5.36,
+      "17": 4.57,
+      "19": 3.58
+     },
+     "utnyttelse_utvasking": 10.73,
+     "fylling_kreves_for_HYD_romvekt_16_m": 2.38
+    }
+   },
+   {
+    "k_m_s": 0.0001,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.73,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.47,
+    "innstromning_maks_l_s": 2,
+    "gropa_henger_etter_muren_maks_m": -0.06,
+    "utnyttelse_utvasking_uten_filter": 2.34,
+    "utnyttelse_HYD": {
+     "16": 1.17,
+     "17": 1.0,
+     "19": 0.78
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.09,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.45,
+     "utnyttelse_HYD": {
+      "16": 3.63,
+      "17": 3.09,
+      "19": 2.42
+     },
+     "utnyttelse_utvasking": 7.26,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.43
+    }
+   },
+   {
+    "k_m_s": 0.0001,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 1.07,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.69,
+    "innstromning_maks_l_s": 3,
+    "gropa_henger_etter_muren_maks_m": 0.28,
+    "utnyttelse_utvasking_uten_filter": 3.46,
+    "utnyttelse_HYD": {
+     "16": 1.73,
+     "17": 1.47,
+     "19": 1.15
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.4,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 2.15,
+     "utnyttelse_HYD": {
+      "16": 5.36,
+      "17": 4.57,
+      "19": 3.58
+     },
+     "utnyttelse_utvasking": 10.73,
+     "fylling_kreves_for_HYD_romvekt_16_m": 2.38
+    }
+   },
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.6,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.39,
+    "innstromning_maks_l_s": 12,
+    "gropa_henger_etter_muren_maks_m": 0.39,
+    "utnyttelse_utvasking_uten_filter": 1.94,
+    "utnyttelse_HYD": {
+     "16": 0.97,
+     "17": 0.83,
+     "19": 0.65
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.21,
+     "utnyttelse_HYD": {
+      "16": 3.01,
+      "17": 2.56,
+      "19": 2.01
+     },
+     "utnyttelse_utvasking": 6.03,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.1
+    }
+   },
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.87,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.56,
+    "innstromning_maks_l_s": 16,
+    "gropa_henger_etter_muren_maks_m": 0.65,
+    "utnyttelse_utvasking_uten_filter": 2.8,
+    "utnyttelse_HYD": {
+     "16": 1.4,
+     "17": 1.19,
+     "19": 0.93
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.22,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.74,
+     "utnyttelse_HYD": {
+      "16": 4.35,
+      "17": 3.7,
+      "19": 2.9
+     },
+     "utnyttelse_utvasking": 8.69,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.82
+    }
+   },
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.6,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.39,
+    "innstromning_maks_l_s": 12,
+    "gropa_henger_etter_muren_maks_m": 0.28,
+    "utnyttelse_utvasking_uten_filter": 1.94,
+    "utnyttelse_HYD": {
+     "16": 0.97,
+     "17": 0.83,
+     "19": 0.65
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.21,
+     "utnyttelse_HYD": {
+      "16": 3.01,
+      "17": 2.56,
+      "19": 2.01
+     },
+     "utnyttelse_utvasking": 6.03,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.1
+    }
+   },
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.87,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.56,
+    "innstromning_maks_l_s": 16,
+    "gropa_henger_etter_muren_maks_m": 0.54,
+    "utnyttelse_utvasking_uten_filter": 2.81,
+    "utnyttelse_HYD": {
+     "16": 1.41,
+     "17": 1.2,
+     "19": 0.94
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.22,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.74,
+     "utnyttelse_HYD": {
+      "16": 4.36,
+      "17": 3.71,
+      "19": 2.9
+     },
+     "utnyttelse_utvasking": 8.71,
+     "fylling_kreves_for_HYD_romvekt_16_m": 1.83
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.36,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.24,
+    "innstromning_maks_l_s": 14,
+    "gropa_henger_etter_muren_maks_m": 0.28,
+    "utnyttelse_utvasking_uten_filter": 1.18,
+    "utnyttelse_HYD": {
+     "16": 0.59,
+     "17": 0.5,
+     "19": 0.39
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.73,
+     "utnyttelse_HYD": {
+      "16": 1.82,
+      "17": 1.55,
+      "19": 1.21
+     },
+     "utnyttelse_utvasking": 3.64,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.45
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.41,
+     "langveggene": 0.02,
+     "sydveggen": 0.1
+    },
+    "i_lokal_maks": 0.26,
+    "innstromning_maks_l_s": 20,
+    "gropa_henger_etter_muren_maks_m": 0.32,
+    "utnyttelse_utvasking_uten_filter": 1.32,
+    "utnyttelse_HYD": {
+     "16": 0.66,
+     "17": 0.56,
+     "19": 0.44
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.82,
+     "utnyttelse_HYD": {
+      "16": 2.04,
+      "17": 1.74,
+      "19": 1.36
+     },
+     "utnyttelse_utvasking": 4.09,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.57
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.45,
+     "langveggene": 0.0,
+     "sydveggen": 0.0
+    },
+    "i_lokal_maks": 0.29,
+    "innstromning_maks_l_s": 10,
+    "gropa_henger_etter_muren_maks_m": 0.33,
+    "utnyttelse_utvasking_uten_filter": 1.45,
+    "utnyttelse_HYD": {
+     "16": 0.73,
+     "17": 0.62,
+     "19": 0.48
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.9,
+     "utnyttelse_HYD": {
+      "16": 2.25,
+      "17": 1.92,
+      "19": 1.5
+     },
+     "utnyttelse_utvasking": 4.51,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.68
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.53,
+     "langveggene": 0.04,
+     "sydveggen": 0.04
+    },
+    "i_lokal_maks": 0.34,
+    "innstromning_maks_l_s": 17,
+    "gropa_henger_etter_muren_maks_m": 0.4,
+    "utnyttelse_utvasking_uten_filter": 1.7,
+    "utnyttelse_HYD": {
+     "16": 0.85,
+     "17": 0.72,
+     "19": 0.57
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 1.05,
+     "utnyttelse_HYD": {
+      "16": 2.63,
+      "17": 2.24,
+      "19": 1.75
+     },
+     "utnyttelse_utvasking": 5.26,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.89
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.2,
+     "langveggene": 0.02,
+     "sydveggen": 0.12
+    },
+    "i_lokal_maks": 0.13,
+    "innstromning_maks_l_s": 2,
+    "gropa_henger_etter_muren_maks_m": 0.16,
+    "utnyttelse_utvasking_uten_filter": 0.66,
+    "utnyttelse_HYD": {
+     "16": 0.33,
+     "17": 0.28,
+     "19": 0.22
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.41,
+     "utnyttelse_HYD": {
+      "16": 1.02,
+      "17": 0.87,
+      "19": 0.68
+     },
+     "utnyttelse_utvasking": 2.04,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.01
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.1,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.22,
+     "langveggene": 0.03,
+     "sydveggen": 0.17
+    },
+    "i_lokal_maks": 0.14,
+    "innstromning_maks_l_s": 2,
+    "gropa_henger_etter_muren_maks_m": 0.17,
+    "utnyttelse_utvasking_uten_filter": 0.71,
+    "utnyttelse_HYD": {
+     "16": 0.35,
+     "17": 0.3,
+     "19": 0.24
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.44,
+     "utnyttelse_HYD": {
+      "16": 1.1,
+      "17": 0.93,
+      "19": 0.73
+     },
+     "utnyttelse_utvasking": 2.19,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.05
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.0,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.34,
+     "langveggene": 0.02,
+     "sydveggen": 0.04
+    },
+    "i_lokal_maks": 0.22,
+    "innstromning_maks_l_s": 1,
+    "gropa_henger_etter_muren_maks_m": 0.26,
+    "utnyttelse_utvasking_uten_filter": 1.08,
+    "utnyttelse_HYD": {
+     "16": 0.54,
+     "17": 0.46,
+     "19": 0.36
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.67,
+     "utnyttelse_HYD": {
+      "16": 1.68,
+      "17": 1.43,
+      "19": 1.12
+     },
+     "utnyttelse_utvasking": 3.36,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.37
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.25,
+    "vaertillegg_m": 0.4,
+    "hode_innover_maks_m": {
+     "muren (nord)": 0.37,
+     "langveggene": 0.04,
+     "sydveggen": 0.14
+    },
+    "i_lokal_maks": 0.24,
+    "innstromning_maks_l_s": 2,
+    "gropa_henger_etter_muren_maks_m": 0.28,
+    "utnyttelse_utvasking_uten_filter": 1.19,
+    "utnyttelse_HYD": {
+     "16": 0.59,
+     "17": 0.5,
+     "19": 0.4
+    },
+    "filterlag_for_HYD_romvekt_16_m": 0.0,
+    "aapen_groeft_ved_muren": {
+     "i_lokal": 0.73,
+     "utnyttelse_HYD": {
+      "16": 1.84,
+      "17": 1.56,
+      "19": 1.22
+     },
+     "utnyttelse_utvasking": 3.67,
+     "fylling_kreves_for_HYD_romvekt_16_m": 0.46
+    }
+   }
+  ],
+  "lagring_mot_for_gravingen": 10.0,
+  "_om": "Gropa uten lensing, som åpent vann (347 m²) koblet til grunnvannet utenfor hver vegg gjennom murene og bunnsonen som i § 5. Grunnvannet utenfor er modellen for grunnvannet med randen ved muren. Hodet innover er grunnvannet utenfor minus vannet i gropa (begge klippet til bunnen). Åpent vann lagrer 1/Sy = 4–10 ganger mer vann per meter enn fyllet gjorde."
+ },
+ "a2_groefter": {
+  "bunn": 0.1,
+  "L_min_m": 1.0,
+  "tillatt_hode_HYD_m": {
+   "16": 0.2,
+   "17": 0.23,
+   "19": 0.3
+  },
+  "tillatt_hode_utvasking_uten_filter_m": 0.1,
+  "lensenivaa": -0.1,
+  "start_lensing_uten_filter": 0.0,
+  "start_lensing_med_filter_romvekt_16": 0.1
+ },
+ "a2b_lav_grube_grunnlaget": {
+  "bunn": 0.35,
+  "lensenivaa": 0.15,
+  "tillatt_hode_HYD_m": {
+   "16": 0.2,
+   "17": 0.23,
+   "19": 0.3
+  },
+  "tillatt_hode_utvasking_m": 0.1,
+  "start_lensing_under": 0.25,
+  "lensenivaa_over_naturlig_minimum_m": 0.39,
+  "per_lensing_m3": [
+   1,
+   1
+  ],
+  "_om": "Grunnlaget: lav grube, gravd i tørt ved lavvann. Grensene som for grøftene, men gruben ligger ca. 2,4 m fra langveggen og ikke ved en mur. Bunnen +0,35 er 0,25 m over grøftene for tennene (+0,10), så grøftene er den dypeste gravingen."
+ },
+ "a3_heisgrube_tett": {
+  "reserve": "Gjelder bare reserven, vanlig grube 1,2 m i spuntkasse (notat_heis.md, valg 1).",
+  "loeft_av_proppen": [
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -0.5,
+    "leire_tykkelse_kreves_m": 2.42,
+    "tett_til_kote": -2.92
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -1.0,
+    "leire_tykkelse_kreves_m": 1.93,
+    "tett_til_kote": -2.93
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -1.5,
+    "leire_tykkelse_kreves_m": 1.43,
+    "tett_til_kote": -2.93
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -2.0,
+    "leire_tykkelse_kreves_m": 0.93,
+    "tett_til_kote": -2.93
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -2.5,
+    "leire_tykkelse_kreves_m": 0.43,
+    "tett_til_kote": -2.93
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "leire_topp": -3.0,
+    "leire_tykkelse_kreves_m": 0.0,
+    "tett_til_kote": -3.0
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -0.5,
+    "leire_tykkelse_kreves_m": 3.76,
+    "tett_til_kote": -4.26
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -1.0,
+    "leire_tykkelse_kreves_m": 3.27,
+    "tett_til_kote": -4.27
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -1.5,
+    "leire_tykkelse_kreves_m": 2.77,
+    "tett_til_kote": -4.27
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -2.0,
+    "leire_tykkelse_kreves_m": 2.27,
+    "tett_til_kote": -4.27
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -2.5,
+    "leire_tykkelse_kreves_m": 1.77,
+    "tett_til_kote": -4.27
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "leire_topp": -3.0,
+    "leire_tykkelse_kreves_m": 1.27,
+    "tett_til_kote": -4.27
+   }
+  ],
+  "spuntfot": [
+   {
+    "leire_topp": -0.5,
+    "fot_kreves": -2.92,
+    "nalelengde_fra_topp_m": 3.92,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.91,
+      10.7
+     ],
+     "uten søyler, nedre ramme": [
+      2.18,
+      18.2
+     ],
+     "søyle 300 kN": [
+      1.09,
+      86.6
+     ],
+     "søyle 620 kN": [
+      0.75,
+      168.0
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -2.9,
+    "nalelengde_for_FS_1_5_m": 3.9
+   },
+   {
+    "leire_topp": -1.0,
+    "fot_kreves": -2.93,
+    "nalelengde_fra_topp_m": 3.93,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.68,
+      13.9
+     ],
+     "uten søyler, nedre ramme": [
+      1.99,
+      22.8
+     ],
+     "søyle 300 kN": [
+      0.96,
+      92.3
+     ],
+     "søyle 620 kN": [
+      0.66,
+      176.1
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -2.9,
+    "nalelengde_for_FS_1_5_m": 3.9
+   },
+   {
+    "leire_topp": -1.5,
+    "fot_kreves": -2.93,
+    "nalelengde_fra_topp_m": 3.93,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.47,
+      15.3
+     ],
+     "uten søyler, nedre ramme": [
+      1.77,
+      24.7
+     ],
+     "søyle 300 kN": [
+      0.85,
+      94.6
+     ],
+     "søyle 620 kN": [
+      0.59,
+      179.1
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -2.9,
+    "nalelengde_for_FS_1_5_m": 3.9
+   },
+   {
+    "leire_topp": -2.0,
+    "fot_kreves": -3.0,
+    "nalelengde_fra_topp_m": 4.0,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.35,
+      15.6
+     ],
+     "uten søyler, nedre ramme": [
+      1.61,
+      25.0
+     ],
+     "søyle 300 kN": [
+      0.8,
+      95.4
+     ],
+     "søyle 620 kN": [
+      0.57,
+      180.1
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -3.0,
+    "nalelengde_for_FS_1_5_m": 4.0
+   },
+   {
+    "leire_topp": -2.5,
+    "fot_kreves": -3.5,
+    "nalelengde_fra_topp_m": 4.5,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.43,
+      17.2
+     ],
+     "uten søyler, nedre ramme": [
+      1.64,
+      26.1
+     ],
+     "søyle 300 kN": [
+      0.93,
+      100.1
+     ],
+     "søyle 620 kN": [
+      0.69,
+      188.3
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -3.5,
+    "nalelengde_for_FS_1_5_m": 4.5
+   },
+   {
+    "leire_topp": -3.0,
+    "fot_kreves": -4.0,
+    "nalelengde_fra_topp_m": 5.0,
+    "FS_styrke_og_stiverkraft_kN_m": {
+     "uten søyler": [
+      1.55,
+      18.7
+     ],
+     "uten søyler, nedre ramme": [
+      1.73,
+      27.3
+     ],
+     "søyle 300 kN": [
+      1.07,
+      104.4
+     ],
+     "søyle 620 kN": [
+      0.81,
+      195.7
+     ]
+    },
+    "fot_for_FS_1_5_avlastet_to_rammer": -4.0,
+    "nalelengde_for_FS_1_5_m": 5.0
+   }
+  ],
+  "bunnoppressing_udrenert": {
+   "Nc": 6.62,
+   "FS": 3.2
+  },
+  "soylefundament_i_paavirkningssonen": {
+   "avstand_kant_fundament_til_spunt_m": 0.1,
+   "hoyde_over_bunn_kasse_m": 1.2,
+   "innenfor_45_grader": true
+  },
+  "_om": "Løft: hvor tykk leira må være over et eventuelt vannførende lag. Fot: spunten føres minst 1 m inn i leira og ned til koten løftet krever med vann til toppen av kassen, så et vannførende lag over den koten er stengt ute av spunten. Spunten: avstivet på bunnen av gropa (og med nedre ramme på −0,2), sikkerhet på styrken for momentlikevekt om stiveren, fullt passivt trykk i fyllet og 2su i leira inne, aktivt trykk og vanntrykk ute, med søylelasten som stripelast (Boussinesq, doblet for stiv vegg, per meter, på den sikre siden)."
+ },
+ "a4_heisgrube_ikke_tett": {
+  "reserve": "Gjelder bare reserven.",
+  "varianter": [
+   {
+    "vann_utenfor": "kassens topp",
+    "spunt_fot": -2.0,
+    "hode_m": 1.55,
+    "i_utgang": 0.45,
+    "utnyttelse_HYD_romvekt_17": 0.96,
+    "utnyttelse_utvasking": 2.24,
+    "Q_l_s": {
+     "0.001": 4.1,
+     "0.003": 12.3,
+     "0.01": 41.0,
+     "0.03": 123.0
+    }
+   },
+   {
+    "vann_utenfor": "kassens topp",
+    "spunt_fot": -3.5,
+    "hode_m": 1.55,
+    "i_utgang": 0.27,
+    "utnyttelse_HYD_romvekt_17": 0.58,
+    "utnyttelse_utvasking": 1.34,
+    "Q_l_s": {
+     "0.001": 2.5,
+     "0.003": 7.4,
+     "0.01": 24.6,
+     "0.03": 73.8
+    }
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "spunt_fot": -2.0,
+    "hode_m": 2.26,
+    "i_utgang": 0.65,
+    "utnyttelse_HYD_romvekt_17": 1.4,
+    "utnyttelse_utvasking": 3.26,
+    "Q_l_s": {
+     "0.001": 6.0,
+     "0.003": 17.9,
+     "0.01": 59.8,
+     "0.03": 179.3
+    }
+   },
+   {
+    "vann_utenfor": "høyeste astronomiske tidevann",
+    "spunt_fot": -3.5,
+    "hode_m": 2.26,
+    "i_utgang": 0.39,
+    "utnyttelse_HYD_romvekt_17": 0.84,
+    "utnyttelse_utvasking": 1.96,
+    "Q_l_s": {
+     "0.001": 3.6,
+     "0.003": 10.8,
+     "0.01": 35.9,
+     "0.03": 107.6
+    }
+   }
+  ]
+ },
+ "a5_grube_alene": {
+  "reserve": "Gjelder bare reserven. Lav grube støpes i ett med plata, så fasen finnes ikke i grunnlaget.",
+  "egenvekt_kN": 205,
+  "areal_utvendig_m2": 8.55,
+  "varianter": [
+   {
+    "vann": "middel høyvann",
+    "kote": 0.86,
+    "oppdrift_kN": 104,
+    "utnyttelse_tom_grube": 0.56,
+    "utnyttelse_fylt_over_toppen": null
+   },
+   {
+    "vann": "toppen av veggene",
+    "kote": 1.0,
+    "oppdrift_kN": 115,
+    "utnyttelse_tom_grube": 0.63,
+    "utnyttelse_fylt_over_toppen": null
+   },
+   {
+    "vann": "høyeste astronomiske tidevann",
+    "kote": 1.71,
+    "oppdrift_kN": 176,
+    "utnyttelse_tom_grube": 0.95,
+    "utnyttelse_fylt_over_toppen": 0.71
+   },
+   {
+    "vann": "med værtillegg",
+    "kote": 2.11,
+    "oppdrift_kN": 210,
+    "utnyttelse_tom_grube": 1.14,
+    "utnyttelse_fylt_over_toppen": 0.78
+   },
+   {
+    "vann": "dimensjonerende",
+    "kote": 3.2,
+    "oppdrift_kN": 304,
+    "utnyttelse_tom_grube": 1.64,
+    "utnyttelse_fylt_over_toppen": 0.93
+   }
+  ],
+  "tom_grube_holder_til_kote": 1.81,
+  "_om": "Gruben støpt, plata ikke. Oppdrift på underkant −0,35 mot egenvekten av bunnen og veggene til +1,00 (faktor 0,9). Står vannet over toppen av veggene, fylles gruben, og vannet inne regnes med. Spunten og friksjon er ikke regnet med."
+ },
+ "b1_heisgrube": {
+  "reserve": "Gjelder bare reserven (lensing av spuntkassen i 2–4 uker).",
+  "avstand_fra_senter_kassen_m": {
+   "Fjordgata 32, ytterside mur": 4.3,
+   "Fjordgata 32, 3 m inn under bygget": 7.7,
+   "Fjordgata 28, ytterside mur": 13.9,
+   "Fjordgata 28, 3 m inn under bygget": 16.9
+  },
+  "avstand_fra_spuntveggen_m": {
+   "Fjordgata 32, ytterside mur": 2.6,
+   "Fjordgata 32, 3 m inn under bygget": 5.9,
+   "Fjordgata 28, ytterside mur": 12.1,
+   "Fjordgata 28, 3 m inn under bygget": 15.1
+  },
+  "varianter": [
+   {
+    "tilfelle": "ikke tett, hode mot kassens topp",
+    "rand_v": 21.6,
+    "hode_i_kassen_m": 1.55,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 1.04,
+     "Fjordgata 32, 3 m inn under bygget": 0.71,
+     "Fjordgata 28, ytterside mur": 0.39,
+     "Fjordgata 28, 3 m inn under bygget": 0.31
+    }
+   },
+   {
+    "tilfelle": "ikke tett, hode mot middelvann",
+    "rand_v": 21.6,
+    "hode_i_kassen_m": 0.42,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.28,
+     "Fjordgata 32, 3 m inn under bygget": 0.19,
+     "Fjordgata 28, ytterside mur": 0.11,
+     "Fjordgata 28, 3 m inn under bygget": 0.09
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 0.1,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.013,
+     "Fjordgata 32, 3 m inn under bygget": 0.009,
+     "Fjordgata 28, ytterside mur": 0.005,
+     "Fjordgata 28, 3 m inn under bygget": 0.004
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 0.1,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.001,
+     "Fjordgata 32, 3 m inn under bygget": 0.001,
+     "Fjordgata 28, ytterside mur": 0.0,
+     "Fjordgata 28, 3 m inn under bygget": 0.0
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 0.5,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.065,
+     "Fjordgata 32, 3 m inn under bygget": 0.044,
+     "Fjordgata 28, ytterside mur": 0.024,
+     "Fjordgata 28, 3 m inn under bygget": 0.019
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 0.5,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.006,
+     "Fjordgata 32, 3 m inn under bygget": 0.004,
+     "Fjordgata 28, ytterside mur": 0.002,
+     "Fjordgata 28, 3 m inn under bygget": 0.002
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 2.0,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.258,
+     "Fjordgata 32, 3 m inn under bygget": 0.175,
+     "Fjordgata 28, ytterside mur": 0.098,
+     "Fjordgata 28, 3 m inn under bygget": 0.077
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 21.6,
+    "lekkasje_l_s": 2.0,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.026,
+     "Fjordgata 32, 3 m inn under bygget": 0.017,
+     "Fjordgata 28, ytterside mur": 0.01,
+     "Fjordgata 28, 3 m inn under bygget": 0.008
+    }
+   },
+   {
+    "tilfelle": "ikke tett, hode mot kassens topp",
+    "rand_v": 32.2,
+    "hode_i_kassen_m": 1.55,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 1.15,
+     "Fjordgata 32, 3 m inn under bygget": 0.87,
+     "Fjordgata 28, ytterside mur": 0.59,
+     "Fjordgata 28, 3 m inn under bygget": 0.5
+    }
+   },
+   {
+    "tilfelle": "ikke tett, hode mot middelvann",
+    "rand_v": 32.2,
+    "hode_i_kassen_m": 0.42,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.31,
+     "Fjordgata 32, 3 m inn under bygget": 0.24,
+     "Fjordgata 28, ytterside mur": 0.16,
+     "Fjordgata 28, 3 m inn under bygget": 0.14
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 0.1,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.018,
+     "Fjordgata 32, 3 m inn under bygget": 0.014,
+     "Fjordgata 28, ytterside mur": 0.009,
+     "Fjordgata 28, 3 m inn under bygget": 0.008
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 0.1,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.002,
+     "Fjordgata 32, 3 m inn under bygget": 0.001,
+     "Fjordgata 28, ytterside mur": 0.001,
+     "Fjordgata 28, 3 m inn under bygget": 0.001
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 0.5,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.091,
+     "Fjordgata 32, 3 m inn under bygget": 0.069,
+     "Fjordgata 28, ytterside mur": 0.047,
+     "Fjordgata 28, 3 m inn under bygget": 0.04
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 0.5,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.009,
+     "Fjordgata 32, 3 m inn under bygget": 0.007,
+     "Fjordgata 28, ytterside mur": 0.005,
+     "Fjordgata 28, 3 m inn under bygget": 0.004
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 2.0,
+    "k_m_s": 0.001,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.365,
+     "Fjordgata 32, 3 m inn under bygget": 0.277,
+     "Fjordgata 28, ytterside mur": 0.187,
+     "Fjordgata 28, 3 m inn under bygget": 0.159
+    }
+   },
+   {
+    "tilfelle": "tett",
+    "rand_v": 32.2,
+    "lekkasje_l_s": 2.0,
+    "k_m_s": 0.01,
+    "senking_m": {
+     "Fjordgata 32, ytterside mur": 0.036,
+     "Fjordgata 32, 3 m inn under bygget": 0.028,
+     "Fjordgata 28, ytterside mur": 0.019,
+     "Fjordgata 28, 3 m inn under bygget": 0.016
+    }
+   }
+  ],
+  "tid_til_stasjonaer_t": {
+   "k 0.001, Sy 0.1": 10.0,
+   "k 0.001, Sy 0.25": 25.1,
+   "k 0.03, Sy 0.1": 0.3,
+   "k 0.03, Sy 0.25": 0.8
+  }
+ },
+ "b2_gropa_og_groefter": {
+  "varianter": [
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.1,
+    "andel_av_senkingen": {
+     "1 m": 0.97,
+     "3 m": 0.92,
+     "10 m": 0.73,
+     "20 m": 0.5
+    }
+   },
+   {
+    "k_m_s": 0.001,
+    "Sy": 0.25,
+    "andel_av_senkingen": {
+     "1 m": 0.96,
+     "3 m": 0.87,
+     "10 m": 0.59,
+     "20 m": 0.28
+    }
+   },
+   {
+    "k_m_s": 0.003,
+    "Sy": 0.1,
+    "andel_av_senkingen": {
+     "1 m": 0.98,
+     "3 m": 0.95,
+     "10 m": 0.84,
+     "20 m": 0.69
+    }
+   },
+   {
+    "k_m_s": 0.003,
+    "Sy": 0.25,
+    "andel_av_senkingen": {
+     "1 m": 0.98,
+     "3 m": 0.93,
+     "10 m": 0.76,
+     "20 m": 0.53
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.1,
+    "andel_av_senkingen": {
+     "1 m": 0.99,
+     "3 m": 0.97,
+     "10 m": 0.91,
+     "20 m": 0.83
+    }
+   },
+   {
+    "k_m_s": 0.01,
+    "Sy": 0.25,
+    "andel_av_senkingen": {
+     "1 m": 0.99,
+     "3 m": 0.96,
+     "10 m": 0.86,
+     "20 m": 0.73
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.1,
+    "andel_av_senkingen": {
+     "1 m": 1.0,
+     "3 m": 0.99,
+     "10 m": 0.95,
+     "20 m": 0.9
+    }
+   },
+   {
+    "k_m_s": 0.03,
+    "Sy": 0.25,
+    "andel_av_senkingen": {
+     "1 m": 0.99,
+     "3 m": 0.98,
+     "10 m": 0.92,
+     "20 m": 0.84
+    }
+   }
+  ],
+  "laveste_nivaa_ved_lensing": {
+   "gropa": 0.65,
+   "groefter": -0.1
+  },
+  "naturlig_minimum_minst_dypt": -0.24
+ },
+ "b3_setning_naboer": {
+  "setning_mm": {
+   "ikke tett, hode mot kassens topp": [
+    1.5,
+    12.5
+   ],
+   "ikke tett, hode mot middelvann": [
+    0.4,
+    3.4
+   ],
+   "tett": [
+    0.0,
+    4.0
+   ]
+  },
+  "tett_lekkasje_under_0_5_l_s": {
+   "senking_m": 0.091,
+   "setning_maks_mm": 1.0
+  },
+  "reserve": "Gjelder bare reserven. I grunnlaget lenses det aldri under det naturlige minimumet, og det blir ingen setning av betydning.",
+  "_om": "Ved muren mot Fjordgata 32, over begge randene, alle hodetilfellene og lekkasjene opp til 2 l/s, 2–4 uker, cv 1–10, M 1–5 MPa."
+ },
+ "c_lensevann": {
+  "fast_ovre_rate_l_s": 15.0,
+  "sedimentering": {
+   "partikler": {
+    "fin sand 0,06 mm": {
+     "synkehastighet_m_t": 8.86,
+     "areal_m2": {
+      "10 l/s": 4.1,
+      "15 l/s": 6.1,
+      "30 l/s": 12.2,
+      "50 l/s": 20.3
+     }
+    },
+    "grov silt 0,02 mm": {
+     "synkehastighet_m_t": 0.98,
+     "areal_m2": {
+      "10 l/s": 36.6,
+      "15 l/s": 54.9,
+      "30 l/s": 109.8,
+      "50 l/s": 182.9
+     }
+    },
+    "kull og koks 0,06 mm": {
+     "synkehastighet_m_t": 2.06,
+     "areal_m2": {
+      "10 l/s": 17.4,
+      "15 l/s": 26.2,
+      "30 l/s": 52.3,
+      "50 l/s": 87.2
+     }
+    }
+   },
+   "dimensjonerende": "kull og koks 0,06 mm",
+   "areal_kreves_m2": 26.2,
+   "kull_synker_langsommere_faktor": 4.3
+  },
+  "gropa": {
+   "start_lensing_under": 0.96,
+   "per_tomming_m3": [
+    45,
+    110
+   ],
+   "porevann_under_bunnen_m3": [
+    7,
+    17
+   ],
+   "per_uke_snitt": [
+    5.6,
+    11.4
+   ],
+   "sum_bunnfasen_m3": [
+    1500.0,
+    12600.0
+   ],
+   "_om": "Per tømming: vannet under startnivået, porevannet i fyllet over lensenivået (Sy), og høyst én time med den faste raten."
+  },
+  "lav_grube": {
+   "per_lensing_m3": [
+    1,
+    1
+   ]
+  },
+  "heisgrube_kasse_reserve": {
+   "forste_tomming_m3": 18,
+   "fyllinger_over_toppen_per_uke": [
+    5.1,
+    11.0
+   ],
+   "lekkasje_sum_m3": [
+    121,
+    4838
+   ],
+   "lekkasjetest_stigning_m_t": {
+    "0.1 l/s": 0.03,
+    "0.5 l/s": 0.15,
+    "2 l/s": 0.61
+   },
+   "kasse_areal_m2": 11.9,
+   "_om": "Lekkasjetesten: pumpa stanses, og stigningen i kassen (åpent vann over hele kassens areal) gir lekkasjen. Ny tømming etter hver fylling over toppen gir ca. 18 m³, og regnes ikke som lekkasje."
+  }
+ },
+ "sammendrag": {
+  "lav_grube_start_lensing_under": 0.25,
+  "groefter_start_lensing_under": 0.0,
+  "gropa_fylles_hode_maks_m": [
+   0.2,
+   1.07
+  ],
+  "gropa_fylles_utvasking_uten_filter": [
+   0.66,
+   3.46
+  ],
+  "gropa_fylles_HYD_romvekt_16_maks": 1.73,
+  "filterlag_maks_m": {
+   "vær 0": 0.09,
+   "vær 0.4": 0.4
+  },
+  "hode_maks_m": {
+   "vær 0": 0.73,
+   "vær 0.4": 1.07
+  },
+  "aapen_groeft_i_lokal_maks": {
+   "vær 0": 1.45,
+   "vær 0.4": 2.15
+  },
+  "aapen_groeft_fylling_kreves_m": {
+   "vær 0": 1.43,
+   "vær 0.4": 2.38
+  },
+  "spuntfot": {
+   "-0.5": [
+    -2.92,
+    3.92,
+    {
+     "uten søyler": [
+      1.91,
+      10.7
+     ],
+     "uten søyler, nedre ramme": [
+      2.18,
+      18.2
+     ],
+     "søyle 300 kN": [
+      1.09,
+      86.6
+     ],
+     "søyle 620 kN": [
+      0.75,
+      168.0
+     ]
+    }
+   ],
+   "-1": [
+    -2.93,
+    3.93,
+    {
+     "uten søyler": [
+      1.68,
+      13.9
+     ],
+     "uten søyler, nedre ramme": [
+      1.99,
+      22.8
+     ],
+     "søyle 300 kN": [
+      0.96,
+      92.3
+     ],
+     "søyle 620 kN": [
+      0.66,
+      176.1
+     ]
+    }
+   ],
+   "-1.5": [
+    -2.93,
+    3.93,
+    {
+     "uten søyler": [
+      1.47,
+      15.3
+     ],
+     "uten søyler, nedre ramme": [
+      1.77,
+      24.7
+     ],
+     "søyle 300 kN": [
+      0.85,
+      94.6
+     ],
+     "søyle 620 kN": [
+      0.59,
+      179.1
+     ]
+    }
+   ],
+   "-2": [
+    -3.0,
+    4.0,
+    {
+     "uten søyler": [
+      1.35,
+      15.6
+     ],
+     "uten søyler, nedre ramme": [
+      1.61,
+      25.0
+     ],
+     "søyle 300 kN": [
+      0.8,
+      95.4
+     ],
+     "søyle 620 kN": [
+      0.57,
+      180.1
+     ]
+    }
+   ],
+   "-2.5": [
+    -3.5,
+    4.5,
+    {
+     "uten søyler": [
+      1.43,
+      17.2
+     ],
+     "uten søyler, nedre ramme": [
+      1.64,
+      26.1
+     ],
+     "søyle 300 kN": [
+      0.93,
+      100.1
+     ],
+     "søyle 620 kN": [
+      0.69,
+      188.3
+     ]
+    }
+   ],
+   "-3": [
+    -4.0,
+    5.0,
+    {
+     "uten søyler": [
+      1.55,
+      18.7
+     ],
+     "uten søyler, nedre ramme": [
+      1.73,
+      27.3
+     ],
+     "søyle 300 kN": [
+      1.07,
+      104.4
+     ],
+     "søyle 620 kN": [
+      0.81,
+      195.7
+     ]
+    }
+   ]
+  },
+  "grube_alene": 1.81,
+  "setning_mm": {
+   "ikke tett, hode mot kassens topp": [
+    1.5,
+    12.5
+   ],
+   "ikke tett, hode mot middelvann": [
+    0.4,
+    3.4
+   ],
+   "tett": [
+    0.0,
+    4.0
+   ]
+  },
+  "sedimentering_m2": 26.2
+ }
+}

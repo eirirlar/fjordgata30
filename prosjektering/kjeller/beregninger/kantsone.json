@@ -71,7 +71,7 @@
     }
   ],
   "stabilitet": {
-    "_om": "Før og etter, og alternativene for kanalkanten. Kantbjelke 1,0 m og plastring 1,5 m når ikke annet står. Fasene: «for» dagens bygg med faktisk bruk, «for_psi2» dagens bygg med samme vedvarende nyttelast som etter (Eurokode, ψ2), «drift» og «drift_psi2» etter ombyggingen. «i dag» har ingen plate, kantbjelke, plastring eller trapperom. «plata»: avlastningen fra varianten over. «laster»: endring i lasten på grunnen (v fra, v til, kPa; negativ er avlastning: lettfylling ca. −18 kPa per meter, peler som tar hele lasten forbi bruddlegemet −100, avkortet til null). «barriere_bunn»: spunt eller jordforbedret blokk langs kanten som glideflatene ikke kan gå gjennom, med underkant og bredde («barriere_bredde_m»). Den forutsettes forankret og sterk nok, og er ikke dimensjonert. «trapperom»: snitt gjennom trapperommet (v fra, v til, kPa ekstra, notat_heis.md). «motfylling»: stein på kanalbunnen. «fyll_phi»: friksjonsvinkelen i fyllet. «peler»: (v fra, v til, friksjon fra kote, spiss): lasten på plata i sonen går ned i pelene og ut i leira jevnt langs skaftet fra «friksjon fra kote» til spissen. Den delen av skaftet som ligger over glideflaten, gir sin del av lasten tilbake til bruddlegemet (revidert 2026-12-20, før: hele lasten fjernet).",
+    "_om": "Før og etter, og alternativene for kanalkanten. Kantbjelke 1,0 m og plastring 1,5 m når ikke annet står. Fasene: «for» dagens bygg med faktisk bruk, «for_psi2» dagens bygg med samme vedvarende nyttelast som etter (Eurokode, ψ2), «drift» og «drift_psi2» etter ombyggingen. «i dag» har ingen plate, kantbjelke, plastring eller trapperom. «plata»: avlastningen fra varianten over. «laster»: endring i lasten på grunnen (v fra, v til, kPa; negativ er avlastning: lettfylling ca. −18 kPa per meter, peler som tar hele lasten forbi bruddlegemet −100, avkortet til null). «barriere_bunn»: spunt eller jordforbedret blokk langs kanten som glideflatene ikke kan gå gjennom, med underkant og bredde («barriere_bredde_m»). Den forutsettes forankret og sterk nok, og er ikke dimensjonert. «trapperom»: snitt gjennom trapperommet (v fra, v til, kPa ekstra, notat_heis.md). «motfylling»: stein på kanalbunnen. «fyll_phi»: friksjonsvinkelen i fyllet. «peler»: (v fra, v til, friksjon fra kote, spiss): lasten på plata i sonen går ned i pelene og ut i leira jevnt langs skaftet fra «friksjon fra kote» til spissen. Den delen av skaftet som ligger over glideflaten, gir sin del av lasten tilbake til bruddlegemet (revidert 2026-12-20, før: hele lasten fjernet). «peleskjaer»: pelene som armering gjennom glideflatene (rader, antall per rad, Ø, vegg, korrosjon, fy, spiss og η per rad), samme modell som skraaning.json («globale_tiltak»).",
     "alternativer": [
       {
         "navn": "i dag, før ombyggingen",
@@ -375,25 +375,43 @@
           "fast"
         ],
         "plastring_m": 1.5
-      }
+      },
+      {"navn": "valgt: peler Ø406 i fire rader fra v 26,2, også armering", "leire": ["bløt", "middels", "fast"], "plastring_m": 1.5, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}},
+      {"navn": "trapperommet, valgt: peler Ø406 i fire rader", "trapperom": [24.12, 29.65, 21.2], "leire": ["bløt", "middels", "fast"], "plastring_m": 1.5, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}},
+      {"navn": "trapperommet, kassen på pelesonen, stripen på grunnen", "trapperom": [25.8, 29.65, 27.05], "laster": [[24.12, 25.4, 11.22]], "leire": ["bløt", "middels", "fast"], "plastring_m": 1.5, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}},
+      {"navn": "trapperommet, kassen på pelesonen, stripen i pelene", "trapperom": [25.8, 29.65, 27.05], "leire": ["bløt", "middels", "fast"], "plastring_m": 1.5, "peler": [[25.8, 32.2, -5.0, -22.5]], "peleskjaer": {"v_rader": [26.2, 28.0, 29.85, 31.7], "antall_per_rad": [15, 15, 15, 15], "bredde_m": 17.4, "D_m": 0.406, "t_mm": 12.5, "korrosjon_mm": 2.0, "fy_MPa": 355.0, "spiss": -22.5, "eta": [0.22, 0.2, 0.176, 0.176]}}
     ]
   },
+  "kontroll_mot_forrige": {
+    "alternativ": "b1 peler under plata, siste 4 m",
+    "celler": {
+      "drift_psi2, middels, fyll -0.5": {"foran": 1.951, "under_lokalt": 2.811, "under": 1.429},
+      "drift_psi2, middels, fyll -1.5": {"foran": 1.808, "under_lokalt": 1.966, "under": 1.408},
+      "drift_psi2, middels, fyll -3.0": {"foran": 1.798, "under_lokalt": 1.638, "under": 1.359},
+      "drift_psi2, bløt, fyll -3.0": {"foran": 1.798, "under_lokalt": 1.418}
+    },
+    "kilde": "FS fra kjøringen 2026-12-20 før stabiliteten ved kanten ble lagt over på alternative_model i kjeller_skraaning.py (notat_fundamenter_kanal.md, tabellene). Avviket skrives i kantsone_resultat.json («kontroll_mot_forrige») og skal være 0."
+  },
   "peler": {
-    "sone_m": 4.0,
+    "sone_m": 6.4,
     "bredde_m": 17.4,
     "G": 1.35,
     "Q": 1.5,
-    "tillegg_trapperom_kN": 250.0,
+    "tillegg_trapperom_kN": 798.0,
     "fyll_bunn": -1.5,
     "su_topp_kPa": 20.0,
     "su_okning_kPa_per_m": 1.5,
     "friksjon_fra_kote": -5.0,
-    "spiss_kote": -16.5,
+    "spiss_kote": -22.5,
     "alfa": 0.6,
-    "diameter_m": 0.273,
+    "diameter_m": 0.406,
     "motstandsfaktor": 1.5,
-    "lengde_fra_plata_m": 16.5,
-    "kilde": "Overslag (AN120). Pelene tar lasten fra plata i de siste 4 m mot kanalen (sone_m, hele bredden 17,4 m) ned forbi bruddlegemet. Lasten er bruddgrense 6.10a med egenvekt etter ombyggingen og dimensjonerende nyttelast i landkaret (laster_resultat.json), og ca. 250 kN fra den delen av trapperommet som ligger i sonen (v 28,2–29,65, 21,2 kPa ekstra over 5,8 m, faktor 1,35). Friksjonspeler, stålrør Ø273, i middels leire (su 20 + 1,5 kPa/m fra laggrensen −1,5, skraaning.json), med friksjon bare under −5 (under de lokale glideflatene), α 0,6 og motstandsfaktor 1,5. Spiss på −16,5 (ingen berg til −15,7, R1903). Spissmotstand og friksjon i fyllet er ikke regnet med. Antall og lengde regnes for hver leirvariant (su fra skraaning.json): antall med spiss på −16,5, og lengden som trengs for 44 peler.",
+    "lengde_fra_plata_m": 22.5,
+    "antall_valgt": 60,
+    "rader_v": [26.2, 28.0, 29.85, 31.7],
+    "per_rad": 15,
+    "kilde_valgt": "Revidert 2026-12-20 etter den globale stabiliteten under karet (notat_glidning.md, «Tiltak for de dype glideflatene»): pelene er også armering gjennom de dype glideflatene. 60 stålrør Ø406×12,5 i fire rader à 15 (v 26,2, 28,0, 29,85 og 31,7, ca. 1,85 m mellom radene og ca. 1,16 m langs kanten), spiss −22,5, sonen fra v 25,8 til kanten (6,4 m). Antallet styres av armeringen, ikke av lasten (AN128–AN130). Trapperommet: kassen fra fugen ved v 25,4 hviler på pelesonen (AN140), 682 kN karakteristisk. Tillegget er 1,35 av lasten over de 3,7 kPa som er smurt ut i landkaret: ca. 798 kN (trappegang_resultat.json, fuge.etter_kontrollen, last_paa_pelene.samme_basis_som_pelenotatet_kN). Før 2026-12-20 (samkjøringen etter trapperommet): 3,85 × 5,76 × 21,2 × 1,35 ≈ 635 kN.",
+    "kilde": "Overslag (AN126, AN128). Pelene tar lasten fra plata i de siste 6,4 m mot kanalen (sone_m, hele bredden 17,4 m) ned forbi bruddlegemet. Lasten er bruddgrense 6.10a med egenvekt etter ombyggingen og dimensjonerende nyttelast i landkaret (laster_resultat.json), og tillegget fra trapperommet (kilde_valgt). Friksjonspeler, stålrør, i leira (su fra skraaning.json for hver leirvariant), med friksjon bare under −5 (under de lokale glideflatene), α 0,6 og motstandsfaktor 1,5. Spissmotstand og friksjon i fyllet er ikke regnet med. Antall for lasten og lengden for samme antall regnes for hver leirvariant, og det valgte antallet (antall_valgt) styres av armeringen.",
     "leire": {
       "bløt": [
         10.0,
@@ -410,13 +428,33 @@
     },
     "sideveis": {
       "forskyvning_jord_mm": 20.0,
-      "kilde": "Overslag (AN126): jorda over glideflaten beveger seg mot kanalen før brudd. Pelene får sideveis last fra jorda over −5 (fyll og øvre leire). Brinch Hansen-type grense for passivt trykk mot pel i friksjonsjord: p_u ≈ K_q · γ′ · z · D med K_q ca. 3 tan²(45 + φ/2) for φ 30°, og for leire 9 su D. Innspent pelehode."
+      "kilde": "Overslag (AN126): jorda over glideflaten beveger seg mot kanalen før brudd. Pelene får sideveis last fra jorda over −5 (fyll og øvre leire). Brinch Hansen-type grense for passivt trykk mot pel i friksjonsjord: p_u ≈ K_q · γ′ · z · D med K_q ca. 3 tan²(45 + φ/2) for φ 30°, og for leire 9 su D. Innspent pelehode.",
+      "kote_pelehode": 0.0,
+      "terreng_kote": 0.2,
+      "spiss_kote": -22.5,
+      "elementlengde_m": 0.2,
+      "fyll_bunn": -1.5,
+      "fyll_phi": 30.0,
+      "gamma_marked_kN_m3": 9.0,
+      "n_h_kN_m3": 5000.0,
+      "korrosjon_mm": 2.0,
+      "overgang_m": 0.5,
+      "glideflate_koter": [-3.0, -8.0, -12.0],
+      "forskyvning_mm": [10.0, 20.0, 50.0],
+      "armering_forskyvning_mm": 20.0,
+      "hode": ["fast", "med_jorda", "ledd", "ledd_med_jorda"],
+      "leire": {
+        "bløt": {"su": [10.0, 1.0], "eps50": 0.02},
+        "middels": {"su": [20.0, 1.5], "eps50": 0.01},
+        "fast": {"su": [30.0, 2.0], "eps50": 0.005}
+      },
+      "kilde_py": "Sideveis last fra jord i bevegelse (AN131): pelen er en bjelke på ikke-lineære fjærer, og jorda over glideflaten forskyves mot kanalen. Leire etter Matlock (bløt leire, statisk last), ε50 0,02 / 0,01 / 0,005 for bløt, middels og fast (vanlige verdier). Fyll etter Broms med p_u = 3 Kp γ′ z D og startstivhet n_h z, n_h 5 MN/m³ (løs til middels fast sand under vann, vanlig verdi). γ′ 9 kN/m³ hele veien (på den sikre siden for fyllet over vann). Korrosjon 2 mm på veggen (AN132). Pelehodet er holdt mot rotasjon i plata: «fast» = plata holder hodet (strengest for momentet ved hodet), «med_jorda» = hodet følger jorda. Glideflatene: −3 (lokal ved kanten, i fyllet og øverst i leira), −8 og −12 (de dype glideflatene, skraaning_tiltak_resultat.json)."
     },
     "negativ_friksjon": {
       "beta": 0.25,
       "kilde": "Fyllet og den øvre leira setter seg under lasten i landkaret og drar pelene ned over fyllet og ned til ca. −5 (over friksjonssonen). Negativ friksjon β σ′v med β 0,25 (vanlig verdi for leire og silt, AN126)."
     },
-    "vegg_mm": 10.0,
+    "vegg_mm": 12.5,
     "fy_MPa": 355.0
   }
 }

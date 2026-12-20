@@ -225,7 +225,7 @@ Oppdrift er utnyttelsen ved +3,35 med 2 etasjer. Uten vektveggene og uten tiltak
 
 **Forbehold:**
 - **Søyleposisjonene er ikke målt nøyaktig** (de måles i naboprosjektet). Etter IFC og oppmålingen står søylene C-4a, C-6, C-7 og C-8 i veggen i akse C (0,01–0,03 m fra senterlinja), og C-4b står 0,16 m fra den. De støpes inn i veggen, eller veggen brytes rundt dem. Konklusjonen endres ikke, fordi plata bærer søylene. Står en søyle i heisrommet, må heisen og veggene rundt vurderes på nytt.
-- **Trapperommet mot nordøst** (V-04) er ikke med i V-03 og er ikke regnet her. Det er en lett kasse med bevegelsesfuge mot karet, og den står på plata i landkaret med 792 kN (`notat_heis.md`, avsnittet «Trappegangen mot nordøst»). Vekten står i landkaret (`beregninger.md` § 10) og er ikke med i glidningen av karet. Det er på den sikre siden.
+- **Trapperommet mot nordøst** (V-04) er ikke med i V-03 og er ikke regnet her. Det er en lett kasse med bevegelsesfuge mot karet, og den står på plata i landkaret med 792 kN (hele trapperommet fra v 24,12. Tallet beholdes bevisst: kassen er 682 kN og stripen ca. 110 kN som en del av karet, så summen er den samme, og det skal ikke rettes til 682; `notat_heis.md`, avsnittet «Trappegangen mot nordøst»). Vekten står i landkaret (`beregninger.md` § 10) og er ikke med i glidningen av karet. Det er på den sikre siden.
 - **Marginene** gjelder glidningen og vektene i `notat_glidning.md` slik de er nå. Endres noe av det, regnes variantene på nytt med `kjeller_delevegger.py`.
 - Ytterveggene er kontrollert grovt, uten rissvidde. Stålspenningen i sydveggen er ca. 140–180 MPa i bruk. RIB kontrollerer rissvidden i den vanntette veggen.
 

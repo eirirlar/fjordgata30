@@ -25,7 +25,7 @@ Delevegger av betong inne i kjelleren (ISY 05.9) og delevegg i lengderetningen (
 - Alternativene, konsekvensene og begrunnelsen står i `../notat_fundamentering.md`, avsnittet «Alternativer og valg».
 - **Mot dekket:** veggene trenger ikke kiles mot dekket for bæring, unntatt heissjakta, som går videre opp. Om fugen mot dekket må være tett av hensyn til brann, avgjør brannrådgiveren. Kildene i grunnlaget sier ingenting om det.
 - **Søylene i akse C** står i veggen etter IFC og oppmålingen. De støpes inn i veggen, eller veggen brytes rundt dem. Avgjøres når søyleposisjonene er målt.
-- **Betong:** samme resept som plata, B45 M40 Cl 0,10, i stedet for C25/30 XC1 (05.9) og Cl 1,0 (05.17). Én resept forenkler leveransen og fjerner motstriden i B5 (beregninger § 6).
+- **Betong:** samme resept som plata, B45 MF40 Cl 0,10, i stedet for C25/30 XC1 (05.9) og Cl 1,0 (05.17). Én resept forenkler leveransen og fjerner motstriden i B5 (beregninger § 6).
 - **Tykkelse:** 250 mm (ISY). E-16 tegner 200 mm.
 - **«Langvegger mot nord og sør»** i ISY 05.9 er feil. Langveggene vender mot øst og vest (S11, A7).
 

@@ -75,24 +75,24 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.18 [x]` Søyler som går dypere enn ca. +0,6
   - `T197.19 [x]` Plate som såle i stedet for punktfundamentene i ISY
   - `T197.20 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
-  - `T197.21 [~]` Heistype og heisgrube
-  - `T197.22 [ ]` Plan for midlertidig oppstempling og rekkefølge
+  - `T197.21 [x]` Heistype og heisgrube
+  - `T197.22 [x]` Plan for midlertidig oppstempling og rekkefølge
   - `T197.23 [x]` Dimensjonering av understøpingen av sydveggen og langveggene
   - `T197.24 [x]` Skal deleveggene regnes som bærende?
   - `T197.25 [x]` Langsgående tømmerstokker
   - `T197.26 [x]` Tilstanden til fundamentene
   - `T197.27 [x]` Permeabilitet og grunnvann i gropa
   - `T197.28 [x]` Fot på natursteinsmuren og langveggene
-  - `T197.29 [ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
-  - `T197.30 [ ]` Påslipp av lensevann
+  - `T197.29 [x]` Grunnbrudd og senking av grunnvannet mot nabobyggene
+  - `T197.30 [x]` Påslipp av lensevann
   - `T197.31 [x]` Sprinklerledningen inn til bygget
   - `T197.32 [x]` Avløp, sluk og tilbakeslag
   - `T197.33 [x]` El-inntak
   - `T197.34 [x]` Vann inn til bygget
   - `T197.35 [x]` Fjernvarme
   - `T197.36 [ ]` Byantikvarens skriftlige tilbakemelding om de tverrgående stokkene
-  - `T197.37 [ ]` Søknad om dispensasjon fra kravet om radonsperre
-  - `T197.38 [ ]` Rettinger i ISY-beskrivelsen
+  - `T197.37 [x]` Søknad om dispensasjon fra kravet om radonsperre
+  - `T197.38 [x]` Rettinger i ISY-beskrivelsen
   - `T197.39 [x]` Margin for havstigning fram mot 2100
   - `T197.40 [x]` Grunnforhold fra eksisterende kilder
   - `T197.41 [~]` Arbeidsinstruks for prøvehullet ved Fjordgata/Fjordgata 28 (engelsk, til Ain og Marko)
@@ -130,28 +130,33 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.73 [x]` Kravene i TEK17 til heis og kabinstørrelse, og om plattformheis er nok
   - `T197.74 [x]` Plassering av prøvehullet for grunnundersøkelsen
   - `T197.75 [x]` Kan prøvehullet gi kunnskap om arkeologien? (research)
-  - `T197.76 [ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
+  - `T197.76 [x]` Snittegninger til forslaget til Riksantikvaren om videre graving
   - `T197.77 [x]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
   - `T197.78 [x]` Loggføre bildene av fundamentene i rad 5 fra 14.12
-  - `T197.79 [ ]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
+  - `T197.79 [x]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
   - `T197.80 [x]` Understøpingen av sydveggen i fasen der bermen tas bort
   - `T197.81 [x]` Kantsonen i plata mot kanalen: lastvei, skjær og forankring
   - `T197.82 [x]` Deleveggene som ballast: hva det innebærer, og hva som skal til for å slippe
   - `T197.83 [x]` Trafikklasten fra Fjordgata på sydveggen: 10 eller 20 kPa
-  - `T197.84 [ ]` Global stabilitet under karet: tiltak for de dype glideflatene
-  - `T197.85 [ ]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
-  - `T197.86 [ ]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
-  - `T197.87 [ ]` Målinger og prøver utenom trykksonderingen
+  - `T197.84 [~]` Global stabilitet under karet: tiltak for de dype glideflatene
+  - `T197.85 [x]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
+  - `T197.86 [~]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
+  - `T197.87 [~]` Målinger og prøver utenom trykksonderingen
   - `T197.88 [ ]` Standardene med nasjonale tillegg: kombinasjonsfaktoren for trafikk og materialfaktoren for stabilitet
-  - `T197.89 [ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet
+  - `T197.89 [ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet (sendes når kjellerplanen er ferdig)
+  - `T197.90 [ ]` Karet på peler: følger for plata, tennene, oppdriften og setningene
+  - `T197.91 [ ]` Kantbjelken og plastringen: stabiliteten for åpen seksjon
+  - `T197.92 [ ]` Plata i landkaret ved overgangen til pelesonen: skjær og flyteledd
+  - `T197.93 [ ]` Søylene i akse 2 og 3: setningsforskjellen brygga tåler
+  - `T197.94 [ ]` Oppstemplingen: vippepunktene regnes om etter prøvehullet (venter på prøvehullene)
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
-- `T207 [~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
+- `T207 [x]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
 - `T208 [~]` Kontrollplaner for uavhengig kontroll
   - `T208.01 [x]` Kontrollplan – konstruksjonssikkerhet
   - `T208.02 [x]` Kontrollplan – geoteknikk
   - `T208.03 [x]` Kontrollplan – brannsikkerhet
-  - `T208.04 [ ]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
+  - `T208.04 [x]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
 - `T209 [ ]` Roller i byggesaken: hvem prosjekterer, utfører og kontrollerer konstruksjon og geoteknikk
 - `T210 [~]` Hente gjennomføringsplan, søknadsskjema og status for rammetillatelsen fra SAAHA
 - `T211 [ ]` Aktivitetsoversikt per støtteordning – timer og fakturaer koblet til det som ble gjort
@@ -178,27 +183,27 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T214.09 [x]` Ny fordeling 19.12.2026: aktivitetsliste for timene til Stiftelsen UNI (låst 20.12.2026)
 - `T217 [x]` Gjennomføringsplan nummer 4 fra SAAHA: avskrift og sammenligning med notatet om kontroll, kontrollplanene og rollene
 - `T218 [x]` E-post til SAAHA om gjennomføringsplan nummer 4 og rammetillatelsen
-- `T219 [ ]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
-- `T220 [ ]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
-  - `T220.01 [ ]` Krav og disposisjon for mulighetsstudien
-  - `T220.02 [ ]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
-  - `T220.03 [ ]` Avfallsrapportene fra Franzefoss: avskrift og tabell
-  - `T220.04 [ ]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
-  - `T220.05 [ ]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
-  - `T220.06 [ ]` Bygningsdeler utenom tømmer: oversikt for ombruk
-  - `T220.07 [ ]` Fleksibilitet og flerbruk
-  - `T220.08 [ ]` Klimagass: metode
-  - `T220.09 [ ]` Klimagass: utslippsfaktorer
-  - `T220.10 [ ]` Klimagass: referansescenario
-  - `T220.11 [ ]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
-  - `T220.12 [ ]` Stokkene: klassifisering til ombruk
-  - `T220.13 [ ]` Avfall: bilder og rapporter sett sammen
-  - `T220.14 [ ]` Strategi for demontering, lagring og gjenbruk
-  - `T220.15 [ ]` Klimagass: mengder
-  - `T220.16 [ ]` Klimagass: beregning og kontroll
-  - `T220.17 [ ]` Mulighetsstudien: sammenstilling
-  - `T220.18 [ ]` Deling av funn med Byantikvaren og ombruksaktører
-  - `T220.19 [ ]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
+- `T219 [x]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
+- `T220 [~]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
+  - `T220.01 [x]` Krav og disposisjon for mulighetsstudien
+  - `T220.02 [x]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
+  - `T220.03 [x]` Avfallsrapportene fra Franzefoss: avskrift og tabell
+  - `T220.04 [~]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
+  - `T220.05 [x]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
+  - `T220.06 [x]` Bygningsdeler utenom tømmer: oversikt for ombruk
+  - `T220.07 [x]` Fleksibilitet og flerbruk
+  - `T220.08 [x]` Klimagass: metode
+  - `T220.09 [x]` Klimagass: utslippsfaktorer
+  - `T220.10 [x]` Klimagass: referansescenario
+  - `T220.11 [x]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
+  - `T220.12 [x]` Stokkene: klassifisering til ombruk
+  - `T220.13 [x]` Avfall: bilder og rapporter sett sammen
+  - `T220.14 [x]` Strategi for demontering, lagring og gjenbruk
+  - `T220.15 [x]` Klimagass: mengder
+  - `T220.16 [x]` Klimagass: beregning og kontroll
+  - `T220.17 [~]` Mulighetsstudien: sammenstilling
+  - `T220.18 [~]` Deling av funn med Byantikvaren og ombruksaktører
+  - `T220.19 [~]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
 
 ## Nye oppgaver
 
@@ -1564,6 +1569,8 @@ Søke støtte for konvertering fra el-oppvarming til fjernvarme (Lunera Energi) 
 
 **Kobling:** T146 (Riksantikvarens svar), T154 (befaring), T12 (IG-søknad), T143 (kjeller — arbeidsavgrensning), T197.21 (heisgruben: vanlig grubedybde i søknaden, A12).
 
+**Merknad 2026-12-20:** Tegningene til forslaget om videre graving er laget (K-403–K-405 i `prosjektering/kjeller/tegninger/`). De viser mindre graving ved veggene enn e-posten til Riksantikvaren 18.12: ikke under en linje 1:1 fra murfoten, og prøvehull 3 ikke dypere enn i dag. Heisgruben vises med begge dybder: lav grube er prosjektets løsning, og vanlig grube er det største inngrepet det søkes om (`prosjektering/kjeller/notat_heis.md`, «Alternativer og valg for heisen»). Prøveboringen i gruben utgår. Søknaden må si det som avviker fra e-posten 18.12 (hvor de gravde massene ligger, jernringen, avstanden til boreriggen; `prosjektering/kjeller/notat_bilder_grunn.md`). Rekkefølgen mot NIKU og fylkeskommunen står i `bakgrunn/2026-12-20_avklaringer_for_igangsetting.md` (R4). Nye forhold som kan trenge avklaring i samme søknad: peilerør, inklinometre og poretrykksmålere i grunnen, stang gjennom slammet i kanalen, peler gjennom massene, og avstiving av natursteinsmuren som tiltak (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, avsnitt 3.3).
+
 ---
 
 ### T154 `[x]` Befaring med Riksantikvaren i kjelleren
@@ -2791,6 +2798,25 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Kobling:** Erstatter T188. Avhengigheter: T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring av demontering), T153 (dispensasjon for graving), T154 (befaring med Riksantikvaren). T187 (håndskisse til SVG) vurderes på nytt i T197.06. Arbeidsmåten er den samme som i T193.
 
+**Status 2026-12-20 (femten åpne deloppgaver tatt samlet, autonomt etter byggherrens bestilling):**
+
+- **Global stabilitet er ikke løst.** Med grunnlagets anslag for middels leire når ingen av veiene som er regnet, kravet mot dype glideflater når leiras styrke leses slik trykksonderingen måler den. Kar på peler er prisgrunnlag fordi det krever minst av leira, og hele kjellerkonseptet er betinget av trykksonderingen. Tallene, veiene videre og grensene sonderingen leses mot, står øverst i `prosjektering/kjeller/notat_glidning.md`. Åpent punkt A13 i `prosjektering/kjeller/avklaringer.md`.
+- **Resten av grunnlaget er ikke bygd om for peler under karet.** Plata, tennene mot glidning og tegningene står som før. Følgene er egen deloppgave.
+- **Løst og kontrollert:** heisgruben (lav grube, vanlig grube som reserve), byggegropa og lensevannet, oppstempling og rekkefølge, trapperommet, radonsøknaden, rettingene i ISY-beskrivelsen, tegningene og bildenotatet til Riksantikvaren, kontrollplanen for geoteknikk, kontrollnotatet og avklaringene før igangsetting. Arbeidsbeskrivelsen for målingene er skrevet, men målingene er ikke utført.
+- **Kontrollen fant vesentlige feil i samtlige deloppgaver.** Rettelsene etter siste runde er ikke kontrollert på nytt; det står i hver løsning.
+- **Nye deloppgaver for det som ble stående uregnet:** følgene av kar på peler, åpen seksjon ved kantbjelken, plata ved overgangen til pelesonen, setningsforskjellen ved søylene i akse 2 og 3, og vippepunktene i oppstemplingen etter prøvehullet.
+
+**Venter på byggherren (samlet 2026-12-20):**
+
+- Bestille trykksonderingen og engasjere geotekniker, som også må gjøre elementberegningen av pelenes virkning.
+- Melde mulig funn til Riksantikvaren: jernring og jernstang på bildet `_115136` (`prosjektering/kjeller/notat_bilder_grunn.md`).
+- Rette det som avviker fra e-posten til Riksantikvaren 18.12, i neste underlag (hvor de gravde massene ligger, jernringen, avstanden til boreriggen, mindre graving ved veggene).
+- Samtykke fra naboene og avklaring med Riksantikvaren for peilerør, inklinometre og poretrykksmålere. Dette ligger på kritisk vei.
+- Ett mål fra taket til toppen av fundamentet 5-1 og bakken ved siden av (måling M2 i `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`).
+- Sende søknaden om unntak fra kravet om radonsperre gjennom ansvarlig søker; svaret må foreligge før plata støpes.
+- Skaffe standardene med nasjonalt tillegg.
+- Klarsignal til målingene, og bestilling av armeringsskanning, kjerneprøver, vibrasjonsfagperson og landmåler.
+
 ---
 
 ### T197.01 `[x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
@@ -3317,6 +3343,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
     - Plassering av vertikale skjøter og utsparinger for sluk. Det venter til fundamenteringen og rørføringene er avklart.
     - Rigg- og rekkefølgeplan. Den er ført som K-600 i lista og hører til anbudsgrunnlaget.
 - **Gjenstår for at tegningene er komplette** (tegningslista): K-306 heisgrube, K-307 endeparti av muren, K-308 trapperom og K-600 rigg og rekkefølge. De tegnes først når deloppgavene de avhenger av, er løst (avhengighetstabellen under T197).
+
+**Merknad 2026-12-20 (følger for tegningene etter at femten deloppgaver ble tatt samlet):** K-303 viser bare pelene ved kanalkanten, ikke pelene under karet, utvidelsen og stripen som prisgrunnlaget nå har (`prosjektering/kjeller/notat_glidning.md`). Heisgruben (K-306) tegnes med lav grube, og skjøtene i gruben i mengdene og i rettingslisten for ISY-beskrivelsen venter på den tegningen. Trapperommet (K-308) tegnes med fugen flyttet til foran første opptrinn, stagene mot oppdrift og den tette gjennomføringen (`prosjektering/kjeller/notat_heis.md`). Rigg og rekkefølge (K-600) følger feltene, utvekslingsbjelkene, forankringene og sørkanten i `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`. Pelene og alt som følger av dem, er betinget av trykksonderingen, så K-303 og platetegningene bør vente på den. Tegningene K-403–K-405 til Riksantikvaren er laget.
 
 ---
 
@@ -3903,7 +3931,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Merknad 2026-12-11 (fotokontrollen av murfoten):** bildene viser 0,75–1,15 m stein og jord over bunnen av gropa inntil tverrmuren, for det meste steinene langs foten (AN23). De kan brukes til å anslå steinmengden (i dag 5–15 m³) og til å kontrollere gravenivået ved muren (AN22). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
-### T197.21 `[~]` Heistype og heisgrube
+### T197.21 `[x]` Heistype og heisgrube
 
 **Spørsmål:** Hvilken heistype og grubedybde skal legges til grunn (tidligere D11)? Hva betyr valget for graving, oppdrift og plata, og kommer gruben i konflikt med søylen i akse C eller grøftene for tennene?
 
@@ -3999,9 +4027,43 @@ Tallet i AN10, mengdene og tegningene er ikke endret.
 
 **Berørte filer:** `prosjektering/kjeller/notat_heis.md` (ny), `prosjektering/kjeller/antakelser.md` (AN10), `prosjektering/kjeller/avklaringer.md` (D11, beslutningsloggen), `prosjektering/kjeller/kilder.md` (K140–K142, K157–K167), `prosjektering/kjeller/README.md` (notatene, kildene), `bakgrunn/lovverk/tek17_15-10_rom_og_sjakt_for_heis.md` (ny), `bakgrunn/lovverk/heisforskriften_4_28_29_krav_og_markedstilsyn.md` (ny)
 
+**Løst 2026-12-20.** Prosjektet har tatt de fem valgene som sto åpne for byggherren (S45). Grunnlaget beholder lav grube på 0,5 m. Vanlig grube på 1,2 m i en tett spuntkasse er reserven, med kravene fra beregningen av byggegropa. Den første utgaven samme dag valgte vanlig grube. Det ble endret etter kontrollen.
+
+**Kontrollen fant og fikk rettet (2026-12-20):** fire vesentlige funn fra geoteknikeren, og alle ble tatt inn. (1) Spunten var ikke knyttet til leira og ikke dimensjonert. Nå står det fot −2,9 til −4,0 (nåler 3,9–5,0 m), to rammer og at søylene må avlastes. (2) Det var ikke vist at kassen kan bygges inne i bygget. Fri høyde er ca. 3,1–3,4 m, så nålene får ikke plass i én lengde. Hindringer i fyllet, trekking av spunten og forgraving er nå beskrevet. (3) Undervannsstøp var ingen reserve når spunten stopper. Senkekasse og prefabrikkert grube er vurdert, og ingen av dem er en god reserve. (4) Fasen der gruben er støpt og plata ikke, manglet. Den finnes ikke med lav grube, som støpes i ett med plata. For reserven står kravene. Etter funnene er grubedybden vurdert på nytt, og valget er endret til lav grube. Småting: tyngdetetthetene er nå hentet med kilde fra `inndata.json`, og standarden for brannheis er omtalt generelt med forbehold. Scriptet er flyttet til `scripts/kjeller_heisgrube.py`. Følgende manglet i registeret og er tatt inn: ISY-rettingene post 39 og post 25, og T-01 linje 14. `notat_gravedybde_koter.md` linje 100 er kontrollert og stemmer med lav grube.
+
+**Resultat (kort, kilden gjelder):** `prosjektering/kjeller/notat_heis.md`, avsnittet «Alternativer og valg for heisen», og `prosjektering/kjeller/beregninger/heisgrube.json`.
+- Lav grube har bunn av utgravingen +0,35, ca. 3,2 m³ under bunnen av gropa. Bunnen er tørr med margin 62–100 % av tiden, så gruben graves som tennene. Den støpes i ett med plata.
+- Reserven har bunn −0,35, spunt 3,9–5,0 m, to rammer og avlastede søyler. Sikkerheten er 1,61–2,18 (0,57–1,09 med søylelasten på). Naboen ca. 2,6 m unna får opptil 12,5 mm setning hvis kassen ikke er tett.
+- Kotene, graveplanen og lastene endres ikke.
+
+**Alternativer og valg:**
+- Grubedybden: lav grube på 0,5 m i grunnlaget og vanlig grube på 1,2 m i spuntkasse som reserve. Senkekasse er vurdert. Vanlig grube er den vanskeligste enkeltoperasjonen i kjelleren, og det finnes ingen god reserve for stein og tømmer i fyllet. Hindrene er knyttet til vernet (notatet, valg 1).
+- Byggemetoden: lav grube graves og støpes tørt i tidevannsvinduet, i ett med plata. Prefabrikkert grube er forkastet (valg 2).
+- Dispensasjonssøknaden viser vanlig grube med hele inngrepet, og lav grube som prosjektets løsning hvis inngrepet ikke tillates. Prøveboringen i gruben utgår (valg 3).
+- Kommunen får vilkåret i TEK17 § 15-11 annet ledd dokumentert etter svaret fra Riksantikvaren, før søknaden om igangsetting. DiBK spørres ikke (valg 4).
+- Vanlig personheis, ikke brannheis eller evakueringsheis. Sjakta regnes som sprinklet, og gruben får en pumpesump uten sluk (valg 5).
+
+**Filer:**
+- `prosjektering/kjeller/notat_heis.md`: bare heisdelene.
+- `scripts/kjeller_heisgrube.py` (ny).
+- `prosjektering/kjeller/beregninger/heisgrube.json` (ny).
+- `temp/T197.21/register.md`: AN10, AN150–AN153, A12, beslutningsloggen, K186, følgeendringene og hva planen for midlertidig oppstempling må vite.
+
+**Forbehold:**
+- Andelene tørr tid bygger på modellen for grunnvannet, med antatt permeabilitet.
+- Lav grube er bare lovlig hvis kommunen godtar at sikkerhetsrommet «ikke er mulig». Det avhenger av svaret fra Riksantikvaren.
+- Brannrådgiveren har ikke bekreftet AN150.
+- Det er ikke vurdert om kommunen vil gi unntak etter plan- og bygningsloven § 31-4 hvis begge løsningene faller.
+
+**Venter på byggherren:** underlaget til myndighetene (S46) skal vise vanlig grube med hele inngrepet og lav grube som prosjektets løsning. Etter svaret fra Riksantikvaren tas vilkåret opp med kommunen.
+
+**Agenter:** 1 implementer, 1 reviewer (geotekniker) og 2 checkere (felles for byggegrop og heisgrube). Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 2. Den reviderte teksten er kontrollert i runde 2 av revieweren og én checker, uten vesentlige funn. Én småting ble rettet: graving med vegger for lav grube på 0,5 m er 4,2 m³, ikke 3,8 m³.
+
+**Tidsbruk:** 13:40–13:49 og 14:30–14:37 (målt med `date`), ca. 16 min.
+
 ---
 
-### T197.22 `[ ]` Plan for midlertidig oppstempling og rekkefølge
+### T197.22 `[x]` Plan for midlertidig oppstempling og rekkefølge
 
 **Spørsmål:** Hvordan stemples bygget opp mens det graves 1–3 m under dagens fundamenter? Plan for stempler, stempelfundamenter på bunnen av gropa, eventuell utveksling på dekket, og rekkefølgen for graving og støp.
 
@@ -4026,6 +4088,67 @@ Tallet i AN10, mengdene og tegningene er ikke endret.
 **Merknad 2026-12-09 (Kristians mål):** de 20 målte søylene i akse 9–6 står på fundamenter over bunn grop. Alle fundamentene brytes ut, så alle 20 søylene må stå på stempel mens det graves og støpes under dem. Det samme gjelder søylene langs murlinja og i E–G. Det bekrefter forutsetningen om at alle søyler stemples opp (`prosjektering/kjeller/notat_soyler_dybde.md`, avsnittet «Kristians mål»).
 
 **Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet. Kristians mål (07.12) viser at alle søylene i akse 9–6 må stemples (`notat_soyler_dybde.md`).
+
+**Løst 2026-12-20.** Prosjektet har laget en komplett plan for oppstemplingen og rekkefølgen for kjellerarbeidet i `beskrivelse/G-02_midlertidig_sikring.md`, regnet med `scripts/kjeller_oppstempling.py`. Søylene henges av på bjelkepar under dragerne felt for felt, og plata støpes i felt fra tverrmuren mot Fjordgata. Pelefasen er betinget av trykksonderingen, og planen virker både med og uten peler under karet.
+
+**Kontrollen fant og fikk rettet (2026-12-20, to runder):**
+- *Runde 1:*
+  - **Putene:** de er regnet med romvekt under vann, og feltgrensene er flyttet så grøfta står minst ca. 1,8 m fra putene. Gamle fundamenter som fortsatt bærer, får forbaute korte grøfter (B-8), og kanten trekkes rundt F-8.
+  - **B2, B1 og bermen:** bjelkene krager ut fra plata i forrige felt og trenger ingen puter. Søylene i akse 9 står på fundamentene mens B1 graves, og henger deretter i utkragede bjelker fra B1.
+  - **Nedbøyningen:** bjelkene er dimensjonert for høyst 1/500 av søyleavstanden (ca. 7 mm), og høyden måles mot forventet nedbøyning.
+  - **Lastoverføringen:** jekk med lastcelle ved hver søyle, og søylen festes til drageren før den kappes.
+  - **Kontraktskrav** for lasten i etasjene over, 30 MPa og toppen av tverrmuren.
+  - **Mengdene** med bjelkeliste, flyttinger og løfteutstyr.
+  - **Alternativene** med og uten peler under karet.
+- *Runde 2:*
+  - **Strekkforankringen er dimensjonert:** innstøpte ankerstag (M24 8.8 med ankerplate) i stedet for limte stag, og ingenting bores. Ankeret for B2 er flyttet til 0,6 m fra skjøten. Oppløft under vann, bæreevnen under vippepunktene og hva skjøtene må overføre er regnet med og uten samvirke. B3 utkraget fra B4 er regnet (ca. 1 460 kN).
+  - **Kanten av B1 ved tann 3:** plata er regnet utkraget over sonen innenfor 1:1 fra grøfta. Bermen holder også uten jorda i sonen, så lengdene på 2,1 m står. Regelen om 1,5 m gjelder grøftene ved B3- og B2-kanten, der jorda under plata må bli stående.
+  - **Sørkanten av B1 er dimensjonert:** stendere med planker, stivere mot B2 og innbinding 0,8 m.
+  - **Småting:** skjøten i type K er dimensjonert for momentet der den står. Varselgrensen er målt som avvik fra forventet. Feltgrensa for B1 er rettet, og alle de ti søylene med minstekraft 20 kN er listet. Fyllingsvolumene er 24–64 m³. Mengdene og henvisningen fra G-02 er oppdatert, og det bores ikke i plata (skråavstivere og stivere festes uten boring).
+
+**Agenter:** 2 implementere, 1 reviewer (RIB/entreprenør) og 1 checker. Vesentlige funn: 10 tatt inn, 0 avvist. Ett av dem ble bare delvis tatt inn: grensen for nedbøyning er 7 mm (1/500), ikke 5 mm, fordi 5 mm krevde HEB 500 på de lange spennene. Runder: 2.
+
+**Resultat (kort, kilden gjelder):**
+- Alle 35 søylene avlastes. Med bygget tømt er lasten høyst ca. 85 kN egenvekt og ca. 210 kN dimensjonerende per søyle. Tallet ca. 450 kN i grunnlaget er lasten i drift (`beregninger/oppstempling.json`, `per_soyle`).
+- **Feltene:** B4 (v 16,70–19,45) og B3 (13,13–16,70) har bjelker på to opplegg, 2 × HEB 160–340 med spenn 4,5–8,8 m og puter 0,8–1,6 m under vann. B2 (7,775–13,13), B1 (5,76–7,775) og bermen har utkragede bjelker, 2 × HEB 160–450 med utkraging 0,7–3,25 m, vippepunkt høyst ca. 355 kN og forankring høyst ca. 170 kN per bjelkepar.
+- **Forankringen:** 60 innstøpte ankerstag (ett per bjelke pluss reserve) i B4 og B2, med betongkjegle-utnyttelse høyst ca. 0,39 (holder fra ca. 5 MPa). Skjøtene B3/B4 og B1/B2 må ha armering gjennom og overføre høyst ca. 105 kNm/m. Minimumsarmeringen gir ca. 227 kNm/m. Bæreevnen under vippepunktene er utnyttet høyst ca. 0,88 med «Fyll, middels» (`forankring_og_plata`).
+- **Sørkanten av B1:** 14 stendere HEB 160, ca. 2,1 m, med planker 73 mm og stivere CHS 88,9 × 5,0 på +1,15 mot B2, høyst ca. 85 kN per stiver. Dimensjonert for 1,3 m, men trolig 0,75 m (`sorkant_B1`).
+- Utnyttelsen av bjelkene er høyst ca. 0,6, og nedbøyningen fra variabel last høyst ca. 7 mm. Bjelkene veier høyst ca. 1,3 t hver, ca. 37 t i alt og høyst ca. 22 t i bruk samtidig.
+- Stempler på egne puter på bunnen av gropa ville måtte være 1,3–2,1 m brede og dekke 36–59 % av bunnen, og plata ville fått ca. 70 gjennomføringer. Den løsningen er forkastet.
+- Rekkefølgen: forarbeid, plata i landkaret, pelene ved kanten, understøpingen, feltene B4–B1 (med pelene under karet hvis de blir valgt), bermen, V-01, utvidelsen, deleveggene og trapperommet. Hver fase har stoppunkter.
+
+**Alternativer og valg:**
+- Hva søylene bæres av: bjelkepar felt for felt er valgt. Puter på bunnen, armert renseskikt, peler, understøping av hvert fundament, opphenging og utveksling til veggene er forkastet (G-02, «Alternativer og valg»).
+- B2, B1 og bermen: utkraging er valgt framfor to opplegg. B3 kan ikke krage ut fra B4 (G-02).
+- Strekkforankringen: innstøpte ankerstag er valgt framfor limte stag og motvekt. Ankeret for B2 står i B4, 0,6 m fra skjøten (G-02).
+- Sørkanten av B1: stendere med stivere mot B2 er valgt framfor utkraget spunt, skråning og stivere over plata (G-02).
+- Feltgrensene ligger 1,0–1,535 m sør for den sørligste tanna i feltet (G-02).
+- Plata i felt fra tverrmuren mot Fjordgata er valgt (G-02).
+- Søylene i akse 9 står på fundamentene mens B1 graves, og henger deretter i utkragede bjelker fra B1 (G-02).
+- Nedbøyningen fra variabel last er begrenset til 1/500 av søyleavstanden (G-02).
+- Lastoverføringen skjer med lastcelle ved hver søyle (G-02).
+- Pelene ved kanten settes etter plata i landkaret og før all plate i kjelleren og trapperommet. Pelene under karet settes, hvis de blir valgt, fra bunnen av feltet før plata (G-02, `notat_glidning.md`, «Byggefasene»).
+
+**Filer:** `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md` (skrevet om), `scripts/kjeller_oppstempling.py` (nytt), `prosjektering/kjeller/beregninger/oppstempling.json` (nytt). Registerrader og følgeendringer står i `temp/T197.22/register.md`: AN164–AN169, AN186–AN189, K195–K196, mengder G-02 med bjelkeliste, kjellerens README, `docs/referanse.md` og elleve filer som ikke er mine, blant dem P-01 (armering gjennom skjøtene, ankerstagene) og T-01.
+
+**Forbehold:**
+- Retningen og dimensjonen på dragerne er ikke kjent (AN165).
+- Putene og bæreevnen under vippepunktene hviler på «Fyll, middels» under vann (AN166). Med «Fyll, svak» blir utnyttelsen under vippepunktene for B2 ca. 1,17, og med mye koks ca. 1,86. Da regnes vippepunktene for B2 og B1 om etter prøvehullet.
+- Type K forutsetter armering gjennom skjøtene mellom feltene (AN186). Det må stå i P-01.
+- Betongen er regnet med standardformlene i NS-EN 1992-1-1 og -4 (AN188). De har ikke K-nummer, fordi ingen var ledige.
+- Forbauingen av feltkantene mellom feltene (0,75 m) er ikke dimensjonert.
+- Hele pelefasen og trapperommet er betinget av trykksonderingen, og om karet får peler er ikke avgjort. Plasseringen av eventuelle peler under karet er ikke avstemt med stemplingen (AN169), og motholdet for de første pelene i B4 er ikke dimensjonert.
+- Minimumsarmeringen for tvang i skjøtene mellom feltene er ikke kontrollert (til P-01).
+- G-02 deles med deloppgaven om kontrollplanen for geoteknikk.
+
+**Ikke kontrollert:**
+- rettelsene etter runde 2 er ikke kontrollert på nytt
+- docx er ikke laget
+
+**Tidsbruk:** 14:49–15:26 (første runde), 15:40–15:50 (rettelser etter runde 1) og 15:54–16:24 (rettelser etter runde 2), målt med `date`, til sammen ca. 77 min. Tallene for første runde er trolig for lave: klokka så ut til å gå sakte i økten.
+
+**Estimat:** ble ikke ført før start (avvik fra regelen om estimat på hver oppgave). Oppgaven ble bestilt samlet med fjorten andre kjelleroppgaver 2026-12-20.
+
 ---
 
 ### T197.23 `[x]` Dimensjonering av understøpingen av sydveggen og langveggene
@@ -4441,7 +4564,7 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 
 ---
 
-### T197.29 `[ ]` Grunnbrudd og senking av grunnvannet mot nabobyggene
+### T197.29 `[x]` Grunnbrudd og senking av grunnvannet mot nabobyggene
 
 **Spørsmål:** Er det fare for hydraulisk grunnbrudd eller utvasking av finstoff under murene og nabofundamentene ved lensing (G7)? Kan grunnvannet senkes mot tømmerfundamentene til nabobryggene (G8)?
 
@@ -4463,9 +4586,54 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 **Berørte filer:** `beregninger/beregninger.md` § 5
 
 **Endret 2026-12-10 (S39):** «Kontrolleres av: geotekniker eller RIB» er fjernet. Prosjektet regner selv. Den geotekniske prosjekteringen og kontrollen som kreves i byggesaken, står i kontrollplanen for geoteknikk (T208).
+
+**Løst 2026-12-20.** Grunnbrudd, utvasking og senking av grunnvannet mot Fjordgata 28 og 32 er regnet for gropa, grøftene og den lave heisgruben (bunn +0,35, grunnlaget fra heisvalget samme dag). Vanlig grube i tett spuntkasse er regnet som reserve. Det holder med fiberduk og filterlag mot murene, startnivåer for lensing og overvåking.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Gropa fyller og tømmer seg selv gjennom murene med tidevannet. Den fasen var ikke regnet. Nå er den regnet med permeabilitet ned til 10⁻⁴. Uten filter gir den 0,7–2,3 i utnyttelse mot utvasking, og opptil 1,17 mot grunnbrudd. Valgt tiltak, som virker uansett permeabilitet: fiberduk mot innsiden av alle murene og ca. 1 m ut langs foten, med renseskikt eller minst 0,1 m pukk over. Alternativene var kontrollert fylling fra kanalen og tetting av murene.
+- Startnivåene for lensing leses nå bare i peilerør i fyllet utenfor hver vegg (fire rør), ikke på sjøen.
+- Grenseverdiene er laget om: nullmåling gjennom en springflo–nippflo-syklus, regresjon mot Kartverkets målte vannstand, varsel ved 0,15 m eller 3σ under forventet nivå, tiltak under rørets naturlige minimum. Lekkasjen måles som stigning med pumpa stanset (0,15 og 0,6 m/t). Sammenligningen med spennet i grunnvannet er fjernet.
+- Setningen er regnet over begge randene og alle hodetilfellene. Tett kasse gir 0–4 mm (høyst ca. 1 mm under 0,5 l/s). Kassen som ikke er tett, gir opptil 12,5 mm, over stansgrensen, og er forkastet. Teksten om middelnivået er rettet (0,28–0,31 m, og 1,04–1,15 m bare mot toppen av kassen).
+- Heisgruben: foten må stå minst 1 m inn i leira og ned til koten løftet krever. Det gir 3,9–5,0 m nåler, så notatets 3–4,5 m er for kort ved leire på −3,0. Med søylelasten fra B-7 og C-7 holder ikke spunten (0,57–1,09). Med to rammer og avlastning av søylene er sikkerheten 1,6–2,2.
+- Gruben før plata er støpt: tom holder den til +1,81, og fylt over toppen holder den også ved +3,20. Kravene står i `temp/T197.29/til_heisnotatet.md`.
+- Småting: romvekten er regnet med 16–19 (kritisk gradient 0,6–0,9). CPTU minst 3 m inn i leira og minst til −5,0. Avstanden til Fjordgata 32 er oppgitt både fra midten av kassen (4,3 m, brukt) og fra spuntveggen (2,6 m). Faste tall er flyttet til inndata, scriptet stopper med en feilmelding uten flodata, og porevannet er tatt med i mengdene.
+- Runde 2: en åpen grøft eller seksjon ved muren gir lokal gradient 0,41–1,45 (opptil 2,15 med vær) når gropa fylles, og pukk alene holder ikke ved lav permeabilitet. Nå er det et krav at grøfta støpes før vannet utenfor når +0,85, ellers fylles gropa fra kanalen før floa. Duk og pukk legges parti for parti i samme tørre vindu. Værtillegget er behandlet: filterlaget måtte vært 0,40 m, så gropa fylles fra kanalen når vannstandsvarselet ligger mer enn 0,1 m over tidevannet, og ved høyvann over +0,85 i stormflosesongen. Varselet har tak på 0,25 m. Rørene under nabobyggene krever lov fra naboen eller boring gjennom muren. G1- og G7-radene er rettet, og leirekoten og kassearealet er flyttet til inndata. Kravene til G-02 står i `register.md`.
+
+**Resultat (kort, kilden gjelder):** beregninger § 5, tallene i `beregninger/grunnbrudd_nabo.json`.
+- Gropa: det som styrer, er utvasking når gropa fyller og tømmer seg selv gjennom muren mot nord (hode 0,20–0,73 m, størst ved lav permeabilitet). Tiltaket er fiberduk mot murene med renseskikt eller minst 0,1 m pukk over. Lensingen har fast rate 15 l/s og startnivåer (+0,96 og 0,0), som leses i peilerør utenfor hver vegg.
+- Heisgruben (grunnlaget): lav grube, bunn +0,35, gravd tørt. Den lenses bare mens peilerørene står under ca. +0,25, og den styrer ikke, for grøftene på +0,10 er dypere. Reserven (vanlig grube i spuntkasse): foten minst 1 m inn i leira og ned til koten løftet krever (3,9–5,0 m nåler), to rammer og avlastning av B-7 og C-7 (sikkerhet 1,6–2,2). Gruben holdes ikke tom med vann over ca. +1,5.
+- Naboene: i grunnlaget lenses det aldri under det naturlige minimumet, og det blir ingen setning av betydning. Reserve: tett kasse gir under 0,1 m senking og høyst ca. 1 mm setning.
+
+**Alternativer og valg:** (beregninger § 5, «Alternativer og valg»)
+- Utvasking: valgt fiberduk og filterlag mot murene. Forkastet: kontrollert fylling fra kanalen og tetting av murene. Lensing etter flo med fast rate og startnivå.
+- Grøftene og seksjonene: valgt tørre vinduer, med lensing bare av restvann. Forkastet: lensing mot stigende vann.
+- Heisgruben: lav grube tørt i grunnlaget (`notat_heis.md`). Reserven er tett kasse med fot som krevd, to rammer, avlastning av B-7 og C-7, og CPTU minst 3 m inn i leira og minst til −5,0. Forkastet: kasse med foten i fyllet, og spunt eller tetting rundt hele gropa.
+- Toppen av kassen: ca. +1,0 med kontrollert fylling. Forkastet: kasse til +2,0.
+- Lensetiden i kassen: høyst ca. 4 uker.
+- Overvåking i grunnlaget: fire peilerør med nullmåling gjennom en springflo–nippflo-syklus, regresjon mot sjøen, en absolutt grense ved naturlig minimum og setningspunkter. Bare ved reserven kommer lekkasjetest og tiltaksgrense for kassen i tillegg.
+
+**Filer:** `scripts/kjeller_grunnbrudd_nabo.py` (ny), `prosjektering/kjeller/beregninger/grunnbrudd_nabo.json` (ny), `prosjektering/kjeller/beregninger/beregninger.md` (§ 5: overskrift, to nye avsnitt, «Alternativer og valg», overvåkingen, radene G7–G9). Radene til registrene og følgeendringene i andre filer står i `temp/T197.29/register.md`. Til den som fører inn: prøveboringen i `notat_heis.md` valg 3 må føres dypere.
+
+**Forbehold:**
+- Permeabiliteten, lekkasjen i kassen, grensen for utvasking, cv og nivået på tømmerfundamentene hos naboene er ikke målt (AN155–AN159; serien er brukt opp, så nye forutsetninger er lagt inn i AN155 og AN156). Vurderingen mot naboene bygger på at lensingen holder seg innenfor det naturlige spennet i grunnvannet, ikke på kotene til tømmeret.
+- Inndataene står med kilde i scriptet og gjentas i resultatfila. Det er ingen egen inndatafil, fordi bestillingen ga én JSON-fil.
+- Faktorene er vanlige verdier i Eurokode 7 og er ikke kontrollert mot det nasjonale tillegget (AN27).
+
+**Venter på byggherren:** samtykke fra naboene til peilerør i fyllet utenfor langveggene og til referanserøret, og fra vegeieren til peilerøret ved sydveggen. Ingenting er sendt. Grenseverdiene er et forslag, og kontrollplanen for geoteknikk avgjør dem.
+
+**Ikke kontrollert:** stormflo mens bunnen står åpen (bunnfasen ligger før stormflosesongen). Spuntberegningen er et overslag. Prøveboringen i gruben utgår i grunnlaget, så lagdelingen rett under gruben (leira, vannførende lag, stein og tømmer) er ikke undersøkt. For lav grube betyr det lite, mens reserven krever CPTU. Rettelsene etter runde 2 er ikke kontrollert på nytt.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer (geotekniker) og 2 checkere (felles for byggegrop og heisgrube). Vesentlige funn: 8 tatt inn, 0 avvist. Runder: 2.
+
+**Endret etter heisvalget (2026-12-20):** grunnlaget bygger på lav grube. Spuntkassen, setningen hos naboene i 2–4 uker, spuntfoten og fasen «gruben støpt, plata ikke» er merket som reserve i § 5 og i json-fila.
+
+**Tidsbruk:** 13:50–14:08, 14:17–14:30, 14:38–14:42 og 14:46–14:51 (ca. 40 min i alt for de to oppgavene, ca. 30 min på denne). Sluttidene for runde 3 i det forrige svaret var anslått og er rettet her.
+
+**Estimat:** ble ikke ført før start (avvik fra regelen om estimat på hver oppgave). Oppgaven ble bestilt samlet med fjorten andre kjelleroppgaver 2026-12-20.
+
 ---
 
-### T197.30 `[ ]` Påslipp av lensevann
+### T197.30 `[x]` Påslipp av lensevann
 
 **Spørsmål:** Krever lensevannet fra fyllmasser med koks og kull sedimentering eller rensing, og trengs det påslippstillatelse (G9)?
 
@@ -4486,6 +4654,45 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 **Kobling:** Avhenger av: T197.27. Bygger på T197.05. Henger sammen med miljøprøvene (S22).
 
 **Berørte filer:** `beskrivelse/A-01_rigg_og_drift.md`, `beskrivelse/G-01_graving_og_masser.md`
+
+**Løst 2026-12-20.** Lensevannet går til kanalen gjennom sedimentering og filter, ikke på kommunalt nett. Utslippet tas inn i tiltaksplanen for forurenset grunn, som kommunen godkjenner før igangsetting. Det er laget en ferdig liste over hva søknaden må inneholde.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Rensingen tok ikke partiklene som bærer PAH. Sedimenteringen er nå dimensjonert for kull og koks på 0,06 mm, med fast øvre rate 15 l/s. Det krever ca. 26 m², og det er valgt minst ca. 27 m².
+- Det sto både 30 og 50 l/s. Nå er det én fast rate, 15 l/s.
+- Det er lagt inn kontinuerlig pH-måling og CO₂-dosering for vann som har vært i kontakt med fersk betong.
+- Lamellseparator er opsjon hvis turbiditeten overskrides. Flokkulering er forkastet.
+- Mengdene er regnet på nytt med porevannet (7–17 m³ per tømming) og fyllingene av kassen: 45–110 m³ per tømming og ca. 1 500–12 600 m³ i bunnfasen.
+- Kull synker ca. 4 ganger langsommere, ikke 3–4.
+- Kildeutdraget sier nå at grenseverdiene er avlest og ikke ordrette, med forbehold om kontroll mot PDF-en.
+- Runde 2: sier nå at 27 m² er et idealt minimum uten tillegg for ujevn strømning, og at lamellseparatoren dekker tillegget. Pumpe for fylling av gropa fra kanalen er lagt til i riggen.
+
+**Resultat (kort, kilden gjelder):** A-01, avsnittet «Lensevann». Mengdene står i `beregninger/grunnbrudd_nabo.json` (`c_lensevann`).
+- Mengder: 45–110 m³ per tømming av gropa, ca. 6–11 tømminger i uka, ca. 1 500–12 600 m³ i bunnfasen. Den lave heisgruben gir ca. 1 m³ per lensing. Mengdene fra spuntkassen gjelder bare reserven.
+- Rensing: pumpesump med fiberduk, sedimentering med minst ca. 27 m², filter og pH-justering med CO₂, med fast rate 15 l/s og kontinuerlig turbiditet og pH på utløpet.
+- Kommunalt nett er forkastet. Kommunens grenser for påslipp er 2 500 mg/l klorid og 500 mS/m konduktivitet (sanitærreglementet, norm T-16, som også gjelder bygg og anlegg, K189). Sjøvann ligger langt over begge, og stikkledningen er 125 mm.
+
+**Alternativer og valg:** (A-01)
+- Utslippsstedet: valgt kanalen. Forkastet: kommunalt nett (klorid, konduktivitet og kapasitet).
+- Rensingen: valgt sedimentering og filter, med egen renseenhet (oljeutskiller og aktivt kull) bare hvis prøvene viser løst PAH eller olje (AN163).
+- Tillatelsen: valgt å ta utslippet inn i tiltaksplanen for forurenset grunn, som rammetillatelsen allerede krever. Kommunen avgjør om det trengs egen tillatelse. Forkastet: egen søknad ved siden av tiltaksplanen.
+
+**Filer:** `prosjektering/kjeller/beskrivelse/A-01_rigg_og_drift.md` (avsnittene «Lensing» og «Lensevann»), `prosjektering/kjeller/beskrivelse/G-01_graving_og_masser.md` (avsnittene «Lensing», «Lensevann» og «Miljøprøver»), `scripts/kjeller_grunnbrudd_nabo.py` (seksjon c, mengder og sedimentering), `prosjektering/kjeller/beregninger/beregninger.md` (rad G9). Ny kilde som må flyttes til `bakgrunn/kjeller/`: `temp/T197.30/2026-12-20_trondheim_sanitaerreglement_paslipp_utdrag.md`. Radene til registrene står i `temp/T197.30/register.md`.
+
+**Forbehold:**
+- Grenseverdiene i tabellen i T-16 kom forskjøvet ut av pdftotext og er lest av med en tolkning (klorid og konduktivitet er sikre nok til valget). De må kontrolleres mot PDF-en før søknaden.
+- Saltinnholdet i lensevannet er ikke målt (AN160).
+- Lovkrav er bare omtalt i generelle ord. Ingen paragrafer er lastet ned.
+
+**Venter på byggherren:** søknaden eller tiltaksplanen sendes ikke nå. Den lages av miljørådgiveren som byggherren bestiller, og tiltakshaveren sender den. Miljøprøvene og vannprøvene fra prøvehullet kan først tas når fysisk arbeid er tillatt.
+
+**Ikke kontrollert:** rettelsene etter runde 2 er ikke kontrollert på nytt.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer (geotekniker) og 2 checkere (felles for byggegrop og heisgrube). Vesentlige funn: 1 tatt inn, 0 avvist. Runder: 2.
+
+**Tidsbruk:** 13:50–14:08, 14:17–14:30, 14:38–14:42 og 14:46–14:51 (ca. 40 min i alt for de to oppgavene, ca. 9 min på denne). Sluttidene for runde 3 i det forrige svaret var anslått og er rettet her.
+
+**Estimat:** ble ikke ført før start (avvik fra regelen om estimat på hver oppgave). Oppgaven ble bestilt samlet med fjorten andre kjelleroppgaver 2026-12-20.
 
 ---
 
@@ -4681,7 +4888,7 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 
 ---
 
-### T197.37 `[ ]` Søknad om dispensasjon fra kravet om radonsperre
+### T197.37 `[x]` Søknad om dispensasjon fra kravet om radonsperre
 
 **Spørsmål:** Søknad om dispensasjon fra kravet om radonsperre med henvisning til grunnforholdene (B14, statusmøte 22.10, post 03).
 
@@ -4703,9 +4910,67 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 
 **Berørte filer:** `beskrivelse/P-01_bunnplate.md`, `mengder.md` (P-01), `avklaringer.md` (B14)
 
+**Løst 2026-12-20.** Rammetillatelsen 17.12.2026 gir ikke unntak for radon, bare for dørhøyde og rampe. Prosjektet legger til grunn at det vanntette karet er radonsperren. Det søker unntak etter unntaksbestemmelsen for eksisterende byggverk for tilretteleggingen i grunnen, og subsidiært for sperren. Søknaden er skrevet ferdig som utkast.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Søknaden er bygd om. Prinsipalt er karet sperren etter bokstav a, fordi veiledningen krever dokumentert tetthet og nevner membranen bare som eksempel. Det søkes unntak fra bokstav b, og subsidiært fra a.
+- Begrunnelsen er knyttet til forhold på stedet: tidevannet, den fredete grunnen og muren.
+- Det er begrunnet hvorfor membran over plata ikke velges nå.
+- Selvmotsigelsen om renseskikt mot XPS er rettet. Plata ligger på XPS uten folie, med tenner, og søknaden viser til grunnlaget i stedet for å gjenta tallene.
+- Veien til første etasje er beskrevet. Veiledningen til tredje ledd brukes som støtte. Tette dører, lufttett etasjeskille og balansert ventilasjon er gjort til vilkår.
+- Målingen er knyttet til midlertidig brukstillatelse og ferdigattest. Det er plass til underskrift fra både tiltakshaver og ansvarlig søker.
+- P-01 sier nå at plata som såle er valgt (B1), og betongen er B45 MF40.
+- **Runde 2:** påstanden om at Riksantikvaren har satt et vilkår, hadde ikke dekning. Søknaden og P-01 sier nå at dispensasjon ikke er gitt, og at prosjektet legger opp til å grave bare i omrørte masser.
+- **Runde 2:** tetthetsklasse 1 holder ikke alene som sperre mot jordluft. Prosjektet valgte rissregistrering etter herding og ved springflo, og injisering av gjennomgående riss og riss over 0,1 mm som mottakskontroll. Tetthetsklasse 2 for plata er ikke valgt (stor tvang i en fugeløs plate). Søknaden viser til vedlegg 2 for dokumentasjonen.
+
+**Resultat (kort, kilden gjelder):**
+- **Sperren (bokstav a):** karet er vanntett betong, 0,70 m, i tetthetsklasse 1, med injeksjonsslange i alle skjøter og vanntrykk opptil ca. 2,2 m. Gjennomgående riss injiseres ved mottakskontrollen.
+- **Tilretteleggingen (bokstav b):** det søkes unntak, fordi grunnvannet følger tidevannet og grunnen er fredet.
+- **Grenseverdien** på 200 Bq/m³ beholdes. Den dokumenteres med måling før ferdigattest, med tiltak over 100 Bq/m³.
+- **Reserven** er membran over plata, 388 m².
+
+Kilde: `prosjektering/kjeller/beskrivelse/P-01_bunnplate.md`, avsnittet «Radon: alternativer og valg».
+
+**Alternativer og valg:**
+- **Valgt:** karet som sperre, og unntak etter plan- og bygningsloven § 31-4 for b (subsidiært a).
+- **Forkastet:** membran under plata (glidesjikt).
+- **Reserve:** membran over plata. Den gjør ikke karet tettere og krever et nytt sjikt i en kjeller med låst høyde.
+- **Ikke valgt:** dokumentasjon etter tredje ledd uten søknad, og dispensasjon. Statusmøtets argument om elvegrus brukes ikke.
+
+Begrunnelsen står i P-01.
+
+**Filer:**
+- `prosjektering/kjeller/beskrivelse/P-01_bunnplate.md` (endret)
+- `leveranser/2026-12-20_soknad_unntak_radonsperre.md` (ny, utkast)
+- `bakgrunn/lovverk/tek17_13-5_radon.md` og `bakgrunn/lovverk/dibk_veiledning_tek17_13-5_radon.md` (nye, ordrett)
+- Radene til `antakelser.md` (AN178–AN181), `kilder.md` (K200, K201), `avklaringer.md` (B14 og beslutningsloggen) og `mengder.md` står i `temp/T197.37/register.md`.
+
+**Forbehold:**
+- Kjelleren er antatt å ikke ha rom for varig opphold (AN178).
+- Det tette skillet og den balanserte ventilasjonen er ikke prosjektert (AN179).
+- Krypkjelleren mot kanalen er antatt å være åpen (AN180).
+- Kommunen avgjør etter skjønn. Sier den nei til b, finnes ingen god løsning i grunnen.
+
+**Venter på byggherren:**
+- Søknaden må undertegnes av tiltakshaver og SAAHA og sendes. Svaret må foreligge før bunnplata støpes (AN181).
+- Tiltakshaver må sjekkes mot fisjonen. Er Fjordgata 30 AS tiltakshaver når søknaden sendes, endres partsopplysningene.
+- NGUs aktsomhetskart for radon må skaffes som vedlegg. Det ble ikke hentet, for å ikke sende eiendommens beliggenhet til en ekstern tjeneste fra en agent.
+- Kommunen tar gebyr per unntak.
+
+**Ikke kontrollert:**
+- Rettingene etter runde 2 (Riksantikvaren og tettheten mot jordluft) er ikke kontrollert på nytt.
+- Om første etasje får rom for varig opphold over kjelleren eller bare over krypkjelleren.
+- Gamle formuleringer om «dispensasjon» i `notat_fundamentering.md`, `notat_xps.md`, `notat_glidning.md` og tegningene K-103 og K-300. De står i `register.md`.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer og 2 checkere (felles for dokumentsporet). Vesentlige funn: 6 tatt inn, 0 avvist. Runder: 2.
+
+**Tidsbruk:** 13:48–14:00, 14:09–14:12 (runde 1) og 14:13–14:15 (runde 2), ca. 17 min sammen med rettingene i ISY-beskrivelsen. Klokka er lest med `date`, men intervallene virker korte for arbeidet, så målingen er usikker.
+
+**Estimat:** ble ikke ført før start (avvik fra regelen om estimat på hver oppgave). Oppgaven ble bestilt samlet med fjorten andre kjelleroppgaver 2026-12-20.
+
 ---
 
-### T197.38 `[ ]` Rettinger i ISY-beskrivelsen
+### T197.38 `[x]` Rettinger i ISY-beskrivelsen
 
 **Spørsmål:** ISY-beskrivelsen 19.10.2026 skal rettes: himmelretninger (A7), feil enheter og poster med 0,00, «Se vedlegg xx» og manglende kapittel 01 (B8), og postene som faller bort med plate som såle (05.1, 05.11, 05.15, 05.29).
 
@@ -4726,6 +4991,52 @@ Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står i
 **Kobling:** Avhenger av: T197.19. Bygger på T197.05. Henger sammen med T197.07 og T197.19.
 
 **Berørte filer:** `bakgrunn/kjeller/2026-10-19_fg30_beskrivelse_kjeller.md` (bare referanse), `avklaringer.md` (A7, B8)
+
+**Løst 2026-12-20.** Rettingene i ISY-beskrivelsen er samlet i en nummerert liste med post, hva som står, hva som skal stå, kilde og status. ISY-beskrivelsen i `bakgrunn/` er ikke endret.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- **Betongklassen:** plata og veggene står nå med B45 MF40 i stedet for M40 (nr. 30, 36, 41 og 54). Prosjektet valgte MF40 for all betong i kjelleren, som i ISY 05.14, 05.16 og 05.18. Følgerettingene i beregninger § 6, V-01–V-03, F-01, G-02 og `mengder.md` står i `register.md`.
+- **Kantisolasjonen (nr. 51):** den er satt ned fra 57 til ca. 19 m², fordi 37,9 m² langs muren dekkes av den tapte bakforskalingen.
+- **Rettinger i `mengder.md`:** T-01 har 4 gjennomføringer, raden for el i E-01 er utdatert, og A-01 skal ha 670. Dette er lagt i `register.md`.
+- **Avvist:** «ca. 227 m²» i nr. 22 står. 113,7 m² vegg × 2 er 227,4. Tallet 114 er avrundet.
+
+**Resultat (kort, kilden gjelder):** Listen har 61 rettinger, fordelt slik:
+- kapittel 00 (maltekst og «versjon xxxx»)
+- kapittel 01, som mangler
+- kapittel 03 og 05, post for post
+- kapitlene som mangler for sikring, riving, rør, el og natursteinsmur.
+
+13 av rettingene er nye poster i kapittel 03 og 05. 14 er merket «under revisjon 2026-12-20», og 3 avhenger delvis av det som revideres (tennene, understøpingen, deleveggene som ballast, kanalkanten og pelene, trapperommet og heisgruben).
+
+- **Himmelretninger (A7):** bare 05.9 har «langvegger mot nord og sør». Det er rettet til øst og vest.
+- **Poster som faller bort med plata som såle:** 05.1, 05.11, 05.15 og 05.29.
+- **Feil fra listen over feil i ISY (B8):** feil enhet i 05.1, 05.12, 05.13 og 05.24, poster med 0,00 i 05.20–05.23, «Se vedlegg xx» i 05.14, 05.15 og 05.18, og 05.5 som mangler.
+- **Radonsperren (05.19):** karet er sperren, og en membran over plata blir reserve.
+
+Kilde: `prosjektering/kjeller/rettinger_isy_beskrivelse.md`.
+
+**Alternativer og valg:**
+- **Utførelsesklassen** (ISY har 2 for betong og 3 for armering) er ikke besluttet i grunnlaget. Den er ført under «Ikke besluttet», med forslag om én klasse for hele karet.
+- **Betongen:** MF40 er valgt framfor M40. Begge står i ISY. Valget gir én resept, og fundamentene mot kanalen står ute i tidevannssonen.
+
+**Filer:** `prosjektering/kjeller/rettinger_isy_beskrivelse.md` (ny). Radene til `avklaringer.md` (A7, B8 og beslutningsloggen), `mengder.md`, betongresepten og kjellerens `README.md` står i `temp/T197.38/register.md`.
+
+**Forbehold:** Ved kontroll med script ble det funnet tall i `mengder.md` som ikke ble oppdatert da tennene ble 0,75 m dype:
+- transport: 644 m³ løs skal være 670
+- tonn: 930–1 030 skal være 965–1 072
+- gjenstår å grave: ca. 315 m³ skal være ca. 336.
+
+Listen bruker de rettede tallene. Rettingene i `mengder.md` står i `register.md`.
+
+**Ikke kontrollert:**
+- Om forskalingspostene i ISY er målt som veggflate eller forskalingsflate. Listen oppgir begge for de tosidige veggene.
+- Postene som er under revisjon, må sjekkes mot kildene før de føres.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer og 2 checkere (felles for dokumentsporet). Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 1.
+
+**Tidsbruk:** 13:48–14:00 og 14:09–14:15, sammen med søknaden om unntak fra kravet om radonsperre. Se den for merknaden om målingen.
+
+**Estimat:** ble ikke ført før start (avvik fra regelen om estimat på hver oppgave). Oppgaven ble bestilt samlet med fjorten andre kjelleroppgaver 2026-12-20.
 
 ---
 
@@ -4931,6 +5242,9 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
   - Checker, runde 2: rettelsene er på plass. Én småting om at klarsignalet ikke kan gå forbi dybdegrensene, er rettet av hovedsesjonen.
   - Ikke tatt inn: en fast avstand fra kanten for haugene, og at bare prosjekteringslederen bestemmer avstanden til veggene. De er byggherrens valg. Taket fra instruksen 2026-12-03 ble tatt inn etter byggherrens beslutning samme dag, uten ny kontroll.
 - **Agenter:** 1 implementer, 1 reviewer, 1 checker. Vesentlige funn: 8 tatt inn (tre i endret form), 0 avvist. Runder: 2. Ingen worktrees igjen (`.claude/worktrees/` finnes ikke).
+
+**Må rettes før gravingen (funnet 2026-12-20 under arbeidet med snittegningene til Riksantikvaren):** arbeidsinstruksen av 19.12 sier «3,3 m» under underkant bjelker som stansnivå; riktig er 3,25 m (+4,10 − 0,85). Den mangler også regelen fra tegningene K-403–K-405 om at det ved veggene bare graves til foten vises, og ikke under en linje 1:1 fra høyeste antatte fot uten regnet avstiving. Hull 3 graves etter tegningene ikke dypere enn i dag. Instruksen er ikke endret.
+
 ---
 
 
@@ -5108,6 +5422,8 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Berørte filer:** ny oversikt i `prosjektering/kjeller/`, `tegninger/` (eget lag), `antakelser.md`
 
+**Ikke løst i kjøringen 2026-12-20:** oppgaven ble holdt utenfor da de øvrige åpne kjelleroppgavene ble løst. Den venter på bildene av toppen av søylene (oppgaven om søyle-ID-plan og fotoinstruks), trenger punktskyen fra Drive, og overlapper med ombrukskartleggingen av tømmerstokkene, som pågikk i en annen samtale samme dag.
+
 ---
 
 ### T197.45 `[~]` Trykksondering (CPTU) i kjelleren
@@ -5141,6 +5457,8 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 **Merknad 2026-12-11 (fundamentene mot kanalen):** et punkt ved en av vangene i landkaret, mellom muren og kanalen, vil vise om grunnen der er like god som RIBs parametre (minst ca. 33° og noe attraksjon). Da kan plata i landkaret byttes mot en utvidelse av vangene på 0,7–1,0 m (ca. 30 m³ mot ca. 44 m³). Det gir også dybden på fyllet ved kanalkanten, som avgjør hvor dyp kantbjelken må være (`notat_fundamenter_kanal.md`). Det bør tas med når punktene for sonderingen avtales. Det er ikke formidlet til Kristian eller NTNU ennå. Det er ikke et krav for å bygge plata.
 
 **Merknad 2026-12-18 (plasseringen):** vurderingen av plasseringen anbefaler to punkter, ett i karet nær natursteinsmuren og ett i landkaret ved kanalkanten, og at prøver av leira og poretrykksmålere tas med (`prosjektering/kjeller/notat_plassering_provehull.md`). Rammetillatelsen 17.12.2026 sier at bygget ligger innenfor aktsomhetsområde for kvikkleireskred (F7 i `avklaringer.md`). Det er ikke formidlet til Kristian eller NTNU ennå.
+
+**Merknad 2026-12-20 (etter omregningen av global stabilitet):** Hele kjellerkonseptet er betinget av sonderingen, og den bør gjøres før mer detaljprosjektering. Grensene resultatet leses mot, står i `prosjektering/kjeller/notat_glidning.md` (toppen og «Hva trykksonderingen låser»): én grense for kar på peler, én for pelene ved kanalkanten alene, og under den laveste holder ingen av veiene. Grensene gjelder aktiv skjærstyrke med anslåtte faktorer for anisotropi. Prøveserien må derfor også gi styrken i direkte og passiv skjær, og Nkt må kalibreres mot den (kontrollplanen for geoteknikk, avsnitt 3.3, KG1–KG3). Viser sonderingen sprøbruddmateriale, kreves utredning av områdestabiliteten. Geoteknikeren som engasjeres, må også gjøre elementberegningen som bekrefter pelenes virkning og viser at natursteinsmuren og fugen ved trapperommet tåler bevegelsen (KG2, stoppunkt før peling).
 
 ---
 
@@ -6639,7 +6957,7 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 
 ---
 
-### T197.76 `[ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
+### T197.76 `[x]` Snittegninger til forslaget til Riksantikvaren om videre graving
 
 **Bakgrunn:** etter befaringen 14.12 skal prosjektet sende Riksantikvaren et forslag om hvor det skal graves videre, med bilder og skisser (oppfølgingspunkt 01 i `referat/2026-12-14_befaring_riksantikvaren.md`, frist før jul). **Forslaget eies av prosjektleder, ikke av AI.** Denne oppgaven gjelder bare tegningene som skal gjøre det tydelig hvor vi mener.
 
@@ -6693,6 +7011,72 @@ Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbe
   - `20261214_115137` kan være hullet i hjørnet. Det er ikke bekreftet.
   - Ingen av bildene viser tommestokk, selv om referatet sier at det ble tatt bilder med tommestokk.
   - Tre bilder fra kl. 12:54–12:55 viser befaringsfølget med gjenkjennelige ansikter.
+
+**Løst 2026-12-20.** Tegningene er laget fra script som SVG: planen K-403, snitt S1 langs (K-404) og snittene S2, S3 og ST (K-405). De er sett på som PNG. Rev. A etter kontrollen erstatter skissene fra 18.12. Ingenting er sendt (S46).
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- *Gravingen gikk under foten av veggene.* Ny regel: ved veggene graves det bare ned til foten vises. Gravingen går heller ikke under en linje 1:1 fra høyeste antatte fot, med mindre avstivingen er regnet. Linjene er tegnet, og det som ellers ville gått under foten, er skravert. Foten av vegg G og svillen er vist i S3 og på planen. Snitt ST har en merknad om understøping og avstiving av langveggene i senere steg.
+- *Grønt.* Grønt gjelder nå de øverste ca. 20 cm, antatt nyere fyll og ikke vurdert av arkeolog, med samme stansregel som gult. Tegningene tolker ikke massene under.
+- *Kilen mot natursteinsmuren.* Kilden er prosjektleders forslag på befaringen (post 03). Kilen står ikke i e-posten 18.12. Den er merket som senere steg som krever vurdering av muren (RIB) og eget svar (AN176).
+- *E-23 og massene.* E-23-linja er forklart: terreng før gravingen, og det som ble gravd høsten 2026 (AN22). Steinene og dungen er tatt ut av grønt og gult og merket «røres ikke». Dungen står med forbehold om at bildene viser flat jord.
+- *Gropene og jernringen.* Gropene på bilde 6, 14 og 27 og stedet for jernringen er vist.
+- *Stansnivået.* Stansnivået +0,85 er oppgitt som 3,25 m under underkant bjelker (+4,10 ±0,15). Spennet ved akse 5 er forklart som motstrid mellom kildene, ikke som graving for dypt.
+- *Boringen.* Boringen er merket som eneste unntak fra rødt, «gjennom masser som ikke er sett», med kjerneprøve til arkeolog. Diameteren settes av geoteknikeren. Avstanden til muren er forklart: 3,0 m fra steinene i laserskanningen, som skissen målte fra, og 4,25 m fra innsiden av muren i graveplanen. Riggen er ikke flyttet.
+- *Revisjonsmerknad.* Revisjonsmerknad i tittelfeltet og notefeltet.
+- *Småting.* Nordpil og målestokkstrek, snittene heter S1–S3 og ST med synsretning, tegnforklaringen er utvidet (grunn, IFC-linja, E-16, dungen, svillen og gropene), heisgruben har mål, og tekster som overlappet, er flyttet.
+
+Runde 2 rettet dette:
+- *Hull 1 og 3 i planen.* Hull 1 er klippet der skraveringen for 1:1 begynner. Hull 3 vises bare som hullet slik det er i dag, med teksten «ikke dypere enn i dag».
+- *Langveggene i snitt ST.* Teksten sier nå at foten er «estimert, ikke sett, kan ligge nær eller over dagens nivå, kontrolleres på stedet før graving». Meldingen til planen for midlertidig sikring står i `register.md`.
+- *Dungen.* Dungen er trukket fra arealet for de 20 cm.
+- *Toleransen.* Toleransen ±0,15 står på planen og i tegnforklaringen.
+- *Riggen.* Avstanden fra riggen til sonen som ikke røres, er forklart.
+- *Anslag og overlapp.* Svillen, gropene og ytterkanten av sørveggen er merket som anslått. Tekster som overlappet, er flyttet.
+
+**Agenter:** 1 implementer, 1 reviewer (arkeolog/saksbehandler hos Riksantikvaren) og 2 checkere (felles med bildenotatet). Vesentlige funn: 10 tatt inn, 0 avvist. Runder: 2.
+
+**Resultat (kort, tegningene gjelder):**
+- De øverste ca. 20 cm: ca. 46 m³ over ca. 232 m² (S40). Laget tas ikke i massene fra 2026 (steinene og dungen) og holdes 0,35 m fra sørveggen. Fra langveggene holdes det opptil ca. 1,2 m i sør og 0,56 m ved snitt ST.
+- Hull 1 er dypest ca. +1,22 (1,13 m under dagens nivå), og bunnen stiger mot sørveggen langs 1:1 fra foten. Hull 2 går til +0,85 (0,75 m). Hull 3 graves ikke dypere enn i dag (ca. 0,3 m) uten regnet avstiving.
+- Gropen for riggen går ned 0,75 m til +0,85. Deretter kommer boringen, som er det eneste inngrepet under planlagt bunn.
+- Senere steg vises i oransje: graving til +0,85, tennene til +0,10, understøpingen av sørveggen, heisgruben med bunn utgraving −0,35 og borepunkt, og kilen mot muren (ca. 7 m³).
+
+**Alternativer og valg:**
+- **Innsiden av sørveggen:** v 1,30 fra laserskanningen, ikke v 0,45 fra IFC (AN175). Skanningen måler tørrmuren i kjelleren, mens IFC-veggen passer med veggen i 1. etasje. v 0,45 er vist stiplet. A10 er åpen.
+- **Sikring ved veggene:** valgt linje 1:1 fra høyeste antatte fot (sørveggen +2,50, langveggene AN82 med 0,3 m), og stans når foten vises. Alternativene var:
+  - Regnet avstiving, som gir hullene slik de ble sendt 18.12. Den er ikke regnet, og den lovet «uten avstiving».
+  - Middelverdien for foten, som gir smalere striper og dypere hull, men er ikke trygg når foten er ukjent.
+  - Å flytte hull 1 og 3 bort fra veggene. Da viser de ikke foten, som var formålet.
+- **Dagens nivå ved akse 5:** +1,60 (AN22). +0,1 (AN80, AN173) er vist som spenn.
+- **«20 cm»:** S40 avgjør området, mellom veggene sør for natursteinsmuren. Massene fra 2026 og stripene langs veggene er unntatt.
+- **«Det løseste mot muren»:** senere steg, ikke del av forslaget (AN176).
+- **Riggen:** står der skissen 18.12 hadde den. Avviket mot «to til tre meter» er forklart på tegningen i stedet for at riggen er flyttet, fordi hvor muren begynner bak steinene er usikkert.
+- **Numre:** K-403–K-405, i graveplanserien.
+
+**Filer:** `scripts/kjeller_snitt_riksantikvaren.py` (nytt), `prosjektering/kjeller/tegninger/K-403_plan_forslag_graving.svg`, `K-404_snitt_langs_forslag.svg` og `K-405_snitt_forslag.svg` (med PNG), og én jobb i `scripts/build_figures.py`. Rader til `antakelser.md`, `tegningsliste.md`, kjellerens `README.md`, `docs/referanse.md` og beslutningsloggen står i `temp/T197.76/register.md`.
+
+**Forbehold:**
+- Kotene og foten av veggene er estimert og ikke innmålt.
+- Heisgruben er lagt inn som konstanter fra `notat_heis.md`, fordi graveplanen ikke er oppdatert ennå.
+- Svillen er plassert etter bilde 1–5, og lengden er anslått.
+- Dungen er ikke funnet på bildene.
+- Steinene er tegnet med høyt anslag for utbredelsen.
+
+**Venter på byggherren (avvik fra e-posten 18.12, sies til Riksantikvaren i neste underlag):**
+- Hull 1 og 3 går ikke «inntil ca. 2 m» ned. Hull 1 blir ca. 1,1 m dypt og hull 3 ikke dypere enn i dag, så lenge avstivingen ikke er regnet. Foten av veggen mot Fjordgata vises bare ned til foten.
+- Steinen i hull 3 kappes ikke før avstivingen er regnet.
+- De 20 cm tas ikke «over hele grunnen». Laget tas ikke langs veggene (striper på 0,35–1,2 m) og ikke i massene som ble gravd i 2026.
+- Riggen står 3 m fra steinene i laserskanningen og ca. 4,25 m fra innsiden av muren i graveplanen.
+- Boringen går under planlagt bunn. Diameteren er ikke valgt.
+- Arbeidsinstruksen 19.12 sier «ca. 3,3 m» under bjelkene. Riktig grense er 3,25 m. Linja 1:1 står ikke i instruksen, så den må rettes før gravingen.
+
+**Ikke kontrollert:**
+- Rettelsene etter runde 2 er ikke kontrollert på nytt.
+- Feltene og radene for bildene er ikke kontrollert utover `notat_bilder_grunn.md`. Tegningene er ikke sammenholdt med 3D-modellen. Det er ikke laget PDF.
+
+**Tidsbruk:** 13:52–14:08, 14:16–14:24 og 14:29–14:32, 27 min (tre runder, tegningene sett på etter hver runde).
+
+**Tillegg samme dag:** heisgruben på K-403 og K-405 følger nå det reviderte heisvalget i `notat_heis.md`, med mål fra `beregninger/heisgrube.json`. Prosjektets løsning er lav grube: bunn utgraving +0,35, innvendig +1,20, ca. 3,2 m³ under planlagt bunn. Det største inngrepet det søkes om er vanlig grube, vist stiplet: bunn utgraving −0,35, innvendig +0,50, ca. 7,8 m³. Begge står som senere steg. Borepunktet i gruben er tatt ut, så gropen for riggen ved natursteinsmuren er det eneste unntaket fra rødt. Tegningene er laget på nytt og sett på. Tidsbruk 14:38–14:44, 6 min.
 
 ---
 
@@ -6815,7 +7199,7 @@ Rekkefølgen i opptaket 14.12 er den samme som Kristians. Kristians opplysning o
 
 ---
 
-### T197.79 `[ ]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
+### T197.79 `[x]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
 
 **Mål:** Plassere de 34 bildene av bakken i kjelleren i aksesystemet, beskrive hva overflaten består av felt for felt, og vurdere hva det betyr for grunnlaget.
 
@@ -6887,6 +7271,41 @@ De fem neste bildene (`_115634` – `_115700`) er fundamentene i rad 5 og hører
 **Kobling:** Avhenger av T197.78 (fundamentene i rad 5). Leverer til T197.74 (plasseringen av prøvehullet), T197.76 (snittene til forslaget til Riksantikvaren) og T197.22 (oppstempling og rekkefølge). Bygger på T197.42 (bildene fra gravingen) og T154 (befaringen).
 
 **Berørte filer:** nytt notat `prosjektering/kjeller/notat_bilder_grunn.md`, `prosjektering/kjeller/README.md`, `prosjektering/kjeller/kilder.md` (bildene som ny kilde), `prosjektering/kjeller/antakelser.md` (AN22, AN23)
+
+**Løst 2026-12-20.** Alle 34 bildene er plassert med felt, rad og sikkerhet og beskrevet etter samme mal. Rutenettet er laget, og følgene for steinene, gravenivået, prøvehullene og forslaget til Riksantikvaren er vurdert i `prosjektering/kjeller/notat_bilder_grunn.md`.
+
+**Kontrollen fant og fikk rettet (2026-12-20):** notatet trakk slutninger som bildene ikke bærer, om kulturlag, sagflis og jernringens alder. Nå beskrives jord- og steinsonen hver for seg, og det står at bildene ikke skiller kulturlag fra nyere fyll og at arkeolog ikke har vurdert massene. Jernringen er beskrevet nøytralt, og avviket fra e-posten 18.12 om `_115137` er forklart. Det er lagt til et avsnitt om hvor de gravde massene ligger, med avviket fra e-postens «rad 7–8» og løftet om ikke å røre dem. «Steinene må flyttes» er rettet til at RIB avgjør. Konflikten mellom hull 3 og svillen er tatt opp, og notatet er samkjørt med tegningene K-403–K-405 (linja 1:1 ved veggene, hull 3 ikke dypere enn i dag, de 20 cm, kilen og at steinene og dungen ikke røres). Hull 2 ligger én rad lenger nord. Bilde 17, 30 og 34 er beskrevet på nytt.
+
+**Resultat (kort, kilden gjelder):**
+
+- De fem gruppene er feltene F–G, E–F, D–E, C–D og B–C. A–B langs vestveggen er ikke fotografert for seg. F–G er sikkert, fordi gruppa følger svillen langs østveggen og slutter ved fundamentet 5-1. De andre feltene er trolige.
+- Overflaten er mørk jord med sagflis og treflis i sør og i hele C–D (bildene kan ikke skille kulturlag fra nyere fyll), og store løse steiner med betongbiter og tegl i nordøst, fra ca. akse 6 til muren i E–G.
+- AN23 er rettet: steinene dekker ca. 24–46 m², ca. 15 m³ (5–28). AN22 er uendret, men det er motstrid med AN80 ved akse 5. Toppen av fundamentene i rekke 5 ligger i flukt med overflaten, og AN80 har den på +0,1.
+- Muren på bildene med lista er trolig sørveggen. Hull 1 og 2 står der skissene har dem.
+- Prøvehull uten stein å flytte: den sørlige delen av D–E og C–D, og ved muren i C–D.
+
+**Alternativer og valg:**
+
+- Feltet som mangler: A–B er ikke tatt, og gruppe 5 er B–C (notatet, «Alternativer og valg»).
+- Plasseringen av `_115326`: ved rekke 5 i E–F ut fra rekkefølgen, ikke ved rad 7–8 som byggherren anslo (samme sted).
+- Gravenivået ved akse 5: AN22 gjelder til det er målt, og toppen av rekke 5 regnes som usikker (AN173).
+- Mengden stein: ca. 15 m³ (5–28) i stedet for 5–15 m³.
+- Muren på bildene med lista: sørveggen (AN172).
+- Hull 3 ved svillen: hullet blir liggende i hjørnet, men graves ikke dypere enn i dag og steinen kappes ikke uten regnet avstiving, som i tegningene K-403–K-405. Svillen og veggfoten undergraves ikke (linja 1:1).
+
+**Filer:** nytt `prosjektering/kjeller/notat_bilder_grunn.md`. Registerrader i `temp/T197.79/register.md`: AN170–AN173, endringer i AN22, AN23 og AN80, K197–K198, en rad i README-en i `prosjektering/kjeller/`, A10, A11 og beslutningsloggen.
+
+**Forbehold:** bildene viser bare overflaten, uten målestokk og koter. Radene uten faste punkter kan bomme med ca. én rad. Tykkelsen på steinlaget er anslått. Bildene med lista (kl. 13.44–13.46) og tre av bildene av rekke 5 er sett for å kunne sammenligne. De er ikke beskrevet her.
+
+**Venter på byggherren:**
+
+- Ett mål fra taket til toppen av 5-1 og til bakken ved siden av, tatt av Kristian eller Ole Morten. Det avgjør AN22 ved muren, AN80 og A11.
+- Melding til Riksantikvaren med bilde og sted for jernringen og jernstangen på `_115136`/`_115137` (F–G, ca. 9–13 m fra Fjordgata). Ikke vurdert av arkeolog. Om de er flyttet, er ikke kjent. Meldingen kan også rette e-posten 18.12: ringen ligger trolig ikke i hjørnehullet, og massene ligger trolig ved rekke 5 og ikke ved rad 7–8.
+- Om steinene i nordøst kan flyttes, avgjøres med RIB, og de røres ikke før Riksantikvaren har svart (e-posten 18.12).
+
+**Agenter:** 1 implementer, 1 reviewer (arkeolog/saksbehandler hos Riksantikvaren) og 2 checkere (felles med snittegningene). Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 1.
+
+**Tidsbruk:** 13:40–13:51, 14:15–14:19 og 14:25–14:26 med rettingene og samkjøringen, ca. 16 min, målt med `date`.
 
 ---
 
@@ -7278,7 +7697,7 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 ---
 
-### T197.84 `[ ]` Global stabilitet under karet: tiltak for de dype glideflatene
+### T197.84 `[~]` Global stabilitet under karet: tiltak for de dype glideflatene
 
 **Mål:** Finne og regne tiltaket som gir sikkerhet 1,4 for de dype glideflatene under karet og fra muren mot kanalen, og avgjøre om det samme tiltaket kan erstatte pelene ved kanalkanten.
 
@@ -7300,9 +7719,94 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Berørte filer:** `scripts/kjeller_skraaning.py`, `beregninger/skraaning.json`, `notat_glidning.md`, `notat_fundamenter_kanal.md`, `mengder.md`, `antakelser.md`, `avklaringer.md`
 
+**Regnet 2026-12-20, ikke løst: venter på trykksonderingen og byggherrens valg av vei videre.** Tiltakene for de dype glideflatene under karet er regnet og regnet om etter tre kontrollrunder. **Med middels leire holder ikke pelene ved kanten alene. Kar på peler (ca. 105 peler under karet i tillegg til de 60 ved kanten) holder knapt hvis su er midlere skjærstyrke, og ingen vei holder hvis su er aktiv skjærstyrke fra trykksonderingen. Kar på peler er fortsatt prisgrunnlaget, og hele kjellerkonseptet er betinget av trykksonderingen, som bør gjøres før mer detaljprosjektering.**
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+
+- *Runde 1:*
+  - Skyvet fra Fjordgata (115–158 kN/m), glideflater fra gata og en sammensatt flate er lagt inn (AN190).
+  - To lastnivåer er regnet: ψ2 og γQ 1,3 (AN191).
+  - FS er vist med og uten armeringsvirkning. 20 mm forskyvning er ikke forenlig med fugen ved trapperommet.
+  - Byggefasene og rekkefølgen er regnet.
+  - Den laveste troverdige su-profilen og su-grensen er regnet.
+  - Motfylling og kar på peler er regnet, søket er utvidet, og følsomheten for kanalbunnen er vist.
+- *Runde 2:*
+  - su-grensene gjelder nå aktiv su, med anslåtte faktorer for anisotropi langs flaten. Det er krav til tolkningen: Nkt kalibreres, og den karakteristiske verdien er forsiktig (AN196, AN198).
+  - Toppen av notatet sier nå at middels leire ikke holder med pelene ved kanten alene med noe lastnivå.
+  - Kar på peler er regnet med pelenes sideveis motstand. Strekkpeler med lettere kar og en kortere kjeller er regnet, og veiene videre står i én tabell.
+  - Lengre peler (spiss −28) er regnet: de endrer ikke konklusjonen.
+  - Småting fra tallkontrollen er rettet.
+- *Runde 3:*
+  - Kar på peler var regnet for gunstig. På den sammensatte flaten var pelene under karet telt to ganger: alle 105 ga sideveis motstand (540 kN/m), og radene forbi vt fikk i tillegg armeringskraft. Nå gir bare radene bak vt sideveis motstand, og radene forbi vt bare armering (AN197).
+  - Den sideveis motstanden er regnet med p-y per pel, med gruppevirkning rad for rad (AN137). Pelehodene er innspent i plata, og momentet er et krav til plata (AN138).
+  - Armeringskraften i pelene bruker nå samme reduksjon for anisotropi som flaten.
+  - Strekkpelene (C) er regnet med sideveis motstand, og det er søkt etter minste antall og lengde (AN139).
+  - Grensene for aktiv su er regnet på nytt. B, C og D er regnet med 1,75 og 2,0 × middels, så ingen grense er ekstrapolert.
+  - Toppen av notatet gir ett svar for hver tolkning av su.
+  - Følgene for resten av kjelleren hvis karet står på peler er ført opp som det som må regnes før veien låses (AN199).
+  - Pelelengden under karet er rettet til 23,35 m, og bunnen av den sammensatte flaten med spiss −28 er rettet til −15 til −18.
+
+**Resultat (kort, kilden gjelder):** laveste FS med middels leire og γQ 1,3, med ψ2 i parentes (`notat_glidning.md`, «Tiltak for de dype glideflatene», `beregninger/skraaning_tiltak_resultat.json`):
+
+| Vei videre | Midlere su | Aktiv su | Aktiv su for 1,4 med γQ 1,3 |
+|---|---|---|---|
+| A. Pelene ved kanten | 1,16–1,21 (1,30–1,36) | 0,83–0,88 (0,92–0,99) | ca. 1,8 × middels, interpolert |
+| A2. Spiss −28 | 1,17–1,22 (1,31–1,39) | 0,85–0,90 | ca. 1,8 ×, interpolert |
+| B. A og motfylling 1,5 m | 1,21–1,26 (1,36–1,43) | 0,86–0,91 (0,96–1,03) | ca. 1,7 ×, interpolert |
+| C. A, strekkpeler og lettere kar | 1,29–1,34 (1,46–1,53) | 0,94–0,99 (1,06–1,13) | ca. 1,55 ×, interpolert |
+| D. A og kortere kjeller | 1,18–1,22 (1,32–1,39) | 0,84–0,89 (0,94–1,01) | ca. 1,75 ×, regnet |
+| E. Kar på peler og A | 1,43–1,49 (1,58–1,65) | 1,05–1,08 (1,19–1,22) | ca. 1,4 × (ca. 28 + 2,1 kPa/m), interpolert |
+
+- E med 20 % lavere kraft for pelene side om side gir 1,40, og med leddet pelehode 1,24.
+- C når ikke 1,4 med γQ 1,3 og midlere su uansett antall (høyst 1,35–1,40 med 13 rader). Med ψ2 holder C fra 4 rader à 15 til −22,5 (60 strekkpeler).
+- Bløt leire: ingen løsning holder. Med den laveste troverdige profilen gir A 0,75–0,77. Profilen er tilbakeregnet med isotrop su og er for gunstig hvis su er aktiv.
+
+**Alternativer og valg:**
+
+- Prisgrunnlag: E, kar på peler med innspente pelehoder. Det er den eneste veien som holder med γQ 1,3 når su er midlere, og den som krever minst av leira når su er aktiv. Den har ca. 165 peler, ca. 3 820 pelemeter og ca. 464 t stål (`notat_glidning.md`, «Alternativer og valg»).
+- C er ikke valgt: ved grensen for aktiv su trenger den like mange peler under karet som E, og den holder for et smalere spenn (samme sted).
+- Besparelse: viser trykksonderingen aktiv su minst ca. 1,8 × middels, sløyfes pelene under karet, og A står alene (samme sted).
+- Under ca. 1,4 × middels holder ingen vei. Kjelleren må da gjøres mindre eller lettere i tillegg (C, D), eller kjellerkonseptet vurderes på nytt. B er ikke reserve: den gir lite og krever tillatelser (samme sted).
+
+**Filer:**
+
+- Scripts og beregninger: `scripts/kjeller_skraaning.py` (skyv, trafikk, lastnivå, sammensatt flate, utvidet søk, su-profiler, anisotropi også i pelene, kar på peler og strekkpeler med sideveis motstand per rad uten dobbelttelling, kortere kar), `prosjektering/kjeller/beregninger/skraaning.json` og `skraaning_tiltak_resultat.json`.
+- Notater: `prosjektering/kjeller/notat_glidning.md` og `notat_fundamenter_kanal.md`, og `beskrivelse/F-02_fundamenter_mot_kanalen.md`.
+- Registrene fra runde 1 (`antakelser.md`, `avklaringer.md`, `mengder.md`, `README.md`, `rettinger_isy_beskrivelse.md`). Radene fra runde 2 og 3 står i `temp/T197.84/register.md` og er ikke ført inn.
+- Til andre: `temp/T197.84/til_kontrollplanen.md`, `til_rekkefolgen.md` og `til_trapperommet.md`.
+
+**Forbehold:**
+
+- Leira er ikke målt, og anisotropifaktorene er anslag. Alle grensene for aktiv su hviler på dem.
+- Lastnivået låses mot NS-EN 1997-1 og NS-EN 1990 med nasjonalt tillegg, som ikke er skaffet.
+- Armeringsvirkningen ved kanten må bekreftes av geotekniker med elementmetode.
+- Kar på peler er et overslag med liten margin. Pelene under karet er ikke dimensjonert, og bæreevnebruddene under plata er ikke vurdert for den løsningen (modellartefakt).
+- Glidningen med tennene, oppdriften, plata som pelebåret, setningsforskjellene og pelesettingen i gropa er ikke regnet for kar på peler (AN199).
+
+**Venter på byggherren:** ingen løsningsvalg. Trykksonderingen med prøveserie (også direkte og passiv skjær) må bestilles før mer detaljprosjektering. Er aktiv su under ca. 1,4 × middels, må kjellerkonseptet vurderes på nytt (mindre eller lettere kjeller).
+
+**Ikke kontrollert:**
+
+- Rettelsene etter runde 3 er tallsjekket (ca. 110 tall, alle 1 719 resultatceller gjenskapt, dobbelttellingen bekreftet fjernet, ingen vesentlige funn), men ikke vurdert på nytt av geotekniker. Det gjelder `tank_lateral` og `composite_search` (radene bak og forbi vt, vt like ved radene), anisotropien i armeringskraften, «spiss_per_rad», og alternativene for kar på peler, strekkpeler og «aktiv su (ADP)».
+- Det nye avsnittet «Følger for resten av kjelleren hvis karet står på peler» er ikke regnet.
+- Elementmetode er ikke brukt.
+
+**Agenter:** 2 implementere, 1 reviewer (geotekniker) og 2 checkere. Vesentlige funn: 17 tatt inn, 0 avvist. Runder: 3.
+
+**Tidsbruk:** 13:40–15:22, 102 min samlet for global stabilitet under karet og pelene ved kanalkanten, løst som ett arbeid (ca. 70 min på denne), og runde 3 15:27–15:49 (22 min). Runde 1 tok 14:50–15:12 og runde 2 15:12–15:22. Ventetid på kjøringer er med.
+
+**Tillegg samme dag (samkjøringen etter trapperommet):** tallene er samkjørt uten at noen valg er endret. Kl. 16:32–16:43, ca. 11 min.
+- **Pelene ved kanten:** `tillegg_trapperom_kN` 635 → 798 (kassen 682 kN på pelesonen, AN140). Lasten blir ca. 9 700 kN (før ca. 9 500), og utnyttelsen 0,56 med middels leire og 1,12 med bløt leire (68 peler for lasten). Det trengs fortsatt 34 peler for lasten, og antallet styres av armeringen. Stabiliteten ved kanten er ikke regnet om, fordi tillegget ikke går inn i den.
+- **Pelene under karet:** de tre radene à 5 under utvidelsen og stripen er lagt inn som armering i de fire alternativene for vei E. Sideveis motstand (de står forbi vt) og last ned i pelene er ikke regnet med, og det er på den sikre siden. E gir nå 1,46–1,51 med γQ 1,3 (ψ2 1,62–1,67) og 1,10–1,11 med aktiv su (før 1,43–1,49 og 1,05–1,08). Grensen for aktiv su er ca. 1,35 × middels, ca. 27 + 2,0 kPa/m (før ca. 1,4). Med pelene side om side 20 % lavere blir det 1,42, og med leddet hode 1,27.
+- **Mengdene for kar på peler:** ca. 180 peler (120 under karet, utvidelsen og stripen), ca. 4 170 pelemeter og ca. 506 t stål. Under karet alene er det ca. 2 800 m, ca. 340 t og ca. 1 680 skjøter.
+- **Bæreevnebruddet ved trapperommet** er regnet på nytt med kassen bare i pelesonen: 1,49 med stripen på grunnen og 1,66 med stripen i pelene (før 1,34). Glideflatene ut mot kanalen er uendret (1,69–1,95).
+- **Ellers:** injeksjonsslangen er ca. 292 m (før 241, nå med de 51 m skjøter mellom feltene). Betong levert er ca. 73 billass (B) i `mengder.md`. «Ca. 60» i A-01 var utdatert og viser nå til mengdene. Merknaden om 792 kN er ført i `egenvekt_etter.json`. K-303 viser bare de 60 pelene ved kanten og er ikke endret.
+- **Ikke rettet** (filene er ikke mine): 635 kN og «regnes på nytt» i `notat_heis.md`, 241 m i T-01-beskrivelsen, `rettinger_isy_beskrivelse.md` og `tegningsliste.md` (K-302), og 28 + 2,1 kPa/m i `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`.
+- Samkjøringen er ikke kontrollert av reviewer.
+
 ---
 
-### T197.85 `[ ]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
+### T197.85 `[x]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
 
 **Mål:** Regne alternativene til dagens løsning, der kassen i trapperommet roterer om pelene ved kanalkanten, og få kontrollert beregningen av helningen.
 
@@ -7310,7 +7814,7 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Les:** `prosjektering/kjeller/notat_heis.md` (trappegangen, «Fugen: bevegelse og kapasitet», «Tidsforløpet og døra» og «Alternativer og valg»), `beskrivelse/V-04_trappegang.md`, `scripts/kjeller_trappegang.py`, `beregninger/trappegang.json`, AN95–AN99, AN107–AN111 og AN125.
 
-**Fremgangsmåte:** (1) regn (a), (b) og (c) for M 2, 3,5 og 5 MPa: bevegelsen i fugen, helningen, spranget ved døra, oppdriften og stabiliteten i snittet gjennom trapperommet. (2) velg og rett grunnlaget, med «Alternativer og valg». (3) kontroller skjær og moment i vangene E og F ved overgangen v 28,2 så langt armeringen er kjent. (4) kontrollen går også gjennom helningen.
+**Fremgangsmåte:** (1) regn (a), (b) og (c) for M 2, 3,5 og 5 MPa: bevegelsen i fugen, helningen, spranget ved døra, oppdriften og stabiliteten i snittet gjennom trapperommet. (2) velg og rett grunnlaget, med «Alternativer og valg». Fugeløsningen velges her uten leverandørens bekreftelse av omegaprofilen, som først hentes inn når hele planen er ferdig (S47 i `avklaringer.md`). (3) kontroller skjær og moment i vangene E og F ved overgangen v 28,2 så langt armeringen er kjent. (4) kontrollen går også gjennom helningen.
 
 **Rydding (krever byggherrens ja):** skissene `trappegang_iso`, `trappegang_riss` og `trappegang_problem` (.png og .svg) i `prosjektering/kjeller/beregninger/` og `scripts/kjeller_trappegang_figur.py` viser geometrien som ble forkastet 2026-12-15 og er tatt ut av `scripts/build_figures.py`. De slettes ikke uten at byggherren har sagt fra.
 
@@ -7320,13 +7824,68 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Estimat:** 45–60 min pluss kontroll.
 
-**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.81 (kanalkanten), T197.45 (trykksonderingen), T197.87 (kjerneprøver og armering i vangene), T197.89 (leverandørens bekreftelse).
+**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.81 (kanalkanten), T197.45 (trykksonderingen), T197.87 (kjerneprøver og armering i vangene), T197.89 (leverandørens bekreftelse, sendes først når planen er ferdig).
 
 **Berørte filer:** `scripts/kjeller_trappegang.py`, `beregninger/trappegang.json`, `notat_heis.md`, `beskrivelse/V-04_trappegang.md`, `mengder.md`, `antakelser.md`
 
+**Løst 2026-12-20.** Trapperommet er regnet på nytt med pelesonen fra v 25,8 og rettet etter to kontrollrunder. Kassen hviler på pelene, og fugen ligger ved v 25,4 med OKB 41 uten forhåndsforskyvning. Karet står på peler som i prisgrunnlaget, og utvidelsen og stripen får også peler, så begge sider av fugen står på peler.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- **Runde 1:**
+  - **Fugen:** utnyttelsen 0,43 og grensen 118 mm var for gunstige. Fugen er nå regnet med fast forhåndsforskyvning 0 og begge fortegn. Krypet er regnet eksentrisk, og tidevannet, karets svinn og 10 mm lukking er tatt med. Åpningen er 20–50 mm.
+  - **Stagene** er regnet med momentlikevekt. Med fugen ved døra ville det sørligste staget fått 1,10. Den tette gjennomføringen er detaljert.
+  - **Byggefasen** er regnet.
+  - **Beregningsfilene** er rettet, og pelesonen leses fra `kantsone.json`.
+  - **Vangene og plata** er regnet som bjelke på fjærer, og vangene sages ikke over.
+  - **Reserven (d)** er gjort betinget av både M og en bekreftet åpning. Det som låses ved støp, står samlet i én liste.
+  - **Lasten på pelene** er oppgitt på samme basis som pelenotatet.
+  - **Fugen ved v 25,4** er vurdert og valgt.
+- **Runde 2:**
+  - **Karets side av fugen** stod på grunn som setter seg, fordi pelene under karet bare står i v 1,5–18,3. Uten peler der setter grunnen ved fugen seg 29–70 mm, og fugen får 0,75–1,53. Valgt: 15 peler under utvidelsen og stripen (AN147).
+  - **Målingene:** grensen gjelder nå resultanten, målt i tre retninger. Varsel er satt ved 45 mm og tiltak ved 55 mm. Grensene er valgt, ikke beregnet.
+  - **Søylene i akse 3 og 2:** det står i notatet hva setningsforskjellen betyr, og hvem som må ta den (G-02 og lastkjeden).
+  - **`mengder.md`:** fugeposten, gulvfugeprofilen langs fugen (5,8 m) og den fjernede terskelen er rettet.
+  - **AN107 og AN108** er rettet (10 mm lukking, svinn i karet og krypet), og `glidning_karet_mm` er satt til 10.
+  - **Småting:** «12 stag» i `trappegang.json` er rettet, og det står at 792 kN er bevart bevisst i lastkjeden. V-04 oppgir 682 kN, og trykket under karplata er rettet til 0,19 bar.
+  - **Avvist:** at byggefasen var avstemt mot plasseringen ved døra. Tallene i notatet, AN146 og V-04 (279 kN, +1,63, 18 kN, 0,04) er fra den valgte plasseringen (`g_v_25_4`). Ved døra er tallene 344 kN, +1,57, 41 kN og 0,09.
+
+**Resultat (kort, kilden gjelder):**
+- Kassen (v 25,4–29,65, 682 kN) står på pelesonen med resultanten innenfor kjernen. Stripen v 24,12–25,4 hører til karet, og karet, utvidelsen og stripen står på peler.
+- Fugen: utnyttelse 0,63 med 20 mm og 0,99 med 50 mm forskyvning før armeringen virker. Grensene er ca. 59 mm sprang og ca. 57 mm åpning. Uten pelene under utvidelsen og stripen holder fugen ikke (0,75–1,53).
+- Pelene under utvidelsen og stripen: 15 stykker i tre rader, ca. 350 pelemeter. Det tar pelene under karet fra ca. 105 til ca. 120.
+- Stagene: 10 stag, med 0,45 på det mest belastede (momentlikevekt). Byggefasen: karplata flyter uten stag over ca. +1,63, og med stagene er utnyttelsen 0,04.
+- Vangene ved v 25,8: E holder, og F trenger ca. 2 100 mm² overkantarmering eller blir et ledd. Vangene sages ikke over.
+- Tallene står i `notat_heis.md`, «Trappegangen mot nordøst», og `trappegang_resultat.json`, `fuge.etter_kontrollen`.
+
+**Alternativer og valg:**
+- **Fugens plassering:** v 25,4 er valgt foran døra (stagene overbelastet, lang utkraging) og foran v 25,8 (spranget ville endret det første opptrinnet).
+- **Karets side av fugen:** peler under utvidelsen og stripen er valgt. Uten dem står fugen på grunn som setter seg, eller karplata krager ca. 7 m ut og risser. Det holder ikke. En fugeplassering med samme grunnlag på begge sider finnes ikke uten peler der.
+- **Bæringen:** kassen på pelene. (a), (b) og (f) holder ikke. Uten peler under karet gjelder reserven: (d) med M ≥ ca. 3,5 MPa og liten åpning, ellers (e) senkbar kasse.
+- **Fugesystemet:** OKB 41 og ikke FM-båndet. Leverandørens svar avgjør marginen (S47).
+
+**Filer:** `scripts/kjeller_trappegang.py`, `prosjektering/kjeller/beregninger/trappegang.json`, `trappegang_resultat.json`, `notat_heis.md` (avsnittet om trappegangen), `beskrivelse/V-04_trappegang.md`, `antakelser.md` (AN140–AN147, og AN96, AN99, AN107, AN108, AN109, AN125 og AN129 rettet), `avklaringer.md`, `mengder.md` og `README.md` i `prosjektering/kjeller/`. Følgeendringer står i `temp/T197.85/register.md`, blant annet peleantallet, lastkjeden, G-02 og T-01. Målingene står i `temp/T197.85/til_malinger.md`.
+
+**Forbehold:**
+- Setningen i pelegruppene er antatt (AN142), og forskyvningen før armeringen virker er ikke vist (AN144). Med 50 mm er fugen fullt utnyttet.
+- Kar på peler holder bare så vidt (`notat_glidning.md`), så reserven kan bli aktuell.
+- Varsels- og tiltaksgrensene er valgt, ikke beregnet.
+- Mengdene i V-04 er ikke regnet om for stripen (under 25 % avvik).
+- Vangene er regnet med sekantstivhet. Armeringen er ikke kjent.
+- Hvor stor setningsforskjell brygga tåler mellom aksene 2 og 3, er ikke vurdert (G-02 og lastkjeden).
+
+**Venter på byggherren:**
+- Henvendelsen til leverandøren om OKB 41 (fire spørsmål i notatet) sendes når hele planen er ferdig (S47).
+- Rydding: skissene `trappegang_iso`, `trappegang_riss` og `trappegang_problem` (.png og .svg) i `prosjektering/kjeller/beregninger/` og `scripts/kjeller_trappegang_figur.py` slettes bare hvis byggherren sier ja.
+
+**Agenter:** 1 implementer, 1 reviewer (RIB) og 1 checker. Vesentlige funn: 9 tatt inn, 0 avvist (6 i runde 1 og 3 i runde 2). Ett ikke-vesentlig funn er avvist med begrunnelse (byggefasen). Runder: 2.
+
+**Ikke kontrollert:** rettelsene etter runde 2 er ikke kontrollert på nytt: pelene under utvidelsen og stripen, beregningen av karets side uten dem, grensene for resultanten og søylene i akse 3 og 2.
+
+**Tidsbruk:** 15:11–15:28 (første løsning), 15:58–16:12 (runde 1) og 16:16–16:21 (runde 2), 36 min etter `date`. Klokka virker for lav i forhold til arbeidet, så tidtakingen er trolig upålitelig.
+
 ---
 
-### T197.86 `[ ]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
+### T197.86 `[~]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
 
 **Mål:** Gjøre pelene ved kanalkanten ferdig dimensjonert: sideveis last fra leire som beveger seg mot kanalen, hvordan de settes under et vernet bygg med lav høyde, og antall og lengde når leira er målt.
 
@@ -7346,9 +7905,68 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Berørte filer:** `scripts/kjeller_kantsone.py`, `beregninger/kantsone.json`, `notat_fundamenter_kanal.md`, `beskrivelse/` (F-02), `mengder.md`, K-303
 
+**Regnet 2026-12-20; endelig antall og om løsningen kan brukes, venter på trykksonderingen.** Pelene ved kanalkanten er dimensjonert for sideveis last fra jord som beveger seg, for settemetoden og for forbindelsen til plata, sammen med den globale stabiliteten under karet: 60 åpne stålrør Ø406×12,5 til ca. −22,5 i fire rader à 15 under de siste 6,4 m av plata. Antallet står med regelen for hva målingene gir. Løsningen er betinget av trykksonderingen. Etter andre kontrollrunde er prisgrunnlaget kar på peler, med ca. 105 peler under karet i tillegg (`notat_glidning.md`).
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+
+*Runde 1:*
+
+- Settemetoden var ikke vist. Valgt nå: åpne rør (lukket spiss forbudt på grunn av fortrengning i skråningen), forboring gjennom fyllet, rekkefølge fra muren og ut med stopp ved poreovertrykk og bevegelse, to prøvepeler, skjøtetype, og at fri høyde måles og entreprenøren vurderer metoden. Andre peletyper er vurdert.
+- η er regnet med leddet hode (0,175 i stedet for 0,176 i de bakre radene, uten betydning). Følsomheten for gruppevirkning langs kanten er vist.
+- Gjenskapingen av de gamle tallene for b1 er dokumentert i `kantsone_resultat.json` («kontroll_mot_forrige», avvik 0).
+- Den gamle peleløsningen er rettet i README, ISY-rettingene og tegningslista. K-303 viser nå pelene i plan, en pel fra hode til spiss med skjøtene og bruddlinje, og tekstene er flyttet fri av skravuren. Gammel tekst i `kantsone.json` og tallene i AN132 og notatet er rettet.
+
+*Runde 2:*
+
+- Rekkefølgen er snudd. Pelene settes nå fra raden ved kanalkanten og innover mot muren, så jorda presses innover og ikke mot den frie flaten i kanalen.
+- Plugging i rørene er tatt med:
+  - Fortrengningen er et spenn, 21–175 m³.
+  - Plugghøyden registreres i hvert rør, og utboring eller spyling av pluggen er et stoppkriterium.
+  - Motholdet er hevet til minst ca. 650 kN (850 kN med fast leire), og det kontrolleres med plugg i prøvepelene (AN136).
+- Pelene ved kanten holder ikke de dype glideflatene alene med middels leire. Lengre peler (spiss −28) hjelper ikke.
+
+**Resultat (kort, kilden gjelder):**
+
+- **Sideveis last** (p-y, 2 mm korrosjon, leddet hode): utnyttelsen er høyst 0,28 av elastisk kapasitet ved 20 mm forskyvning og høyst 0,63 ved 50 mm (`notat_fundamenter_kanal.md`, «Pelene», `kantsone_resultat.json`).
+- **Vertikalt med middels leire:** R_d 343 kN per pel og utnyttelse 0,55. Antallet styres av armeringen.
+- **Ved kanalkanten:** FS 1,69–1,95.
+- **De dype glideflatene:** pelene ved kanten alene gir 1,16–1,21 med γQ 1,3 og middels leire, og holder først fra aktiv su ca. 1,8 × middels. Med kar på peler i tillegg gir de 1,43–1,49 når su er midlere (1,05–1,08 når su er aktiv) og holder fra aktiv su ca. 1,4 × middels (tallene er rettet i tredje runde av oppgaven om global stabilitet) (`notat_glidning.md`).
+
+**Alternativer og valg:**
+
+- Ø273 forlenget: holdt ikke de dype glideflatene. Ø406 er valgt (`notat_glidning.md`).
+- Innspent hode: momentet ved hodet går over elastisk kapasitet ved 50 mm. Leddet hode er valgt (`notat_fundamenter_kanal.md`, «Pelene»).
+- Settemetoden:
+  - Åpne rør, presset etter forboring fra kanten og innover, med registrert plugg, er valgt.
+  - Lukkede rør fortrenger ca. 175 m³ og er forbudt.
+  - Borede stålkjernepeler eller borede rør er alternativet hvis det står berg innen ca. 25 m.
+  - Ramming og vibrering er ikke tillatt (samme sted).
+- Skjøtene: sveis med full gjennomsveis, eller skrudde eller boltede skjøter med dokumentert momentkapasitet, som er å foretrekke på grunn av varmt arbeid under trebrygga (samme sted).
+
+**Filer:**
+
+- Scripts og beregninger: `scripts/kjeller_kantsone.py` (leddet hode i η, kontrollen mot forrige kjøring, `lateral`, `piles`), `prosjektering/kjeller/beregninger/kantsone.json` og `kantsone_resultat.json`.
+- Notat og beskrivelse: `prosjektering/kjeller/notat_fundamenter_kanal.md` og `beskrivelse/F-02_fundamenter_mot_kanalen.md`.
+- Tegning: `scripts/kjeller_tegninger.py` (bare `k303`) og `tegninger/K-303_detalj_fundament_kanal.svg/png`.
+- Registre og lister fra runde 1: `mengder.md` (forboring, prøvepeler, skjøter), `tegninger/tegningsliste.md`, `rettinger_isy_beskrivelse.md`, `README.md`, `antakelser.md` (AN192–AN193). Radene fra runde 2 (AN136, mothold, plugg) står i `temp/T197.84/register.md` og er ikke ført inn.
+
+**Forbehold:**
+
+- Fri høyde (ca. 2,0–2,5 m) og vibrasjonsgrensene er ikke målt. Entreprenøren må vurdere utstyret og motholdet før metoden låses (AN134).
+- ε50, su og St fra prøveserien kan endre momentene og armeringskraften med ca. ±20 % (AN131).
+- Rettingen av motfyllingen i stabilitetsscriptet (steinen ble regnet som slam) endret tallet for «motfylling 1,0 m til v 36» ved kanten. Tallet er oppdatert.
+
+**Venter på byggherren:** ingen løsningsvalg. K-303 har dato 2026-12-20, men `tegningsdato` i `tegninger_grunnlag.json` er ikke endret.
+
+**Ikke kontrollert:** rettelsene etter runde 2 (rekkefølgen, pluggen, motholdet) er ikke kontrollert på nytt. K-303 viser ikke pelene under karet. Overgangen i plata ved v 25,8 og trapperommet over pelene (AN125) er ikke regnet på nytt.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer (geotekniker) og 2 checkere. Vesentlige funn: 12 tatt inn, 0 avvist. Runder: 2.
+
+**Tidsbruk:** 13:40–15:22, 102 min samlet for global stabilitet under karet og pelene ved kanalkanten, løst som ett arbeid (ca. 32 min på denne).
+
 ---
 
-### T197.87 `[ ]` Målinger og prøver utenom trykksonderingen
+### T197.87 `[~]` Målinger og prøver utenom trykksonderingen
 
 **Mål:** Få målt det kjellerplanen venter på og som ikke hører til trykksonderingen, og føre resultatene inn der de brukes.
 
@@ -7375,6 +7993,47 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Berørte filer:** ny arbeidsbeskrivelse i `leveranser/`, `prosjektering/kjeller/kilder.md`, `antakelser.md`
 
+**Arbeidsbeskrivelsen er skrevet 2026-12-20; målingene er ikke utført, så oppgaven står åpen.** Arbeidsbeskrivelsen til eget team har 18 målinger med hva, hvor (akse og v), slik, utstyr, nøyaktighet, hva som noteres og fotograferes, og hva målingen avgjør (AN-nummer), sortert etter hva som haster og låser mest.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- M1: høyden knyttes nå til et offentlig fastmerke i Fjordgata (ca. ±1 cm), og vannflaten er reserve. Overføringen forbi tverrmuren er beskrevet (oppstillinger og vendepunkt i åpningen). Vannflaten leses ovenfra mot et nytt merke 3 på kanalkanten, ikke fra krypkjelleren (også i M14).
+- Sikkerheten: SJA før start, aldri alene, samband og redningsplan, forbud mot å gå i slammet, ikke vadere, gassmåler og sikkerhetsline i krypkjelleren, kulde og mørke, forurenset fyll, og avklaring med havnemyndigheten før båt i elva. I M6 sjekkes eksisterende dybdedata først, og ekkolodd er et alternativ.
+- M8: arbeid under last. Den prosjekterende godkjenner stedene etter M4 og M7 og setter avstanden til søylefotene. Tre kjerner i vange E, to i vange F med prellhammer, og ingen tvers gjennom (AN184).
+- M11: minst tre fastmerker utenfor påvirket område, prismer i tre retninger på muren, sydveggen, langveggene og kantbjelken, og nullmåling over 3–4 uker med springflo. M12 har fått loddprofiler av natursteinsmuren.
+- Småting: risskort i M9, uavhengig takstmann hos naboene (M18), bakken ved sørkanten av feltet B1 i M2 (AN187), leverandørens svar om fugeprofilen i listen over det som kommer utenfra, at byggherren bestiller det innleide, peletallet byttet til henvisning til `notat_glidning.md`, og AN182–AN185 flyttet til riktig plass i `antakelser.md`.
+
+**Resultat (kort, kilden gjelder):**
+- 10 målinger gjør teamet selv (M1–M6, M9, M12–M14), 4 krever innleid utstyr eller fagfolk (M7 armeringsskanning, M8 kjerneprøver, M10 vibrasjonsgrenser, M11 landmåler), og 4 venter på Riksantikvaren eller naboene (M15 stang gjennom slammet, M16 peilerør, M17 foten av murene, M18 inne hos naboene). Det trykksonderingen, geoteknikeren eller leverandøren må gi, er listet, men ikke beskrevet.
+- De fem som låser mest: fri høyde i krypkjelleren (pelemetoden, AN134), innsiden og tykkelsen av sydveggen og etasjeskillet (A10, AN87), nivåene ved akse 5 (AN22/AN80, A11), dybden i kanalen (AN74/AN127) og armeringen i vange F (AN145, låses ved første støp). Høydemerket (M1) er forutsetningen for alle kotene.
+- Ingen av målingene som kan gjøres nå, graver eller stikker i grunnen (AN183).
+- Ingen engelsk kortversjon: oppgaveteksten ber ikke om den.
+
+**Alternativer og valg:**
+- Høydereferansen: offentlig fastmerke i Fjordgata (valgt), vannflaten mot Kartverkets målte vannstand (reserve, ±0,05–0,10 m), landmålerens fastmerker (erstatter begge, AN182). Begrunnelse: fastmerket er enklere og mer nøyaktig, og teamet kan starte uten innleid hjelp.
+- Kanalen: flatt lodd eller ekkolodd (valgt) eller stang gjennom slammet (venter). Begrunnelse: stanga går ned i bunnen, som kan høre til kulturminnet (AN183).
+- Tykkelsen på sydveggen: mål via et felles punkt i kjelleren og første etasje (valgt), ikke boring. Begrunnelse: ingen inngrep i gammel mur.
+- Kjerneprøvene: tre i vange E, to i vange F med prellhammer (valgt), mot tre i hver. Begrunnelse: vange F er smal og bærer søyler (AN184).
+
+**Filer:** `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` (ny). Registrene: `prosjektering/kjeller/antakelser.md` (AN182–AN185 etter AN181), `avklaringer.md` (Beslutningslogg), `README.md` (leveranser). Følgeendringer i andre notater: `temp/T197.87/register.md` og `temp/T208.04/register.md`.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer (utførende og uavhengig kontrollør) og 1 checker. Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 2 (runde 2 fant ingen vesentlige funn, og tre småting ble rettet).
+
+**Forbehold:**
+- Målingene starter først når byggherren sier fra (S26).
+- Tykkelsen på sydveggen via første etasje forutsetter at ytterflaten i kjelleren flukter med fasaden over (±3 cm).
+- M14 krever at det står vann i hull som alt er åpne. Ellers gir den bare at grunnvannet står under bunnen av hullet.
+
+**Venter på byggherren:**
+- Klarsignal til å starte målingene (S26).
+- Bestilling av landmåler (tidlig, fordi nullmålingen tar 3–4 uker), armeringsskanning, kjerneprøver, vibrasjonsfagperson, uavhengig takstmann, og leie av gassmåler (og eventuelt ekkolodd).
+- Avklaring med havnemyndigheten om båt i elva (M6).
+- Avklaring med Riksantikvaren om stang gjennom slammet, peilerørene, inklinometrene og poretrykksmålerne, og om kjerneboring i vangene fra 1983 er greit (AN183). Ligger på kritisk vei.
+- Avtale med naboene om peilerør, prismer og tilstandsregistrering inne (M16, M18). Ligger på kritisk vei.
+
+**Ikke kontrollert:** at akse 9 og v-kotene i K-102 stemmer med det teamet ser på stedet. Avstandene i M3 måles derfor fra søylene, ikke fra aksene.
+
+**Tidsbruk:** 16:26–16:40 og 16:44–16:51, ca. 21 min (begge oppgavene sammen, delt med kontrollplanen for geoteknikk, med rettingen etter kontrollen).
+
 ---
 
 ### T197.88 `[ ]` Standardene med nasjonale tillegg: kombinasjonsfaktoren for trafikk og materialfaktoren for stabilitet
@@ -7395,25 +8054,151 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Berørte filer:** `antakelser.md` (AN92, AN113), `kilder.md`, `notat_glidning.md`, avskrift i `bakgrunn/`
 
+**Merknad 2026-12-20:** Omregningen av global stabilitet viste at lastnivået (full nyttelast med lastfaktor mot vedvarende last) ikke avgjør om grunnlagets middels leire holder: ingen vei når kravet med noen av dem. Lastnivået flytter bare grensen for hvor sterk leira må være (`prosjektering/kjeller/notat_glidning.md`). Planen for oppstempling bruker dessuten NS-EN 1992-1-1 og NS-EN 1992-4 (K177 og K178) uten at standardene ligger i repoet.
+
 ---
 
-### T197.89 `[ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet
+### T197.89 `[ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet (sendes når kjellerplanen er ferdig)
 
 **Mål:** Få skriftlig fra leverandøren at fugeprofilen mellom trapperommet og karet tåler bevegelsen den er dimensjonert for.
 
+**Byggherrens beslutning 2026-12-20 (S47 i `prosjektering/kjeller/avklaringer.md`):** Henvendelsen sendes ikke før hele kjellerplanen er ferdig. Planen venter ikke på svaret. Prosjektet velger selv fugeløsningen etter S45 og bruker den det mener er rett. Valget tas når trapperommet og pelene regnes, og føres under «Alternativer og valg» i `notat_heis.md`.
+
 **Bakgrunn:** Fugen er en klemt omegaprofil (Sika Waterbar Omega Clamped OKB 41, K170). Databladet oppgir 65 mm ved 3,0 bar. Her er vanntrykket ca. 0,2 bar, bevegelsen er nesten bare et loddrett sprang på tvers av profilen (84 mm uten og 60 mm med 35 mm forhåndsforskyvning, utnyttelse 0,92), og forhåndsforskyvningen er prosjektets forutsetning (AN109). Kontrollen 2026-12-20 pekte på at verdien for skjærforskyvning ved dette trykket og godkjenning av forhåndsforskyvningen bare kan komme fra leverandøren.
 
-**Fremgangsmåte:** (1) prosjektet skriver en kort henvendelse med geometri, vanntrykk og bevegelser, uten mer om prosjektet enn nødvendig. (2) byggherren sender den. (3) svaret føres i `kilder.md`, og AN109 får status «bekreftet» eller «erstattet». (4) holder ikke profilen, velges fugesystemet for ±90–100 mm som alt står som alternativ.
+**Fremgangsmåte:** (1) prosjektet skriver en kort henvendelse med geometri, vanntrykk og bevegelser, uten mer om prosjektet enn nødvendig. (2) byggherren sender den når hele kjellerplanen er ferdig. (3) svaret føres i `kilder.md`, og AN109 får status «bekreftet» eller «erstattet». (4) svaret holdes mot fugeløsningen planen har valgt. Bygger planen på omegaprofilen og den ikke holder, velges fugesystemet for ±90–100 mm som alt står som alternativ.
 
-**Stopp og spør:** henvendelsen sendes av byggherren, ikke av prosjektet.
+**Stopp og spør:** henvendelsen sendes av byggherren, ikke av prosjektet, og ikke før planen er ferdig.
 
 **Ferdig når:** svaret er ført, og fugen er bekreftet eller byttet.
 
 **Estimat:** 10–15 min for henvendelsen.
 
-**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.85 (trapperommet og pelene).
+**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.85 (trapperommet og pelene, der fugeløsningen velges; den venter ikke på denne oppgaven).
 
 **Berørte filer:** utkast i `leveranser/`, `kilder.md`, `antakelser.md` (AN109), `notat_heis.md`
+
+**Endret grunnlag 2026-12-20 (etter omregningen av trapperommet):** fugen er flyttet til v 25,4 og monteres uten forhåndsforskyvning. Utnyttelsen er 0,63 med 20 mm og 0,99 med 50 mm forskyvning av jorda, så leverandørens svar avgjør marginen og ikke bare bekrefter valget. Henvendelsen må derfor bygge på bevegelsene i de reviderte avsnittene om trappegangen i `prosjektering/kjeller/notat_heis.md` (sprang, åpning, lukking når karet går mot kanalen, svinn, vekslende last med tidevannet), ikke på tallene i «Bakgrunn» over. Den sendes fortsatt først når hele planen er ferdig (S47).
+
+---
+
+### T197.90 `[ ]` Karet på peler: følger for plata, tennene, oppdriften og setningene
+
+**Mål:** Regne hva det betyr for resten av kjelleren at karet står på peler, slik prisgrunnlaget for global stabilitet forutsetter, og føre det inn i grunnlaget eller vise at veien ikke holder.
+
+**Bakgrunn:** Stabiliteten mot dype glideflater ble regnet om 2026-12-20. Kar på peler er prisgrunnlag, betinget av trykksonderingen. Plata, tennene mot glidning, mengdene og tegningene bygger fortsatt på et kar uten peler under. Punktene står i `prosjektering/kjeller/notat_glidning.md`, «Følger for resten av kjelleren hvis karet står på peler» (AN199), og er ikke regnet. Vurder før start om oppgaven bør vente på trykksonderingen: er leira sterk nok, sløyfes pelene under karet, og er den for svak, holder ingen vei.
+
+**Les:** `prosjektering/kjeller/notat_glidning.md` (toppen, «Alternativer og valg», «Følger for resten av kjelleren»), `notat_fundamentering.md` (glidningen med tennene), `beskrivelse/P-01_bunnplate.md`, `notat_heis.md` (trapperommet og pelene under utvidelsen), `beskrivelse/G-02_midlertidig_sikring.md`.
+
+**Fremgangsmåte:** (1) glidningen når pelene bærer karet og normalkraften under plata faller bort: hva tar skyvet fra Fjordgata, tennene, pelene eller begge. (2) oppdriften: strekk i pelene, vekslende aksiallast med tidevannet og forankringen i plata. (3) plata som pelebåret: gjennomlokking, moment fra innspente pelehoder, armering og tykkelse. (4) setningsforskjeller mot langveggene, natursteinsmuren og trapperommet. (5) pelesetting i gropa uten plate å ta mothold i, ved siden av understøpingene. (6) mengder og tegninger. (7) «Alternativer og valg»: om kar på peler fortsatt er riktig prisgrunnlag når følgene er regnet.
+
+**Kontroll:** nivå 2, med reviewer som RIB og geotekniker og to checkere.
+
+**Stopp og spør:** ingen løsningsvalg (S45). Holder ingen løsning, beskrives de beste forsøkene og hva som mangler.
+
+**Ferdig når:** hvert av punktene 1–5 er regnet eller ført som krav med tall, og grunnlaget er samstemt med valget.
+
+**Estimat:** 90–120 min pluss kontroll.
+
+**Kobling:** T197.84 (global stabilitet), T197.45 (trykksonderingen), T197.85 (trapperommet), T197.22 (oppstempling og rekkefølge).
+
+**Berørte filer:** `notat_glidning.md`, `notat_fundamentering.md`, `beskrivelse/P-01_bunnplate.md`, `mengder.md`, `antakelser.md`, `scripts/kjeller_skraaning.py` eller nytt script
+
+---
+
+### T197.91 `[ ]` Kantbjelken og plastringen: stabiliteten for åpen seksjon
+
+**Mål:** Regne stabiliteten når det graves for kantbjelken og plastringen under middel lavvann ved kanalkanten, og fastsette seksjonslengde og hvor lenge en seksjon kan stå åpen.
+
+**Bakgrunn:** Gravingen skjer uten spunt ved foten av skråningen, der de dype glideflatene kommer ut. Kontrollplanen for geoteknikk fikk 2026-12-20 et stoppunkt per seksjon (KG20), men grensen mangler fordi fasen ikke er regnet. Det står som åpent punkt i `prosjektering/kjeller/notat_fundamenter_kanal.md`.
+
+**Les:** `prosjektering/kjeller/notat_fundamenter_kanal.md`, `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `beskrivelse/G-02_midlertidig_sikring.md` (fase 1), `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (avsnitt 3.3, KG20), `scripts/kjeller_kantsone.py` og `scripts/kjeller_skraaning.py`.
+
+**Fremgangsmåte:** (1) legg åpen seksjon inn som fase i stabilitetsmodellen, for ulike lengder og vannstander. (2) velg seksjonslengde, åpen tid og rekkefølge, og behold forbudet mot å presse peler samtidig. (3) før grensen inn i KG20 og G-02.
+
+**Kontroll:** nivå 2.
+
+**Stopp og spør:** ingen løsningsvalg (S45).
+
+**Ferdig når:** KG20 har en grense med tall, og G-02 og F-02 sier det samme.
+
+**Estimat:** 30–45 min pluss kontroll.
+
+**Kobling:** T197.84 (global stabilitet), T197.86 (pelene ved kanalkanten), T208.04 (kontrollplanen for geoteknikk).
+
+**Berørte filer:** `scripts/kjeller_kantsone.py`, `notat_fundamenter_kanal.md`, `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `beskrivelse/G-02_midlertidig_sikring.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`
+
+---
+
+### T197.92 `[ ]` Plata i landkaret ved overgangen til pelesonen: skjær og flyteledd
+
+**Mål:** Kontrollere plata i landkaret og vangen i rekke F ved overgangen til pelesonen, og avgjøre armeringen.
+
+**Bakgrunn:** Omregningen av trapperommet 2026-12-20 viste at vangen i rekke F trenger mer overkantarmering for ikke å bli et ledd, at plata blir et flyteledd, og at skjæret i innspent plate ligger på grensen. Vangene sages ikke over. Plata er ikke kontrollert. Armeringen i vangene er ukjent og skal skannes før plata i landkaret støpes (måling M7 i arbeidsbeskrivelsen for målingene).
+
+**Les:** `prosjektering/kjeller/notat_heis.md` («Utvidelsen, vangene og plata ved overgangen»), `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `beregninger/kantsone.json`, `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` (M7 og M8).
+
+**Fremgangsmåte:** (1) regn plata på fjærende grunn med setningsprofilen, med og uten peler under utvidelsen. (2) velg armering eller ledd. (3) si hva skanningen må vise for at løsningen skal holde.
+
+**Kontroll:** nivå 2.
+
+**Stopp og spør:** ingen løsningsvalg (S45).
+
+**Ferdig når:** plata og vangen har en dimensjonert løsning, eller det står hva skanningen avgjør.
+
+**Estimat:** 30–45 min pluss kontroll.
+
+**Kobling:** T197.85 (trapperommet), T197.86 (pelene ved kanalkanten), T197.87 (målingene).
+
+**Berørte filer:** `scripts/kjeller_trappegang.py` eller `scripts/kjeller_kantsone.py`, `notat_heis.md`, `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `mengder.md`
+
+---
+
+### T197.93 `[ ]` Søylene i akse 2 og 3: setningsforskjellen brygga tåler
+
+**Mål:** Avgjøre hvor stor setningsforskjell den gamle brygga tåler mellom søylene i rekke E og F ved akse 3 og akse 2, og hva som må gjøres med søyleføttene.
+
+**Bakgrunn:** Søylene ved akse 3 står på karets utvidelse og de ved akse 2 på pelesonen. Forskjellen mellom dem avhenger av om karet og utvidelsen får peler (`prosjektering/kjeller/notat_heis.md`, «Utvidelsen, vangene og plata ved overgangen»). Planen for midlertidig sikring har det som åpent punkt. Hva bjelkelaget og konstruksjonen over tåler, er ikke vurdert.
+
+**Les:** `prosjektering/kjeller/notat_heis.md`, `beskrivelse/G-02_midlertidig_sikring.md` («Åpne punkter»), `notat_fundamentering.md` (lastkjeden), `tegninger/tegninger_grunnlag.json` (søylene).
+
+**Fremgangsmåte:** (1) finn spenn og konstruksjon over søylene. (2) sett en tålegrense med begrunnelse. (3) velg tiltak: justerbar søylefot, etterjekking, eller krav til pelene. (4) før det i G-02 og kontrollplanen for geoteknikk.
+
+**Kontroll:** nivå 2, med reviewer som RIB for eldre trekonstruksjoner.
+
+**Stopp og spør:** ingen løsningsvalg (S45).
+
+**Ferdig når:** tålegrensen og tiltaket står i G-02.
+
+**Estimat:** 30–45 min pluss kontroll.
+
+**Kobling:** T197.85 (trapperommet), T197.22 (oppstempling og rekkefølge), T197.90 (følgene av kar på peler).
+
+**Berørte filer:** `beskrivelse/G-02_midlertidig_sikring.md`, `notat_heis.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`
+
+---
+
+### T197.94 `[ ]` Oppstemplingen: vippepunktene regnes om etter prøvehullet (venter på prøvehullene)
+
+**Mål:** Regne bæreevnen under vippepunktene for de utkragede bjelkene på nytt når fyllet er sett.
+
+**Bakgrunn:** Planen for oppstempling holder med middels fyll, men ikke med svakt fyll eller mye koks (`prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`, «Forbehold»). Fyllet er ikke undersøkt, og prøvehullene venter på Riksantikvarens svar.
+
+**Les:** `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`, `beregninger/oppstempling.json`, `scripts/kjeller_oppstempling.py`, og resultatet fra prøvehullene når det foreligger.
+
+**Fremgangsmåte:** (1) før fyllets egenskaper fra prøvehullet inn i inndataene. (2) kjør scriptet. (3) holder det ikke: større fotplate, flyttet vippepunkt eller puter, med «Alternativer og valg».
+
+**Kontroll:** nivå 2, med én reviewer og én checker.
+
+**Stopp og spør:** ingen løsningsvalg (S45).
+
+**Ferdig når:** G-02 har tall for det faktiske fyllet.
+
+**Estimat:** 20–30 min pluss kontroll.
+
+**Kobling:** T197.22 (oppstempling og rekkefølge), T197.41 (arbeidsinstruks for prøvehullene).
+
+**Berørte filer:** `scripts/kjeller_oppstempling.py`, `beregninger/oppstempling.json`, `beskrivelse/G-02_midlertidig_sikring.md`
 
 ---
 
@@ -7844,7 +8629,7 @@ Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten
 
 Gjøres når svarene fra Kristian og Ole Morten hentes inn fra regnearket, så ingen svar går tapt.
 
-### T207 `[~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
+### T207 `[x]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
 
 **Bakgrunn:** Spørsmålet om kontrollkrav og ansvarsrett for kjelleren gjelder hvilken tiltaksklasse geoteknikken og konstruksjonen har, og hva uavhengig kontroll er. Bare byggesaksforskriften § 14-2 lå i repoet. Brukeren ba om alle lovtekster som definerer tiltaksklasser og uavhengig kontroll, og hvilke fagområder som kan få tiltaksklasse, lastet ned med curl, ikke WebFetch.
 
@@ -7898,6 +8683,31 @@ Gjøres når svarene fra Kristian og Ole Morten hentes inn fra regnearket, så i
 **Berørte filer:** `scripts/download_lovkapittel.py` (ny), `bakgrunn/lovverk/byggesaksforskriften_1-2_definisjoner.md`, `bakgrunn/lovverk/byggesaksforskriften_5-3_gjennomforingsplan.md`, `bakgrunn/lovverk/byggesaksforskriften_kap09_foretak_og_tiltaksklasser.md`, `bakgrunn/lovverk/byggesaksforskriften_kap11_utdanning_og_praksis.md`, `bakgrunn/lovverk/byggesaksforskriften_kap12_ansvar.md`, `bakgrunn/lovverk/byggesaksforskriften_13-5_godkjenningsomrader.md`, `bakgrunn/lovverk/byggesaksforskriften_kap14_kontroll_av_tiltak.md`, `bakgrunn/lovverk/pbl_kap22_sentral_godkjenning.md`, `bakgrunn/lovverk/pbl_kap23_ansvar_i_byggesaker.md`, `bakgrunn/lovverk/pbl_kap24_kvalitetssikring_og_kontroll.md`, `bakgrunn/lovverk/oversikt_tiltaksklasser_og_uavhengig_kontroll.md`, `bakgrunn/2025-11-01_veiledende_gjennomforingsplan.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`, `bakgrunn/lovverk/byggesaksforskriften_5-1_5-4_5-5_6-4_soknad_og_rammetillatelse.md`, `bakgrunn/lovverk/pbl_kap21_soknad_og_saksbehandling.md` (alle nye), `docs/arbeidsregler/lovparagrafer.md`, `docs/referanse.md`.
 
 **Kobling:** T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk).
+
+**Løst 2026-12-20.** Notatet om uavhengig kontroll er oppdatert etter rammetillatelsen 17.12.2026. Det som gjenstår om kontroll og ansvarsrett før igangsetting, følges opp i avklaringslista fra oppgaven om avklaringer før igangsetting, så oppgaven kan lukkes.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Svaret «Nei» i søknadsskjemaet er nå et avvik, fordi rammetillatelsen sier at bygget ligger innenfor aktsomhetsområde for kvikkleireskred.
+- Kravet om tiltaksplan har trolig også et eget grunnlag i forurensningsregelverket. Det er merket som fagvurdering som ikke er sjekket mot regelverket. At byggherren mener grunnen er ren, er ikke dokumentasjon.
+- Bare kontrollen av brannkonseptet kan starte nå. Kontrollen av detaljprosjekteringen venter på prosjekterende for slukkeinstallasjoner og brannalarmanlegg.
+
+**Resultat (kort, kilden gjelder):** `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`.
+- Tillatelsen gir ikke unntak fra påbudt kontroll. Antakelsen om unntak er erstattet med faktum i avsnitt 1, 4.1, 4.2 og 4.4, og i tabellen over hva som kan endre konklusjonene.
+- Tillatelsen legger søkers forslag til tiltaksklasser til grunn. Det er ukjent om det var gjennomføringsplan nummer 4 eller versjon 3 som lå til grunn.
+- Geoteknikken: tillatelsen forutsetter at grunnforholdene «belegges med ansvar». Tiltaksklasse 2 står i plan nummer 4 som SAAHAs forslag.
+- Bygningsfysikk: kontrollen er påbudt så lenge tiltaksklasse 2 står.
+- Brannkontrollen: forskriften tillater en annen tiltaksklasse for kontrollen enn for prosjekteringen (§ 9-3). Prosjektet foreslår likevel tiltaksklasse 3.
+- Rekkefølgen i avsnitt 5 har fått med kravet i § 21-4 om vilkår og tillatelser fra andre myndigheter, og viser til avklaringslista.
+
+**Filer:** `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` (endret: forsiden, avsnitt 1, 1a, 4.1–4.4, 5, 6 og 7).
+
+**Forbehold:** Status-linjen i oppgaven («Rammetillatelsen er ikke gitt») er utdatert og bør erstattes med denne løsningen. Veiviseren `bakgrunn/lovverk/oversikt_tiltaksklasser_og_uavhengig_kontroll.md` er ikke endret. Forurensningsregelverket er ikke lastet ned.
+
+**Ikke kontrollert:** at den signerte gjennomføringsplanen nummer 4 er lik den usignerte forhåndsvisningen.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer og 2 checkere (felles for dokumentsporet). Vesentlige funn: 7 tatt inn, 0 avvist. Runder: 1.
+
+**Tidsbruk:** 13:40–13:44 og 14:09–14:15 (10 min). Avklaringslista ble laget i samme økter.
 
 ---
 
@@ -7987,7 +8797,7 @@ Oppgaven står som under arbeid til dette er gjort. Deloppgavene er ferdige som 
 
 ---
 
-### T208.04 `[ ]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
+### T208.04 `[x]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
 
 **Mål:** Føre inn i kontrollplanen for geoteknikk de kontrollpunktene som løsningene fra 2026-12-19 og 2026-12-20 forutsetter.
 
@@ -8010,6 +8820,42 @@ Oppgaven står som under arbeid til dette er gjort. Deloppgavene er ferdige som 
 **Kobling:** T208.02 (kontrollplan geoteknikk, løst), T197.23, T197.80, T197.81, T197.70.
 
 **Berørte filer:** `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`
+
+**Løst 2026-12-20.** Kontrollplanen for geoteknikk har fått avsnitt 3.3 med 20 nye kontrollpunkter (KG1–KG20) fra kjellerberegningene 19.–20.12, med hva, når, hvem (utførende, prosjekterende, uavhengig kontrollør), stoppunkt, grense og tiltak ved avvik. G-02 har fått stoppunktene og overvåkingen den manglet, og viser til kontrollplanen.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Natursteinsmuren: grensen 5/10 mm «til da» er strøket. Elementberegningen (KG2) er nå stoppunkt før pelingen. Den skal vise at muren tåler forventet forskyvning og rotasjon, ellers er armeringsløsningen ikke akseptabel (muren er vernet). KG16 er skrevet som observasjonsmetode: forventet verdi per fase, gul og rød og hastighetsgrense satt av geoteknikeren, vannrett, rotasjon og setning hver for seg relativt til karet, og tiltak avtalt før pelingen. Pelingen starter ikke før grensene er satt (AN185).
+- Fugen: KG2 krever forventet forskyvning etter at fugen er montert høyst ca. 25 mm (resultant ca. 45 mm med sprang 31 mm). Mellom ca. 25 og 38 mm regnes grensene i KG17 om, og over ca. 38 mm nås tiltaket. Forskyvning før montering telles ikke. Regnet etter: varselet 45 mm nås ved 25,6 mm, tiltaket 55 mm ved 38,4 mm. KG17 regnes om med leverandørens svar før fugen monteres.
+- Stans og ny start: ny kolonne «Stopp» (stoppunkt eller kontrollpunkt), én regel (den som måler, stanser, den prosjekterende bestemmer tiltaket og gir lov til ny start, og kontrolløren varsles og kontrollerer avviksbehandlingen), og grønn, gul og rød for utførende. G-02 «Myndighet» er rettet tilsvarende.
+- Nytt KG20: kantbjelken og plastringen ved kanalkanten, stoppunkt per seksjon, inklinometrene leses før og etter, ingen peling mens seksjonen står åpen. Stabiliteten for den åpne seksjonen er ikke regnet (følgeendring i `temp/T208.04/register.md`).
+- KG1 har fått utredning av områdestabiliteten etter NVEs veileder (K169) med uavhengig kvalitetssikring når sonderingen viser sprøbruddmateriale, og den samkjørte grensen ca. 27 + 2,0 kPa/m (1,35 × middels) for kar på peler.
+- Småting: KG6 har nullmåling i tre retninger, minst tre fastmerker, 3–4 uker og kritisk vei for naboene og Riksantikvaren. KG15 dekker pigging og bryting. KG9 har tiltak hvis bevegelsen fortsetter. KG7 viser til riktig sted for tørrpakkingen. KG19 har turbiditet. G-02 gjentar ikke tallene fra KG7 og nevner KG1–KG20.
+
+**Resultat (kort, kilden gjelder):**
+- Prosjekteringen (KG1–KG5, alle stoppunkter): trykksonderingen og områdestabiliteten, elementberegningen med muren og fugen, følgene av kar på peler, fri høyde og vibrasjonsgrenser, og vangene E og F.
+- Utførelsen (KG6–KG20): nullmålingen, understøpingen, forbauingen, observasjonsmetoden, bermfasen, rekkefølgen, prøvepelene, hver pel, stoppkriteriene, vibrasjonene, muren og karet, trapperommet og fugen, oppstemplingen, grunnvannet og kantbjelken. 14 av de 20 punktene er stoppunkter.
+- Der G-02 eller beregninger § 5 har egne grenser, viser kontrollplanen dit uten å gjenta tallene.
+
+**Alternativer og valg:**
+- Bermfasen: punktet følger G-02 og `notat_natursteinsmur.md` (tennene graves og støpes i det samme tørre vinduet, og platestripen etterpå), ikke oppgaveteksten, som er eldre.
+- Kontrollørens omfang: til stede ved prøvebelastningen og ved den første seksjonen eller lengden av understøpingen, bermfasen og kantbjelken, resten på dokumentasjon (AN185). Alternativet, til stede ved alle, er unødvendig dyrt når egenkontrollen tar bilde og kote av hver.
+- Grensen for natursteinsmuren: settes av geoteknikeren med elementberegningen (valgt), ikke en fast verdi. En fast verdi ville enten stanse pelingen før armeringen virker eller ikke beskytte muren.
+- Fugen: grense for forventet forskyvning i KG2 (valgt), mot å la grensene i KG17 stå og regne om alt etter leverandørens svar. Begrunnelse: grensen i KG2 kan brukes nå, og omregningen trengs bare mellom ca. 25 og 38 mm.
+
+**Filer:** `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (avsnitt 3.3, rader i 2 og 7, kildene), `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md` (tillegg merket 2026-12-20, «Myndighet» rettet). Følgeendringer: `temp/T208.04/register.md` og `temp/T197.87/register.md`.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer (utførende og uavhengig kontrollør) og 1 checker. Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 2 (runde 2 fant ingen vesentlige funn, og tre småting ble rettet).
+
+**Forbehold:**
+- Ingen geotekniker eller kontrollør er engasjert. Punktene er grunnlagets forslag.
+- Flere grenser settes av fagfolk og står ikke i planen: varsel, tiltak og hastighet for muren og karet, akseptkriteriet for prøvebelastningen, vibrasjonsgrensene og seksjonslengden for kantbjelken. Arbeidet de gjelder, starter ikke før de er satt.
+
+**Venter på byggherren:**
+- Engasjement av geotekniker og uavhengig kontrollør (står fra før i avsnitt 4).
+- Forhåndsklarering med kulturminnemyndigheten av avstivingen av natursteinsmuren som tiltak i KG16, før pelingen.
+- Lov fra naboene (prismer, peilerør) og avklaring med Riksantikvaren (peilerør, inklinometre, poretrykksmålere). Ligger på kritisk vei for nullmålingen (KG6) og bør tas opp nå.
+
+**Tidsbruk:** 16:26–16:40 og 16:44–16:51, ca. 21 min (begge oppgavene sammen, delt med målingene og prøvene, med rettingen etter kontrollen).
 
 ---
 
@@ -8916,7 +9762,7 @@ Lag `leveranser/<dato>_enova_kl_webskjema_sluttrapport.md` med teksten som limes
 
 ---
 
-### T219 `[ ]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
+### T219 `[x]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
 
 **Bakgrunn:** Rammetillatelsen ble gitt 17.12.2026 (`bakgrunn/2026-12-17_rammetillatelse_minilager.md`). Gjennomføringsplan nummer 4 ble sendt kommunen 17.12.2026 (SAAHA på telefon 2026-12-18). Den har rader for prosjektering, utførelse og kontroll, men ingen foretak på de nye radene (`bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`). Igangsettingstillatelse kan ikke gis før «ansvarsrett er tildelt og kontrollomfang er avgjort» (plan- og bygningsloven § 21-4). Rammetillatelsen lister i tillegg det som må dokumenteres før igangsetting. Avvikene i planen står i `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`. Oppgaven om igangsettingssøknaden er fra før rammetillatelsen og beskriver ikke dette.
 
@@ -8950,9 +9796,57 @@ Lag `leveranser/<dato>_enova_kl_webskjema_sluttrapport.md` med teksten som limes
 
 **Kobling:** T12 (igangsettingssøknaden), T153 (dispensasjonssøknaden til Riksantikvaren), T207 (notatet om uavhengig kontroll), T208 (kontrollplanene), T209 (roller i byggesaken), T210 (gjennomføringsplan versjon 1–3), T217 (sammenligningen av gjennomføringsplan nummer 4), T218 (e-posten til SAAHA, på vent).
 
+**Løst 2026-12-20.** Avklaringslista er laget, med 34 punkter, hvem som avgjør eller leverer, hva hvert punkt avhenger av og hva det blokkerer, prosjektets valg, og spørsmål til SAAHA, kommunen og byggherren. Ingenting er sendt.
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- Søknaden om unntak fra kravet om radonsperre er nytt punkt R11. Den blokkerer støpen av bunnplata.
+- Riksantikvarens dispensasjon (R4) har nå rekkefølgen: søknad, NIKUs tilrådning, eventuelt prosjektplan og budsjett for gransking, skipsfunn hos fylkeskommunen, og til slutt vedtaket. Tiltakshaver betaler granskingen. Tid og kostnad er ikke kjent.
+- Trinn 1 trenger trolig også kravene som gjelder hele tiltaket: Arbeidstilsynet, bruken av 1. etasje, Byantikvaren og miljøkartleggingen. Tabellen er rettet. Gevinsten ved to trinn er at detaljprosjekteringen og kontrollen av brann og de tekniske anleggene kan komme i trinn 2. Valget står og er begrunnet på nytt.
+- Nytt punkt R10 gjelder tillatelser for arbeid ved og i sjøen. Det er merket som fagvurdering, og det står et spørsmål om det til kommunen.
+- Utslippet av lensevann er tatt inn i R5, med henvisning til rigg og drift og beregningen av grunnbrudd.
+- Kravet om tiltaksplan har trolig også et eget grunnlag i forurensningsregelverket (fagvurdering). Det står nå hva som skjer hvis prøvene viser forurensning.
+- Småting:
+  - Bare kontrollen av brannkonseptet kan starte nå.
+  - Prosjekteringen av brannalarm er nytt punkt P9.
+  - Gravemelding (R8) kan bli aktuelt mot Fjordgata.
+  - Svaret «Nei» om kvikkleire i søknadsskjemaet er et avvik.
+
+**Resultat (kort, kilden gjelder):** `bakgrunn/2026-12-20_avklaringer_for_igangsetting.md`.
+- Ingen av de nye radene i gjennomføringsplan nummer 4 har foretak: 7 av 11 prosjekteringsrader, 13 av 13 utførelsesrader og 4 av 4 kontrollrader.
+- For kjelleren er Riksantikvarens dispensasjon den lengste kjeden. Den nest lengste er geoteknikken: geotekniker, trykksondering, tiltaksklasse og kontrollør.
+- Kravet om tiltaksplan for forurenset grunn sto i søknadens eget følgebrev 09.02.2026.
+- Rammetillatelsen viser til kulturminneloven § 14. Riksantikvaren har sagt at det er § 8 som gjelder. Trolig en feil i vedtaket. Spørsmålet går til kommunen.
+- Saksnummeret i gjennomføringsplanen og erklæringene om ansvarsrett (2023/81515) er et annet enn i rammetillatelsen (BYGG-26/81377).
+
+**Alternativer og valg:** (notatet, avsnitt 3 og 4)
+- Igangsetting i to trinn med kjelleren først, i stedet for ett trinn eller etasjene først.
+- Tiltaksklasse 3 for geoteknikken, i stedet for 2 som SAAHA har foreslått.
+- Tiltaksklasse 3 for kontrollen av brannprosjekteringen, med ett foretak som kontrollerer både prosjektering og utførelse.
+- Samme kontrollforetak for konstruksjon og geoteknikk, hvis det har kompetanse i begge.
+- Eget ansvarsområde for grunnarbeider og byggegrop.
+- Tiltaksplanen for forurenset grunn lages på grunnlag av miljøprøver fra prøvehullene, med utslippet av lensevann, i stedet for å be om at kravet frafalles.
+- For renovasjon bes Kommunalteknikk om en uttalelse om at plangodkjenning ikke trengs.
+
+**Filer:** `bakgrunn/2026-12-20_avklaringer_for_igangsetting.md` (ny). Rader til `prosjektering/kjeller/avklaringer.md` står i `temp/T219/register.md`: én rad i beslutningsloggen og en endret status på F7. Notatet om uavhengig kontroll viser til lista (se oppgaven om lovtekster og kontroll).
+
+**Forbehold:** Ingen pris på kontroll, geotekniker, miljørådgiver eller arkeologisk gransking i repoet. Prisene låses av tilbud. Fordelingen av kravene på to trinn er prosjektets forslag, og kommunen avgjør den. Regelverket for forurenset grunn og for havn og farvann er ikke lastet ned. Disse punktene er merket som fagvurderinger.
+
+**Venter på byggherren:**
+- Valg av roller for konstruksjon og geoteknikk (oppgaven om roller i byggesaken), og hvem som utfører kjelleren, med faglig ledelse.
+- Tiltakshaver etter fisjonen.
+- Å engasjere geotekniker, kontrollører, prosjekterende for de tomme radene og miljørådgiver.
+- Bruken av 1. etasje. Forslaget er kafé eller forretning mot Fjordgata, og kontor eller resepsjon innenfor.
+- Å sende spørsmålene til SAAHA (8) og kommunen (5), og søknadene til Arbeidstilsynet, Kommunalteknikk, Byantikvaren og Riksantikvaren, og søknaden om unntak fra radonsperre.
+
+**Ikke kontrollert:** om gjennomføringsplan nummer 4 var med i grunnlaget for rammetillatelsen. Hvilke krav kommunen vil stille til et eget trinn for kjelleren. Saksbehandlingstiden hos Arbeidstilsynet. Om det trengs tillatelser for arbeidet ved sjøen.
+
+**Agenter:** 1 implementer (felles for de to oppgavene), 1 reviewer og 2 checkere (felles for dokumentsporet). Vesentlige funn: 7 tatt inn, 0 avvist. Runder: 1.
+
+**Tidsbruk:** 13:40–13:47 og 14:09–14:16 (14 min), mot estimert 30–45 min. Notatet om uavhengig kontroll ble oppdatert i de samme øktene.
+
 ---
 
-### T220 `[ ]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
+### T220 `[~]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
 
 **Mål:** En ferdig mulighetsstudie for ombruk og fleksibilitet i Fjordgata 30, med dokumentert klimagevinst, og en levert sluttrapport til Enova med studie, prosjektregnskap og prosjektsammendrag.
 
@@ -8994,7 +9888,32 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/` (arbeidsgrunnlaget), `leveranser/` (studien og innholdet til portalen), `scripts/` (beregning), `README.md` og `docs/referanse.md` ved nye mapper og scripts.
 
-### T220.01 `[ ]` Krav og disposisjon for mulighetsstudien
+**Status 2026-12-20:** Deloppgavene fram til og med studien er løst i én arbeidsøkt, etter bestilling fra brukeren om å løse det som ikke avhenger av brukeren. Studien ligger i `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md` og venter på brukerens gjennomlesing. Utkast til deling av funn og til sluttrapporten er skrevet. Grunnlaget og hvordan det lages, står i `prosjektering/ombruk/README.md`.
+
+**Gjenstår:** brukerens godkjenning av studien, prosjektregnskapet i `../stotte`, brukerens valg om de 634 avfallsbildene med svake tagger, PDF av studien, og innlevering i portalen. Klimatallene følger prosjekteringsgrunnlaget for kjelleren slik det sto 2026-12-20 kl. 14:44. Grunnlaget ble endret av en annen samtale mens oppgaven pågikk (pelene mot kanalen), og `uv run scripts/ombruk_mengder.py --check` sier fra når det er endret igjen. Kjør da `ombruk_mengder.py` og `ombruk_klimagass.py` og rett tallene i studien før levering.
+
+**Agenter (hele oppgaven):** 13 implementer (Opus), 8 workere og 4 kildeagenter med nettsøk (Sonnet), 4 reviewer-roller (Opus: RIB, klimarådgiver to ganger, saksbehandler i Enova), 11 checkere (Sonnet). Vesentlige funn fra kontrollene: 24 tatt inn, 3 overlatt til brukeren (samtykke fra Enova, kostnadsgrunnlaget, ny referanse mot kontorprosjektet fra 2023). Ingen worktrees igjen.
+
+**Tidsbruk:** 12:54–15:00 etter klokka (`date`), mot estimert 11–16 timer. Deloppgavene gikk parallelt hos agenter, så tidene per deloppgave overlapper og er hentet fra agentenes rapporter.
+
+**Revidert 2026-12-20 etter byggherrens avklaringer** (gitt i chatten etter førsteutkastet):
+
+- **Omtalen av arbeidet:** avdekking, uttak av elementer, sortering og veiing er gjort for å kunne kartlegge, og omtales som del av studien, i samsvar med mandatet. Studien skiller ikke ut «byggearbeid» og sier ikke noe om kostnader. Kostnadsfordelingen hører til `../stotte`, og forklaringen står i sluttrapporten.
+- **Areal:** hele bygget ut til ytterveggen i seks plan, 6 × 576 = 3 456 m² bruttoareal. 2 655 m² er bruksarealet fra søknaden.
+- **3.–5. etasje:** kartlagt med anslått skadeandel (65, 70 og 75 %). Nedplukking og reetablering med ombruk av det uskadde vurderes, og valget er ikke tatt. Grunnlagsfilene sa tidligere at etasjene blir stående, og det er rettet.
+- **Stokk-arbeidet på Drive:** revisjonshistorikken til regnearket er hentet med Drive-API-et (brukeren ba om det). Koordinatoren rettet 242 rader i prosjektets kolonner 11.12, og prosjekteringsgruppelederen gikk gjennom alle radene 14.–16.12. Se `prosjektering/ombruk/README.md` og `stokker_bilder_endringer_drive.csv`.
+- **Franzefoss:** klimaregnskapet og transportoppdragene er hentet fra portalen, og tre figurer er laget med `uv run scripts/ombruk_avfall_figurer.py`.
+- **Bilder:** 201 bilder til fra mai–november 2026 er klassifisert (413 av 846 i alt, 128 egnet som illustrasjon). Studien har 20 bilder.
+- **Klimaberegningen** er kjørt på nytt med nytt areal, 3.–5. etasje og ferdig kjellergrunnlag. Resultatet står i `prosjektering/ombruk/klimagass/resultat.md`.
+- **Ikke relevant for studien** (avklart): bruken av KI-verktøy, og forholdet mellom demonterbare boder og merverdiavgift.
+- **PDF:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.pdf`, bygget med `scripts/build_kodeworks_pdf.py`. Docx er ikke laget.
+- **Ikke godkjent:** byggherren leser studien, sluttrapporten og prosjektregnskapet samlet før noe godkjennes. Prosjektregnskapet er ikke bestilt i `../stotte`.
+
+**Agenter i revisjonen:** 5 implementer, 4 workere, 1 reviewer (saksbehandler i Enova, samme agent som før) og 4 checkere. Vesentlige funn: 5 tatt inn. Ingen worktrees igjen.
+
+**Tidsbruk for revisjonen:** 17:10–18:15 etter klokka (`date`). Den var ikke estimert i oppgaven; anslaget i chatten var 40–50 min.
+
+### T220.01 `[x]` Krav og disposisjon for mulighetsstudien
 
 **Mål:** Én fil som lister hvert krav fra Enova og hvert løfte i søknaden med ordrett sitat og kilde, og en disposisjon for studien der hvert krav og løfte har et kapittel.
 
@@ -9008,7 +9927,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/krav_og_disposisjon.md` (ny).
 
-### T220.02 `[ ]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
+**Utført 2026-12-20:** `prosjektering/ombruk/krav_og_disposisjon.md` har 35 krav fra Enova og 26 løfter fra søknaden med ordrett sitat, fil og linje, og en disposisjon med tolv kapitler pluss vedlegg og sluttrapport. Hvert krav og løfte peker til et kapittel, og hvert kapittel til grunnlagsfil og deloppgave. Kontrollen leste kildene i sin helhet og fant alle sitatene ordrett. To krav (avkortning ved annen offentlig støtte, tilbaketrekking ved mislighold) og fristen etter de generelle reglene (25.01.2027) ble lagt til etter kontrollen.
+
+**Agenter:** 1 implementer, 1 checker. Vesentlige funn: 0. Småting: 2 tatt inn. Runder: 1.
+
+**Tidsbruk:** ca. 12:57–13:08, mot estimert 20–30 min.
+
+### T220.02 `[x]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
 
 **Mål:** Alt de to har levert om stokkene (målinger, lister, bilder med tommestokk) ligger samlet og sporbart i repoet eller i bildebasen.
 
@@ -9024,7 +9949,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/README.md`.
 
-### T220.03 `[ ]` Avfallsrapportene fra Franzefoss: avskrift og tabell
+**Utført 2026-12-20** (brukeren ba om henting fra Drive i samtalen): ny filliste fra Drive (2026-12-20) og fire filer hentet: regnearket med stokkene, en ombrukskartlegging fra 2023 som ikke lå i repoet, og to notater. Lista over hva som er hentet og hva som mangler, står i `prosjektering/ombruk/README.md` under «Hentet fra Drive 2026-12-20». Regnearket ligger som `prosjektering/ombruk/stokker_bilder_drive_2026-12-20.csv`, kartleggingen som `bakgrunn/2023-06-22_ombrukskartlegging.md`, notatene som `bakgrunn/2026-12-03_kristian_tommer.md` (tomt dokument) og `bakgrunn/2023-06-21_referat_syllstokken.md`. Prosjekteringsgruppelederen fra HRP har fylt ut demontering og ombruk for alle 2 230 rader. Koordinatoren har ikke fylt ut arket; målene hans står i filnavnene til de 73 bildene fra 11.12. Lengde er ikke målt for noen stokk.
+
+**Agenter:** 1 worker (konvertering og telling). Drive-kallene ble gjort av hovedsesjonen. Kontroll: nivå 0.
+
+**Tidsbruk:** ca. 12:55–13:02, mot estimert 15–30 min.
+
+### T220.03 `[x]` Avfallsrapportene fra Franzefoss: avskrift og tabell
 
 **Mål:** Hver rapport er skrevet av med `kilde:` i forsiden, og alle leveransene står i én tabell med dato, fraksjon, mengde og behandlingsmåte.
 
@@ -9040,7 +9971,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/avfall/` (ny mappe med avskrifter og `franzefoss.csv`).
 
-### T220.04 `[ ]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
+**Utført 2026-12-20:** Brukeren ba om at dataene hentes fra kundeportalen i stedet for fra skjermbildene, så tabellen er laget der (se deloppgaven om kundeportalen). `prosjektering/ombruk/avfall/franzefoss.csv` har 36 veide leveranser med dato, fraksjon, avfallskode, mengde og behandling. De tre skjermbildene i `temp/` er sammenlignet med tabellen i `prosjektering/ombruk/avfall/franzefoss_uttrekk.md` og er ikke skrevet av. Originalene er ikke lagt på Drive.
+
+**Agenter:** se deloppgaven om kundeportalen.
+
+**Tidsbruk:** inngår i deloppgaven om kundeportalen.
+
+### T220.04 `[~]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
 
 **Mål:** En liste over bildene som viser avfall og sortering, med fraksjon, dato og om bildet viser noe som er lagt til side for ombruk.
 
@@ -9058,7 +9995,17 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/avfall/bilder.csv` (ny).
 
-### T220.05 `[ ]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
+**Delvis utført 2026-12-20:** 846 kandidater funnet med taggene i `data/scores_ram.csv`. 212 er klassifisert: et utvalg på 25, og alle 187 med sterke tagger (container, avfall, sekk o.l.). Resultatet står i `prosjektering/ombruk/avfall/bilder.csv`, med fraksjonsnavn som i Franzefoss-tabellen, og lages av `uv run scripts/ombruk_avfallsbilder.py` fra kopiene i `avfall/bildeklassifisering/`. 28 bilder viser materialer lagt til side for ombruk.
+
+**Avvik fra oppgaven:** brukeren ble ikke spurt etter utvalget, fordi bestillingen var å arbeide uten å involvere brukeren tidlig. I utvalget viste bare 8 av 25 bilder avfall. De 634 bildene som bare har taggene «debris» og «rubble», er derfor ikke lest og står med `klassifisert = nei`. Brukeren avgjør om de skal klassifiseres.
+
+**Runde 2 samme dag** (brukeren mente det kunne ligge mye i de uleste bildene): de 201 uleste bildene fra mai–november 2026 er klassifisert med et bredere blikk (avdekking, tømmer, bygningsdel, sortering, ombruk, måling, i kolonnen `tema`). 115 av dem er egnet som illustrasjon. I alt er 413 av 846 klassifisert. De 433 som gjenstår, er mest fra 2023 (leide lokaler) og desember 2026 (kjelleren, som er dekket av stokk-registeret).
+
+**Agenter:** 4 workere (1 for kandidater og utvalg, 3 for klassifisering). Kontroll: ingen egen; implementeren av avfallsredegjørelsen så på de valgte bildene og rettet to klassifiseringer.
+
+**Tidsbruk:** ca. 12:57–13:07, mot estimert 30–60 min.
+
+### T220.05 `[x]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
 
 **Mål:** En oversikt over hvert sted prosjektet har valgt mellom å la stå, reparere, ombruke eller erstatte, med begrunnelse og kilde. Bærende fundamenter og kjeller, bæresystemet i tømmer, dekker, tak, fasader og vinduer skal med.
 
@@ -9074,7 +10021,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/rehabilitering_mot_nytt.md` (ny).
 
-### T220.06 `[ ]` Bygningsdeler utenom tømmer: oversikt for ombruk
+**Utført 2026-12-20:** `prosjektering/ombruk/rehabilitering_mot_nytt.md` har 29 vurderinger fordelt på sju bygningsdeler, hver med valg, alternativet som ble valgt bort, begrunnelse, kilde med fil og linje, hvem som har vurdert og om valget er endelig, og en oppsummeringstabell til klimagassberegningen. Motsigelser i kildene er avgjort eller merket «ikke avklart» (vernestatus klasse B etter rammetillatelsen, ytre stolperekker, langveggene).
+
+**Agenter:** 1 worker (kilder), 1 implementer. Kontroll: påstandene ble kontrollert som del av kontrollen av studien.
+
+**Tidsbruk:** ca. 12:57–13:15, mot estimert 45–75 min.
+
+### T220.06 `[x]` Bygningsdeler utenom tømmer: oversikt for ombruk
 
 **Mål:** En enkel oversikt over tegl, naturstein, gulvbord, vinduer, dører, beslag og andre bygningsdeler, med omtrentlig mengde, tilstand og planlagt bruk.
 
@@ -9086,7 +10039,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/inventar.md` (ny).
 
-### T220.07 `[ ]` Fleksibilitet og flerbruk
+**Utført 2026-12-20:** `prosjektering/ombruk/inventar.md` har 40 bygningsdeler i seks grupper, hver med mengde og kilde eller «ikke kartlagt» med hva som må måles. Tellingen av vinduer og dører og arealene fra fasadetegningene lages med `uv run scripts/ombruk_inventar.py count` og `areas`. Notater fra befaringene 11.03 og 11.04.2026 ligger ikke i repoet.
+
+**Agenter:** 1 implementer, 1 worker (flyttet kladdescriptene til `scripts/`). Kontroll: tallene ble kontrollert som del av kontrollen av studien.
+
+**Tidsbruk:** ca. 12:59–13:08, mot estimert 30–45 min.
+
+### T220.07 `[x]` Fleksibilitet og flerbruk
 
 **Mål:** En analyse av hvordan bygget kan brukes fleksibelt og tilpasses senere: demonterbare boder, få inngrep i bæresystemet, mulig annen bruk per etasje, og hva det betyr for behovet for nytt areal.
 
@@ -9098,7 +10057,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/fleksibilitet.md` (ny).
 
-### T220.08 `[ ]` Klimagass: metode
+**Utført 2026-12-20:** `prosjektering/ombruk/fleksibilitet.md` svarer på søknadens tredje arbeidspakke og gir arealtallene til klimagassberegningen. Kildene oppgir fire ulike arealer for bygget (2 250, 2 655, 2 700 og 2 846 m²); studien bruker 2 655 m² som i søknaden.
+
+**Agenter:** 1 implementer. Kontroll: som del av kontrollen av studien.
+
+**Tidsbruk:** 12:59–13:06, mot estimert 30–45 min.
+
+### T220.08 `[x]` Klimagass: metode
 
 **Mål:** Et metodenotat som sier hvilken standard som følges, hvilke livsløpsfaser som regnes med, hvordan biogent karbon i ombrukt tømmer håndteres, og hvordan referansescenarioet fra søknaden settes opp.
 
@@ -9114,7 +10079,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/klimagass/metode.md` (ny).
 
-### T220.09 `[ ]` Klimagass: utslippsfaktorer
+**Utført 2026-12-20:** `prosjektering/ombruk/klimagass/metode.md` beskriver standard og praksis, systemgrenser, beregningsperiode (50 år), ombrukte og bevarte materialer, biogent karbon, referansescenario, følsomhet, og mengdene og faktorene beregningen trenger. Kildene ligger i `prosjektering/ombruk/klimagass/kilder/` (`metode_*` og `eksempel_*`). Etter kontrollen ble metoden endret: samlet gevinst er rehabilitering fremfor riving og nybygg pluss ombruk, fleksibilitet vises utenfor summen, driftsenergi regnes som egen variant, og vedlikehold regnes likt for bevarte og nye deler.
+
+**Agenter:** 2 kildeagenter (Sonnet), 1 implementer, 1 reviewer (klimarådgiver), 1 checker. Vesentlige funn: 5 tatt inn. Runder: 2.
+
+**Tidsbruk:** ca. 12:57–13:45, mot estimert 45–60 min.
+
+### T220.09 `[x]` Klimagass: utslippsfaktorer
 
 **Mål:** En tabell med utslippsfaktorer for konstruksjonsvirke, limtre, betong, armering, stål, tegl og de andre materialene i studien, hentet fra EPD-er eller anerkjente databaser.
 
@@ -9128,7 +10099,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/klimagass/faktorer.csv` (ny).
 
-### T220.10 `[ ]` Klimagass: referansescenario
+**Utført 2026-12-20:** `prosjektering/ombruk/klimagass/faktorer.csv` har 178 rader for 26 produkter, hver med enhet, modul, EPD-nummer, gyldighet, lenke og lagret kildefil (`kilder/epd_*`). Kontrollen sammenlignet rundt 530 tall med EPD-ene uten vesentlige funn. **Hull:** glassull, gjeldende gipsplate, sponplate, lavkarbonbetong klasse B, stålboder og sandwichelementer mangler, og EPD-ene for armering, stålprofiler, trapesplater og gips er utløpt (merket i tabellen). CSV-en er kilden og rettes direkte.
+
+**Agenter:** 1 kildeagent (Sonnet), 1 checker. Vesentlige funn: 0. Småting: 3 tatt inn. Runder: 1.
+
+**Tidsbruk:** ca. 12:57–13:20, mot estimert 30–45 min.
+
+### T220.10 `[x]` Klimagass: referansescenario
 
 **Mål:** Nøkkeltall for utslipp fra riving og nybygg per kvadratmeter for et tilsvarende bygg, og for avfallshåndtering av de aktuelle fraksjonene.
 
@@ -9142,7 +10119,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/klimagass/referanse.md` (ny).
 
-### T220.11 `[ ]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
+**Utført 2026-12-20:** `prosjektering/ombruk/klimagass/referanse.md` har nøkkeltall for nybygg per m², riving, rehabilitering mot nybygg, avfallshåndtering per fraksjon, strøm og biogent karbon, med kildefiler i `kilder/ref_*`. Det finnes ikke norske tall for lagerbygg per m² BTA; referansen bygger på svenske målinger av 28 lagerhaller og en norsk utredning for DiBK. Kontrollen fant to feil (en rad lest fra feil linje, og for høyt tall for karbon i gran), som er rettet.
+
+**Agenter:** 1 kildeagent (Sonnet), 1 checker. Vesentlige funn: 2 tatt inn. Runder: 1.
+
+**Tidsbruk:** ca. 12:57–13:17, mot estimert 30–45 min.
+
+### T220.11 `[x]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
 
 **Mål:** Tabellen over leveranser til Franzefoss er sjekket mot kundeportalen, slik at ingen leveranse mangler og mengdene stemmer.
 
@@ -9173,7 +10156,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/avfall/franzefoss.csv`, `prosjektering/ombruk/avfall/` (uttrekk fra portalen), `scripts/` (eventuelt script for uthenting), `README.md` ved nytt script.
 
-### T220.12 `[ ]` Stokkene: klassifisering til ombruk
+**Utført 2026-12-20** (brukeren ba om henting fra kundeportalen i samtalen): `scripts/franzefoss_fetch.py` logger inn med miljøvariablene, leser avfallsrapporten (en innebygd Power BI-rapport) og skriver `prosjektering/ombruk/avfall/franzefoss.csv` og rådataene i `avfall/portal/`. `--offline` lager tabellen på nytt uten innlogging. Oppslaget gjelder 2026-12-20: 184 ordrelinjer, hvorav 36 veide leveranser fra 17.06.2025 til 09.12.2026, i alt 74 440 kg i seks fraksjoner. Innloggingen virket på første forsøk, bare lesing er gjort, og ingen fil inneholder innloggingsdata (kontrollert). Kontrollen regnet etter alle 36 leveransene uten funn, og fant at avviket mot startsiden i portalen (68 760 kg) er de to leveransene fra 09.12.
+
+**Agenter:** 1 implementer, 1 checker. Vesentlige funn: 0. Runder: 1.
+
+**Tidsbruk:** 12:59–13:12, mot estimert 30–60 min.
+
+### T220.12 `[x]` Stokkene: klassifisering til ombruk
 
 **Mål:** Hver kartlagte stokk har dimensjon, tilstand og klasse: bærende ombruk, annen ombruk, eller ikke egnet.
 
@@ -9189,7 +10178,15 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/stokker.csv` og `prosjektering/ombruk/stokker.md` (nye).
 
-### T220.13 `[ ]` Avfall: bilder og rapporter sett sammen
+**Utført 2026-12-20:** `prosjektering/ombruk/stokker.csv` og `stokker.md` lages av `uv run scripts/stokker_klassifisering.py`. De 73 målte kjellerstokkene: 55 kandidater til bærende ombruk (lengde ikke målt per stokk), 17 til annen ombruk og 1 ikke egnet. Bygget samlet er anslått til ca. 366 m³ tømmer, hvorav ca. 336 m³ bevares i bygget.
+
+**Avvik fra oppgaven:** kriteriene ble ikke lagt fram for brukeren først, fordi bestillingen var å arbeide uten å involvere brukeren tidlig. De ble i stedet vurdert av en RIB-rolle. Etter vurderingen fikk tømmer som blir stående, egen kategori, og lengde og behov ble omtalt nøkternt.
+
+**Agenter:** 1 implementer, 1 reviewer (RIB), 1 checker. Vesentlige funn: 3 tatt inn. Runder: 2.
+
+**Tidsbruk:** ca. 13:03–13:27, mot estimert 60–90 min.
+
+### T220.13 `[x]` Avfall: bilder og rapporter sett sammen
 
 **Mål:** En kort redegjørelse for hva som er tatt ut av bygget, hvordan det er sortert, hva som er levert og hva som er beholdt for ombruk, med mengder per fraksjon.
 
@@ -9201,7 +10198,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/avfall/README.md` (ny).
 
-### T220.14 `[ ]` Strategi for demontering, lagring og gjenbruk
+**Utført 2026-12-20:** `prosjektering/ombruk/avfall/README.md` redegjør for hva som er tatt ut, hvordan det er sortert, hva som er levert og hva som er beholdt. Tabellene lages av `uv run scripts/ombruk_avfallsbilder.py` fra `franzefoss.csv` (`--check`). 72 300 kg er levert i tilskuddsperioden og 2 140 kg i 2025. Ni bilder er valgt som illustrasjoner.
+
+**Agenter:** 1 implementer. Kontroll: tallene ble kontrollert som del av kontrollen av studien.
+
+**Tidsbruk:** ca. 13:09–13:15, mot estimert 20–30 min.
+
+### T220.14 `[x]` Strategi for demontering, lagring og gjenbruk
 
 **Mål:** En beskrivelse av hvordan bygningsdeler tas ned, merkes, lagres og settes inn igjen, og hva som kan gå videre til andre prosjekter.
 
@@ -9213,7 +10216,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/strategi.md` (ny).
 
-### T220.15 `[ ]` Klimagass: mengder
+**Utført 2026-12-20:** `prosjektering/ombruk/strategi.md` har ombruksanalyse etter et ombrukshierarki for hver klasse av stokker og hver bygningsdel i oversikten, praksis for demontering, merking, lagring og kontroll før innbygging, 19 tiltak som gjenstår med rolle som ansvarlig, og videreformidling. Kildene navngir ingen ombruksaktører, så de er beskrevet som typer aktører.
+
+**Agenter:** 1 implementer. Kontroll: som del av kontrollen av studien.
+
+**Tidsbruk:** 13:17–13:25, mot estimert 30–45 min.
+
+### T220.15 `[x]` Klimagass: mengder
 
 **Mål:** Én tabell med mengdene beregningen trenger: ombrukt materiale per type, det som blir stående, det som erstattes, avfall per fraksjon og unngått areal.
 
@@ -9225,7 +10234,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/klimagass/mengder.csv` (ny).
 
-### T220.16 `[ ]` Klimagass: beregning og kontroll
+**Utført 2026-12-20:** `prosjektering/ombruk/klimagass/mengder.csv` har 109 mengder (8 målt, 37 beregnet fra modell eller tegning, 46 anslag, 18 ikke kartlagt) og lages av `uv run scripts/ombruk_mengder.py` fra `stokker.csv`, `franzefoss.csv`, beregningsresultatene i kjellergrunnlaget og `mengder_inndata.json`. `mengder.md` forklarer tabellen. Kjellergrunnlaget ble endret av en annen samtale kl. 14:21 (pelene mot kanalen: fra ca. 65 til ca. 166 tonn stål). Scriptet leser nå stålmengden direkte fra beregningsresultatet, og `--check` sier fra når grunnlaget er endret.
+
+**Agenter:** 1 implementer. Kontroll: tallene ble regnet etter som del av kontrollen av beregningen.
+
+**Tidsbruk:** 13:26–13:40, og ca. 10 min til etter endringen i kjellergrunnlaget, mot estimert 30–45 min.
+
+### T220.16 `[x]` Klimagass: beregning og kontroll
 
 **Mål:** Beregnet klimagevinst for hvert av de tre temaene i søknaden, sammenlignet med referansescenarioet, med et script som lager resultatet fra mengder og faktorer.
 
@@ -9241,7 +10256,15 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `scripts/` (nytt script), `prosjektering/ombruk/klimagass/resultat.md` (ny), `README.md`.
 
-### T220.17 `[ ]` Mulighetsstudien: sammenstilling
+**Utført 2026-12-20:** `uv run scripts/ombruk_klimagass.py` lager `prosjektering/ombruk/klimagass/resultat.md` og `resultat.json` fra `mengder.csv`, `faktorer.csv` og `beregning_inndata.json` (`--check`). Resultatet og forutsetningene står i `resultat.md` og gjentas ikke her.
+
+**Kontrollen endret resultatet:** første versjon ga en vesentlig høyere gevinst. Den faglige vurderingen fant at grunnarbeidene var delvis talt dobbelt i referansen, at det lave tilfellet ikke var det minst gunstige, og at vedlikehold var regnet skjevt. Etter rettingen ligger bare fundamentene og pelene mot kanalen i begge scenarioene, og det meste av gevinsten avhenger av den forutsetningen. Regnekontrollen bekreftet tallene i hver runde.
+
+**Agenter:** 1 implementer, 1 reviewer (klimarådgiver), 2 checkere. Vesentlige funn: 5 tatt inn. Runder: 2, pluss to rettinger av det lave tilfellet og en ny kjøring etter endringen i kjellergrunnlaget.
+
+**Tidsbruk:** ca. 13:41–14:27, mot estimert 60–90 min.
+
+### T220.17 `[~]` Mulighetsstudien: sammenstilling
 
 **Mål:** Den ferdige studien som ett dokument, skrevet for Enova, etter disposisjonen. Studien beskriver hvem som har utført hver del, og hvilken kompetanse de har.
 
@@ -9259,7 +10282,15 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `leveranser/` (studien, med dato-prefix).
 
-### T220.18 `[ ]` Deling av funn med Byantikvaren og ombruksaktører
+**Skrevet 2026-12-20, venter på brukerens godkjenning:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md` følger disposisjonen med tolv kapitler og fire vedlegg (ca. 9 000 ord uten vedlegg). Åtte bilder ligger i `bilder/`. PDF og docx er ikke laget.
+
+**Kontrollen (nivå 3):** tallkontrollen fant ingen feil i rundt 330 tall. Påstandskontrollen fant at de to som har kartlagt tømmeret, er innleid koordinator (KMTE) og prosjekteringsgruppeleder (HRP AS), ikke egne ansatte, og det er rettet i studien og grunnlaget. Saksbehandler-rollen ville etter runde 2 godkjent studien som faglig leveranse. Tre forhold er overlatt til brukeren og sluttrapporten: samtykke fra Enova til endret team og kostnadsfordeling, hva som inngår i kostnadsgrunnlaget, og hvordan bruken av KI-verktøy i arbeidet skal omtales.
+
+**Agenter:** 1 implementer, 1 worker (grunnlag for gjennomføring og team), 1 reviewer (saksbehandler i Enova), 3 checkere. Vesentlige funn: 9 tatt inn, 3 overlatt til brukeren. Runder: 2.
+
+**Tidsbruk:** ca. 14:03–14:55, mot estimert 90–120 min.
+
+### T220.18 `[~]` Deling av funn med Byantikvaren og ombruksaktører
 
 **Mål:** Det søknaden lover om deling er gjort eller planlagt: en liste over hva som deles med hvem, og utkast til oversendelse.
 
@@ -9273,7 +10304,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `leveranser/` (utkast med dato-prefix).
 
-### T220.19 `[ ]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
+**Utkast skrevet 2026-12-20, ikke sendt:** `leveranser/2026-12-20_enova_om_deling_av_funn_utkast.md` har løftene i søknaden ordrett, en tabell over hva som foreslås delt med hvem, hva som holdes tilbake, og seks utkast til e-post. Brukeren avgjør hvem som får hva, og sender selv.
+
+**Agenter:** 1 implementer (sammen med utkastet til sluttrapport). Kontroll: ikke gjort; den tas når brukeren har valgt mottakere.
+
+**Tidsbruk:** 14:48–14:56 sammen med utkastet til sluttrapport, mot estimert 15–20 min.
+
+### T220.19 `[~]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
 
 **Mål:** Innholdet til hvert felt i portalen, prosjektsammendraget, og vedleggene klare til opplasting. Brukeren leverer.
 
@@ -9292,5 +10329,13 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 **Kobling:** T220.17, T211.05, T214.07, T98, T214.02, T214.08.
 
 **Berørte filer:** `leveranser/` (innhold til portalen), `stotte/project_cards.json`, `historikk.md`.
+
+**Utkast skrevet 2026-12-20, ikke levert:** `leveranser/2026-12-20_enova_om_sluttrapport_utkast.md` har tekst til hvert kjent felt i portalen, prosjektsammendraget, forklaringen av avvik mot budsjettet, vedleggslista og en liste over det som gjenstår før levering. Beløpene er fra økonominotatet 09.12 og må stemme med prosjektregnskapet, som lages i `../stotte` og ikke finnes ennå.
+
+**Avvik fra kontrollnivået:** kontrollen på nivå 3 er ikke gjort. Den tas når prosjektregnskapet finnes og brukeren har godkjent studien.
+
+**Agenter:** 1 implementer.
+
+**Tidsbruk:** 14:48–14:56 sammen med utkastet til deling av funn, mot estimert 45–60 min.
 
 ---

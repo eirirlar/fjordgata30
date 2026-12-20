@@ -45,19 +45,31 @@ beam is replaced by stone over a given length. Evaluated with a vectorised Bisho
 (EdgeModel), checked against bishop() to about 1 %. Inputs: "kanalkant" in skraaning.json and the plate in
 fundamenter_kanal.json. Outputs: kanalkant_resultat.json and kanalkant_snitt.(svg|png).
 
+Deep slip surfaces with measures (--global-measures, T197.84): the alternatives in "globale_tiltak" in
+skraaning.json (weight limit, lightweight fill, counterfill in the canal, ground improvement, piles under larger
+areas, and the piles at the canal edge as dowels through the slip surfaces, with the group effect) are evaluated
+with the edge model (alternative_model) on a grid over circles that start under the tank or between the wall and
+the edge beam and come out in the canal. Output: skraaning_tiltak_resultat.json. The edge study of the alternatives
+(kjeller_kantsone.py --stability) uses the same alternative_model.
+
 Usage (from the project root):
     uv run scripts/kjeller_skraaning.py [--data <json>] [--no-plot]
     uv run scripts/kjeller_skraaning.py --edge [--workers <n>] [--no-plot | --plot-only]
+    uv run scripts/kjeller_skraaning.py --global-measures [--workers <n>] [--only <name> ...]
 """
 from __future__ import annotations
 
 import argparse
 import itertools
 import json
+import os
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-import numpy as np
+os.environ.setdefault("OMP_NUM_THREADS", "1")          # many processes with small dense solves (kjeller_kantsone)
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+
+import numpy as np  # noqa: E402
 
 DATA = Path("prosjektering/kjeller/beregninger/skraaning.json")
 GW = 10.0
@@ -370,7 +382,9 @@ class EdgeModel:
     DV = 0.025
     DZ = 0.025
 
-    def __init__(self, sec: Section, edge: dict | None = None, v_range=(-2.0, 60.0), z_range=(-10.0, 6.0)):
+    def __init__(self, sec: Section, edge: dict | None = None, v_range=(-2.0, 60.0), z_range=(-10.0, 6.0), res=None):
+        if res:                                                   # coarser grid for the long global sections
+            self.DV = self.DZ = res
         self.sec = sec
         self.edge = edge
         self.vg = np.arange(v_range[0], v_range[1] + self.DV / 2, self.DV)
@@ -386,7 +400,7 @@ class EdgeModel:
         self.beam = None
         if edge:
             st = edge.get("stone")
-            if st and st["length"] > 0 and st["thickness"] > 0:
+            if st and st["length"] > 0 and (st["thickness"] > 0 or st.get("bottom") is not None):
                 ins = (vg >= edge["v_front"]) & (vg <= edge["v_front"] + st["length"])
                 self.stone_bot = np.where(ins, self.ground - st["thickness"], np.inf)
                 if st.get("bottom") is not None:                # stone on top of a given line (a berm on the old bed)
@@ -444,6 +458,21 @@ class EdgeModel:
                 q += dq * ((v >= b0) & (v <= b1))
             q = np.maximum(q, 0.0)
         return q
+
+    def thrust_profile(self, th):
+        """Pressure on the south wall of the tank from z_top down to z_bot: K0 sigma'v + K0 q + excess water.
+        Returns the points, the pressures and the step (kPa, m)."""
+        sec = self.sec
+        zt = np.linspace(th["z_bot"], th["z_top"], 41)
+        zt = 0.5 * (zt[:-1] + zt[1:])
+        dz = (th["z_top"] - th["z_bot"]) / 40
+        h = sec.piezo(th["v0"])
+        canal = sec.case["kanal"]
+        g = np.where(zt > h, sec.fill["gamma"], sec.fill["gamma_mettet"] - GW)
+        sv = np.array([g[i:].sum() * dz for i in range(len(zt))]) - g * dz / 2
+        u = GW * np.maximum(0.0, h - zt) - GW * np.maximum(0.0, canal - zt)
+        p = th["K0"] * (sv + th["q"]) + np.maximum(u, 0.0)
+        return zt, p, dz
 
     def clay_top_at(self, v):
         sec = self.sec
@@ -520,7 +549,7 @@ class EdgeModel:
         in_mud = (v > 32.2) & (zbase > g_v - sec.mud["tykkelse"])
         in_stone = np.zeros_like(in_mud)
         st = self.edge.get("stone") if self.edge else None
-        if st and st["length"] > 0 and st["thickness"] > 0:
+        if st and st["length"] > 0 and (st["thickness"] > 0 or st.get("bottom") is not None):
             vf = self.edge["v_front"]
             sb = np.interp(v, *st["bottom"]) if st.get("bottom") is not None else g_v - st["thickness"]
             in_stone = (v >= vf) & (v <= vf + st["length"]) & (zbase > sb)
@@ -531,6 +560,14 @@ class EdgeModel:
         h = np.interp(v, self.vg, self.piezo)
         u = np.maximum(0.0, GW * np.maximum(0.0, h - zbase) - GW * np.maximum(0.0, canal - zbase))
         su = np.where(in_mud, sec.mud["su_kPa"], sec.su_top + sec.su_inc * np.maximum(0.0, ct - zbase))
+        # ground improvement (lime-cement columns or jet grouting) in the clay: composite strength
+        # su = a * su_col + (1 - a) * su in the zone (v0, v1, z_top, z_bottom, a, su_col), T197.84
+        for v0i, v1i, zti, zbi, ai, suc in (self.edge.get("improved") or []) if self.edge else []:
+            inz = (v >= v0i) & (v <= v1i) & (zbase <= zti) & (zbase >= zbi) & ~drained & ~in_mud
+            su = np.where(inz, np.maximum(su, ai * suc + (1.0 - ai) * su), su)
+        adp = self.edge.get("adp") if self.edge else None
+        if adp:
+            su = np.where(in_mud, su, su * adp_factor(sin_a, adp))
         drive = np.sum(W * sin_a, axis=1)
         ok &= drive > 1.0
         und = np.where(drained, 0.0, su * width / cos_a).sum(axis=1)
@@ -563,12 +600,49 @@ class EdgeModel:
             num_d = np.where(drained, c_dr * width + np.maximum(W - u * width, 0.0) * tphi, 0.0)
             drive = np.sum(W * sin_a, axis=1)
             ok &= drive > 1.0
+        # piles as dowels through the slip surface (T197.84): where a circle crosses a row of piles, the piles resist
+        # the movement with a horizontal force T per pile, from two plastic hinges in the pile on either side of the
+        # slip surface, T = sqrt(2 p_u M_pl) (p_u = 9 su D in clay, 3 Kp gamma' z D in fill), limited by the length of
+        # pile below the crossing and by the thickness of the sliding mass (p_u L / 2), times the mobilisation eta.
+        # The force acts horizontally at the crossing, moment T (zc - z) about the centre (force units: / R).
+        ps = self.edge.get("pile_shear") if self.edge else None
+        if ps:
+            kp = np.tan(np.radians(45 + sec.fill["phi"] / 2)) ** 2
+            for vrow, n_m, D, m_pl, tip, eta in ps:
+                inside_row = (va < vrow) & (vb > vrow)
+                zx = zc - np.sqrt(np.maximum(R ** 2 - (vrow - vc) ** 2, 0.0))
+                gx = float(np.interp(vrow, self.vg, self.top))
+                ctx = float(self.clay_top_at(np.array([vrow]))[0])
+                # with anisotropy the clay around the pile has the strength of the surface where it crosses the row
+                # (round 3 of the control 2026-12-20)
+                f_x = adp_factor((vc - vrow) / R, adp) if adp else 1.0
+                su_x = (sec.su_top + sec.su_inc * np.maximum(0.0, ctx - zx)) * f_x
+                p_u = np.where(zx < ctx, 9.0 * su_x * D, 3.0 * kp * 9.0 * np.maximum(gx - zx, 0.0) * D)
+                zmid = 0.5 * (gx + zx)                          # the sliding mass above the crossing
+                p_above = np.where(zmid < ctx, 9.0 * (sec.su_top + sec.su_inc * np.maximum(0.0, ctx - zmid)) * f_x * D,
+                                   3.0 * kp * 9.0 * np.maximum(gx - zmid, 0.0) * D)
+                T = np.minimum.reduce([np.sqrt(2.0 * p_u * m_pl), p_u * np.maximum(zx - tip, 0.0) / 2.0,
+                                       p_above * np.maximum(gx - zx, 0.0) / 2.0])
+                ok_x = inside_row & (zx < gx) & (zx > tip)
+                und = und + np.where(ok_x, eta * n_m * T * (zc - zx) / R, 0.0)
         pm = self.edge.get("plate_moment") if self.edge else None
         if pm:
             p0, vf, bw = self.edge["plate_v0"], self.edge["v_front"], self.edge["beam_width"]
             cut = (va > p0) & (va < vf - bw)
             m_rd = np.where(va >= vf - pm["edge_zone_m"], pm["M_edge"], pm["M_plate"])
             und = und + np.where(cut, m_rd / R, 0.0)
+        th = self.edge.get("thrust") if self.edge else None
+        if th and sec.with_tank:
+            # the earth pressure at rest from Fjordgata (with traffic) and the excess water pressure on the south wall
+            # of the tank, carried by the stiff tank onto the sliding mass (control 2026-12-20, R1). Circles that start
+            # under the tank get the share of the tank base that lies in the mass, (v1 - v_in) / (v1 - v0), or all of it
+            # ("full"); circles that start south of the tank have the thrust inside the mass.
+            zt, zp, Mz = self.thrust_profile(th)
+            share = np.clip((th["v1"] - va) / (th["v1"] - th["v0"]), 0.0, 1.0)
+            if th.get("full"):
+                share = np.where(va >= th["v0"], 1.0, 0.0)
+            share = np.where((va >= th["v0"]) & (va < th["v1"]), share, 0.0)
+            drive = drive + share * (zp * (zc[:, None] - zt[None, :])).sum(axis=1) * Mz / R
         F = np.full(N, 1.5)
         dsafe = np.where(drive > 1.0, drive, 1.0)
         for _ in range(60):
@@ -612,6 +686,281 @@ def edge_search(model: EdgeModel, circles, v_wall: float, v_beam: float, v_local
                 best[key] = {"FS": round(float(F[j]), 3), "vc": round(float(VC[sl][j]), 2), "zc": round(float(ZC[sl][j]), 2),
                              "R": round(float(R[sl][j]), 2), "v_inn": round(float(va[j]), 2), "v_ut": round(float(vb[j]), 2),
                              "bunn": round(float(ZC[sl][j] - R[sl][j]), 2), "kutter_vange": bool(cuts[j])}
+    return best
+
+
+def adp_factor(sin_a, adp):
+    """Anisotropy of the undrained strength along the slip surface (round 2 of the control 2026-12-20): su is the
+    active strength (as from a CPTU), reduced towards direct shear (D) where the base is flat and passive (P) where it
+    rises: f = D + (1 - D) sin 2a for a > 0 and D + (D - P) sin 2a for a < 0, a limited to +-45 degrees."""
+    s2 = np.sin(2 * np.clip(np.arcsin(np.clip(sin_a, -1, 1)), -np.pi / 4, np.pi / 4))
+    return np.where(s2 >= 0, adp["D"] + (1 - adp["D"]) * s2, adp["D"] + (adp["D"] - adp["P"]) * s2)
+
+
+def pile_plastic_moment(D: float, t_mm: float, corrosion_mm: float, fy_MPa: float, gamma_m0: float = 1.05) -> float:
+    """Plastic moment (kNm) of a steel tube with the wall reduced by corrosion: (D^3 - (D - 2t)^3) / 6 * fy / gamma_M0."""
+    t = (t_mm - corrosion_mm) / 1000.0
+    return (D ** 3 - (D - 2 * t) ** 3) / 6.0 * fy_MPa * 1000.0 / gamma_m0
+
+
+def pile_shear_rows(ps: dict) -> list[tuple]:
+    """The pile rows as dowels: (v, piles per metre width, D, M_pl, tip, eta) from "peleskjaer" in an alternative."""
+    m_pl = pile_plastic_moment(ps["D_m"], ps["t_mm"], ps.get("korrosjon_mm", 0.0), ps["fy_MPa"])
+    eta = ps["eta"] if isinstance(ps["eta"], list) else [ps["eta"]] * len(ps["v_rader"])   # per row (group effect)
+    eta = [e * ps.get("eta_faktor", 1.0) for e in eta]                                        # sensitivity (R3)
+    tips = ps.get("spiss_per_rad") or [ps["spiss"]] * len(ps["v_rader"])                      # tension piles (round 3)
+    return [(v, n / ps["bredde_m"], ps["D_m"], m_pl, tp, e)
+            for v, n, e, tp in zip(ps["v_rader"], ps["antall_per_rad"], eta, tips)]
+
+
+def alternative_model(d, alt: dict, case: dict, fb: float, su: tuple, phase: str, relief=None,
+                      z_range=(-10.0, 6.0), v_range=(-2.0, 60.0), res=None) -> EdgeModel:
+    """EdgeModel for one alternative at the canal edge or under the tank (kjeller_kantsone.py --stability and
+    --global-measures). d is a fresh load_inputs() and is changed in place. Keys in alt (all optional):
+    "fyll_phi", "plastring_m", "motfylling", "laster" (boxes v0, v1, kPa), "trapperom" (one box), "peler"
+    (v0, v1, z_top of the friction, tip), "uten_kantbjelke", "barriere_bunn", "barriere_bredde_m",
+    "kantbjelke_m", "forbedring" (v0, v1, z_top, z_bottom, area ratio, su of the columns), "nyttelast_kPa"
+    ({"kjeller": .., "landkar": ..}, the quasi-permanent use load instead of the Eurocode value, drift_psi2),
+    "uten_kant" (the plain section, no beam, stone or plate: reproduces skraaning_resultat.json)."""
+    if alt.get("fyll_phi"):                                   # sensitivity to the friction angle of the fill
+        d["lag"]["fyll"]["phi"] = alt["fyll_phi"]
+    var = next(v for v in strip_variants(d) if v["navn"] == d["vanger"]["plot_variant"])
+    e = d["kanalkant"]
+    before = phase.startswith("for")
+    r = d["_resolved"]
+    if phase in ("for_psi2", "drift_q13") or alt.get("nyttelast_kPa"):
+        lr = json.loads((DATA.parent / d["laster"]["fil_laster"]).read_text(encoding="utf-8"))
+        if phase == "for_psi2":                               # today's building with the same use load as after
+            r["faser"]["for_psi2"] = {"kjeller": lr["kjeller"]["for_egenvekt_kPa"] + lr["kjeller"]["drift_nyttelast_vedvarende_psi2_kPa"],
+                                      "landkar_uten_vanger": lr["landkar"]["for_egenvekt_kPa"] + lr["landkar"]["drift_nyttelast_vedvarende_psi2_kPa"]
+                                      - r["vanger_kPa_i_landkaret"]}
+        # characteristic use load with gamma_Q 1.3 (udrained failure is short term, control 2026-12-20, R2)
+        gq = alt.get("gamma_Q", 1.3)
+        r["faser"]["drift_q13"] = {"kjeller": lr["kjeller"]["etter_egenvekt_kPa"] + gq * lr["kjeller"]["drift_nyttelast_dimensjonerende_kPa"],
+                                   "landkar_uten_vanger": lr["landkar"]["etter_egenvekt_kPa"] + gq * lr["landkar"]["drift_nyttelast_dimensjonerende_kPa"]
+                                   - r["vanger_kPa_i_landkaret"]}
+        if alt.get("nyttelast_kPa") and phase in ("drift_psi2", "drift_q13"):   # a weight limit in use (T197.84)
+            nl = alt["nyttelast_kPa"]
+            f = gq if phase == "drift_q13" else 1.0
+            r["faser"][phase] = {"kjeller": lr["kjeller"]["etter_egenvekt_kPa"] + f * nl["kjeller"],
+                                 "landkar_uten_vanger": lr["landkar"]["etter_egenvekt_kPa"] + f * nl["landkar"]
+                                 - r["vanger_kPa_i_landkaret"]}
+    sec = Section(d, case, fb, *su, phase=phase, strips=var["strips"])
+    sec.with_tank = not before
+    extra = alt.get("_ytre") or {}                            # traffic box and thrust from the global job (R1)
+    if alt.get("uten_kant"):
+        boxes = [tuple(b) for b in alt.get("laster", [])] + [tuple(b) for b in (extra.get("box") or [])]
+        if alt.get("trapperom"):
+            boxes.append(tuple(alt["trapperom"]))
+        if not boxes and not extra.get("thrust") and not extra.get("adp"):
+            return EdgeModel(sec, None, z_range=z_range, v_range=v_range, res=res)
+        plain = {"v_front": 32.2, "beam_width": 0.5, "beam_bottom": None, "plate_v0": 21.6, "plate_breaks": True,
+                 "load_to_front": False, "box": boxes or None, "stone": None, "thrust": extra.get("thrust"), "adp": extra.get("adp")}
+        return EdgeModel(sec, plain, z_range=z_range, v_range=v_range, res=res)
+    t0 = np.array(d["terreng"]["punkter"], dtype=float)
+    vv = np.arange(32.2, 50.0, 0.1)
+    old = np.interp(vv, t0[:, 0], t0[:, 1])
+    stone = None if before else {"length": alt.get("plastring_m", 1.5), "thickness": 0.5, "phi": e["stein"]["phi"], "gamma": e["stein"]["gamma"]}
+    bm = alt.get("motfylling")
+    if bm:
+        if bm.get("fra_v") is None:                           # stone on the bed from the edge, top at -0.18
+            top = np.where(vv <= bm["til_v"], -0.18, -0.18 - (vv - bm["til_v"]) / bm["helning"])
+            new = np.maximum(old, np.minimum(top, old + bm["hoyde_m"]))
+        else:                                                 # a berm out in the canal: height h on the bed from
+            #                                                   fra_v to til_v, side slopes 1:helning (T197.84)
+            out_of = np.maximum.reduce([np.zeros_like(vv), bm["fra_v"] - vv, vv - bm["til_v"]])
+            new = old + np.clip(bm["hoyde_m"] - out_of / bm["helning"], 0.0, None)
+        d["terreng"]["punkter"] = [p for p in t0.tolist() if p[0] < 32.2] + [[float(a), float(b)] for a, b in zip(vv, new)] \
+            + [p for p in t0.tolist() if p[0] >= 50.0]
+        sec = Section(d, case, fb, *su, phase=phase, strips=var["strips"])
+        sec.with_tank = not before
+        length = float(vv[new > old + 0.01].max() - 32.2) if (new > old + 0.01).any() else 0.0
+        dug = 32.2 + (length if bm["slam_graves_ut"] else alt.get("plastring_m", 1.5))
+        if bm.get("fra_v") is None:
+            stone = {**stone, "length": length, "thickness": 0.0, "bottom": (vv, np.where(vv <= dug, old - 0.5, old))}
+        else:                                                 # stone protection at the edge as usual; the mud under the
+            #                                                   berm is dug out and the berm is stone down to the old bed - 0.5
+            stone = {**stone, "length": length, "thickness": 0.0,
+                     "bottom": (vv, np.where((vv <= 32.2 + alt.get("plastring_m", 1.5)) | (new > old + 0.01), old - 0.5, new + 1.0))}
+    boxes = [tuple(b) for b in alt.get("laster", [])] + [tuple(b) for b in (extra.get("box") or [])]
+    if alt.get("trapperom"):
+        boxes.append(tuple(alt["trapperom"]))
+    if before or alt.get("uten_kantbjelke"):
+        bottom = None
+    else:
+        bottom = alt.get("barriere_bunn", -0.18 - alt.get("kantbjelke_m", 1.0))
+    edge = {"v_front": 32.2, "beam_width": alt.get("barriere_bredde_m", 0.5), "beam_bottom": bottom, "plate_v0": 21.6,
+            "plate_breaks": True, "load_to_front": True, "box": boxes or None, "stone": stone,
+            "piles": [tuple(x) for x in alt["peler"]] if alt.get("peler") else None,
+            "improved": [tuple(x) for x in alt["forbedring"]] if alt.get("forbedring") else None,
+            "pile_shear": pile_shear_rows(alt["peleskjaer"]) if alt.get("peleskjaer") else None,
+            "thrust": extra.get("thrust"), "adp": extra.get("adp"),
+            "tank_lateral": extra.get("tank_lateral"),
+            "plate_relief": {"a": np.array([x["a_m"] for x in relief]), "q": np.array([x["q_r_kPa"] for x in relief])} if relief else None}
+    return EdgeModel(sec, edge, z_range=z_range, v_range=v_range, res=res)
+
+
+def global_search(model: EdgeModel, circles, v_tank_end: float, v_beam: float, v_front: float, chunk: int = 10000,
+                  min_va: float = -11.0, refine: float = 0.25):
+    """Lowest FS of the deep (global) circles that come out in the canal beyond the edge (v_out > v_front), split
+    into those that start under the tank or south of it under Fjordgata ("kar", v_in < v_tank_end; "gata" is the part
+    with v_in < 0.45) and those that start between the wall and the edge beam ("mur"). Circles that start and end
+    under the tank, the wall or the plate ("under_plata") are bearing failures of the plate and are reported for
+    themselves (T197.84). A coarse grid is refined around the lowest circle of each class (step "refine")."""
+    best = {"kar": None, "gata": None, "mur": None, "under_plata": None}
+
+    def scan(VC, ZC, R):
+        for i in range(0, len(VC), chunk):
+            sl = slice(i, i + chunk)
+            F, va, vb, cuts = model.fs(VC[sl], ZC[sl], R[sl], min_va=min_va)
+            valid = np.isfinite(F)
+            out = vb > v_front
+            for key, mask in (("kar", valid & out & (va < v_tank_end)), ("gata", valid & out & (va < 0.45)),
+                              ("mur", valid & out & (va >= v_tank_end) & (va < v_beam)), ("under_plata", valid & ~out)):
+                if not mask.any():
+                    continue
+                j = np.nanargmin(np.where(mask, F, np.nan))
+                if best[key] is None or F[j] < best[key]["FS"]:
+                    best[key] = {"FS": round(float(F[j]), 3), "vc": round(float(VC[sl][j]), 2), "zc": round(float(ZC[sl][j]), 2),
+                                 "R": round(float(R[sl][j]), 2), "v_inn": round(float(va[j]), 2), "v_ut": round(float(vb[j]), 2),
+                                 "bunn": round(float(ZC[sl][j] - R[sl][j]), 2)}
+
+    scan(*circles)
+    if refine:
+        for key in ("kar", "gata", "mur"):
+            b = best[key]
+            if b is None:
+                continue
+            g = {"vc": [b["vc"] - 1.5, b["vc"] + 1.5, refine], "zc": [b["zc"] - 1.5, b["zc"] + 1.5, refine],
+                 "zlow": [b["bunn"] - 1.5, b["bunn"] + 1.5, refine]}
+            scan(*edge_circles(g))
+    return best
+
+
+def composite_search(model: EdgeModel, grid: dict, v_south: float, z_slide: float, v_front: float):
+    """Composite surface (control 2026-12-20, R1): the whole tank slides on the level of the teeth (z_slide) from its
+    south wall (v_south) to vt, and the surface goes on as a circle from (vt, z_slide) down through the clay and up
+    into the canal. Janbu's simplified method (force equilibrium, no correction factor), with the thrust from
+    Fjordgata on the tank as an external horizontal force, the piles as in fs() (load down the shaft, dowel force
+    horizontal) and the stone in front of the edge. Piles under the tank ("tank_lateral", round 3): the rows behind vt
+    give sideways resistance at the head, the rows beyond vt only dowel force where the arc crosses them, so the same
+    pile is never counted twice. Returns the lowest FS and the surface."""
+    sec, edge = model.sec, model.edge or {}
+    best = None
+    th = edge.get("thrust")
+    H = 0.0
+    if th:
+        zt, zp, dz = model.thrust_profile(th)
+        H = float(zp.sum() * dz)
+    vts = np.arange(*grid["vt"])
+    tl = edge.get("tank_lateral")
+    if tl:                                   # just in front of and behind each row of piles under the tank as well
+        vts = np.unique(np.concatenate([vts, [r[0] + s for r in tl["rows"] for s in (-0.05, 0.05)]]))
+        vts = vts[(vts > v_south + 0.5) & (vts < grid["vt"][1])]
+    for vt in vts:
+        VC, ZL = (x.ravel() for x in np.meshgrid(np.arange(vt + grid["vc"][0], grid["vc"][1], grid["vc"][2]),
+                                                 np.arange(*grid["zlow"]), indexing="ij"))
+        zc = (ZL ** 2 - z_slide ** 2 - (vt - VC) ** 2) / (2 * ZL - 2 * z_slide)
+        R = zc - ZL
+        ok = (zc > z_slide + 0.5) & (R > 1.0)
+        VC, ZL, zc, R = VC[ok], ZL[ok], zc[ok], R[ok]
+        if len(VC) == 0:
+            continue
+        # exit of the arc: first point after the bottom where it rises above the soil top
+        t = np.linspace(0, 1, 400)[None, :]
+        vv = vt + t * (VC[:, None] + R[:, None] - vt)
+        zz = zc[:, None] - np.sqrt(np.maximum(R[:, None] ** 2 - (vv - VC[:, None]) ** 2, 0.0))
+        top = np.interp(vv, model.vg, model.top)
+        above = (zz >= top) & (vv > VC[:, None])
+        has = above.any(axis=1)
+        vb = np.where(has, vv[np.arange(len(VC)), above.argmax(axis=1)], np.nan)
+        ok2 = has & (vb > v_front) & ~np.any((zz >= top) & (vv <= VC[:, None]), axis=1)
+        VC, ZL, zc, R, vb = VC[ok2], ZL[ok2], zc[ok2], R[ok2], vb[ok2]
+        if len(VC) == 0:
+            continue
+        N = len(VC)
+        n1, n2 = 12, 36
+        v1 = v_south + (np.arange(n1) + 0.5) / n1 * (vt - v_south)
+        b1 = np.full(n1, (vt - v_south) / n1)
+        s2 = (np.arange(n2) + 0.5)[None, :] / n2
+        v2 = vt + s2 * (vb - vt)[:, None]
+        b2 = ((vb - vt) / n2)[:, None] * np.ones((1, n2))
+        v = np.concatenate([np.broadcast_to(v1, (N, n1)), v2], axis=1)
+        width = np.concatenate([np.broadcast_to(b1, (N, n1)), b2], axis=1)
+        zb = np.concatenate([np.full((N, n1), z_slide), zc[:, None] - np.sqrt(np.maximum(R[:, None] ** 2 - (v2 - VC[:, None]) ** 2, 0.0))], axis=1)
+        sin_a = np.concatenate([np.zeros((N, n1)), (VC[:, None] - v2) / R[:, None]], axis=1)
+        cos_a = np.sqrt(np.maximum(1 - sin_a ** 2, 1e-6))
+        W = model.column_weight(v, zb) * width
+        piles = edge.get("piles")
+        if piles:
+            for v0b, v1b, ztp, ztip in piles:
+                inb = (v >= v0b) & (v <= v1b)
+                back = np.clip((ztp - np.maximum(zb, ztip)) / (ztp - ztip), 0.0, 1.0)
+                W = W - np.where(inb, model.surcharge(v) * (1.0 - back), 0.0) * width
+        g_v = np.interp(v, sec.tv, sec.tz)
+        ct = model.clay_top_at(v)
+        in_mud = (v > 32.2) & (zb > g_v - sec.mud["tykkelse"])
+        st = edge.get("stone")
+        in_stone = np.zeros_like(in_mud)
+        if st and st["length"] > 0 and (st["thickness"] > 0 or st.get("bottom") is not None):
+            sb = np.interp(v, *st["bottom"]) if st.get("bottom") is not None else g_v - st["thickness"]
+            in_stone = (v >= edge["v_front"]) & (v <= edge["v_front"] + st["length"]) & (zb > sb)
+        drained = in_stone | ((zb > ct) & ~in_mud)
+        tphi = np.where(in_stone, np.tan(np.radians(st["phi"])) if st else 0.0, np.tan(np.radians(sec.fill["phi"])))
+        c_dr = np.where(in_stone, 0.0, sec.fill["c"])
+        h = np.interp(v, model.vg, model.piezo)
+        canal = sec.case["kanal"]
+        u = np.maximum(0.0, GW * np.maximum(0.0, h - zb) - GW * np.maximum(0.0, canal - zb))
+        su = np.where(in_mud, sec.mud["su_kPa"], sec.su_top + sec.su_inc * np.maximum(0.0, ct - zb))
+        if edge.get("adp"):
+            su = np.where(in_mud, su, su * adp_factor(sin_a, edge["adp"]))
+        # piles under the tank (round 3 of the control 2026-12-20): behind vt the soil under the sliding plane stands,
+        # and the rows there are pushed sideways at the head by the tank (force per pile from p-y at the design
+        # displacement, with the p-multiplier for the rank of the row behind the front row). Beyond vt the soil follows
+        # the tank down to the arc, and the rows there act only as dowels where the arc crosses them (below).
+        tl = edge.get("tank_lateral")
+        lat_res = 0.0
+        if tl:
+            behind = sorted((r for r in tl["rows"] if v_south <= r[0] < vt), key=lambda r: -r[0])
+            for rank, (vrow, n_m) in enumerate(behind):
+                lat_res += n_m * tl["F"][min(rank, len(tl["F"]) - 1)]
+        dowel = np.full(N, lat_res)
+        ps = edge.get("pile_shear")
+        if ps:
+            kp = np.tan(np.radians(45 + sec.fill["phi"] / 2)) ** 2
+            for vrow, n_m, D, m_pl, tip, eta in ps:
+                zx = zc - np.sqrt(np.maximum(R ** 2 - (vrow - VC) ** 2, 0.0))
+                gx = float(np.interp(vrow, model.vg, model.top))
+                ctx = float(model.clay_top_at(np.array([vrow]))[0])
+                f_x = adp_factor((VC - vrow) / R, edge["adp"]) if edge.get("adp") else 1.0
+                p_u = np.where(zx < ctx, 9.0 * (sec.su_top + sec.su_inc * np.maximum(0.0, ctx - zx)) * f_x * D,
+                               3.0 * kp * 9.0 * np.maximum(gx - zx, 0.0) * D)
+                zmid = 0.5 * (gx + zx)
+                p_ab = np.where(zmid < ctx, 9.0 * (sec.su_top + sec.su_inc * np.maximum(0.0, ctx - zmid)) * f_x * D,
+                                3.0 * kp * 9.0 * np.maximum(gx - zmid, 0.0) * D)
+                T = np.minimum.reduce([np.sqrt(2.0 * p_u * m_pl), p_u * np.maximum(zx - tip, 0.0) / 2.0,
+                                       p_ab * np.maximum(gx - zx, 0.0) / 2.0])
+                dowel += np.where((vrow > vt) & (vrow < vb) & (zx < gx) & (zx > tip), eta * n_m * T, 0.0)
+        drive = (W * sin_a / cos_a).sum(axis=1) + H
+        F = np.full(N, 1.5)
+        for _ in range(60):
+            m = np.maximum(cos_a * (1 + sin_a / cos_a * tphi / F[:, None]), 0.2)
+            res = np.where(drained, (c_dr * width + np.maximum(W - u * width, 0.0) * tphi) / (cos_a * m),
+                           su * width / cos_a ** 2).sum(axis=1) + dowel
+            Fn = np.maximum(res / np.maximum(drive, 1.0), 1e-3)
+            if np.max(np.abs(Fn - F)) < 1e-5:
+                F = Fn
+                break
+            F = Fn
+        F = np.where(drive > 1.0, F, np.nan)
+        if np.isfinite(F).any():
+            j = int(np.nanargmin(F))
+            if best is None or F[j] < best["FS"]:
+                best = {"FS": round(float(F[j]), 3), "v_glir_til": round(float(vt), 2), "vc": round(float(VC[j]), 2),
+                        "zc": round(float(zc[j]), 2), "R": round(float(R[j]), 2), "v_ut": round(float(vb[j]), 2),
+                        "bunn": round(float(ZL[j]), 2), "skyv_kN_per_m": round(H, 1)}
+                if tl:
+                    best["sideveis_kar_kN_per_m"] = round(lat_res, 1)
     return best
 
 
@@ -841,6 +1190,114 @@ def plot(d, results, out_stem: Path):
     print(f"wrote {out_stem}.svg/.png")
 
 
+# ---------------------------------------------------------------------------------------------------
+# Global stability under the tank and from the wall, with measures (T197.84)
+# ---------------------------------------------------------------------------------------------------
+
+def tank_lateral(d, kp: dict, fb: float, su: tuple, adp: dict | None) -> dict:
+    """Sideways resistance of the piles under the tank when the whole tank slides on the level of the teeth (round 3 of
+    the control 2026-12-20). One pile, head in the tank bottom, pushed kp["forskyvning_mm"] towards the canal while
+    the soil under the sliding plane stands: p-y as for the piles at the edge (kjeller_kantsone.lateral_pile, AN131),
+    head fixed against rotation ("innspent") or hinged ("ledd"). With anisotropy the clay has the direct shear strength
+    (D times the active su, as the flat part of the surface). The force is given for the p-multipliers of the front
+    row, the second row and the rows behind (Rollins et al. 2006, as AN130, from the spacing of the rows), times the
+    factor for the piles side by side. Returns the rows (v, piles per m) and the forces per pile (kN)."""
+    import kjeller_kantsone as kk
+    D = kp["D_m"]
+    rows = kp["v_rader"]
+    s_d = float(np.mean(np.diff(rows))) / D if len(rows) > 1 else 99.0
+    pms = [min(1.0, 0.26 * np.log(s_d) + 0.5), min(1.0, 0.52 * np.log(s_d)), min(1.0, 0.60 * np.log(s_d) - 0.25)]
+    side = kp.get("side_om_side", 1.0)
+    f = adp["D"] if adp else 1.0
+    eps50 = float(np.interp(su[0], [10.0, 20.0, 30.0], [0.02, 0.01, 0.005]))   # AN131, from the strength of the clay
+    lat = {"korrosjon_mm": kp.get("korrosjon_mm", 0.0), "kote_pelehode": d["kar"]["bunn"],
+           "spiss_kote": kp["spiss"], "elementlengde_m": 0.25, "terreng_kote": d["globale_tiltak"]["sammensatt"]["z_glir"],
+           "leire": {"c": {"su": [su[0] * f, su[1] * f], "eps50": eps50}}, "gamma_marked_kN_m3": 9.0,
+           "fyll_phi": d["lag"]["fyll"]["phi"], "n_h_kN_m3": 5000.0, "overgang_m": 0.2}
+    head = "ledd_med_jorda" if kp.get("hode") == "ledd" else "fast_med_jorda"
+    F, M = [], []
+    for pm in pms:
+        r = kk.lateral_pile({"diameter_m": D, "vegg_mm": kp["t_mm"]}, lat, "c", fb, lat["kote_pelehode"] + 5.0,
+                            kp["forskyvning_mm"] / 1000.0, head, pm * side)
+        F.append(r["V_hode_kN"])
+        M.append(max(r["M_hode_kNm"], r["M_maks_kNm"]))
+    return {"rows": [(v, n / kp["bredde_m"]) for v, n in zip(rows, kp["antall_per_rad"])], "F": F,
+            "info": {"F_per_pel_kN": F, "M_maks_kNm": M, "p_multiplikator": [round(p * side, 2) for p in pms],
+                     "hode": kp.get("hode", "innspent")}}
+
+
+def _global_job(job):
+    alt, fb, ci, clay, su, phase, grid = job
+    d = load_inputs(DATA)
+    g = d["globale_tiltak"]
+    ext = g.get("kanalbunn_forlenget")                         # flat canal bed further out, for the long deep circles
+    if ext:
+        kote = ext["kote"] + alt.get("kanalbunn_dypere_m", 0.0)
+        pts = [p for p in d["terreng"]["punkter"] if p[0] < ext["v"]] + [[ext["v"], kote]]
+        if alt.get("kanalbunn_dypere_m"):                     # the bed beyond the stone protection lowered (erosion)
+            pts = [[p[0], p[1] - alt["kanalbunn_dypere_m"]] if p[0] > 34.0 else p for p in pts[:-1]] + [pts[-1]]
+        d["terreng"]["punkter"] = pts
+    case = d["vann"]["tilstander"][ci]
+    # traffic on Fjordgata and the thrust from Fjordgata on the tank (control 2026-12-20, R1)
+    y = g.get("ytre_krefter")
+    alt = dict(alt)
+    if y:
+        q = y["trafikk_kPa"].get(phase, y["trafikk_kPa"]["standard"])
+        alt["_ytre"] = {"box": [[-12.0, 0.0, q]],
+                        "thrust": None if alt.get("uten_skyv") else {**y["skyv"], "q": q, "full": bool(alt.get("skyv_fullt"))}}
+        if alt.get("adp"):
+            alt["_ytre"]["adp"] = g["anisotropi"]
+        if alt.get("kar_peler_sideveis"):                      # piles under the tank pushed by the sliding tank (R3)
+            alt["_ytre"]["tank_lateral"] = tank_lateral(d, alt["kar_peler_sideveis"], fb, su,
+                                                        g["anisotropi"] if alt.get("adp") else None)
+        if alt.get("kar_v"):                                   # a shorter tank (round 2): the strip behind it keeps the
+            #                                                    terrain, with today's dead load and the use load on top
+            lr = json.loads((DATA.parent / d["laster"]["fil_laster"]).read_text(encoding="utf-8"))["kjeller"]
+            v0, v1 = alt["kar_v"]
+            nl = lr["drift_nyttelast_vedvarende_psi2_kPa"] if phase == "drift_psi2" else 1.3 * lr["drift_nyttelast_dimensjonerende_kPa"]
+            old_end = d["kar"]["v"][1]
+            d["kar"]["v"] = [v0, v1]
+            alt["_ytre"]["box"].append([v1, old_end, lr["for_egenvekt_kPa"] + nl])
+            if alt["_ytre"]["thrust"]:
+                alt["_ytre"]["thrust"]["v1"] = v1
+    model = alternative_model(d, alt, case, fb, su, phase, z_range=(g.get("z_min", -20.0), 6.0),
+                              v_range=(-12.0, max(60.0, ext["v"] if ext else 60.0)), res=g.get("rutenett_m"))
+    best = global_search(model, edge_circles(grid), d["kar"]["v"][1], 31.7, 32.2)
+    if g.get("sammensatt") and phase != "for" and not alt.get("uten_kant"):
+        best["sammensatt"] = composite_search(model, g["sammensatt"], d["kar"]["v"][0], g["sammensatt"]["z_glir"], 32.2)
+        tl = (alt.get("_ytre") or {}).get("tank_lateral")
+        if tl and best["sammensatt"]:
+            best["sammensatt"]["sideveis_per_pel"] = tl["info"]
+    return alt["navn"], phase, fb, clay, ci, best
+
+
+def global_main(d, workers: int | None, only: list[str] | None = None) -> dict:
+    """Run every alternative in "globale_tiltak" for the fill depths, clays and water states; lowest FS per cell
+    for the circles under the tank ("kar"), from the wall ("mur") and the bearing-type circles ("under_plata")."""
+    g = d["globale_tiltak"]
+    L = d["lag"]["leire"]
+    clays = {n: (L["su_topp_kPa"][i], L["su_okning_kPa_per_m"][i]) for i, n in enumerate(("bløt", "middels", "fast"))}
+    clays.update({k: tuple(v) for k, v in g.get("su_profiler", {}).items()})   # scaled profiles (R6)
+    jobs = []
+    for alt in g["alternativer"]:
+        if only and alt["navn"] not in only:
+            continue
+        for fb in alt.get("fyll_bunn", d["lag"]["fyll_bunn"]["verdier"]):
+            for clay in alt.get("leire", ["middels"]):
+                for phase in alt.get("faser", g.get("faser", ["drift_psi2"])):
+                    for ci in alt.get("vannstander", g.get("vannstander", range(len(d["vann"]["tilstander"])))):
+                        jobs.append((alt, fb, ci, clay, clays[clay], phase, g["sok"]))
+    with ProcessPoolExecutor(max_workers=workers) as ex:
+        res = list(ex.map(_global_job, jobs, chunksize=1))
+    out = {}
+    for name, phase, fb, clay, ci, b in res:
+        cell = out.setdefault(name, {}).setdefault(f"{phase}, {clay}, fyll {fb}", {})
+        for key, row in b.items():
+            if row and (key not in cell or row["FS"] < cell[key]["FS"]):
+                cell[key] = {**row, "vannstand": ci}
+    return out
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(DATA))
@@ -850,9 +1307,25 @@ def main(argv=None) -> int:
     ap.add_argument("--workers", type=int, default=None, help="number of processes (default: all cores)")
     ap.add_argument("--plot-only", action="store_true",
                     help="with --edge: only draw the figure from kanalkant_resultat.json, without computing")
+    ap.add_argument("--global-measures", action="store_true",
+                    help="run only the deep slip surfaces with the measures in globale_tiltak (T197.84)")
+    ap.add_argument("--only", nargs="*", default=None, help="with --global-measures: run only these alternatives (names), "
+                    "and merge them into the existing result file")
     args = ap.parse_args(argv)
     p = Path(args.data)
     d = load_inputs(p)
+    if args.global_measures:
+        res = global_main(d, args.workers, args.only)
+        out = p.with_name("skraaning_tiltak_resultat.json")
+        old = json.loads(out.read_text(encoding="utf-8"))["resultater"] if (args.only and out.exists()) else {}
+        old.update(res)
+        names = [a["navn"] for a in d["globale_tiltak"]["alternativer"]]
+        meta = {"_om": d["globale_tiltak"]["_om"] + " Laget av scripts/kjeller_skraaning.py --global-measures.",
+                "sok": d["globale_tiltak"]["sok"], "vannstander": [c["navn"] for c in d["vann"]["tilstander"]],
+                "resultater": {n: old[n] for n in names if n in old}}
+        out.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"wrote {out} ({len(res)} alternatives)")
+        return 0
     L = d["lag"]
     clays = [("bløt", L["leire"]["su_topp_kPa"][0], L["leire"]["su_okning_kPa_per_m"][0]),
              ("middels", L["leire"]["su_topp_kPa"][1], L["leire"]["su_okning_kPa_per_m"][1]),

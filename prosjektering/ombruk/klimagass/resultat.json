@@ -1,0 +1,2414 @@
+{
+ "_om": "Lages av scripts/ombruk_klimagass.py. Enhet kg CO2e over beregningsperioden. Ikke rediger for hånd.",
+ "areal_tiltak_m2": 3456.0,
+ "tilfeller": {
+  "lav": {
+   "R_kg": 628932.9,
+   "S_kg": 999348.64,
+   "T_kg": 993529.84,
+   "rehabilitering_kg": -370415.74,
+   "ombruk_kg": 5818.8,
+   "samlet_kg": -364596.94,
+   "samlet_A1_A5_og_C_kg": -402623.027,
+   "samlet_B2_B4_kg": 38026.087,
+   "samlet_kg_m2": -105.497,
+   "samlet_pst_av_R": -57.971,
+   "driftsenergi_i_tilfellet": {
+    "strom_eu": -518278.693
+   },
+   "grunnarbeider": "bare_s",
+   "grunnarbeider_mot_kanalen_kg": 526740.166,
+   "R_moduler": {
+    "A1-A3": 528893.0,
+    "A4": 0.0,
+    "A5": 0.0,
+    "B2/B4": 86473.0,
+    "C1": 11581.5,
+    "C2": 1985.4,
+    "C3-C4": 0.0
+   },
+   "S_moduler": {
+    "A1-A3": 897839.65,
+    "A4": 18132.767,
+    "A5": 27923.725,
+    "B2/B4": 48446.913,
+    "C1": 0.0,
+    "C2": 1985.4,
+    "C3-C4": 5020.185
+   },
+   "T_moduler": {
+    "A1-A3": 894184.713,
+    "A4": 17297.912,
+    "A5": 27474.746,
+    "B2/B4": 48446.913,
+    "C1": 0.0,
+    "C2": 1985.4,
+    "C3-C4": 4140.157
+   },
+   "S_bygningsdeler": {
+    "grunn": 526740.166,
+    "kar": 179110.491,
+    "kjeller": 84767.13,
+    "heis": 11832.868,
+    "dekker": 44840.483,
+    "soyler": 3155.898,
+    "tak": 45767.15,
+    "fasade": 35267.907,
+    "etasjer": 18866.908,
+    "bevart": 2837.778,
+    "paslag": 39156.278,
+    "avfall": 7005.585
+   },
+   "T_bygningsdeler": {
+    "grunn": 526740.166,
+    "kar": 179110.491,
+    "kjeller": 84767.13,
+    "heis": 11832.868,
+    "dekker": 44840.483,
+    "soyler": 3124.765,
+    "tak": 45767.15,
+    "fasade": 35267.907,
+    "etasjer": 13959.269,
+    "bevart": 2837.778,
+    "paslag": 39156.278,
+    "avfall": 6125.557
+   }
+  },
+  "middels": {
+   "R_kg": 1644019.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963,
+   "rehabilitering_kg": 751241.174,
+   "ombruk_kg": 5243.418,
+   "samlet_kg": 756484.592,
+   "samlet_A1_A5_og_C_kg": 666535.301,
+   "samlet_B2_B4_kg": 89949.291,
+   "samlet_kg_m2": 218.89,
+   "samlet_pst_av_R": 46.014,
+   "driftsenergi_i_tilfellet": {
+    "strom_norsk": 736144.36,
+    "fv_norsk": 675123.664
+   },
+   "grunnarbeider": "begge",
+   "grunnarbeider_mot_kanalen_kg": 466905.954,
+   "R_moduler": {
+    "A1-A3": 1461956.631,
+    "A4": 1885.76,
+    "A5": 5303.563,
+    "B2/B4": 138240.0,
+    "C1": 34560.0,
+    "C2": 2073.6,
+    "C3-C4": 0.0
+   },
+   "S_moduler": {
+    "A1-A3": 799940.691,
+    "A4": 14897.139,
+    "A5": 24424.402,
+    "B2/B4": 48290.709,
+    "C1": 0.0,
+    "C2": 2073.6,
+    "C3-C4": 3151.839
+   },
+   "T_moduler": {
+    "A1-A3": 796481.516,
+    "A4": 14107.0,
+    "A5": 23999.471,
+    "B2/B4": 48290.709,
+    "C1": 0.0,
+    "C2": 2073.6,
+    "C3-C4": 2582.666
+   },
+   "S_bygningsdeler": {
+    "grunn": 466905.954,
+    "kar": 175921.881,
+    "kjeller": 61276.778,
+    "heis": 11632.143,
+    "dekker": 32904.775,
+    "soyler": 3155.898,
+    "tak": 44365.808,
+    "fasade": 35267.907,
+    "etasjer": 17844.42,
+    "bevart": 2712.815,
+    "paslag": 35564.562,
+    "avfall": 5225.439
+   },
+   "T_bygningsdeler": {
+    "grunn": 466905.954,
+    "kar": 175921.881,
+    "kjeller": 61276.778,
+    "heis": 11632.143,
+    "dekker": 32904.775,
+    "soyler": 3124.765,
+    "tak": 44365.808,
+    "fasade": 35267.907,
+    "etasjer": 13201.308,
+    "bevart": 2712.815,
+    "paslag": 35564.562,
+    "avfall": 4656.266
+   }
+  },
+  "hoy": {
+   "R_kg": 1792627.554,
+   "S_kg": 892778.38,
+   "T_kg": 886583.69,
+   "rehabilitering_kg": 899849.174,
+   "ombruk_kg": 6194.691,
+   "samlet_kg": 906043.865,
+   "samlet_A1_A5_og_C_kg": 816094.574,
+   "samlet_B2_B4_kg": 89949.291,
+   "samlet_kg_m2": 262.165,
+   "samlet_pst_av_R": 50.543,
+   "driftsenergi_i_tilfellet": {
+    "lik energibruk": 906043.865
+   },
+   "grunnarbeider": "begge",
+   "grunnarbeider_mot_kanalen_kg": 466905.954,
+   "R_moduler": {
+    "A1-A3": 1600196.631,
+    "A4": 1885.76,
+    "A5": 5303.563,
+    "B2/B4": 138240.0,
+    "C1": 44928.0,
+    "C2": 2073.6,
+    "C3-C4": 0.0
+   },
+   "S_moduler": {
+    "A1-A3": 799940.691,
+    "A4": 14897.139,
+    "A5": 24424.402,
+    "B2/B4": 48290.709,
+    "C1": 0.0,
+    "C2": 2073.6,
+    "C3-C4": 3151.839
+   },
+   "T_moduler": {
+    "A1-A3": 795616.723,
+    "A4": 14107.0,
+    "A5": 23912.992,
+    "B2/B4": 48290.709,
+    "C1": 0.0,
+    "C2": 2073.6,
+    "C3-C4": 2582.666
+   },
+   "S_bygningsdeler": {
+    "grunn": 466905.954,
+    "kar": 175921.881,
+    "kjeller": 61276.778,
+    "heis": 11632.143,
+    "dekker": 32904.775,
+    "soyler": 3155.898,
+    "tak": 44365.808,
+    "fasade": 35267.907,
+    "etasjer": 17844.42,
+    "bevart": 2712.815,
+    "paslag": 35564.562,
+    "avfall": 5225.439
+   },
+   "T_bygningsdeler": {
+    "grunn": 466905.954,
+    "kar": 175921.881,
+    "kjeller": 61276.778,
+    "heis": 11632.143,
+    "dekker": 32904.775,
+    "soyler": 3118.429,
+    "tak": 44365.808,
+    "fasade": 35267.907,
+    "etasjer": 12256.371,
+    "bevart": 2712.815,
+    "paslag": 35564.562,
+    "avfall": 4656.266
+   }
+  }
+ },
+ "driftsenergi": {
+  "50": {
+   "areal": 3113.0,
+   "kontor": 310,
+   "lager_kwh_m2": 47.0,
+   "netto_nytt": 53.772,
+   "netto_etter": 60.6,
+   "levert_etter": 64.43,
+   "levert_nytt": 57.17,
+   "delta_kwh_m2": 7.26,
+   "kwh": 1130012.891,
+   "faktorer": {
+    "strom_norsk": 0.018,
+    "strom_eu": 0.136,
+    "fv_norsk": 0.072,
+    "fv_eu": 0.084
+   },
+   "periode": 50,
+   "kwh_nytt": 8898516.609,
+   "kwh_etter": 10028529.5,
+   "kg": {
+    "strom_norsk": 20340.232,
+    "strom_eu": 153681.753,
+    "fv_norsk": 81360.928,
+    "fv_eu": 94921.083
+   }
+  },
+  "60": {
+   "areal": 3113.0,
+   "kontor": 310,
+   "lager_kwh_m2": 47.0,
+   "netto_nytt": 53.772,
+   "netto_etter": 60.6,
+   "levert_etter": 64.43,
+   "levert_nytt": 57.17,
+   "delta_kwh_m2": 7.26,
+   "kwh": 1356015.469,
+   "faktorer": {
+    "strom_norsk": 0.018,
+    "strom_eu": 0.136,
+    "fv_norsk": 0.072,
+    "fv_eu": 0.084
+   },
+   "periode": 60,
+   "kwh_nytt": 10678219.931,
+   "kwh_etter": 12034235.4,
+   "kg": {
+    "strom_norsk": 24408.278,
+    "strom_eu": 184418.104,
+    "fv_norsk": 97633.114,
+    "fv_eu": 113905.299
+   }
+  }
+ },
+ "folsomhet": [
+  {
+   "gruppe": "areal",
+   "tekst": "Referansebygget har samme utleibare areal som tiltaket (2 011 m² bruttoareal)",
+   "samlet_kg": 279634.592,
+   "R_kg": 1167169.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "areal",
+   "tekst": "Referansebygget med bruksarealet i søknaden, uten krypkjelleren (2 655 m²)",
+   "samlet_kg": 492154.592,
+   "R_kg": 1379689.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "areal",
+   "tekst": "Bygget og referansebygget med aksemålene (3 309 m²), også arealet som rives",
+   "samlet_kg": 706504.592,
+   "R_kg": 1593951.354,
+   "S_kg": 892690.18,
+   "T_kg": 887446.763
+  },
+  {
+   "gruppe": "etasjer",
+   "tekst": "3.–5. etasje repareres på stedet i stedet for å plukkes ned (det uskadde blir stående)",
+   "samlet_kg": 757429.529,
+   "R_kg": 1644019.554,
+   "S_kg": 886814.055,
+   "T_kg": 886590.026
+  },
+  {
+   "gruppe": "nybygg",
+   "tekst": "Nøkkeltall nybygg 306 kg/m² (lavt)",
+   "samlet_kg": 673540.592,
+   "R_kg": 1561075.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "nybygg",
+   "tekst": "Nøkkeltall nybygg 370 kg/m² (høyt)",
+   "samlet_kg": 894724.592,
+   "R_kg": 1782259.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "grunn",
+   "tekst": "Fundamentene mot kanalen og pelene regnes bare i rehabiliteringen",
+   "samlet_kg": 289578.637,
+   "R_kg": 1177113.6,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "grunn",
+   "tekst": "Fundamentene mot kanalen og pelene holdes utenfor i begge scenarioene",
+   "samlet_kg": 756484.592,
+   "R_kg": 1177113.6,
+   "S_kg": 425872.426,
+   "T_kg": 420629.008
+  },
+  {
+   "gruppe": "mengder",
+   "tekst": "Alle nye materialer og vedlikehold + 25 %, også målte og beregnede mengder og i tillegg til påslaget over kjelleren",
+   "samlet_kg": 652729.224,
+   "R_kg": 1760746.043,
+   "S_kg": 1113260.236,
+   "T_kg": 1108016.819
+  },
+  {
+   "gruppe": "mengder",
+   "tekst": "Mengdene øverst i spennet i mengder.csv",
+   "samlet_kg": 711745.803,
+   "R_kg": 1703853.766,
+   "S_kg": 997637.345,
+   "T_kg": 992107.963
+  },
+  {
+   "gruppe": "mengder",
+   "tekst": "Mengdene nederst i spennet i mengder.csv",
+   "samlet_kg": 848477.127,
+   "R_kg": 1367131.77,
+   "S_kg": 523612.77,
+   "T_kg": 518654.643
+  },
+  {
+   "gruppe": "mengder",
+   "tekst": "Uten påslag for kjente mengder som ikke er kartlagt",
+   "samlet_kg": 792049.154,
+   "R_kg": 1644019.554,
+   "S_kg": 857213.818,
+   "T_kg": 851970.401
+  },
+  {
+   "gruppe": "riving",
+   "tekst": "Riving C1 3,5 kg/m²",
+   "samlet_kg": 734020.592,
+   "R_kg": 1621555.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "riving",
+   "tekst": "Riving C1 13 kg/m²",
+   "samlet_kg": 766852.592,
+   "R_kg": 1654387.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963
+  },
+  {
+   "gruppe": "bta",
+   "tekst": "Bruttoareal som rives 3 309 m² (aksemålene)",
+   "samlet_kg": 755014.592,
+   "R_kg": 1642461.354,
+   "S_kg": 892690.18,
+   "T_kg": 887446.763
+  },
+  {
+   "gruppe": "stolper",
+   "tekst": "Stolpene under brygga av betong i stedet for ombrukt tømmer",
+   "samlet_kg": 755560.056,
+   "R_kg": 1644019.554,
+   "S_kg": 893671.783,
+   "T_kg": 888459.499
+  },
+  {
+   "gruppe": "plater",
+   "tekst": "Stålplatene på langveggene beholdes",
+   "samlet_kg": 771140.435,
+   "R_kg": 1644019.554,
+   "S_kg": 878122.537,
+   "T_kg": 872879.119
+  },
+  {
+   "gruppe": "ombruk",
+   "tekst": "Ombruk etter DiBKs regel (100 % lavere produksjonsutslipp)",
+   "samlet_kg": 757435.865,
+   "R_kg": 1644019.554,
+   "S_kg": 892778.38,
+   "T_kg": 886583.69
+  },
+  {
+   "gruppe": "avfall",
+   "tekst": "Avfallsbehandling av tre 20 kg/t",
+   "samlet_kg": 755177.736,
+   "R_kg": 1644019.554,
+   "S_kg": 894521.544,
+   "T_kg": 888841.819
+  },
+  {
+   "gruppe": "levetid",
+   "tekst": "Tekking, stålplater og kledning skiftes ikke i perioden",
+   "samlet_kg": 791478.161,
+   "R_kg": 1644019.554,
+   "S_kg": 857784.811,
+   "T_kg": 852541.393
+  },
+  {
+   "gruppe": "periode",
+   "tekst": "Beregningsperiode 60 år",
+   "samlet_kg": 755275.785,
+   "R_kg": 1644019.554,
+   "S_kg": 893987.187,
+   "T_kg": 888743.769
+  }
+ ],
+ "kombinasjoner": [
+  {
+   "tilfelle": "lav",
+   "grunnarbeider": "begge",
+   "samlet_kg": 162143.225,
+   "R_kg": 1155673.066
+  },
+  {
+   "tilfelle": "lav",
+   "grunnarbeider": "bare_s",
+   "samlet_kg": -364596.94,
+   "R_kg": 628932.9
+  },
+  {
+   "tilfelle": "middels",
+   "grunnarbeider": "begge",
+   "samlet_kg": 756484.592,
+   "R_kg": 1644019.554
+  },
+  {
+   "tilfelle": "middels",
+   "grunnarbeider": "bare_s",
+   "samlet_kg": 289578.637,
+   "R_kg": 1177113.6
+  },
+  {
+   "tilfelle": "hoy",
+   "grunnarbeider": "begge",
+   "samlet_kg": 906043.865,
+   "R_kg": 1792627.554
+  },
+  {
+   "tilfelle": "hoy",
+   "grunnarbeider": "bare_s",
+   "samlet_kg": 439137.91,
+   "R_kg": 1325721.6
+  }
+ ],
+ "nullpunkt_nybygg_kg_m2": {
+  "begge": 111.11,
+  "begge_lavt_areal": 190.947,
+  "bare_s": 246.21,
+  "bare_s_lavt_areal": 423.124
+ },
+ "etasjer_3_5": [
+  {
+   "tilfelle": "lav",
+   "alternativ": "nedplukking",
+   "R_kg": 628932.9,
+   "S_kg": 999348.64,
+   "T_kg": 993529.84,
+   "rehabilitering_kg": -370415.74,
+   "ombruk_kg": 5818.8,
+   "samlet_kg": -364596.94
+  },
+  {
+   "tilfelle": "lav",
+   "alternativ": "reparasjon",
+   "R_kg": 628932.9,
+   "S_kg": 992719.113,
+   "T_kg": 992531.068,
+   "rehabilitering_kg": -363786.213,
+   "ombruk_kg": 188.044,
+   "samlet_kg": -363598.168
+  },
+  {
+   "tilfelle": "middels",
+   "alternativ": "nedplukking",
+   "R_kg": 1644019.554,
+   "S_kg": 892778.38,
+   "T_kg": 887534.963,
+   "rehabilitering_kg": 751241.174,
+   "ombruk_kg": 5243.418,
+   "samlet_kg": 756484.592
+  },
+  {
+   "tilfelle": "middels",
+   "alternativ": "reparasjon",
+   "R_kg": 1644019.554,
+   "S_kg": 886814.055,
+   "T_kg": 886590.026,
+   "rehabilitering_kg": 757205.499,
+   "ombruk_kg": 224.029,
+   "samlet_kg": 757429.529
+  },
+  {
+   "tilfelle": "hoy",
+   "alternativ": "nedplukking",
+   "R_kg": 1792627.554,
+   "S_kg": 892778.38,
+   "T_kg": 886583.69,
+   "rehabilitering_kg": 899849.174,
+   "ombruk_kg": 6194.691,
+   "samlet_kg": 906043.865
+  },
+  {
+   "tilfelle": "hoy",
+   "alternativ": "reparasjon",
+   "R_kg": 1792627.554,
+   "S_kg": 886814.055,
+   "T_kg": 886583.69,
+   "rehabilitering_kg": 905813.499,
+   "ombruk_kg": 230.365,
+   "samlet_kg": 906043.865
+  }
+ ],
+ "tilleggsopplysninger": {
+  "karbonlager": {
+   "lav": 149988.302,
+   "verdi": 198041.484,
+   "hoy": 246193.05
+  },
+  "karbonlager_volum": {
+   "lav": 205.158,
+   "verdi": 251.673,
+   "hoy": 298.296
+  },
+  "karbonlager_deler": {
+   "bevart": 213.96,
+   "stolper": 0.45,
+   "etasjer_uskadd": 37.263
+  },
+  "etasjer": {
+   "rader": [
+    {
+     "etasje": "3. etasje",
+     "andel": 0.65,
+     "tommer": 45.8,
+     "gulv": 59.22,
+     "skadet": 68.263,
+     "uskadd": 36.757,
+     "skadet_tommer": 29.77,
+     "uskadd_tommer": 16.03
+    },
+    {
+     "etasje": "4. etasje",
+     "andel": 0.7,
+     "tommer": 44.16,
+     "gulv": 16.49,
+     "skadet": 42.455,
+     "uskadd": 18.195,
+     "skadet_tommer": 30.912,
+     "uskadd_tommer": 13.248
+    },
+    {
+     "etasje": "5. etasje",
+     "andel": 0.75,
+     "tommer": 31.94,
+     "gulv": 16.7,
+     "skadet": 36.48,
+     "uskadd": 12.16,
+     "skadet_tommer": 23.955,
+     "uskadd_tommer": 7.985
+    }
+   ],
+   "sum": {
+    "tommer": 121.9,
+    "gulv": 92.41,
+    "skadet": 147.198,
+    "uskadd": 67.112,
+    "skadet_tommer": 84.637,
+    "uskadd_tommer": 37.263
+   }
+  },
+  "biogent_brent": {
+   "lav": 218082.656,
+   "verdi": 287926.71,
+   "hoy": 361907.205
+  },
+  "biogent_volum": {
+   "lav": 298.3,
+   "verdi": 365.9,
+   "hoy": 438.5
+  },
+  "densitet": {
+   "lav": 399.5,
+   "verdi": 430.0,
+   "hoy": 451.0
+  },
+  "modul_d_S": -16174.962,
+  "tre_tonn_S": 193.685,
+  "modul_d_T": -12126.43,
+  "tre_tonn_T": 145.206,
+  "mottakere": {
+   "tre_m3": 27.55,
+   "tre": 1410.56,
+   "vinduer_stk": 10.0,
+   "vinduer": 842.4
+  },
+  "naturstein": {
+   "verdi": 1488.474,
+   "hoy": 2626.72
+  },
+  "naturstein_m3": {
+   "verdi": 8.5,
+   "hoy": 15.0
+  },
+  "gravemasser_t": 1018.0,
+  "gravemasser_km": 10,
+  "gravemasser_kg": 912.128,
+  "paslag_kg": 35564.562,
+  "avfall_kg": 5225.439,
+  "betong_alle": 621.06,
+  "betong_listet": 555.1,
+  "betong_ikke_listet": [
+   [
+    "M5.07",
+    "Kjeller: heisgrube, vegger og bunn",
+    6.0
+   ],
+   [
+    "M5.08",
+    "Kjeller: utstøping under plata i akse E–G",
+    5.0
+   ],
+   [
+    "M5.10",
+    "Kjeller: understøping av langveggene, også lokalt ved tennene, uarmert",
+    26.0
+   ],
+   [
+    "M5.12",
+    "Nye betongsøyler i de ytre stolperekkene under brygga",
+    2.0
+   ],
+   [
+    "M5.13",
+    "Heissjakt i betong fra 1. etasje til over 5. etasje",
+    26.96
+   ]
+  ],
+  "betong_levert": 546,
+  "understoping_i_546": 13.9,
+  "stolper_betong_mot_ombruk": 924.536
+ },
+ "rader_ikke_vurdert": [],
+ "poster_middels": {
+  "S": [
+   {
+    "id": "M5.01",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 82088.632,
+     "A4": 915.731,
+     "A5": 4150.218,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.01+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 14881.134,
+     "A4": 1966.517,
+     "A5": 842.383,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.02",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7661.265,
+     "A4": 36.734,
+     "A5": 384.9,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.03",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 25910.28,
+     "A4": 289.039,
+     "A5": 1309.966,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.03+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4697.049,
+     "A4": 620.707,
+     "A5": 265.888,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.04",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 21282.238,
+     "A4": 237.412,
+     "A5": 1075.982,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.04+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 3858.072,
+     "A4": 509.838,
+     "A5": 218.395,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.05",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 12431.529,
+     "A4": 138.679,
+     "A5": 628.51,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.05+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2253.604,
+     "A4": 297.81,
+     "A5": 127.571,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.06",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9864.148,
+     "A4": 110.038,
+     "A5": 498.709,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.06+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1788.186,
+     "A4": 236.306,
+     "A5": 101.225,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.07",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2026.88,
+     "A4": 22.611,
+     "A5": 102.475,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.07+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 367.435,
+     "A4": 48.556,
+     "A5": 20.8,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.08",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1094.466,
+     "A4": 5.248,
+     "A5": 54.986,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.09",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7769.706,
+     "A4": 86.674,
+     "A5": 392.819,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.10",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 8783.146,
+     "A4": 97.979,
+     "A5": 444.056,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.11",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 16350.164,
+     "A4": 182.392,
+     "A5": 826.628,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.13",
+    "del": "heis",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9107.447,
+     "A4": 101.597,
+     "A5": 460.452,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.13+M5.14",
+    "del": "heis",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1651.01,
+     "A4": 218.178,
+     "A5": 93.459,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.15",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 579.367,
+     "A4": 76.562,
+     "A5": 32.796,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.16",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 442787.1,
+     "A4": 1626.805,
+     "A5": 4444.139,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.17",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9875.3,
+     "A4": 36.282,
+     "A5": 99.116,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.18",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1461.935,
+     "A4": 28.351,
+     "A5": 74.514,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.19",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2453.963,
+     "A4": 47.589,
+     "A5": 125.078,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.21",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7750.4,
+     "A4": 1416.267,
+     "A5": 916.667,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.22",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 16117.25,
+     "A4": 0.0,
+     "A5": 1611.725,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.23",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2797.087,
+     "A4": 0.0,
+     "A5": 279.709,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.24",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 32.0,
+     "A4": 5.848,
+     "A5": 3.785,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.25",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4780.16,
+     "A4": 873.501,
+     "A5": 565.366,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.26",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 6618.333,
+     "A4": 297.733,
+     "A5": 345.803,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.27",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 15255.24,
+     "A4": 34.32,
+     "A5": 152.896,
+     "B2/B4": 15442.456,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.32",
+    "del": "fasade",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2948.4,
+     "A4": 94.949,
+     "A5": 30.433,
+     "B2/B4": 8760.469,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.33",
+    "del": "fasade",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 11574.78,
+     "A4": 26.04,
+     "A5": 116.008,
+     "B2/B4": 11716.828,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.34",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4228.12,
+     "A4": 401.395,
+     "A5": 462.951,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M10.01",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "nytt i stedet for ombruk",
+    "moduler": {
+     "A1-A3": 28.8,
+     "A4": 5.263,
+     "A5": 3.406,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M16 (skadet)",
+    "del": "etasjer",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9420.672,
+     "A4": 1721.484,
+     "A5": 1114.216,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M16 (uskadd)",
+    "del": "etasjer",
+    "stedsbetinget": false,
+    "type": "nytt i stedet for ombruk",
+    "moduler": {
+     "A1-A3": 4295.168,
+     "A4": 784.876,
+     "A5": 508.004,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M15.03",
+    "del": "bevart",
+    "stedsbetinget": false,
+    "type": "bevart",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 1877.243,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M15.01",
+    "del": "bevart",
+    "stedsbetinget": false,
+    "type": "bevart",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 835.572,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "påslag",
+    "del": "paslag",
+    "stedsbetinget": false,
+    "type": "påslag",
+    "moduler": {
+     "A1-A3": 23070.225,
+     "A4": 1297.828,
+     "A5": 1538.368,
+     "B2/B4": 9658.142,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M7.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 579.92
+    }
+   },
+   {
+    "id": "M7.02",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 23.54
+    }
+   },
+   {
+    "id": "M7.03",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 1.52
+    }
+   },
+   {
+    "id": "M7.04",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 80.136
+    }
+   },
+   {
+    "id": "M7.05",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 96.9
+    }
+   },
+   {
+    "id": "M7.06",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 250.8
+    }
+   },
+   {
+    "id": "M8.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 157.3
+    }
+   },
+   {
+    "id": "M8.03",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 173.349
+    }
+   },
+   {
+    "id": "M8.04",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 241.74
+    }
+   },
+   {
+    "id": "M8.05",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 30.6
+    }
+   },
+   {
+    "id": "M8.07",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 11.213
+    }
+   },
+   {
+    "id": "M8.08",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 100.544
+    }
+   },
+   {
+    "id": "M5.33",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 9.808
+    }
+   },
+   {
+    "id": "M10.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 2.523
+    }
+   },
+   {
+    "id": "M16 (skadet)",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 825.295
+    }
+   },
+   {
+    "id": "M16 (uskadd)",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 376.277
+    }
+   },
+   {
+    "id": "M11.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 64.029
+    }
+   },
+   {
+    "id": "M11.02",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 90.436
+    }
+   },
+   {
+    "id": "M11.04",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 35.909
+    }
+   },
+   {
+    "id": "C2",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 2073.6,
+     "C3-C4": 0.0
+    }
+   }
+  ],
+  "T": [
+   {
+    "id": "M5.01",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 82088.632,
+     "A4": 915.731,
+     "A5": 4150.218,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.01+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 14881.134,
+     "A4": 1966.517,
+     "A5": 842.383,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.02",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7661.265,
+     "A4": 36.734,
+     "A5": 384.9,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.03",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 25910.28,
+     "A4": 289.039,
+     "A5": 1309.966,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.03+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4697.049,
+     "A4": 620.707,
+     "A5": 265.888,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.04",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 21282.238,
+     "A4": 237.412,
+     "A5": 1075.982,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.04+M5.14",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 3858.072,
+     "A4": 509.838,
+     "A5": 218.395,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.05",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 12431.529,
+     "A4": 138.679,
+     "A5": 628.51,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.05+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2253.604,
+     "A4": 297.81,
+     "A5": 127.571,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.06",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9864.148,
+     "A4": 110.038,
+     "A5": 498.709,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.06+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1788.186,
+     "A4": 236.306,
+     "A5": 101.225,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.07",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2026.88,
+     "A4": 22.611,
+     "A5": 102.475,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.07+M5.14",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 367.435,
+     "A4": 48.556,
+     "A5": 20.8,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.08",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1094.466,
+     "A4": 5.248,
+     "A5": 54.986,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.09",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7769.706,
+     "A4": 86.674,
+     "A5": 392.819,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.10",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 8783.146,
+     "A4": 97.979,
+     "A5": 444.056,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.11",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 16350.164,
+     "A4": 182.392,
+     "A5": 826.628,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.13",
+    "del": "heis",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9107.447,
+     "A4": 101.597,
+     "A5": 460.452,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.13+M5.14",
+    "del": "heis",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1651.01,
+     "A4": 218.178,
+     "A5": 93.459,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.15",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 579.367,
+     "A4": 76.562,
+     "A5": 32.796,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.16",
+    "del": "grunn",
+    "stedsbetinget": true,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 442787.1,
+     "A4": 1626.805,
+     "A5": 4444.139,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.17",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9875.3,
+     "A4": 36.282,
+     "A5": 99.116,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.18",
+    "del": "kar",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 1461.935,
+     "A4": 28.351,
+     "A5": 74.514,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.19",
+    "del": "kjeller",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2453.963,
+     "A4": 47.589,
+     "A5": 125.078,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.21",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 7750.4,
+     "A4": 1416.267,
+     "A5": 916.667,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.22",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 16117.25,
+     "A4": 0.0,
+     "A5": 1611.725,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.23",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2797.087,
+     "A4": 0.0,
+     "A5": 279.709,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.24",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 32.0,
+     "A4": 5.848,
+     "A5": 3.785,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.25",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4780.16,
+     "A4": 873.501,
+     "A5": 565.366,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.26",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 6618.333,
+     "A4": 297.733,
+     "A5": 345.803,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.27",
+    "del": "tak",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 15255.24,
+     "A4": 34.32,
+     "A5": 152.896,
+     "B2/B4": 15442.456,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.32",
+    "del": "fasade",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 2948.4,
+     "A4": 94.949,
+     "A5": 30.433,
+     "B2/B4": 8760.469,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.33",
+    "del": "fasade",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 11574.78,
+     "A4": 26.04,
+     "A5": 116.008,
+     "B2/B4": 11716.828,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M5.34",
+    "del": "dekker",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 4228.12,
+     "A4": 401.395,
+     "A5": 462.951,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M10.01",
+    "del": "soyler",
+    "stedsbetinget": false,
+    "type": "ombrukt",
+    "moduler": {
+     "A1-A3": 5.76,
+     "A4": 0.0,
+     "A5": 0.576,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M16 (skadet)",
+    "del": "etasjer",
+    "stedsbetinget": false,
+    "type": "nytt",
+    "moduler": {
+     "A1-A3": 9420.672,
+     "A4": 1721.484,
+     "A5": 1114.216,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M16 (uskadd)",
+    "del": "etasjer",
+    "stedsbetinget": false,
+    "type": "ombrukt",
+    "moduler": {
+     "A1-A3": 859.034,
+     "A4": 0.0,
+     "A5": 85.903,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M15.03",
+    "del": "bevart",
+    "stedsbetinget": false,
+    "type": "bevart",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 1877.243,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M15.01",
+    "del": "bevart",
+    "stedsbetinget": false,
+    "type": "bevart",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 835.572,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "påslag",
+    "del": "paslag",
+    "stedsbetinget": false,
+    "type": "påslag",
+    "moduler": {
+     "A1-A3": 23070.225,
+     "A4": 1297.828,
+     "A5": 1538.368,
+     "B2/B4": 9658.142,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 0.0
+    }
+   },
+   {
+    "id": "M7.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 579.92
+    }
+   },
+   {
+    "id": "M7.02",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 23.54
+    }
+   },
+   {
+    "id": "M7.03",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 1.52
+    }
+   },
+   {
+    "id": "M7.04",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 80.136
+    }
+   },
+   {
+    "id": "M7.05",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 96.9
+    }
+   },
+   {
+    "id": "M7.06",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 250.8
+    }
+   },
+   {
+    "id": "M8.01",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 157.3
+    }
+   },
+   {
+    "id": "M8.03",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 173.349
+    }
+   },
+   {
+    "id": "M8.04",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 241.74
+    }
+   },
+   {
+    "id": "M8.05",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 30.6
+    }
+   },
+   {
+    "id": "M8.07",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 11.213
+    }
+   },
+   {
+    "id": "M8.08",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 100.544
+    }
+   },
+   {
+    "id": "M5.33",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 9.808
+    }
+   },
+   {
+    "id": "M16 (skadet)",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 0.0,
+     "C3-C4": 825.295
+    }
+   },
+   {
+    "id": "C2",
+    "del": "avfall",
+    "stedsbetinget": false,
+    "type": "avfall",
+    "moduler": {
+     "A1-A3": 0.0,
+     "A4": 0.0,
+     "A5": 0.0,
+     "B2/B4": 0.0,
+     "C1": 0.0,
+     "C2": 2073.6,
+     "C3-C4": 0.0
+    }
+   }
+  ]
+ }
+}

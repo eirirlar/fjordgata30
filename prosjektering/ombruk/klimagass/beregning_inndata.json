@@ -1,0 +1,206 @@
+{
+  "_om": "Inndata til scripts/ombruk_klimagass.py, som lager resultat.json og resultat.md. Mengdene leses fra mengder.csv (rad = id), utslippsfaktorene fra faktorer.csv (materiale og EPD-nummer). Her står valgene, nøkkeltallene og koblingen mellom mengderader og faktorer. Hver verdi har kilde: fil og linje slik filene lå 2026-12-20. «lav», «middels» og «hoy» er tilfellene for lav, middels og høy gevinst (metode.md avsnitt 8). Hver rad i mengder.csv med verdi skal være brukt, stå i «utelatt» eller i «ikke_brukt»; ellers varsler scriptet.",
+
+  "parametre": {
+    "periode_ar": {"verdi": 50, "folsomhet": 60, "kilde": "metode.md:181 (50 år); metode.md:179 og :188 (60 år som følsomhet)"},
+    "nybygg_a1a5_kg_m2": {"lav": 263, "middels": 290, "hoy": 330, "kilde": "lav: referanse.md:16 (1b, isolert hall, 4 m: A1–A3 240 + A4 15 + A5a 8, per m² BYA, én etasje: BYA ≈ BTA); middels og høy: referanse.md:153"},
+    "nybygg_kg_m2": {"lav": 306, "middels": 330, "hoy": 370, "kilde": "lav: referanse.md:16 (1b, isolert produksjonshall 4 m, A1–A5 og B2/B4, 50 år); middels og høy: referanse.md:154. Lavverdien i referanse.md:153–154 (250 og 290) er begrunnet med en uisolert hall, men referansebygget er oppvarmet (energikartleggingen, 10 °C), så Asplans isolerte hall brukes"},
+    "nybygg_lav_takhoyde_m": {"verdi": 4, "kilde": "referanse.md:16 (1b, 4 m takhøyde)"},
+    "plan": {"verdi": 6, "kilde": "mengder.csv, rad M1.01 (krypkjelleren og 1.–5. etasje med samme grunnflate); bakgrunn/brann/2023-07-06_rammesoknad_kontor_brannkonsept.txt:59"},
+    "areal_tiltak_id": {"verdi": "M1.01", "kilde": "mengder.csv, rad M1.01 (bruttoareal ut til ytterveggen, seks plan, byggherren 2026-12-20); metode.md:392 (gevinst per m² deles på dette arealet)"},
+    "areal_referanse_id": {"lav": "M1.02", "middels": "M1.01", "hoy": "M1.01", "folsomhet": "M1.03", "kilde": "metode.md:420 (lavt tilfelle 2 011 m² bruttoareal med samme utleibare areal; middels og høyt samme bruttoareal som bygget); mengder.csv, rad M1.01, M1.02 og M1.03 (bruksarealet i søknaden, følsomhet)"},
+    "bta_riving_id": {"verdi": "M1.01", "kilde": "mengder.csv, rad M1.01 (lav, aksemålene, brukes i lavt tilfelle); metode.md:343"},
+    "riving_c1_kg_m2": {"lav": 3.5, "middels": 10, "hoy": 13, "kilde": "referanse.md:159"},
+    "riving_c2_kg_m2": {"verdi": 0.6, "kilde": "referanse.md:159 (C2 for tre 0,6 kg/m² BTA, referanse.md:40); metode.md:474 (F3, også for avfall i S og T når avstanden ikke er kjent; mengder.csv, rad M9.01)"},
+    "mengde_paslag": {"lav": 0, "middels": 0, "hoy": 0, "folsomhet": 0.25, "unntak": ["M5.14", "M5.16"], "kilde": "Ingen flate påslag i tilfellene; mengdeusikkerheten i lavt tilfelle ligger i mengde_spenn. 25 % på alt vises bare som følsomhet (metode.md:423)"},
+    "mengde_spenn": {"lav": "hoy", "middels": "verdi", "hoy": "verdi", "kilde": "metode.md:423: lavt tilfelle bruker kolonnen hoy i mengder.csv for alle rader med spenn, uansett status; resten bruker verdien. Høyt tilfelle bruker verdiene"},
+    "ikke_kartlagt_paslag": {"verdi": 0.25, "deler": ["heis", "dekker", "soyler", "tak", "fasade", "bevart", "etasjer"], "kilde": "metode.md:424. Vår vurdering, i alle tilfellene: kjente mengder uten verdi i mengder.csv (rad M5.35–M5.41: limtre i plan 0 og 1, hovedbjelker, innlaftet tømmer, isolasjon på gavlveggene, trapper, avstiving, dører) og vedlikehold uten faktor (rad M15.02 maling, M15.04 porter, M15.05 tregulv). Satt lik DiBKs påslag for manglende data (metode.md:139, DIBK:351). Legges på nye materialer og vedlikehold over kjelleren, der postene hører hjemme"},
+    "ukjent_levetid_utskiftinger": {"verdi": 1, "kilde": "Vår vurdering: tekking, stålplater og kledning skiftes én gang i perioden, slik nøkkeltallet for nybygg har B2/B4 (referanse.md:154) og metode.md:256 nevner tekking og malt kledning. Levetidene står ikke i kildene"},
+    "generisk_paslag": {"verdi": 0.25, "kilde": "metode.md:139 og :229 (DIBK:351, DIBK:563–566): påslag på generiske verdier og data som ikke tilfredsstiller kravet om høyst ti år gamle data (metode.md:143, NS:127)"},
+    "ombruk_reduksjon": {"lav": 0.8, "middels": 0.8, "hoy": 1.0, "kilde": "metode.md:262 (80 %, FBM:102–106); metode.md:266 (høyt tilfelle: bare bearbeiding og transport, nær 100 %, DIBK:573–596)"},
+    "ombruk_bare_klasse_n": {"lav": true, "middels": false, "hoy": false, "kilde": "metode.md:426 (lavt tilfelle: bare klasse N regnes som ombrukt; klasse O, rad M11.02, regnes som avfall også i T)"},
+    "kapp_svinn": {"tre": 0.10, "plater": 0.10, "betong": 0.05, "armering": 0.05, "isolasjon": 0.05, "stal": 0.01, "element": 0.01, "kilde": "metode.md:231 (DIBK31:27–55)"},
+    "a4_forenklet_km": {"id": "M9.04", "kilde": "mengder.csv, rad M9.04 (300 km); metode.md:153"},
+    "a4_tonnkm": {"materiale": "transport", "produkt_starter": "Lastebil, store lastebiler", "kilde": "faktorer.csv:178 (0,0896 kg CO2 per tonnkm, norsk snitt)"},
+    "avfall_kg_per_tonn": {
+      "tre": {"lav": 20, "middels": 11, "hoy": 11, "kilde": "referanse.md:73 (20 kg/t, CO2data.fi); referanse.md:86 (ca. 11 kg/t fossilt, norsk EPD). Lav gevinst = høyere utslipp fra avfall i rehabiliteringen"},
+      "betong": {"verdi": 6, "kilde": "referanse.md:71"},
+      "metall": {"verdi": 2, "kilde": "referanse.md:72"},
+      "gips": {"verdi": 6.3, "c3": 4.6, "c4": 1.7, "kilde": "referanse.md:76 (C3 4,6 og C4 1,7, 100 % deponi)"},
+      "mineralull": {"verdi": 57, "kilde": "referanse.md:77"},
+      "annet_deponert": {"verdi": 57, "kilde": "referanse.md:78"}
+    },
+    "betong_densitet_t_m3": {"verdi": 2.55, "kilde": "mengder.csv, rad M4.02 (180,6 t for 70,9 m³, dvs. 25 kN/m³ ÷ 9,81 m/s²)"},
+    "tre_avfall_densitet_id": {"verdi": "M13.02", "kilde": "mengder.csv, rad M13.02 (5,0 kN/m³, brukt for vekt)"},
+    "stalplate_kg_m2": {"verdi": 11.3, "kilde": "faktorer.csv:103 (merknad: 11,3 kg/m² stålprofil)"},
+    "modul_d_tre_kg_m3": {"verdi": -39, "densitet_kg_m3": 467, "kilde": "referanse.md:88 (NEPD-5140: −39,0 kg CO2e/m³); faktorer.csv:9 (467 kg/m³)"},
+    "biogent_co2_per_kg": {"verdi": 1.83, "kilde": "referanse.md:127; metode.md:321"},
+    "torr_densitet_id": {"verdi": "M13.01", "kilde": "mengder.csv, rad M13.01 (430, lav 399,5, høy 451 kg/m³)"},
+    "vindu": {"levetid_ar": 40, "glassinnsats_ar": 30, "kilde": "kilder/epd_vindu_4399.md:91–93 (referanselevetid 40/60 år uten/med aluminiumskledning; faktoren gjelder vindu uten kledning, faktorer.csv:168); kilder/epd_vindu_4399.md:204 (utskifting av glassinnsats etter 30 år). B2 i EPD-en antas å gjelde referanselevetiden og skaleres til perioden. Antall utskiftinger rundes opp (metode.md:232)"},
+    "gravemasser_km_illustrasjon": {"verdi": 10, "kilde": "anslag, bare for å vise størrelsen: avstanden til deponi er ikke kjent (mengder.csv, rad M9.03)"},
+    "mottaker_reduksjon": {"verdi": 0.8, "kilde": "metode.md:281 (tilleggsopplysningen regnes med samme regel som i 5.2)"}
+  },
+
+  "energi": {
+    "areal_id": {"verdi": "M1.04", "kilde": "mengder.csv, rad M1.04 (3 113 m²); bakgrunn/enova/energikartlegging_v2/energikartlegging_v2.md:399"},
+    "kontor_m2": {"verdi": 310, "kilde": "bakgrunn/enova/energikartlegging_v2/energikartlegging_v2.md:399–400"},
+    "tek_kontor_kwh_m2": {"verdi": 115, "kilde": "kilder/metode_tek17_14-1_14-2_lovdata.md:34–35 (energirammen for kontorbygning, netto energibehov)"},
+    "lager_uten_romoppvarming_kwh_m2": {
+      "poster": {"varmtvann": 4.9, "vifter": 9.5, "belysning": 13.6, "teknisk utstyr": 19.0},
+      "kilde": "bakgrunn/enova/energikartlegging_v2/energikartlegging_v2.md:495, :496, :498, :499 (tabell 3, netto energibehov for hele bygget før tiltak). Anslag for minilagersonen i et nytt bygg: kartleggingen gir ikke tallene per sone eller etter tiltak"
+    },
+    "netto_etter_tiltak_kwh_m2": {"verdi": 60.6, "kilde": "bakgrunn/enova/energikartlegging_v2/energikartlegging_v2.md:1127 (tabell 8, tiltakspakke 1, beregningspunkt A)"},
+    "levert_etter_tiltak_id": {"verdi": "M14.02", "kilde": "mengder.csv, rad M14.02 (64,43 kWh/m², tiltakspakke 1, beregningspunkt D)"},
+    "strom_kg_kwh": {"norsk": 0.018, "europeisk": 0.136, "kilde": "referanse.md:115 (NS 3720:2018, sitert i Norsk Fjernvarme 2020, andrehåndskilde)"},
+    "fjernvarme_kg_kwh": {"norsk": 0.072, "europeisk": 0.084, "kilde": "referanse.md:117 (eksempel for et typisk anlegg, ikke Trondheim)"},
+    "tilfeller": {"lav": ["strom_eu"], "middels": ["strom_norsk", "fv_norsk"], "hoy": [], "kilde": "metode.md:430 (lav: europeisk strømmiks; middels: norsk strømmiks og fjernvarme; høy: samme energibruk som bygget etter tiltakene, ΔB6 = 0)"}
+  },
+
+  "fleksibilitet": {
+    "illustrasjoner": [
+      {"tekst": "Én etasje tas i bruk til ny bruk i stedet for at det bygges nytt", "areal_m2": 540, "kilde": "fleksibilitet.md:139 (540 m² per etasje i matrikkelen); metode.md:387"},
+      {"tekst": "Arealet minilageret bruker ut over kontorprosjektet fra 2023", "areal_id": "M2.02", "kilde": "mengder.csv, rad M2.02 (405 m², anslag)"}
+    ]
+  },
+
+  "litteratur": {
+    "lav_pst": 4, "hoy_pst": 46, "kilde": "referanse.md:53–54 og :161 (4–46 % lavere enn riving og nybygg, «ofte bare halvparten»; følsomhetsspenn 4, 25 og 50 %)"
+  },
+
+  "kjeller_betong_levert": {"verdi": 546, "kilde": "prosjektering/kjeller/mengder.md:33 (ca. 546 m³ i alternativ B: plate, renseskikt, tenner, yttervegger, delevegger, trapperom, F-02 og understøping)", "rader_i_tallet": ["M5.01", "M5.02", "M5.03", "M5.04", "M5.05", "M5.06", "M5.11", "M5.09"]},
+
+  "faktorer": {
+    "konstruksjonsvirke": {"materiale": "konstruksjonsvirke", "epd": "NEPD-5140-4477-NO", "enhet": "m³", "per_mengdeenhet": 1, "svinn": "tre", "kilde": "faktorer.csv:2–9", "begrunnelse": "Norsk EPD med alle moduler. Høyere fossilt A1–A3 enn Moelven (faktorer.csv:10)"},
+    "betong_b35": {"materiale": "betong (ferdigbetong, B35)", "epd": "NEPD-4222-3442-NO", "enhet": "m³", "per_mengdeenhet": 1, "svinn": "betong", "kilde": "faktorer.csv:46–52", "begrunnelse": "Høyest utslipp av betongene i faktorer.csv (sement 494 kg/m³)"},
+    "betong_b30": {"materiale": "betong (ferdigbetong, B30)", "epd": "NEPD-4467-3723-NO", "enhet": "m³", "per_mengdeenhet": 1, "svinn": "betong", "kilde": "faktorer.csv:39–45", "begrunnelse": "Vanlig B30, ikke lavkarbon"},
+    "armering": {"materiale": "armeringsstål", "epd": "NEPD-3341-1978-EN (S-P-04910)", "enhet": "tonn", "per_mengdeenhet": 0.001, "svinn": "armering", "kilde": "faktorer.csv:69–75", "begrunnelse": "Eneste armerings-EPD. Utløpt 2026-11-10"},
+    "hulprofil": {"materiale": "konstruksjonsstål (hulprofiler)", "epd": "NEPD-7999-7662-NO", "alternativ_epd": "NEPD-6136-5395-NO", "enhet": "kg", "per_mengdeenhet": 1, "svinn": "stal", "kilde": "faktorer.csv:87–94", "begrunnelse": "Den høyeste av de to hulprofil-EPD-ene (IPOA, faktorer.csv:79, er lavere)"},
+    "xps": {"materiale": "XPS", "epd": "NEPD-4130-3357-EN", "enhet": "m² à 34 mm", "per_mengdeenhet": 29.411764705882355, "svinn": "isolasjon", "kilde": "faktorer.csv:130–137; mengder.csv, rad M5.18 (m³ ÷ 0,034 gir m²)", "begrunnelse": "Eneste XPS-EPD"},
+    "mineralull": {"materiale": "mineralull (steinull)", "epd": "NEPD-4120-3334-EN", "enhet": "m² à 39 mm", "per_mengdeenhet": 25.641025641025642, "svinn": "isolasjon", "kilde": "faktorer.csv:122–129; mengder.csv, rad M5.26 (m³ ÷ 0,039 gir m², samme densitet)", "begrunnelse": "Eneste mineralull-EPD"},
+    "gips": {"materiale": "gipsplate", "epd": "NEPD113E", "enhet": "m²", "per_mengdeenhet": 1, "svinn": "plater", "paslag": true, "kilde": "faktorer.csv:177", "begrunnelse": "Eneste gips-EPD. Data fra 2008 og utløpt 2014, så påslaget for generiske verdier brukes"},
+    "osb": {"materiale": "OSB", "epd": "EPD-EGG-20240403-IBD2-EN", "enhet": "m³", "per_mengdeenhet": 1, "svinn": "plater", "kilde": "faktorer.csv:146–151", "begrunnelse": "Materialet er ikke valgt (mengder.csv, rad M5.34). A4 mangler i EPD-en og regnes forenklet"},
+    "vindu": {"materiale": "vindu (trevindu, 3-lags glass)", "epd": "NEPD-4399-3628-NO", "enhet": "stk", "per_mengdeenhet": 1, "svinn": "element", "kilde": "faktorer.csv:168–176", "begrunnelse": "Eneste vindus-EPD"},
+    "stalplate": {"materiale": "stålplater / trapesplater (galvanisert tynnplate)", "epd": "EPD-PPA-20180077-CBG1-EN", "enhet": "m²", "per_mengdeenhet": 1, "svinn": "stal", "kilde": "faktorer.csv:103–106", "begrunnelse": "Eneste EPD for tynnplate. Utløpt 2023, data fra 2018"},
+    "kledning": {"materiale": "trepanel/kledning", "epd": "NEPD-7936-7604-NO", "enhet": "m²", "per_mengdeenhet": 1, "svinn": "tre", "kilde": "faktorer.csv:160–167", "begrunnelse": "Eneste kledningsfaktor"}
+  },
+
+  "bygningsdeler": {
+    "grunn": "Fundamenter mot kanalen (stedsbetinget, også i referansen)",
+    "kar": "Kjellerkaret: bunnplate, renseskikt, tenner og yttervegger mot muren",
+    "kjeller": "Kjeller ellers: understøping av murene, innervegger, trapp og heisgrube",
+    "heis": "Heissjakt over kjelleren",
+    "dekker": "Etasjeskillere: nytt bjelkelag, gulv og brannbeskyttelse",
+    "soyler": "Søyler og stolper med brannbeskyttelse",
+    "tak": "Tak",
+    "fasade": "Fasader og vinduer",
+    "etasjer": "3.–5. etasje: skadet treverk som skiftes, og uskadd som ombrukes",
+    "bevart": "Vedlikehold og utskifting av bevarte deler (B2, B4)",
+    "paslag": "Påslag for kjente mengder som ikke er kartlagt",
+    "avfall": "Avfall som tas ut av bygget (C2–C4)"
+  },
+
+  "nye_materialer": [
+    {"id": "M5.01", "faktor": "betong_b35", "del": "kar", "armert": true, "stedfortreder": "B45 M40 har ingen faktor", "grunn": "Bare i rehabiliteringen. Erstatter gulvet på grunn, som nøkkeltallet for nybygg har med (klimaskjerm og bæresystem, referanse.md:15–16). Tykkelsen (0,70 m som såle) følger av at plata holder de bevarte murene og karet tett (mengder.csv, rad M5.01)"},
+    {"id": "M5.02", "faktor": "betong_b30", "del": "kar", "stedfortreder": "Betongklassen er ikke oppgitt", "grunn": "Bare i rehabiliteringen. Del av gulvet på grunn"},
+    {"id": "M5.03", "faktor": "betong_b35", "del": "kar", "armert": true, "stedfortreder": "B45 har ingen faktor", "grunn": "Bare i rehabiliteringen. Tennene sikrer karet mot glidning, med understøpingen av den bevarte sydveggen som første nøkkel (prosjektering/kjeller/mengder.md:77)"},
+    {"id": "M5.04", "faktor": "betong_b35", "del": "kar", "armert": true, "stedfortreder": "B45 har ingen faktor", "grunn": "Bare i rehabiliteringen. Veggene står mot og over den bevarte muren (mengder.csv, rad M5.04). Et nybygg har yttervegger i nøkkeltallet"},
+    {"id": "M5.05", "faktor": "betong_b35", "del": "kjeller", "armert": true},
+    {"id": "M5.06", "faktor": "betong_b35", "del": "kjeller", "armert": true},
+    {"id": "M5.07", "faktor": "betong_b35", "del": "kjeller", "armert": true},
+    {"id": "M5.08", "faktor": "betong_b30", "del": "kar", "grunn": "Bare i rehabiliteringen. Del av gulvet på grunn"},
+    {"id": "M5.09", "faktor": "betong_b35", "del": "kjeller", "stedfortreder": "B45 M40 har ingen faktor"},
+    {"id": "M5.10", "faktor": "betong_b35", "del": "kjeller"},
+    {"id": "M5.11", "faktor": "betong_b35", "del": "grunn", "stedsbetinget": true, "stedfortreder": "Betong som tåler støp under vann har ingen faktor", "grunn": "Også i referansen. Fundamentene mot kanalen trengs for alle bygg med samme grunnflate ut mot kanalen, og støpes under vann (mengder.csv, rad M5.11). Vanlig fundamentering i nøkkeltallet dekker ikke dette (referanse.md:15–16, lagerhaller på vanlig grunn). Asplan Viak: «Tomtespesifikk vurdering av materialbruk til fundamentering» for nybygget (AVO:159–160)"},
+    {"id": "M5.12", "faktor": "betong_b35", "del": "soyler", "armert": true, "valg": "stolper_betong"},
+    {"id": "M5.13", "faktor": "betong_b35", "del": "heis", "armert": true, "stedfortreder": "Betongklassen er ikke valgt"},
+    {"id": "M5.15", "faktor": "armering", "del": "grunn", "stedsbetinget": true, "grunn": "Også i referansen. Armeringen i fundamentene mot kanalen (rad M5.11)"},
+    {"id": "M5.16", "faktor": "hulprofil", "del": "grunn", "stedsbetinget": true, "stedfortreder": "Pelene er stålrør; faktoren gjelder kaldvalsede hulprofiler", "grunn": "Også i referansen. Pelene står i bløt eller middels leire mot kanalen (mengder.csv, rad M5.16) og trengs for alle bygg på denne delen av tomten. Nøkkeltallet gjelder vanlig grunn (referanse.md:15–16), og AVO:159–160"},
+    {"id": "M5.17", "faktor": "hulprofil", "del": "kjeller"},
+    {"id": "M5.18", "faktor": "xps", "del": "kar", "grunn": "Bare i rehabiliteringen. Isolasjon under gulvet på grunn, som nøkkeltallet har med"},
+    {"id": "M5.19", "faktor": "xps", "del": "kjeller"},
+    {"id": "M5.21", "faktor": "konstruksjonsvirke", "del": "dekker"},
+    {"id": "M5.22", "faktor": "gips", "del": "dekker"},
+    {"id": "M5.23", "faktor": "gips", "del": "soyler"},
+    {"id": "M5.24", "faktor": "konstruksjonsvirke", "del": "soyler"},
+    {"id": "M5.25", "faktor": "konstruksjonsvirke", "del": "tak"},
+    {"id": "M5.26", "faktor": "mineralull", "del": "tak", "stedfortreder": "Produktet er ikke valgt; steinull med samme densitet som i EPD-en"},
+    {"id": "M5.27", "faktor": "stalplate", "del": "tak", "ukjent_levetid": true, "stedfortreder": "Tekkingen er ikke valgt, og faktorer.csv har ingen faktor for takduk eller membran. Stålplater for tak er den eneste takfaktoren i faktorer.csv, og et tak av stålplater er et mulig valg"},
+    {"id": "M5.32", "faktor": "vindu", "del": "fasade", "vindu": true},
+    {"id": "M5.33", "faktor": "stalplate", "del": "fasade", "ukjent_levetid": true, "valg": "plater_nye"},
+    {"id": "M5.34", "faktor": "osb", "del": "dekker", "stedfortreder": "Materialet i gulvet er ikke valgt"}
+  ],
+  "etasjer_3_5": {
+    "rader": [
+      {"etasje": "3. etasje", "tommer": "M16.01", "gulv": "M16.02", "andel": "M16.03"},
+      {"etasje": "4. etasje", "tommer": "M16.04", "gulv": "M16.05", "andel": "M16.06"},
+      {"etasje": "5. etasje", "tommer": "M16.07", "gulv": "M16.08", "andel": "M16.09"}
+    ],
+    "erstatter": "konstruksjonsvirke", "avfall": "tre",
+    "kilde": "mengder.csv, gruppe M16 (prosjektering/ombruk/stokker.md, blokken etasjer_3_5). Skadet = andel × (tømmer + gulv) per etasje. Det skadde skiftes med like mye nytt konstruksjonsvirke og leveres som treavfall til energigjenvinning i begge alternativene. Reparasjon: det uskadde blir stående (null utslipp, tema 2). Nedplukking: det uskadde ombrukes i bygget (metode.md 5.2, tema 1), og i S kjøpes like mye nytt og det uskadde blir avfall (metode.md 7.2). Karbonlageret får bare det uskadde tømmeret, ikke gulvene, som før"
+  },
+  "armering_fordelt": {"id": "M5.14", "faktor": "armering", "kilde": "mengder.csv, rad M5.14: armeringen fordeles på de armerte betongradene som er i bruk, etter volum"},
+  "grunnarbeid_utenfor_faktor": {"id": "M5.20", "grunn": "Også i referansen i prinsippet (plastring foran kantbjelken mot kanalen), men ingen faktor for sprengstein"},
+
+  "bevarte_deler": [
+    {"id": "M15.03", "faktor": "vindu", "vindu": true, "kilde": "mengder.csv, rad M15.03"},
+    {"id": "M15.01", "faktor": "kledning", "ukjent_levetid": true, "kilde": "mengder.csv, rad M15.01. Levetiden er ikke i kildene"}
+  ],
+
+  "ombruk_i_bygget": [
+    {"id": "M10.01", "erstatter": "konstruksjonsvirke", "del": "soyler", "valg": "stolper_ombrukt", "transport": "Stokkene er tatt ut, kappet og lagret i kjelleren og forlater ikke tomten (rehabilitering_mot_nytt.md:99), så A4 er null"}
+  ],
+
+  "ombruk_hos_andre": [
+    {"id": "M11.01", "avfall": "tre", "erstatter": "konstruksjonsvirke", "klasse": "N"},
+    {"id": "M11.02", "avfall": "tre", "erstatter": "konstruksjonsvirke", "klasse": "O", "stedfortreder": "Produktet klasse O erstatter, er ikke kjent; konstruksjonsvirke brukes i tilleggsopplysningen"},
+    {"id": "M11.04", "avfall": "vindu", "erstatter": "vindu", "stedfortreder": "Butikkvinduene er fastkarm med 1-lags glass; faktoren for nytt trevindu passer dårlig"}
+  ],
+
+  "avfall": [
+    {"id": "M7.01", "fraksjon": "tre"},
+    {"id": "M7.02", "fraksjon": "tre", "stedfortreder": "Behandlet trevirke har ingen faktor (referanse.md:142); rent tre brukes"},
+    {"id": "M7.03", "fraksjon": "metall", "stedfortreder": "EE-avfall har ingen faktor; metall (materialgjenvinning) brukes"},
+    {"id": "M7.04", "fraksjon": "gips"},
+    {"id": "M7.05", "fraksjon": "mineralull"},
+    {"id": "M7.06", "fraksjon": "annet_deponert", "stedfortreder": "Blandet avfall har ingen faktor (referanse.md:142); den høyeste generelle faktoren (annet deponert) brukes"},
+    {"id": "M8.01", "fraksjon": "tre"},
+    {"id": "M8.03", "fraksjon": "betong"},
+    {"id": "M8.04", "fraksjon": "betong"},
+    {"id": "M8.05", "fraksjon": "betong"},
+    {"id": "M8.07", "fraksjon": "tre", "overlapp": "M7.01"},
+    {"id": "M8.08", "fraksjon": "vindu", "stedfortreder": "Vekten er ikke kartlagt; C3 og C4 per vindu i vindus-EPD-en brukes"}
+  ],
+
+  "valg": {
+    "grunnarbeider": {"lav": "bare_s", "middels": "begge", "hoy": "begge", "kilde": "metode.md avsnitt 4.2 og 8.1; AVO:159–160 (s. 58). Lavt tilfelle er det minst gunstige (metode.md:411)"},
+    "stolper": {"hovedtilfelle": "stolper_ombrukt", "alternativ": "stolper_betong", "kilde": "rehabilitering_mot_nytt.md:108 (valg: ombrukt rundtømmer fra kjelleren); rehabilitering_mot_nytt.md:354 (ikke avklart, kjellergrunnlaget regner med betong)"},
+    "etasjer_3_5": {"hovedtilfelle": "nedplukking", "alternativ": "reparasjon", "kilde": "Ikke avgjort, bare kartlagt (byggherren 2026-12-20, notes.md:37). Planene sier nedplukking: referat/2026-06-11_referat_statusmote_tbrt.md:41 («Etasje 3–5 plukkes ned og reetableres i sin helhet»), bakgrunn/2026-06-01_arbeidsbeskrivelse.md:140, referat/2026-11-24_statusmote_14.md:66. Nedplukking gir også lavest gevinst, fordi det ombrukte tømmeret får 20 % av produksjonsutslippet (metode.md:283)"},
+    "stalplater": {"hovedtilfelle": "plater_nye", "alternativ": "plater_beholdes", "kilde": "rehabilitering_mot_nytt.md:255 (ikke avklart); mengder.csv, rad M5.33 (forsiktig: hele platearealet regnes som nytt) og M15.06"}
+  },
+
+  "ikke_brukt": [
+    {"id": "M1.05, M1.06, M2.01, M3.01, M3.02", "hvorfor": "Arealer til sammenligning i mengder.csv. Beregningen bruker bruttoarealet til bygget (M1.01), referansen i lavt tilfelle (M1.02), bruksarealet i søknaden som følsomhet (M1.03), arealet i energikartleggingen (M1.04) og M2.02"},
+    {"id": "M4.02, M4.03", "hvorfor": "Betong og stål som blir stående: null produksjonsutslipp (metode.md 5.1). M4.02 gir densiteten for betong"},
+    {"id": "M9.05", "hvorfor": "A4 for betong er tatt fra EPD-ene, ikke fra forenklet avstand"},
+    {"id": "M14.01, M14.03, M14.05, M14.06", "hvorfor": "Andre energitall i energikartleggingen. Beregningen bruker tiltakspakke 1 (M14.02), og fjernvarme regnes med faktoren på forskjellen (avsnitt 3.6)"},
+    {"id": "M11.03, M15.06", "hvorfor": "Stålplatene gitt til andre eller beholdt: utelukker raden med nye plater. M15.06 er følsomhet, M11.03 er ikke avklart"}
+  ],
+
+  "utelatt": [
+    {"id": "M5.20", "hva": "Plastring med sprengstein mot kanalen", "hvorfor": "Ingen faktor for sprengstein", "vurdering": "Stedsbetinget og ville stått i begge scenarioene, så den påvirker gevinsten lite"},
+    {"id": "M5.28", "hva": "Diffusjonsåpent undertak", "hvorfor": "Ingen faktor", "vurdering": "Ikke anslått. Et tynt sjikt over hele takflaten"},
+    {"id": "M5.29, M5.30", "hva": "Takrenner og nedløp i sink", "hvorfor": "Ingen faktor for sink", "vurdering": "Ikke anslått. Liten mengde"},
+    {"id": "M5.31", "hva": "Solceller i taket", "hvorfor": "Teknisk installasjon, holdes utenfor i begge scenarioer (metode.md:171)", "vurdering": "Påvirker ikke gevinsten så lenge referansebygget forutsettes å ha det samme"},
+    {"id": "M5.35–M5.41", "hva": "Limtre i plan 0 og 1, hovedbjelker, innlaftet tømmer, isolasjon på gavlveggene, trapper, avstiving, dører", "hvorfor": "Ikke kartlagt (ingen verdi i mengder.csv)", "vurdering": "PASLAG"},
+    {"id": "M15.02, M15.04, M15.05", "hva": "Maling av kledningen, porter og lemmer, og vedlikehold av tregulvene (B2)", "hvorfor": "Ingen faktor for maling eller dører", "vurdering": "PASLAG"},
+    {"id": "M11.05", "hva": "Ytterdører gitt til andre", "hvorfor": "Ingen faktor for dører", "vurdering": "Ikke anslått. Bare unngått avfall"},
+    {"id": "M8.02, M8.09–M8.12", "hva": "Avfall: takduk av PVC, takrenner, laminat, puss, limtre, asfaltplater og råteskadde bjelker", "hvorfor": "Vekten eller mengden er ikke kartlagt", "vurdering": "AVFALL"},
+    {"id": "M8.06, M9.01–M9.03", "hva": "Transport av gravemassene til deponi og avstander til mottakene", "hvorfor": "Avstandene er ikke kjent", "vurdering": "GRAVEMASSER"},
+    {"id": "M10.02", "hva": "Naturstein fra muren brukt igjen", "hvorfor": "Ingen faktor, og det er ikke avklart hvilket nytt produkt steinen erstatter", "vurdering": "NATURSTEIN"},
+    {"id": "M10.03", "hva": "Løs stein lagt som fundament", "hvorfor": "Erstatter ikke et bestemt produkt, og stein har ingen avfallsfaktor", "vurdering": "Ikke anslått"},
+    {"id": "M10.04, M10.05", "hva": "Gulvbord og kledning som tas ned og settes tilbake", "hvorfor": "Ikke kartlagt. Kledningen regnes som bevart", "vurdering": "Ikke anslått"},
+    {"id": "M10.06", "hva": "Materialer fra bodene brukt i midlertidige rom", "hvorfor": "Midlertidig bruk, mengden er ikke registrert (mengder.csv, rad M10.06)", "vurdering": "Holdes utenfor"},
+    {"id": "M5.22", "hva": "A4 for gipsplatene og lekter under gipsen", "hvorfor": "Gips-EPD-en oppgir ikke vekt, og lekter er ikke med i mengden", "vurdering": "Ikke anslått"},
+    {"id": "–", "hva": "Byggeplassen ved grunnarbeidene (peling, lensing, pumping, oppstempling) og brannsikring ut over gipsen", "hvorfor": "Byggeplassen ut over kapp og svinn holdes utenfor i begge scenarioer (metode.md 4.5)", "vurdering": "Trolig større i rehabiliteringen enn for et nybygg, så utelatelsen trekker gevinsten opp"}
+  ]
+}

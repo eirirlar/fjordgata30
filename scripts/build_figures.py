@@ -61,6 +61,7 @@ def jobs(no_underlay: bool):
     return [
         {"name": "K-400", "script": "scripts/kjeller_graveplan.py", "args": [],
          "outputs": [TEG / s for s in ("K-400_graveplan", "K-401_snitt_langs", "K-402_snitt_tvers")], "external": []},
+        {"name": "K-403", "script": "scripts/kjeller_snitt_riksantikvaren.py", "args": [], "outputs": [TEG / s for s in ("K-403_plan_forslag_graving", "K-404_snitt_langs_forslag", "K-405_snitt_forslag")], "external": []},
         {"name": "K-100", "script": "scripts/kjeller_tegninger.py", "args": ["--no-underlay"] if no_underlay else [],
          "outputs": [TEG / s for s in k_teg], "external": [] if no_underlay else underlay_inputs()},
         {"name": "K-103", "script": "scripts/kjeller_tenner_figur.py", "args": [],
@@ -79,6 +80,9 @@ def jobs(no_underlay: bool):
          "external": [(Path(jv(BER / "vanger_punktsky.json", k, "v")), what, how) for k, what, how in (
              ("punktsky", "point cloud E57 (laser scan 2023)", FETCH_E57),
              ("ifc", "IFC model 'eksisterende' (2023)", FETCH_DRIVE))]},
+        {"name": "avfall", "script": "scripts/ombruk_avfall_figurer.py", "args": [],
+         "outputs": [Path("prosjektering/ombruk/avfall/figurer") / s for s in (
+             "avfall_per_maaned", "avfall_behandling_sortering", "avfall_klimaregnskap")], "external": []},
     ]
 
 
