@@ -12,6 +12,7 @@ Tetting av støpeskjøter, gjennomføringer og midlertidige åpninger i det vann
   - skjøten mellom plate og vegg (81 m)
   - vertikale skjøter (ca. 28 m, AN41)
   - skjøter i heisgruben (ca. 10 m)
+  - skjøter i plata der bermene langs sydveggen og langveggene graves bort og platestripene støpes (ca. 122 m, G-02)
 - **Søylegjennomføringer** med svellering (SikaSwell P Ring 24 NO, Ø 150–200 mm, ISY 05.8), 25 stk. Den innerste raden av stål trenger en tetning for stålprofil.
 - **Rørgjennomføringer:** for avløp, vann, sprinkler og fjernvarme, til sammen 4 stk gjennom sydveggen, alle over +3,20 (`notat_foringer.md`). Det trengs ingen trykktette gjennomføringer mot Fjordgata. Hvis vann og sprinkler likevel føres inn der de ligger i dag (ca. +1,3), trengs 2 trykktette gjennomføringer med fast flens. El går ikke gjennom karet (E-01).
 - **Spalten mot dekket** over veggene fylles med ekspanderende mørtel via støpehull eller injeksjonsstusser (K-300).
@@ -21,7 +22,7 @@ Tetting av støpeskjøter, gjennomføringer og midlertidige åpninger i det vann
 
 ## Endringer mot ISY
 
-119 m skjøt mot 65 m i ISY. Det er ingen horisontal skjøt i veggene. Injeksjonsslange og plugging av åpninger er lagt til.
+Ca. 241 m skjøt mot 65 m i ISY (119 m før skjøtene ved bermene, 2026-12-19). Det er ingen horisontal skjøt i veggene. Injeksjonsslange og plugging av åpninger er lagt til.
 
 ## Åpne punkter
 

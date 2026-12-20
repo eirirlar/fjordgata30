@@ -240,7 +240,9 @@ Hodet er vannstanden minus bunnen av gropa. Permeabiliteten settes til k = 10⁻
 
 Beregnet 2026-12-04 med `sliding` i `scripts/kjeller_beregninger.py`. Inndata står i `inndata.json` (`glidning`), og resultatene i `resultat.json` (`7_glidning`). Den globale stabiliteten (glideflater gjennom leira) er regnet med `scripts/kjeller_skraaning.py`, med inndata i `skraaning.json` og resultat i `skraaning_resultat.json`. Scriptet leser lastene fra `laster_resultat.json` (§ 11) og sonene fra `egenvekt_ifc.json`. Det leser betongvangene mot kanalen fra `vanger_ifc.json`, laget av `scripts/kjeller_vanger_ifc.py` fra IFC «eksisterende» (revidert 2026-12-06).
 
-**Tallene, vurderingen og konklusjonen står i `notat_glidning.md`.** De gjentas ikke her, så de bare står ett sted. Kort sagt: ingen glidesjikt under plata, og elleve tverrgående tenner på ca. 0,5 m med ca. 1,9 m avstand (AN73, avstanden regnet 2026-12-06 med to mekanismer, den opptalte egenvekten gjennom søylene × 0,9 og FSd). Med 20 kPa trafikk samtidig med +3,20 blir det åtte tenner på 1,0 m.. Den globale stabiliteten er regnet på nytt med lastene i § 9–11, og betongvangene mot kanalen er ikke avgjørende for den (2026-12-06). Den første versjonen står i vedlegg A.2.
+**Tallene, vurderingen og konklusjonen står i `notat_glidning.md`.** De gjentas ikke her, så de bare står ett sted. Kort sagt: ingen glidesjikt under plata, og ti tverrgående tenner på ca. 0,5 m med ca. 1,8 m avstand, med understøpingen av sydveggen som første nøkkel (AN73, avstanden regnet 2026-12-06 med to mekanismer, den opptalte egenvekten gjennom søylene × 0,9 og FSd; elleve tenner med ca. 1,9 m før 2026-12-19). Med 20 kPa trafikk samtidig med +3,20 blir det åtte tenner på 1,0 m. **Revidert 2026-12-19** (`notat_glidning.md`, avsnittet «Tennene ved veggene»): understøpingen av sydveggen til +0,35 er den første nøkkelen, og ti tenner går til v 18,00. `sliding` regner nå også blokken bare mellom nøklene, med friksjon under understøpingen og uten passiv motstand foran den siste tanna i basis (inndata `tenner.plasseringer`, resultat `tenner_plassert`). FS 1,61 og FSd 1,11 ved +3,20 med 10 kPa, og med trafikklasten fastsatt 2026-12-20 (10,5 kPa samtidig med +3,20, N200 og N400, γQ 1,3) og tennene og understøpingen til +0,10: FS 1,70 og FSd 1,08. Den globale stabiliteten er regnet på nytt med lastene i § 9–11, og betongvangene mot kanalen er ikke avgjørende for den (2026-12-06). Den første versjonen står i vedlegg A.2.
+
+**Kanalkanten** (2026-12-19, revidert 2026-12-20): plata i landkaret er regnet som stripe på fjærende grunn, og stabiliteten ved kanalkanten før og etter ombyggingen, alternativene og pelene som er valgt, er regnet med `uv run scripts/kjeller_kantsone.py --stability` (inndata `kantsone.json`, resultat `kantsone_resultat.json`). Tallene og valget står i `notat_fundamenter_kanal.md`, avsnittet «Kanalkanten: kantbjelke, plastring og peler». Den første beregningen 2026-12-19 (`kjeller_skraaning.py --edge`, kantsone med flyteledd) er forkastet, og resultatfila `kanalkant_resultat.json` er fjernet.
 
 ## 8. Laster fra bygget før, etter og i drift: lagerlasten
 
@@ -353,11 +355,11 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Eksisterende tak, fjernet | −9 | −6 | RIB 10.02.2026: nytt tak |
 | Karet: bunnplate | +620 | – | § 1 |
 | Karet: yttervegger | +157 | – | § 1 |
-| Karet: delevegger | +90 | – | mengder.md |
+| Karet: delevegger | +94 | – | mengder.md, `delevegger_resultat.json` (147,4 m², 921 kN) |
 | Karet: heisgrube og pumpekum | +6 | – | antatt |
-| Trappegangen mot nordøst (betong) | – | +121 | mengder.md V-04 |
+| Trappegangen mot nordøst (lett kasse med XPS, rettet 2026-12-19 fra +121) | – | +81 | `trappegang_resultat.json`, mengder.md V-04 |
 | Nye betongsøyler under brygga | – | +5 | RIB og tilstandsanalysen, antatt 5 stk. |
-| Plate i landkaret med kantbjelke mot kanalen (lagt til 2026-12-10) | – | +112 | AN86, `notat_fundamenter_kanal.md` |
+| Plate i landkaret med kantbjelke mot kanalen (lagt til 2026-12-10, revidert 2026-12-20: kantsonen fjernet, 1 209 kN) | – | +123 | AN86, `notat_fundamenter_kanal.md` |
 | Cellevegger, 0,4 kPa per lagerplan | +85 | +44 | AN75 |
 | Installasjoner, 0,3 kPa per lagerplan | +64 | +33 | AN75 |
 | Nytt bjelkelag i 2.–5. etasje, 0,27 kPa | +38 | +24 | RIB 10.02.2026, AN77 |
@@ -365,14 +367,16 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Heissjakt i betong nærmest Fjordgata, 1. etasje til ca. +17,5 | +69 | – | Byggherren 06.12.2026, AN77 |
 | Trappesjakter, lette, 0,05 kPa per etasje | +9 | +5 | Byggherren 06.12.2026, AN77 |
 | Nytt tak, 0,8 kPa | +28 | +17 | RIB 10.02.2026 |
-| **Etter ombyggingen** | **1 322** | **648** | |
-| **Trykk mot grunnen** | **37,3 kPa** (før 5,7) | **29,8 kPa** (før 14,1) | |
+| **Etter ombyggingen** | **1 327** | **619** | |
+| **Trykk mot grunnen** | **37,5 kPa** (før 5,7) | **28,5 kPa** (før 14,1) | |
 
-**Revidert 2026-12-10:** plata i landkaret som forsterker fundamentene mot kanalen (ca. 112 t) er lagt til. Landkaret gikk fra 536 til 648 t (24,7 til 29,8 kPa). Kjellersonen er uendret.
+**Revidert 2026-12-10:** plata i landkaret som forsterker fundamentene mot kanalen (ca. 112 t) er lagt til. Landkaret gikk fra 536 til 648 t (24,7 til 29,8 kPa). Kjellersonen er uendret. **Revidert 2026-12-19:** kantbjelken er 1,0 m dyp og plata har en kantsone på 0,4 m mot kanalen (`notat_fundamenter_kanal.md`, «Kantbjelken og plastringen»). Plata er ca. 150 t, og landkaret gikk fra 648 til 686 t (29,8 til 31,6 kPa). **Revidert 2026-12-20:** kantsonen er fjernet, og kanten holdes av peler. Plata er ca. 123 t, og landkaret er 619 t (28,5 kPa), etter trappegangen (792 kN). **Pelene ved kanalkanten** (60 stålrør, ca. 640 kN, `notat_fundamenter_kanal.md`) er ikke med i egenvekten. De bærer seg selv og lasten fra plata ned i leira under bruddlegemet, og gir ingen flatelast på terrenget i setningen, bæreevnen eller stabiliteten. Der stabiliteten ved kanten regner pelene, går lasten langs skaftet (`kjeller_kantsone.py`). Posten ble ført inn 2026-12-20 og tatt ut igjen samme dag før lastkjeden ble kjørt. **Tennene og understøpingen** er heller ikke med i egenvekten. De regnes for seg i glidningen (§ 7) og i oppdriften (`oppdrift_tykkelse.json`, «tenner»), så de ikke telles to ganger. I setningen er de utelatt. Netto er det betong minus jorda som graves ut, ca. 7 kN/m³ over ca. 64 m³ grøfter, altså under 1,5 kPa av ca. 41 kPa i kjellersonen.
+
+**Merknad 2026-12-19 (deleveggene):** deleveggene er 147,4 m² etter at veggen mellom heis og trapp er lagt til (`mengder.md` V-03). Opptellingen brukte 141 m² (ca. 90 t). **Rettet 2026-12-19:** `egenvekt_etter.json` bruker nå 147,4 m² og 921 kN fra `delevegger_resultat.json`, og lastkjeden er kjørt på nytt. Kjellersonen ble ca. 4 t tyngre (1 322 til 1 327 t, 37,3 til 37,5 kPa). Veggene rundt heisen bærer heissjakta. Vekten av de andre trengs delvis mot glidning, og de er permanent ballast i grunnlaget (`notat_fundamentering.md`, avsnittet «Deleveggene», `scripts/kjeller_delevegger.py`).
 
 **Vurdering:**
 
-- **Karet dominerer.** Plata, ytterveggene og deleveggene er ca. 870 t av økningen på ca. 1 120 t i kjellersonen. Bygget over blir ca. 250 t tyngre: cellevegger, installasjoner, bjelkelag, brannbeskyttelse, heissjakten i betong og nytt tak, minus innredningen som rives.
+- **Karet dominerer.** Plata, ytterveggene og deleveggene er ca. 874 t av økningen på ca. 1 124 t i kjellersonen. Bygget over blir ca. 250 t tyngre: cellevegger, installasjoner, bjelkelag, brannbeskyttelse, heissjakten i betong og nytt tak, minus innredningen som rives.
 - **Heissjakten** (ca. 69 t, 674 kN) står samlet på et fotavtrykk på ca. 3 × 3 m. Det gir ca. 75 kPa lokalt på plata, i tillegg til plata selv. Det må med i dimensjoneringen av plata og i kontrollen av bæreevnen lokalt.
 - **Massene som graves ut** (ca. 21–24 kPa, § 8) er ikke med. Mot grunnen øker egenvekten i kjellersonen netto med ca. 8–11 kPa.
 - **RIB-verdiene ga 37,1 kPa** for etter ombyggingen. Det er nesten det samme som opptellingen (37,3 kPa). Forskjellen før og etter er likevel mye større med opptellingen, fordi før-tallet er lavere (5,7 mot 9,2 kPa).
@@ -391,12 +395,14 @@ Beregnet 2026-12-06 med `scripts/kjeller_egenvekt_etter.py`. Metoden er egenvekt
 | Egenvekt før ombyggingen | 5,7 kPa | 14,1 kPa |
 | Bruk før ombyggingen (antatt, AN75) | 3,2 kPa | 2,9 kPa |
 | **Sum før** | **8,9 kPa** | **17,0 kPa** |
-| Egenvekt etter ombyggingen | 37,3 kPa | 29,8 kPa |
+| Egenvekt etter ombyggingen | 37,5 kPa | 28,5 kPa |
 | Lagergods, faktisk, typisk (lett–tungt) | 3,7 (2,0–7,0) kPa | 3,2 (1,7–5,9) kPa |
-| **Sum i drift, faktisk** | **41,0 kPa** | **33,0 kPa** |
-| Sum i drift med Eurokode (0,8 × dimensjonerende) | 65,3 kPa | 51,8 kPa |
-| **Økning, faktisk** | **+32,1 kPa** | **+16,0 kPa** |
-| Økning med Eurokode | +56,4 kPa | +34,8 kPa |
+| **Sum i drift, faktisk** | **41,2 kPa** | **31,7 kPa** |
+| Sum i drift med Eurokode (0,8 × dimensjonerende) | 65,5 kPa | 50,5 kPa |
+| **Økning, faktisk** | **+32,3 kPa** | **+14,7 kPa** |
+| Økning med Eurokode | +56,6 kPa | +33,5 kPa |
+
+Rettet 2026-12-19 fra `laster_resultat.json`: deleveggene (kjellersonen) og kantsonen og kantbjelken (landkaret). Før 37,3 / 41,0 / 65,3 og 29,8 / 33,0 / 51,8 kPa. Landkaret er rettet igjen samme dag for trappegangen (1 188 til 792 kN): før 31,6 / 34,8 / 53,6 kPa. Rettet 2026-12-20 med kantsonen fjernet (plata 1 472 til 1 209 kN, lastkjeden kjørt): før 29,7 / 32,9 / 51,7 kPa.
 
 Landkaret er revidert 2026-12-10 med plata som forsterker fundamentene mot kanalen (§ 10).
 
@@ -404,7 +410,7 @@ Landkaret er revidert 2026-12-10 med plata som forsterker fundamentene mot kanal
 - **med faktisk last:** ca. **+8 til +11 kPa** (typisk ca. +9,5). Med tungt gods blir det ca. +13 til +16 kPa.
 - **med Eurokode-last:** ca. **+32 til +35 kPa**
 
-**Landkaret** graves ikke ut. Der øker lasten med ca. +16 kPa med faktisk last. Mesteparten er trappegangen i betong, ca. 121 t over 213 m², som gir ca. 5,6 kPa i snitt, men lasten står samlet i hjørnet mot nordøst, og plata mot kanalen, ca. 112 t eller ca. 5,2 kPa jevnt fordelt (revidert 2026-12-10).
+**Landkaret** graves ikke ut. Der øker lasten med ca. +16 kPa med faktisk last (revidert 2026-12-19 med kantsonen og med trappegangen rettet fra 121 til 81 t, `laster_resultat.json`, før ca. +18 kPa). Trappegangen er ca. 81 t over 213 m², som gir ca. 3,7 kPa i snitt, men lasten står samlet i hjørnet mot nordøst (24,9 kPa over 31,9 m², `notat_heis.md`, avsnittet «Trappegangen mot nordøst», rettet 2026-12-19 fra 121 t). I tillegg kommer plata mot kanalen, ca. 112 t eller ca. 5,2 kPa jevnt fordelt (revidert 2026-12-10).
 
 **Faktisk last mot Eurokode-last:** faktisk minilagerlast er ca. en åttendedel av den vedvarende Eurokode-lasten. Et minilager er mest luft og lett husholdningsgods, og Eurokode-lasten er et dimensjoneringsgrunnlag med stor margin. For setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
 

@@ -89,6 +89,21 @@ Søyle-ID er IDen i K-102, utledet fra Kristians nummerering: rekke 1–4 svarer
 | 5-3 | ukjent | 6670–6671 (2) | 10:44:43–10:44:49 | flat betongplate i fyllmassen, sett ovenfra |
 | 5-4 | ukjent | 6672–6673 (2) | 10:45:00–10:45:06 | flat betongplate i fyllmassen, sett ovenfra |
 
+## Byggherrens bilder av rekke 5, 14.12.2026
+
+Byggherren fotograferte rekke 5 rett ovenfra 14.12.2026 mellom kl. 11:56:34 og 11:57:00, fem bilder, ett per fundament, etter hverandre. Bildene er ikke i git. Originalene ligger i `temp/bilder/extracted/bilder1/Eirik 2026 minilager/`, og de roterte kopiene i `temp/bilder/processed/` har et klokkeslett som er ett sekund senere. Bildene er sammenholdt med Kristians bilder av 5-1 til 5-4 fra 06.12 (tabellen over). Kolonnen «Hva som ses» er det som ses på bildet. Koblingen og vurderingen er tolkning.
+
+| Fundament | Kopi i `processed/` | Original | Fundament på bildet? | Hva som ses | Felles kjennetegn med Kristians bilder |
+|---|---|---|---|---|---|
+| 5-1 | `20261214_115635.jpg` | `20261214_115634` | ja | firkantet betongplate blant store løse skifersteiner, en mørk trepinne på plata, teglbiter ved den ene kanten | trepinnen på plata, steinene og teglbitene rundt, som i IMG_6666–6667 (`20261206_104359`, `_104405`) |
+| 5-2 | `20261214_115640.jpg` | `20261214_115639` | ja | firkantet betongplate blant løs stein, en flat rødlig stein ligger på plata, teglbiter rundt | den flate rødlige steinen på plata, som i IMG_6668–6669 (`20261206_104414`, `_104420`) |
+| 5-3 | `20261214_115648.jpg` | `20261214_115647` | trolig. Bare en rett kant ses, resten er dekket av masse | flate dekket av mørk masse og sagflis, en rett kant nederst, en stor stein oppe til venstre og en rød teglbit ved siden av | den store steinen, den røde teglbiten og den nedre kanten, som i IMG_6670–6671 (`20261206_104443`, `_104449`). Der er plata målt |
+| 5-4 | `20261214_115654.jpg` | `20261214_115653` | ja | firkantet betongplate i mørk fyllmasse, en rørende med tape ved det ene hjørnet, en lys trefis på plata, en tynn ledning | rørenden med tape, trefisen og ledningen, som i IMG_6672–6673 (`20261206_104500`, `_104506`) |
+| 5-5 (prosjektets nummer, ikke Kristians) | `20261214_115701.jpg` | `20261214_115700` | usikkert ut fra bildet. Bekreftet som fundament av byggherren 2026-12-18 | firkantet flate med rette kanter på minst tre sider, dekket av aske og sagflis, en tynn mørk strek på skrå over flata (trolig en stang som ligger oppå), en lys list langs øvre kant, inntil en natursteinsmur | ingen. Står ikke i Kristians liste, og ingen av hans bilder viser denne flata |
+
+- **5-1 til 5-4 er de samme fundamentene som Kristian målte og fotograferte.** Rekkefølgen i opptaket 14.12 er den samme som Kristians.
+- **5-5 er et femte fundament, bekreftet av byggherren 2026-12-18** (S41 i `prosjektering/kjeller/avklaringer.md`): det er av samme type som de fire andre. På bildet har flata form som de andre platene, men materialet ses ikke, så bildet alene avgjør det ikke. Nummeret 5-5 er prosjektets eget. Kristian har målt og fotografert fire fundamenter (5-1 til 5-4), og det femte er ikke målt.
+
 ## Nøkkelfakta (ekstrahert)
 
 - **Bildene stemmer med målene fra 07.12.** Fundamentene blir høyere jo lenger fra Fjordgata rekka står: lave heller i rekke 1, brede lave sokler i rekke 2 og 3, høye støpte pilarer i rekke 4 (1,4–1,75 m betong).
@@ -96,4 +111,4 @@ Søyle-ID er IDen i K-102, utledet fra Kristians nummerering: rekke 1–4 svarer
 - **Tømmer i fundamentene:** runde stokkender ligger under eller i betongen i 2-5, 3-2, 3-4, 4-1, 4-3 og 4-5. Om det er gammelt tømmer som er støpt inn, eller rester av tidligere fundamenter, ses ikke.
 - **Åpent:**
   - Retningen er ikke bekreftet: at stolpe 1 står mot Fjordgata 28 og stolpe 5 mot Fjordgata 32.
-  - Hvor fundamentene i rekke 5 står.
+  - Hvor fundamentene i rekke 5 står. Byggherren opplyste 2026-12-18 at plasseringen er bestemt i naboprosjektet `../3dscan`. Den er ikke hentet inn her.

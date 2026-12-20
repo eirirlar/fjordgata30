@@ -14,11 +14,11 @@
           ],
           [
             0.5,
-            -0.65
+            -0.9
           ],
           [
             0,
-            -0.65
+            -0.9
           ]
         ],
         "utforelse": "Skuff 0,5 m. To loddrette sider på 0,5 m. Står bare kort tid i tørr masse, og må graves og støpes samme lavvann."
@@ -30,16 +30,16 @@
             0
           ],
           [
-            0.95,
+            1.2,
             0
           ],
           [
             0.3,
-            -0.65
+            -0.9
           ],
           [
             0,
-            -0.65
+            -0.9
           ]
         ],
         "utforelse": "Skuff 0,3 m, siden mot Fjordgata skråes 1:1. Én loddrett side på 0,5 m. Graves og støpes ved lavvann i tørr masse."
@@ -51,16 +51,16 @@
             0
           ],
           [
-            0.675,
+            0.82,
             0
           ],
           [
             0.3,
-            -0.65
+            -0.9
           ],
           [
             0,
-            -0.65
+            -0.9
           ]
         ],
         "utforelse": "Som B, men brattere skrå side. Står omtrent som en loddrett side, altså bare kort tid i tørr masse."
@@ -72,16 +72,16 @@
             0
           ],
           [
-            1.6,
+            2.1,
             0
           ],
           [
-            0.95,
-            -0.65
+            1.2,
+            -0.9
           ],
           [
-            0.65,
-            -0.65
+            0.9,
+            -0.9
           ]
         ],
         "utforelse": "Skuff 0,3 m og 1:1 på begge sider. Ingen loddrette sider, og står best i tørr masse. Siden mot kanalen er skrå."
@@ -93,16 +93,16 @@
             0
           ],
           [
-            1.275,
+            1.6500000000000001,
             0
           ],
           [
             0.3,
-            -0.65
+            -0.9
           ],
           [
             0,
-            -0.65
+            -0.9
           ]
         ],
         "utforelse": "Den skrå siden står også under vann (ca. 34°, nær friksjonsvinkelen). Den loddrette siden mot kanalen må likevel graves i tørr masse eller støttes."
@@ -119,16 +119,16 @@
     "kilde": "P-01"
   },
   "antall": {
-    "v": 11,
-    "kilde": "notat_glidning.md, AN73"
+    "v": 10,
+    "kilde": "notat_glidning.md, AN73 Ti fra 2026-12-19: understøpingen av sydveggen er den første nøkkelen (B15) og regnes ikke med i volumene."
   },
   "lengde_m": {
     "v": 17.05,
     "kilde": "inndata.json, bredde_sydvegg_m"
   },
   "dybde_under_bunn_m": {
-    "v": 0.5,
-    "kilde": "notat_glidning.md, AN73"
+    "v": 0.75,
+    "kilde": "notat_glidning.md, AN73 0,75 m fra 2026-12-20 (tennene 0,9 m høye fra underkant plate +1,00 til +0,10)."
   },
   "glidning": {
     "v": {
@@ -139,9 +139,10 @@
       "vekt": "opptalt uten cellevegger og installasjoner × 0.9",
       "friksjon": 0.46,
       "mobilisering": 0.5,
-      "veggfriksjon_grader": 0.0
+      "veggfriksjon_grader": 0.0,
+      "plassering": "valgt: understøpingen og 10 tenner à 0,75 m til v 18,00 (bunn +0,10)"
     },
-    "kilde": "Samme forutsetninger som anbefalingen i notat_glidning.md. Den passive motstanden regnes med Coulomb for en side med helning, uten veggfriksjon (δ = 0). Kraften står vinkelrett på siden, slik at en skrå side mot kanalen gir en loddrett komponent som løfter plata (V), og et overheng gir en komponent som presser plata ned (svalehale). Rettet etter review: for en side med jord under seg (V) gir Coulomb svært høy motstand, men da løftes plata. Den loddrette komponenten kan ikke bli større enn normalkraften (plata «klatrer» opp siden), så motstanden fra sidene begrenses til det. Svalehalen (jord over siden) får lavere Kp enn en loddrett side."
+    "kilde": "Samme forutsetninger som anbefalingen i notat_glidning.md. Den passive motstanden regnes med Coulomb for en side med helning, uten veggfriksjon (δ = 0). Kraften står vinkelrett på siden, slik at en skrå side mot kanalen gir en loddrett komponent som løfter plata (V), og et overheng gir en komponent som presser plata ned (svalehale). Rettet etter review: for en side med jord under seg (V) gir Coulomb svært høy motstand, men da løftes plata. Den loddrette komponenten kan ikke bli større enn normalkraften (plata «klatrer» opp siden), så motstanden fra sidene begrenses til det. Svalehalen (jord over siden) får lavere Kp enn en loddrett side. Fra 2026-12-19 brukes plasseringen i inndata.json (tenner_plassert), med basis uten passiv motstand foran den siste tanna."
   },
   "loft": {
     "v": {

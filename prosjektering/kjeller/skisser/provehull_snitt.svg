@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560mm" height="500mm" viewBox="0 0 560 500">
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#6a1b9a"/></marker><marker id="arrt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#00695c"/></marker></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="70.00" y="26.00" font-size="3.6" fill="#000" text-anchor="start" font-weight="bold">Snitt A – mellom kolonnelinje D og E (u ca. 10,7), sett mot øst. Hull 1 og hullet med rigg</text>
+<line x1="70.00" y1="194.00" x2="520.00" y2="194.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="194.90" font-size="2.4" fill="#667" text-anchor="start">−3</text>
+<line x1="70.00" y1="174.00" x2="520.00" y2="174.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="174.90" font-size="2.4" fill="#667" text-anchor="start">−2</text>
+<line x1="70.00" y1="154.00" x2="520.00" y2="154.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="154.90" font-size="2.4" fill="#667" text-anchor="start">−1</text>
+<line x1="70.00" y1="134.00" x2="520.00" y2="134.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="134.90" font-size="2.4" fill="#667" text-anchor="start">0</text>
+<line x1="70.00" y1="114.00" x2="520.00" y2="114.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="114.90" font-size="2.4" fill="#667" text-anchor="start">+1</text>
+<line x1="70.00" y1="94.00" x2="520.00" y2="94.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="94.90" font-size="2.4" fill="#667" text-anchor="start">+2</text>
+<line x1="70.00" y1="74.00" x2="520.00" y2="74.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="74.90" font-size="2.4" fill="#667" text-anchor="start">+3</text>
+<line x1="70.00" y1="54.00" x2="520.00" y2="54.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="54.90" font-size="2.4" fill="#667" text-anchor="start">+4</text>
+<line x1="70.00" y1="34.00" x2="520.00" y2="34.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="34.90" font-size="2.4" fill="#667" text-anchor="start">+5</text>
+<text x="521.50" y="29.50" font-size="2.4" fill="#667" text-anchor="start">kote</text>
+<rect x="70.00" y="144.00" width="404.00" height="50.00" fill="#5d4037" fill-opacity="0.08" stroke="none" stroke-width="0.3"/>
+<line x1="70.00" y1="164.00" x2="474.00" y2="164.00" stroke="#5d4037" stroke-width="0.3" stroke-dasharray="2 1.2"/>
+<text x="71.00" y="163.00" font-size="2.3" fill="#5d4037" text-anchor="start">antatt grense fyll/leire −1,5 (spenn −0,5 til −3,0)</text>
+<line x1="70.00" y1="116.80" x2="474.00" y2="116.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="71.00" y="119.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel høyvann +0,86</text>
+<line x1="70.00" y1="153.80" x2="474.00" y2="153.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="71.00" y="156.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel lavvann −0,99</text>
+<polygon points="474.00,52.00 496.00,52.00 496.00,94.00 474.00,94.00" fill="#9e9e9e" fill-opacity="0.5" stroke="#424242" stroke-width="0.35"/>
+<line x1="474.00" y1="94.00" x2="474.00" y2="134.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="496.00" y1="94.00" x2="496.00" y2="134.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="497.50" y="68.00" font-size="2.4" fill="#424242" text-anchor="start">sørvegg</text>
+<text x="497.50" y="71.00" font-size="2.2" fill="#424242" text-anchor="start">fot ikke kjent</text>
+<line x1="496.00" y1="42.00" x2="520.00" y2="42.00" stroke="#424242" stroke-width="0.4"/>
+<text x="520.00" y="40.80" font-size="2.4" fill="#424242" text-anchor="end">Fjordgata +4,6</text>
+<line x1="107.40" y1="52.00" x2="474.00" y2="52.00" stroke="#000" stroke-width="0.6"/>
+<text x="108.40" y="50.80" font-size="2.4" fill="#000" text-anchor="start">underkant dekke +4,10</text>
+<line x1="430.00" y1="52.00" x2="430.00" y2="94.50" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="430.00" y="50.80" font-size="2.3" fill="#667" text-anchor="middle">rad 9</text>
+<line x1="374.00" y1="52.00" x2="374.00" y2="102.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="374.00" y="50.80" font-size="2.3" fill="#667" text-anchor="middle">rad 8</text>
+<line x1="292.00" y1="52.00" x2="292.00" y2="102.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="292.00" y="50.80" font-size="2.3" fill="#667" text-anchor="middle">rad 7</text>
+<line x1="220.00" y1="52.00" x2="220.00" y2="102.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="220.00" y="50.80" font-size="2.3" fill="#667" text-anchor="middle">rad 6</text>
+<line x1="176.00" y1="52.00" x2="176.00" y2="102.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="176.00" y="50.80" font-size="2.3" fill="#667" text-anchor="middle">rad 5</text>
+<polygon points="136.60,76.00 107.40,76.00 107.40,102.00 136.60,102.00" fill="#bcaaa4" fill-opacity="0.7" stroke="#5d4037" stroke-width="0.35"/>
+<line x1="136.60" y1="102.00" x2="136.60" y2="130.00" stroke="#5d4037" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="107.40" y1="102.00" x2="107.40" y2="130.00" stroke="#5d4037" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="106.40" y="74.50" font-size="2.4" fill="#5d4037" text-anchor="start">Natursteinsmuren, topp +2,9, fot ikke kjent</text>
+<text x="106.40" y="114.00" font-size="2.3" fill="#777" text-anchor="end">landkaret (ikke tegnet)</text>
+<line x1="136.60" y1="117.00" x2="474.00" y2="117.00" stroke="#000" stroke-width="0.35" stroke-dasharray="3 1.5"/>
+<text x="137.60" y="116.00" font-size="2.4" fill="#000" text-anchor="start">planlagt bunn +0,85</text>
+<line x1="474.00" y1="87.00" x2="440.00" y2="87.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="440.00" y1="87.00" x2="420.00" y2="102.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="420.00" y1="102.00" x2="136.60" y2="102.00" stroke="#5d4037" stroke-width="0.7"/>
+<text x="137.60" y="101.00" font-size="2.4" fill="#5d4037" text-anchor="start">dagens nivå +1,60</text>
+<text x="442.00" y="85.80" font-size="2.4" fill="#5d4037" text-anchor="start">+2,35</text>
+<polygon points="434.00,91.50 440.00,87.00 474.00,87.00 474.00,117.00 459.50,117.00" fill="#8e24aa" fill-opacity="0.3" stroke="#6a1b9a" stroke-width="0.35"/>
+<line x1="436.00" y1="93.50" x2="457.50" y2="115.00" stroke="#6a1b9a" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="444.00" y="106.00" font-size="2.6" fill="#6a1b9a" text-anchor="start">45°</text>
+<text x="454.00" y="82.00" font-size="3.0" fill="#6a1b9a" text-anchor="middle" font-weight="bold">Hull 1</text>
+<text x="496.00" y="120.20" font-size="2.6" fill="#6a1b9a" text-anchor="middle" font-weight="bold">bunn +0,85</text>
+<text x="496.00" y="123.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">= planlagt bunn</text>
+<line x1="434.00" y1="85.00" x2="474.00" y2="85.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="434.00" y1="84.00" x2="434.00" y2="86.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="474.00" y1="84.00" x2="474.00" y2="86.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<text x="454.00" y="84.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">2,0 m</text>
+<polygon points="208.00,102.00 184.00,102.00 184.00,117.00 208.00,117.00" fill="#00897b" fill-opacity="0.3" stroke="#00695c" stroke-width="0.35"/>
+<line x1="196.00" y1="117.00" x2="196.00" y2="164.00" stroke="#00695c" stroke-width="1.0"/>
+<line x1="196.00" y1="164.00" x2="196.00" y2="202.00" stroke="#00695c" stroke-width="0.5" marker-end="url(#arrt)"/>
+<text x="196.00" y="100.00" font-size="3.0" fill="#00695c" text-anchor="middle" font-weight="bold">Rigg</text>
+<text x="198.00" y="138.00" font-size="2.3" fill="#00695c" text-anchor="start">forboring gjennom fyllet</text>
+<text x="198.00" y="186.00" font-size="2.3" fill="#00695c" text-anchor="start">sondering til ca. kote −15</text>
+<text x="198.00" y="189.00" font-size="2.2" fill="#00695c" text-anchor="start">(dybden settes av geoteknikeren)</text>
+<text x="320.00" y="232.00" font-size="3.6" fill="#000" text-anchor="start" font-weight="bold">Snitt B – mellom kolonnelinje C og D (u ca. 7,3), sett mot øst. Hull 2</text>
+<line x1="320.00" y1="400.00" x2="520.00" y2="400.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="400.90" font-size="2.4" fill="#667" text-anchor="start">−3</text>
+<line x1="320.00" y1="380.00" x2="520.00" y2="380.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="380.90" font-size="2.4" fill="#667" text-anchor="start">−2</text>
+<line x1="320.00" y1="360.00" x2="520.00" y2="360.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="360.90" font-size="2.4" fill="#667" text-anchor="start">−1</text>
+<line x1="320.00" y1="340.00" x2="520.00" y2="340.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="340.90" font-size="2.4" fill="#667" text-anchor="start">0</text>
+<line x1="320.00" y1="320.00" x2="520.00" y2="320.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="320.90" font-size="2.4" fill="#667" text-anchor="start">+1</text>
+<line x1="320.00" y1="300.00" x2="520.00" y2="300.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="300.90" font-size="2.4" fill="#667" text-anchor="start">+2</text>
+<line x1="320.00" y1="280.00" x2="520.00" y2="280.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="280.90" font-size="2.4" fill="#667" text-anchor="start">+3</text>
+<line x1="320.00" y1="260.00" x2="520.00" y2="260.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="260.90" font-size="2.4" fill="#667" text-anchor="start">+4</text>
+<line x1="320.00" y1="240.00" x2="520.00" y2="240.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="521.50" y="240.90" font-size="2.4" fill="#667" text-anchor="start">+5</text>
+<text x="521.50" y="235.50" font-size="2.4" fill="#667" text-anchor="start">kote</text>
+<rect x="320.00" y="350.00" width="154.00" height="50.00" fill="#5d4037" fill-opacity="0.08" stroke="none" stroke-width="0.3"/>
+<line x1="320.00" y1="370.00" x2="474.00" y2="370.00" stroke="#5d4037" stroke-width="0.3" stroke-dasharray="2 1.2"/>
+<text x="321.00" y="369.00" font-size="2.3" fill="#5d4037" text-anchor="start">antatt grense fyll/leire −1,5 (spenn −0,5 til −3,0)</text>
+<line x1="320.00" y1="322.80" x2="474.00" y2="322.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="321.00" y="325.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel høyvann +0,86</text>
+<line x1="320.00" y1="359.80" x2="474.00" y2="359.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="321.00" y="362.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel lavvann −0,99</text>
+<polygon points="474.00,258.00 496.00,258.00 496.00,300.00 474.00,300.00" fill="#9e9e9e" fill-opacity="0.5" stroke="#424242" stroke-width="0.35"/>
+<line x1="474.00" y1="300.00" x2="474.00" y2="340.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="496.00" y1="300.00" x2="496.00" y2="340.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="497.50" y="274.00" font-size="2.4" fill="#424242" text-anchor="start">sørvegg</text>
+<text x="497.50" y="277.00" font-size="2.2" fill="#424242" text-anchor="start">fot ikke kjent</text>
+<line x1="496.00" y1="248.00" x2="520.00" y2="248.00" stroke="#424242" stroke-width="0.4"/>
+<text x="520.00" y="246.80" font-size="2.4" fill="#424242" text-anchor="end">Fjordgata +4,6</text>
+<line x1="320.00" y1="258.00" x2="474.00" y2="258.00" stroke="#000" stroke-width="0.6"/>
+<text x="321.00" y="256.80" font-size="2.4" fill="#000" text-anchor="start">underkant dekke +4,10</text>
+<line x1="428.00" y1="258.00" x2="428.00" y2="302.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="428.00" y="256.80" font-size="2.3" fill="#667" text-anchor="middle">rad 9</text>
+<line x1="372.00" y1="258.00" x2="372.00" y2="308.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="372.00" y="256.80" font-size="2.3" fill="#667" text-anchor="middle">rad 8</text>
+<line x1="320.00" y1="323.00" x2="474.00" y2="323.00" stroke="#000" stroke-width="0.35" stroke-dasharray="3 1.5"/>
+<text x="321.00" y="322.00" font-size="2.4" fill="#000" text-anchor="start">planlagt bunn +0,85</text>
+<line x1="474.00" y1="293.00" x2="440.00" y2="293.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="440.00" y1="293.00" x2="420.00" y2="308.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="420.00" y1="308.00" x2="320.00" y2="308.00" stroke="#5d4037" stroke-width="0.7"/>
+<text x="321.00" y="307.00" font-size="2.4" fill="#5d4037" text-anchor="start">dagens nivå +1,60</text>
+<text x="442.00" y="291.80" font-size="2.4" fill="#5d4037" text-anchor="start">+2,35</text>
+<polygon points="380.00,308.00 420.00,308.00 420.00,323.00 395.00,323.00" fill="#8e24aa" fill-opacity="0.3" stroke="#6a1b9a" stroke-width="0.35"/>
+<line x1="382.00" y1="310.00" x2="393.00" y2="321.00" stroke="#6a1b9a" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="390.00" y="322.50" font-size="2.6" fill="#6a1b9a" text-anchor="start">45°</text>
+<text x="400.00" y="303.00" font-size="3.0" fill="#6a1b9a" text-anchor="middle" font-weight="bold">Hull 2</text>
+<text x="420.00" y="326.20" font-size="2.6" fill="#6a1b9a" text-anchor="middle" font-weight="bold">bunn +0,85</text>
+<text x="420.00" y="329.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">= planlagt bunn</text>
+<line x1="380.00" y1="306.00" x2="420.00" y2="306.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="380.00" y1="305.00" x2="380.00" y2="307.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="420.00" y1="305.00" x2="420.00" y2="307.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<text x="400.00" y="305.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">2,0 m</text>
+<text x="120.00" y="232.00" font-size="3.6" fill="#000" text-anchor="start" font-weight="bold">Snitt C – langs vegg G (u ca. 16,9), sett mot øst. Hull 3</text>
+<line x1="120.00" y1="400.00" x2="300.00" y2="400.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="400.90" font-size="2.4" fill="#667" text-anchor="start">−3</text>
+<line x1="120.00" y1="380.00" x2="300.00" y2="380.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="380.90" font-size="2.4" fill="#667" text-anchor="start">−2</text>
+<line x1="120.00" y1="360.00" x2="300.00" y2="360.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="360.90" font-size="2.4" fill="#667" text-anchor="start">−1</text>
+<line x1="120.00" y1="340.00" x2="300.00" y2="340.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="340.90" font-size="2.4" fill="#667" text-anchor="start">0</text>
+<line x1="120.00" y1="320.00" x2="300.00" y2="320.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="320.90" font-size="2.4" fill="#667" text-anchor="start">+1</text>
+<line x1="120.00" y1="300.00" x2="300.00" y2="300.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="300.90" font-size="2.4" fill="#667" text-anchor="start">+2</text>
+<line x1="120.00" y1="280.00" x2="300.00" y2="280.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="280.90" font-size="2.4" fill="#667" text-anchor="start">+3</text>
+<line x1="120.00" y1="260.00" x2="300.00" y2="260.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="260.90" font-size="2.4" fill="#667" text-anchor="start">+4</text>
+<line x1="120.00" y1="240.00" x2="300.00" y2="240.00" stroke="#e3e8ee" stroke-width="0.15"/>
+<text x="301.50" y="240.90" font-size="2.4" fill="#667" text-anchor="start">+5</text>
+<text x="301.50" y="235.50" font-size="2.4" fill="#667" text-anchor="start">kote</text>
+<rect x="120.00" y="350.00" width="134.00" height="50.00" fill="#5d4037" fill-opacity="0.08" stroke="none" stroke-width="0.3"/>
+<line x1="120.00" y1="370.00" x2="254.00" y2="370.00" stroke="#5d4037" stroke-width="0.3" stroke-dasharray="2 1.2"/>
+<text x="121.00" y="369.00" font-size="2.3" fill="#5d4037" text-anchor="start">antatt grense fyll/leire −1,5 (spenn −0,5 til −3,0)</text>
+<line x1="120.00" y1="322.80" x2="254.00" y2="322.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="121.00" y="325.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel høyvann +0,86</text>
+<line x1="120.00" y1="359.80" x2="254.00" y2="359.80" stroke="#1976d2" stroke-width="0.2" stroke-dasharray="0.8 0.8"/>
+<text x="121.00" y="362.40" font-size="2.3" fill="#1976d2" text-anchor="start">middel lavvann −0,99</text>
+<polygon points="254.00,258.00 276.00,258.00 276.00,300.00 254.00,300.00" fill="#9e9e9e" fill-opacity="0.5" stroke="#424242" stroke-width="0.35"/>
+<line x1="254.00" y1="300.00" x2="254.00" y2="340.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="276.00" y1="300.00" x2="276.00" y2="340.00" stroke="#424242" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="277.50" y="274.00" font-size="2.4" fill="#424242" text-anchor="start">sørvegg</text>
+<text x="277.50" y="277.00" font-size="2.2" fill="#424242" text-anchor="start">fot ikke kjent</text>
+<line x1="276.00" y1="248.00" x2="300.00" y2="248.00" stroke="#424242" stroke-width="0.4"/>
+<text x="300.00" y="246.80" font-size="2.4" fill="#424242" text-anchor="end">Fjordgata +4,6</text>
+<line x1="120.00" y1="258.00" x2="254.00" y2="258.00" stroke="#000" stroke-width="0.6"/>
+<text x="121.00" y="256.80" font-size="2.4" fill="#000" text-anchor="start">underkant dekke +4,10</text>
+<line x1="214.00" y1="258.00" x2="214.00" y2="297.50" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="214.00" y="256.80" font-size="2.3" fill="#667" text-anchor="middle">rad 9</text>
+<line x1="153.00" y1="258.00" x2="153.00" y2="308.00" stroke="#9aa5b1" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<text x="153.00" y="256.80" font-size="2.3" fill="#667" text-anchor="middle">rad 8</text>
+<line x1="120.00" y1="323.00" x2="254.00" y2="323.00" stroke="#000" stroke-width="0.35" stroke-dasharray="3 1.5"/>
+<text x="121.00" y="322.00" font-size="2.4" fill="#000" text-anchor="start">planlagt bunn +0,85</text>
+<line x1="254.00" y1="293.00" x2="220.00" y2="293.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="220.00" y1="293.00" x2="200.00" y2="308.00" stroke="#5d4037" stroke-width="0.7"/>
+<line x1="200.00" y1="308.00" x2="120.00" y2="308.00" stroke="#5d4037" stroke-width="0.7"/>
+<text x="121.00" y="307.00" font-size="2.4" fill="#5d4037" text-anchor="start">dagens nivå +1,60</text>
+<text x="222.00" y="291.80" font-size="2.4" fill="#5d4037" text-anchor="start">+2,35</text>
+<polygon points="214.00,297.50 220.00,293.00 254.00,293.00 254.00,323.00 239.50,323.00" fill="#8e24aa" fill-opacity="0.3" stroke="#6a1b9a" stroke-width="0.35"/>
+<line x1="216.00" y1="299.50" x2="237.50" y2="321.00" stroke="#6a1b9a" stroke-width="0.3" marker-end="url(#arr)"/>
+<text x="224.00" y="312.00" font-size="2.6" fill="#6a1b9a" text-anchor="start">45°</text>
+<text x="234.00" y="288.00" font-size="3.0" fill="#6a1b9a" text-anchor="middle" font-weight="bold">Hull 3</text>
+<text x="276.00" y="326.20" font-size="2.6" fill="#6a1b9a" text-anchor="middle" font-weight="bold">bunn +0,85</text>
+<text x="276.00" y="329.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">= planlagt bunn</text>
+<line x1="214.00" y1="291.00" x2="254.00" y2="291.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="214.00" y1="290.00" x2="214.00" y2="292.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<line x1="254.00" y1="290.00" x2="254.00" y2="292.00" stroke="#6a1b9a" stroke-width="0.2"/>
+<text x="234.00" y="290.20" font-size="2.3" fill="#6a1b9a" text-anchor="middle">2,0 m</text>
+<polygon points="254.00,293.00 234.00,293.00 234.00,299.00 254.00,299.00" fill="#ef6c00" fill-opacity="0.45" stroke="#ef6c00" stroke-width="0.35"/>
+<ellipse cx="244.00" cy="302.00" rx="7.00" ry="3.20" fill="#9e9e9e" fill-opacity="1.0" stroke="#424242" stroke-width="0.3"/>
+<line x1="244.00" y1="302.00" x2="188.00" y2="278.00" stroke="#424242" stroke-width="0.2"/>
+<text x="187.00" y="278.80" font-size="2.3" fill="#424242" text-anchor="end">gravd hull, ca. 0,3 m dypt, med stein som kappes</text>
+<text x="30.00" y="432.00" font-size="3.6" fill="#000" text-anchor="start" font-weight="bold">Prøvehull og sondering i snitt (skisse 18.12.2026, ikke målt på stedet)</text>
+<rect x="30.00" y="438.00" width="4.00" height="2.40" fill="#6a1b9a" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="440.20" font-size="2.8" fill="#000" text-anchor="start">Foreslått prøvehull gravd for hånd: 2,0 m langt, bunnen faller 45° mot Fjordgata og stanser ved planlagt bunn (rettet 19.12.2026).</text>
+<rect x="30.00" y="443.20" width="4.00" height="2.40" fill="#6a1b9a" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="445.40" font-size="2.8" fill="#000" text-anchor="start">Hull 1 starter ved rad 9 og er dypest inntil sørveggen. Hull 2 ligger mellom rad 8 og rad 9.</text>
+<rect x="30.00" y="448.40" width="4.00" height="2.40" fill="#6a1b9a" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="450.60" font-size="2.8" fill="#000" text-anchor="start">Hull 3 er hullet i sørøstre hjørne. Det utvides til 1,2 m øverst og graves på skrå som hull 1.</text>
+<rect x="30.00" y="453.60" width="4.00" height="2.40" fill="#ef6c00" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="455.80" font-size="2.8" fill="#000" text-anchor="start">Oransje i snitt C: hullet slik det er gravd i dag, ca. 0,3 m dypt. Steinen er tegnet skjematisk, ikke målt.</text>
+<rect x="30.00" y="458.80" width="4.00" height="2.40" fill="#00695c" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="461.00" font-size="2.8" fill="#000" text-anchor="start">Hullet med rigg: grop på 1,2 m ned til planlagt bunn, så forboring og sondering.</text>
+<rect x="30.00" y="464.00" width="4.00" height="2.40" fill="#5d4037" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="466.20" font-size="2.8" fill="#000" text-anchor="start">Dagens nivå: +2,35 innerst og +1,60 fra v ca. 3–4, anslått fra statusmøtet 24.11.2026.</text>
+<rect x="30.00" y="469.20" width="4.00" height="2.40" fill="#000" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="471.40" font-size="2.8" fill="#000" text-anchor="start">Planlagt bunn +0,85 gjelder plata som såle (alternativ B).</text>
+<rect x="30.00" y="474.40" width="4.00" height="2.40" fill="#000" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="476.60" font-size="2.8" fill="#000" text-anchor="start">Kotene er fra graveplan_grunnlag.json. Vannrette mål er fra laserskanningen (K-102-rammen).</text>
+<rect x="30.00" y="479.60" width="4.00" height="2.40" fill="#000" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="481.80" font-size="2.8" fill="#000" text-anchor="start">Sørveggen: innside v 1,30 i laserskanningen. Graveplanen har v 0,45.</text>
+<rect x="30.00" y="484.80" width="4.00" height="2.40" fill="#000" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="487.00" font-size="2.8" fill="#000" text-anchor="start">Stolperadene (grå stiplet) står bak snittet. Fjordgata er til høyre.</text>
+<rect x="30.00" y="490.00" width="4.00" height="2.40" fill="#000" fill-opacity="1.0" stroke="none" stroke-width="0.3"/>
+<text x="37.00" y="492.20" font-size="2.8" fill="#000" text-anchor="start">Målestokk 1:50 ved 560 × 500 mm.</text>
+</g></svg>

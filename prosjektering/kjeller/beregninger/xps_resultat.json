@@ -3,7 +3,7 @@
  "merforbruk_mot_U018_kWh": {
   "0": 4760.0,
   "50": 1340.0,
-  "50 mm under plata uten PE, tenner gjennom": 2270.0
+  "50 mm under plata uten PE, tenner gjennom": 2170.0
  },
  "rader": [
   {
@@ -85,19 +85,19 @@
   },
   {
    "tykkelse_mm": "50 mm under plata uten PE, tenner gjennom",
-   "U": 0.346,
-   "varmetap_kWh": 4730.0,
-   "spart_kWh": 2490.0,
-   "investering_kr": 75000.0,
-   "naaverdi_30_kr": -32000.0,
+   "U": 0.339,
+   "varmetap_kWh": 4640.0,
+   "spart_kWh": 2580.0,
+   "investering_kr": 77000.0,
+   "naaverdi_30_kr": -33000.0,
    "naaverdi_100_kr": -14000.0,
-   "naaverdi_30_udiskontert_kr": -0.0,
+   "naaverdi_30_udiskontert_kr": 0.0,
    "bunn_grop": 0.85,
-   "uisolert_andel_tenner": 0.27,
-   "naaverdi_100_grunnvann_30pst_kr": 4000.0,
+   "uisolert_andel_tenner": 0.246,
+   "naaverdi_100_grunnvann_30pst_kr": 5000.0,
    "fuktig_xps": {
-    "U": 0.357,
-    "spart_kWh": 2340.0,
+    "U": 0.351,
+    "spart_kWh": 2420.0,
     "naaverdi_100_kr": -18000.0
    }
   },

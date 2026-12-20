@@ -51,6 +51,8 @@
 - `kulturminneloven_3_forbud_inngrep.md`
 - `kulturminneloven_4_automatisk_fredete.md`
 - `kulturminneloven_8_tillatelse_inngrep.md` — hjemmel for dispensasjonssøknaden
+- `kulturminneloven_10_utgifter_gransking.md` — hvem som betaler arkeologisk gransking
+- `kulturminneloven_11_vedlikehold_gransking.md` — myndighetens adgang til å granske
 - `kulturminneloven_15_fredning_nyere_tid.md`, `_19_fredning_omrade.md`, `_20_fredning_kulturmiljo.md`
 - `forskrift_fredete_kulturminner.md`
 - `pbl_31-2_tiltak_eksisterende_byggverk.md`, `pbl_31-3_tiltak_strid_med_plan.md`, `pbl_31-4_unntak_tekniske_krav.md` — plan- og bygningsloven for arbeidsavgrensning og tiltak

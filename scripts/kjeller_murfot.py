@@ -72,12 +72,9 @@ def main() -> int:
         }
     res["langvegger"] = variants
 
-    # Teeth meet the long walls at 11 places: extra depth below the pit bottom over the tooth width.
-    res["tenner_mot_langveggene"] = {
-        "antall_steder": d["tenner_antall"] * lw["antall"],
-        "ekstra_dybde_m": round(pit - teeth, 2),
-        "volum_m3": round(d["tenner_antall"] * lw["antall"] * d["tenner_bredde"] * width * (pit - teeth), 2),
-    }
+    # Where the teeth meet the long walls: replaced 2026-12-19 by the local underpinning (one section of 1.0 m
+    # down to the bottom of the key) in scripts/kjeller_understoping.py (understoping_resultat.json, tenner_ved_veggene).
+    res["tenner_mot_langveggene"] = "erstattet 2026-12-19: se understoping_resultat.json, tenner_ved_veggene"
 
     tw = d["tverrmur"]
     feet = [round(tw["terreng_utside"] - x, 2) for x in tw["fot_under_terreng_utside_m"]]

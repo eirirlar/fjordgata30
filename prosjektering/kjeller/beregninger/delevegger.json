@@ -1,0 +1,107 @@
+{
+  "_om": "Inndata til vurderingen av om deleveggene (V-03) må være bærende, avstive karet eller gi vekt (notat_fundamentering.md, avsnittet «Deleveggene: bærende, avstivende eller ballast?»), brukt av scripts/kjeller_delevegger.py. Veggene leses fra tegninger/tegninger_grunnlag.json (delevegger.uv), glidningen regnes med sliding() i kjeller_beregninger.py og oppdriften som i kjeller_oppdrift_tykkelse.py, så tallene står ett sted.",
+  "filer": {
+    "tegninger": "../tegninger/tegninger_grunnlag.json",
+    "inndata": "inndata.json",
+    "egenvekt_etter": "egenvekt_etter_resultat.json",
+    "laster": "laster_resultat.json",
+    "oppdrift_tykkelse": "oppdrift_tykkelse.json",
+    "oppdrift_tykkelse_resultat": "oppdrift_tykkelse_resultat.json"
+  },
+  "vegg": {
+    "v": {"hoyde_m": 2.8, "tykkelse_m": 0.25, "gamma_kN_m3": 25.0},
+    "kilde": "mengder.md V-03: overkant plate +1,70 til +4,50, 250 mm (AN53), betong 25 kN/m³. Lengden per segment er den lange siden av rektangelet i tegninger_grunnlag.json (E-16 tegner 0,20 m)."
+  },
+  "grupper": {
+    "v": [
+      {"navn": "Endevegger på lagerblokkene (v ≈ 2 og v ≈ 17,6)", "segmenter": [0, 1, 2, 3, 4], "rolle": "frittstående ender av lagerblokkene, ingen tilknytning til ytterveggene eller søylene"},
+      {"navn": "Tverrvegg ved gang og trapp (v ≈ 4,3)", "segmenter": [5, 6], "rolle": "skiller gangen og trappa fra lagercellene mot Fjordgata"},
+      {"navn": "Vegg i akse C (v 4,4–19,3)", "segmenter": [7, 8, 9], "rolle": "skiller teknisk rom, heis, trapp og gang fra lageret; heissjakta på v 9,5–12,2"},
+      {"navn": "Vegg i akse B (v 5,4–12,8)", "segmenter": [10, 11], "rolle": "skiller heis og trapp fra gangen; heissjakta på v 9,5–12,2, med døra"},
+      {"navn": "Tverrvegger ved sjakt og teknisk rom (v ≈ 12,1 og 12,9)", "segmenter": [12, 13, 14], "rolle": "veggen på v ≈ 12,1 er heissjakta mot sjakta"},
+      {"navn": "Vegg mellom heis og trapp (v ≈ 9,6), lagt til 2026-12-19", "segmenter": [17], "rolle": "heissjakta mot trappa"},
+      {"navn": "Sjakt i akse E–G", "segmenter": [15, 16], "rolle": "sjakt 1,9 m² i utvidelsen"}
+    ],
+    "kilde": "Segmentnumrene viser til delevegger.uv i tegninger_grunnlag.json (0 = første). Gruppene følger tabellen i mengder.md V-03. Segment 17 manglet i mengdene og tegningen og er lest av E-16 2026-12-19."
+  },
+  "endevegger_gruppe": {
+    "v": "Endevegger på lagerblokkene (v ≈ 2 og v ≈ 17,6)",
+    "kilde": "Gruppen deloppgaven spør om (ca. −45 m² hvis de blir lettvegger, AN53)."
+  },
+  "heissjakt": {
+    "v": {"u": [2.64, 5.66], "v": [9.47, 12.23], "post": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje"},
+    "kilde": "Heisrommet i E-16 (Heis 6,1 m²) med veggene rundt, lest av underlaget: akse B u 2,64–2,86, akse C u 5,44–5,66, v 9,47–9,69 mot trappa og v 12,01–12,23 mot sjakta. Graveplanen har gruben u 2,7–5,4, v 9,6–12,0 (notat_heis.md). Heissjakta i betong fra 1. etasje (byggherren 2026-12-06, AN77) og «sjakt opp til gulv plan 1» i betong (K60) står på disse veggene. Vekten av sjakta over leses fra egenvekt_etter_resultat.json."
+  },
+  "basis_kN": {
+    "v": 921,
+    "kilde": "egenvekt_etter.json, posten «Karet: delevegger V-03»: 147,4 m² × 0,25 × 25 = 921 kN, alle segmentene (rettet 2026-12-19 fra 141 m² og 881 kN, lastkjeden kjørt). Scriptet kontrollerer at summen av segmentene gir samme tall."
+  },
+  "lettvegg_kPa": {
+    "v": 0.0,
+    "kilde": "Lettvegger (stål eller tre med plater) regnes ikke som stabiliserende vekt. På den sikre siden."
+  },
+  "glidning": {
+    "v": {
+      "tilstand": "Dimensjonerende vannstand",
+      "plassering": "valgt: understøpingen og 10 tenner à 0,75 m til v 18,00 (bunn +0,10)",
+      "folsomhet_plassering": "valgt plassering uten understøpingens vekt",
+      "vekt": "opptalt uten cellevegger og installasjoner × 0.9",
+      "friksjon": 0.46,
+      "mobilisering": 0.5,
+      "trafikklast": ["q=10.5", "q=15", "q=20"],
+      "dim_trafikk": "q=10.5",
+      "krav_FS": 1.5,
+      "krav_FSd": 1.0
+    },
+    "kilde": "notat_glidning.md, avsnittet «Tennene ved veggene» (revidert etter kontrollen 2026-12-19): tennene som valgt, med friksjonen under understøpingen av sydveggen og uten passiv motstand foran den siste tanna (den vises som tillegg), vekt × 0,9 uten det som kan fjernes i levetiden (cellevegger og installasjoner), 10,5 kPa trafikk samtidig med +3,20 (15 kPa etter N200 × ψ0 0,7, AN113), krav FS ≥ 1,5 og FSd ≥ 1,0 (antatt, RIB fastsetter). Følsomhet: 15 og 20 kPa trafikk, og plasseringen uten understøpingens vekt."
+  },
+  "alternativer_uten_ballast": {
+    "v": {
+      "armering_paastop_kg_m3": 40,
+      "armering_konstruksjon_kg_m3": 200,
+      "middel_hoyvann": 0.86,
+      "understoping_bredde_m": 0.6,
+      "understoping_lengde_m": 17.05,
+      "tenner_antall_betong": 10,
+      "tenner_lengde_m": 17.05,
+      "tenner_bredde_m": 0.5,
+      "sok_paastop_m": [0.0, 0.5],
+      "sok_plate_m": [0.0, 0.6],
+      "sok_tann_dybde_m": [0.5, 2.0],
+      "flere_tenner": [12, 14],
+      "reserve_plassering": "reserve: understøpingen og 7 tenner à 1,0 m til v 18,00 (bunn −0,15)",
+      "full_trafikk": "q=15"
+    },
+    "kilde": "Alternativer til at vektveggene i (b) er permanent ballast (T197.82): vekten av alle deleveggene utenom veggene rundt heisen tas bort, og det søkes hvor mye som trengs for at glidningen ved +3,20 holder kravet (FS ≥ 1,5 og FSd ≥ 1,0, 10 kPa, uten passivt ledd foran den siste tanna). (a) plata støpt tykkere oppover i ett, gulvet heves, tykkelsen rundet opp til hele cm (som påstøp i stedet må den merkes i FDV); (a2) tykkere plate nedover, gulvet ligger fast på +1,70, bunn grop og tenner senkes; (b) dypere tenner (alle) eller flere tenner; (c) dypere understøping av sydveggen (bare vekten regnes, som i sliding()); (d) vekt et annet sted i karet (samme vekt som (a)); (e) reserveplasseringen i notat_glidning.md (understøpingen og sju tenner à 1,0 m til −0,15), også løsningen hvis ψ0 = 1,0 (full_trafikk). Søket bruker vekt_som_kan_fjernes_kN fra sliding() (uten avrunding). Armering: 200 kg/m³ i konstruksjonsbetong (AN40), ca. 40 kg/m³ i påstøp med nett (AN105). Middel høyvann +0,86 (K129): graving under det regnes som graving under vann. Understøpingen er 0,6 m bred (notat_natursteinsmur.md)."
+  },
+  "yttervegger": {
+    "v": {
+      "gulv": 1.7,
+      "topp": 4.5,
+      "vannstand": 3.2,
+      "lastfaktor": 1.35,
+      "dekning_m": 0.05,
+      "fck_MPa": 45,
+      "fyd_MPa": 434,
+      "armering_kg_m3": 200,
+      "staal_kg_m3": 7850,
+      "vegger": [
+        {"navn": "Sydveggen mot Fjordgata (V-01, full høyde)", "t_m": 0.3, "jord_topp": 4.6, "trafikk_kPa": [10, 20]},
+        {"navn": "Langveggene og veggen mot elva (V-01 til +2,90, V-02 over), bare vann", "t_m": 0.3, "jord_topp": null, "trafikk_kPa": [0]},
+        {"navn": "Langveggene, følsomhet: jord i hvile bak muren opp til murtoppen +2,90", "t_m": 0.3, "jord_topp": 2.9, "trafikk_kPa": [0]}
+      ],
+      "linjer": [
+        {"navn": "Langvegg A (vest)", "akse": "u", "verdi": 0.3, "fra": 0.45, "til": 19.45},
+        {"navn": "Langvegg G (øst)", "akse": "u", "verdi": 17.35, "fra": 0.45, "til": 19.45},
+        {"navn": "Sydveggen mot Fjordgata", "akse": "v", "verdi": 0.45, "fra": 0.3, "til": 17.35},
+        {"navn": "Veggen mot elva (A–E)", "akse": "v", "verdi": 19.45, "fra": 0.3, "til": 11.89}
+      ],
+      "toleranse_m": 0.25
+    },
+    "kilde": "Gulv +1,70, underkant etasjeskiller +4,50 (mengder.md), dimensjonerende vannstand +3,20 (beregninger § 1). Terreng i Fjordgata +4,6, jord 18/8 kN/m³, φ 30°, jordtrykk i hvile K0 = 1 − sin φ, trafikk 10 og 20 kPa (inndata.json, glidning). Langveggene: jorda bak står mot natursteinsmuren, som står igjen og er understøpt (V-01, notat_natursteinsmur.md). Den nye veggen får vanntrykket. Jord opp til murtoppen er tatt med som følsomhet. Lastfaktor 1,35 på jord og vann (forenklet, AN27). Armering: 200 kg/m³ (AN40, mengder V-01/V-02), fordelt likt på to retninger og to sider. Veggtykkelse 0,30 m ved foten (ISY 05.2). Linjene er innsiden av ytterveggene (inndata.json, geometri). Et segment avstiver en yttervegg når enden ligger innenfor toleransen fra linja og det står vinkelrett på den."
+  },
+  "soyler_naer_vegg_m": {
+    "v": 0.35,
+    "kilde": "Søyler i soyle_id (tegninger_grunnlag.json) med senter innenfor 0,35 m fra senterlinja til et vegsegment (vegg 0,25 m pluss halv søyle). Posisjonene er fra IFC og oppmålingen; de nøyaktige posisjonene måles i naboprosjektet."
+  }
+}

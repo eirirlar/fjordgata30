@@ -1,0 +1,599 @@
+{
+ "vegger": {
+  "grupper": [
+   {
+    "navn": "Endevegger på lagerblokkene (v ≈ 2 og v ≈ 17,6)",
+    "rolle": "frittstående ender av lagerblokkene, ingen tilknytning til ytterveggene eller søylene",
+    "lengde_m": 15.76,
+    "areal_m2": 44.1,
+    "vekt_kN": 276,
+    "herav_heissjakt_m": 0.0
+   },
+   {
+    "navn": "Tverrvegg ved gang og trapp (v ≈ 4,3)",
+    "rolle": "skiller gangen og trappa fra lagercellene mot Fjordgata",
+    "lengde_m": 4.44,
+    "areal_m2": 12.4,
+    "vekt_kN": 78,
+    "herav_heissjakt_m": 0.0
+   },
+   {
+    "navn": "Vegg i akse C (v 4,4–19,3)",
+    "rolle": "skiller teknisk rom, heis, trapp og gang fra lageret; heissjakta på v 9,5–12,2",
+    "lengde_m": 13.76,
+    "areal_m2": 38.5,
+    "vekt_kN": 241,
+    "herav_heissjakt_m": 2.76
+   },
+   {
+    "navn": "Vegg i akse B (v 5,4–12,8)",
+    "rolle": "skiller heis og trapp fra gangen; heissjakta på v 9,5–12,2, med døra",
+    "lengde_m": 5.83,
+    "areal_m2": 16.3,
+    "vekt_kN": 102,
+    "herav_heissjakt_m": 1.16
+   },
+   {
+    "navn": "Tverrvegger ved sjakt og teknisk rom (v ≈ 12,1 og 12,9)",
+    "rolle": "veggen på v ≈ 12,1 er heissjakta mot sjakta",
+    "lengde_m": 7.03,
+    "areal_m2": 19.7,
+    "vekt_kN": 123,
+    "herav_heissjakt_m": 2.59
+   },
+   {
+    "navn": "Vegg mellom heis og trapp (v ≈ 9,6), lagt til 2026-12-19",
+    "rolle": "heissjakta mot trappa",
+    "lengde_m": 2.59,
+    "areal_m2": 7.3,
+    "vekt_kN": 45,
+    "herav_heissjakt_m": 2.59
+   },
+   {
+    "navn": "Sjakt i akse E–G",
+    "rolle": "sjakt 1,9 m² i utvidelsen",
+    "lengde_m": 3.23,
+    "areal_m2": 9.0,
+    "vekt_kN": 57,
+    "herav_heissjakt_m": 0.0
+   }
+  ],
+  "sum_lengde_m": 52.64,
+  "sum_areal_m2": 147.4,
+  "sum_vekt_kN": 921,
+  "sum_betong_m3": 36.8,
+  "_merknad": "Lengden er den lange siden av hvert rektangel. mengder.md V-03 bruker disse lengdene (rettet 2026-12-19)."
+ },
+ "baering_heissjakt": {
+  "heissjakt_over_kN": 675,
+  "veggene_rundt_heisen_i_kjelleren_m": 9.1,
+  "egenvekt_veggene_rundt_heisen_kN": 159,
+  "linjelast_ved_plata_kN_m": 91.6,
+  "trykkspenning_MPa": 0.37
+ },
+ "avstivning": {
+  "_om": "Delevegger som står vinkelrett på en yttervegg og ender ved den, og største frie lengde mellom hjørner og slike vegger. Med fri lengde over høyde over ca. 2 bærer veggen i høyden, og tverrveggene endrer momentet lite.",
+  "hoyde_m": 2.8,
+  "yttervegger": [
+   {
+    "vegg": "Langvegg A (vest)",
+    "lengde_m": 19.0,
+    "delevegger_vinkelrett_mot_veggen": [
+     {
+      "segment": 5,
+      "ved_m": 4.29,
+      "lengde_m": 0.51
+     },
+     {
+      "segment": 13,
+      "ved_m": 12.93,
+      "lengde_m": 0.59
+     }
+    ],
+    "storste_fri_lengde_m": 8.64,
+    "fri_lengde_over_hoyde": 3.1
+   },
+   {
+    "vegg": "Langvegg G (øst)",
+    "lengde_m": 19.0,
+    "delevegger_vinkelrett_mot_veggen": [],
+    "storste_fri_lengde_m": 19.0,
+    "fri_lengde_over_hoyde": 6.8
+   },
+   {
+    "vegg": "Sydveggen mot Fjordgata",
+    "lengde_m": 17.05,
+    "delevegger_vinkelrett_mot_veggen": [],
+    "storste_fri_lengde_m": 17.05,
+    "fri_lengde_over_hoyde": 6.1
+   },
+   {
+    "vegg": "Veggen mot elva (A–E)",
+    "lengde_m": 11.59,
+    "delevegger_vinkelrett_mot_veggen": [
+     {
+      "segment": 9,
+      "ved_m": 5.54,
+      "lengde_m": 0.64
+     }
+    ],
+    "storste_fri_lengde_m": 6.35,
+    "fri_lengde_over_hoyde": 2.3
+   }
+  ]
+ },
+ "yttervegger_uten_avstivning": [
+  {
+   "vegg": "Sydveggen mot Fjordgata (V-01, full høyde)",
+   "t_m": 0.3,
+   "trafikk_kPa": 10,
+   "H_m": 2.8,
+   "trykk_ved_gulv_kPa": 38.6,
+   "utkraget": {
+    "M_fot_kNm_m": 58.9,
+    "V_fot_kN_m": 57.4
+   },
+   "avstivet_i_toppen": {
+    "M_fot_kNm_m": 20.8,
+    "M_felt_kNm_m": 9.5,
+    "V_fot_kN_m": 43.8,
+    "reaksjon_topp_kN_m": 13.6
+   },
+   "kontroll_utkraget": {
+    "M_Ed_kNm_m": 79.5,
+    "As_nodvendig_mm2_m": 814,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.43,
+    "V_Ed_kN_m": 77.5,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.42,
+    "staalspenning_karakteristisk_MPa": 137
+   },
+   "kontroll_avstivet": {
+    "M_Ed_kNm_m": 28.1,
+    "As_nodvendig_mm2_m": 288,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.15,
+    "V_Ed_kN_m": 59.1,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.32,
+    "staalspenning_karakteristisk_MPa": 48
+   }
+  },
+  {
+   "vegg": "Sydveggen mot Fjordgata (V-01, full høyde)",
+   "t_m": 0.3,
+   "trafikk_kPa": 20,
+   "H_m": 2.8,
+   "trykk_ved_gulv_kPa": 43.6,
+   "utkraget": {
+    "M_fot_kNm_m": 78.5,
+    "V_fot_kN_m": 71.4
+   },
+   "avstivet_i_toppen": {
+    "M_fot_kNm_m": 25.7,
+    "M_felt_kNm_m": 12.2,
+    "V_fot_kN_m": 52.6,
+    "reaksjon_topp_kN_m": 18.9
+   },
+   "kontroll_utkraget": {
+    "M_Ed_kNm_m": 106.0,
+    "As_nodvendig_mm2_m": 1085,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.57,
+    "V_Ed_kN_m": 96.4,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.52,
+    "staalspenning_karakteristisk_MPa": 183
+   },
+   "kontroll_avstivet": {
+    "M_Ed_kNm_m": 34.7,
+    "As_nodvendig_mm2_m": 355,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.19,
+    "V_Ed_kN_m": 71.0,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.38,
+    "staalspenning_karakteristisk_MPa": 60
+   }
+  },
+  {
+   "vegg": "Langveggene og veggen mot elva (V-01 til +2,90, V-02 over), bare vann",
+   "t_m": 0.3,
+   "trafikk_kPa": 0,
+   "H_m": 2.8,
+   "trykk_ved_gulv_kPa": 15.0,
+   "utkraget": {
+    "M_fot_kNm_m": 5.6,
+    "V_fot_kN_m": 11.3
+   },
+   "avstivet_i_toppen": {
+    "M_fot_kNm_m": 3.6,
+    "M_felt_kNm_m": 1.1,
+    "V_fot_kN_m": 10.5,
+    "reaksjon_topp_kN_m": 0.7
+   },
+   "kontroll_utkraget": {
+    "M_Ed_kNm_m": 7.6,
+    "As_nodvendig_mm2_m": 77,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.04,
+    "V_Ed_kN_m": 15.3,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.08,
+    "staalspenning_karakteristisk_MPa": 13
+   },
+   "kontroll_avstivet": {
+    "M_Ed_kNm_m": 4.9,
+    "As_nodvendig_mm2_m": 50,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.03,
+    "V_Ed_kN_m": 14.2,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.08,
+    "staalspenning_karakteristisk_MPa": 8
+   }
+  },
+  {
+   "vegg": "Langveggene, følsomhet: jord i hvile bak muren opp til murtoppen +2,90",
+   "t_m": 0.3,
+   "trafikk_kPa": 0,
+   "H_m": 2.8,
+   "trykk_ved_gulv_kPa": 19.8,
+   "utkraget": {
+    "M_fot_kNm_m": 6.8,
+    "V_fot_kN_m": 14.1
+   },
+   "avstivet_i_toppen": {
+    "M_fot_kNm_m": 4.4,
+    "M_felt_kNm_m": 1.3,
+    "V_fot_kN_m": 13.3,
+    "reaksjon_topp_kN_m": 0.8
+   },
+   "kontroll_utkraget": {
+    "M_Ed_kNm_m": 9.2,
+    "As_nodvendig_mm2_m": 94,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.05,
+    "V_Ed_kN_m": 19.0,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.1,
+    "staalspenning_karakteristisk_MPa": 16
+   },
+   "kontroll_avstivet": {
+    "M_Ed_kNm_m": 5.9,
+    "As_nodvendig_mm2_m": 61,
+    "As_rissarmering_per_retning_og_side_mm2_m": 1911,
+    "utnyttelse_boyning": 0.03,
+    "V_Ed_kN_m": 18.0,
+    "V_Rd_c_kN_m": 185,
+    "utnyttelse_skjaer": 0.1,
+    "staalspenning_karakteristisk_MPa": 10
+   }
+  }
+ ],
+ "vekt": {
+  "_om": "Glidning ved +3,20 med tennene som valgt (vekt × 0,9, friksjon 0,46, mobilisering 0,5, med friksjonen under understøpingen, uten passiv motstand foran den siste tanna i basis) og oppdrift for plata 0,70 m, med vekten av deleveggene endret per variant. Lettvegger regnes uten vekt. «vekt_som_kan_fjernes_kN» er fra sliding() og gjelder hele karet før FS < 1,5 eller FSd < 1,0.",
+  "varianter": {
+   "alle veggene i betong (grunnlaget)": {
+    "endring_kN": 0,
+    "delevegger_i_betong_kN": 921,
+    "glidning_3_20": {
+     "q=10.5": {
+      "N_kN": 2417,
+      "FS_hvile": 1.7,
+      "FSd_hvile": 1.08,
+      "FS_med_passiv": 1.78,
+      "FSd_med_passiv": 1.15,
+      "vekt_som_kan_fjernes_kN": 404
+     },
+     "q=15": {
+      "N_kN": 2417,
+      "FS_hvile": 1.53,
+      "FSd_hvile": 0.96,
+      "FS_med_passiv": 1.6,
+      "FSd_med_passiv": 1.01,
+      "vekt_som_kan_fjernes_kN": -240
+     },
+     "q=20": {
+      "N_kN": 2417,
+      "FS_hvile": 1.37,
+      "FSd_hvile": 0.84,
+      "FS_med_passiv": 1.44,
+      "FSd_med_passiv": 0.89,
+      "vekt_som_kan_fjernes_kN": -955
+     },
+     "q=10.5, uten understøpingens vekt": {
+      "FS_hvile": 1.56,
+      "FSd_hvile": 1.0
+     }
+    },
+    "oppdrift_plate_0_70": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.71,
+     "dimensjonerende (+3.20), 2 etasjer": 0.8,
+     "øvre estimat (+3.35), 5 etasjer": 0.76,
+     "øvre estimat (+3.35), 2 etasjer": 0.85
+    }
+   },
+   "endeveggene på lagerblokkene som lettvegger (prisopsjon)": {
+    "endring_kN": -276,
+    "delevegger_i_betong_kN": 645,
+    "glidning_3_20": {
+     "q=10.5": {
+      "N_kN": 2169,
+      "FS_hvile": 1.61,
+      "FSd_hvile": 1.03,
+      "FS_med_passiv": 1.69,
+      "FSd_med_passiv": 1.08,
+      "vekt_som_kan_fjernes_kN": 128
+     },
+     "q=15": {
+      "N_kN": 2169,
+      "FS_hvile": 1.45,
+      "FSd_hvile": 0.9,
+      "FS_med_passiv": 1.52,
+      "FSd_med_passiv": 0.96,
+      "vekt_som_kan_fjernes_kN": -516
+     },
+     "q=20": {
+      "N_kN": 2169,
+      "FS_hvile": 1.3,
+      "FSd_hvile": 0.8,
+      "FS_med_passiv": 1.36,
+      "FSd_med_passiv": 0.84,
+      "vekt_som_kan_fjernes_kN": -1231
+     },
+     "q=10.5, uten understøpingens vekt": {
+      "FS_hvile": 1.47,
+      "FSd_hvile": 0.94
+     }
+    },
+    "oppdrift_plate_0_70": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.73,
+     "dimensjonerende (+3.20), 2 etasjer": 0.82,
+     "øvre estimat (+3.35), 5 etasjer": 0.77,
+     "øvre estimat (+3.35), 2 etasjer": 0.87
+    }
+   },
+   "bare veggene rundt heisen i betong": {
+    "endring_kN": -762,
+    "delevegger_i_betong_kN": 159,
+    "glidning_3_20": {
+     "q=10.5": {
+      "N_kN": 1731,
+      "FS_hvile": 1.45,
+      "FSd_hvile": 0.93,
+      "FS_med_passiv": 1.52,
+      "FSd_med_passiv": 0.97,
+      "vekt_som_kan_fjernes_kN": -358
+     },
+     "q=15": {
+      "N_kN": 1731,
+      "FS_hvile": 1.3,
+      "FSd_hvile": 0.82,
+      "FS_med_passiv": 1.36,
+      "FSd_med_passiv": 0.86,
+      "vekt_som_kan_fjernes_kN": -1002
+     },
+     "q=20": {
+      "N_kN": 1731,
+      "FS_hvile": 1.17,
+      "FSd_hvile": 0.72,
+      "FS_med_passiv": 1.23,
+      "FSd_med_passiv": 0.76,
+      "vekt_som_kan_fjernes_kN": -1717
+     },
+     "q=10.5, uten understøpingens vekt": {
+      "FS_hvile": 1.31,
+      "FSd_hvile": 0.84
+     }
+    },
+    "oppdrift_plate_0_70": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.76,
+     "dimensjonerende (+3.20), 2 etasjer": 0.85,
+     "øvre estimat (+3.35), 5 etasjer": 0.8,
+     "øvre estimat (+3.35), 2 etasjer": 0.91
+    }
+   }
+  },
+  "storste_vekt_som_kan_fjernes_kN": 404,
+  "tilsvarer_betongvegg_m2": 64.6,
+  "oppsummering": {
+   "a_konstruktivt_betong": {
+    "lengde_m": 9.1,
+    "areal_m2": 25.5,
+    "vekt_kN": 159,
+    "grunn": "bærer heissjakta i betong over"
+   },
+   "b_bare_vekt": {
+    "lengde_m": 43.54,
+    "areal_m2": 121.9,
+    "vekt_kN": 762
+   },
+   "margin_i_glidningen_kN": 404,
+   "margin_tilsvarer_vegg_m2": 64.6,
+   "margin_igjen_med_endeveggene_som_lettvegger_kN": 128,
+   "c_fritt_valg_av_veggtype_krever_ekstra_vekt_kN": 358,
+   "c_tilsvarer_betong_m3": 14.3
+  },
+  "krav": {
+   "FS": 1.5,
+   "FSd": 1.0,
+   "trafikk": "q=10.5"
+  }
+ },
+ "soyler_i_eller_ved_delevegg": [
+  {
+   "soyle": "C-4b",
+   "segment": 9,
+   "gruppe": "Vegg i akse C (v 4,4–19,3)",
+   "avstand_m": 0.16,
+   "kilde": "IFC"
+  },
+  {
+   "soyle": "C-4a",
+   "segment": 9,
+   "gruppe": "Vegg i akse C (v 4,4–19,3)",
+   "avstand_m": 0.01,
+   "kilde": "IFC"
+  },
+  {
+   "soyle": "C-6",
+   "segment": 8,
+   "gruppe": "Vegg i akse C (v 4,4–19,3)",
+   "avstand_m": 0.02,
+   "kilde": "IFC og Ole Mortens oppmåling"
+  },
+  {
+   "soyle": "C-7",
+   "segment": 7,
+   "gruppe": "Vegg i akse C (v 4,4–19,3)",
+   "avstand_m": 0.03,
+   "kilde": "IFC og Ole Mortens oppmåling"
+  },
+  {
+   "soyle": "C-8",
+   "segment": 7,
+   "gruppe": "Vegg i akse C (v 4,4–19,3)",
+   "avstand_m": 0.03,
+   "kilde": "IFC og Ole Mortens oppmåling"
+  },
+  {
+   "soyle": "E-3a",
+   "segment": 15,
+   "gruppe": "Sjakt i akse E–G",
+   "avstand_m": 0.35,
+   "kilde": "IFC"
+  }
+ ],
+ "alternativer_uten_ballast": {
+  "_om": "Vekten av deleveggene utenom veggene rundt heisen er tatt bort. Mengdene er det som kommer i tillegg til grunnlaget.",
+  "uten_ballastveggene": {
+   "FS": 1.45,
+   "FSd": 0.93,
+   "oppdrift": {
+    "dimensjonerende (+3.20), 5 etasjer": 0.76,
+    "dimensjonerende (+3.20), 2 etasjer": 0.85,
+    "øvre estimat (+3.35), 5 etasjer": 0.8,
+    "øvre estimat (+3.35), 2 etasjer": 0.91
+   }
+  },
+  "ballastveggene_i_dag": {
+   "areal_m2": 121.9,
+   "betong_m3": 30.5,
+   "armering_kg": 6096,
+   "forskaling_m2_vegg_tosidig": 121.9
+  },
+  "alternativer": {
+   "a_tykkere_plate_oppover": {
+    "nodvendig_m": 0.041,
+    "valgt_m": 0.05,
+    "plate_m": 0.75,
+    "gulv": 1.75,
+    "vekt_kN": 434,
+    "nodvendig_vekt_kN": 358,
+    "betong_m3": 17.4,
+    "armering_kg_monolittisk": 3474,
+    "armering_kg_som_paastop": 695,
+    "graving_m3": 0,
+    "graving_under_vann_m3": 0,
+    "gulv_heves_m": 0.05,
+    "FS": 1.59,
+    "FSd": 1.02,
+    "margin_kN": 76,
+    "oppdrift": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.73,
+     "dimensjonerende (+3.20), 2 etasjer": 0.82,
+     "øvre estimat (+3.35), 5 etasjer": 0.78,
+     "øvre estimat (+3.35), 2 etasjer": 0.87
+    }
+   },
+   "a2_tykkere_plate": {
+    "okning_m": 0.105,
+    "plate_m": 0.805,
+    "betong_m3": 36.6,
+    "armering_kg": 7323,
+    "graving_m3": 36.6,
+    "graving_under_vann_m3": 36.6,
+    "bunn_grop": 0.745,
+    "FS": 1.56,
+    "FSd": 1.0,
+    "oppdrift": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.74,
+     "dimensjonerende (+3.20), 2 etasjer": 0.82,
+     "øvre estimat (+3.35), 5 etasjer": 0.78,
+     "øvre estimat (+3.35), 2 etasjer": 0.87
+    }
+   },
+   "b_dypere_tenner": {
+    "dybde_m": 1.021,
+    "okning_m": 0.271,
+    "tannbunn": -0.171,
+    "betong_m3": 23.1,
+    "armering_kg": 4614,
+    "graving_m3": 23.1,
+    "graving_under_vann_m3": 23.1,
+    "FS": 1.56,
+    "FSd": 1.0,
+    "oppdrift": {
+     "dimensjonerende (+3.20), 5 etasjer": 0.74,
+     "dimensjonerende (+3.20), 2 etasjer": 0.83,
+     "øvre estimat (+3.35), 5 etasjer": 0.79,
+     "øvre estimat (+3.35), 2 etasjer": 0.88
+    }
+   },
+   "b_flere_tenner": {
+    "12": {
+     "FS_hvile": 1.45,
+     "FSd_hvile": 0.93,
+     "styrende": "blokk"
+    },
+    "14": {
+     "FS_hvile": 1.45,
+     "FSd_hvile": 0.93,
+     "styrende": "blokk"
+    }
+   },
+   "c_dypere_understoping": {
+    "ekstra_dybde_m": 2.3,
+    "bunn": -2.2,
+    "betong_m3": 23.5,
+    "graving_m3": 23.5,
+    "graving_under_vann_m3": 23.5,
+    "merknad": "Bare vekten av understøpingen regnes (som i sliding()). Glideplanet for blokken flyttes ikke. Overslag."
+   },
+   "d_vekt_et_annet_sted": {
+    "vekt_kN": 358,
+    "betong_m3": 14.3,
+    "merknad": "Samme vekt som (a), f.eks. benker, sokler eller fortykket gulv lokalt. Må være varig og merkes, som ballastveggene."
+   },
+   "e_reserveplasseringen": {
+    "plassering": "reserve: understøpingen og 7 tenner à 1,0 m til v 18,00 (bunn −0,15)",
+    "graving_tenner_ekstra_m3": -4.3,
+    "betong_tenner_ekstra_m3": -8.1,
+    "understoping_ekstra_m3": 2.6,
+    "graving_under_vann_m3": -1.7,
+    "FS": 1.55,
+    "FSd": 0.99,
+    "margin_kN": -27
+   }
+  },
+  "psi0_1_reserveplasseringen_15_kPa": {
+   "alle veggene i betong": {
+    "FS": 1.61,
+    "FSd": 1.01,
+    "margin_kN": 55
+   },
+   "endeveggene som lettvegger": {
+    "FS": 1.53,
+    "FSd": 0.96,
+    "margin_kN": -220
+   },
+   "uten vektveggene": {
+    "FS": 1.4,
+    "FSd": 0.88,
+    "margin_kN": -707
+   }
+  }
+ }
+}

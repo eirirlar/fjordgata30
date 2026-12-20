@@ -41,6 +41,10 @@ Tall gjentas ikke her. Planen peker til dokumentet der tallet står.
 
 **[F]** Fagoversikten til rammesøknaden krysser av «Ja» for uavhengig kontroll på geoteknikk, med «?» som utførende (`bakgrunn/kjeller/2026-01-23_oversikt_fag_og_ansvarlige.md`).
 
+**[F]** Rammetillatelsen 17.12.2026 sier at bygget ligger innenfor aktsomhetsområde for kvikkleireskred. Kommunen legger Rambølls notat om flom- og skredfare (05.07.2023) til grunn og skriver: «Det forutsettes at anbefalingene fra notatet følges og nødvendig detaljprosjektering og andre tiltak belegges med ansvar.» (`bakgrunn/2026-12-17_rammetillatelse_minilager.md`). Notatet vurderer ikke leire eller kvikkleire (`bakgrunn/2023-07-05_notat_skred_flomfare.txt`). Lagt til 2026-12-18.
+
+**[V]** Forutsetningen betyr at geoteknikken må ha et ansvarlig foretak før igangsetting. Om leira er kvikk eller sprø, må grunnundersøkelsen svare på.
+
 ## 2. Hva geoteknikeren må levere
 
 **[F]** Kontrollen av prosjekteringen begrenses etter § 14-2 bokstav c til «kontroll av at det er gjort kvalifisert undersøkelse for å bestemme geoteknisk kategori og fastsettelse av pålitelighetsklasse».

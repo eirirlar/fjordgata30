@@ -3,14 +3,17 @@
   "tegningsdato": {
     "v": {
       "standard": "2026-12-03",
+      "K-100": "2026-12-20",
       "K-102": "2026-12-04",
       "K-104": "2026-12-10",
       "K-200": "2026-12-11",
       "K-201": "2026-12-11",
       "K-300": "2026-12-11",
-      "K-303": "2026-12-10",
+      "K-303": "2026-12-20",
       "K-304": "2026-12-11",
-      "K-305": "2026-12-11"
+      "K-103": "2026-12-20",
+      "K-302": "2026-12-20",
+      "K-305": "2026-12-20"
     },
     "kilde": "Datoen i tittelfeltet per tegning, som tegningene sist ble utgitt med. Endres her når en tegning revideres, så tegningen kan lages på nytt likt (scripts/build_figures.py). --date overstyrer."
   },
@@ -25,7 +28,7 @@
     "kilde": "E-16 Plan -1. etasje planlagt (SAAHA, 14.08.2026), 1:100. Aksene er lest av vektor-PDF-en (green.py, 2026-12-03)."
   },
   "delevegger": {
-    "kilde": "E-16 (vektor-PDF): svarte vegger på 0,20 m inne i kjelleren (AN53)",
+    "kilde": "E-16 (vektor-PDF): svarte vegger på 0,20 m inne i kjelleren (AN53). Rollene (bærende rundt heisen, ballast ellers) står i beregninger/delevegger.json, som viser til segmentene med nummer (0 = første). Segment 17, veggen mellom heis og trapp (u 2,85–5,44, v 9,48–9,68), manglet og er lagt til 2026-12-19, lest av underlaget e16_side2.png (mørke piksler langs u 3,5–4,8 og v 9,55–9,58).",
     "uv": [
       [
         [
@@ -195,6 +198,16 @@
         [
           21.79,
           23.92
+        ]
+      ],
+      [
+        [
+          2.85,
+          5.44
+        ],
+        [
+          9.48,
+          9.68
         ]
       ]
     ]
@@ -387,7 +400,7 @@
     "kilde": "AN1: underkant bjelker og dragere under 1. etasje ca. +4,10. Dragerne er tegnet som 0,40 m høye under etasjeskillet (+4,50)."
   },
   "kanalfundament": {
-    "kilde": "Plate i landkaret som binder vangene sammen (notat_fundamenter_kanal.md, AN86, revidert 2026-12-10). Tykkelsen på plata og kantbjelken står i beregninger/fundamenter_kanal.json og leses derfra. Snittet går på tvers av vangene midt i landkaret (v ≈ 27). Vangen er D fra IFC (AN59, vanger_ifc.json): 1,34 m bred og 1,0 m tykk, underkant +0,59 ved muren og −0,30 ved kanalen, topp +1,60 og +0,70, interpolert til v ≈ 27. Avstanden er lastbredden for D (K14). Søylen står 0,25 m fra kanten, 0,4 m bred (K14, AN84). Terrenget ca. +0,35 ved v ≈ 27 og ca. −0,18 ved kanalkanten v 32,2 (skraaning.json).",
+    "kilde": "Plate i landkaret som binder vangene sammen (notat_fundamenter_kanal.md, AN86, revidert 2026-12-10). Tykkelsen på plata og kantbjelken står i beregninger/fundamenter_kanal.json og leses derfra. Snittet går på tvers av vangene midt i landkaret (v ≈ 27). Vangen er D fra IFC (AN59, vanger_ifc.json): 1,34 m bred og 1,0 m tykk, underkant +0,59 ved muren og −0,30 ved kanalen, topp +1,60 og +0,70, interpolert til v ≈ 27. Avstanden er lastbredden for D (K14). Søylen står 0,25 m fra kanten, 0,4 m bred (K14, AN84). Terrenget ca. +0,35 ved v ≈ 27 og ca. −0,18 ved kanalkanten v 32,2 (skraaning.json). Bunnen foran kanten faller ca. 0,3 m per m (kant_fall, skraaning.json: −0,18 ved v 32,2 til −1,14 ved v 35,4). Middel spring lavvann −1,31 (Kartverket, K129). Dybden på kantbjelken står i fundamenter_kanal.json, og plastringen i skraaning.json (kanalkant.plastring.valgt), revidert 2026-12-19 etter stabiliteten ved kanalkanten.",
     "vange_bredde": 1.34,
     "vange_uk": 0.15,
     "vange_topp": 1.15,
@@ -395,7 +408,9 @@
     "soyle_fra_kant": 0.25,
     "soyle_bredde": 0.4,
     "terreng": 0.35,
-    "kant_terreng": -0.18
+    "kant_terreng": -0.18,
+    "kant_fall": 0.3,
+    "middel_spring_lavvann": -1.31
   },
   "soyle_id": {
     "kilde": "IFC «eksisterende» (SAAHA 2023), søyler i −1. etasje innenfor den nye kjelleren (v < 20, og utvidelsen i E–G til v ≈ 23,9). ID = nærmeste akse for søylerekka og nærmeste tverrakse, med a/b/c der flere står ved samme tverrakse (fra Fjordgata mot elva). Søyler som ikke er i IFC, får ID N1, N2 … på stedet. Kryssjekket mot E-9 og E-16: de runde søylene der er B-4b, B-4c, B-5, B-6, E-4a/b, F-4a og F-6. T197.43. Rev. A 2026-12-04: Ole Mortens oppmåling (bakgrunn/kjeller/2026-12-04_ole_morten_soyleoppmaling_e16.md) gir 4 søyler i hver rekke B–F mellom murlinja og Fjordgata. Søylene som bare finnes i oppmålingen, har u fra oppmålingen (målt fra langveggen på A-siden, AN67) og v = 19,1 minus målet langs bygget. Tverrakse 9 = innerste rad mot Fjordgata.",
@@ -728,15 +743,23 @@
     ]
   },
   "tenner": {
-    "antall": 11,
+    "antall": 10,
     "bredde_m": 0.5,
-    "under_bunn_grop_m": 0.5,
+    "under_bunn_grop_m": 0.75,
     "u": [
       0.3,
       17.35
     ],
-    "v_forste": 0.7,
-    "v_siste": 19.2,
+    "v_forste": 1.935,
+    "v_siste": 18.0,
+    "forste_nokkel": {
+      "v": [
+        -0.15,
+        0.45
+      ],
+      "bunn": 0.1,
+      "kilde": "Understøpingen av sydveggen ført til bunnen av tennene (+0,10 fra 2026-12-20, før +0,35) er den første nøkkelen (B15, forslag 2). Bredden er minst 0,6 m, i flukt med innsiden av veggen (notat_natursteinsmur.md, avsnittet «Understøpingen av sydveggen og langveggene»)."
+    },
     "plate_t": 0.7,
     "xps_t": 0.05,
     "renseskikt_t": 0.1,
@@ -745,7 +768,7 @@
       "antall": 8,
       "under_bunn_grop_m": 1.0
     },
-    "kilde": "notat_glidning.md (avsnittet «Avstanden mellom tennene», rettet 2026-12-06): 11 tenner à 0,5 m under bunn grop, ca. 1,9 m senteravstand, tvers over plata (u 0,30–17,35) fra veggen mot Fjordgata til veggen mot muren. Alternativ: 8 tenner à 1,0 m. Oppbygging fra P-01 og notat_xps.md: plate 0,70 m rett på 50 mm XPS uten PE-folie, renseskikt 0,10 m, ingen membran. Første og siste tann ligger rett innenfor veggene (senter 0,25 m fra veggen). Revidert 2026-12-06 (byggherren): sagtenner, loddrett side mot kanalen, 45° side mot Fjordgata og spiss nederst. Bredden under plata er 0,65 m (høyden fra underkant plate til spissen), 0,5 m ved bunn grop og ca. 0,625 m midt i XPS-laget. I praksis får spissen en liten avrunding eller flat bunn, som ikke er tegnet. Endret 2026-12-06 (byggherren, etter vurderingen av tannformer): tann A, rektangulær 0,5 m med loddrette sider og bunn på +0,35. Alternativ B (sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata) hvis grøfta ikke står.",
+    "kilde": "notat_glidning.md (avsnittet «Avstanden mellom tennene», rettet 2026-12-06): 11 tenner à 0,5 m under bunn grop, ca. 1,9 m senteravstand, tvers over plata (u 0,30–17,35) fra veggen mot Fjordgata til veggen mot muren. Alternativ: 8 tenner à 1,0 m. Oppbygging fra P-01 og notat_xps.md: plate 0,70 m rett på 50 mm XPS uten PE-folie, renseskikt 0,10 m, ingen membran. Første og siste tann ligger rett innenfor veggene (senter 0,25 m fra veggen). Revidert 2026-12-06 (byggherren): sagtenner, loddrett side mot kanalen, 45° side mot Fjordgata og spiss nederst. Bredden under plata er 0,65 m (høyden fra underkant plate til spissen), 0,5 m ved bunn grop og ca. 0,625 m midt i XPS-laget. I praksis får spissen en liten avrunding eller flat bunn, som ikke er tegnet. Endret 2026-12-06 (byggherren, etter vurderingen av tannformer): tann A, rektangulær 0,5 m med loddrette sider og bunn på +0,35. Alternativ B (sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata) hvis grøfta ikke står. Endret 2026-12-19 (tennene ved veggene, B15): understøpingen av sydveggen til +0,35 er den første nøkkelen, og den egne tanna rett innenfor sydveggen faller bort. Den siste tanna er flyttet fra v 19,20 til v 18,00, så grøfta ikke går under foten av tverrmuren og den passive bruddkilen foran den får plass. Ti tenner fra v 1,935 til v 18,00, senteravstand ca. 1,79 m, også fra understøpingen (senter v 0,15) til den første. Glidningen: notat_glidning.md, avsnittet «Tennene ved veggene» (FS 1,61, FSd 1,11 ved +3,20 uten passiv motstand foran den siste tanna, revidert etter kontrollen 2026-12-19). Endret 2026-12-20 etter kontrollen av trafikklasten: tennene går 0,75 m under bunn grop, til +0,10, og understøpingen av sydveggen like dypt. Med γQ 1,3 på trafikken gir det FSd 1,08 ved +3,20, mot 1,01 med 0,5 m (notat_glidning.md, avsnittet «Trafikklasten fra Fjordgata»).",
     "form": "rektangulær",
     "bredde_ved_xps_m": 0.5
   }

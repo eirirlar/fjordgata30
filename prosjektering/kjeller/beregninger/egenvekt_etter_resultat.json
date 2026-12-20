@@ -39,7 +39,7 @@
   {
    "post": "Karet: delevegger V-03",
    "tonn": {
-    "kjeller": 89.8
+    "kjeller": 93.9
    }
   },
   {
@@ -49,9 +49,9 @@
    }
   },
   {
-   "post": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+   "post": "Trappegangen mot nordøst (utstøping, karplate, vegger, platå og trapper)",
    "tonn": {
-    "landkar": 121.1
+    "landkar": 80.7
    }
   },
   {
@@ -63,7 +63,7 @@
   {
    "post": "Plate i landkaret med kantbjelke mot kanalen (fundamentene mot kanalen)",
    "tonn": {
-    "landkar": 112.2
+    "landkar": 123.2
    }
   },
   {
@@ -116,24 +116,24 @@
   }
  ],
  "etter_tonn": {
-  "kjeller": 1322.4,
-  "landkar": 648.3
+  "kjeller": 1326.5,
+  "landkar": 618.9
  },
  "endring_tonn": {
-  "kjeller": 1122.3,
-  "landkar": 341.0
+  "kjeller": 1126.4,
+  "landkar": 311.6
  },
  "for_kPa": {
   "kjeller": 5.7,
   "landkar": 14.1
  },
  "etter_kPa": {
-  "kjeller": 37.3,
-  "landkar": 29.8
+  "kjeller": 37.5,
+  "landkar": 28.5
  },
  "endring_kPa": {
-  "kjeller": 31.7,
-  "landkar": 15.7
+  "kjeller": 31.8,
+  "landkar": 14.3
  },
  "_merknad": "Uten laftveggene (de står på langveggene, uendret) og uten de uavklarte skivene ved labankene. Massene som graves ut, er ikke med; de ligger i terrenget i stabilitetsmodellen."
 }

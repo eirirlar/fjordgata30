@@ -98,14 +98,14 @@ Forutsetningen er at tennene står tett nok til at jorda mellom dem følger med,
 
 Ved fallende tidevann med 0,5 m etterslep gir 11 × 0,5 m FS 1,64 (1,15) / 1,34 (0,94) med vekt × 0,9. Den passive motstanden per tann er bare ca. 225–440 kN ved +3,20, fordi plata gir lite overlagring når oppdriften tar det meste av vekten.
 
-**Krav som er brukt** (antatt, RIB fastsetter): FS ≥ 1,5 karakteristisk og FSd ≥ 1,0. Vekten regnes med faktor 0,9 og 10 kPa trafikk samtidig med +3,20. +3,20 er allerede over 200-årsflommen med klimapåslag (+2,80). 20 kPa samtidig er tatt med som følsomhet.
+**Krav som er brukt:** FS ≥ 1,5 karakteristisk og FSd ≥ 1,0. Vekten regnes med faktor 0,9. +3,20 er allerede over 200-årsflommen med klimapåslag (+2,80). Trafikken var 10 kPa samtidig med +3,20, med 20 kPa som følsomhet. **Fastsatt 2026-12-20:** 10,5 kPa samtidig med +3,20 og 15 kPa samtidig med +2,76 (avsnittet «Trafikklasten fra Fjordgata»).
 
 **Vurdering:**
 - **Fem eller åtte tenner på 0,5 m holder ikke.** Med vekt × 0,9 er FSd 0,81–0,98, og mekanisme (b) styrer, altså at plata glir over jorda mellom tennene.
-- **Elleve tenner på 0,5 m med ca. 1,9 m avstand** oppfyller kravet: FS 1,54 og FSd 1,06 ved +3,20, og 1,64 og 1,15 ved fallende tidevann. Blokken styrer, så den antatte mobiliseringen betyr ikke noe. Avstanden er under 3–4 ganger dybden. Marginen er liten.
-- **Åtte tenner på 1,0 m** gir mer margin: FS 1,79 og FSd 1,23, og FSd 0,99 med 20 kPa trafikk samtidig med +3,20. De graves ned til ca. −0,15, under middelvann, og gravingen for tennene blir ca. 68 m³ mot ca. 47 m³.
+- **Elleve tenner på 0,5 m med ca. 1,9 m avstand** oppfyller kravet: FS 1,54 og FSd 1,06 ved +3,20, og 1,64 og 1,15 ved fallende tidevann. Blokken styrer, så den antatte mobiliseringen betyr ikke noe. Avstanden er under 3–4 ganger dybden. Marginen er liten. **Revidert 2026-12-19:** blokken regnes nå bare mellom tennene, og tallene ligger ca. 3 % for høyt. Gjeldende plassering og tall står i avsnittet «Tennene ved veggene».
+- **Åtte tenner på 1,0 m** gir mer margin: FS 1,79 og FSd 1,23, og FSd 0,99 med 20 kPa trafikk samtidig med +3,20. De graves ned til ca. −0,15, under middelvann, og gravingen for tennene blir ca. 68 m³ mot ca. 47 m³. **Revidert 2026-12-19:** med den nye plasseringen er reserven understøpingen til −0,15 og sju tenner à 1,0 m: FS 1,81 (1,24), og FSd 1,00 med 20 kPa (avsnittet «Tennene ved veggene»).
 - **Flere tenner hjelper ikke** når blokken styrer. Da må tennene gå dypere.
-- **Anbefaling:** grunnlaget får elleve tenner på 0,5 m med ca. 1,9 m avstand, ned til ca. +0,35. **Tannform A, rektangulær 0,5 m,** er valgt (byggherren, 2026-12-06, avsnittet «Tannform»). Alternativ B, sagtann med bunn 0,3 m og 1:1 mot Fjordgata, brukes hvis grøfta ikke står. Krever RIB 20 kPa trafikk samtidig med +3,20, blir det åtte tenner på 1,0 m. Blir bygget vesentlig lettere enn opptalt, for eksempel uten 3.–5. etasje, må glidningen regnes på nytt.
+- **Anbefaling:** grunnlaget får elleve tenner på 0,5 m med ca. 1,9 m avstand, ned til ca. +0,35 (endret 2026-12-19 til ti tenner og understøpingen som første nøkkel, og 2026-12-20 til 0,75 m, bunn +0,10, avsnittet «Tennene ved veggene»). **Tannform A, rektangulær 0,5 m,** er valgt (byggherren, 2026-12-06, avsnittet «Tannform»). Alternativ B, sagtann med bunn 0,3 m og 1:1 mot Fjordgata, brukes hvis grøfta ikke står. Trafikklasten er fastsatt 2026-12-20 (avsnittet «Trafikklasten fra Fjordgata»). Blir bygget vesentlig lettere enn opptalt, for eksempel uten 3.–5. etasje, må glidningen regnes på nytt.
 
 ## Tannform (2026-12-06)
 
@@ -122,22 +122,22 @@ Ved fallende tidevann med 0,5 m etterslep gir 11 × 0,5 m FS 1,64 (1,15) / 1,34 
 - Den passive motstanden mot siden som vender mot kanalen, regnes med Coulomb, og vinkelen regnes ut fra formen. En skrå side mot kanalen gir også en kraft som løfter plata. Den kan ikke bli større enn normalkraften.
 - **Løft:** når plata løftes, har jorda rundt tannen bare sin egen neddykkede tyngde. Loddrette sider gir friksjon. Skrå sider slipper.
 
-Alle har bunnen på +0,35, og det er elleve tenner:
+Alle har bunnen 0,75 m under bunn grop (+0,10, fra 2026-12-20, før +0,35). Tabellen gjelder plasseringen i avsnittet «Tennene ved veggene», med ti tenner og understøpingen av sydveggen som første nøkkel, uten passiv motstand foran den siste tanna, og med γQ 1,3 på trafikken i FSd. Den gjeldende kombinasjonen (10,5 kPa) gir 1,70 (1,08). Før 2026-12-20 sto det her FS 1,61 (1,11), betong 55 m³ og graving 43 m³ for A, med 0,5 m og uten γQ.
 
 | Form | Glidning +3,20, FS (FSd), 10 / 20 kPa | Løft fra skrå side ved arbeidslast | Holder mot løft | Betong | Graving under bunn grop | Bredde ved XPS | Utførelse |
 |---|---|---|---|---|---|---|---|
-| **A. Rektangulær 0,5 m, loddrette sider** | **1,54 (1,06) / 1,23 (0,84)** | 0 | 68 kN | **61 m³** | 47 m³ | **0,50 m** | to loddrette sider, står bare kort tid i tørr masse |
-| B. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata | 1,54 (1,06) / 1,23 (0,84) | 0 | 34 kN | 76 m³ | 52 m³ | 0,92 m | én loddrett side, den skrå står i tørr masse |
-| C. Sagtann, bunn 0,3 m, loddrett mot kanalen, 60° mot Fjordgata | 1,54 (1,06) / 1,23 (0,84) | 0 | 34 kN | 59 m³ | **42 m³** | 0,66 m | den skrå siden står omtrent som en loddrett |
-| D. Trapes, bunn 0,3 m, 1:1 på begge sider | 1,54 (1,06) / 1,23 (0,84) | **59 % av N** | 0 | 116 m³ | 75 m³ | 1,55 m | ingen loddrette sider, står best |
-| E. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1,5 mot Fjordgata | 1,54 (1,06) / 1,23 (0,84) | 0 | 34 kN | 96 m³ | 63 m³ | 1,24 m | den skrå siden står under vann, den loddrette ikke |
+| **A. Rektangulær 0,5 m, loddrette sider** | **1,72 (1,10) / 1,37 (0,84)** | 0 | 140 kN | **77 m³** | 64 m³ | **0,50 m** | to loddrette sider, står bare kort tid i tørr masse |
+| B. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1 mot Fjordgata | 1,72 (1,10) / 1,37 (0,84) | 0 | 70 kN | 115 m³ | 86 m³ | 1,18 m | én loddrett side, den skrå står i tørr masse |
+| C. Sagtann, bunn 0,3 m, loddrett mot kanalen, 60° mot Fjordgata | 1,72 (1,10) / 1,37 (0,84) | 0 | 70 kN | 86 m³ | 66 m³ | 0,81 m | den skrå siden står omtrent som en loddrett |
+| D. Trapes, bunn 0,3 m, 1:1 på begge sider | 1,72 (1,10) / 1,37 (0,84) | **63 % av N** | 0 | 184 m³ | 134 m³ | 2,05 m | ingen loddrette sider, står best |
+| E. Sagtann, bunn 0,3 m, loddrett mot kanalen, 1:1,5 mot Fjordgata | 1,72 (1,10) / 1,37 (0,84) | 0 | 70 kN | 150 m³ | 110 m³ | 1,61 m | den skrå siden står under vann, den loddrette ikke |
 
-Ved fallende tidevann (0,5 m etterslep) er FS 1,64 (1,15) for alle formene. Vanntrykket mot plata ved +3,35 er 8 160 kN. Tennene holder høyst 0,8 % av det mot løft.
+Ved fallende tidevann (0,5 m etterslep) er FS 1,76 (1,16) for alle formene. Vanntrykket mot plata ved +3,35 er 8 160 kN. Tennene holder høyst 1,7 % av det mot løft.
 
 **Vurdering:**
 - **Glidningen er lik for alle formene.** Blokken gjennom bunnen av tennene styrer, og den avhenger bare av dybden. Formen kan velges etter utførelse og volum.
 - **Løft:** ingen form holder karet nede (under 1 % av vanntrykket). Det er vekten som gjør det (utnyttelse høyst 0,87, `notat_fundamentering.md`). Men en skrå side mot kanalen (D) overfører glidekraften som løft. Ved arbeidslast ved +3,20 tar den ca. 59 % av normalkraften bort fra kontakten under plata. Den bør derfor ikke brukes, selv om den står best i grøfta.
-- **Den loddrette siden mot kanalen** må graves i tørr masse i alle de anbefalte formene. Det krever at grunnvannet i gropa ved lavvann ligger under +0,35. Det er ikke kjent (oppgaven om permeabilitet). Gjør det ikke det, må grøfta støttes, for eksempel med en stålplate mot kanalsiden som blir stående.
+- **Den loddrette siden mot kanalen** må graves i tørr masse i alle de anbefalte formene. Det krever at grunnvannet i gropa ved lavvann ligger under bunnen av grøfta (+0,10 fra 2026-12-20). Modellen for grunnvannet gir 52–72 % av tiden med 0,2 m margin i vanlig vær (`grunnvann_resultat.json`). Gjør det ikke det, må grøfta støttes, for eksempel med en stålplate mot kanalsiden som blir stående.
 - **A, rektangulær 0,5 m,** er den enkleste: vanlig skuff, minst betong og minst XPS som faller bort. Den har to loddrette sider, som raser lettere.
 - **B, sagtann med 1:1 mot Fjordgata,** har bare én loddrett side, og grøfta står bedre. Den har ca. 15 m³ mer betong enn A og tar ca. 0,4 m mer av XPS-en per tann.
 - **C** sparer litt graving, men den skrå siden står omtrent som en loddrett. Den gir ingen fordel i utførelsen.
@@ -145,17 +145,110 @@ Ved fallende tidevann (0,5 m etterslep) er FS 1,64 (1,15) for alle formene. Vann
 
 **Anbefaling:** A, rektangulær 0,5 m, med B, sagtann med bunn 0,3 m og 1:1 mot Fjordgata, som alternativ hvis entreprenøren mener grøfta ikke står. De gir samme sikkerhet. I B må den loddrette siden vende mot kanalen, og det må stå tydelig på tegningene. **Byggherren valgte A 2026-12-06.** Grunnlaget er rettet.
 
+## Tennene ved veggene (2026-12-19, revidert 2026-12-20)
+
+**Revidert 2026-12-20:** lastfaktoren γQ 1,3 på trafikken er lagt inn i den dimensjonerende kontrollen (N200 205.6, kontrollen 2026-12-20). Med tenner på 0,5 m ga det FSd 1,01 ved +3,20 og bare ca. 61 kN vekt som kan tas bort. Tennene og understøpingen av sydveggen er derfor ført 0,25 m dypere, til **+0,10** (avsnittet «Trafikklasten fra Fjordgata», «Alternativer og valg»).
+
+**Spørsmålet:** foten av murene er estimert (`notat_natursteinsmur.md`, AN81–AN83). Den første tanna lå rett innenfor sydveggen, under understøpingen. Den siste lå rett innenfor tverrmuren og kunne gå under foten. Tennene møter langveggene under bunnen av gropa. Skal tennene flyttes eller endres der (B15, forslag 1–3)?
+
+**Svar først:**
+- **Forslag 2 er valgt:** understøpingen av sydveggen føres ned til bunnen av tennene (+0,10) og blir den første nøkkelen. Den egne tanna rett innenfor sydveggen faller bort. Understøpingen tar jordtrykket fra Fjordgata ned til +0,10 og skyver på plata. Trykk er det eneste den må overføre.
+- **Forslag 1 er valgt, med litt større avstand:** den siste tanna flyttes fra v 19,20 til **v 18,00**, ca. 1,2 m fra tverrmuren. Grøfta ligger 0,9 m fra foten, og linja 1:1,5 fra foten krever 0,44–0,73 m.
+- **Forslag 3 er valgt:** der tennene møter langveggene, understøpes én seksjon (1,0 m) ned til +0,10 før grøfta graves. Det gjelder 20 steder, ca. 8 m³ (`notat_natursteinsmur.md`, G-02).
+- **Ti tenner à 0,75 m** (bunn +0,10) fra v 1,935 til v 18,00, med ca. 1,79 m senteravstand. Det er 2,4 ganger dybden, innenfor 3–4.
+- **Glidningen holder med margin**, uten passiv motstand foran den siste tanna og med γQ på trafikken: **FS 1,70 og FSd 1,08** ved +3,20 med 10,5 kPa. Ved +2,76 med 15 kPa er FS 1,92 og FSd 1,21.
+- **Vekt som kan fjernes:** ca. **404 kN** (41 t) karakteristisk egenvekt kan tas bort fra karet før kravet brytes.
+
+**Metoden** (`sliding` i `scripts/kjeller_beregninger.py`, inndata `tenner.plasseringer` i `beregninger/inndata.json`, resultatet under `tenner_plassert` i `beregninger/resultat.json`):
+- **Blokken** går bare fra den første nøkkelen til nordsiden av den siste tanna. Plata utenfor, altså stripa mot tverrmuren og utvidelsen i E–G (23,5 m²), glir på friksjonen under plata (0,46).
+- **Understøpingen som første nøkkel** står med foten på samme glideplan som blokken. Vekten av den og tørrmuren over den (bredde 0,6 m, mur 0,34 m, `understoping.json`, AN87) gir friksjon tan φ. Vekten regnes med faktor 0,9, og vanntrykket under foten trekkes fra. Byggelasten på muren er ikke med. Ved +3,20 gir den ca. 215 kN.
+- **Passiv motstand foran den siste tanna** regnes ikke i basis. Den er oppgitt som tillegg, med halv mobilisering, og redusert i forhold til hvor stor del av bruddkilen som får plass foran muren (AN90).
+- **Dimensjonerende kontroll:** γM 1,25 på tan φ, i jordtrykket i hvile og i friksjonen, og γQ 1,3 på trafikken (fra 2026-12-20). Krav FS ≥ 1,5 og FSd ≥ 1,0.
+- **Vekt som kan fjernes:** den karakteristiske vekten som kan tas bort før FS < 1,5 eller FSd < 1,0, med faktor 0,9.
+
+**Resultat, FS (FSd) i hvile,** vekt opptalt uten flyttbare × 0,9. Basis er uten passiv motstand foran den siste tanna:
+
+| Plassering | +3,20 med 10,5 kPa | Fallende tidevann, 10,5 kPa | +2,76 med 15 kPa | +3,20 med 15 kPa (ψ0 = 1,0) | Vekt som kan fjernes |
+|---|---|---|---|---|---|
+| Før: 11 tenner à 0,5 m, v 0,70–19,20 | 1,50 (0,95) | 1,60 (1,05) | 1,78 (1,12) | 1,34 (0,84) | under kravet |
+| Understøpingen og 10 tenner à 0,5 m (valgt til 2026-12-20) | 1,59 (1,01) | 1,67 (1,10) | 1,87 (1,17) | 1,43 (0,89) | 61 kN |
+| Understøpingen og 10 tenner à 0,6 m (bunn +0,25) | 1,64 (1,04) | 1,70 (1,12) | 1,89 (1,19) | 1,47 (0,92) | 199 kN |
+| **Understøpingen og 10 tenner à 0,75 m (bunn +0,10), valgt** | **1,70 (1,08)** | 1,74 (1,14) | **1,92 (1,21)** | 1,53 (0,96) | **404 kN** |
+| Valgt plassering uten understøpingens vekt | 1,56 (1,00) | 1,62 (1,06) | 1,79 (1,13) | 1,40 (0,88) | under kravet |
+| Understøpingen og 7 tenner à 1,0 m (bunn −0,15) | 1,78 (1,14) | 1,79 (1,18) | 1,96 (1,24) | 1,61 (1,01) | 735 kN |
+
+- *Faktum:* den valgte plasseringen har FSd 1,15 ved +3,20 med det passive tillegget. Basis regner ikke med det.
+- *Vurdering:* margin kommer fra dybden og understøpingen. Uten vekten av understøpingen er FSd 1,00. Den hviler på at understøpingen går til +0,10 og er minst 0,6 m bred (G-02, K-305), og på at muren er minst 0,34 m tykk. **Forbehold:** uten vekten av understøpingen er FSd 1,00, uten margin. Understøpingen må derfor faktisk nå +0,10 i hver seksjon. Kontrollplanen for geoteknikk (`bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`) må få et punkt om det (bunnkote og kontakt i hver seksjon), og om at hver lengde i bermfasen graves og støpes i ett tørt vindu (`notat_natursteinsmur.md`). Planen er ikke endret her.
+- *Vurdering:* v 18,00 og v 18,20 gir det samme i basis. v 18,00 er valgt fordi grøfta ligger lenger fra foten av tverrmuren.
+- *Reserve som ikke er regnet med:* byggelasten på sydveggen, natursteinsmuren og sidefriksjonen mot langveggene.
+
+**Tverrmuren** (`beregninger/understoping_resultat.json`, `tenner_ved_veggene`): grøfta til +0,10 ligger 0,9 m fra foten når foten stikker 0,3 m inn. Med en linje 1:1,5 fra kanten av foten trengs 0,44–0,73 m (foten +0,39–0,59). Grøfta går altså ikke under foten.
+
+**Langveggene:** der foten ligger over +0,10, understøpes én seksjon på 1,0 m ned til +0,10, sentrert på tanna. Det gjøres sammen med understøpingen av veggen, før grøfta graves. Det gjelder alle 20 steder, til sammen ca. 8 m³ (7,9–8,9).
+
+**Endret i grunnlaget:** `tegninger_grunnlag.json` (`tenner`), K-103, K-305 og K-400–K-402, P-01, G-02, T-01, mengdene, `oppdrift_tykkelse.json`, `tannformer.json`, `xps.json` og `murfot.json`.
+
+## Trafikklasten fra Fjordgata (2026-12-20)
+
+**Spørsmålet:** grunnlaget regnet 10 kPa trafikk samtidig med +3,20, og 20 kPa som følsomhet, uten kilde (AN73). Hvilken last gjelder, og hvordan kombineres den med den dimensjonerende vannstanden?
+
+**Svar først:**
+- **Lasten:** 15 kPa jevnt fordelt, karakteristisk, med γQ 1,3 (N200 205.6, K175). Gang- og sykkelveger har 10 kPa. N200 gjelder geoteknisk prosjektering av veg. Her er den brukt som analogi for jordtrykket mot hele karet fra gata (AN112). Lokale hjullaster inntil fasaden er dekket av 20 kPa i understøpingen og V-01.
+- **Kombinasjonen:**
+  - +3,20 er den dominerende lasten, og trafikken er følgelast med ψ0 = 0,7, altså **10,5 kPa**, med γQ 1,3 i FSd (AN113).
+  - Med trafikken som dominerende last (15 kPa × 1,3) regnes vannstanden med 50 års returperiode i 2100, **+2,76**.
+- **Løsningen er endret:** med γQ ga tenner på 0,5 m FSd 1,01 og nesten ingen margin for vekt. Tennene og understøpingen av sydveggen går nå til +0,10 (0,75 m under bunn grop). Det gir FSd 1,08 og 1,21 i de to kombinasjonene.
+- **Byggefasen:** understøpingen, bermen, toppkraften, forbauingen og stiverne er regnet med 20 kPa (AN112).
+
+**Kildene:**
+- *N200 Vegbygging (2018), 205.6:* «en jevnt fordelt karakteristisk last på 15 kPa over hele vegbredden», «10 kPa for gang- og sykkelveger» og «γQ = 1,3». Den gjelder all vegtrafikk, også tunge kjøretøy, busser og varelevering.
+- *N400 Bruprosjektering (2015):*
+  - Jordtrykket bestemmes etter NS-EN 1997-1 og V220 (5.2.4).
+  - Anleggstrafikk får 20 % dynamisk tillegg på kjøretøyets totallast (5.3.2).
+  - Karakteristisk naturlast har 50 års returperiode, og unormale naturlaster regnes som ulykkeslaster (5.4.1).
+  - I ulykkessituasjon er ψ2 = 0,5 for trafikk bare hvis lasten avhenger av trafikken, ellers 0 (6.3.6).
+  - For trafikk i ofte forekommende kombinasjon er ψ1 = 0,7 (7.7.1).
+- *Prosjektets slutning, ikke kontrollert mot kilden:* ψ0 = 0,7. Avskriften av N400 oppgir bare ψ1 = 0,7. At ψ0 ikke er mindre enn ψ1, er prosjektets slutning fra hvordan kombinasjonsfaktorene er ordnet, og står ikke i avskriften. Verdien må leses i tabell NA.A2.1 i NS-EN 1990 med nasjonalt tillegg. Den er betalt og ikke lest. For trafikkarealer i bygg (tabell NA.A1.1) er ψ0 trolig også 0,7, men det er heller ikke kontrollert. V220 og nyere utgaver av N200 og N400 ligger bak innlogging og er ikke lest.
+
+**Fjordgata ved sydveggen** (AN112):
+- *Kjent:* fasadetegningen har «Nivå fortau / inngang» mot Fjordgata, og branndokumentasjonen har rømning til fortauet. Terrenget er +4,5–4,6.
+- *Ikke kjent:* bredden på fortauet og kjørebanen, om gata er enveiskjørt, og om busser går der.
+- *Følge:* N200-lasten gjelder all vegtrafikk, så det ukjente endrer ikke lasten. Regnet helt inntil veggen er den konservativ når fortauet ligger nærmest.
+
+**Glidningen med lasten**, se tabellen i avsnittet «Tennene ved veggene». De viktigste tallene:
+- +3,20 med 10,5 kPa: FS 1,70, FSd 1,08, og 404 kN kan fjernes.
+- Fallende tidevann: FS 1,74, FSd 1,14.
+- +2,76 med 15 kPa: FS 1,92, FSd 1,21.
+
+### Alternativer og valg
+
+| Alternativ | Hva det krever | Glidning ved +3,20 med 10,5 kPa, og vekt som kan fjernes | Graving under vann og forholdet til Riksantikvaren |
+|---|---|---|---|
+| A. Ti tenner og understøping til +0,35 (0,5 m) | som grunnlaget hadde | FS 1,59, FSd 1,01, 61 kN | grøfter ca. 43 m³. +0,35 er tørt 63–100 % av tiden ved Fjordgata. |
+| A2. Ti tenner og understøping til +0,25 (0,6 m) | 0,1 m dypere | FS 1,64, FSd 1,04, 199 kN | grøfter ca. 51 m³ |
+| **A3. Ti tenner og understøping til +0,10 (0,75 m), valgt** | 0,25 m dypere | **FS 1,70, FSd 1,08, 404 kN** | grøfter ca. 64 m³ (+21 m³). Understøpingen av sydveggen og ved tennene blir ca. 2,6 m³ og 3 m³ større. +0,10 er over middelvann (0,00). Med 0,2 m margin er det tørt 52–72 % av tiden i vanlig vær og 0–35 % med værtillegg, med tørre vinduer på 6,5–8,6 timer (`grunnvann_resultat.json`). Hver lengde graves og støpes i ett vindu. |
+| B. Sju tenner og understøping til −0,15 (1,0 m) | 0,5 m dypere | FS 1,78, FSd 1,14, 735 kN, og FSd 1,01 med ψ0 = 1,0 | grøfter ca. 60 m³, under middelvann, så de står i vann det meste av tiden og må støpes under vann. Det graves dypere i masser som kan være urørte, og det må forklares for Riksantikvaren. |
+| C. +3,20 som ulykkessituasjon (ψ2 = 0) | som A | høyere, uten trafikk | som A |
+
+- *Begrunnelse for A3:*
+  - Den gir FSd 1,08 og ca. 400 kN margin for vekt, med samme antall tenner og samme plassering.
+  - Grøftene og understøpingen holder seg over middelvann. De kan graves og støpes tørt i ett tidevannsvindu.
+  - A har nesten ingen margin. A2 har lite.
+  - B gir mest, men krever graving og støp under vann og går dypere i grunnen.
+  - C lar trafikken falle helt bort og er mindre forsiktig.
+- *Følgen hvis ψ0 i det nasjonale tillegget er 1,0:* da er FSd 0,96 med A3, og B gjelder (FSd 1,01). Det avklares når tabell NA.A2.1 er lest.
+
 ## Vurdering
 
 - **Ved normal vannstand** er glidning ikke et problem, uansett glideflate.
 - **Ved dimensjonerende vannstand +3,20 glir karet hvis plata ligger på membran eller XPS med PE** (FS 0,6–1,3). Det samme gjelder i byggefasen med flomåpninger på +2,30 (FS 0,8–1,1). Grunnlaget med membran og XPS under plata er derfor ikke trygt mot glidning.
 - **Plata direkte på et ru renseskikt,** eller XPS uten PE-folie, gir FS ca. 1,8 med aktivt jordtrykk ved +3,20, men bare ca. 1,2 i hvile, og ca. 1,4 med trafikklast 20 kPa. Det er i underkant av det vanlige kravet på ca. 1,5.
-- **Med tverrgående tenner på 0,5–1,0 m** blir FS 2,2–2,7 med aktivt jordtrykk, og 1,6–1,8 i hvile, forutsatt at tennene står tett nok til at jorda mellom dem følger med. Med elleve tenner (ca. 1,9 m avstand) og den opptalte egenvekten er kravet oppfylt, med liten margin (avsnittet «Avstanden mellom tennene»).
-- **Vekten i tabellene over** er RIBs generelle egenvekter (§ 1, 10 009 kN). Den opptalte egenvekten etter ombyggingen er 12 958 kN (`beregninger.md` § 10). Ved stormflo tar oppdriften det meste, så den opptalte vekten gir vesentlig høyere FS. Tabellene er derfor konservative.
+- **Med tverrgående tenner på 0,5–1,0 m** blir FS 2,2–2,7 med aktivt jordtrykk, og 1,6–1,8 i hvile, forutsatt at tennene står tett nok til at jorda mellom dem følger med. Med ti tenner (ca. 1,79 m avstand), understøpingen av sydveggen som første nøkkel og den opptalte egenvekten er FS 1,70 og FSd 1,08 ved +3,20 med 10,5 kPa trafikk (γQ 1,3 i FSd, tenner 0,75 m), uten passiv motstand foran den siste tanna (avsnittet «Tennene ved veggene»).
+- **Vekten i tabellene over** er RIBs generelle egenvekter (§ 1, 10 009 kN). Den opptalte egenvekten etter ombyggingen er 13 028 kN (`beregninger.md` § 10, med deleveggene rettet 2026-12-19). Ved stormflo tar oppdriften det meste, så den opptalte vekten gir vesentlig høyere FS. Tabellene er derfor konservative.
 - **Byggefasen er kritisk** før bygget er koblet til. Den krever plate uten glidesjikt, og at understøpingen og stemplingen mot Fjordgata står til karet er ferdig og koblet til bygget. Alternativt må terskelen for flomåpningene senkes.
 - **Det som er usikkert, er skyvekraften:**
   - jordtrykket fra fyllet under Fjordgata, der verken friksjonsvinkel eller terreng er kontrollert
-  - trafikklasten (busser og varelevering kan gi 20 kPa)
+  - trafikklasten (fastsatt 2026-12-20 etter N200: 15 kPa, og 10,5 kPa samtidig med +3,20)
   - hvor stivt karet er, altså om jordtrykket er aktivt eller i hvile
   - etterslepet for grunnvannet
 - **Global stabilitet mot kanalen** (glideflate gjennom leira under) er ikke regnet. Det er et geoteknisk spørsmål som henger på trykksonderingen. Den er regnet senere i dette notatet (avsnittet «Global stabilitet»), med de opptalte lastene og med betongvangene mot kanalen (revidert 2026-12-06).
@@ -165,12 +258,12 @@ Ved fallende tidevann (0,5 m etterslep) er FS 1,64 (1,15) for alle formene. Vann
 1. **Ingen glidesjikt under plata.** Plata støpes direkte på et ru renseskikt, uten membran og uten PE-folie.
    - **Radon og fukt:** karet er vanntett betong, og radonsperre søkes det dispensasjon fra. Det henger sammen med dispensasjonen fra kravet om radonsperre.
    - **Isolasjon:** XPS flyttes over plata, eller legges uten PE-folie (friksjon ca. 0,5–0,6 målt) og med tenner gjennom. Det henger sammen med XPS-vurderingen.
-2. **Tverrgående tenner under plata,** ca. 0,5 m dype, parallelt med Fjordgata, **elleve stk. med ca. 1,9 m avstand** (revidert 2026-12-06, avsnittet «Avstanden mellom tennene»). Den første versjonen hadde 3–4 m avstand, og det var for langt. Med opptalt egenvekt × 0,9 gir elleve tenner FS 1,54 og FSd 1,06 i hvile ved +3,20. Skal 20 kPa trafikk regnes samtidig med +3,20, blir det åtte tenner på 1,0 m.
-   - **Ulempe:** tennene graves ned til ca. +0,35, under middel høyvann, og øker gravingen med ca. 47 m³ (11 × 17,05 × 0,5 × 0,5, tann A), eller ca. 68 m³ med åtte tenner på 1,0 m.
+2. **Tverrgående tenner under plata,** ca. 0,5 m dype, parallelt med Fjordgata, **elleve stk. med ca. 1,9 m avstand** (revidert 2026-12-06, avsnittet «Avstanden mellom tennene»). **Revidert 2026-12-19 og 2026-12-20:** understøpingen av sydveggen er den første nøkkelen, og ti tenner à 0,75 m (bunn +0,10) går fra v 1,935 til v 18,00 med ca. 1,79 m avstand (avsnittet «Tennene ved veggene»). FS 1,70 og FSd 1,08 ved +3,20 med trafikklasten fastsatt 2026-12-20 og γQ 1,3.
+   - **Ulempe:** tennene graves ned til ca. +0,10, under middel høyvann men over middelvann, og øker gravingen med ca. 64 m³ (10 × 17,05 × 0,5 × 0,75, tann A, fra 2026-12-20; 43 m³ med 0,5 m og 47 m³ med elleve tenner), eller ca. 60 m³ med sju tenner på 1,0 m og understøpingen til −0,15.
    - **Fordel:** tennene stiver også av plata og kan kombineres med lokale fortykkelser under søylene.
 3. **Byggefasen:** plata støpes uten glidesjikt, og sikringen mot Fjordgata (understøping og stempling) beholdes til karet er koblet til bygget.
 4. **Avklares før detaljprosjekteringen:**
-   - fyllet under Fjordgata og trafikklasten
+   - fyllet under Fjordgata (trafikklasten er fastsatt 2026-12-20)
    - etterslepet for grunnvannet (permeabiliteten)
    - om natursteinsmuren kan regnes med
    - global stabilitet ved trykksondering
@@ -179,7 +272,7 @@ Ved fallende tidevann (0,5 m etterslep) er FS 1,64 (1,15) for alle formene. Vann
 ## Følger for grunnlaget
 
 - **Fundamentløsningen:** «plate som såle» står, men med krav om ingen glidesjikt under og med tverrgående tenner.
-- **Graveplanen:** tennene gir elleve grøfter, 0,5 m brede, til ca. +0,35 på tvers av gropa, med ca. 1,9 m avstand (åtte grøfter til ca. −0,15 hvis RIB krever 1,0 m).
+- **Graveplanen:** tennene gir ti grøfter (elleve før 2026-12-19), 0,5 m brede, til ca. +0,10 på tvers av gropa (fra 2026-12-20, før +0,35), med ca. 1,8 m avstand (alternativ B: sju grøfter til ca. −0,15, avsnittet «Trafikklasten fra Fjordgata»).
 - **XPS under plata:** må vurderes på nytt. Enten XPS over plata, eller XPS uten PE-folie og med tenner gjennom.
 - **Membran:** radon- og fuktsperren under plata strykes. Det forutsetter dispensasjon fra kravet om radonsperre.
 - **Tegningene som skal rettes:** K-101 (plan bunnplate), K-200 og K-201 (snitt) og K-300 (detalj ved muren).
@@ -205,6 +298,8 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 ## Global stabilitet
 
+**Revidert 2026-12-20:** kantsonen fra 2026-12-19 er fjernet, og kanten holdes av peler (`notat_fundamenter_kanal.md`). Plata i landkaret er ca. 1 210 kN, og trappegangen 792 kN. Lasten i landkaret i drift er 31,7 kPa (50,5 kPa med Eurokode-last), og lastkjeden er kjørt på nytt. Tabellene er rettet. FS for glideflatene under karet er 0,01–0,04 høyere enn med kantsonen (1 470 kN, 2026-12-19).
+
 **Revidert 2026-12-10:** regnet på nytt med plata i landkaret (ca. 1 100 kN), som forsterker fundamentene mot kanalen (`notat_fundamenter_kanal.md`, AN86). Plata ligger i lastkjeden som en post i egenvekten etter ombyggingen, så lasten i landkaret i drift er ca. 5 kPa høyere. Tabellene under er rettet. Plata senker FS for glideflatene under karet med 0,02–0,13 i drift. Før ombyggingen er tallene uendret.
 
 **Revidert 2026-12-06:** regnet på nytt med de opptalte lastene og med betongvangene mot kanalen. Den første beregningen (2026-12-04) brukte RIBs generelle egenvekter, hadde ingen last fra bygget før ombyggingen og ingen nyttelast i kjelleren. Den står som historikk i `beregninger/beregninger.md`, vedlegg A. Figuren viser laggrensen grus/leire som antatt, med spenn fra −0,5 til −3,0, fordi den ikke er kjent (Kristian, e-post 04.12.2026). Setningene står i `notat_baereevne.md`.
@@ -225,17 +320,17 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 | Vannstand | Bløt leire | Middels leire | Fast leire |
 |---|---|---|---|
-| Middel lavvann −0,99, grunnvann ved middelvann | 1,03 / 0,83 / 0,69 | 1,78 / 1,49 / 1,23 | 2,51 / 2,13 / 1,75 |
-| 20-års lavvann −2,05, grunnvann 1 m høyere | 0,92 / **0,77** / **0,64** | 1,67 / 1,38 / 1,16 | 2,36 / 1,97 / 1,65 |
-| Middel høyvann +0,86 | 1,24 / 1,01 / 0,81 | 2,13 / 1,80 / 1,43 | 3,01 / 2,58 / 2,04 |
-| Fallende fra +3,20 til middel høyvann, grunnvann igjen på +3,20 | 1,17 / 0,96 / 0,77 | 2,04 / 1,74 / 1,38 | 2,59 / 2,51 / 1,98 |
-| Fallende fra +3,20 til middel lavvann, grunnvann igjen på +2,0 | 0,99 / 0,79 / 0,66 | 1,73 / 1,43 / 1,19 | 2,45 / 2,07 / 1,70 |
+| Middel lavvann −0,99, grunnvann ved middelvann | 1,03 / 0,85 / 0,69 | 1,78 / 1,51 / 1,24 | 2,51 / 2,16 / 1,77 |
+| 20-års lavvann −2,05, grunnvann 1 m høyere | 0,92 / **0,78** / **0,65** | 1,67 / 1,40 / 1,17 | 2,36 / 1,99 / 1,66 |
+| Middel høyvann +0,86 | 1,24 / 1,03 / 0,82 | 2,13 / 1,83 / 1,45 | 3,01 / 2,62 / 2,06 |
+| Fallende fra +3,20 til middel høyvann, grunnvann igjen på +3,20 | 1,17 / 0,97 / 0,78 | 2,04 / 1,76 / 1,40 | 2,59 / 2,54 / 2,01 |
+| Fallende fra +3,20 til middel lavvann, grunnvann igjen på +2,0 | 0,99 / 0,80 / 0,67 | 1,73 / 1,45 / 1,20 | 2,45 / 2,09 / 1,72 |
 
 - **Den kritiske glideflaten under karet i drift** går fra inne under karet (v ≈ 17, ved akse 5), under muren og landkaret, ned til ca. −7 til −8 (ca. 6 m ned i leira), og ut i kanalbunnen ca. 14 m utenfor akse 1. Sentrum ligger ca. 2 m utenfor akse 1. Før ombyggingen er den kritiske glideflaten dypere og lengre, fra under Fjordgata.
 - **Dybden på fyllet** (−0,5 til −3,0) endrer FS med opptil ca. ±0,1 for middels leire (`skraaning_resultat.json`, `fyll_bunn`).
 - **Grunnvannet ved lavvann:** modellen for grunnvannet (`notat_grunnvann.md`) gir inntil ca. 1,5 m høyere grunnvann enn sjøen ved Fjordgata. Tilstanden «20-års lavvann, grunnvann 1,5 m høyere» er lagt til (2026-12-07). Den endrer FS med høyst 0,01 mot 1,0 m, fordi glideflatene går i leira.
-- **Karet og plata i landkaret senker FS** med ca. 10–20 % med faktisk last, og med ca. 25–35 % med Eurokode-last, sammenlignet med før. Unntaket er fast leire ved fallende vannstand, der glideflaten under karet skifter form og FS endres lite (ca. −3 %).
-- **Glideflater nær overflaten ved kanalkanten** (v ≈ 31,6–33,5, rett ved akse 1) gir lavere FS enn glideflatene under karet når leira er fast: 1,6–1,7 før, 1,36–1,41 i drift og 1,14–1,16 med Eurokode-last (med plata i landkaret, 2026-12-10). De går gjennom endene av vangene og fyllet under dem. Modellen gir betongen ingen styrke. Glideflatene viser derfor at kanalkanten under endene av vangene er det lokale svake punktet, ikke at kanten raser ut. Med bløt og middels leire styrer de dype glideflatene. **Med fyll ned til −3,0** gir en liten glideflate i selve kanalkanten (radius ca. 1,5 m, fra v ≈ 32,2 ned til ca. −1,0 og ut i kanalen) FS 0,57 i drift med middels leire. Den var 0,65 før plata ble lagt inn. Den kutter enden av vangene og kantbjelken, som modellen ikke gir styrke. Den viser at kanalkanten må sikres lokalt. Det er kantbjelken og plastringen i F-02, og dybden på kantbjelken bør kontrolleres mot denne glideflaten når fyllet er kjent.
+- **Karet og plata i landkaret senker FS** med ca. 15–20 % med faktisk last, og med ca. 25–35 % med Eurokode-last, sammenlignet med før. Unntaket er fast leire ved fallende vannstand, der glideflaten under karet skifter form og FS endres lite (ca. −2 %).
+- **Glideflater nær overflaten ved kanalkanten** er regnet for seg (`notat_fundamenter_kanal.md`, avsnittet «Kanalkanten: kantbjelke, plastring og peler», `beregninger/kantsone_resultat.json`). Den lille glideflaten i selve kanalkanten, som dette søket fant med fyll −3,0 (FS 0,65 i drift før plata og 0,57 med plata), ligger i slammet og er et modellartefakt: lastkjeden legger lasten fra landkaret ut til v 32,6, på slammet. Det som tester kanten, er glideflatene som går under kantbjelken. Kanten i dag har 1,14–1,18 med faktisk last og 0,92–0,96 med samme lagerlast som etter. Etter ombyggingen, med kantbjelken og plastringen, er den 1,06–1,32 med Eurokode-last, altså bedre enn i dag, men under kravet 1,4. Kantsonen i plata med flyteledd (2026-12-19) holdt ikke (1,14–1,36). Med 60 peler under plata de siste 4 m er FS 1,64–1,95 for alle tre dybdene, også i snittet gjennom trapperommet. Med bløt leire holder pelene kanten (1,42–1,51), men den globale stabiliteten avgjøres av trykksonderingen.
 
 ### Betongvangene mot kanalen
 
@@ -259,17 +354,17 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 | Vanger | Tverrsnitt i alt (m²) | Bløt, i drift | Middels, før | Middels, i drift | Middels, Eurokode | Fast, i drift |
 |---|---|---|---|---|---|---|
-| Ingen vanger | 0 | 0,80 | 1,67 | 1,43 | 1,20 | 2,04 |
-| Lite tverrsnitt, 4 × 1,0 × 0,6 m (anslaget fra stedet) | 2,4 | 0,78 | 1,67 | 1,41 | 1,18 | 2,01 |
-| **IFC (fire vanger)** | **4,8** | **0,77** | **1,67** | **1,38** | **1,16** | **1,97** |
-| Stort, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC) | 11,2 | 0,72 | 1,58 | 1,32 | 1,11 | 1,90 |
-| Svært stort, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC) | 22,4 | 0,66 | 1,42 | 1,21 | 1,03 | 1,75 |
-| Snitt gjennom én vange (IFC, vange 1), indikasjon | – | 0,70 | 1,51 | 1,27 | 1,07 | 1,83 |
+| Ingen vanger | 0 | 0,81 | 1,67 | 1,45 | 1,21 | 2,06 |
+| Lite tverrsnitt, 4 × 1,0 × 0,6 m (anslaget fra stedet) | 2,4 | 0,79 | 1,67 | 1,42 | 1,20 | 2,03 |
+| **IFC (fire vanger)** | **4,8** | **0,78** | **1,67** | **1,40** | **1,17** | **1,99** |
+| Stort, 4 × 1,4 × 2,0 m (ca. 2,3 × IFC) | 11,2 | 0,73 | 1,58 | 1,34 | 1,12 | 1,92 |
+| Svært stort, 4 × 2,8 × 2,0 m (ca. 4,7 × IFC) | 22,4 | 0,67 | 1,42 | 1,22 | 1,04 | 1,77 |
+| Snitt gjennom én vange (IFC, vange 1), indikasjon | – | 0,70 | 1,51 | 1,28 | 1,08 | 1,86 |
 
 **For alle faser, vannstander og leirvarianter** (FS under 2,0) endrer FS seg slik:
 - fra ingen vanger til IFC: −0,07 til +0,01
 - fra det lille tverrsnittet til IFC: −0,05 til +0,01
-- fra IFC til snittet gjennom én vange: −0,01 til −0,20
+- fra IFC til snittet gjennom én vange: −0,01 til −0,16
 
 **Hvorfor vangenes tyngde ikke stabiliserer de dype glideflatene:**
 - Sentrum i den kritiske glideflaten ligger ca. 2 m utenfor akse 1. Vangene ligger mellom muren og akse 1, altså på den siden der tyngden driver glidningen, ikke der den holder igjen.
@@ -294,9 +389,10 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 **Vurdering av den globale stabiliteten:**
 
-- **Med middels leire** er FS 1,38–1,80 i drift med faktisk last, og 1,16–1,43 med Eurokode-last (med plata i landkaret, 2026-12-10). Med fast leire er den 2,0–2,6 med faktisk last og 1,65–2,0 med Eurokode-last for glideflatene under karet. Ved kanalkanten er den lavere (se over). Karet senker FS fordi det legger mer last på enn massene som graves ut.
-- **Med bløt leire** ligger FS allerede før ombyggingen bare rundt 0,9–1,25, og karet tar den under 1,0 (0,77–1,01 med faktisk last, 0,64–0,81 med Eurokode-last). At bygget og kanalskråningen har stått i over 150 år, tyder på at leira ikke er så bløt, men det er ikke bevis. Leira kan være sprø eller kvikk, og da gjelder strengere krav.
+- **Med middels leire** er FS 1,40–1,83 i drift med faktisk last, og 1,17–1,45 med Eurokode-last (med plata i landkaret, revidert 2026-12-20 med kantsonen fjernet, før 1,37–1,81 og 1,15–1,43). Med fast leire er den 1,99–2,62 med faktisk last og 1,66–2,06 med Eurokode-last for glideflatene under karet. I et snitt gjennom trapperommet mot nordøst er FS med middels leire i drift 1,30 i stedet for 1,39 (`notat_heis.md`, avsnittet «Trappegangen mot nordøst»). Kanalkanten er regnet for seg (se over). Karet senker FS fordi det legger mer last på enn massene som graves ut.
+- **Med bløt leire** ligger FS allerede før ombyggingen bare rundt 0,9–1,25, og karet tar den under 1,0 (0,78–1,03 med faktisk last, 0,65–0,82 med Eurokode-last). At bygget og kanalskråningen har stått i over 150 år, tyder på at leira ikke er så bløt, men det er ikke bevis. Leira kan være sprø eller kvikk, og da gjelder strengere krav.
 - **Trykksonderingen avgjør.** Den gir su og om leira er sprø. Til den foreligger, kan ikke global stabilitet godkjennes.
+- **Planen når ikke 1,4 for de dype glideflatene med middels leire** (2026-12-20). Under karet er de 1,17–1,45 med Eurokode-last, og fra muren gjennom landkaret 1,36–1,43 med pelene ved kanten. Ingen tiltak i planen løser det. Kanalkanten er pelet til minst 1,64, fordi den lokale mekanismen kan løses med kjente midler. Tiltak som løser den globale stabiliteten (lettere last, motfylling ved foten, jordforbedring), løser også kanten. Med faktisk lagerlast er glideflatene under karet 1,40–1,83. Pelene er valgt som prisgrunnlag, og valget låses etter trykksonderingen (`notat_fundamenter_kanal.md`, «Kravet brukes ikke likt for kanten og for de dype glideflatene»). NVE-veilederen (K169) gjelder sprøbruddmateriale, som ikke er påvist her. 1,4 er brukt som nivå for nye laster (AN92).
 - **Hvis leira er bløt,** kan det kompenseres for den ekstra lasten:
   - en lettere oppbygging, eller mindre nyttelast i kjelleren
   - motfylling eller erosjonssikring ved foten av kanalskråningen (krever tillatelser)

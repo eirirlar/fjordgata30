@@ -240,6 +240,16 @@ def main() -> int:
     kb = pl["kantbjelke_mot_kanalen"]
     vol_plate = plate_area * t_pl
     vol_edge = w_pl * kb["bredde_m"] * kb["dybde_under_plata_m"]
+    # edge zone: the last part towards the canal is thicker and has more reinforcement along v (yield hinge
+    # that holds the canal edge, notat_fundamenter_kanal.md); the plate between the strips only
+    kz = pl.get("kantsone")
+    vol_zone = 0.0
+    if kz:
+        z0 = pl["v_kanalkant"] - kz["bredde_m"]
+        strips_zone = sum(x["bredde_snitt_m"] * max(0.0, min(x["v"][1], pl["v_kanalkant"]) - max(x["v"][0], z0)) for x in vi["vanger"])
+        zone_area = kz["bredde_m"] * w_pl - strips_zone
+        vol_zone = zone_area * (kz["tykkelse_m"] - t_pl)
+    vol_plate += vol_zone
     gfac = max(f["G"] for f in lf.values())
     # (a) whole plate: everything in the landkar on the plate, incl. laft walls and the existing strips
     g_walls = walls_t * G_ACC / area
@@ -284,6 +294,13 @@ def main() -> int:
         "lokalt_per_rekke": local,
         "boyning": {"spenn_m": round(span, 2), "netto_grunntrykk_kPa": round(q_net, 1), "M_Ed_kNm_per_m": round(m_ed, 1),
                     "armering_mm2_per_m": round(as_mm2)},
+        "flyteledd_langs_v": {
+            "plate_andel_av_bredden": round(plate_area / (length * w_pl), 3),
+            "M_Rd_plate_kNm_per_m": round(pl["armering_langs_v_mm2_per_m"] * pl["armering_fyd_MPa"] * 0.9 * (t_pl - pl["armering_senter_fra_kant_m"]) / 1000, 1),
+            **({"kantsone_areal_m2": round(zone_area, 1), "kantsone_ekstra_betong_m3": round(vol_zone, 1),
+                "M_Rd_kantsone_kNm_per_m": round(kz["armering_langs_v_mm2_per_m"] * pl["armering_fyd_MPa"] * 0.9 * (kz["tykkelse_m"] - kz["armering_senter_fra_kant_m"]) / 1000, 1),
+                "trykksone_x_over_d_kantsone": round(kz["armering_langs_v_mm2_per_m"] * pl["armering_fyd_MPa"] / (0.8 * 0.85 * 35 / 1.5 * 1000) / ((kz["tykkelse_m"] - kz["armering_senter_fra_kant_m"]) * 1000), 2),
+                "flyteledd_inntil_m": kz["flyteledd_inntil_m"]} if kz else {})},
         "tverrsnitt_i_stabilitetsmodellen_m2": {
             "plata": round((vol_plate + vol_edge) / length, 1),
             "med_vangene_fra_ifc": round((vol_plate + vol_edge) / length

@@ -1,10 +1,8 @@
 {
   "_om": "Fot på natursteinsmuren mot elva, langveggene og sydveggen (T197.28). Koter i NN2000. v fra akse 9 (Fjordgata) mot elva. Terrenget er E-23 (snitt A eksisterende) fra tegninger/graveplan_grunnlag.json (terreng_e23), antatt vannrett på tvers (som K-402).",
   "bunn_grop": 0.85,
-  "bunn_tenner": 0.35,
-  "_bunn": "AN61: bunn grop +0,85. Tennene mot glidning (tann A): bunn +0,35, 0,5 m brede, tvers over plata fra langvegg til langvegg, første tann rett innenfor sydveggen (senter v 0,70) og siste rett innenfor veggen mot muren (senter v 19,20) (tegninger_grunnlag.json, tenner).",
-  "tenner_antall": 11,
-  "tenner_bredde": 0.5,
+  "bunn_tenner": 0.1,
+  "_bunn": "AN61: bunn grop +0,85. Tennene mot glidning (tann A): bunn +0,35, 0,5 m brede, tvers over plata fra langvegg til langvegg, første tann rett innenfor sydveggen (senter v 0,70) og siste rett innenfor veggen mot muren (senter v 19,20) (tegninger_grunnlag.json, tenner). Endret 2026-12-19 (tennene ved veggene): ti tenner fra v 1,935 til v 18,00, og understøpingen av sydveggen til +0,35 er den første nøkkelen. Tverrmuren sammenlignes fortsatt med +0,35 som tidligere i siste_tann_under_foten_m, men den siste tanna ligger nå 1,2 m fra muren (understoping_resultat.json, tenner_mot_veggene). Endret 2026-12-20: tennene går til +0,10 (0,75 m under bunn grop).",
   "understoping_bredde": 0.6,
   "_understoping_bredde": "AN61: seksjoner ca. 0,6 m brede.",
   "langvegger": {

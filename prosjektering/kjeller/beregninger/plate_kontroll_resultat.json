@@ -1,57 +1,57 @@
 {
- "last_per_m2_kPa": 55.7,
- "moment_snitt_kNm_per_m": 150.6,
- "moment_soylestripe_kNm_per_m": 225.9,
+ "last_per_m2_kPa": 55.8,
+ "moment_snitt_kNm_per_m": 151.0,
+ "moment_soylestripe_kNm_per_m": 226.4,
  "plater": {
   "Plate som såle, 0,70 m": {
-   "armering_mm2_per_m": 930.0,
+   "armering_mm2_per_m": 940.0,
    "rissarmering_per_retning_og_side_mm2_per_m": 4460.0,
    "stormflo_netto_opptrykk_kPa": 6.3,
    "stormflo_armering_mm2_per_m": 100.0,
    "linjelast_skjaer_utnyttelse": 0.53,
    "gjennomlokking": {
     "innvendig, største felt ca. 3,5 × 4,7 m": {
-     "V_Ed_kN": 919,
+     "V_Ed_kN": 921,
      "vEd_MPa": 0.19,
      "vRdc_MPa": 0.531,
      "utnyttelse": 0.36
     },
     "ved muren eller veggen, halvt felt": {
-     "V_Ed_kN": 459,
-     "vEd_MPa": 0.216,
+     "V_Ed_kN": 461,
+     "vEd_MPa": 0.217,
      "vRdc_MPa": 0.531,
      "utnyttelse": 0.41
     },
     "hjørne, kvart felt": {
-     "V_Ed_kN": 230,
-     "vEd_MPa": 0.218,
+     "V_Ed_kN": 231,
+     "vEd_MPa": 0.219,
      "vRdc_MPa": 0.531,
      "utnyttelse": 0.41
     }
    }
   },
   "ISY-plata, 0,45 m": {
-   "armering_mm2_per_m": 1560.0,
+   "armering_mm2_per_m": 1570.0,
    "rissarmering_per_retning_og_side_mm2_per_m": 2870.0,
    "stormflo_netto_opptrykk_kPa": 11.9,
    "stormflo_armering_mm2_per_m": 330.0,
    "linjelast_skjaer_utnyttelse": 0.8,
    "gjennomlokking": {
     "innvendig, største felt ca. 3,5 × 4,7 m": {
-     "V_Ed_kN": 919,
-     "vEd_MPa": 0.488,
+     "V_Ed_kN": 921,
+     "vEd_MPa": 0.489,
      "vRdc_MPa": 0.588,
      "utnyttelse": 0.83
     },
     "ved muren eller veggen, halvt felt": {
-     "V_Ed_kN": 459,
-     "vEd_MPa": 0.539,
+     "V_Ed_kN": 461,
+     "vEd_MPa": 0.54,
      "vRdc_MPa": 0.588,
      "utnyttelse": 0.92
     },
     "hjørne, kvart felt": {
-     "V_Ed_kN": 230,
-     "vEd_MPa": 0.529,
+     "V_Ed_kN": 231,
+     "vEd_MPa": 0.53,
      "vRdc_MPa": 0.588,
      "utnyttelse": 0.9
     }
@@ -59,9 +59,9 @@
   }
  },
  "heissjakt": {
-  "vekt_kN": 673,
-  "kontakttrykk_kPa": 74.8,
-  "dimensjonerende_kPa": 101.0
+  "vekt_kN": 675,
+  "kontakttrykk_kPa": 75.0,
+  "dimensjonerende_kPa": 101.2
  },
  "oppdrift_med_fundamenter": {
   "Punktfundamenter, +3,20, 5 etasjer": [

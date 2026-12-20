@@ -77,18 +77,18 @@ Tabellen ble først regnet direkte i samtalen 2026-12-04, og bare noen av cellen
 | Løsning | U-verdi | Spart kWh/år | Investering | Nåverdi 30 år | Nåverdi 100 år | Bunn grop |
 |---|---|---|---|---|---|---|
 | Ingen XPS under plata | 0,53 | – | – | – | – | +0,90 |
-| **50 mm under plata uten PE-folie, tennene gjennom XPS-en** | **0,35** | **2 490** | **75 000 kr** | **−32 000** | **−14 000** | **+0,85** |
+| **50 mm under plata uten PE-folie, tennene gjennom XPS-en** | **0,34** | **2 580** | **77 000 kr** | **−33 000** | **−14 000** | **+0,85** |
 | 50 mm over plata, med armert påstøp 80 mm | 0,28 | 3 400 | 262 000 kr | −203 000 | −179 000 | +0,77 |
 
 Forutsetningene i tillegg til de over:
-- **Tennene:** elleve rektangulære tenner (tann A) med ca. 1,9 m avstand, 17,05 m lange og 0,5 m brede (`notat_glidning.md`, avsnittet «Tannform»). Der er det ikke XPS. Det er ca. 94 m², eller 27 % av plata, og U-verdien er vektet etter arealet. Tidligere versjoner hadde fem tenner (43 m²), åtte (68 m²) og elleve sagtenner (117 m²).
+- **Tennene:** ti rektangulære tenner (tann A) med ca. 1,79 m avstand, 17,05 m lange og 0,5 m brede (`notat_glidning.md`, avsnittene «Tannform» og «Tennene ved veggene»). Den første nøkkelen er understøpingen av sydveggen, som ligger utenfor plata. Der tennene går, er det ikke XPS. Det er ca. 85 m², eller 25 % av plata, og U-verdien er vektet etter arealet. Tidligere versjoner hadde fem tenner (43 m²), åtte (68 m²), elleve sagtenner (117 m²) og elleve rektangulære tenner (94 m², 27 %, til 2026-12-19, med U 0,35, 2 490 kWh/år og 75 000 kr).
 - **Skjøtene** tapes i stedet for å dekkes med PE-folie, anslått til ca. 15 kr/m².
 - **Påstøpen** er anslått til ca. 400 kr/m² lagt med armeringsnett. Den gjør gropa 8 cm dypere.
 - Disse tallene er antatt (AN70).
 
 **Friksjonen uten PE-folie:** XPS lagt på avrettingsbetong uten PE-folie har friksjon 0,49–0,60 statisk og 0,46–0,57 glidende (Koren, Kilar og Azinović 2016, tabell 3). Det er omtrent det samme som plata direkte på et ru renseskikt (tan 30° ≈ 0,58), som glidningsvurderingen regner med. XPS uten PE-folie gjør derfor glidningen omtrent ikke verre enn uten XPS. Med PE-folie (0,41) eller membran (0,30) blir den klart verre.
 
-**Tennene:** den første versjonen av dette avsnittet sa at glideplanet går i jorda på tennenes dybde, slik at XPS-friksjonen ikke betyr noe. Det forutsetter at jorda mellom tennene følger med karet, og det krever en avstand under 3–4 ganger dybden, altså 1,5–2 m for tenner på 0,5 m (`notat_glidning.md`). Glidningsvurderingen anbefaler 3–4 m. Med den avstanden glir plata på XPS-en eller renseskiktet, mens hver tann gir passiv motstand i fyllet. Friksjonen under plata er da en del av motstanden. Avstanden er regnet i `notat_glidning.md` (avsnittet «Avstanden mellom tennene»): med elleve tenner holder glidningen, med liten margin. Friksjonen under plata er en del av motstanden når vekten regnes med faktor 0,9. Valget av XPS uten PE-folie ville uansett gjelde, fordi friksjonen er omtrent den samme som uten XPS.
+**Tennene:** den første versjonen av dette avsnittet sa at glideplanet går i jorda på tennenes dybde, slik at XPS-friksjonen ikke betyr noe. Det forutsetter at jorda mellom tennene følger med karet, og det krever en avstand under 3–4 ganger dybden, altså 1,5–2 m for tenner på 0,5 m (`notat_glidning.md`). Glidningsvurderingen anbefaler 3–4 m. Med den avstanden glir plata på XPS-en eller renseskiktet, mens hver tann gir passiv motstand i fyllet. Friksjonen under plata er da en del av motstanden. Avstanden er regnet i `notat_glidning.md` (avsnittene «Avstanden mellom tennene» og «Tennene ved veggene»): med ti tenner med ca. 1,79 m avstand og understøpingen av sydveggen som første nøkkel holder glidningen, med FS 1,61 og FSd 1,11 ved +3,20. Friksjonen under plata er en del av motstanden når vekten regnes med faktor 0,9. Valget av XPS uten PE-folie ville uansett gjelde, fordi friksjonen er omtrent den samme som uten XPS.
 
 **Vurdering:**
 
@@ -101,7 +101,7 @@ Forutsetningene i tillegg til de over:
   - Tennene støpes mot renseskiktet eller jorda, gjennom XPS-en.
   - XPS-en ballasteres eller festes som før, så den ikke flyter opp ved flo.
 - **XPS 500** holder fortsatt for trykket og krypet (66 kPa mot ca. 180 kPa langtid).
-- **Fukt:** XPS som ligger permanent i vannmettet grunn, tar opp noe fukt. Med λ 0,039 i stedet for 0,034 blir U 0,36, besparelsen ca. 2 340 kWh/år og nåverdien over 100 år ca. −18 000 kr (`xps_resultat.json`, `fuktig_xps`). Valget endres ikke.
+- **Fukt:** XPS som ligger permanent i vannmettet grunn, tar opp noe fukt. Med λ 0,039 i stedet for 0,034 blir U 0,35, besparelsen ca. 2 420 kWh/år og nåverdien over 100 år ca. −18 000 kr (`xps_resultat.json`, `fuktig_xps`). Valget endres ikke.
 - **Kuldebroen ved tennene** er regnet med arealvekting. Tanna ved veggen mot Fjordgata ligger i kantsona, der varmetapet er størst, så tapet er noe undervurdert. Tennene kan kles med XPS på sidene hvis energirådgiveren ønsker det.
 - **Utførelsen i tidevann:**
   - Tape fester dårlig på våte plater. Skjøtene kan i stedet lages med falsede kanter (not og fjær), og gropa holdes lenset fram til støpen.

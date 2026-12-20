@@ -267,9 +267,11 @@
     "trafikklast_kPa": {
       "v": [
         10.0,
+        10.5,
+        15.0,
         20.0
       ],
-      "kilde": "vanlig antatt last fra gatetrafikk, antatt (AN73)"
+      "kilde": "Håndbok N200 Vegbygging (2018) 205.6: 15 kPa jevnt fordelt karakteristisk last over hele vegbredden ved geoteknisk prosjektering, 10 kPa for gang- og sykkelveger, γQ 1,3 (bakgrunn/2026-12-20_statens_vegvesen_n200_trafikklast_geoteknikk.md). 10,5 kPa = ψ0 0,7 × 15 kPa, trafikken som følgelast til dimensjonerende vannstand +3,20 (AN113). 15 kPa er trafikken som dominerende last. 10 og 20 kPa står for sammenligning med tidligere versjoner (AN73)."
     },
     "friksjon": {
       "v": {
@@ -280,12 +282,21 @@
       },
       "kilde": "Koren, Kilar og Azinović 2016 (IntechOpen, tabell 3: μs 0,41–0,60 for XPS-sett på avrettingsbetong, ca. 0,3 for XPS mot membranark), Holschemacher og Löber 2019 (PE-folie 0,5–0,9), forumpraksis (≈ 0 mot membran). AN73."
     },
+    "gamma_Q": {
+      "v": 1.3,
+      "kilde": "N200 205.6: partialfaktor for trafikklast γQ = 1,3 (K175). Brukes i den dimensjonerende kontrollen av glidningen med tennenes plassering (tenner_plassert), fra 2026-12-20. De eldre mekanismene (tenner_to_mekanismer) står uten den, som sammenligning."
+    },
     "gamma_M_friksjon": {
       "v": 1.25,
       "kilde": "materialfaktor på tan φ, vanlig i norsk praksis (Eurokode 7). Kontrolleres av RIB."
     },
     "tilstander": {
       "v": [
+        {
+          "navn": "50-års stormflo 2100, trafikk dominerende",
+          "sjo": 2.76,
+          "land": 2.76
+        },
         {
           "navn": "Normal vannstand (under bunnen)",
           "sjo": 0.0,
@@ -349,7 +360,90 @@
         "mobilisering_passiv": [
           0.5,
           1.0
-        ]
+        ],
+        "plassering_vekt": "opptalt uten cellevegger og installasjoner × 0.9",
+        "plasseringer": [
+          {
+                    "navn": "før: 11 tenner, v 0,70–19,20",
+                    "antall": 11,
+                    "forste_senter_v": 0.7,
+                    "siste_senter_v": 19.2,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 19.45,
+                    "fri_avstand_foran_siste_m": 0.0,
+                    "dybde_m": 0.5,
+                    "forste_nokkel_understoping": false
+          },
+          {
+                    "navn": "valgt: understøpingen og 10 tenner à 0,75 m til v 18,00 (bunn +0,10)",
+                    "antall": 11,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.0,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.25,
+                    "fri_avstand_foran_siste_m": 0.9,
+                    "dybde_m": 0.75,
+                    "forste_nokkel_understoping": true
+          },
+          {
+                    "navn": "understøpingen og 10 tenner à 0,5 m til v 18,00 (valgt til 2026-12-20)",
+                    "antall": 11,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.0,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.25,
+                    "fri_avstand_foran_siste_m": 0.9,
+                    "dybde_m": 0.5,
+                    "forste_nokkel_understoping": true
+          },
+          {
+                    "navn": "understøpingen og 10 tenner til v 18,20",
+                    "antall": 11,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.2,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.45,
+                    "fri_avstand_foran_siste_m": 0.7,
+                    "dybde_m": 0.5,
+                    "forste_nokkel_understoping": true
+          },
+          {
+                    "navn": "valgt plassering uten understøpingens vekt",
+                    "antall": 11,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.0,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.25,
+                    "fri_avstand_foran_siste_m": 0.9,
+                    "dybde_m": 0.75,
+                    "forste_nokkel_understoping": false
+          },
+          {
+                    "navn": "reserve: understøpingen og 7 tenner à 1,0 m til v 18,00 (bunn −0,15)",
+                    "antall": 8,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.0,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.25,
+                    "fri_avstand_foran_siste_m": 0.9,
+                    "dybde_m": 1.0,
+                    "forste_nokkel_understoping": true
+          },
+          {
+                    "navn": "understøpingen og 10 tenner à 0,6 m (bunn +0,25) til v 18,00",
+                    "antall": 11,
+                    "forste_senter_v": 0.15,
+                    "siste_senter_v": 18.0,
+                    "blokk_fra_v": 0.45,
+                    "blokk_til_v": 18.25,
+                    "fri_avstand_foran_siste_m": 0.9,
+                    "dybde_m": 0.6,
+                    "forste_nokkel_understoping": true
+          }
+        ],
+        "understoping_fil": "prosjektering/kjeller/beregninger/understoping.json",
+        "murfot_fil": "prosjektering/kjeller/beregninger/murfot.json",
+        "_plasseringer": "T197.65, revidert etter kontrollen 2026-12-19. Blokken går fra den første nøkkelen til nordsiden av den siste tanna. Plata utenfor (stripa mot tverrmuren og utvidelsen i E–G) glir på friksjonen under plata. Er understøpingen av sydveggen den første nøkkelen, gir vekten av tørrmuren og understøpingen (× 0,9, minus vanntrykket under foten) friksjon på samme glideplan (understoping.json og murfot.json; byggelasten på muren er ikke med). Basis er uten passiv motstand foran den siste tanna. Den regnes bare som tillegg, i forhold til hvor stor del av bruddkilen (dybde · tan(45° + φ/2)) som får plass innenfor den frie avstanden: avstanden fra nordsiden av tanna til innsiden av tverrmuren (v 19,45) minus 0,3 m som foten kan stikke ut (AN90). Notat: notat_glidning.md, avsnittet «Tennene ved veggene»."
       },
       "kilde": "T197.55. Antall og dybde: første anbefaling i notat_glidning.md (5 tenner, 0,5 m, 3–4 m avstand) og tettere eller dypere varianter. Avstand = plate_lengde / (antall − 1), senteravstand med tenner i begge ender. Lengde = bredde_sydvegg_m. Plate_lengde: v 0,45–19,45 (graveplan_grunnlag.json). Friksjon under plata med XPS uten PE-folie: 0,46 glidende og 0,60 statisk (Koren, Kilar og Azinović 2016, tabell 3, notat_xps.md). Passiv motstand krever forskyvning før den er fullt mobilisert; 0,5 er antatt for forskyvningen der friksjonen under plata er mobilisert."
     },

@@ -56,13 +56,13 @@
   },
   "tenner": {
     "v": {
-      "antall": 11,
+      "antall": 10,
       "lengde_m": 17.05,
       "bredde_m": 0.5,
-      "under_bunn_grop_m": 0.5,
+      "under_bunn_grop_m": 0.75,
       "form": "rektangulær"
     },
-    "kilde": "notat_glidning.md, AN73 (11 tenner etter rettingen 2026-12-06). Tennene går fra underkant plate til 0,5 m under bunn grop. Betongen regnes som stabiliserende (× 0,9), og oppdriften på tennene som destabiliserende (× 1,0). Sagtenner (2026-12-06): loddrett mot kanalen, 45° mot Fjordgata, spiss nederst. Tverrsnittet er en rettvinklet trekant med høyde og bredde lik høyden fra underkant plate til spissen. Endret til rektangulær 0,5 m (tann A, byggherren 2026-12-06)."
+    "kilde": "notat_glidning.md, AN73 (11 tenner etter rettingen 2026-12-06, 10 fra 2026-12-19: understøpingen av sydveggen er den første nøkkelen og regnes ikke med i karets vekt). Tennene går fra underkant plate til 0,5 m under bunn grop. Betongen regnes som stabiliserende (× 0,9), og oppdriften på tennene som destabiliserende (× 1,0). Sagtenner (2026-12-06): loddrett mot kanalen, 45° mot Fjordgata, spiss nederst. Tverrsnittet er en rettvinklet trekant med høyde og bredde lik høyden fra underkant plate til spissen. Endret til rektangulær 0,5 m (tann A, byggherren 2026-12-06). 0,75 m under bunn grop fra 2026-12-20."
   },
   "vannstander": {
     "v": {
@@ -78,18 +78,13 @@
       "vekt": "opptalt uten cellevegger og installasjoner × 0.9",
       "friksjon": 0.46,
       "mobilisering": 0.5,
-      "varianter": [
-        [
-          11,
-          0.5
-        ],
-        [
-          8,
-          1.0
-        ]
+      "plasseringer": [
+        "valgt: understøpingen og 10 tenner à 0,75 m til v 18,00 (bunn +0,10)",
+        "understøpingen og 10 tenner à 0,5 m til v 18,00 (valgt til 2026-12-20)",
+        "reserve: understøpingen og 7 tenner à 1,0 m til v 18,00 (bunn −0,15)"
       ]
     },
-    "kilde": "Glidningen ved +3,20 regnes med sliding() i kjeller_beregninger.py for hver tykkelse (alternativ B med ny plate_t, uk_plate og bunn_grop). Samme vektvariant, friksjon og mobilisering som anbefalingen for tennene (notat_glidning.md)."
+    "kilde": "Glidningen ved +3,20 regnes med sliding() i kjeller_beregninger.py for hver tykkelse (alternativ B med ny plate_t, uk_plate og bunn_grop). Samme vektvariant, friksjon og mobilisering som anbefalingen for tennene (notat_glidning.md). Fra 2026-12-19 (kontrollen, funn B2) brukes plasseringene i inndata.json (tenner.plasseringer) og resultatet tenner_plassert, med basis uten passiv motstand foran den siste tanna."
   },
   "heissjakt_post": {
     "v": "Heissjakt i betong (nærmest Fjordgata), fra 1. etasje til over 5. etasje",

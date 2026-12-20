@@ -1,0 +1,6725 @@
+{
+ "_om": "Laget av scripts/kjeller_kantsone.py fra kantsone.json. Avlastningen q_r (kPa over hele bredden) er lasten plata kan bære tilbake fra bruddlegemet, som funksjon av avstanden a fra kuttet til kanten.",
+ "plate_andel_av_bredden": 0.683,
+ "last_over_legemet_kPa": 50.5,
+ "lastfaktor": 1.35,
+ "baereevne_dim_kPa": 162.7,
+ "fjaerstivhet_kN_m3": [
+  275,
+  313,
+  398,
+  477,
+  537,
+  610,
+  663,
+  676,
+  752,
+  840,
+  905,
+  1048,
+  1392,
+  1471,
+  1563,
+  1887,
+  1942,
+  2612,
+  2740,
+  3279,
+  3571,
+  5263,
+  6796,
+  7692,
+  10000
+ ],
+ "nedboyning_grense_mm": 50.0,
+ "varianter": {
+  "kantsone 8,5 m, 0,4 m, Ø20 c140 (grunnlaget 2026-12-19)": {
+   "detaljer": [
+    {
+     "a_m": 1.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 22.0,
+     "M_Ed_maks_kNm_per_m_bredde": 52.2,
+     "V_Ed_maks_kN_per_m_bredde": 30.4,
+     "kantsone_trengs_m": 6.6,
+     "p_maks_kPa": 61.8,
+     "p_min_kPa": 45.8,
+     "nedboyning_kanten_mm": 50.0
+    },
+    {
+     "a_m": 1.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 22.0,
+     "M_Ed_maks_kNm_per_m_bredde": 32.3,
+     "V_Ed_maks_kN_per_m_bredde": 30.4,
+     "kantsone_trengs_m": 2.65,
+     "p_maks_kPa": 76.0,
+     "p_min_kPa": 48.3,
+     "nedboyning_kanten_mm": 4.1
+    },
+    {
+     "a_m": 2.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 8.1,
+     "M_Ed_maks_kNm_per_m_bredde": 42.9,
+     "V_Ed_maks_kN_per_m_bredde": 21.6,
+     "kantsone_trengs_m": 6.3,
+     "p_maks_kPa": 59.9,
+     "p_min_kPa": 46.0,
+     "nedboyning_kanten_mm": 50.0
+    },
+    {
+     "a_m": 2.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 8.1,
+     "M_Ed_maks_kNm_per_m_bredde": 31.1,
+     "V_Ed_maks_kN_per_m_bredde": 21.6,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 71.7,
+     "p_min_kPa": 48.4,
+     "nedboyning_kanten_mm": 5.0
+    },
+    {
+     "a_m": 3.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 3.6,
+     "M_Ed_maks_kNm_per_m_bredde": 33.1,
+     "V_Ed_maks_kN_per_m_bredde": 14.5,
+     "kantsone_trengs_m": 5.45,
+     "p_maks_kPa": 58.2,
+     "p_min_kPa": 46.3,
+     "nedboyning_kanten_mm": 49.5
+    },
+    {
+     "a_m": 3.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 3.6,
+     "M_Ed_maks_kNm_per_m_bredde": 27.1,
+     "V_Ed_maks_kN_per_m_bredde": 14.5,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 67.0,
+     "p_min_kPa": 48.6,
+     "nedboyning_kanten_mm": 5.6
+    },
+    {
+     "a_m": 4.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 1.8,
+     "M_Ed_maks_kNm_per_m_bredde": 25.2,
+     "V_Ed_maks_kN_per_m_bredde": 9.7,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 57.0,
+     "p_min_kPa": 46.6,
+     "nedboyning_kanten_mm": 51.1
+    },
+    {
+     "a_m": 4.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 1.8,
+     "M_Ed_maks_kNm_per_m_bredde": 22.4,
+     "V_Ed_maks_kN_per_m_bredde": 9.7,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 63.0,
+     "p_min_kPa": 48.9,
+     "nedboyning_kanten_mm": 5.8
+    }
+   ],
+   "kapasitet_per_m_plate": {
+    "plate": {
+     "tykkelse_m": 0.3,
+     "d_mm": 240,
+     "x_over_d": 0.05,
+     "M_Rd_kNm_per_m": 46.2,
+     "V_Rd_c_kN_per_m": 131.5,
+     "V_Rd_s_kN_per_m": 295.0,
+     "V_Rd_max_kN_per_m": 762.3,
+     "M_Rd_tvers_kNm_per_m": 40.3
+    },
+    "kantsone": {
+     "tykkelse_m": 0.4,
+     "d_mm": 330,
+     "x_over_d": 0.19,
+     "M_Rd_kNm_per_m": 298.0,
+     "V_Rd_c_kN_per_m": 202.6,
+     "V_Rd_s_kN_per_m": 405.7,
+     "V_Rd_max_kN_per_m": 1048.1,
+     "M_Rd_tvers_kNm_per_m": 55.5
+    }
+   },
+   "kapasitet_per_m_bredde": {
+    "M_zone": 203.6,
+    "M_plate": 31.6,
+    "V": 277.2,
+    "bearing": 162.7,
+    "M_cross": 55.5
+   },
+   "avlastning": {
+    "alle stivheter, nedbøyning begrenset": [
+     {
+      "a_m": 0.5,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 0.75,
+      "q_r_kPa": 31.8,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.0,
+      "q_r_kPa": 22.0,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.25,
+      "q_r_kPa": 17.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.5,
+      "q_r_kPa": 13.0,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.75,
+      "q_r_kPa": 10.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.0,
+      "q_r_kPa": 8.1,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.25,
+      "q_r_kPa": 6.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.5,
+      "q_r_kPa": 5.3,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.75,
+      "q_r_kPa": 4.4,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.0,
+      "q_r_kPa": 3.6,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.25,
+      "q_r_kPa": 3.0,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.5,
+      "q_r_kPa": 2.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.75,
+      "q_r_kPa": 2.1,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.0,
+      "q_r_kPa": 1.8,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.25,
+      "q_r_kPa": 1.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.5,
+      "q_r_kPa": 1.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.75,
+      "q_r_kPa": 1.0,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.0,
+      "q_r_kPa": 0.9,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.25,
+      "q_r_kPa": 0.7,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.5,
+      "q_r_kPa": 0.6,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.75,
+      "q_r_kPa": 0.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 6.0,
+      "q_r_kPa": 0.4,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     }
+    ],
+    "bare bæreevne og armering (øvre)": [
+     {
+      "a_m": 0.5,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 0.75,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 1.0,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 1.25,
+      "q_r_kPa": 48.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 1.5,
+      "q_r_kPa": 38.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 1.75,
+      "q_r_kPa": 31.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.0,
+      "q_r_kPa": 26.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.25,
+      "q_r_kPa": 22.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.5,
+      "q_r_kPa": 19.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.75,
+      "q_r_kPa": 17.3,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.0,
+      "q_r_kPa": 15.3,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.25,
+      "q_r_kPa": 13.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.5,
+      "q_r_kPa": 12.3,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.75,
+      "q_r_kPa": 11.1,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.0,
+      "q_r_kPa": 10.1,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.25,
+      "q_r_kPa": 9.2,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.5,
+      "q_r_kPa": 8.4,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.75,
+      "q_r_kPa": 7.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.0,
+      "q_r_kPa": 6.3,
+      "styrer": "moment i plata bak kantsonen (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.25,
+      "q_r_kPa": 5.0,
+      "styrer": "moment i plata bak kantsonen (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.5,
+      "q_r_kPa": 4.0,
+      "styrer": "moment i plata bak kantsonen (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.75,
+      "q_r_kPa": 3.3,
+      "styrer": "moment i plata bak kantsonen (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 6.0,
+      "q_r_kPa": 2.7,
+      "styrer": "moment i plata bak kantsonen (k 10000 kN/m³)"
+     }
+    ]
+   },
+   "V_Ed_maks_kN_per_m_bredde": 34.1,
+   "boyler_trengs": false
+  },
+  "hele plata 0,5 m, Ø25 c150": {
+   "detaljer": [
+    {
+     "a_m": 1.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 23.7,
+     "M_Ed_maks_kNm_per_m_bredde": 57.8,
+     "V_Ed_maks_kN_per_m_bredde": 32.8,
+     "kantsone_trengs_m": 6.95,
+     "p_maks_kPa": 62.0,
+     "p_min_kPa": 45.0,
+     "nedboyning_kanten_mm": 49.9
+    },
+    {
+     "a_m": 1.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 23.7,
+     "M_Ed_maks_kNm_per_m_bredde": 39.6,
+     "V_Ed_maks_kN_per_m_bredde": 32.8,
+     "kantsone_trengs_m": 4.1,
+     "p_maks_kPa": 72.3,
+     "p_min_kPa": 48.7,
+     "nedboyning_kanten_mm": 3.2
+    },
+    {
+     "a_m": 2.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 8.8,
+     "M_Ed_maks_kNm_per_m_bredde": 47.4,
+     "V_Ed_maks_kN_per_m_bredde": 23.5,
+     "kantsone_trengs_m": 6.65,
+     "p_maks_kPa": 60.3,
+     "p_min_kPa": 45.3,
+     "nedboyning_kanten_mm": 50.2
+    },
+    {
+     "a_m": 2.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 8.8,
+     "M_Ed_maks_kNm_per_m_bredde": 37.0,
+     "V_Ed_maks_kN_per_m_bredde": 23.5,
+     "kantsone_trengs_m": 4.5,
+     "p_maks_kPa": 68.4,
+     "p_min_kPa": 48.8,
+     "nedboyning_kanten_mm": 3.7
+    },
+    {
+     "a_m": 3.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 3.9,
+     "M_Ed_maks_kNm_per_m_bredde": 36.2,
+     "V_Ed_maks_kN_per_m_bredde": 15.7,
+     "kantsone_trengs_m": 6.05,
+     "p_maks_kPa": 58.6,
+     "p_min_kPa": 45.8,
+     "nedboyning_kanten_mm": 49.8
+    },
+    {
+     "a_m": 3.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 3.9,
+     "M_Ed_maks_kNm_per_m_bredde": 31.2,
+     "V_Ed_maks_kN_per_m_bredde": 15.7,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 64.2,
+     "p_min_kPa": 48.9,
+     "nedboyning_kanten_mm": 3.8
+    },
+    {
+     "a_m": 4.0,
+     "k_kN_m3": 275,
+     "q_r_kPa": 1.9,
+     "M_Ed_maks_kNm_per_m_bredde": 26.7,
+     "V_Ed_maks_kN_per_m_bredde": 10.2,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 57.2,
+     "p_min_kPa": 46.2,
+     "nedboyning_kanten_mm": 50.7
+    },
+    {
+     "a_m": 4.0,
+     "k_kN_m3": 10000,
+     "q_r_kPa": 1.9,
+     "M_Ed_maks_kNm_per_m_bredde": 24.7,
+     "V_Ed_maks_kN_per_m_bredde": 10.2,
+     "kantsone_trengs_m": 0.0,
+     "p_maks_kPa": 60.7,
+     "p_min_kPa": 48.3,
+     "nedboyning_kanten_mm": 3.7
+    }
+   ],
+   "kapasitet_per_m_plate": {
+    "plate": {
+     "tykkelse_m": 0.3,
+     "d_mm": 240,
+     "x_over_d": 0.05,
+     "M_Rd_kNm_per_m": 46.2,
+     "V_Rd_c_kN_per_m": 131.5,
+     "V_Rd_s_kN_per_m": 295.0,
+     "V_Rd_max_kN_per_m": 762.3,
+     "M_Rd_tvers_kNm_per_m": 40.3
+    },
+    "kantsone": {
+     "tykkelse_m": 0.5,
+     "d_mm": 425,
+     "x_over_d": 0.21,
+     "M_Rd_kNm_per_m": 553.6,
+     "V_Rd_c_kN_per_m": 257.8,
+     "V_Rd_s_kN_per_m": 522.5,
+     "V_Rd_max_kN_per_m": 1349.8,
+     "M_Rd_tvers_kNm_per_m": 72.3
+    }
+   },
+   "kapasitet_per_m_bredde": {
+    "M_zone": 378.3,
+    "M_plate": 31.6,
+    "V": 357.0,
+    "bearing": 162.7,
+    "M_cross": 72.3
+   },
+   "avlastning": {
+    "alle stivheter, nedbøyning begrenset": [
+     {
+      "a_m": 0.5,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 0.75,
+      "q_r_kPa": 34.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.0,
+      "q_r_kPa": 23.7,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.25,
+      "q_r_kPa": 18.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.5,
+      "q_r_kPa": 14.1,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 1.75,
+      "q_r_kPa": 11.0,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.0,
+      "q_r_kPa": 8.8,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.25,
+      "q_r_kPa": 7.1,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.5,
+      "q_r_kPa": 5.8,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 2.75,
+      "q_r_kPa": 4.7,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.0,
+      "q_r_kPa": 3.9,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.25,
+      "q_r_kPa": 3.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.5,
+      "q_r_kPa": 2.7,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 3.75,
+      "q_r_kPa": 2.2,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.0,
+      "q_r_kPa": 1.9,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.25,
+      "q_r_kPa": 1.6,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.5,
+      "q_r_kPa": 1.3,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 4.75,
+      "q_r_kPa": 1.1,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.0,
+      "q_r_kPa": 0.9,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.25,
+      "q_r_kPa": 0.7,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.5,
+      "q_r_kPa": 0.6,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 5.75,
+      "q_r_kPa": 0.5,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     },
+     {
+      "a_m": 6.0,
+      "q_r_kPa": 0.4,
+      "styrer": "nedbøyning ved kanten (k 275 kN/m³)"
+     }
+    ],
+    "bare bæreevne og armering (øvre)": [
+     {
+      "a_m": 0.5,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 0.75,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 1.0,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 1.25,
+      "q_r_kPa": 50.5,
+      "styrer": "lasten"
+     },
+     {
+      "a_m": 1.5,
+      "q_r_kPa": 49.4,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 1.75,
+      "q_r_kPa": 40.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.0,
+      "q_r_kPa": 34.3,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.25,
+      "q_r_kPa": 29.4,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.5,
+      "q_r_kPa": 25.6,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 2.75,
+      "q_r_kPa": 22.5,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.0,
+      "q_r_kPa": 19.9,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.25,
+      "q_r_kPa": 17.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.5,
+      "q_r_kPa": 16.0,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 3.75,
+      "q_r_kPa": 14.4,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.0,
+      "q_r_kPa": 13.0,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.25,
+      "q_r_kPa": 11.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.5,
+      "q_r_kPa": 10.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 4.75,
+      "q_r_kPa": 9.7,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.0,
+      "q_r_kPa": 8.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.25,
+      "q_r_kPa": 8.0,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.5,
+      "q_r_kPa": 7.2,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 5.75,
+      "q_r_kPa": 6.5,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     },
+     {
+      "a_m": 6.0,
+      "q_r_kPa": 5.8,
+      "styrer": "bæreevne bak kuttet (k 10000 kN/m³)"
+     }
+    ]
+   },
+   "V_Ed_maks_kN_per_m_bredde": 34.6,
+   "boyler_trengs": false
+  }
+ },
+ "peler": {
+  "sone_m": 4.0,
+  "lastareal_m2": 69.6,
+  "q_bruddgrense_kPa": 79.7,
+  "N_Ed_kN": 5799,
+  "negativ_friksjon_k_kN_per_pel": 27.1,
+  "negativ_friksjon_d_kN_per_pel": 36.6,
+  "leire": {
+   "middels": {
+    "su_middel_kPa": 33.9,
+    "R_k_per_pel_kN": 200,
+    "R_d_per_pel_kN": 134,
+    "antall_med_spiss_paa": {
+     "kote": -16.5,
+     "antall": 60,
+     "pelemeter": 1008
+    },
+    "spiss_for_samme_antall_som_middels": {
+     "antall": 60,
+     "kote": -16.5,
+     "lengde_m": 16.8
+    },
+    "blokkbrudd_utnyttelse": 0.2
+   },
+   "bløt": {
+    "su_middel_kPa": 19.2,
+    "R_k_per_pel_kN": 114,
+    "R_d_per_pel_kN": 76,
+    "antall_med_spiss_paa": {
+     "kote": -16.5,
+     "antall": 148,
+     "pelemeter": 2486
+    },
+    "spiss_for_samme_antall_som_middels": {
+     "antall": 60,
+     "kote": -22.5,
+     "lengde_m": 22.8
+    },
+    "blokkbrudd_utnyttelse": 0.35
+   },
+   "fast": {
+    "su_middel_kPa": 48.5,
+    "R_k_per_pel_kN": 287,
+    "R_d_per_pel_kN": 191,
+    "antall_med_spiss_paa": {
+     "kote": -16.5,
+     "antall": 38,
+     "pelemeter": 638
+    },
+    "spiss_for_samme_antall_som_middels": {
+     "antall": 60,
+     "kote": -16.5,
+     "lengde_m": 16.8
+    },
+    "blokkbrudd_utnyttelse": 0.14
+   }
+  },
+  "sideveis": {
+   "F_fyll_bruddgrense_kN_per_pel": 35.8,
+   "F_leire_over_friksjonssonen_kN_per_pel": 194.6,
+   "M_innspent_hode_kNm": 712.2,
+   "M_Rd_pel_kNm": 234.0,
+   "vegg_mm": 10.0
+  },
+  "antall": 60,
+  "lengde_m": 16.8,
+  "pelemeter": 1008
+ },
+ "stabilitet": {
+  "i dag, før ombyggingen": {
+   "for, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.138,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.117,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.106,
+     "vc": 35.25,
+     "zc": 8.5,
+     "R": 15.5,
+     "v_inn": 21.89,
+     "v_ut": 45.49,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "for_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 0.787,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.773,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.773,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.176,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.89,
+     "v_ut": 33.59,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.219,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.219,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 0.956,
+     "vc": 33.0,
+     "zc": 0.75,
+     "R": 1.5,
+     "v_inn": 31.71,
+     "v_ut": 33.63,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.979,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.979,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.176,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.89,
+     "v_ut": 33.59,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.219,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.219,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 0.959,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.89,
+     "v_ut": 33.59,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.035,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.035,
+     "vc": 33.25,
+     "zc": 1.5,
+     "R": 2.25,
+     "v_inn": 31.57,
+     "v_ut": 33.83,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.084,
+     "vc": 35.0,
+     "zc": 7.25,
+     "R": 15.0,
+     "v_inn": 21.7,
+     "v_ut": 45.85,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "for_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.928,
+     "vc": 32.75,
+     "zc": 1.75,
+     "R": 4.5,
+     "v_inn": 28.53,
+     "v_ut": 36.06,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.836,
+     "vc": 34.5,
+     "zc": 6.25,
+     "R": 13.5,
+     "v_inn": 22.36,
+     "v_ut": 44.43,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "for, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.042,
+     "vc": 35.0,
+     "zc": 8.0,
+     "R": 15.25,
+     "v_inn": 21.67,
+     "v_ut": 45.45,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "for_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.822,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "for, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.136,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.144,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   },
+   "for_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 0.917,
+     "vc": 32.75,
+     "zc": 0.25,
+     "R": 1.0,
+     "v_inn": 31.8,
+     "v_ut": 33.37,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.949,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 1.25,
+     "v_inn": 31.61,
+     "v_ut": 33.42,
+     "bunn": -0.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "etter, uten hjelp fra plata": {
+   "drift, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.95,
+     "vc": 33.5,
+     "zc": 2.75,
+     "R": 5.75,
+     "v_inn": 28.33,
+     "v_ut": 37.37,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.886,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.25,
+     "v_inn": 22.44,
+     "v_ut": 44.11,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.712,
+     "vc": 32.75,
+     "zc": 1.75,
+     "R": 4.25,
+     "v_inn": 28.82,
+     "v_ut": 35.77,
+     "bunn": -2.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.703,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.78,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.622,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.318,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.295,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.581,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 2.351,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.887,
+     "vc": 32.75,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.09,
+     "v_ut": 34.54,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.876,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.979,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.879,
+     "vc": 35.0,
+     "zc": 6.75,
+     "R": 14.5,
+     "v_inn": 21.96,
+     "v_ut": 45.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.759,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.707,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.335,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.335,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.162,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.25,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.162,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.25,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.335,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.335,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.162,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.25,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.162,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.25,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.996,
+     "vc": 35.75,
+     "zc": 2.0,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 42.04,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.861,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.814,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.709,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.212,
+     "vc": 34.0,
+     "zc": 1.75,
+     "R": 3.75,
+     "v_inn": 30.67,
+     "v_ut": 36.19,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.212,
+     "vc": 34.0,
+     "zc": 1.75,
+     "R": 3.75,
+     "v_inn": 30.67,
+     "v_ut": 36.19,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   },
+   "drift, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.212,
+     "vc": 34.0,
+     "zc": 1.75,
+     "R": 3.75,
+     "v_inn": 30.67,
+     "v_ut": 36.19,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.212,
+     "vc": 34.0,
+     "zc": 1.75,
+     "R": 3.75,
+     "v_inn": 30.67,
+     "v_ut": 36.19,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "etter, med kantsonen": {
+   "drift, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.983,
+     "vc": 33.5,
+     "zc": 2.75,
+     "R": 5.75,
+     "v_inn": 28.33,
+     "v_ut": 37.37,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.891,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.25,
+     "v_inn": 22.44,
+     "v_ut": 44.11,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.732,
+     "vc": 33.5,
+     "zc": 2.75,
+     "R": 5.75,
+     "v_inn": 28.33,
+     "v_ut": 37.37,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.706,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.85,
+     "vc": 33.25,
+     "zc": 3.0,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 36.9,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.63,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.358,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.301,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.682,
+     "vc": 33.25,
+     "zc": 3.0,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 36.9,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 2.363,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.96,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.884,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.005,
+     "vc": 35.0,
+     "zc": 2.75,
+     "R": 7.25,
+     "v_inn": 28.21,
+     "v_ut": 40.33,
+     "bunn": -4.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.883,
+     "vc": 35.0,
+     "zc": 6.75,
+     "R": 14.5,
+     "v_inn": 21.96,
+     "v_ut": 45.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.775,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.709,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.442,
+     "vc": 33.25,
+     "zc": 2.75,
+     "R": 4.25,
+     "v_inn": 29.91,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.442,
+     "vc": 33.25,
+     "zc": 2.75,
+     "R": 4.25,
+     "v_inn": 29.91,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.243,
+     "vc": 33.0,
+     "zc": 1.75,
+     "R": 3.25,
+     "v_inn": 30.2,
+     "v_ut": 34.78,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.243,
+     "vc": 33.0,
+     "zc": 1.75,
+     "R": 3.25,
+     "v_inn": 30.2,
+     "v_ut": 34.78,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.442,
+     "vc": 33.25,
+     "zc": 2.75,
+     "R": 4.25,
+     "v_inn": 29.91,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.442,
+     "vc": 33.25,
+     "zc": 2.75,
+     "R": 4.25,
+     "v_inn": 29.91,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.243,
+     "vc": 33.0,
+     "zc": 1.75,
+     "R": 3.25,
+     "v_inn": 30.2,
+     "v_ut": 34.78,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.243,
+     "vc": 33.0,
+     "zc": 1.75,
+     "R": 3.25,
+     "v_inn": 30.2,
+     "v_ut": 34.78,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.017,
+     "vc": 35.75,
+     "zc": 2.0,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 42.04,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.865,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.829,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.712,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.316,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.316,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.14,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.14,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   },
+   "drift, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.316,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.316,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.14,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.14,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "a1 lettfylling 1 m under plata, siste 4 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.928,
+     "vc": 33.5,
+     "zc": 2.75,
+     "R": 5.75,
+     "v_inn": 28.33,
+     "v_ut": 37.37,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.737,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.736,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.356,
+     "vc": 34.5,
+     "zc": 8.5,
+     "R": 15.0,
+     "v_inn": 21.76,
+     "v_ut": 44.22,
+     "bunn": -6.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.958,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.736,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.321,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.321,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.981,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.745,
+     "vc": 33.75,
+     "zc": 4.75,
+     "R": 12.75,
+     "v_inn": 21.8,
+     "v_ut": 43.93,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.199,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.199,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "a2 lettfylling 1 m under plata, siste 6 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.928,
+     "vc": 33.5,
+     "zc": 2.75,
+     "R": 5.75,
+     "v_inn": 28.33,
+     "v_ut": 37.37,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.768,
+     "vc": 33.0,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 21.96,
+     "v_ut": 41.42,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.736,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.408,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.958,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.768,
+     "vc": 34.5,
+     "zc": 6.5,
+     "R": 14.0,
+     "v_inn": 21.91,
+     "v_ut": 44.8,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.321,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.321,
+     "vc": 33.0,
+     "zc": 1.5,
+     "R": 3.0,
+     "v_inn": 30.38,
+     "v_ut": 34.72,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.981,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.776,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.199,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.199,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "a3 lettfylling 2 m under plata, siste 4 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.267,
+     "vc": 36.0,
+     "zc": 3.75,
+     "R": 8.5,
+     "v_inn": 28.36,
+     "v_ut": 41.83,
+     "bunn": -4.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.766,
+     "vc": 33.0,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 21.96,
+     "v_ut": 41.42,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.37,
+     "vc": 36.0,
+     "zc": 3.75,
+     "R": 8.5,
+     "v_inn": 28.36,
+     "v_ut": 41.83,
+     "bunn": -4.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.406,
+     "vc": 33.25,
+     "zc": 7.75,
+     "R": 13.5,
+     "v_inn": 21.79,
+     "v_ut": 42.0,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.249,
+     "vc": 36.0,
+     "zc": 3.75,
+     "R": 8.5,
+     "v_inn": 28.36,
+     "v_ut": 41.83,
+     "bunn": -4.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.767,
+     "vc": 33.5,
+     "zc": 5.5,
+     "R": 12.5,
+     "v_inn": 22.1,
+     "v_ut": 43.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.64,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.384,
+     "vc": 33.25,
+     "zc": 7.75,
+     "R": 13.5,
+     "v_inn": 21.79,
+     "v_ut": 42.0,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.224,
+     "vc": 35.75,
+     "zc": 2.0,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 42.04,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.771,
+     "vc": 32.5,
+     "zc": 3.5,
+     "R": 11.25,
+     "v_inn": 21.67,
+     "v_ut": 42.05,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.417,
+     "vc": 34.0,
+     "zc": 2.0,
+     "R": 4.0,
+     "v_inn": 30.5,
+     "v_ut": 36.24,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.349,
+     "vc": 32.75,
+     "zc": 5.25,
+     "R": 12.0,
+     "v_inn": 21.81,
+     "v_ut": 41.88,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   }
+  },
+  "b1 peler under plata, siste 4 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.513,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.78,
+     "vc": 33.25,
+     "zc": 7.75,
+     "R": 13.5,
+     "v_inn": 21.79,
+     "v_ut": 42.0,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.811,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.429,
+     "vc": 33.25,
+     "zc": 7.5,
+     "R": 13.5,
+     "v_inn": 21.62,
+     "v_ut": 42.33,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.104,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.472,
+     "vc": 37.25,
+     "zc": 3.75,
+     "R": 9.75,
+     "v_inn": 28.24,
+     "v_ut": 44.3,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.774,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.966,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.408,
+     "vc": 33.25,
+     "zc": 7.5,
+     "R": 13.5,
+     "v_inn": 21.62,
+     "v_ut": 42.33,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.966,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.418,
+     "vc": 37.5,
+     "zc": 2.5,
+     "R": 9.5,
+     "v_inn": 28.36,
+     "v_ut": 45.21,
+     "bunn": -7.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.772,
+     "vc": 32.5,
+     "zc": 3.5,
+     "R": 11.25,
+     "v_inn": 21.67,
+     "v_ut": 42.05,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.638,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.359,
+     "vc": 32.75,
+     "zc": 4.75,
+     "R": 11.75,
+     "v_inn": 21.74,
+     "v_ut": 41.99,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.638,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "b2 peler under plata, siste 6 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.513,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.87,
+     "vc": 33.25,
+     "zc": 7.0,
+     "R": 13.25,
+     "v_inn": 21.67,
+     "v_ut": 42.5,
+     "bunn": -6.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.811,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.511,
+     "vc": 26.75,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.63,
+     "v_ut": 27.78,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.472,
+     "vc": 37.25,
+     "zc": 3.75,
+     "R": 9.75,
+     "v_inn": 28.24,
+     "v_ut": 44.3,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.853,
+     "vc": 35.0,
+     "zc": 7.25,
+     "R": 15.0,
+     "v_inn": 21.7,
+     "v_ut": 45.85,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.966,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.511,
+     "vc": 26.75,
+     "zc": 1.0,
+     "R": 1.25,
+     "v_inn": 25.63,
+     "v_ut": 27.78,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.418,
+     "vc": 37.5,
+     "zc": 2.5,
+     "R": 9.5,
+     "v_inn": 28.36,
+     "v_ut": 45.21,
+     "bunn": -7.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.849,
+     "vc": 32.5,
+     "zc": 3.5,
+     "R": 11.25,
+     "v_inn": 21.67,
+     "v_ut": 42.05,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.638,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.494,
+     "vc": 33.0,
+     "zc": 5.25,
+     "R": 12.25,
+     "v_inn": 21.67,
+     "v_ut": 42.48,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "c1 spunt til −4": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.749,
+     "vc": 35.0,
+     "zc": 2.0,
+     "R": 7.0,
+     "v_inn": 28.26,
+     "v_ut": 40.59,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.699,
+     "vc": 34.25,
+     "zc": 6.0,
+     "R": 11.25,
+     "v_inn": 24.42,
+     "v_ut": 41.68,
+     "bunn": -5.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.419,
+     "vc": 35.0,
+     "zc": 2.0,
+     "R": 7.0,
+     "v_inn": 28.26,
+     "v_ut": 40.59,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.289,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.754,
+     "vc": 34.75,
+     "zc": 1.5,
+     "R": 6.5,
+     "v_inn": 28.41,
+     "v_ut": 40.19,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.703,
+     "vc": 34.25,
+     "zc": 4.0,
+     "R": 8.75,
+     "v_inn": 26.27,
+     "v_ut": 40.47,
+     "bunn": -4.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.398,
+     "vc": 35.0,
+     "zc": 2.0,
+     "R": 7.0,
+     "v_inn": 28.26,
+     "v_ut": 40.59,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.273,
+     "vc": 34.5,
+     "zc": 8.0,
+     "R": 14.0,
+     "v_inn": 22.61,
+     "v_ut": 43.39,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.786,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.705,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.346,
+     "vc": 35.0,
+     "zc": 2.0,
+     "R": 7.0,
+     "v_inn": 28.26,
+     "v_ut": 40.59,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.233,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "c2 spunt til −6": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.903,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.704,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.75,
+     "v_inn": 21.83,
+     "v_ut": 44.81,
+     "bunn": -6.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.686,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.285,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.873,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.699,
+     "vc": 34.75,
+     "zc": 5.0,
+     "R": 12.0,
+     "v_inn": 23.66,
+     "v_ut": 43.88,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.64,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.27,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.8,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.703,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.466,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.229,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "c3 spunt til −8": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 7.793,
+     "vc": 30.0,
+     "zc": 1.25,
+     "R": 2.0,
+     "v_inn": 28.28,
+     "v_ut": 31.55,
+     "bunn": -0.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 3.863,
+     "vc": 27.0,
+     "zc": 4.5,
+     "R": 6.5,
+     "v_inn": 21.81,
+     "v_ut": 31.62,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 8.336,
+     "vc": 30.25,
+     "zc": 4.0,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 31.67,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 5.733,
+     "vc": 27.25,
+     "zc": 5.75,
+     "R": 7.25,
+     "v_inn": 22.1,
+     "v_ut": 31.58,
+     "bunn": -1.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 8.336,
+     "vc": 30.25,
+     "zc": 4.0,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 31.67,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 6.403,
+     "vc": 27.0,
+     "zc": 4.5,
+     "R": 6.5,
+     "v_inn": 21.81,
+     "v_ut": 31.62,
+     "bunn": -2.0,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 8.336,
+     "vc": 30.25,
+     "zc": 4.0,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 31.67,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 7.378,
+     "vc": 28.25,
+     "zc": 11.25,
+     "R": 11.5,
+     "v_inn": 23.98,
+     "v_ut": 30.78,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 8.336,
+     "vc": 30.25,
+     "zc": 4.0,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 31.67,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 7.378,
+     "vc": 28.25,
+     "zc": 11.25,
+     "R": 11.5,
+     "v_inn": 23.98,
+     "v_ut": 30.78,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 8.336,
+     "vc": 30.25,
+     "zc": 4.0,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 31.67,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 7.378,
+     "vc": 28.25,
+     "zc": 11.25,
+     "R": 11.5,
+     "v_inn": 23.98,
+     "v_ut": 30.78,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "d1 jordforbedring 2 m bred til −4": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.761,
+     "vc": 35.25,
+     "zc": 0.75,
+     "R": 7.0,
+     "v_inn": 28.34,
+     "v_ut": 41.55,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.672,
+     "vc": 34.25,
+     "zc": 6.0,
+     "R": 11.25,
+     "v_inn": 24.42,
+     "v_ut": 41.68,
+     "bunn": -5.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.42,
+     "vc": 35.25,
+     "zc": 0.75,
+     "R": 7.0,
+     "v_inn": 28.34,
+     "v_ut": 41.55,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.242,
+     "vc": 35.0,
+     "zc": 6.5,
+     "R": 12.25,
+     "v_inn": 24.29,
+     "v_ut": 43.09,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.751,
+     "vc": 34.5,
+     "zc": 0.5,
+     "R": 6.25,
+     "v_inn": 28.33,
+     "v_ut": 40.2,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.668,
+     "vc": 34.5,
+     "zc": 2.5,
+     "R": 8.25,
+     "v_inn": 26.56,
+     "v_ut": 41.19,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.379,
+     "vc": 35.25,
+     "zc": 0.75,
+     "R": 7.0,
+     "v_inn": 28.34,
+     "v_ut": 41.55,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.225,
+     "vc": 35.0,
+     "zc": 6.5,
+     "R": 12.25,
+     "v_inn": 24.29,
+     "v_ut": 43.09,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.726,
+     "vc": 35.25,
+     "zc": 0.75,
+     "R": 7.0,
+     "v_inn": 28.34,
+     "v_ut": 41.55,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.682,
+     "vc": 34.5,
+     "zc": 4.25,
+     "R": 10.75,
+     "v_inn": 24.43,
+     "v_ut": 42.82,
+     "bunn": -6.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.315,
+     "vc": 35.25,
+     "zc": 0.75,
+     "R": 7.0,
+     "v_inn": 28.34,
+     "v_ut": 41.55,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.195,
+     "vc": 33.0,
+     "zc": 3.25,
+     "R": 8.0,
+     "v_inn": 25.5,
+     "v_ut": 39.19,
+     "bunn": -4.75,
+     "kutter_vange": false
+    }
+   }
+  },
+  "d2 jordforbedring 2 m bred til −6": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.886,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.681,
+     "vc": 35.5,
+     "zc": 7.75,
+     "R": 14.75,
+     "v_inn": 22.61,
+     "v_ut": 45.43,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.635,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.241,
+     "vc": 35.5,
+     "zc": 7.75,
+     "R": 14.75,
+     "v_inn": 22.61,
+     "v_ut": 45.43,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.859,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.672,
+     "vc": 35.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 23.64,
+     "v_ut": 45.07,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.594,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.228,
+     "vc": 35.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 23.64,
+     "v_ut": 45.07,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.785,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.672,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 10.75,
+     "v_inn": 24.16,
+     "v_ut": 43.36,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.483,
+     "vc": 34.5,
+     "zc": -1.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.67,
+     "bunn": -7.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.19,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "e1 spunt til −6 og kantsonen": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.921,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.706,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.75,
+     "v_inn": 21.83,
+     "v_ut": 44.81,
+     "bunn": -6.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.72,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.29,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.89,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.702,
+     "vc": 34.75,
+     "zc": 5.0,
+     "R": 12.0,
+     "v_inn": 23.66,
+     "v_ut": 43.88,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.673,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.275,
+     "vc": 34.75,
+     "zc": 8.25,
+     "R": 15.0,
+     "v_inn": 21.83,
+     "v_ut": 44.66,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.816,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.705,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.494,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.233,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "e2 peler siste 4 m og spunt til −4": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.427,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.78,
+     "vc": 33.0,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 21.96,
+     "v_ut": 41.42,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.666,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.421,
+     "vc": 34.5,
+     "zc": 7.75,
+     "R": 14.75,
+     "v_inn": 21.61,
+     "v_ut": 44.61,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.899,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.394,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.772,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.564,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.405,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.721,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.344,
+     "vc": 35.75,
+     "zc": 2.0,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 42.04,
+     "bunn": -5.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.771,
+     "vc": 32.5,
+     "zc": 3.5,
+     "R": 11.25,
+     "v_inn": 21.67,
+     "v_ut": 42.05,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.379,
+     "vc": 36.0,
+     "zc": 3.0,
+     "R": 8.25,
+     "v_inn": 28.27,
+     "v_ut": 42.17,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.357,
+     "vc": 32.75,
+     "zc": 4.75,
+     "R": 11.75,
+     "v_inn": 21.74,
+     "v_ut": 41.99,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 3.378,
+     "vc": 35.0,
+     "zc": 2.0,
+     "R": 7.0,
+     "v_inn": 28.26,
+     "v_ut": 40.59,
+     "bunn": -5.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.433,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, etter uten hjelp fra plata": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.63,
+     "vc": 33.0,
+     "zc": 2.25,
+     "R": 5.0,
+     "v_inn": 28.44,
+     "v_ut": 36.49,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.588,
+     "vc": 33.0,
+     "zc": 6.25,
+     "R": 10.75,
+     "v_inn": 23.87,
+     "v_ut": 39.83,
+     "bunn": -4.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.184,
+     "vc": 33.0,
+     "zc": 2.25,
+     "R": 5.0,
+     "v_inn": 28.44,
+     "v_ut": 36.49,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.09,
+     "vc": 33.0,
+     "zc": 6.25,
+     "R": 10.75,
+     "v_inn": 23.87,
+     "v_ut": 39.83,
+     "bunn": -4.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.684,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 4.5,
+     "v_inn": 28.31,
+     "v_ut": 36.8,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.598,
+     "vc": 34.0,
+     "zc": 4.5,
+     "R": 11.5,
+     "v_inn": 23.22,
+     "v_ut": 43.04,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.162,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.25,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.087,
+     "vc": 34.0,
+     "zc": 5.75,
+     "R": 11.25,
+     "v_inn": 24.02,
+     "v_ut": 41.71,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.763,
+     "vc": 32.5,
+     "zc": -1.25,
+     "R": 4.25,
+     "v_inn": 28.25,
+     "v_ut": 36.7,
+     "bunn": -5.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.61,
+     "vc": 33.0,
+     "zc": 3.25,
+     "R": 10.75,
+     "v_inn": 22.66,
+     "v_ut": 42.13,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.061,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, c2 spunt til −6": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.828,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.602,
+     "vc": 34.0,
+     "zc": 5.25,
+     "R": 11.5,
+     "v_inn": 23.51,
+     "v_ut": 42.46,
+     "bunn": -6.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.546,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.104,
+     "vc": 34.0,
+     "zc": 5.75,
+     "R": 12.0,
+     "v_inn": 23.21,
+     "v_ut": 42.68,
+     "bunn": -6.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.8,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.594,
+     "vc": 34.0,
+     "zc": 4.5,
+     "R": 11.5,
+     "v_inn": 23.22,
+     "v_ut": 43.04,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.504,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.09,
+     "vc": 34.0,
+     "zc": 4.5,
+     "R": 11.5,
+     "v_inn": 23.22,
+     "v_ut": 43.04,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.748,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.607,
+     "vc": 33.0,
+     "zc": 3.25,
+     "R": 10.75,
+     "v_inn": 22.66,
+     "v_ut": 42.13,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.367,
+     "vc": 34.5,
+     "zc": -0.5,
+     "R": 6.25,
+     "v_inn": 28.25,
+     "v_ut": 40.51,
+     "bunn": -6.75,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.075,
+     "vc": 34.0,
+     "zc": 5.0,
+     "R": 11.75,
+     "v_inn": 23.14,
+     "v_ut": 42.94,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   }
+  },
+  "trapperommet, b1 peler siste 4 m": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.513,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.67,
+     "vc": 30.75,
+     "zc": 3.75,
+     "R": 7.75,
+     "v_inn": 23.68,
+     "v_ut": 36.55,
+     "bunn": -4.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 2.811,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.236,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 4.104,
+     "vc": 37.5,
+     "zc": 4.0,
+     "R": 10.0,
+     "v_inn": 28.25,
+     "v_ut": 44.61,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 1.236,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.472,
+     "vc": 37.25,
+     "zc": 3.75,
+     "R": 9.75,
+     "v_inn": 28.24,
+     "v_ut": 44.3,
+     "bunn": -6.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.675,
+     "vc": 30.75,
+     "zc": 3.5,
+     "R": 8.25,
+     "v_inn": 23.02,
+     "v_ut": 37.34,
+     "bunn": -4.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.966,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.23,
+     "vc": 32.25,
+     "zc": 5.5,
+     "R": 10.75,
+     "v_inn": 22.72,
+     "v_ut": 39.89,
+     "bunn": -5.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.966,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 4.0,
+     "v_inn": 30.06,
+     "v_ut": 35.09,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.236,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.418,
+     "vc": 37.5,
+     "zc": 2.5,
+     "R": 9.5,
+     "v_inn": 28.36,
+     "v_ut": 45.21,
+     "bunn": -7.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.672,
+     "vc": 33.0,
+     "zc": 3.25,
+     "R": 10.75,
+     "v_inn": 22.66,
+     "v_ut": 42.13,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.638,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.191,
+     "vc": 32.75,
+     "zc": 5.25,
+     "R": 12.0,
+     "v_inn": 21.81,
+     "v_ut": 41.88,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.638,
+     "vc": 34.5,
+     "zc": 3.25,
+     "R": 5.25,
+     "v_inn": 30.31,
+     "v_ut": 36.91,
+     "bunn": -2.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.236,
+     "vc": 28.5,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 27.78,
+     "v_ut": 29.17,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "motfylling 1,0 m til v 36 på slammet": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.602,
+     "vc": 39.5,
+     "zc": 4.0,
+     "R": 5.75,
+     "v_inn": 35.56,
+     "v_ut": 39.1,
+     "bunn": -1.75,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 0.793,
+     "vc": 35.5,
+     "zc": 4.25,
+     "R": 8.25,
+     "v_inn": 28.29,
+     "v_ut": 40.64,
+     "bunn": -4.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.722,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.25,
+     "v_inn": 22.44,
+     "v_ut": 44.11,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.602,
+     "vc": 39.5,
+     "zc": 4.0,
+     "R": 5.75,
+     "v_inn": 35.56,
+     "v_ut": 39.1,
+     "bunn": -1.75,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 1.478,
+     "vc": 35.5,
+     "zc": 4.25,
+     "R": 8.25,
+     "v_inn": 28.29,
+     "v_ut": 40.64,
+     "bunn": -4.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.32,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.75,
+     "v_inn": 21.83,
+     "v_ut": 44.81,
+     "bunn": -6.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.602,
+     "vc": 39.5,
+     "zc": 4.0,
+     "R": 5.75,
+     "v_inn": 35.56,
+     "v_ut": 39.1,
+     "bunn": -1.75,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 0.798,
+     "vc": 35.75,
+     "zc": 2.25,
+     "R": 7.75,
+     "v_inn": 28.29,
+     "v_ut": 41.94,
+     "bunn": -5.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.718,
+     "vc": 35.25,
+     "zc": 6.75,
+     "R": 14.5,
+     "v_inn": 22.21,
+     "v_ut": 45.92,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.602,
+     "vc": 39.5,
+     "zc": 4.0,
+     "R": 5.75,
+     "v_inn": 35.56,
+     "v_ut": 39.1,
+     "bunn": -1.75,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 1.363,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.62,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.297,
+     "vc": 35.0,
+     "zc": 9.25,
+     "R": 15.25,
+     "v_inn": 22.44,
+     "v_ut": 44.11,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.461,
+     "vc": 38.5,
+     "zc": 1.25,
+     "R": 3.25,
+     "v_inn": 35.62,
+     "v_ut": 39.42,
+     "bunn": -2.0,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 0.825,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.722,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.461,
+     "vc": 38.5,
+     "zc": 1.25,
+     "R": 3.25,
+     "v_inn": 35.62,
+     "v_ut": 39.42,
+     "bunn": -2.0,
+     "kutter_vange": false
+    },
+    "under_lokalt": {
+     "FS": 1.363,
+     "vc": 32.75,
+     "zc": 0.5,
+     "R": 2.0,
+     "v_inn": 30.8,
+     "v_ut": 34.62,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.26,
+     "vc": 35.5,
+     "zc": 8.0,
+     "R": 15.25,
+     "v_inn": 22.17,
+     "v_ut": 45.95,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   }
+  },
+  "fyllet φ 35°, uten hjelp fra plata": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.716,
+     "vc": 32.75,
+     "zc": 1.75,
+     "R": 4.25,
+     "v_inn": 28.82,
+     "v_ut": 35.77,
+     "bunn": -2.5,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.707,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.336,
+     "vc": 33.0,
+     "zc": 3.0,
+     "R": 5.25,
+     "v_inn": 28.54,
+     "v_ut": 36.07,
+     "bunn": -2.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.302,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.0,
+     "v_inn": 22.71,
+     "v_ut": 42.01,
+     "bunn": -5.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.769,
+     "vc": 33.75,
+     "zc": 1.75,
+     "R": 5.75,
+     "v_inn": 28.22,
+     "v_ut": 38.34,
+     "bunn": -4.0,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.71,
+     "vc": 33.5,
+     "zc": 5.75,
+     "R": 13.0,
+     "v_inn": 21.64,
+     "v_ut": 43.39,
+     "bunn": -7.25,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.372,
+     "vc": 32.75,
+     "zc": 1.75,
+     "R": 4.5,
+     "v_inn": 28.53,
+     "v_ut": 36.06,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.295,
+     "vc": 33.75,
+     "zc": 7.5,
+     "R": 13.5,
+     "v_inn": 22.12,
+     "v_ut": 42.67,
+     "bunn": -6.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.83,
+     "vc": 35.5,
+     "zc": 1.0,
+     "R": 7.25,
+     "v_inn": 28.34,
+     "v_ut": 41.84,
+     "bunn": -6.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.724,
+     "vc": 34.0,
+     "zc": 4.0,
+     "R": 11.75,
+     "v_inn": 22.84,
+     "v_ut": 43.53,
+     "bunn": -7.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.28,
+     "vc": 33.5,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 30.58,
+     "v_ut": 35.36,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.267,
+     "vc": 34.25,
+     "zc": 6.5,
+     "R": 13.5,
+     "v_inn": 22.11,
+     "v_ut": 44.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   }
+  },
+  "b3 peler fra v 29,65, utenfor trapperommet": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.036,
+     "vc": 33.25,
+     "zc": 2.5,
+     "R": 5.5,
+     "v_inn": 28.23,
+     "v_ut": 37.09,
+     "bunn": -3.0,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.744,
+     "vc": 33.25,
+     "zc": 7.75,
+     "R": 13.5,
+     "v_inn": 21.79,
+     "v_ut": 42.0,
+     "bunn": -5.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.105,
+     "vc": 35.0,
+     "zc": 2.75,
+     "R": 7.25,
+     "v_inn": 28.21,
+     "v_ut": 40.33,
+     "bunn": -4.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.738,
+     "vc": 33.5,
+     "zc": 5.5,
+     "R": 12.5,
+     "v_inn": 22.1,
+     "v_ut": 43.01,
+     "bunn": -7.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.15,
+     "vc": 34.25,
+     "zc": -0.5,
+     "R": 6.0,
+     "v_inn": 28.25,
+     "v_ut": 40.02,
+     "bunn": -6.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.743,
+     "vc": 33.75,
+     "zc": 4.75,
+     "R": 12.75,
+     "v_inn": 21.8,
+     "v_ut": 43.93,
+     "bunn": -8.0,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.291,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  },
+  "trapperommet, b3 peler fra v 29,65": {
+   "drift_psi2, bløt, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.858,
+     "vc": 32.25,
+     "zc": 1.5,
+     "R": 4.25,
+     "v_inn": 28.21,
+     "v_ut": 35.54,
+     "bunn": -2.75,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 0.615,
+     "vc": 32.75,
+     "zc": 6.75,
+     "R": 11.25,
+     "v_inn": 23.34,
+     "v_ut": 39.75,
+     "bunn": -4.5,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, middels, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -0.5": {
+    "foran": {
+     "FS": 1.951,
+     "vc": 33.0,
+     "zc": 0.5,
+     "R": 1.0,
+     "v_inn": 32.3,
+     "v_ut": 33.19,
+     "bunn": -0.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.876,
+     "vc": 29.75,
+     "zc": -1.25,
+     "R": 1.25,
+     "v_inn": 28.5,
+     "v_ut": 31.0,
+     "bunn": -2.5,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.627,
+     "vc": 31.25,
+     "zc": 3.0,
+     "R": 7.5,
+     "v_inn": 24.22,
+     "v_ut": 37.24,
+     "bunn": -4.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, fast, fyll -1.5": {
+    "foran": {
+     "FS": 1.808,
+     "vc": 34.25,
+     "zc": 0.75,
+     "R": 2.25,
+     "v_inn": 32.23,
+     "v_ut": 35.45,
+     "bunn": -1.5,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   },
+   "drift_psi2, bløt, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 0.989,
+     "vc": 32.0,
+     "zc": -1.5,
+     "R": 3.75,
+     "v_inn": 28.25,
+     "v_ut": 35.75,
+     "bunn": -5.25,
+     "kutter_vange": false
+    },
+    "under": {
+     "FS": 0.633,
+     "vc": 33.0,
+     "zc": 3.25,
+     "R": 10.75,
+     "v_inn": 22.66,
+     "v_ut": 42.13,
+     "bunn": -7.5,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, middels, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.118,
+     "vc": 33.0,
+     "zc": 5.5,
+     "R": 12.25,
+     "v_inn": 21.83,
+     "v_ut": 42.17,
+     "bunn": -6.75,
+     "kutter_vange": false
+    }
+   },
+   "drift_psi2, fast, fyll -3.0": {
+    "foran": {
+     "FS": 1.798,
+     "vc": 35.0,
+     "zc": 1.5,
+     "R": 3.25,
+     "v_inn": 32.24,
+     "v_ut": 36.57,
+     "bunn": -1.75,
+     "kutter_vange": true
+    },
+    "under_lokalt": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    },
+    "under": {
+     "FS": 1.133,
+     "vc": 30.0,
+     "zc": 0.5,
+     "R": 0.75,
+     "v_inn": 29.33,
+     "v_ut": 30.62,
+     "bunn": -0.25,
+     "kutter_vange": true
+    }
+   }
+  }
+ }
+}

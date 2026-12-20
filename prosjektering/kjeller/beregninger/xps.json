@@ -81,7 +81,7 @@
   "glidning": {
     "v": {
       "tenner": {
-        "antall": 11,
+        "antall": 10,
         "lengde_m": 17.05,
         "bredde_m": 0.5
       },
@@ -89,7 +89,7 @@
       "paastoep_tykkelse_m": 0.08,
       "paastoep_kr_m2": 400
     },
-    "kilde": "notat_glidning.md: ingen glidesjikt under plata, tverrgående tenner ca. 0,5 m dype med ca. 1,9 m avstand (11 stk., revidert 2026-12-06 etter at bare bygget gjennom søylene regnes med i glidningen;, bredde 17,05 m), etter regningen av avstanden 2026-12-06 (opprinnelig 5 stk. med 3–4 m avstand). Bredden av tennene, tape i skjøtene i stedet for PE-folie, og prisen for en armert påstøp på 80 mm over XPS (lagt, inkludert armeringsnett) er antatt (AN70). Sagtenner (2026-12-06): bredden der XPS-en ligger (+0,95 til +1,00) er ca. 0,625 m. Endret til rektangulær tann 0,5 m (tann A, byggherren 2026-12-06)."
+    "kilde": "notat_glidning.md: ingen glidesjikt under plata, tverrgående tenner ca. 0,5 m dype med ca. 1,79 m avstand (10 stk. fra 2026-12-19, der understøpingen av sydveggen er den første nøkkelen og ikke ligger under plata; 11 stk. revidert 2026-12-06 etter at bare bygget gjennom søylene regnes med i glidningen;, bredde 17,05 m), etter regningen av avstanden 2026-12-06 (opprinnelig 5 stk. med 3–4 m avstand). Bredden av tennene, tape i skjøtene i stedet for PE-folie, og prisen for en armert påstøp på 80 mm over XPS (lagt, inkludert armeringsnett) er antatt (AN70). Sagtenner (2026-12-06): bredden der XPS-en ligger (+0,95 til +1,00) er ca. 0,625 m. Endret til rektangulær tann 0,5 m (tann A, byggherren 2026-12-06)."
   },
   "lambda_xps_fuktig_W_mK": {
     "v": 0.039,

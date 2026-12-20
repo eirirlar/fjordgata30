@@ -1,0 +1,422 @@
+{
+  "_om": "Inndata til kantsonen i plata mot kanalen (T197.81): plata regnet som stripe på fjærende grunn (bjelke på Winkler-fjærer) der grunnen under bruddlegemet foran kuttet faller bort og plata bærer en del av lasten over legemet tilbake til grunnen bak. Gir lasten plata kan bære (avlastningen) som funksjon av avstanden fra kuttet til kanten, som stabiliteten ved kanalkanten bruker (scripts/kjeller_skraaning.py --edge), og kontrollerer moment, skjær, bøyler, forankringslengde, kontakttrykk og armeringen på tvers. Plata, kantsonen og armeringen leses fra fundamenter_kanal.json, lastene fra laster_resultat.json, setningsparametrene fra setning.json og bæreevnen fra fundamenter_kanal_resultat.json. Brukes av scripts/kjeller_kantsone.py.",
+  "filer": {
+    "plate": "fundamenter_kanal.json",
+    "plate_resultat": "fundamenter_kanal_resultat.json",
+    "laster": "laster_resultat.json",
+    "setning": "setning.json",
+    "skraaning": "skraaning.json",
+    "vanger": "vanger_ifc.json"
+  },
+  "betong": {
+    "fck_MPa": 35.0,
+    "gamma_c": 1.5,
+    "alpha_cc": 0.85,
+    "E_cm_MPa": 34000.0,
+    "stivhet_risset_andel": 0.5,
+    "fyk_MPa": 500.0,
+    "gamma_s": 1.15,
+    "kilde": "C35 (lavere enn B45 i beregninger § 6, på den sikre siden). E_cm for C35. Risset plate: halv stivhet. B500NC. Formlene for plater uten og med skjærarmering er de vanlige i Eurokode 2 (ikke sitert)."
+  },
+  "lastfaktor_plata": {
+    "v": 1.35,
+    "kilde": "Lasten plata bærer, er en del av den karakteristiske lasten i stabiliteten (vedvarende last, ψ2). Momentet og skjæret i plata kontrolleres med faktor 1,35 mot dimensjonerende kapasitet."
+  },
+  "skjaerarmering": {
+    "diameter_mm": 10,
+    "senteravstand_paa_tvers_m": 0.25,
+    "senteravstand_langs_m": 0.25,
+    "cot_theta": 2.5,
+    "kilde": "Bøyler Ø10 c250 × c250 i kantsonen. cot θ = 2,5, øvre grense for skrå trykkstaver i Eurokode 2."
+  },
+  "fjaerstivhet": {
+    "influensdybde_m": [
+      2.0,
+      4.0,
+      8.0
+    ],
+    "kilde": "Fjærstivheten k = 1 / Σ(h/M) for fyllet (M fra setning.json) ned til laggrensen og leira (M 2–5 MPa) under, ned til influensdybden under plata. Influensdybden er ca. to ganger bredden av området der kontakttrykket endres (ca. 1–4 m), med spenn 2–8 m. Underkant plate ca. +0,3 midt i landkaret (terrenget, skraaning.json)."
+  },
+  "modell": {
+    "elementlengde_m": 0.05,
+    "cut_avstand_m": [
+      0.5,
+      6.0,
+      0.25
+    ],
+    "kilde": "Stripe fra muren (v 21,6) til kanalkanten (v 32,2), fri i begge ender (plata er ikke festet til muren). Fjærene virker bare på trykk (oppløft gir ingen strekk). Foran kuttet er det ingen fjærer, og plata bærer avlastningen der. Avstanden fra kuttet til kanten varieres."
+  },
+  "baereevne_sett": {
+    "v": "Fyll, svak",
+    "kilde": "Settet i fundamenter_kanal_resultat.json (AN85). Dimensjonerende bæreevne for en stripe i plata = grunntrykk / utnyttelse med plata og egenvekten rundt, laveste av rekkene."
+  },
+  "nedboyning_ved_kanten_mm": {
+    "v": 50.0,
+    "kilde": "Antatt (AN106). Plata kan bare bære lasten tilbake hvis den gjør det før grunnen under kanten har beveget seg mye. Ved begynnende brudd er forskyvningen i fyllet noen centimeter. Nedbøyningen ved kanten som trengs for avlastningen, er derfor begrenset til 50 mm."
+  },
+  "varianter_plate": [
+    {
+      "navn": "kantsone 8,5 m, 0,4 m, Ø20 c140 (grunnlaget 2026-12-19)",
+      "bredde_m": 8.5,
+      "tykkelse_m": 0.4,
+      "armering_langs_v_mm2_per_m": 2244,
+      "armering_senter_fra_kant_m": 0.07
+    },
+    {
+      "navn": "hele plata 0,5 m, Ø25 c150",
+      "bredde_m": 10.6,
+      "tykkelse_m": 0.5,
+      "armering_langs_v_mm2_per_m": 3272,
+      "armering_senter_fra_kant_m": 0.075
+    }
+  ],
+  "stabilitet": {
+    "_om": "Før og etter, og alternativene for kanalkanten. Kantbjelke 1,0 m og plastring 1,5 m når ikke annet står. Fasene: «for» dagens bygg med faktisk bruk, «for_psi2» dagens bygg med samme vedvarende nyttelast som etter (Eurokode, ψ2), «drift» og «drift_psi2» etter ombyggingen. «i dag» har ingen plate, kantbjelke, plastring eller trapperom. «plata»: avlastningen fra varianten over. «laster»: endring i lasten på grunnen (v fra, v til, kPa; negativ er avlastning: lettfylling ca. −18 kPa per meter, peler som tar hele lasten forbi bruddlegemet −100, avkortet til null). «barriere_bunn»: spunt eller jordforbedret blokk langs kanten som glideflatene ikke kan gå gjennom, med underkant og bredde («barriere_bredde_m»). Den forutsettes forankret og sterk nok, og er ikke dimensjonert. «trapperom»: snitt gjennom trapperommet (v fra, v til, kPa ekstra, notat_heis.md). «motfylling»: stein på kanalbunnen. «fyll_phi»: friksjonsvinkelen i fyllet. «peler»: (v fra, v til, friksjon fra kote, spiss): lasten på plata i sonen går ned i pelene og ut i leira jevnt langs skaftet fra «friksjon fra kote» til spissen. Den delen av skaftet som ligger over glideflaten, gir sin del av lasten tilbake til bruddlegemet (revidert 2026-12-20, før: hele lasten fjernet).",
+    "alternativer": [
+      {
+        "navn": "i dag, før ombyggingen",
+        "faser": [
+          "for",
+          "for_psi2"
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ]
+      },
+      {
+        "navn": "etter, uten hjelp fra plata",
+        "faser": [
+          "drift",
+          "drift_psi2"
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "etter, med kantsonen",
+        "plata": "kantsone 8,5 m, 0,4 m, Ø20 c140 (grunnlaget 2026-12-19)",
+        "faser": [
+          "drift",
+          "drift_psi2"
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "a1 lettfylling 1 m under plata, siste 4 m",
+        "laster": [
+          [
+            28.2,
+            32.2,
+            -18.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "a2 lettfylling 1 m under plata, siste 6 m",
+        "laster": [
+          [
+            26.2,
+            32.2,
+            -18.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "a3 lettfylling 2 m under plata, siste 4 m",
+        "laster": [
+          [
+            28.2,
+            32.2,
+            -36.0
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "b1 peler under plata, siste 4 m",
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5,
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ]
+      },
+      {
+        "navn": "b2 peler under plata, siste 6 m",
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5,
+        "peler": [
+          [
+            26.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ]
+      },
+      {
+        "navn": "c1 spunt til −4",
+        "barriere_bunn": -4.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "c2 spunt til −6",
+        "barriere_bunn": -6.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "c3 spunt til −8",
+        "barriere_bunn": -8.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "d1 jordforbedring 2 m bred til −4",
+        "barriere_bunn": -4.0,
+        "barriere_bredde_m": 2.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "d2 jordforbedring 2 m bred til −6",
+        "barriere_bunn": -6.0,
+        "barriere_bredde_m": 2.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "e1 spunt til −6 og kantsonen",
+        "barriere_bunn": -6.0,
+        "plata": "kantsone 8,5 m, 0,4 m, Ø20 c140 (grunnlaget 2026-12-19)",
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "e2 peler siste 4 m og spunt til −4",
+        "barriere_bunn": -4.0,
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5,
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ]
+      },
+      {
+        "navn": "trapperommet, etter uten hjelp fra plata",
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "trapperommet, c2 spunt til −6",
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "barriere_bunn": -6.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "trapperommet, b1 peler siste 4 m",
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5,
+        "peler": [
+          [
+            28.2,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ]
+      },
+      {
+        "navn": "motfylling 1,0 m til v 36 på slammet",
+        "plastring_m": 1.5,
+        "motfylling": {
+          "hoyde_m": 1.0,
+          "til_v": 36.0,
+          "helning": 2.0,
+          "slam_graves_ut": false
+        },
+        "leire": [
+          "bløt",
+          "middels"
+        ]
+      },
+      {
+        "navn": "fyllet φ 35°, uten hjelp fra plata",
+        "plastring_m": 1.5,
+        "fyll_phi": 35.0,
+        "leire": [
+          "bløt",
+          "middels"
+        ]
+      },
+      {
+        "navn": "b3 peler fra v 29,65, utenfor trapperommet",
+        "peler": [
+          [
+            29.65,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5
+      },
+      {
+        "navn": "trapperommet, b3 peler fra v 29,65",
+        "peler": [
+          [
+            29.65,
+            32.2,
+            -5.0,
+            -16.5
+          ]
+        ],
+        "trapperom": [
+          24.12,
+          29.65,
+          21.2
+        ],
+        "leire": [
+          "bløt",
+          "middels",
+          "fast"
+        ],
+        "plastring_m": 1.5
+      }
+    ]
+  },
+  "peler": {
+    "sone_m": 4.0,
+    "bredde_m": 17.4,
+    "G": 1.35,
+    "Q": 1.5,
+    "tillegg_trapperom_kN": 250.0,
+    "fyll_bunn": -1.5,
+    "su_topp_kPa": 20.0,
+    "su_okning_kPa_per_m": 1.5,
+    "friksjon_fra_kote": -5.0,
+    "spiss_kote": -16.5,
+    "alfa": 0.6,
+    "diameter_m": 0.273,
+    "motstandsfaktor": 1.5,
+    "lengde_fra_plata_m": 16.5,
+    "kilde": "Overslag (AN120). Pelene tar lasten fra plata i de siste 4 m mot kanalen (sone_m, hele bredden 17,4 m) ned forbi bruddlegemet. Lasten er bruddgrense 6.10a med egenvekt etter ombyggingen og dimensjonerende nyttelast i landkaret (laster_resultat.json), og ca. 250 kN fra den delen av trapperommet som ligger i sonen (v 28,2–29,65, 21,2 kPa ekstra over 5,8 m, faktor 1,35). Friksjonspeler, stålrør Ø273, i middels leire (su 20 + 1,5 kPa/m fra laggrensen −1,5, skraaning.json), med friksjon bare under −5 (under de lokale glideflatene), α 0,6 og motstandsfaktor 1,5. Spiss på −16,5 (ingen berg til −15,7, R1903). Spissmotstand og friksjon i fyllet er ikke regnet med. Antall og lengde regnes for hver leirvariant (su fra skraaning.json): antall med spiss på −16,5, og lengden som trengs for 44 peler.",
+    "leire": {
+      "bløt": [
+        10.0,
+        1.0
+      ],
+      "middels": [
+        20.0,
+        1.5
+      ],
+      "fast": [
+        30.0,
+        2.0
+      ]
+    },
+    "sideveis": {
+      "forskyvning_jord_mm": 20.0,
+      "kilde": "Overslag (AN126): jorda over glideflaten beveger seg mot kanalen før brudd. Pelene får sideveis last fra jorda over −5 (fyll og øvre leire). Brinch Hansen-type grense for passivt trykk mot pel i friksjonsjord: p_u ≈ K_q · γ′ · z · D med K_q ca. 3 tan²(45 + φ/2) for φ 30°, og for leire 9 su D. Innspent pelehode."
+    },
+    "negativ_friksjon": {
+      "beta": 0.25,
+      "kilde": "Fyllet og den øvre leira setter seg under lasten i landkaret og drar pelene ned over fyllet og ned til ca. −5 (over friksjonssonen). Negativ friksjon β σ′v med β 0,25 (vanlig verdi for leire og silt, AN126)."
+    },
+    "vegg_mm": 10.0,
+    "fy_MPa": 355.0
+  }
+}

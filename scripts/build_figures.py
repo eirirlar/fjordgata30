@@ -69,8 +69,6 @@ def jobs(no_underlay: bool):
          "outputs": [BER / "skraaning_snitt"], "external": []},
         {"name": "tannformer", "script": "scripts/kjeller_tannformer.py", "args": [],
          "outputs": [BER / "tannformer"], "external": []},
-        {"name": "trappegang", "script": "scripts/kjeller_trappegang_figur.py", "args": [],
-         "outputs": [BER / s for s in ("trappegang_iso", "trappegang_riss", "trappegang_problem")], "external": []},
         {"name": "trappegang_forstaelse", "script": "scripts/kjeller_trappegang_forstaelse.py", "args": [],
          "outputs": [BER / "trappegang_forstaelse"], "external": []},
         {"name": "grunnvann", "script": "scripts/kjeller_grunnvann.py", "args": [],

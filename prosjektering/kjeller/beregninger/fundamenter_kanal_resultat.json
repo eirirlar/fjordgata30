@@ -4,7 +4,7 @@
   "fra_bygget_for_egenvekt_kPa": 6.11,
   "fra_bygget_for_bruk_kPa": 2.9,
   "fra_bygget_etter_egenvekt_kPa": 11.06,
-  "egen_fundamentering_etter_tonn": 233.3,
+  "egen_fundamentering_etter_tonn": 203.9,
   "nyttelast_faktisk_kPa": 3.2,
   "nyttelast_psi2_kPa": 22.0,
   "nyttelast_dimensjonerende_kPa": 27.5,
@@ -471,9 +471,9 @@
   "areal_m2": 132.3,
   "tykkelse_m": 0.3,
   "betong_plate_m3": 39.7,
-  "betong_kantbjelke_m3": 4.3,
-  "betong_i_alt_m3": 44.0,
-  "vekt_kN": 1101,
+  "betong_kantbjelke_m3": 8.7,
+  "betong_i_alt_m3": 48.4,
+  "vekt_kN": 1209,
   "hele_plata": {
    "grunntrykk_kPa": 85.5,
    "utnyttelse": {
@@ -566,9 +566,13 @@
    "M_Ed_kNm_per_m": 41.2,
    "armering_mm2_per_m": 438
   },
+  "flyteledd_langs_v": {
+   "plate_andel_av_bredden": 0.716,
+   "M_Rd_plate_kNm_per_m": 42.5
+  },
   "tverrsnitt_i_stabilitetsmodellen_m2": {
-   "plata": 4.1,
-   "med_vangene_fra_ifc": 8.9
+   "plata": 4.6,
+   "med_vangene_fra_ifc": 9.4
   }
  },
  "utvidelse_av_vangene_betong_m3": 83.4,

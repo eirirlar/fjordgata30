@@ -1,5 +1,5 @@
 {
-  "_om": "Fundamentering av trappegangen mot nordøst (T197.70). Koter i NN2000, u fra akse A, v fra akse 9. Tall som står i andre beregningsfiler, leses derfra (leses_fra).",
+  "_om": "Fundamentering av trappegangen mot nordøst (T197.70), regnet på nytt 2026-12-19 med geometrien byggherren bekreftet samme dag (trappegang_forstaelse.svg). Koter i NN2000, u fra akse A, v fra akse 9. Tall som står i andre beregningsfiler, leses derfra (leses_fra). Brukes av scripts/kjeller_trappegang.py.",
   "leses_fra": {
     "v": {
       "vanger_ifc": "prosjektering/kjeller/beregninger/vanger_ifc.json",
@@ -12,60 +12,285 @@
       "inndata": "prosjektering/kjeller/beregninger/inndata.json",
       "setning": "prosjektering/kjeller/beregninger/setning.json",
       "setning_resultat": "prosjektering/kjeller/beregninger/setning_resultat.json",
+      "skraaning": "prosjektering/kjeller/beregninger/skraaning.json",
       "graveplan": "prosjektering/kjeller/tegninger/graveplan_grunnlag.json"
     }
   },
   "rom": {
-    "u": [12.09, 17.35],
-    "v": [24.12, 29.40],
-    "kilde": "E-16, lest av i V-04 og mengder.md (V-04): 5,26 × 5,28 = 27,8 m². Døra til kjelleren i veggen ved v ≈ 24."
+    "u": [
+      12.09,
+      17.35
+    ],
+    "v": [
+      24.12,
+      29.4
+    ],
+    "kilde": "E-16, innvendig mål (V-04): 5,26 × 5,28 = 27,8 m². Døra til kjelleren står i veggen mellom utvidelsen i E–G og trapperommet (v 23,92–24,12, graveplan_grunnlag.json)."
+  },
+  "vegger": {
+    "tykkelse_m": 0.25,
+    "topp": 4.5,
+    "sider": [
+      "vest",
+      "nord",
+      "øst"
+    ],
+    "kilde": "V-04: vanntette vegger i vest, nord og øst, 250 mm, til underkant dekke +4,50 (mengder.md, full vegghøyde). Mot syd står veggen til utvidelsen, som hører til karet. Fotavtrykket er rommet med veggene: u 11,84–17,60, v 24,12–29,65."
+  },
+  "nivaer": {
+    "gulv_nedre": 1.7,
+    "plataa": 3.0,
+    "kant_v": 27.44,
+    "kilde": "Bekreftet av byggherren 2026-12-19 (trappegang_forstaelse.svg): gulv +1,70 i hele bredden fra kjellerdøra (v 24,12) til toppen av den nedre trappa (v 27,44), platået på +3,0 fra v 27,44 til nordveggen (v 29,40). E-25: «−1. etasje 1,7», «Krypkjeller 3,0»."
+  },
+  "nedre_trapp": {
+    "u": [
+      13.3,
+      14.55
+    ],
+    "v": [
+      25.9,
+      27.44
+    ],
+    "opptrinn": 7,
+    "kilde": "E-16, lest i trappegang_forstaelse.svg: 6 inntrinn og 7 opptrinn fra +1,70 til +3,0, opp mot Nidelva."
+  },
+  "ovre_trapp_kN": {
+    "v": 50,
+    "kilde": "Den øvre trappa fra platået (+3,0) til 1. etasje (+4,9), i stål eller betong, med repos. Antatt 50 kN, samme tall som grunnlaget brukte for hele trappa (egenvekt_etter.json før 2026-12-19). Under den er det platået, så den gir ikke hulrom under +3,20."
+  },
+  "massiv_under_plataa_og_trappa": {
+    "v": true,
+    "kilde": "Byggherren 2026-12-15 og 2026-12-19: under platået og den nedre trappa skal det ikke være hulrom som kan ta inn vann ved springflo. Det er fylt med betong (alternativ 0) eller med innstøpt XPS i betong (alternativ B). Begge er uten hulrom."
+  },
+  "xps_fylling": {
+    "dekke_plataa_m": 0.2,
+    "front_plataa_m": 0.15,
+    "trapp_lop_m": 0.15,
+    "trapp_sider_m": 0.1,
+    "tyngde_xps_kN_m3": 0.4,
+    "trykk_langtid_kPa": 180,
+    "kilde": "Alternativ B: XPS 500 i blokker under platået og trappa, støpt inn i armert betong: dekke 0,20 m på platået, front 0,15 m mot det nedre gulvet, trappeløp 0,15 m med trinn, og sider 0,10 m. XPS 500 og langtidstrykket ca. 180 kPa som i notat_xps.md. Trykket på XPS-en er bare nyttelasten på platået og dekket over, under 20 kPa."
   },
   "terreng_under_rommet": {
-    "v": [0.0, 0.3, 0.6],
+    "v": [
+      0.0,
+      0.3,
+      0.6
+    ],
     "valgt": 0.3,
-    "kilde": "AN56: ca. 0 til +0,6 (E-23 gir +0,55–0,58 ved v 24–29 i snitt A, IFC-elvebunnen −0,2 til +0,1 lenger ut). Middel +0,3."
+    "kilde": "AN56: ca. 0 til +0,6 (E-23 gir +0,55 ved v 24,5 og +0,34 ved v 27,2 i snitt A, skraaning.json). Middel +0,3."
+  },
+  "utstoping": {
+    "materiale": "betong",
+    "kilde": "V-04: betong under vann med prøving, som F-02, mellom plata i landkaret og karplata. Lettere fyll under karplata hjelper ikke: den ligger under det tette laget, så vannet løfter den, og den bærer bare sin egen tyngde i tillegg. Pukk (ca. 19 kN/m³) i stedet for betong gir ca. 2–3 kPa mindre last og er tatt med som følsomhet i notatet."
   },
   "karplate": {
-    "uk": 1.00,
-    "tykkelse_m": 0.70,
-    "kilde": "AN54 og P-01: plate 0,70 m som såle, gulv +1,70, underkant +1,00. Trapperommet er en del av karet opp til +3,20."
+    "tykkelse_m": 0.7,
+    "min_tykkelse_m": 0.3,
+    "trinn_m": 0.05,
+    "kilde": "AN54 og P-01: plate 0,70 m som i resten av karet, gulv +1,70, underkant +1,00. Den minste tykkelsen 0,30 m er antatt for en vanntett plate (AN96), fortykket til 0,50 m langs fugen for fugebåndet (forankring). Alternativene «B tynn» og «A+B lettest» bruker den tynneste plata som holder oppdriften."
   },
   "bunn_renseskikt_utvidelsen": {
     "v": 0.85,
     "kilde": "Bunn grop med plate som såle (graveplan_grunnlag.json, nivåer): renseskikt 0,10 og XPS 0,05 under plata. Gjelder også utvidelsen i E–G, som er en del av hovedplata (P-01)."
   },
-  "vegger_m3": {
-    "v": 11.0,
-    "kilde": "mengder.md V-04: (5,28 + 5,26 + 5,28) × 2,80 × 0,25 ≈ 11 m³, tosidige vegger i vest, nord og øst."
-  },
-  "trapp_kN": {
-    "v": 50,
-    "kilde": "egenvekt_etter.json (posten for trappegangen): trapp ca. 50 kN (antatt)."
-  },
-  "post_i_lastkjeden": {
-    "v": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
-    "kilde": "Navnet på posten i egenvekt_etter.json. Den er smurt ut over landkaret i lastkjeden."
+  "pigging_under_renseskiktet_m": {
+    "v": 0.1,
+    "kilde": "Vangene pigges ned til 0,1 m under bunnen av renseskiktet i utvidelsen (+0,75), så karet ikke får et hardt punkt, og så vangene ikke binder utvidelsen og trapperommet sammen over fugen. I trapperommet pigges bare det som stikker opp i karplata."
   },
   "vanger_under": {
-    "v": {"E": 2, "F": 3},
+    "v": {
+      "E": 2,
+      "F": 3
+    },
     "kilde": "Indeks i vanger_ifc.json: vangen under søylerekke E (u 11,6–13,0) og F (u 14,6–16,1)."
   },
   "hoydesystem_usikkerhet_m": {
     "v": 0.1,
     "kilde": "IFC-modellens høydesystem er «nær NN2000» (AN20, AN59). Antatt ±0,1 m."
   },
-  "setningspunkter": {
-    "v": {
-      "karet ved muren (innenfor)": [14.72, 19.0],
-      "utvidelsen ved veggen mot trapperommet": [14.72, 23.7],
-      "trapperommet ved døra": [14.72, 24.4],
-      "midt i trapperommet": [14.72, 26.76],
-      "trapperommet mot kanalen": [14.72, 29.2]
-    },
-    "kilde": "u midt i trapperommet. v: innenfor muren (19,45), veggen mellom utvidelsen og trapperommet (ca. 23,9–24,1), midt i rommet og ytterst."
+  "post_i_lastkjeden": {
+    "v": "Trappegangen mot nordøst (utstøping, karplate, vegger, platå og trapper)",
+    "tidligere_navn": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+    "kilde": "Navnet på posten i egenvekt_etter.json. Den er smurt ut over landkaret i lastkjeden. Settes til vekten av den valgte løsningen."
   },
-  "nyttelast": {
-    "v": "som landkaret",
-    "kilde": "Nyttelasten i trapperommet regnes som i landkaret (fundamenter_kanal_resultat.json, laster_landkar): faktisk, ψ2 og dimensjonerende. Det er på den sikre siden for en trapp."
+  "valgt_alternativ": {
+    "v": "A+B lettest",
+    "kilde": "Grunnlagets valg 2026-12-19 (byggherren har bestemt at prosjektet regner og velger selv): den eneste varianten som holder kravene med hele spennet for leira (M 2–5 MPa), med fugebåndet FM 500 og byggefølgen i tidsforlop. Begrunnet i notat_heis.md, avsnittet «Trappegangen mot nordøst»."
+  },
+  "alternativer": {
+    "v": {
+      "0": {
+        "navn": "Betong under platået og trappa, støpt sammen med karet",
+        "karplate": "standard",
+        "fylling": "betong",
+        "fuge": false
+      },
+      "B": {
+        "navn": "Innstøpt XPS under platået og trappa, støpt sammen med karet",
+        "karplate": "standard",
+        "fylling": "xps",
+        "fuge": false
+      },
+      "B tynn": {
+        "navn": "Som B, med den tynneste karplata som holder oppdriften alene",
+        "karplate": "min",
+        "fylling": "xps",
+        "fuge": false
+      },
+      "A": {
+        "navn": "Betong under platået og trappa, bevegelsesfuge med fugebånd mot karet",
+        "karplate": "standard",
+        "fylling": "betong",
+        "fuge": true
+      },
+      "A+B": {
+        "navn": "Innstøpt XPS under platået og trappa, bevegelsesfuge med fugebånd mot karet",
+        "karplate": "standard",
+        "fylling": "xps",
+        "fuge": true
+      },
+      "A+B lettest": {
+        "navn": "Som A+B, med XPS også mellom plata i landkaret og karplata, den tynneste karplata, og kassen forankret til plata i landkaret og vangene mot oppdrift",
+        "karplate": "min",
+        "fylling": "xps",
+        "forankret": true,
+        "fuge": true
+      }
+    },
+    "kilde": "Rekkefølgen fra byggherren 2026-12-19: (0) vanlig betong, (B) lettere uten hulrom, (A) bevegelsesfuge alene og sammen med B. C (utenfor karet), D (forbelastning) og E (peler) regnes bare hvis A og B ikke holder. «A+B lettest» er den letteste kassen som går: utstøpingen er det tyngste som er igjen i A+B, og den kan bare byttes med XPS hvis kassen holdes nede av plata i landkaret og vangene, som står der uansett. Vannet trykker da på undersiden av XPS-en, og den neddykkede vekten av plata og vangene under fotavtrykket teller med."
+  },
+  "alternativ_C": {
+    "plate_m": 0.25,
+    "fylling_kN_m3": 19.0,
+    "plataa_dekke_m": 0.2,
+    "trapp_kN": 15,
+    "kilde": "C: trapperommet utenfor karet, med flomdør til +3,20 i døra mot kjelleren. Det fylles ved høyvann, så det trenger ingen vekt mot oppdrift: gulv 0,25 m på pukk (ca. 19 kN/m³) fra plata i landkaret, vegger som før, platået som et dekke 0,20 m på søyler (hulrommet fylles og tømmes med vannet), nedre trapp i stål ca. 15 kN. Antatt."
+  },
+  "alternativ_D": {
+    "cv_m2_per_aar": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "kilde": "D: forbelastning før fugen eller skjøten lukkes. Tiden til 90 % konsolidering er t = 0,848 · H² / cv, med leira drenert opp og ned (H halve tykkelsen fra laggrensen til bunnen av leira). cv er ikke målt. 1–10 m²/år er antatt for bløt til middels fast leire (ingen kilde i grunnlaget). Ødometerforsøk gir cv."
+  },
+  "forankring": {
+    "kant_m": 0.15,
+    "fortykning_ved_fugen": {
+      "tykkelse_m": 0.5,
+      "bredde_m": 1.0,
+      "pilaster_lengde_m": 0.5
+    },
+    "stag": {
+      "antall": 12,
+      "type": "gjengestang M16 A4-70 i fischer FIS EM Plus (eller tilsvarende med ETA)",
+      "diameter_mm": 16,
+      "hef_mm": 250,
+      "NRk_s_kN": 109.9,
+      "gamma_Ms": 1.87,
+      "tau_Rk_cr_MPa": 7.7,
+      "psi_sus": 1.0,
+      "gamma_inst": 1.4,
+      "gamma_c": 1.5,
+      "k_cr_N": 7.7,
+      "fck_MPa": 20,
+      "kilde": "NS-EN 1992-4, metoden for limanker, med verdier fra ETA-17/0979 (fischer FIS EM Plus, 10.02.2025, K172): M16, sprukket betong C20/25, hammerboret og vannfylt hull, temperaturområde I: τRk,cr 7,7 MPa, γinst 1,4, ψ0sus 1,0, kcr,N 7,7, ccr,N 1,5 hef, scr,N 3 hef. A4-70: NRk,s 109,9 kN, γMs 1,87. γMp = γMc = 1,5 · γinst. Betongen i vangene fra 1983 er ikke kjent: regnet som C20/25 (den laveste klassen ETA-en gjelder for) og sprukket. Kjerneprøver av vangene skal vise minst C20/25 (AN110). Stagene går gjennom XPS-en og karplata i en glidehylse, med mutter og skive på en plate i en lomme i overkant: karplata kan gli ned langs staget når XPS-en kryper, så staget tar bare strekk."
+    },
+    "kilde": "Den letteste kassen (AN96): XPS-en mellom plata i landkaret og karplata lukkes med en betongkant 0,15 m rundt fotavtrykket. Kassen holdes nede av 12 stag gjennom XPS-en, limt 250 mm inn i vangene E og F (6 + 6, se stag), og plata i landkaret henger i vangene med den innborede armeringen den allerede har (AN86). Fugebåndet FM 500 krever konstruksjonstykkelse minst 500 mm (Sika/Tricosal, AN95), så karplata fortykkes til 0,50 m i 1,0 m bredde langs fugen, og veggene får pilastre 0,5 × 0,5 m ved fugen."
+  },
+  "fugebaand": {
+    "produkt": "Tricosal FM 500 eller FMS 500 (elastomer etter DIN 7865, innstøpt bevegelsesfugebånd med midtbulb, 500 mm)",
+    "kapasitet_vanntrykk_m": [
+      0,
+      20,
+      25
+    ],
+    "kapasitet_bevegelse_mm": [
+      50,
+      30,
+      20
+    ],
+    "fugebredde_mm": 30,
+    "kilde": "Sika, «Sika and Tricosal Waterstops» (bakgrunn/2026-12-19_sika_tricosal_fugebaand.md), side 12–13, diagrammet «Waterstop Selection in Accordance with DIN V 18197», FM 500 / FMS 500: samlet bevegelse vr = √(vx² + vy² + vz²) høyst 50 mm ved 0 m vanntrykk, 30 mm ved 20 m og 20 mm ved 25 m (lest av diagrammet, lineært mellom knekkpunktene). Fugebredde 20–30 mm. Konstruksjonen minst like tykk som båndet (500 mm). Produsenten skriver «check in single case» over diagrammet. Bekreftet av produktdatabladet fra 2020 (K173): 50 mm ved 0 bar, 30 mm ved 2,0 bar, 20 mm ved 2,5 bar. Brukes bare i beslutningsregelen (stiv leire), ikke som valgt fuge."
+  },
+  "utvidelsen_stivhet": {
+    "plate_m": 0.7,
+    "fctm_MPa": 3.8,
+    "kilde": "Utvidelsen i E–G er en del av karet (plate 0,70 m, B45, P-01). Kontroll av om den bøyes av trauet under trapperommet: avviket fra rett linje over utvidelsen gir et ekstra kontakttrykk k · δ (k = sekantstivheten under utvidelsen), som en utkraget plate må ta (M = Δp · L² / 6). Momentet sammenlignes med rissmomentet fctm · t² / 6. fctm 3,8 MPa for B45 er NS-EN 1992-1-1 tabell 3.1, ikke kontrollert mot kilden."
+  },
+  "tidsforlop": {
+    "trapperommet_ferdig_for_hovedplata_aar": 0.5,
+    "dor_montert_etter_aar": 1.0,
+    "avretting_etter_aar": 5.0,
+    "kilde": "Byggefølgen (AN99): det er ikke et krav at kassen bygges før hovedplata, men tidsforløpet regnes for en kasse som er ferdig et halvt år før hovedplata (ca. 6 mm mindre bevegelse i fugen). Døra og terskelen monteres tidligst et år etter at kassen er belastet, og gulvet ved døra rettes av etter ca. fem år (og når spranget nærmer seg 20 mm). Konsolideringen etter Terzaghi med cv fra alternativ_D (AN97): Tv = cv · t / H², U = √(4Tv/π) for U < 0,6. Setningen i fyllet kommer straks."
+  },
+  "krav": {
+    "stopeskjot_vinkelendring": {
+      "v": 500,
+      "kilde": "Trapperommet støpt sammen med karet (støpeskjøt med fugebånd eller injeksjonsslange): skjøten kan ikke bevege seg, så forskjellen tas som krumning i plata. Vinkelendringen sammenlignes med 1/500, som er et skadekriterium for bygg (NS-EN 1997-1 tillegg H, Bjerrum 1963, ikke lastet ned) og ikke et krav til tetthet. For et tett kar med rissvidde 0,2 mm (AN37) er det enda strengere, så et resultat over 1/500 betyr at varianten ikke kan brukes (AN95)."
+    },
+    "fuge_bevegelse_mm": {
+      "v": "kapasiteten til fugesystemet",
+      "kilde": "Samlet bevegelse vr = √(vx² + vy² + vz²) etter at fugen er lukket, med Eurokode-last (ψ2) og hele spennet i leira, uten vektgrense og uten krav til byggefølge (AN95, AN107). Høyst kapasiteten til fugesystemet ved vanntrykket: klemt Omega-profil OKB 41 65 mm ved 3,0 bar (K170). Innstøpt FM 500 (ca. 48 mm ved 1,75 m vanntrykk, K168, K173) gjelder bare med M ≥ 3,5 MPa målt (beslutningsregelen)."
+    },
+    "dor_sprang_mm": {
+      "v": 20,
+      "kilde": "Døra til kjelleren står i veggen til utvidelsen (karet), så karmen følger karet og vris ikke. Spranget kommer i gulvet ved terskelen og skal holdes innenfor ±20 mm, som en terskel med skrå overgang tar opp: gulvet i trapperommet legges med overhøyde lik halvparten av setningsforskjellen som ventes til neste avretting, og rettes av på nytt når spranget når 20 mm (AN95, AN99)."
+    }
+  },
+  "setningsprofil": {
+    "u": [
+      12.3,
+      14.72,
+      17.2
+    ],
+    "v_karet": 10.0,
+    "v_muren": 19.0,
+    "v_utvidelsen": 23.8,
+    "rutenett_trapperommet": 7,
+    "kilde": "Profilen langs v i tre linjer i trapperommet (vest, midt, øst). Midt i karet v 10, karet ved muren v 19 (innenfor muren, 19,45), utvidelsen ved veggen mot trapperommet v 23,8. Trapperommet regnes som stivt (kasse med vegger til +4,50): setningen er planet som passer best til den fleksible setningen i 7 × 7 punkter i fotavtrykket."
+  },
+  "stabilitet": {
+    "faser": [
+      "drift",
+      "drift_psi2"
+    ],
+    "variant_vanger": "IFC (fire vanger, ca. 1,2–1,5 × 0,5–1,0 m)",
+    "kilde": "Global stabilitet mot kanalen (kjeller_skraaning.py, Section og search) i et snitt gjennom trapperommet: lasten i landkaret som i lastkjeden, pluss den lokale lasten fra trapperommet over v 24,12–29,65 som en uendelig lang stripe (på den sikre siden). Laggrensen −1,5, de tre leirene og alle vannstandene."
+  },
+  "oppdrift_vannstand": {
+    "v": "hoyt_estimat",
+    "kilde": "Samme vannstand som karet er kontrollert for: Kartverkets øvre estimat +3,35 (inndata.json, vannstander.hoyt_estimat, K129, beregninger § 1). Rettet 2026-12-20 etter kontrollen (før +3,20)."
+  },
+  "fuge": {
+    "lastfase": "eurokode_psi2",
+    "krymp_mm": 2.0,
+    "xps_kryp": {
+      "cc_kPa": 180,
+      "cc_deformasjon": 0.02,
+      "minst_mm": 4.0
+    },
+    "glidning_karet_mm": 5.0,
+    "forhandsforskyvning_mm": 35,
+    "omega": {
+      "produkt": "Sika Waterbar Omega Clamped Type OKB 41 (fiberarmert elastomer, klemt i vippeflens)",
+      "kapasitet_mm": 65,
+      "vanntrykk_bar": 3.0
+    },
+    "kilde": "Fugen dimensjoneres for samlet bevegelse vr = √(vx² + vy² + vz²) etter at den er lukket, med Eurokode-last (ψ2, bruksgrense for et tett kar) og hele spennet i leira, uten vektgrense og uten krav om byggefølge (AN107). vy (sprang på tvers av båndet): setningsforskjellen (stiv kasse mot karet, øvre grense) pluss kryp i XPS-en under kassen. Krypet regnes som 2 % deformasjon ved 180 kPa i 50 år, lineært med trykket (CC(2/1,5/50)180, K171), men minst 4 mm. vx (åpning eller lukking): rotasjonen av kassen mot karet ved +3,35, svinn i kassen 2 mm (antatt, 0,4 ‰ over 5,5 m) og forskyvning av karet ved glidning 5 mm (AN108). vz (langs fugen) er null. Omega-profilet monteres med forhåndsforskyvning: flensen på kassens side settes 35 mm høyere enn på karets side (2026-12-20, før 25 mm, med pelene under nordenden), så spranget går fra +35 til −(vy − 35) mm (AN109). Kapasiteten er OKB 41: 65 mm ved 3,0 bar (K170), mot ca. 0,2 bar her.",
+    "peler_under_nordenden": {
+      "v_fra": 28.2,
+      "kilde": "Pelene under plata mot kanalen (notat_fundamenter_kanal.md, AN120) går fra v 28,2 og står under nordenden av kassen (v 28,2–29,65). Kassen er stiv og regnes som holdt mot setning der, og roterer om pelesonen. Setningen fra kassens egen last fordeles da lineært fra 0 ved pelesonen til s_S ved fugen: s_S = 3 L (a − L/2) / a² ganger setningen uten peler, der L er lengden av kassen og a lengden som står på grunnen (AN125). Setningen fra lastene rundt (sonene) regnes som før."
+    },
+    "helning": {
+      "topp_vegg": 4.5,
+      "kilde": "Toppen av veggene i kassen på +4,50 (under dekket). Helningen av kassen tas fra den samme stive rotasjonen som gir åpningen i fugen (summen av setningen fra kassens last, med pelene under nordenden, og fra lastene rundt), og den vannrette bevegelsen i toppen er helningen ganger høyden fra underkant karplata (regnet etter den avsluttende kontrollen 2026-12-20)."
+    }
+  },
+  "gulv_folsomhet": {
+    "v": 1.75,
+    "kilde": "Det vurderes å støpe hovedplata i karet ca. 5 cm tykkere, så gulvet i kjelleren kommer på ca. +1,75 (ikke valgt, grunnlaget har +1,70). Kassen tar det med 5 cm mer XPS under karplata, uten påstøp, så vekten er den samme (AN111)."
   }
 }

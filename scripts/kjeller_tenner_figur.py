@@ -80,6 +80,16 @@ def main() -> int:
                                label=("Tann 0,5 m bred, bunn 0,5 m under bunn grop" if t.get("form") != "sagtann"
                                       else "Sagtann, 0,65 m bred under plata, spiss 0,5 m under bunn grop") if i == 0 else None))
         ax.text(kv, uG + 0.35, str(i + 1), ha="center", fontsize=7)
+    fk = t.get("forste_nokkel")
+    if fk:                                                    # underpinning of the south wall as the first key (B15)
+        ax.add_patch(Rectangle((fk["v"][0], uA), fk["v"][1] - fk["v"][0], uG - uA, fc="#cfd8dc", ec="black", lw=0.6,
+                               hatch="xx", label=f"Understøping av sydveggen til {kote(fk['bunn'])}, første nøkkel (K-305)"))
+        ax.text(sum(fk["v"]) / 2, uG + 0.35, "0", ha="center", fontsize=7)
+        for i, kv in enumerate(key_v):                        # local underpinning of the long walls where the keys meet them
+            for u0 in (uA - 0.6, uG):
+                ax.add_patch(Rectangle((kv - 0.5, u0), 1.0, 0.6, fc="#cfd8dc", ec="black", lw=0.5, hatch="xx"))
+        ax.text(9.7, uA - 2.55, "langveggene understøpes lokalt til bunn tann der tennene møter dem (1,0 m)",
+                ha="center", fontsize=6.5, va="top")
     ax.add_patch(Rectangle((pit["v"][0], pit["u"][0]), pit["v"][1] - pit["v"][0], pit["u"][1] - pit["u"][0],
                            fc="none", ec="#b71c1c", lw=1.4, ls="--", label=f"Heisgrube, bunn {kote(bottom - 0.5)}"))
     # stone wall, interrupted where the E-G extension goes through it (wall taken down there)
@@ -113,8 +123,8 @@ def main() -> int:
     ax.plot([-0.5, 21.6], [ua, ua], color="black", lw=0.8, ls=(0, (6, 3)))
     ax.text(21.8, ua, "A", fontsize=10, weight="bold", va="center", ha="right")
     sp = (t["v_siste"] - t["v_forste"]) / (t["antall"] - 1)
-    ax.set_title(f"Plan: bunnplata med {t['antall']} tverrgående tenner, senteravstand ca. "
-                 + f"{sp:.2f}".replace(".", ",") + " m, tvers over hele bredden", fontsize=11)
+    ax.set_title(f"Plan: bunnplata med {t['antall']} tverrgående tenner" + (" og understøpingen som første nøkkel" if fk else "")
+                 + ", senteravstand ca. " + f"{sp:.2f}".replace(".", ",") + " m, tvers over hele bredden", fontsize=11)
     ax.set_xlim(31.2, -2.2)                                   # north (Nidelva) to the left, as the architect's drawings
     ax.set_ylim(-3.2, 19.6)
     ax.set_aspect("equal")
@@ -176,6 +186,9 @@ def main() -> int:
         else:
             asx.add_patch(Rectangle((kv - bw / 2, key_bot), bw, uk - key_bot, fc=C_KEY, ec="black", lw=0.6, zorder=3))
     asx.add_patch(Rectangle((v0 - 0.3, uk), 0.3, 4.5 - uk, fc=C_WALL, ec="black", lw=0.6, zorder=3))
+    if fk:
+        asx.add_patch(Rectangle((fk["v"][0], fk["bunn"]), fk["v"][1] - fk["v"][0], 2.35 - fk["bunn"], fc="#cfd8dc",
+                                ec="black", lw=0.6, hatch="xx", zorder=4, label="Understøping av sydveggen (første nøkkel)"))
     asx.add_patch(Rectangle((v1 - 0.2, uk), 0.2, 4.5 - uk, fc=C_WALL, ec="black", lw=0.6, zorder=3))
     z_top = m["mur_topp_z"]["z"]
     asx.add_patch(Rectangle((19.45, z_foot), m["mur_ytterside_v"]["v"] - 19.45, z_top - z_foot, fc=C_MUR, ec="black",

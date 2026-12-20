@@ -73,9 +73,9 @@
       "post": "Karet: delevegger V-03",
       "handling": "legg_til",
       "kN": {
-        "kjeller": 881
+        "kjeller": 921
       },
-      "kilde": "141 m² × 0,25 m × 25 kN/m³ (mengder.md)"
+      "kilde": "delevegger_resultat.json (scripts/kjeller_delevegger.py): 147,4 m² × 0,25 m × 25 kN/m³ = 921 kN. Rettet 2026-12-19 fra 141 m² (881 kN)."
     },
     {
       "post": "Karet: heisgrube og pumpekum",
@@ -86,12 +86,12 @@
       "kilde": "Antatt (AN75)"
     },
     {
-      "post": "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+      "post": "Trappegangen mot nordøst (utstøping, karplate, vegger, platå og trapper)",
       "handling": "legg_til",
       "kN": {
-        "landkar": 1188
+        "landkar": 792
       },
-      "kilde": "mengder.md V-04: plate 19,5 + utstøping ca. 15 + vegger 11 m³ betong = 45,5 m³ × 25 kN/m³ = 1 138 kN, pluss trapp ca. 50 kN (antatt)."
+      "kilde": "trappegang_resultat.json (scripts/kjeller_trappegang.py), alternativet «A+B lettest», terreng +0,3: karplate 0,30 m med fortykning ved fugen, betongkant rundt XPS-en, vegger, platå og nedre trapp i betong på XPS, øvre trapp 50 kN (AN96, V-04). Står lokalt på u 11,84–17,60, v 24,12–29,65 (24,9 kPa). Rettet 2026-12-19 fra 1 188 kN (hele trapperommet på +1,70 med plate 0,70 m og utstøping i betong)."
     },
     {
       "post": "Nye betongsøyler under brygga",
@@ -105,9 +105,9 @@
       "post": "Plate i landkaret med kantbjelke mot kanalen (fundamentene mot kanalen)",
       "handling": "legg_til",
       "kN": {
-        "landkar": 1101
+        "landkar": 1209
       },
-      "kilde": "AN86, notat_fundamenter_kanal.md: plate 0,3 m mellom vangene og kantbjelke 0,5 × 0,5 m, ca. 44 m³ × 25 kN/m³. Tallet er «plate_landkar.vekt_kN» i fundamenter_kanal_resultat.json, som regner det uten denne posten (lagt til 2026-12-10)."
+      "kilde": "AN86, notat_fundamenter_kanal.md: plate 0,3 m mellom vangene og kantbjelke 0,5 × 1,0 m, ca. 48 m³ × 25 kN/m³. Kantsonen (1 472 kN med den, 2026-12-19) er fjernet 2026-12-20, og kanten holdes av peler (pelene er ikke med i egenvekten). Før 2026-12-19: kantbjelke 0,5 × 0,5 m, 1 101 kN. Tallet er «plate_landkar.vekt_kN» i fundamenter_kanal_resultat.json, som regner det uten denne posten (lagt til 2026-12-10)."
     },
     {
       "post": "Cellevegger",

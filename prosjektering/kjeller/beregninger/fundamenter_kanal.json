@@ -20,10 +20,10 @@
   },
   "egen_fundamentering_etter": {
     "v": [
-      "Trappegangen mot nordøst (plate, utstøping, vegger, trapp)",
+      "Trappegangen mot nordøst (utstøping, karplate, vegger, platå og trapper)",
       "Plate i landkaret med kantbjelke mot kanalen (fundamentene mot kanalen)"
     ],
-    "kilde": "egenvekt_etter_resultat.json. Trappegangen får egen plate (oppgaven om heistype og trappegang) og står ikke på vangene. Plata i landkaret regnes for seg i dette scriptet og trekkes ut her, så den ikke telles to ganger."
+    "kilde": "egenvekt_etter_resultat.json. Trappegangen står på plata i landkaret og på vangene E og F i hjørnet mot nordøst (u 11,84–17,60, v 24,12–29,65, 792 kN, 24,9 kPa). Lasten er lokal og regnes der den står, i scripts/kjeller_trappegang.py (grunntrykket under trapperommet og forankringen mot oppdrift). Den smøres derfor ikke ut over vangene og plata her (rettet 2026-12-19, før: «får egen plate og står ikke på vangene»). Plata i landkaret regnes for seg i dette scriptet og trekkes ut her, så den ikke telles to ganger."
   },
   "vanger": {
     "v": {
@@ -39,12 +39,14 @@
       "tykkelse_m": 0.3,
       "bredde_m": 17.4,
       "v_kanalkant": 32.2,
-      "kantbjelke_mot_kanalen": {"bredde_m": 0.5, "dybde_under_plata_m": 0.5},
+      "kantbjelke_mot_kanalen": {"bredde_m": 0.5, "dybde_under_plata_m": 1.0},
       "armering_fyd_MPa": 435,
       "armering_senter_fra_kant_m": 0.06,
-      "momentkoeffisient": 0.1
+      "momentkoeffisient": 0.1,
+      "armering_langs_v_mm2_per_m": 452,
+      "armering_mm2_per_m_tvers": 452
     },
-    "kilde": "Plate i landkaret som binder vangene og punktfundamentene sammen (AN86). Bredden er akse A–G (laster_bygg.json, minilager). Den starter ved muren (minste v for vangene i vanger_ifc.json) og går til kanalkanten (v ≈ 32,2, AN78). Kantbjelken mot kanalen hindrer utvasking (RIB K14: fundamentene er utvasket i randsonen). Armering B500NC (fyd = 500/1,15). Moment q·l²/10 for en kontinuerlig plate mellom vangene."
+    "kilde": "Plate i landkaret som binder vangene og punktfundamentene sammen (AN86). Bredden er akse A–G (laster_bygg.json, minilager). Den starter ved muren (minste v for vangene i vanger_ifc.json) og går til kanalkanten (v ≈ 32,2, AN78). Kantbjelken mot kanalen hindrer utvasking (RIB K14: fundamentene er utvasket i randsonen). Dybden under plata er økt fra 0,5 til 1,0 m 2026-12-19 etter stabiliteten ved kanalkanten (notat_fundamenter_kanal.md, «Kantbjelken og plastringen», scripts/kjeller_skraaning.py --edge): underkant ca. −1,18, under middel lavvann og over middel spring lavvann (−1,31). Armering B500NC (fyd = 500/1,15). Moment q·l²/10 for en kontinuerlig plate mellom vangene. Armeringen langs v (fra muren mot kanalen): Ø12 c250 (452 mm²/m) i hvert lag. Kantsonen (0,4 m, Ø20 c140 de siste 8,5 m, 2026-12-19) er fjernet 2026-12-20: beregningen på fjærer viste at den ikke holder kanalkanten (kantsone_resultat.json). Kanten holdes av peler under plata de siste 4 m (notat_fundamenter_kanal.md, «Alternativer og valg»), og plata er 0,3 m med Ø12 c250 også der, med pelehodene støpt inn."
   },
   "lastbredde_B_m": {
     "v": 2.7,

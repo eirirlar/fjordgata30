@@ -1,5 +1,5 @@
 {
- "egenvekt_bygg_via_soyler_kPa": 10.7,
+ "egenvekt_bygg_via_soyler_kPa": 10.8,
  "nyttelast_etasjer_over_kPa": 27.5,
  "soylelast_per_lastareal": {
   "8.0": {
@@ -13,9 +13,9 @@
    "Ed_kN": 623
   },
   "15.0": {
-   "G_kN": 161,
+   "G_kN": 162,
    "Q_kN": 412,
-   "Ed_kN": 812
+   "Ed_kN": 813
   }
  },
  "kapasitet_fundament_kN_per_bredde": {
@@ -111,8 +111,8 @@
     "0.5": {
      "RIB": 5.7,
      "Fyll, middels": 16.6,
-     "Fyll, svak": 23.7,
-     "Fyll, svak og lett (mye koks)": 41.5
+     "Fyll, svak": 23.8,
+     "Fyll, svak og lett (mye koks)": 41.6
     },
     "1.0": {
      "RIB": 1.4,
@@ -134,14 +134,14 @@
     "0.5": {
      "RIB": 15.2,
      "Fyll, middels": 44.0,
-     "Fyll, svak": 62.8,
+     "Fyll, svak": 62.9,
      "Fyll, svak og lett (mye koks)": 110.0
     },
     "1.0": {
      "RIB": 3.8,
      "Fyll, middels": 11.3,
      "Fyll, svak": 15.2,
-     "Fyll, svak og lett (mye koks)": 24.4
+     "Fyll, svak og lett (mye koks)": 24.5
     },
     "1.7": {
      "RIB": 1.3,

@@ -117,12 +117,14 @@ def main() -> int:
         st = next(x for x in sl["tilstander"] if x["tilstand"] == gt["vannstand"])
         row["glidning_3_20"] = {}
         for q in ("q=10", "q=20"):
-            for n, dk in gt["varianter"]:
-                m = next(x for x in st["per_trafikklast"][q]["tenner_to_mekanismer"] if x["vekt"] == gt["vekt"]
-                         and x["antall"] == n and x["dybde_m"] == dk and x["friksjon_plate"] == gt["friksjon"]
-                         and x["mobilisering"] == gt["mobilisering"])
-                row["glidning_3_20"][f"{q}, {n} tenner à {dk:g} m"] = {"FS_hvile": m["FS_hvile"], "FSd_hvile": m["FSd_hvile"],
-                                                                     "N_kN": m["N_kN"]}
+            for name in gt["plasseringer"]:
+                # placed keys (tenner_plassert, T197.65): basis without passive resistance in front of the last key
+                m = next(x for x in st["per_trafikklast"][q]["tenner_plassert"] if x["plassering"] == name
+                         and x["friksjon_plate"] == gt["friksjon"] and x["mobilisering"] == gt["mobilisering"])
+                row["glidning_3_20"][f"{q}, {name}"] = {"FS_hvile": m["FS_hvile"], "FSd_hvile": m["FSd_hvile"],
+                                                       "FS_hvile_med_passiv": m["FS_hvile_med_passiv"],
+                                                       "vekt_som_kan_fjernes_kN": m["vekt_som_kan_fjernes_kN"],
+                                                       "N_kN": m["N_kN"]}
         # punching at the largest internal column (as kjeller_plate_kontroll.py)
         pk = {k: x["v"] for k, x in pk_all.items() if isinstance(x, dict) and "v" in x}
         dm = t - 0.08

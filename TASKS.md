@@ -19,46 +19,24 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T32  [ ]` Fisjon av KodeWorks Eiendom AS
 - `T66  [ ]` Komplett arbeidsøkt-logg – manglende datoer og Ole Mortens rapport
 - `T95  [ ]` Utbetalingsanmodning – Stiftelsen UNI
-- `T97  [x]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
 - `T98  [ ]` Framdriftsrapport / utbetalingsanmodning – Enova Ombrukskartlegging
 - `T109 [ ]` ESG-supplement: DNSH, klimatilpasning, energiattest-verifikasjon
 - `T110 [ ]` LOI-/pre-booking-kampanje for forhåndskunder
-- `T138 [x]` Konverter SAAHA-timer og -fakturaer i `timer/nye/` til CSV
 - `T139 [ ]` BFU (bindende forhåndsuttalelse) til Skatteetaten – MVA-klassifisering av Alternativ D
-- `T140 [x]` Fyll ut arbeidsavtale for Ain Hansumae – midlertidig ansettelse KodeWorks Eiendom AS
-- `T141 [x]` Utbetalingsanmodning — vedleggsrapport til KMF og BYA
-- `T142 [x]` Rydd og strukturer UNI-søknad (soeknad2.md)
 - `T143 [~]` Kjeller — arbeidsavgrensning mot Riksantikvaren, arbeidsinstruks og e-postutkast
 - `T144 [~]` SkatteFUNN-søknad — «Konstruktivt ombruk av historisk rundtømmer»
-- `T145 [x]` Riksantikvaren — start dialog om graving i grunn
-- `T146 [x]` Send henvendelsen til Riksantikvaren
 - `T147 [~]` TBRT-sporet videre — DSB, Sivilombudet og statusoppdatering
-- `T148 [x]` Arbeidsavtale for Marko Kiivet — midlertidig ansettelse KodeWorks Eiendom AS
 - `T149 [ ]` Enova-søknad — Forbedring av energitilstand i yrkesbygg (Fjordgata 30)
 - `T150 [ ]` Enova-søknad — Varmesentraler (fjernvarme-tilknytning Fjordgata 30)
-- `T151 [x]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
 - `T152 [ ]` Brannkonsept under oppussing — skaffe dokument, avklare brannslanger, sensorer og trådløst system
 - `T153 [ ]` Dispensasjonssøknad etter kulturminneloven § 8 — graving i kjeller
-- `T154 [ ]` Befaring med Riksantikvaren i kjelleren
-- `T155 [x]` Brannsikring i gjennomføringsfasen — etterlevelse, dokumentasjon og byggeplassinstruks
+- `T154 [x]` Befaring med Riksantikvaren i kjelleren
 - `T156 [ ]` Trådløse midlertidige røykdetektorer — produktresearch og forslag
 - `T157 [~]` Audit `bakgrunn/lovverk/` — verifiser verbatim vs. parafrase mot Lovdata
-- `T158 [x]` Re-opprett alle verbatim paragraf-filer med curl (uten WebFetch)
-- `T159 [x]` Gjennomgå lovsitater i leveranse-mapper mot verifiserte paragraf-filer
-- `T160 [x]` Verifiser lovfiler i `forretningsplan/lover/` mot Lovdata
 - `T161 [ ]` Konkursvarsel fra Intrum/TBRT — håndtering før 14-dagersfrist
 - `T162 [ ]` Anmodning om betalingsutsettelse til TBRT (direkte, ikke Intrum)
 - `T163 [ ]` Statusbrev til TBRT (orientering, ikke anmodning)
 - `T164 [ ]` Vurdere anmodning om betalingsutsettelse direkte til Intrum
-- `T165 [x]` Screening av DSBs frafallsaker — relevans for vår tvangsmulkt-sak
-- `T166 [x]` Gapanalyse — DSB-søknaden om frafall mot DSBs praksis
-- `T167 [x]` Omskriving av DSB-søknaden om frafall etter gapanalysen
-- `T168 [x]` Andre eInnsyn-bestilling — Oppdal-saken + dok05-vedlegg til 2016/566
-- `T169 [x]` Revisjon av gapanalyse etter andre eInnsyn-bestilling + mindre tilleggsrevisjon av DSB-søknaden
-- `T170 [x]` Sammenstilling av DSB-søknadspakka (vedleggsmappe + PDF)
-- `T171 [x]` Kjøre iterativ dypdykksprompt for strategi mot tvangsmulkt
-- `T172 [x]` Fisjon av KodeWorks Eiendom AS — iterativ analyse av juridisk prosedyre, praktisk plan og timing
-- `T173 [x]` Strukturvurdering — tre alternativer for konsernoppsett etter fisjon
 - `T174 [ ]` Avklaring av eksakt eierfordeling Brandsegg/Lagmannssveen i Fjordgata 30 AS
 - `T175 [ ]` Fremfinning av skriftlig dokumentasjon fra 2024 om minoritetsavtalen
 - `T176 [ ]` Stiftelse av Fjordgata 30 AS (steg 0)
@@ -69,48 +47,13 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
 - `T181 [ ]` Trinn 2 — aksjeinnskudd fra KodeWorks AS til KWE
 - `T182 [ ]` Justeringsavtale mval. § 9-3 mellom KWE og GG10
 - `T183 [ ]` Faktura-for-faktura-gjennomgang av byggefase-kostnader Fjordgata 30
-- `T184 [x]` Repository-restrukturering – nivå 1 (rydding) + nivå 2 (sak-indekser)
-- `T185 [x]` Generelt arkiveringsmønster for dokumenter (speilet av TASKS→ARCHIVE)
-- `T186 [x]` Definer prosjekt-skills for 5 topp-kandidater
-- `T187 [x]` Håndtegnet skisse → semantisk SVG (Fjordgata 30, kjeller)
-- `T188 [x]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
-- `T189 [x]` Ny, mer presis innsynsbegjæring til DSB
 - `T190 [ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
-- `T191 [x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
-- `T192 [x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
-- `T193 [x]` Sluttrapport – Byantikvaren
-  - `T193.01 [x]` Rett avskriftene av tilsagnsbrevet og vedleggene
-  - `T193.02 [x]` Skriv rapportteksten (review, iterativt)
-  - `T193.03 [x]` Velg bilder (review, iterativt)
-  - `T193.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
-- `T194 [x]` Sluttrapport – Kulturminnefondet
-  - `T194.01 [x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet (utgår)
-  - `T194.02 [x]` Skriv rapportteksten (review, iterativt)
-  - `T194.03 [x]` Velg bilder (review, iterativt)
-  - `T194.04 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
 - `T195 [~]` Sluttrapport – Stiftelsen UNI
   - `T195.01 [x]` Skriv rapportteksten (review, iterativt)
   - `T195.02 [x]` Velg bilder (review, iterativt), gjenåpnet 01.12.2026
   - `T195.03 [x]` Bygg rapporten med KodeWorks-malen (review, iterativt), gjenåpnet 01.12.2026
-- `T196 [x]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
-  - `T196.01 [x]` Headere for bildeflyten, uten å endre hva scriptene gjør
-    - `T196.01.01 [x]` Header i `select_images.py`
-    - `T196.01.02 [x]` Header i `build_scores.py`
-    - `T196.01.03 [x]` Header i `calibrate_combined.py`
-    - `T196.01.04 [x]` Header i `calibrate_auto.py`
-    - `T196.01.05 [x]` Header i `calibrate_tags.py`
-    - `T196.01.06 [x]` Header i `scoring/sharpness.py`
-    - `T196.01.07 [x]` Header i `scoring/exposure.py`
-    - `T196.01.08 [x]` Header i `scoring/brisque.py`
-    - `T196.01.09 [x]` Header i `scoring/musiq.py`
-    - `T196.01.10 [x]` Header i `score_auto.py`
-    - `T196.01.11 [x]` Header i `score_ram.py`
-    - `T196.01.12 [x]` Header i `score_clip.py`, gjenåpnet 07.12.2026
-  - `T196.02 [x]` `score_all.py` kjører hvert steg med `uv run`, og henter fra Drive med `--fetch`
-  - `T196.03 [x]` Låsefiler og like versjoner av torch-pakkene
-  - `T196.04 [x]` Bildeflyten på Windows
-  - `T196.05 [x]` Headere for resten av scriptene som henter pakker ad hoc
-  - `T196.06 [x]` Dokumentasjon og opprydding
+  - `T195.04 [x]` Avsnitt om kostnader og finansiering etter fordelingen 19.12.2026 (levert til revisor 20.12.2026, låst)
+  - `T195.05 [x]` Revisorpakke for Stiftelsen UNI (levert til revisor 20.12.2026)
 - `T197 [ ]` Kjeller – felles grunnlag med tegninger og beskrivelser, og tre leveranser
   - `T197.01 [x]` Kildekartlegging (forarbeid, avgjør detaljene i resten)
   - `T197.02 [x]` Last ned og konverter manglende rammesøknadsdokumenter fra Drive
@@ -134,8 +77,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.20 [ ]` Kontroll av graveplanen og underlaget til befaringen 14.12 (prosjekteringslederen)
   - `T197.21 [~]` Heistype og heisgrube
   - `T197.22 [ ]` Plan for midlertidig oppstempling og rekkefølge
-  - `T197.23 [ ]` Dimensjonering av understøpingen av sydveggen og langveggene
-  - `T197.24 [ ]` Skal deleveggene regnes som bærende?
+  - `T197.23 [x]` Dimensjonering av understøpingen av sydveggen og langveggene
+  - `T197.24 [x]` Skal deleveggene regnes som bærende?
   - `T197.25 [x]` Langsgående tømmerstokker
   - `T197.26 [x]` Tilstanden til fundamentene
   - `T197.27 [x]` Permeabilitet og grunnvann i gropa
@@ -176,35 +119,39 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.62 [x]` Tann A i grunnlaget
   - `T197.63 [x]` Kristians mål av søylefundamentene inn i grunnlaget
   - `T197.64 [x]` Fotoinstruks for foten av murene i kjelleren (kontroll av murfoten)
-  - `T197.65 [ ]` Tennene mot glidning ved veggene
+  - `T197.65 [x]` Tennene mot glidning ved veggene
   - `T197.66 [x]` Rydde `avklaringer.md`: åpne spørsmål flyttes til oppgaver
   - `T197.67 [ ]` Byantikvarens spørsmål om en mer reversibel kjellerløsning (krever andre)
-  - `T197.68 [ ]` Dybden på kantbjelken mot kanalkanten
+  - `T197.68 [x]` Dybden på kantbjelken mot kanalkanten
   - `T197.69 [x]` Grunnlaget rettet etter fotokontrollen av murfoten
-  - `T197.70 [~]` Fundamentering av trappegangen
+  - `T197.70 [x]` Fundamentering av trappegangen
   - `T197.71 [x]` Spørsmålene om heisen: stryke det prosjektet kan finne selv, og begrunne resten
   - `T197.72 [x]` Lastene fra heisen i gruben fra leverandørenes planleggingsguider
   - `T197.73 [x]` Kravene i TEK17 til heis og kabinstørrelse, og om plattformheis er nok
-  - `T197.74 [ ]` Plassering av prøvehullet for grunnundersøkelsen
-  - `T197.75 [ ]` Kan prøvehullet gi kunnskap om arkeologien? (research)
+  - `T197.74 [x]` Plassering av prøvehullet for grunnundersøkelsen
+  - `T197.75 [x]` Kan prøvehullet gi kunnskap om arkeologien? (research)
   - `T197.76 [ ]` Snittegninger til forslaget til Riksantikvaren om videre graving
-  - `T197.77 [~]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
-  - `T197.78 [ ]` Loggføre bildene av fundamentene i rad 5 fra 14.12
+  - `T197.77 [x]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
+  - `T197.78 [x]` Loggføre bildene av fundamentene i rad 5 fra 14.12
   - `T197.79 [ ]` Bildene av bakken i kjelleren fra 14.12: plassering og vurdering av grunnen
+  - `T197.80 [x]` Understøpingen av sydveggen i fasen der bermen tas bort
+  - `T197.81 [x]` Kantsonen i plata mot kanalen: lastvei, skjær og forankring
+  - `T197.82 [x]` Deleveggene som ballast: hva det innebærer, og hva som skal til for å slippe
+  - `T197.83 [x]` Trafikklasten fra Fjordgata på sydveggen: 10 eller 20 kPa
+  - `T197.84 [ ]` Global stabilitet under karet: tiltak for de dype glideflatene
+  - `T197.85 [ ]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
+  - `T197.86 [ ]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
+  - `T197.87 [ ]` Målinger og prøver utenom trykksonderingen
+  - `T197.88 [ ]` Standardene med nasjonale tillegg: kombinasjonsfaktoren for trafikk og materialfaktoren for stabilitet
+  - `T197.89 [ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
-- `T199 [x]` PDF-er ut av git
-- `T200 [x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
-- `T201 [x]` Figurer og tegninger fra scriptene ut av git, og lages likt hver gang
-- `T202 [x]` Nyeste arkitekttegninger som bilder i git, i stedet for mai-versjonene
-- `T203 [x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
-- `T205 [x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
-- `T206 [x]` Bildepipelinen gir samme tilstand ved en frisk checkout
 - `T207 [~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
 - `T208 [~]` Kontrollplaner for uavhengig kontroll
   - `T208.01 [x]` Kontrollplan – konstruksjonssikkerhet
   - `T208.02 [x]` Kontrollplan – geoteknikk
   - `T208.03 [x]` Kontrollplan – brannsikkerhet
+  - `T208.04 [ ]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
 - `T209 [ ]` Roller i byggesaken: hvem prosjekterer, utfører og kontrollerer konstruksjon og geoteknikk
 - `T210 [~]` Hente gjennomføringsplan, søknadsskjema og status for rammetillatelsen fra SAAHA
 - `T211 [ ]` Aktivitetsoversikt per støtteordning – timer og fakturaer koblet til det som ble gjort
@@ -219,7 +166,6 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T212.02 [x]` Fotodokumentasjon og vedlegg: velg ut bilder og filer
   - `T212.03 [x]` Siden «Anmodning om sluttutbetaling»: kostnader, finansiering og vedlegg
   - `T212.04 [x]` Spørreskjemaet
-- `T213 [x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
 - `T214 [~]` Ny fordeling i `../stotte` 15. og 16.12.2026: oppdatere aktivitetslister, revisorpakke, webskjema og notater
   - `T214.01 [x]` Aktivitetslista for timer: Ains lønnstimer i stedet for Markos (revidert etter fordelingen 16.12)
   - `T214.02 [x]` Sluttrapport for Enovas energikartlegging (levert 17.12.2026)
@@ -229,11 +175,30 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T214.06 [ ]` Notatene med tall per ordning, og gjennomlesing av sluttrapporten til Kulturminnefondet
   - `T214.07 [ ]` Kostnadsredegjørelser for Byantikvaren, UNI, Enovas ombrukskartlegging og SkatteFUNN, og utkast til budsjettendringer
   - `T214.08 [x]` Webskjemaet til Enovas sluttrapport for energikartleggingen
-- `T215 [x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
-- `T216 [x]` CLIP-scorene ut av git, og opprydding i kopiene uten original
-  - `T216.01 [x]` Rydde bort de 107 kopiene og flytte vurderingene til originalene
-  - `T216.02 [x]` Ta `scores_clip.csv` ut av git og lage den på nytt lokalt
-  - `T216.03 [x]` Rydde `scores_clip.csv` ut av git-historikken
+  - `T214.09 [x]` Ny fordeling 19.12.2026: aktivitetsliste for timene til Stiftelsen UNI (låst 20.12.2026)
+- `T217 [x]` Gjennomføringsplan nummer 4 fra SAAHA: avskrift og sammenligning med notatet om kontroll, kontrollplanene og rollene
+- `T218 [x]` E-post til SAAHA om gjennomføringsplan nummer 4 og rammetillatelsen
+- `T219 [ ]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
+- `T220 [ ]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
+  - `T220.01 [ ]` Krav og disposisjon for mulighetsstudien
+  - `T220.02 [ ]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
+  - `T220.03 [ ]` Avfallsrapportene fra Franzefoss: avskrift og tabell
+  - `T220.04 [ ]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
+  - `T220.05 [ ]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
+  - `T220.06 [ ]` Bygningsdeler utenom tømmer: oversikt for ombruk
+  - `T220.07 [ ]` Fleksibilitet og flerbruk
+  - `T220.08 [ ]` Klimagass: metode
+  - `T220.09 [ ]` Klimagass: utslippsfaktorer
+  - `T220.10 [ ]` Klimagass: referansescenario
+  - `T220.11 [ ]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
+  - `T220.12 [ ]` Stokkene: klassifisering til ombruk
+  - `T220.13 [ ]` Avfall: bilder og rapporter sett sammen
+  - `T220.14 [ ]` Strategi for demontering, lagring og gjenbruk
+  - `T220.15 [ ]` Klimagass: mengder
+  - `T220.16 [ ]` Klimagass: beregning og kontroll
+  - `T220.17 [ ]` Mulighetsstudien: sammenstilling
+  - `T220.18 [ ]` Deling av funn med Byantikvaren og ombruksaktører
+  - `T220.19 [ ]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
 
 ## Nye oppgaver
 
@@ -306,17 +271,16 @@ Alle pågående støtteordninger (KMF, Byantikvaren, Enova, UNI) skal overføres
 
 Tilskuddet gjelder brannsikring. Utbetaling krever revisor/regnskapsfører-bekreftelse og anmodes via søknadsportalen («Be om utbetaling»). Arbeidsrapporten (T01) er levert og brukes som vedlegg.
 
----
+**Status 2026-12-20:**
 
-### T97 `[x]` Framdriftsrapport / utbetalingsanmodning – Enova Energikartlegging
-**Mottaker:** Enova (saksnr. 26/2548, 400 000 kr, 50% intensitet)
+- Bekreftelsen hentes fra revisor, ikke regnskapsfører (brukeren, 19.12.2026). Revisorpakken ligger samlet i `temp/uni_revisorpakke/` og ble levert til revisor 20.12.2026 (opplyst av brukeren). UNI er låst fra samme dag: tall, fakturaer, timer, aktivitetslista, sluttrapporten og revisorpakken endres ikke.
+- Det som skal lastes opp i portalen, ligger i `temp/uni_opplasting/`: sluttrapporten, prosjektregnskapet som PDF og regneark, og bankbeviset. Fakturakopier og lønnsslipper henter brukeren fra Tripletex.
+- Kostnadene er 356 998,81 og tilskuddet til utbetaling 99 998,94, etter fordelingen i `../stotte` 19.12.2026. Kilden er prosjektregnskapet i `../stotte/out/kodeworks_eiendom/reports/UNI-FG30/`.
+- UNI har ikke svart skriftlig på søknaden om endret budsjett av 02.12.2026. Brukeren sender inn uten å vente. UNI har tidligere bekreftet muntlig at det kan søkes om omdisponering.
+- **Gjenstår:** revisors uttalelse, svarene i portalens skjema (spørsmålene ligger ikke i repoet), dato på forsiden av sluttrapporten, og innsendingen.
 
-Støtteordning for energikartlegging gjennomført av HRP/RiEn. Les `../stotte`-prosjektet og `stotte/project_cards.json` for krav til framdriftsrapportering og utbetaling. Rapport fra HRP er levert (se `bakgrunn/stotte/enova_kl/energikartleggingsrapport.md`).
+**Kobling:** T195.04 (kostnadsavsnittet i sluttrapporten), T195.05 (revisorpakken), T214.09 (aktivitetslista for timene).
 
-
-**Løst 2026-12-17:** sluttrapport med anmodning om utbetaling av hele tilskuddet (399 999,50 kroner) er levert i Enovas portal. Arbeidet er beskrevet under oppgaven for sluttrapporten.
-
-**Kobling:** T214.02.
 ---
 
 ### T98 `[ ]` Framdriftsrapport / utbetalingsanmodning – Enova Ombrukskartlegging
@@ -443,80 +407,6 @@ Tasken settes uløst (`[ ]`) inntil HRP-svaret er implementert og steg 3–5 er 
 
 ---
 
-### T138 `[x]` Konverter SAAHA-timer og -fakturaer i `timer/nye/` til CSV
-
-**Bakgrunn:** Tre nye filer ligger i `timer/nye/`:
-
-1. `Timeoversikt - 2026 t.o.m. 06-30.pdf` – SAAHA AS timeoversikt for prosjekt **2601 Fjordgata_Minilager**, periode 2026-01-01 til 2026-06-30. Data per ansatt (Adnan Harambasic, Dalibor Baran, Elizaveta Marchenko, evt. flere): dato, aktivitet, timer, timepris, fakturert beløp, kommentar.
-2. `Skjermbilde 2026-06-27 kl. 17.18.12.png` – SAAHA-portal, prosjekt **1350047650 Fjordgata 2024/2025**. 1 faktura (nr. 1613): fakturadato 2025-12-31, forfall 2026-03-01, 300 000 eks. mva / 375 000 inkl., restbeløp 375 000.
-3. `Skjermbilde 2026-06-27 kl. 17.19.01.png` – SAAHA-portal, prosjekt **2601 Fjordgata_Minilager**. 3 fakturaer (nr. 1621, 1646, 1697): sum 132 880 eks. mva / 166 100 inkl., alle med restbeløp.
-
-Målet er å ha SAAHA-data i et strukturert format som kan aggregeres på linje med eksisterende `timer/hrp_timeliste_aggregert.md` (som viser HRP-timer summert per person per måned).
-
-**Foreslått plan:**
-
-1. **Verifiser struktur i PDF-en.** `pdftotext -layout` viser at tabellen er organisert per ansatt med aktivitet, dato, timer, timepris, fakturert beløp og kommentar. Kolonneparsing fra `pdftotext` er upålitelig — bruk `pdfplumber` eller lignende Python-bibliotek for strukturert lesing. Fallback: manuell transkribering hvis parsing er for skjør (tabellen er ikke stor).
-
-2. **Definer CSV-skjema.** To CSV-filer:
-   - `timer/saaha_timer_2026H1.csv` — kolonner: `dato`, `ansatt`, `prosjekt`, `aktivitet`, `timer`, `timepris`, `fakturert_belop`, `kommentar`
-   - `timer/saaha_fakturaer.csv` — kolonner: `prosjekt_nr`, `prosjekt_navn`, `faktura_nr`, `fakturadato`, `forfall`, `belop_eks_mva`, `belop_inkl_mva`, `betalt`, `restbelop`, `status`, `kunde`
-
-3. **Konvertering.**
-   - PDF → CSV: Python-script i `scripts/` (f.eks. `scripts/parse_saaha_timeliste.py`) som leser PDF og skriver CSV. Idempotent.
-   - Skjermbilder → CSV: manuell transkribering i CSV (kun 4 rader totalt).
-
-4. **Aggregert markdown.** Lag `timer/saaha_timeliste_aggregert.md` etter samme mal som `timer/hrp_timeliste_aggregert.md`: sammendrag per person per måned + oversikt over aktiviteter.
-
-5. **Rydd `timer/nye/`.** Etter vellykket konvertering, flytt originalene til `timer/` med dato-prefix (f.eks. `timer/2026-06-27_saaha_timeoversikt.pdf`, `timer/2026-06-27_saaha_fakturaer_fjordgata_2024_2025.png`, `timer/2026-06-27_saaha_fakturaer_minilager.png`) og fjern `timer/nye/` hvis tom.
-
-**Avklaringer som trengs før kjøring:**
-
-- Skal SAAHA-timer aggregeres sammen med HRP-timer i en samlet oversikt, eller holdes separat? Konsekvens: samlet oversikt gir totalbilde på timer i prosjektet, separat vedlikeholder tydelig leverandørskille.
-- Skjema-forslag over — kolonner OK, eller skal noe endres/legges til?
-- Prosjekt `1350047650 Fjordgata 2024/2025` (fra første skjermbilde) er tydelig et *annet* prosjekt enn `2601 Fjordgata_Minilager`. Skal begge inn i samme CSV, eller kun 2601? Første skjermbilde kan være relevant for KMF-utbetalingsanmodning (T02) hvis det gjelder tidligere fase.
-
-**Berørte filer / mapper:**
-
-- `timer/nye/` (inn)
-- `timer/saaha_timer_2026H1.csv`, `timer/saaha_fakturaer.csv`, `timer/saaha_timeliste_aggregert.md` (nye)
-- `scripts/parse_saaha_timeliste.py` (nytt script)
-- Originalfiler flyttes til `timer/` med dato-prefix
-
-**Estimat:** 45–90 min etter at avklaringene over er tatt.
-
-**Løst 01.07.2026.**
-
-Brukerens instruks: ekskluder Fjordgata 2024/2025-fakturaen (skjermbilde 17.18.12) siden den ikke har timer knyttet til seg i timeoversikten. Følg mine forslag ellers.
-
-Konkret gjennomføring:
-
-1. **Parsing-script** `scripts/parse_saaha_timeliste.py` — leser SAAHA-timeliste-PDF med `pdfplumber` og skriver CSV. Regex-parser fanger tabellrader per ansatt. Idempotent. Kjøres:
-   ```bash
-   uv run --with pdfplumber python scripts/parse_saaha_timeliste.py \
-     --pdf timer/2026-06-27_saaha_timeoversikt.pdf \
-     --out timer/saaha_timer_2026H1.csv
-   ```
-
-2. **`timer/saaha_timer_2026H1.csv`** (16 rader): dato, ansatt, prosjekt, aktivitet, timer, timepris, fakturert_belop, kommentar. Verifisert mot PDF-sum: Adnan 14 t, Dalibor 24 t, Elizaveta 6 t = 44 t × 1 300 = 57 200 kr eks. mva.
-
-3. **`timer/saaha_fakturaer.csv`** (3 rader, manuelt fra skjermbilde 17.19.01): prosjekt_nr, prosjekt_navn, faktura_nr, fakturadato, forfall, belop_eks_mva, belop_inkl_mva, betalt, restbelop, status, kunde. Kun 2601 Fjordgata_Minilager. Fakturaen fra prosjekt 1350047650 Fjordgata 2024/2025 er ikke tatt inn (per brukerens instruks — ikke tilhørende dette prosjektets timeliste).
-
-4. **`timer/saaha_timeliste_aggregert.md`** — etter mal av `hrp_timeliste_aggregert.md`. Sammendrag per person per måned, aktivitetsoversikt per måned, fakturaoversikt. Fanger avvik: fakturasummen (132 880 eks. mva ≈ 102 timer) er høyere enn timelisten (44 timer i 2026H1), sannsynlig pga. 2025-arbeid fakturert i januar 2026.
-
-5. **Originaler flyttet til `timer/`** med dato-prefix:
-   - `timer/nye/Timeoversikt - 2026 t.o.m. 06-30.pdf` → `timer/2026-06-27_saaha_timeoversikt.pdf`
-   - `timer/nye/Skjermbilde 2026-06-27 kl. 17.18.12.png` → `timer/2026-06-27_saaha_fakturaer_fjordgata_2024_2025.png` (bevart som originaldokumentasjon selv om ikke i CSV)
-   - `timer/nye/Skjermbilde 2026-06-27 kl. 17.19.01.png` → `timer/2026-06-27_saaha_fakturaer_minilager.png`
-
-6. **`timer/nye/` slettet** (tom mappe fjernet).
-
-**Beslutninger for framtiden (dokumentert her):**
-
-- SAAHA og HRP holdes **separat** i egne CSV-filer (`saaha_*` og `hrp_*`) for å bevare leverandørskille. En eventuell samlet leverandøraggregering kan bygges oppå CSV-ene senere.
-- CSV-skjema over kan gjenbrukes for nye SAAHA-timelister (bare re-kjør scriptet med ny PDF).
-
----
-
 ### T139 `[ ]` BFU (bindende forhåndsuttalelse) til Skatteetaten – MVA-klassifisering av Alternativ D
 
 **Mottaker:** Skatteetaten (bindende forhåndsuttalelse, jf. skatteforvaltningsloven kap. 6)
@@ -593,111 +483,6 @@ Prosessen kjøres uten ekstern MVA-spesialist (advokat/skatterådgiver), av tids
 - Post-vedtak oppfølging: 1–2 uker
 
 **Merknad:** Hele bankpakkas MVA-argumentasjon (dok. 03, 02 og bankhenvendelsen) forutsetter at BFU-prosessen er igangsatt Q3 2026 og har vedtak i Q4 2026 / Q1 2027. Forsinkelse her forsinker låneutbetaling og byggestart tilsvarende.
-
----
-
-### T140 `[x]` Fyll ut arbeidsavtale for Ain Hansumae – midlertidig ansettelse KodeWorks Eiendom AS
-
-**Bakgrunn:** Skjelett-avtale mottatt fra Ain (`bakgrunn/nye/Arbeidsavtale Ain Hansumae.txt`) med flere `[fyll inn]`-felt. Formalisering av eksisterende arbeidsforhold: Ain har jobbet på prosjektet siden 14.07.2026 (rydding, riving, forberedende arbeid) til 300 kr/t + parkeringsdekning. Avtalen skal være midlertidig med sluttdato 01.10.2026.
-
-**Løst 14.08.2026.**
-
-Utfylt utkast lagret som `leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md`. Utfylte felt:
-
-- **§ 4 Ansatt som:** "Bygg- og anleggsarbeider … rydding, sortering, riving, forberedende arbeid, forskaling og enklere byggearbeid under prosjektleders instruksjon."
-- **§ 5 Verneombud:** Presisert hjemmel for at verneombud ikke er valgt (færre enn 5 ansatte, § 6-1 andre ledd).
-- **§ 6 Varighet:** 14.07.2026 → 01.10.2026, med eksplisitt hjemmel i **aml. § 14-9 andre ledd bokstav a** (arbeid av midlertidig karakter — avgrenset rehabiliteringsfase forut for totalentreprenør). Eksplisitt henvisning til § 14-9 syvende ledd (rett til fast ansettelse etter 3 år sammenhengende).
-- **§ 6 Ukentlig/daglig arbeidstid:** Variabel inntil 40 t/uke, normalt 07:00–15:30.
-- **§ 6 Pauser:** 30 min ubetalt matpause etter § 10-9.
-- **§ 7 Prøvetid:** Ingen (uhensiktsmessig ved 2,5 mnd varighet).
-- **§ 8 Overtid:** Klargjort at ikke aktuelt, men med referanse til minst 40 % tillegg iht. § 10-6 (11) hvis unntaksvis nødvendig.
-- **§ 8 Feriepenger:** 10,2 % iht. ferieloven § 10.
-- **§ 9 Andre opplysninger:** Egne verktøy, parkering dekkes til trygg lagring er ordnet, yrkesskadeforsikring (yrkesskadeforsikringsloven § 3), HMS-kort-plikt, OTP-vurdering, sykepenger.
-
-Åpne placeholders arbeidsgiver må fylle før undertegning:
-
-- Dato ved undertegning
-
-Orgnr for KodeWorks Eiendom AS (920 478 506) verifisert mot Brønnøysundregisteret 14.08.2026 og fylt inn direkte i avtaleutkastet. Proff.no ga ikke innhold via WebFetch (JavaScript-rendring / anti-bot); Brreg brukt som fallback i tråd med CLAUDE.md-regel.
-
-Ains persondata oppdatert 14.08.2026: fullt navn korrigert til **Ain Hansumäe** (med ä), fødselsnummer **030260 22931** lagt til, adresse **Kvitsteinvegen 42, 7027 Trondheim** fylt inn. Postnummer 7027 verifisert mot Geonorge (Kartverket adressesok).
-
-**Kommentar til bruker – arbeidsmiljølovsjekk (utenfor selve avtaleteksten):**
-
-Ting som er inntatt i utkastet ut over kilde-skjelettet, for å tilfredsstille aml. minimumskrav (§ 14-6 om obligatorisk innhold):
-
-1. **Grunnlag for midlertidig ansettelse (§ 14-9)** – kildeskjelettet manglet dette. Uten hjemmel presumeres fast ansettelse (§ 14-9 første ledd). Bokstav a passer best fordi arbeidet er avgrenset til rehabiliteringsfasen — men skal Ain fortsette utover 01.10.2026, må enten ny midlertidig avtale inngås (med nytt grunnlag som holder rettslig), eller ansettelsen konverteres til fast.
-2. **Rett til fast ansettelse etter 3 år (§ 14-9 (7))** – lovpålagt å opplyse om. Ikke relevant nå, men skal stå i avtalen.
-3. **HMS-kort-plikt** – lovpålagt på byggeplass; bør stå eksplisitt.
-4. **Yrkesskadeforsikring** – arbeidsgivers lovpålagte plikt; bør bekreftes tegnet før første arbeidsdag.
-5. **Overtidsbestemmelse** – kildeskjelettets "Ingen overtid" er ikke gyldig som fravikelse av § 10-6. Endret til klargjøring om at overtid ikke er planlagt, med henvisning til lovens minimumstillegg dersom det likevel oppstår.
-6. **Matpause § 10-9** – kildeskjelettet var uklart; nå eksplisitt.
-
-Ting som ikke er inkludert, men som Eirik bør vurdere:
-
-- **OTP-plikt** – for kortvarige engasjementer under 12 mnd og lav samlet stillingsandel i foretaket kan OTP-plikten falle bort, men det avhenger av samlet ansattstruktur i KodeWorks Eiendom AS. Bør bekreftes med regnskapsfører. Ved plikt: ordningen skal etableres innen 6 måneder fra første ansettelse.
-- **Skriftlig risikovurdering / HMS-plan** – lovpålagt uansett antall ansatte (arbeidsmiljøloven § 3-1), men vedlegges ikke arbeidsavtalen. Egen dokumentasjon.
-- **Personopplysningserklæring / lagringspraksis for personalmapper** – GDPR/personopplysningsloven; ikke normalt i selve avtalen, men bør finnes som separat rutine.
-- **Konfidensialitetsklausul** – ikke lovpålagt, ikke inntatt. Neppe relevant for denne rollen.
-- **Tvisteløsning / lovvalg** – ikke lovpålagt, ikke inntatt. Norsk lov gjelder uansett; tvister kan bringes inn for Arbeidsretten.
-- **Skattetrekk / A-melding** – Ain må ha skattekort registrert i Altinn på KodeWorks Eiendom AS før første lønnsutbetaling. A-melding rapporteres månedlig av arbeidsgiver (frist 5. hver måned).
-
-**Merknad om sluttdato 01.10.2026:** Bare 6–7 uker igjen på avtalt periode. Hvis realiteten er at arbeidet fortsetter, bør oppfølgeravtale forberedes nå — med et gyldig **nytt** § 14-9-grunnlag som ikke er en gjentakelse av samme fasedefinisjon. Gjentatte midlertidige avtaler for samme rolle risikerer omklassifisering til fast ansettelse (aml. § 14-9 (7) — «fireårsregelen» før 2022, nå tre år etter lovendring).
-
-**Berørte filer:**
-
-- `bakgrunn/nye/Arbeidsavtale Ain Hansumae.txt` (kilde — bør flyttes/omdøpes med dato-prefiks etter undertegning)
-- `leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md` (nytt — utfylt utkast)
-
----
-
-### T141 `[x]` Utbetalingsanmodning — vedleggsrapport til KMF og BYA
-
-**Mottakere:** Kulturminnefondet (T02) og Byantikvaren (T04)
-
-Ny felles vedleggsrapport til utbetalingsanmodningene. Skal dokumentere arbeid utført **siden framdriftsrapportene av 24. og 25. juni 2026** (`stotte/2026-06-24_kmf_framdriftsrapport.md` og `stotte/2026-06-25_bya_framdriftsrapport.md`) og gi et samlet bilde av all fysisk fremdrift siden tilsagn. Stiftelsen UNI får egen utbetalingsanmodning senere.
-
-**Kilder som må brukes (ingen ny påstand utenom disse):**
-- `leveranser/2026-04-20_fg30_arbeidsrapport.md`
-- `stotte/2026-06-24_kmf_framdriftsrapport.md`
-- `stotte/2026-06-25_bya_framdriftsrapport.md`
-- Statusmøtereferater 06–10 (juni–august 2026)
-- Befaringsreferat 12.08.2026 (BA + KMF)
-- Notat bæresystem kjellergulv 15.08.2026 (Ole Morten, HRP)
-- E-postlogg juli–august 2026 (`bakgrunn/2026-07_rapporter_riving`)
-- Byggesak: foreløpig tilbakemelding 16.07.2026
-
-**Nøkkelinnhold:**
-- Rivearbeid sommer 2026 (Thora, Ain, Marco, Kristian; containere; lettvegger; stål avdekket)
-- Avvikling av leieforhold — milepæl 04.08.2026 (alle ute)
-- Infrastruktur (byggstrøm, elektriker, rørlegger, Autronica, rådgivende brann Gunhild)
-- Befaring 12.08 med Byantikvaren og KMF — funn av bolverk + kavlegulv intakt bak natursteinsmuren
-- Byggesaksdialog med Trondheim kommune (SAAHA)
-- Bilder fra perioden med høy rating
-
-**Berørte filer:**
-- `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md` (ny)
-- `bilder/*.jpg` (nye bilder fra sommer 2026 kopieres inn)
-- Task T02 (KMF-anmodning) og T04 (BYA-anmodning) — vedlegget må inkluderes ved endelig utsendelse
-
----
-
-### T142 `[x]` Rydd og strukturer UNI-søknad (soeknad2.md)
-
-**Kontekst:** UNI-mappen hadde tidligere kun én søknadsfil (`soeknad.md`) — den vi først fikk avslag på. Etter revidering og supplering (bl.a. med tilsagnsbrev fra KMF og BYA) ble en ny søknad sendt og innvilget (kr 100 000, ref. UNI-38702, vedtak 03.09.2024). Filstruktur endret:
-
-- `soeknad.md` → omdøpt til `soeknad1.md` (den avslåtte)
-- `soeknad2.md` → nyopprettet, med råtekst kopiert fra UNI sitt webskjema
-
-Råteksten i `soeknad2.md` har skjema-artefakter (UI-tekst som «arrow_drop_down», flate feltnavn uten struktur). Ryddes til ren, strukturert Markdown — **uten omskriving av innhold**.
-
-**Oppdater referanser:**
-- `stotte/project_cards.json`, kilde-linje for UNI (linje 214): «uni/soeknad.md» → «uni/soeknad1.md, uni/soeknad2.md»
-- Sjekk om andre filer refererer til den gamle `uni/soeknad.md`
-
-**Berørte filer:**
-- `bakgrunn/stotte/uni/soeknad2.md` (ryddes)
-- `stotte/project_cards.json` (kildereferanse oppdateres)
 
 ---
 
@@ -1153,175 +938,6 @@ Markdown-kilden beholder kodeblokkene — de er der for å kunne kopieres rett i
 
 ---
 
-### T145 `[x]` Riksantikvaren — start dialog om graving i grunn
-
-**Kontekst:** Byantikvaren (BYA) leverte sin skriftlige uttalelse om underetasje og kjeller 04.09.2026 (`bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md`, konvertert fra PDF). BYA satte Sissel Ramstad Skoglund hos Riksantikvaren (RA) på kopi.
-
-Uttalelsen endrer premissen som T143 delleveranse 3 hvilte på. Der var beslutningen «kontakt RA først når vi må», fordi vi ikke hadde tatt stilling til om vi skulle grave. BYA skriver nå:
-
-> «Dersom man lander på å ikke grave ut kjelleren, vil også reparasjoner av eksisterende betongfundamenter kreve graving og godkjenning av Riksantikvaren.»
-
-**Beslutning (EL, 04.09.2026):**
-
-- Vi må uansett grave for nye søylefundamenter. RA er derfor i kritisk linje, ikke betinget. Dialogen startes nå.
-- **Vi forplikter oss ikke til å søke dispensasjon.** Det er ikke avgjort at tiltaket utløser krav etter kulturminneloven § 8. Brevet spør om det — det forutsetter det ikke.
-- **Vi svarer ikke BYA nå.** Vi venter til dialogen med Sissel er i gang.
-- **Vi ber ikke BYA bekrefte sonegrensen på tegning.** Det låser oss. Minilager-tegningene forutsetter at en liten del mot FG28 har full etasjehøyde, for aksess fra trappehuset (inngang fra Nidelva-siden) og inn i sonen innenfor natursteinsmuren/landkaret. Fleksibiliteten der er verdt mer enn en skriftlig grense.
-- **Vi venter ikke på at Ole Morten priser primær mot sekundær anbefaling.** Det går for tregt, og RA trengs uansett hvilket konsept som velges.
-- **Befaring utsettes bevisst.** Mer råttent tømmer må ut før kjelleren er lesbar. Vi ber om befaring når forholdene tillater det.
-
-#### Faktagrunnlag som korrigerer BYA-uttalelsen
-
-BYA omtaler hovedkonstruksjonen mot kanalen som «bevart». Det er misvisende, og bør ikke ukritisk legges til grunn videre:
-
-- Tilnærmet alt tømmer i sonen utenfor landkaret er råttent og må byttes.
-- Dagens bæring der ligger i **betongsøyler** på stripefundamenter fra 1983. Tømmerstolpene bærer ingenting og står i praksis for syns skyld.
-- Sonen må bevares i den etasjehøyden den står i. Mulig marginal senking ved utskifting av råttent tømmer — ikke vesentlig for diskusjonen med BYA.
-- BYA ønsker at det ikke etableres betongfundament i denne sonen, og at det settes søyler i tillegg til betongfundamenter.
-
-#### Rammesøknad-situasjonen
-
-- Rammetillatelse for ombygging til **kontor** (2023) løper ut ca. **01.12.2026** — tre år uten igangsettingstillatelse (IG).
-- I den tillatelsen var **betonggulv i innerste del av bryggen allerede godkjent**, med vilkår om at graving i grunn måtte avklares med RA før IG.
-- Ny rammesøknad for **minilager** ble levert 12.05.2026.
-- Kobling: **T12** (IG-søknad — dispensasjon etter kulturminneloven § 8 må foreligge før IG).
-
-#### Løsning
-
-**Løst 04.09.2026.** Skrevet e-postutkast til RA: `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md`.
-
-**Mottaker:** Sissel Ramstad Skoglund, sissel.ramstad.skoglund@ra.no, tlf. +47 982 02 856.\
-**Kopi:** Ingen. EL videresender selv til Ole Morten. Kopimottakere skal ikke stå i dokumentet.\
-**Tråd:** svar i den eksisterende 2023-tråden «Fjordgata 30, søknad om dispensasjon – Graving i grunn», så hun slipper å lete opp saken.
-
-Utkastet dekker:
-
-1. Hvem vi er, og kobling til 2023-tråden og BYAs kopi 04.09.2026.
-2. Endringen kontor → minilager, rammesøknad-status og utløpsdatoen 01.12.2026.
-3. Funnet i kjelleren: bolverk og kavlegulv bak natursteinsmuren, nedpakket i jord og grus, med omfattende råte- og brannskader.
-4. Faktisk tilstand, inkludert at bæringen i ytre sone ligger i betongsøyler og at tømmerstolpene ikke bærer.
-5. Hva vi gjør nå: kun fjerning av råttent treverk over muren, ingen inngrep i grunn, skriftlig instruks på stedet med stans- og meldeplikt.
-6. Hvorfor vi tar kontakt: nye søylefundamenter krever graving uansett bærekonsept. Om det utløser krav etter § 8 er stilt som spørsmål, ikke slått fast.
-7. Bevisst utsatt befaring, med begrunnelse (lesbarhet i kjelleren).
-8. Seks spørsmål: middelalderby-grense og myndighet, utfallet av § 14-møtet med fylkeskommunen og NTNU Vitenskapsmuseet, hvilket underlag som trengs for at saken er «godt nok opplyst», forhåndsuttalelse til rammesøknaden, om § 8 i det hele tatt utløses og saksbehandlingstid i så fall, og forventet omfang etter § 10 dersom det blir aktuelt.
-9. Krav om skriftlig svar.
-
-**Bevisste utelatelser i utkastet — for å bevare handlingsrom:**
-
-- Ingen gravedybde oppgitt. Formulert som «omfang og dybde er ikke fastsatt», som noe vi vil avklare sammen med RA.
-- Ingen sonegrense eller bærekonsept låst. Formulert som «vi utreder flere bærekonsepter».
-- Ingen forpliktelse til å søke dispensasjon. Formulert som «vi vet ennå ikke om, eller i hvilken grad, dette utløser krav om dispensasjon etter § 8».
-- Ingen kopimottakere i dokumentet. EL videresender selv til Ole Morten.
-- **Aktiviteten beskrives ett sted, ikke flere.** «Vi fjerner råttent og brannskadet treverk over natursteinsmuren» står kun i avsnittet «Hva vi gjør akkurat nå», der det er omgitt av beskyttelsen: BYAs aksept, ingen inngrep i grunn, skriftlig instruks på stedet og meldeplikt. Gjentakelsene i funn-avsnittet og i befaringsavsnittet er fjernet — der sto handlingen naken, uten den rammen, og kunne trigge krav om stans før befaring. Erstattet med «etter hvert som kjelleren ryddes» og «før forholdene er lesbare».
-- **Ingen åpne dokumentasjonstilbud.** «Vi sender gjerne det samme til dere» og «tilgjengelig for dere på forespørsel» er tatt ut. Grunn: et åpent tilbud til en arkeologisk myndighet trigger krav om mer dokumentasjon, og alt vi sender inn blir en permanent del av deres saksmappe. Vi styrer flyten via spørsmål 3 i stedet — der ber **vi** dem si hva de trenger, og så bestemmer vi hva som sendes. At dokumentasjonen finnes er nevnt, slik at vi ikke kan beskyldes for å ha holdt noe tilbake dersom BYA videresender HRP-notatet.
-- **Ingen eksakte datoer på eget arbeid.** «I august 2026 åpnet vi deler av kjellergulvet» er endret til «Under opprydding i kjelleren…», og befaringsdatoen 12.08.2026 er tatt ut. Grunn: datoer på eget arbeid må ikke komme i utakt med det som står i rapporter og utbetalingsanmodninger til Byantikvaren. Datoer på **andres** dokumenter er beholdt (Skoglunds e-post 14.06.2023, BYAs uttalelse 04.09.2026, rammesøknad levert 12.05.2026, rammetillatelsens utløp ca. 01.12.2026).
-- Arbeidet er i stedet forankret i dokumentasjonssporet: notat og bilder er oversendt BYA som del av løpende rapportering, og dokumentasjonen inngår i rapportering og utbetalingsanmodninger til BYA og KMF.
-- **Ingen påstand om massenes nivå.** Setningen «Jord- og grusnivået går helt opp til undersiden av kavlegulvet» (hentet fra HRP-notatet) er tatt ut. Den er for løs: både massene og kavlegulvet er tredimensjonale, og forholdet mellom dem varierer. Massene når ikke opp til kavlegulvet overalt, og der de eventuelt gjør det, gjelder det delen nærmest Fjordgata. Erstattet med en beskrivelse av at forholdet **ikke er kartlagt**, og at kartleggingen er en del av det vi gjør nå. Dette støtter samtidig begrunnelsen for å utsette befaringen.
-- Ingen kritikk av BYA. Tilstanden beskrives faktabasert i stedet.
-- **Byantikvaren er ikke satt på kopi.** Bevisst valg, i tråd med at vi ikke skriver til BYA nå. EL avgjør før utsendelse om BYA likevel skal på kopi — det vil vise BYA at vi følger deres råd, men åpner samtidig en kanal vi har valgt å holde lukket en stund.
-
-#### Beslutning: «overraskelse» tilskrives Byantikvaren, ikke oss
-
-**Beslutning (EL, 04.09.2026):** Vi ble ikke overrasket over funnet i kjelleren. Det var Byantikvaren som ble overrasket. Konstruksjonen kunne ses ved å flytte noen planker, og BYA har hatt flere befaringer og full anledning til å inspisere.
-
-Formuleringen «overraskende funn for FG30-siden» stammer fra BYAs egen forklaring på hvorfor deres behandling av rammesøknaden bygget på feil premiss. Den er deres, ikke vår, og skal ikke gjentas i noe vi selv skriver.
-
-**Hvorfor det betyr noe:** overfor Riksantikvaren og andre myndigheter leses «vi ble overrasket» som at tiltakshaver ikke kjenner eget bygg. Det svekker oss i den vurderingen RA skal gjøre — om vi klarer å opplyse saken — og inviterer til krav om mer undersøkelse før noe avgjøres.
-
-**Standardformulering videre:** beskriv funnet og tilstanden. Der premisset må omtales, skriv «slik det er lagt til grunn i tidligere saksbehandling» eller tilskriv BYA eksplisitt.
-
-**Rettet i våre egne dokumenter:**
-
-- `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` — «Dette var overraskende for oss. Vi trodde konstruksjonen var fjernet…» fjernet.
-- `referat/2026-08-12_befaring_byantikvaren_kmf.md` — fire steder: sammendraget, post 01.01, overskriften på post 02 og post 02.01. Siljes sitater står uendret.
-- `bakgrunn/2026-08-25_sammenstilling_fremdrift_sommer_2026.md` — «motsatt av tidligere antakelser» tilskrevet BYA.
-
-**Bevisst ikke rettet — andres dokumenter:**
-
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md` — BYAs eget brev. Skal aldri endres.
-- `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` — HRPs signerte notat. Formuleringen «trodde man» er passiv og tilskriver ikke oss noe direkte. **Beslutning (EL, 04.09.2026): notatet står urørt, uten redaktørkommentar.** Gevinsten er liten når formuleringen uansett er passiv. *(Rettet 2026-12-03: det stod her at notatet var oversendt Byantikvaren. Det er feil; notatet er ikke sendt til Byantikvaren.)* Å redigere et signert fagnotat i etterkant ødelegger dessuten bevisverdien.
-
-**Ikke gjort:**
-
-- Ingen PDF eller DOCX generert. Bestilles separat ved behov.
-- `historikk.md` er ikke oppdatert med BYA-uttalelsen 04.09.2026.
-- BYA-uttalelsen ligger fortsatt i `bakgrunn/nye/` og er ikke klassifisert inn i `bakgrunn/`.
-
-**Berørte filer:**
-
-- `TASKS.md` (denne tasken; T143 delleveranse 3 markert som erstattet)
-- `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` (ny)
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md` (ny — konvertert fra PDF)
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/bilder/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje-fig-000.png` (ny — illustrasjon, primær anbefaling)
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/bilder/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje-fig-001.png` (ny — illustrasjon, sekundær anbefaling)
-
-**Kilder:**
-
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md`
-- `bakgrunn/2023-06-28_uttalelse_riksantikvaren_graving.txt`
-- `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`
-- `referat/2026-08-12_befaring_byantikvaren_kmf.md`
-- `leveranser/2026-09-01_bya_epost_kjeller_arbeidsavgrensning.md`
-- `leveranser/2026-09-01_arbeidsinstruks_kjeller.md`
-- `bakgrunn/eiendom/2013-10-30_eiendomsinformasjon_matrikkelen.md` (gnr. 401 bnr. 149)
-- `bakgrunn/lovverk/kulturminneloven.md`
-
----
-
-### T146 `[x]` Send henvendelsen til Riksantikvaren
-
-**Løst 24.09.2026.** Henvendelsen er sendt (eksakt utsendelsesdato ikke dokumentert i arkivet — bør etterregistreres), og Riksantikvaren har svart. Svaret er strukturert og arkivert i `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md`; råfilen ligger i `bakgrunn/nye/mail_riks.txt`.
-
-**Hovedpunkter i svaret:**
-
-- Fjordgata 30 ligger innenfor middelalderbyen Trondheim. Riksantikvaren er rett myndighet, og ethvert inngrep i grunnen er søknadspliktig.
-- Dispensasjon etter kulturminneloven § 8 kreves. Normal saksbehandlingstid er fire uker **fra saken er tilstrekkelig opplyst**, ikke fra innsending. Trøndelag fylkeskommune (§ 14 skipsfunn) og NIKU kobles inn og kan forlenge.
-- Søknaden må inneholde målsatte tegninger av graveomfanget (plan og snitt), tekstlig beskrivelse av gravearbeidet og framgangsmåten, gjerne foto.
-- Riksantikvaren deltar gjerne på befaring når løst materiale er ryddet. Tidspunkt må foreslås i god tid.
-- Direkte instruks for pågående arbeid: ikke grav ned i faste masser. Sammenfaller med rødt-sonen i gjeldende arbeidsinstruks — ingen endring nødvendig.
-- Omfang og kostnad ved arkeologisk gransking etter § 10 kan ikke anslås før graveomfanget er kjent.
-- Møtet om skipsfunn ble aldri holdt i 2023. Fylkeskommunen kontaktes på nytt nå.
-
-**Oppfølging skilt ut i egne oppgaver:** dispensasjonssøknaden med tegningsunderlag (T153) og befaringen (T154).
-
-**Kontekst:** Utkastet var ferdig og godkjent i innhold, jf. **T145**. RA er i kritisk linje for igangsettingstillatelse (IG).
-
-**Leveranse klar:**
-
-- `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` (kilde)
-- `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.pdf` (3 sider A4, pandoc + xelatex 04.09.2026)
-
-**Mottaker:** Sissel Ramstad Skoglund, seniorrådgiver / arkeolog, Riksantikvaren, seksjon for arkeologiske kulturminner\
-**E-post:** sissel.ramstad.skoglund@ra.no · **Telefon:** +47 982 02 856\
-**Tråd:** svar i den eksisterende 2023-tråden «Fjordgata 30, søknad om dispensasjon – Graving i grunn», så hun slipper å lete opp saken.
-
-#### To avgjørelser EL må ta før utsendelse
-
-1. **Skal Byantikvaren settes på kopi?** Utkastet har ingen kopimottakere. Beslutningen i T145 var å holde BYA-kanalen lukket til RA-dialogen er i gang. Kopi vil vise BYA at vi følger deres råd, men åpner samtidig en kanal vi bevisst har holdt lukket. Kopi kan sendes senere — det motsatte går ikke.
-2. **Skal emnefeltet beholdes?** Tråd-tittelen fra 2023 inneholder ordene «søknad om dispensasjon». Det er Skoglunds egen formulering, ikke vår, og brødteksten sier tydelig at spørsmålet er åpent. Anbefaling: behold, fordi gjenkjennelse er verdt mer enn ett ord i emnefeltet.
-
-**Ole Morten:** ikke satt på kopi i dokumentet. EL videresender selv.
-
-#### Etter utsendelse
-
-- Noter utsendelsesdato i denne tasken og i `historikk.md`.
-- Forvent treg saksbehandling. Purr etter ~3 uker hvis det er stille.
-- Ved svar: opprett oppfølgingstask på det RA faktisk ber om (underlag, befaring, eventuell § 8-søknad).
-- Befaring skal først skje når kjelleren er ryddet nok til å være lesbar. Vi gir beskjed når den er klar.
-
-**Berørte filer:**
-
-- `TASKS.md` (denne tasken)
-- `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` og `.pdf`
-- Kobling: **T145** (utarbeidelse og beslutninger), **T12** (IG-søknad), **T143** (kjeller — arbeidsavgrensning)
-
-**Kilder:**
-
-- `bakgrunn/2023-06-28_uttalelse_riksantikvaren_graving.txt`
-- `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje.md`
-
----
-
 ### T147 `[~]` TBRT-sporet videre — DSB, Sivilombudet og statusoppdatering
 
 #### Status 17.11.2026
@@ -1688,64 +1304,6 @@ Dokumenter som ikke finnes som .md/.txt i repoet (f.eks. originale brev mottatt 
 
 ---
 
-### T148 `[x]` Arbeidsavtale for Marko Kiivet — midlertidig ansettelse KodeWorks Eiendom AS
-
-**Bakgrunn:** Marko har jobbet «bak Ains kontrakt» siden 07.07.2026 (jf. `bakgrunn/2026-08-25_sammenstilling_fremdrift_sommer_2026.md`). Ain hadde arbeidsavtale (T140), men Marko manglet D-nummer og var derfor ikke formalisert — flagget som kritisk risiko i statusmøte 09 og 10. Denne tasken formaliserer Markos arbeidsforhold på samme mal som Ains avtale.
-
-**Løst 17.09.2026.**
-
-Utfylt utkast lagret som `leveranser/2026-09-17_arbeidsavtale_marko_kiivet.md`. Malen er Ains avtale (`leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md`) — identisk struktur og lovhjemler. Persondata for Marko:
-
-- **Navn:** Marko Kiivet
-- **Fødselsdato:** 06.06.1973
-- **Norsk D-nummer:** 460673 20700 (verifisert: 06+40=46, mnd 06, år 73, personnr 207, kontrollsiffer 00 — gyldig D-nummer-format)
-- **Adresse:** Kvitsteinvegen 42, 7027 Trondheim (samme som Ain — deler bolig)
-- **E-post:** mkiivet44@gmail.com
-- **Telefon:** +372 5399 9465
-- **Pårørende / nødkontakt:** Moonika Johans, +372 5553 2246
-- **Bankkonto:** ettersendes av arbeidstaker før første lønnsutbetaling
-
-**Kopiert direkte fra Ains avtale (samme vilkår):**
-
-- § 4 Bygg- og anleggsarbeider — rydding, sortering, riving, forberedende arbeid, forskaling og enklere byggearbeid under prosjektleders instruksjon
-- § 5 Ingen tariffavtale; verneombud ikke valgt (aml. § 6-1 andre ledd)
-- § 6 Midlertidig ansettelse med hjemmel i aml. § 14-9 andre ledd bokstav a — avgrenset rehabiliteringsfase forut for totalentreprenør. Rett til fast ansettelse etter 3 år (§ 14-9 sjuende ledd)
-- § 6 Variabel arbeidstid inntil 40 t/uke, normalt 07:00–15:30
-- § 6 30 min ubetalt matpause (§ 10-9), 7 dagers oppsigelse begge veier
-- § 7 Ingen prøvetid (kort varighet)
-- § 8 300 kr/t, utbetaling 22. hver måned, 10,2 % feriepenger (ferieloven § 10), overtid ikke aktuelt men 40 %-tillegg iht. § 10-6 (11) hvis nødvendig
-- § 9 Egne verktøy, parkering dekkes, yrkesskadeforsikring, HMS-kort, OTP-vurdering, sykepenger
-
-**Tilpasninger for Marko (avvik fra Ains avtale):**
-
-- **§ 2 Ansatt:** Bruker D-nummer (Ain har fødselsnummer). D-nummer er verifisert som gyldig format.
-- **§ 6 Ansatt fra:** 01.08.2026 (formell ansettelsesdato). Sluttdato 01.10.2026 er lik Ains.
-- **§ 9 Andre opplysninger:** Lagt til pårørende/nødkontakt (Moonika Johans, +372 5553 2246). Ains avtale hadde ikke dette feltet, men det er praktisk å ha på personalkortet.
-- **§ 8 Bankkonto:** Utbetalingsmåte «bankoverføring» beholdt, men med merknad om at kontonummer ettersendes av arbeidstaker før første utbetaling.
-
-**Åpne placeholders arbeidsgiver må fylle før undertegning:**
-
-- Kontonummer (fra arbeidstaker)
-- Dato ved undertegning
-
-**Merknad om D-nummer:** D-nummer-problemet fra statusmøte 09/10 (aksjonspunkt 02.02) er nå løst — Marko har fått D-nummer 460673 20700 tildelt av Skatteetaten. Dette gjør formell ansettelse og A-melding mulig.
-
-**Merknad om sluttdato 01.10.2026:** Kun 2 uker igjen. Hvis arbeidet fortsetter, må ny midlertidig avtale inngås med et gyldig **nytt** § 14-9-grunnlag (ikke samme fasedefinisjon som denne), jf. samme advarsel som ble gitt for Ain i T140.
-
-**Berørte filer:**
-
-- `leveranser/2026-09-17_arbeidsavtale_marko_kiivet.md` (ny — utfylt utkast)
-- `leveranser/2026-09-17_arbeidsavtale_marko_kiivet.pdf` (ny — 3 sider A4, pandoc + xelatex 17.09.2026)
-- Kobling: **T140** (Ains arbeidsavtale, malgrunnlag)
-
-**Kilder:**
-
-- `leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md` (mal)
-- `bakgrunn/2026-08-25_sammenstilling_fremdrift_sommer_2026.md` (start-dato, D-nummer-kontekst)
-- `referat/2026-08-14_statusmote_10.md` (post 02.02 — D-nummer)
-
----
-
 ### T149 `[ ]` Enova-søknad — Forbedring av energitilstand i yrkesbygg (Fjordgata 30)
 **Mottaker:** Enova SF
 **Støtteordning:** «Forbedring av energitilstand i yrkesbygg» (konkurransebasert, faste søknadsfrister)
@@ -1938,40 +1496,6 @@ Søke støtte for konvertering fra el-oppvarming til fjernvarme (Lunera Energi) 
 
 ---
 
-### T151 `[x]` Kjeller — RIB-avklaring av demontering av tømmerstokker + bekreftelse på arbeidsomfang mot steintørrmuren
-
-**Bakgrunn:** Kristian etterspurte 20.09.2026 (e-postkorrespondanse rivearbeid) to avklaringer knyttet til kjellerarbeidet før Ain kan settes i gang:
-
-1. **Til Ole Morten (RIB-vurdering):** «Hvor mye/mange av de store tømmerstokkene kan vi demontere uten at det går på bekostning av stabiliteten i bygget?»
-2. **Til Eirik (bekreftelse på omfang):** «Bare for å være på den sikre siden. Vi fjerner alt tømmer fram til steintørrmuren mot kanalen ja?»
-
-Kjellerarbeidet står i ro til disse er avklart. Arbeidsinstruksen som allerede henger på stedet (`leveranser/2026-09-01_arbeidsinstruks_kjeller.md`) skiller mellom grønt (fjerne råttent/brannskadet materiale over natursteinsmurens overkant) og gult (stokker delvis nede i jord/grus — spør Ole Morten). Tømmer «fram til steintørrmuren mot kanalen» er innenfor grønt-sonen så lenge det ligger over murens overkant og er råttent/brannskadd, men bæringsvurderingen for de *store* stokkene er ny og krever RIB-input.
-
-**Handling:**
-
-- Ole Morten (HRP, RIB) gir en konkret vurdering av hvilke tømmerstokker som kan demonteres uten å svekke byggets stabilitet. Kan gjøres på befaring eller basert på foto/mål fra Kristian.
-- Eirik bekrefter overfor Kristian at arbeidsomfanget er å fjerne alt tømmer fram til steintørrmuren mot kanalen, med henvisning til gjeldende arbeidsinstruks og RIBs vurdering av bæring.
-
-**Berørte filer:**
-
-- `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` — gjeldende arbeidsinstruks (grønt/gult/rødt-soner)
-- `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md` — kilde-e-post
-- Ny e-post/notat fra Ole Morten med RIB-vurdering (opprettes)
-
-**Kobling:** T143 (kjellerarbeidets rammebetingelser mot Byantikvaren og Riksantikvaren).
-
-**Frist:** Ønskelig svar før Ain kan settes i gang med kjellerarbeid — dvs. innen få dager. Merk at Kristian er bortreist 20.09–13.10.2026, så oppfølging må gå via Ole Morten i denne perioden.
-
-**Løsning (lukket 2026-12-09):** Byggherren bekrefter at begge spørsmålene er besvart med ja. Det er dokumentert i kjellergrunnlaget (`prosjektering/kjeller/avklaringer.md`, punkt B3, avklart 2026-12-04):
-- RIB skrev 05.11.2026: «Disse tverrbjelkene kan fjernes».
-- Alt tømmer i den nye kjelleren ble fjernet 13.11–27.11.2026.
-- Søylene og bjelkelaget bærer bygget, og ingen setninger er meldt. Det er heller ikke målt.
-- Stokkene på murtoppen og i landkaret er ikke rørt.
-
-Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert under B3. Hva de fjernede stokkene kan brukes til, er et eget spørsmål og hører til ombrukskartleggingen.
-
----
-
 ### T152 `[ ]` Brannkonsept under oppussing — skaffe dokument, avklare brannslanger, sensorer og trådløst system
 
 **Bakgrunn:** Kristian etterspurte 20.09.2026 (e-postkorrespondanse rivearbeid) sti til dokumentet som beskriver brannkonseptet under oppussingsfasen. Behovet er reelt: (a) 06.09.2026 tildekket bergstudentene brannsensorer under riving og utløste varsel på brannsentralen; (b) brannvarsling er dokumentert som usikkerhetsmoment i tidligere e-poster (30.08 — Kristian: «Usikkerhetsmomentet ang. riving framover er fortsatt brannsensorer»); (c) Ole Morten venter på svar fra brannrådgiver om nytt trådløst brannvarslingsanlegg og flytting av brannslanger (nevnt 28.08).
@@ -2036,11 +1560,13 @@ Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert 
 - `bakgrunn/lovverk/kulturminneloven.md`
 - Nye: tegninger (plan og snitt) og selve søknaden (leveranse)
 
-**Kobling:** T146 (Riksantikvarens svar), T154 (befaring), T12 (IG-søknad), T143 (kjeller — arbeidsavgrensning).
+**Merknad 2026-12-18 (heisgruben):** Søknaden bør vise heisgruben med vanlig dybde og la Riksantikvaren ta stilling til den. Heis med lav grube er bare tillatt der fritt sikkerhetsrom ikke er mulig å oppnå, og en grense for gravingen fra Riksantikvaren er det sterkeste grunnlaget for det. Ber prosjektet selv om at gravingen ved gruben begrenses, står begrunnelsen svakt. Valget er byggherrens og er ikke tatt. Dybden, begrunnelsen og kildene står i `prosjektering/kjeller/notat_heis.md`, og valget står som åpent punkt A12 i `prosjektering/kjeller/avklaringer.md`.
+
+**Kobling:** T146 (Riksantikvarens svar), T154 (befaring), T12 (IG-søknad), T143 (kjeller — arbeidsavgrensning), T197.21 (heisgruben: vanlig grubedybde i søknaden, A12).
 
 ---
 
-### T154 `[ ]` Befaring med Riksantikvaren i kjelleren
+### T154 `[x]` Befaring med Riksantikvaren i kjelleren
 
 **Bakgrunn:** Riksantikvaren tilbød 24.09.2026 å delta på befaring: «Vi deltar gjerne på en befaring når løst materiale er ryddet. […] Gi beskjed om mulige tidspunkt for befaring i litt god tid slik at vi kan koble på relevante deltakere.»
 
@@ -2067,7 +1593,7 @@ Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert 
 - `leveranser/2026-09-01_arbeidsinstruks_kjeller.md`
 - Nytt: befaringsreferat (`referat/`)
 
-**Kobling:** T146 (Riksantikvarens svar), T151 (RIB-avklaring — blokkerer rydding), T153 (dispensasjonssøknad).
+**Kobling:** T146 (Riksantikvarens svar), T151 (RIB-avklaring — blokkerer rydding), T153 (dispensasjonssøknad), T197.76 (snittegninger til forslaget om videre graving).
 
 **Forberedelse til befaringen 14.12.2026 kl. 12:00 (bestilt av byggherren samme dag):** internt notat, `prosjektering/kjeller/leveranser/2026-12-14_befaring_intern_forberedelse.md`. Merket INTERNT, uten PDF. Innhold: målet med befaringen (seks spørsmål vi skal ha svar på), hovedbudskap med tallene fra underlaget med graveomfanget, spørsmål vi trolig får, og hva vi svarer, hva vi ikke tar opp selv og hvorfor, hva vi ber om til slutt, sjekkliste og oppfølging. Det vi ikke tar opp, bygger på beslutningene om kommunikasjonen med Riksantikvaren fra september 2026: ikke «overrasket», ingen eksakte datoer for eget arbeid, ingen åpne tilbud om dokumentasjon. Notatet sier at det som er gravd i høst, skal beskrives rett ut, og at direkte spørsmål besvares ærlig.
 - **Åpne beslutninger for byggherren:** om underlaget med graveomfanget skal deles ut (notatet anbefaler å vise tegningene uten å dele ut underlaget, siden det ikke er kontrollert av prosjekteringslederen eller RIB), og om vi vet hva prøvehullet viser.
@@ -2084,274 +1610,7 @@ Det er uklart om RIBs svar også dekket de langsgående stokkene. Det er notert 
 - **Usikkert:** deltakerlisten fra myndighetene, hvem SPEAKER_03 er, og hvilket område forslaget om å fjerne «20 cm» gjaldt. Oppfølgingspunktene står i referatet.
 - **Estimat:** 15–20 min. **Tidsbruk:** 18:48–18:51 (klokkeslett fra `date`). Forarbeidet og estimatet kom før start (fra 18:42).
 
----
-
-### T155 `[x]` Brannsikring i gjennomføringsfasen — etterlevelse, dokumentasjon og byggeplassinstruks
-
-**Formål:** Lukke avstanden mellom det HRPs notat om brannsikring i gjennomføringsfasen krever, og det som faktisk er etablert og dokumentert på byggeplassen i dag. Tre leveranser: (1) spørsmålsliste som avklarer faktagrunnlaget, (2) tiltaksplan, (3) byggeplassinstruks for brann som henges opp og etterleves.
-
----
-
-#### Utgangspunkt
-
-**Styrende dokument:** `bakgrunn/brann/2026-02-26_notat_brannsikring_gjennomforingsfasen.txt` — «FG30-BRANNSIKRING I GJENNOMFØRINGSFASEN», HRP AS, utarbeidet av Gunnhild H. Leere, kontrollert av Ole Morten Lagmannssveen, datert 26.02.2026.
-
-**Forbehold om dokumentets status.** Notatet står som versjon 0.0, revisjonstabellen er tom, og topptekstens «sist oppdatert» sier 2. januar 2024 mens dokumentet er datert 26.02.2026. Det er uklart om notatet er formelt utstedt. Det behandles inntil videre som gjeldende krav, fordi det er det beste brannfaglige underlaget som finnes for byggefasen.
-
-**Brannrådgiverkanalen er stengt.** Prosjektleder har besluttet at brannrådgiver ikke skal involveres videre. Konsekvensen er at spørsmålene om brannslanger og trådløst varslingsanlegg — som har ligget ubesvart siden 28.08.2026 — må løses uten henne. RIBr-rollen (rådgivende ingeniør brann) er dermed reelt vakant i gjennomføringsfasen. Se åpen beslutning under.
-
-**Utløsende behov:** Kristian etterspurte 20.09.2026 sti til dokumentet, samt avklaring av hvilke brannslanger og sensorer som må være på plass under oppussingen, og om det skal settes i gang et trådløst varslingssystem. Bakgrunn: bergstudentene tildekket brannsensorer under riving 06.09.2026 og utløste varsel på brannsentralen som måtte kvitteres ut.
-
----
-
-#### Hva som faktisk er på plass (prosjektleders opplysninger 24.09.2026)
-
-Disse opplysningene er oppgitt muntlig og er ikke verifisert mot dokumentasjon. Verifisering inngår i spørsmålslista.
-
-- **Sprinkleranlegg:** finnes, men dekker kun 1. og 2. etasje. Kjeller og øvrige plan er ikke dekket.
-- **Sprinklerdekningen er reelt bedre nå enn før:** mesteparten av brannfarlig inventar og innervegger er fjernet, slik at vann når fram der det tidligere var skjermet.
-- **Brannvarsling er aktiv.** Brannsentralen fungerer. Nylig kontrollert av Autronica.
-- **Byggestrøm er lagt opp.**
-- **Elkontroll er bestått uten anmerkninger.** Tensio TS AS (Det lokale eltilsyn) gjennomførte tilsyn 18.09.2026, rapport 20.09.2026, saksnr. 347885. Ingen feil eller mangler. Se `bakgrunn/2026-09-20_tensio_dle_tilsynsrapport_elanlegg.md`.
-- **Autronica-årskontroll av brannalarmanlegget bestått uten avvik.** Kontroll utført 12.05.2026 av Anders Nergård (Autronica Fire and Security), anleggsnr. 3280658, sentral BS-420 AutroSafe 4. Ingen avvik, ingen anbefalinger. Overføring til brannvesenet (110) er testet OK. Se `bakgrunn/brann/2026-05-12_autronica_aarskontroll_brannalarmanlegg.md`.
-- **Alarmen går videre til 110-sentralen.** Brannvesenet varsles automatisk ved deteksjon, også utenom arbeidstid.
-- **Brannansvarlig:** Ole Morten Lagmannssveen (HRP), tlf. 990 94 851 (bekreftet i hans Q3-svar 25.09.2026 og av varslingsplan som henger på veggen). Stedfortreder 1: Kristian B. Brandsegg (KMTE), tlf. 917 83 003. Stedfortreder 2: Eirik Larsen (byggherre), tlf. 416 70 269.
-- **Brannplakat for bygget** henger ved brannsentralen, ved utgangen nærmest Fjordgata 28. Den inneholder plassering av håndslokkere og trolig brannslanger. Må fotograferes og leses av.
-- **Det finnes allerede et ark til arbeiderne om brannsikkerhet.** Innholdet er ikke kjent i arkivet. Må framskaffes før ny instruks skrives, slik at den nye erstatter og forbedrer, og ikke motsier, det som allerede henger oppe.
-
-**Vurdering:** det branntekniske nivået er vesentlig bedre enn dokumentasjonen gir inntrykk av. Hovedproblemet er ikke manglende tiltak, men at tiltakene ikke er skrevet ned, ikke er satt i system, og ikke kan framvises. Det er en dokumentasjonsjobb før det er en installasjonsjobb.
-
----
-
-#### Identifiserte avvik mot notatets krav
-
-| Krav i notatet | Status per 24.09.2026 |
-|---|---|
-| Egen brannansvarlig utpekt for gjennomføringsfasen | Ikke dokumentert |
-| Brann-ROS gjennomført før oppstart | Ikke funnet i arkivet |
-| Prosjektspesifikk branninstruks for byggeperioden | Finnes ikke |
-| Kontrollrunde ved arbeidsdagens slutt | Ikke dokumentert som rutine |
-| Rutine for varsling ved utkoblet/tildekket deteksjon | Finnes ikke — utløste hendelsen 06.09 |
-| Midlertidig deteksjon i aktive arbeidsområder og åpnede hulrom | Delvis; flyttbare sensorer mangler |
-| Ekstra håndslokkere, plassering og jevnlig kontroll | Ikke dokumentert |
-| System for registrering og lukking av avvik | Finnes ikke |
-| Rømningsveier kontrollert daglig, midlertidig skilting oppdatert | Ikke dokumentert |
-
-**Uttalt behov fra prosjektleder:** flyttbare brannsensorer, slik at det kan arbeides effektivt med lokal deteksjon der arbeidet til enhver tid foregår. Dette er også notatets egen løsning — det åpner uttrykkelig for midlertidig brannalarmanlegg eller seriekoblede røykdetektorer i aktive arbeidsområder og i hulrom som åpnes under arbeid.
-
----
-
-#### Delleveranse 1 `[x]` — Spørsmål som må besvares før instruksen kan skrives
-
-**E-postversjon skrevet 24.09.2026:** `leveranser/brann/2026-09-24_epost_kristian_brannkartlegging.md`. Stilet til Kristian med kopi til Ole Morten. Gir sti til HRP-notatet, forklarer hvorfor kartleggingen gjøres (dokumentasjonsbehov mot brannvesen, forsikring, bank og tilskuddsgivere), og skiller de tre blokkerende punktene fra resten. Ikke sendt.
-
-Lista under er internversjonen. Markér gjerne svarene direkte her.
-
-**A. Sprinkleranlegget**
-
-1. Hvilke plan dekkes nøyaktig? Er kjeller og loft/øvrige plan helt udekket?
-2. Er anlegget vått eller tørt, og står det under trykk nå?
-3. Er noen sprinklerhoder demontert, tildekket eller plugget under rivingen?
-4. Når ble anlegget sist kontrollert, og finnes rapport?
-
-**B. Brannvarslingsanlegget**
-
-5. Hvilke områder dekker deteksjonen i dag? Er kjelleren dekket?
-6. Hvilke detektorer er fjernet eller tildekket akkurat nå?
-7. Når var Autronica-kontrollen, og har vi rapporten? Hvis ikke — kan den etterspørres?
-8. ~~Går alarmen videre til 110-sentralen/brannvesenet, eller kun lokal klokke?~~ **Besvart 24.09.2026: alarmen går videre til 110-sentralen.** Dette er en vesentlig styrke. Det betyr at brannvesenet rykker ut ved deteksjon også utenom arbeidstid, og det endrer risikobildet i byggefasen markant i positiv retning. Skal framheves både i instruksen og i dokumentasjonen mot brannvesenet.
-9. Varsles en navngitt person på telefon utenom arbeidstid i tillegg til 110? Hvem?
-
-**C. Slokkeutstyr**
-
-10. ~~Hvor mange håndslokkere, hvilken type, hvor?~~ **Delvis besvart 24.09.2026: opplysningene er annotert på brannplakaten for bygget, som henger ved brannsentralen ved utgangen nærmest Fjordgata 28.** Prosjektleder har ikke tallene i hodet. **Handling:** noen må fotografere brannplakaten og sende bildet, så leses tallene av derfra.
-11. Når ble håndslokkerne sist kontrollert?
-12. ~~Hvor mange brannslanger, hvor, tilkoblet?~~ **Antatt besvart samme sted — brannplakaten.** Bekreftes når plakaten er fotografert.
-13. Hvilke brannslanger er fysisk i veien for arbeidet, og hva var tanken bak «flytting av brannslanger»?
-
-**D. Organisasjon og folk**
-
-14. ~~Hvem er brannansvarlig for byggeperioden?~~ **Besvart 24.09.2026: Kristian B. Brandsegg, tlf. 917 83 003.**
-
-    **Problem som må løses:** Kristian er bortreist 20.09–13.10.2026 (Edinburgh, deretter Hawaii). Brannansvarlig må være tilgjengelig mens det arbeides. Instruksen kan ikke oppgi ett nummer som ikke besvares på tre uker. Det trengs enten en navngitt stedfortreder for perioden, eller en avklaring på at Kristian faktisk er nåbar. Dette blokkerer instruksen.
-14b. Hvem er stedfortreder som brannansvarlig mens Kristian er bortreist til 13.10.2026?
-15. Hvem låser bygget, og er det faktisk låst utenom arbeidstid?
-16. Hvem er på plassen en vanlig dag nå, og hvem leder arbeidet mens Kristian er bortreist til 13.10.2026?
-17. Får innleide studenter noen brannbrief før de starter? Er innskrivingslista ved brannsentralen en fast rutine?
-
-**E. Arbeidsoperasjoner**
-
-18. Foregår det, eller planlegges det, varme arbeider? Notatet har totalforbud. Elektrisk motorsag er greit; vinkelsliper, gassbrenner og sveis er det ikke.
-19. Brukes byggtørkere eller varmeovner nå som høsten kommer?
-20. Hvor står avfallscontainerne i forhold til veggen?
-21. Røykes det på plassen, og i så fall hvor?
-
-**F. Byggestrøm**
-
-22. Dekker Tensio-kontrollen også det midlertidige byggestrømsanlegget, eller kun den faste installasjonen?
-23. Finnes det en rutine for jevnlig ettersyn av det midlertidige anlegget?
-
-**G. Flyttbare sensorer**
-
-24. Ønskes frittstående, seriekoblede røykvarslere med egen sirene og telefonvarsling, eller et trådløst anlegg som kan kobles mot den eksisterende Autronica-sentralen?
-25. Hvem kjøper inn, og hva er rammen?
-
-**H. Forsikring og øvrig risiko**
-
-26. Er forsikringsselskapet varslet om at bygget er under rehabilitering, og stiller polisen vilkår om spesifikke brannverntiltak i byggefasen?
-27. Er nabobryggene orientert om arbeidet, slik notatet forutsetter om samordning?
-
-**I. Det som allerede henger oppe**
-
-28. Kan vi få et bilde av **brannplakaten** ved brannsentralen? Den svarer trolig ut spørsmål 10 og 12.
-29. Kan vi få et bilde eller en kopi av **arket til arbeiderne** om brannsikkerhet som allerede finnes? Ny instruks skal bygge videre på det, ikke motsi det.
-30. Finnes det en innskrivingsliste ved brannsentralen som brukes fast, og hvem følger den opp?
-
----
-
-#### Delleveranse 2 `[x]` — Tiltaksplan
-
-**Løst 28.09.2026.** Skrevet til `leveranser/brann/2026-09-28_tiltaksplan_brannsikring_gjennomforingsfasen.md`. Baserer seg på Kristians (24.09) og Ole Mortens (25.09) uavhengige svar på brannkartleggingen, samt divergensanalysen i `bakgrunn/2026-09-25_ole_morten_svar_brannsporsmaal.md`. Struktureres i Trinn 0 (gjort — grunnlag framskaffet), Trinn 1 (uke 40 — dokumentere ordninger som allerede finnes), Trinn 2 (uke 40–41 — sprinkler-/håndslokker-kontroll, Autronica-rapport, brann-ROS), Trinn 3 (uke 42–43 — trådløse sensorer, brannslange-håndtering, avvikslogg), Trinn 4 (løpende).
-
-Fire divergenser identifisert i brannsvarene er integrert som Trinn 1/3-tiltak (Q9 tildekkingsrutine, Q11 verifikasjon mot Autronica, Q13 brannslanger — Ole Mortens vurdering går foran, Q23 formalisering av el-rutine).
-
-**Opprinnelig planinnhold (bevart under, for referanse):**
-
-Rekkefølgen er valgt slik at det som koster minst og virker raskest kommer først.
-
-**Trinn 0 — framskaffe grunnlag, ingen kostnad**
-
-- Fotografér **brannplakaten** ved brannsentralen. Den gir plassering og antall håndslokkere, og trolig brannslanger.
-- Framskaff **arket til arbeiderne** som allerede henger oppe.
-- Avklar **stedfortreder som brannansvarlig** mens Kristian er bortreist.
-
-Dette er forutsetningen for at instruksen kan skrives ferdig og bli riktig første gang.
-
-**Trinn 1 — når grunnlaget foreligger**
-
-- Skriv og heng opp byggeplassinstruks for brann (delleveranse 3).
-- Utpek brannansvarlig skriftlig. Navn, telefonnummer og stedfortreder, formidlet til alle.
-- Innfør tildekkingsprosedyre: ingen detektor tildekkes uten at brannansvarlig varsles først, og tildekkingen føres i logg ved brannsentralen.
-- Innfør enkel sluttkontroll-sjekkliste som henges ved utgangen og krysses av hver dag.
-
-**Trinn 2 — deretter**
-
-- Fotodokumenter dagens branntekniske status: sentralen, sprinklerdekning, håndslokkere med plassering, brannslanger, rømningsveier, containerplassering. Dette er beviset på at tiltakene finnes.
-- Etterspør Autronica-rapporten og arkivér den.
-- Kontrollér og registrer håndslokkere. Suppler opp til notatets nivå der det mangler.
-- Skriv en enkel brann-ROS for byggefasen. Den trenger ikke være omfattende, men den må finnes og dateres.
-
-**Trinn 3 — neste to uker**
-
-- Anskaff flyttbare sensorer for lokal deteksjon i aktive arbeidsområder og i hulrom som åpnes.
-- Avklar brannslangespørsmålet praktisk: hvilke er i veien, og hvordan opprettholdes dekningen hvis de flyttes.
-- Etabler avvikslogg.
-- Oppdater rømningsskilting etter hvert som innervegger forsvinner.
-
-**Trinn 4 — løpende**
-
-- Månedlig gjennomgang av brann-ROS ved endringer i rigg, åpninger eller arbeidsmetode.
-- Samle alt i én brannmappe som kan framvises for brannvesen, forsikringsselskap, bank og tilskuddsgivere.
-
----
-
-#### Delleveranse 3 `[x]` — Byggeplassinstruks for brann
-
-**Løst 28.09.2026.** Skrevet til `leveranser/brann/2026-09-28_byggeplassinstruks_brann.md`. Ett A4-ark, samme format som kjeller-arbeidsinstruksen. Struktur: Ved brann/alarm → varslingsrekkefølge → RØDT (forbudt) / GULT (krever varsling) / GRØNT (rutine) → sluttkontroll-sjekkliste → falsk alarm-håndtering. Bruker eksisterende brannplakat som referanse for plassering av håndslokkere og brannslanger — instruksen selv navngir ikke antall/plassering. Framhever at alarm går videre til 110 automatisk. Klart til opphenging ved brannsentralen og hovedinngang.
-
-**Opprinnelig planinnhold (bevart under, for referanse):**
-
-**Format:** ett ark, A4, henges opp ved inngang og ved brannsentralen. Samme stil som kjeller-arbeidsinstruksen: korte setninger, ingen interne filstier, ett navn og ett telefonnummer som kontaktpunkt.
-
-**Innhold som skal med:**
-
-1. Forbudt uten unntak: varme arbeider, røyking inne, skjøteledninger i kveil eller seriekoblet, annet arbeidslys enn LED.
-2. Sensorer: ingen tildekking uten at brannansvarlig varsles først. Tildekking føres i logg. Tildekking fjernes ved arbeidsdagens slutt.
-3. Slokkeutstyr: hvor håndslokkerne står, hvor brannslangene er. Skal aldri blokkeres.
-4. Sprinkler: dekker 1. og 2. etasje. Kjeller er ikke dekket — arbeid der krever ekstra årvåkenhet og lokal deteksjon.
-5. Avfall: ut av bygget samme dag. Filler og papir med olje i brannsikker beholder. Containere med avstand fra vegg.
-6. Ved arbeidsdagens slutt: sjekkliste, tildekking fjernet, strøm av, bygget låst.
-7. Ved alarm: hva gjør man, hvor møtes man, hvem ringes.
-8. Ved falsk alarm: hvem kvitterer ut på sentralen, og hvem varsles.
-9. Rømningsveier: holdes frie. Endres de, gis det beskjed.
-
-**Avhengighet:** instruksen skrives ikke før trinn 0 er gjennomført. Prosjektleder har bedt om at den gjøres skikkelig framfor raskt — det henger allerede et ark til arbeiderne, så det er ingen akutt tomhet som må fylles. Punktene om slokkeutstyr og kontaktpunkt kan ikke skrives riktig uten brannplakaten og stedfortrederavklaringen.
-
-**Styrke som skal framgå tydelig:** alarmen går videre til 110-sentralen. Arbeiderne skal vite at brannvesenet varsles automatisk, og hva det betyr ved falsk alarm.
-
-**Leveransemappe:** `leveranser/brann/`
-
----
-
-#### Åpen beslutning — brannfaglig ansvar videre
-
-Med brannrådgiverkanalen stengt står prosjektet uten RIBr i gjennomføringsfasen. Tre veier:
-
-1. **Ole Morten bærer det brannfaglige.** Han kontrollerte notatet og kjenner bygget. Billigst og raskest, men han er allerede tynt strukket og er ikke brannteknisk rådgiver.
-2. **Ny brannrådgiver engasjeres.** Gir formell dekning, men koster tid og penger, og en ny rådgiver må sette seg inn i saken fra bunnen.
-3. **Prosjektet kjører byggefasen på eksisterende notat uten aktiv RIBr,** og henter inn brannrådgiver først når prosjekteringen av ferdig bygg krever det.
-
-Valget påvirker tvangsmulkt-saken mot brannvesenet, fordi de kompenserende tiltakene i byggefasen er en del av argumentasjonen der. Beslutningen tas av prosjektleder.
-
----
-
-#### Kobling til tvangsmulkt-saken
-
-Notatet slår fast skriftlig at permanente installasjoner — sprinkler, brannalarmanlegg og inertgass — først etableres i ferdig bygg, og at byggefasen i stedet sikres med kompenserende tiltak. Det er et brannfaglig argument som kan brukes mot brannvesenet. Argumentet holder bare hvis de kompenserende tiltakene faktisk er gjennomført og kan dokumenteres. Dokumentasjonen som produseres i denne oppgaven har derfor dobbel verdi: den sikrer byggeplassen, og den styrker klagesaken.
-
-Samme dokumentasjon er relevant for framdriftsrapportering til tilskuddsgiverne og for bankpakka.
-
----
-
-**Berørte filer:**
-
-- `bakgrunn/brann/2026-02-26_notat_brannsikring_gjennomforingsfasen.txt` — styrende krav
-- `bakgrunn/brann/2026-02-16_brannkonsept_bkl3_tek17.txt` og `bakgrunn/brann/2026-02-16_brannkonsept_vedlegg_a.txt` — brannkonsept ferdig bygg
-- `bakgrunn/2026-09-20_tensio_dle_tilsynsrapport_elanlegg.md` — bestått elkontroll
-- `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md` — Kristians spørsmål og hendelsen 06.09
-- `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` — mønster for instruksformat
-- `leveranser/brann/2026-09-24_epost_kristian_brannkartlegging.md` — spørsmålene i e-postform (ikke sendt; erstattet av direkte utveksling som endte i to individuelle svar)
-- `bakgrunn/2026-09-24_kristian_svar_brannsporsmaal.md` — Kristians svar
-- `bakgrunn/2026-09-25_ole_morten_svar_brannsporsmaal.md` — Ole Mortens svar (inkl. divergensanalyse)
-- `leveranser/brann/2026-09-28_tiltaksplan_brannsikring_gjennomforingsfasen.md` — Delleveranse 2 (tiltaksplan Trinn 0–4)
-- `leveranser/brann/2026-09-28_byggeplassinstruks_brann.md` — Delleveranse 3 (byggeplassinstruks, A4 til opphenging)
-- `leveranser/brann/2026-09-28_brann_rutiner_byggefasen.md` — tildekkingsprosedyre, el-anleggs-rutine og avvikslogg med maler
-- `leveranser/brann/2026-09-28_sluttkontroll_sjekkliste.md` — sjekkliste til opphenging ved utgangen
-- `leveranser/brann/2026-09-28_brann_ros_byggefasen.md` — brann-ROS med 12 scenarier og restrisiko
-- `leveranser/brann/2026-09-28_plan_midlertidig_oppvarming_vinter.md` — plan for vintersesong
-- `leveranser/brann/2026-09-28_forespoersel_autronica_dokumentasjon.md` — utkast til Autronica-forespørsel
-- `bakgrunn/2026-09-28_gjensidige_forsikringsvilkaar_naeringsbygg.md` — strukturert sammendrag av gjeldende forsikringsvilkår
-
-**Filstruktur — løst 24.09.2026.** `CLAUDE.md` beskrev en mappe `brann/` på rotnivå som ikke fantes. Beskrivelsen er rettet, og filtreet viser nå også undermappene i `bakgrunn/` som manglet. To mapper er opprettet: `leveranser/brann/` for det vi selv produserer, og `bakgrunn/brann/` for mottatt underlag. Elleve brannfiler er flyttet fra `bakgrunn/` til `bakgrunn/brann/`, og 28 referanser er oppdatert i `historikk.md`, `ARCHIVE.md`, `TASKS.md`, `CLAUDE.md`, `bakgrunn/2026-06-27_1980tall_rehabilitering.md` og `bakgrunn/brann/OVERSIKT.md`.
-
-**Gjenstående ryddebehov (ikke gjort):** rundt 25 filer med TBRT-korrespondanse 2018–2026 — tilsynsrapporter, purringer, aksept av tiltaksplaner, vedtak — ligger fortsatt løst i `bakgrunn/` selv om `bakgrunn/brann/` finnes. `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/2018-09_tekøk_tiltaksplan_skjema.md` er brannrelatert, men ble ikke flyttet fordi den lå utenfor den avtalte flytten. Bør avklares som egen ryddeoppgave.
-
-**Kobling:** T147 (tvangsmulkt-saken mot TBRT), T152 (Kristians opprinnelige spørsmål om brannkonsept under oppussing — dekkes i sin helhet av denne oppgaven og kan lukkes når den er løst), T151 (kjellerarbeid — kjeller er ikke sprinklerdekket).
-
-**Frist:** Ingen hard frist. Prosjektleder har besluttet at arbeidet skal gjøres skikkelig framfor raskt — det henger allerede et ark til arbeiderne, så byggeplassen står ikke uten instruks i mellomtiden. Trinn 0 bør likevel gjøres straks, siden det bare krever et par bilder og én avklaring.
-
-**Løst 28.09.2026.** Alle skrivelige leveranser er produsert. Syv dokumenter under `leveranser/brann/` dekker byggeplassinstruks, rutiner (tildekking + el-anlegg + avvikslogg), sluttkontroll-sjekkliste, brann-ROS, vinter-oppvarmingsplan og Autronica-forespørsel. Autronica årskontroll-rapport (12.05.2026, ingen avvik) og Gjensidige-vilkårene er portet inn til `bakgrunn/`.
-
-Rolleavklaring — Ole Morten brannansvarlig, Kristian backup, Lasse Holanger HMS-ansvarlig — er etablert i praksis via varslingsplan som henger på veggen og bekreftet av Ole Morten i brannsvar 25.09.2026; ingen egen formell utpeking utover det.
-
-**Forsikringsvarsling — evaluert, avvist.** Vurdert om Gjensidige bør varsles om rehabiliteringen nå. Konklusjon: ikke nødvendig, ikke lovpålagt, ikke pålagt av vilkår.
-
-- Gjensidige-vilkårene (pkt. 4 i sammendraget) krever varsling ved (a) verdiendring etter ombygging eller (b) bruksendring til annet formål enn avtalt (registrert anvendelse: «Kontor»). Ingen av betingelsene er inntruffet: verdiendring skjer først ved ferdigstillelse, bruksendring til minilager skjer først når bygget faktisk tas i bruk som minilager. Selve rehabiliteringen utløser ikke varslingsplikt i seg selv.
-- FAL § 4-6 gjenspeiler samme prinsipp. Ingen selvstendig lovpålagt varslingsplikt utover det vilkårene setter.
-- Formell endringsmelding må uansett gå ut senest når bygget tas i bruk som minilager. Håndteres da, sammen med eventuell reprising, ny anvendelse og oppdatert forsikringssum. Utkast til varsel er derfor slettet.
-
-**Forsikringen beholdes.** Årlig premie 78 kkr står mot en samlet risiko-eksponering (huseieransvar/byggherreansvar mot nabobrygger, brannspredning, naturskade fra Nidelva, tyveri/hærverk) som er vesentlig større. Byggherreansvar ved rehabilitering av eksisterende bygningskropp er eksplisitt dekket. Byggefasen har unntak for «ting på bygge- og anleggsplass» og «rivings-/spuntings-arbeid», men bygningsdekningen og huseieransvaret utenfor disse unntakene består. Oppsigelse ville krevd erstatnings­dekning som ikke er utredet.
-
-**Gap mot vilkårene identifisert (må lukkes uansett forsikringsstrategi):**
-
-1. **Månedlig egen-ettersyn av brannalarm** med kontrolljournal er lovpålagt av vilkår pkt. 5.3; ikke etablert som formell rutine. Skal legges inn i `brann_rutiner_byggefasen.md`.
-2. **Månedlig egen-ettersyn av sprinkler** (eller kontinuerlig digital overvåkning) er samme krav pkt. 5.4; ikke etablert. Samme sted.
-3. **Avfallscontainere skal stå minst 5 m fra yttervegg** (eller være lukket/låst). Nåværende praksis 1,5–2 m — konkret regelbrudd som må rettes umiddelbart eller endres til lukkede containere.
-4. **NEK 405-3 forsikringsgodkjent el-kontroll hvert 5. år** for kontorbygg. DLE-tilsyn er ikke det samme. Må avklares med Gjensidige om kravet gjelder.
-
-Punkt 1–3 følges opp som separat oppdatering av `brann_rutiner_byggefasen.md`; punkt 4 er en Ole Morten-avklaring mot Gjensidige.
-
-**Andre gjenstående:** fysiske handlinger (opphenging, foto), eksterne bestillinger (trådløse sensorer, håndslokker-kontroll) — ikke skriveoppgaver.
+**Status:** løst. Befaringen ble holdt 14.12.2026, og referatet er skrevet. Byggherren opplyste 2026-12-18 at det ikke er noe mer å melde tilbake etter befaringen, og at det skal graves mer etter forslaget som ble sendt Riksantikvaren samme dag (S40 i `prosjektering/kjeller/avklaringer.md`). Oppfølgingen ligger i dispensasjonssøknaden og i snittegningene til forslaget. Om den stående arbeidsinstruksen for kjelleren er oppdatert etter befaringen, er ikke kontrollert her.
 
 ---
 
@@ -2600,515 +1859,6 @@ Et forsøk på å løse T158 via custom Python regex-parser ble gjennomført og 
 
 ---
 
-### T158 `[x]` Re-opprett alle verbatim paragraf-filer med curl (uten WebFetch)
-
-**Bakgrunn:** T157 avdekket at WebFetch-verktøyet returnerer AI-prosessert innhold — modellen oppsummerer eller parafraserer lange paragrafer selv når prompten eksplisitt ber om verbatim. Dette ble bekreftet da `skatteloven_14-43` ble re-verifisert via `curl + Python`: ledd (5) og (6) var parafrasert, og (4) [Opphevet]-markøren manglet. Stikkprøve-agentene som også brukte WebFetch kunne ikke fange dette.
-
-Konsekvens: Alle verbatim paragraf-filer opprettet via WebFetch (36 filer opprettet 06.10.2026 + 3 pre-eksisterende sivilombudsloven-filer) må antas å ha samme svakhet, særlig for ledd lenger enn ~500 tegn. WebFetch er nå blokkert både i CLAUDE.md-regel og via `permissions.deny` i globale settings.
-
-**Mål:** Opprett alle verbatim paragraf-filer på nytt fra bunnen, utelukkende via `curl` + egen HTML-parsing. Erstatt alle eksisterende filer. Verifiser hver fil med stikkprøver mot original HTML — ikke mot WebFetch-utdata.
-
-**Metode (per paragraf):**
-
-1. Fetch HTML: `curl -sL -A "Mozilla/5.0" "<URL>" -o /tmp/paragraf.html`
-2. Parse HTML med `uv run python` + regex eller BeautifulSoup. Finn det riktige område basert på `<a name="PARAGRAF_X-Y">` eller tilsvarende anker. Lovdata-strukturen bruker `<span class="avsnittNummer numeral">(1)</span>` for ledd-nummerering og `<span class=" bokstav ">a.</span>` for bokstavpunkter.
-3. Produsér ren verbatim Markdown — hver ledd på egen linje med `(N)` prefix og bokstavpunkter som `a. ...`
-4. Verifiser output mot HTML-kilden ved å søke etter minst 3 særkategoriske fraser fra midten og slutten av paragrafen
-5. Skriv til `bakgrunn/lovverk/<lov_kortnavn>_<paragraf>_<beskrivelse>.md` med metadata-header (Lov, Kilde-URL, Hentedato)
-6. Rydd `/tmp/paragraf.html`
-
-**Paragrafer å hente (full liste med curl-URLer):**
-
-**Brann- og eksplosjonsvernloven** (lovid `2002-06-14-20`):
-
-| Paragraf | URL |
-|---|---|
-| § 1 (Formål) | https://lovdata.no/lov/2002-06-14-20/%C2%A71 |
-| § 6 (Forebyggende sikringstiltak og vedlikehold) | https://lovdata.no/lov/2002-06-14-20/%C2%A76 |
-| § 37 (Pålegg og forbud mot bruk) | https://lovdata.no/lov/2002-06-14-20/%C2%A737 |
-| § 39 (Tvangsmulkt) | https://lovdata.no/lov/2002-06-14-20/%C2%A739 |
-| § 40 (Tvangsgjennomføring) | https://lovdata.no/lov/2002-06-14-20/%C2%A740 |
-| § 41 (Klage) | https://lovdata.no/lov/2002-06-14-20/%C2%A741 |
-| § 42 (Straff) | https://lovdata.no/lov/2002-06-14-20/%C2%A742 |
-
-**Forskrift om brannforebygging** (lovid `2015-12-17-1710`):
-
-| Paragraf | URL |
-|---|---|
-| § 4 (Kunnskap og informasjon om brannsikkerhet i byggverk) | https://lovdata.no/forskrift/2015-12-17-1710/%C2%A74 |
-| § 5 (Kontroll og vedlikehold av bygningsdeler og sikkerhetsinnretninger) | https://lovdata.no/forskrift/2015-12-17-1710/%C2%A75 |
-| § 6 (Kontroll og vedlikehold av fyringsanlegg) | https://lovdata.no/forskrift/2015-12-17-1710/%C2%A76 |
-| § 8 (Oppgradering av byggverk) | https://lovdata.no/forskrift/2015-12-17-1710/%C2%A78 |
-| § 9 (Eierens systematiske sikkerhetsarbeid) | https://lovdata.no/forskrift/2015-12-17-1710/%C2%A79 |
-
-**Plan- og bygningsloven** (lovid `2008-06-27-71`):
-
-| Paragraf | URL |
-|---|---|
-| § 29-4 (Byggverkets plassering, høyde og avstand fra nabogrense) | https://lovdata.no/lov/2008-06-27-71/%C2%A729-4 |
-| § 31-2 (Krav som skal være oppfylt ved tiltak på eksisterende byggverk) | https://lovdata.no/lov/2008-06-27-71/%C2%A731-2 |
-| § 31-3 (Tiltak på eksisterende byggverk som er eller brukes i strid med en senere vedtatt plan) | https://lovdata.no/lov/2008-06-27-71/%C2%A731-3 |
-| § 31-4 (Kommunens adgang til å gi helt eller delvis unntak fra krav) | https://lovdata.no/lov/2008-06-27-71/%C2%A731-4 |
-
-**Forvaltningsloven** (lovid `1967-02-10`):
-
-| Paragraf | URL |
-|---|---|
-| § 11 (Veiledningsplikt) | https://lovdata.no/lov/1967-02-10/%C2%A711 |
-| § 17 (Forvaltningsorganets utrednings- og informasjonsplikt) | https://lovdata.no/lov/1967-02-10/%C2%A717 |
-| § 24 (Når enkeltvedtak skal grunngis) | https://lovdata.no/lov/1967-02-10/%C2%A724 |
-| § 25 (Begrunnelsens innhold) | https://lovdata.no/lov/1967-02-10/%C2%A725 |
-| § 29 (Klagefrist) | https://lovdata.no/lov/1967-02-10/%C2%A729 |
-| § 41 (Virkningen av feil ved behandlingsmåten) | https://lovdata.no/lov/1967-02-10/%C2%A741 |
-| § 42 (Utsatt iverksetting av vedtak) | https://lovdata.no/lov/1967-02-10/%C2%A742 |
-| § 51 (Tvangsmulkt) | https://lovdata.no/lov/1967-02-10/%C2%A751 |
-
-**Kulturminneloven** (lovid `1978-06-09-50`):
-
-| Paragraf | URL |
-|---|---|
-| § 3 (Forbud mot inngrep i automatisk fredete kulturminner) | https://lovdata.no/lov/1978-06-09-50/%C2%A73 |
-| § 4 (Automatisk fredete kulturminner) | https://lovdata.no/lov/1978-06-09-50/%C2%A74 |
-| § 8 (Særlig tillatelse til inngrep i automatisk fredete kulturminner) | https://lovdata.no/lov/1978-06-09-50/%C2%A78 |
-| § 15 (Fredning av bygninger, anlegg m.v. fra nyere tid) | https://lovdata.no/lov/1978-06-09-50/%C2%A715 |
-| § 19 (Fredning av område rundt et fredet kulturminne) | https://lovdata.no/lov/1978-06-09-50/%C2%A719 |
-| § 20 (Fredning av kulturmiljø) | https://lovdata.no/lov/1978-06-09-50/%C2%A720 |
-
-**Tvangsfullbyrdelsesloven** (lovid `1992-06-26-86`):
-
-| Paragraf | URL |
-|---|---|
-| § 7-2 (Tvangsgrunnlag for utlegg) | https://lovdata.no/lov/1992-06-26-86/%C2%A77-2 |
-| § 13-14 (Fullbyrdelsesmåte) | https://lovdata.no/lov/1992-06-26-86/%C2%A713-14 |
-
-**Skatteloven** (lovid `1999-03-26-14`):
-
-| Paragraf | URL |
-|---|---|
-| § 5-30 (Fordel vunnet ved virksomhet) | https://lovdata.no/lov/1999-03-26-14/%C2%A75-30 |
-| § 14-42 (Grunnlag for avskrivning og inntektsføring av negativ saldo) | https://lovdata.no/lov/1999-03-26-14/%C2%A714-42 |
-| § 14-43 (Avskrivningssatser) | https://lovdata.no/lov/1999-03-26-14/%C2%A714-43 |
-
-**Finansavtaleloven** (lovid `2020-12-18-146`):
-
-| Paragraf | URL |
-|---|---|
-| § 1-5 (Definisjoner som gjelder kontoavtaler og betalingstjenester) | https://lovdata.no/lov/2020-12-18-146/%C2%A71-5 |
-| § 3-1 (Tjenesteyterens alminnelige plikter) | https://lovdata.no/lov/2020-12-18-146/%C2%A73-1 |
-
-NB: Hele-loven-fila `finansavtaleloven.md` sier § 1-5 er «Virkeområde» og § 3-1 er «Kredittvurdering». Begge er feil attribuert. Finn riktige paragrafer for virkeområde-innhold (sannsynligvis § 1-1 eller § 1-2) og kredittvurderings-innhold (muligens kap. 5) hvis de er referert i leveranser.
-
-**Finansforetaksloven** (lovid `2015-04-10-17`):
-
-| Paragraf | URL |
-|---|---|
-| § 13-5 (Forsvarlig virksomhet. God forretningsskikk) | https://lovdata.no/lov/2015-04-10-17/%C2%A713-5 |
-
-**Grunnloven** (lovid `1814-05-17`):
-
-| Paragraf | URL |
-|---|---|
-| § 97 | https://lovdata.no/lov/1814-05-17/%C2%A797 |
-| § 98 | https://lovdata.no/lov/1814-05-17/%C2%A798 |
-
-NB: Grunnlovens paragrafer har ingen tittel i Lovdata. Ikke dikt opp overskrifter som del av verbatim-blokken.
-
-**Regnskapsloven** (lovid `1998-07-17-56`):
-
-| Paragraf | URL |
-|---|---|
-| § 6-2 (Balanse) | https://lovdata.no/lov/1998-07-17-56/%C2%A76-2 |
-
-**Sivilombudsloven** (lovid `2021-06-18-121`):
-
-| Paragraf | URL |
-|---|---|
-| § 4 (Arbeidsområde) | https://lovdata.no/lov/2021-06-18-121/%C2%A74 |
-| § 8 (Vilkår for behandling av klage) | https://lovdata.no/lov/2021-06-18-121/%C2%A78 |
-| § 9 (Fristen for å klage) | https://lovdata.no/lov/2021-06-18-121/%C2%A79 |
-
-**Byggteknisk forskrift (TEK17)** (lovid `2017-06-19-840`):
-
-| Paragraf | URL |
-|---|---|
-| § 12-7 (Krav til utforming av rom og annet oppholdsareal) | https://lovdata.no/forskrift/2017-06-19-840/%C2%A712-7 |
-
-**Merverdiavgiftsloven** (lovid `2009-06-19-58`) — brukes i MVA-strategien, bør også hentes verbatim:
-
-| Paragraf | URL |
-|---|---|
-| § 2-3 (Frivillig registrering) | https://lovdata.no/lov/2009-06-19-58/%C2%A72-3 |
-| § 3-1 (Avgiftsplikt på omsetning) | https://lovdata.no/lov/2009-06-19-58/%C2%A73-1 |
-| § 3-11 (Fast eiendom) | https://lovdata.no/lov/2009-06-19-58/%C2%A73-11 |
-| § 8-6 (Tilbakegående avgiftsoppgjør) | https://lovdata.no/lov/2009-06-19-58/%C2%A78-6 |
-| § 9-2 (Overgang av justeringsforpliktelse) | https://lovdata.no/lov/2009-06-19-58/%C2%A79-2 |
-
-**Andre kilder (ikke Lovdata, egen hentemetode via curl):**
-
-| Kilde | URL |
-|---|---|
-| Sivilombudets uttalelse 2009/848 | https://www.sivilombudet.no/uttalelser/sakskostnader-opphevelse-av-avvisningsvedtak-i-sak-knyttet-til-vedtak-om-lopende-tvangsmulkt/ |
-| EMK art. 6 (norsk vedlegg til menneskerettsloven) | https://lovdata.no/dokument/NL/lov/1999-05-21-30/VEDLEGG_2 |
-| TEK17 § 12-7 veiledning (DiBK, hvis separat kilde ønskes) | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-7 |
-
-**Totalt antall paragrafer som skal hentes:** ~45 fra Lovdata + 2 andre kilder.
-
-**Metodenotater (lærdom fra T157):**
-
-- Alle `/lov/<lovid>/%C2%A7<paragraf>`-URLer fungerer via `curl`. WebFetch feilet sporadisk med 503 på samme URLer, men curl var pålitelig.
-- Lovdata bruker UTF-8 encoding. `curl -sL` følger redirects.
-- HTML-strukturen i Lovdata er stabil: søk etter `<a name="PARAGRAF_<nr>">`-ankere for presise paragrafgrenser.
-- Ledd-markører: `<span class="avsnittNummer numeral">(N)</span>` — ekstraksjon via regex gir ren `(N) `-prefix.
-- Bokstavpunkter: `a.`, `b.`, osv. (punktum, ikke parentes).
-- Opphevede ledd markeres som `– – –`, ikke `[Opphevet]`.
-- Grunnlovens paragrafer har ingen tittel; ikke dikt opp.
-- Enkelte paragrafer har metadata-sporing (endringshistorikk) på slutten — kutt dette før skriving til fil.
-
-**Berørte filer (alle må erstattes):**
-
-- Alle 36 verbatim paragraf-filer opprettet 06.10.2026 (lista ligger i T157 audit-notatet)
-- 3 pre-eksisterende sivilombudsloven paragraf-filer
-
-**Etter re-opprettelse:**
-
-- Fjern WARNING-headere som refererer til WebFetch-feil (de blir irrelevante)
-- Oppdater T157 audit-note med at WebFetch-baserte filer er erstattet
-- Oppdater affiserte leveranser (DSB-utkast, Sivilombudet-ettersending) med nye verbatim-sitater der det er avvik
-
-**Kobling:** T147 (TBRT/Sivilombudet/DSB-sporet som er affisert av paragraf-sitater), T157 (opprinnelig audit).
-
-**Estimat:** Avhenger av verktøyvalg. Med standard HTML-ekstraksjon (pandoc, pup, lynx, bs4): 30–60 min for alle 50+ paragrafer.
-
-**KRAV TIL FREMGANGSMÅTE (06.10.2026 — flere tidligere forsøk har mislyktes):**
-
-- **Bruk velprøvde, standard verktøy.** Ikke skriv regex- eller BeautifulSoup-basert custom parser for Lovdatas HTML. Dette er allerede forsøkt tre ganger med sammenlagt flere timers tap — hver iterasjon introduserte nye false-positives/negatives (margin-paragrafer droppet, superscripts munged, zero-width spaces, whitespace rundt lenker).
-- **Aksepterte verktøy** (i prioritert rekkefølge):
-  1. **`pandoc`** — `curl ... | pandoc -f html -t markdown` eller `-t plain`. Allerede i prosjektet. Håndterer tabeller, lister, superscripts, lenker uten custom kode.
-  2. **`pup`** eller **`htmlq`** — CSS-selektor for å isolere paragrafblokken før pandoc.
-  3. **`lynx -dump`** eller **`w3m -dump`** — ferdig renderet plain text slik en bruker ville sett den.
-  4. **BeautifulSoup4** — hvis Python-objektrepresentasjon trengs for ettersjekk, men IKKE som primær parser.
-- **Verifiseringsstrategi:** Last ned en gang med curl, konverter med pandoc til markdown. Sammenlign med `diff` eller `cmp` mot eksisterende fil. Hvis diff: regenerer fra pandoc-outputen. Ingen custom tegn-for-tegn-sammenligningslogikk.
-- **FORBUDT:**
-  - WebFetch (allerede banned i CLAUDE.md og settings.deny — gjentas her: parafraserer lange paragrafer).
-  - Regex-basert HTML-parsing som eneste strategi. Enkel regex for å isolere en div-blokk før man pipeløser til et standard verktøy er greit; full tag-stripping og ledd-ekstraksjon via regex er ikke greit.
-  - Å "bygge en parser" fordi Lovdatas struktur virker spesialisert. Standard verktøy håndterer AVSNITT_N, listeItem-tabeller, superscripts osv. korrekt uten custom kode.
-- **Ved tvil om verktøyvalg: stopp og spør brukeren.** Ikke gå videre på "custom er sikrere"-reflex.
-
-**Historikk (hva som er forsøkt tidligere og hvorfor det ikke teller som løst):**
-
-- **Forsøk 1 (06.10.2026):** WebFetch-basert. Avdekket parafrasering av lange ledd (skatteloven § 14-43 (5) og (6), fvl §§ 11/17/24/25/51, m.fl.). Dokumentert i T157.
-- **Forsøk 2 (06.10.2026):** Custom regex-parser i `scripts/fetch_lovdata_paragraph.py` m.fl. Produserte 51 filer, men parserens edge-case-feilsamsvar mot verifiseringsverktøyet gjorde at det tok flere timer å overbevise om verbatim-korrekthet. Scripts fjernet 06.10.2026 (sent kveld) etter brukerklage på reinventing-of-the-wheel. Filene i `bakgrunn/lovverk/` som ble produsert av disse scriptene kan være korrekte eller ikke — må antas uverifiserte og re-verifiseres med standard verktøy før tasken regnes som løst.
-- **Pre-eksisterende filer:** Alle paragraf-filer i `bakgrunn/lovverk/` per oppstart av neste sesjon må behandles som uverifiserte. Enten (a) regenerer alle fra Lovdata via pandoc/pup/lynx, eller (b) verifiser hver fil ved å laste ned paragrafen på nytt og sammenligne med `diff`/`cmp`. Hvis diff: regenerer.
-
-**Sjekkpunkter (gjenstår uansett verktøyvalg):**
-
-| Leveranse | Status | Sjekk |
-|---|---|---|
-| `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md` | Utkast | § 6 → § 8 (brannforebygging); § 29-4 → § 29-5 (pbl); verbatim-sitater fra verifiserte paragraf-filer |
-| `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md` | Sendt | Ettersending via Min side med korrigeringsnotat om § 6 → § 8 (brannforebygging) |
-| `leveranser/2026-09-01_arbeidsinstruks_kjeller.md`, `2026-09-04_ra_henvendelse_oppstart_dialog.md`, `2026-09-01_bya_epost_kjeller_arbeidsavgrensning.md` | Sendt | Kulturminneloven § 4 vs § 15 sitater må sammenlignes mot verifiserte paragraf-filer |
-| Bankpakka 07/09, `forretningsplan/forretningsplan.md` | Produsert | Skatteloven § 14-42 (3) om tilskudd — korrekt henvisning er § 14-42 (2) a; § 14-43 j = 10 % (fast teknisk installasjon) ikke lagt til grunn |
-
-#### Løst 06.10.2026 (forsøk 3 — curl + pup + html2text + diff)
-
-Verifisert alle 51 eksisterende paragraf-filer i `bakgrunn/lovverk/` mot ferskt-hentet Lovdata-tekst. **Resultat: 51/51 MATCH, 0 DIFF.** Ingen regenerering nødvendig; paragraf-filene fra T158 forsøk 2 (custom regex-parser) er faktisk verbatim-korrekte selv om prosessen for å produsere dem ble avbrutt midtveis.
-
-**Pipeline per paragraf** (lineær, uten custom HTML-parsing):
-
-```
-curl -sL -A "Mozilla/5.0" <lovdata-URL> -o tmp_lovdata/<lov>.html
-pup --charset utf-8 'div#PARAGRAF_<nr>' -f tmp_lovdata/<lov>.html
-  | PYTHONIOENCODING=utf-8 uv tool run html2text
-  > tmp_lovdata/<lov>_<nr>.md
-diff <normalisert_eksisterende> <normalisert_lovdata>
-```
-
-**Python-koden** (`scripts/t158_verify_lovverk.py`) gjør kun shell-orchestrering (`subprocess` for curl/pup/html2text) og tekst-normalisering på allerede-konvertert markdown. Ingen HTML-parsing i Python. Normalisering strippet bort: markdown-header, trailing «Del paragraf», endringshistorikk-rader, markdown-emphasis, pipe-separatorer fra html2text sin DL→tabell-rendering, zero-width spaces rundt `<sup>`-splittede superscripts, non-breaking spaces, space-før-punktum (artefakt fra link-stripping), numbered-list-escapes `1\.`→`1.`. Paragraf-interne linjebryt kollapses til space; blank linje = paragrafbrudd.
-
-**Verktøy-oppsett:**
-- `pup 0.4.0` fra chocolatey (installert tidligere i dagen)
-- `html2text 2025.4.15` installert med `uv tool install html2text`
-- `curl 8.18.0` (Git for Windows innebygd)
-
-**Edge cases håndtert:**
-
-- **Encoding:** `pup --charset utf-8` kreves — uten den double-encoder pup UTF-8 til Latin-1 på Windows (`Â§` istedenfor `§`). `html2text` krever `PYTHONIOENCODING=utf-8` for å ikke krasje på emojien 🔗 i Lovdatas trailing «Del paragraf»-lenke.
-- **Store lover (pbl, forvaltningsloven):** rot-URL `/lov/<id>` returnerer bare TOC uten paragrafer. Per-paragraf-URL (`/lov/<id>/§<nr>`) redirecter via curl til riktig kapittelside som inneholder paragrafen. Fetched per paragraf (~51 requests totalt).
-- **EMK art. 6:** T158-spec oppgav `https://lovdata.no/dokument/NL/lov/1999-05-21-30/VEDLEGG_2`, men den URL-en traff feilaktig menneskerettsloven selv (ikke vedlegget). Korrekt URL er `https://lovdata.no/dokument/NL/lov/1999-05-21-30/emkn/ARTIKKEL_6`. Egen pup-selektor krevdes (`div[id="emkn/ARTIKKEL_6"]`) fordi vedleggs-ankeret bruker `/`-skilletegn som er CSS-selektor-reservert. Eksisterende fil hadde allerede korrekt URL i metadata-header — kun selve verifiseringen trengte korreksjon.
-- **TEK17 § 12-7 «m² BRA»:** Lovdata bruker `<sup>2</sup>` som html2text rendrer som `m` + U+200B (zero-width space) + ` 2` + ` BRA`. Normalisering: strip U+200B med surrounding whitespace, konverter unicode superscripts til ASCII (`²`→`2`). Eksisterende filer bruker `m²` som også → `m2`.
-- **Skatteloven § 14-43:** komplett bokstavliste (a.–j.) + ledd (1)–(6) inkl. `(4) – – –` for opphevet ledd + endringshistorikk-fotnote nederst. html2text rendrer bokstavlisten som Markdown-tabell med `a. | tekst | ---|---`-separator — normaliseringen stripper tabellsyntaks ned til flat `a. tekst`-format som matcher eksisterende fil-format.
-
-**Negativ test av normaliseringen:** én kontrollert tampering (brann-eksplosjonsvernloven § 39: endret "kommunen" → "SKATTEETATEN" i en setning) ble korrekt detektert som DIFF. Normaliseringen masker format-forskjeller, ikke verbatim-innhold.
-
-**Leveranser:**
-
-- `bakgrunn/lovverk/T158_diff_rapport.md` — hovedleveransen; metodikk, oversikt (51/51 MATCH), per-fil-resultat med Lovdata-URL per fil.
-- `scripts/t158_verify_lovverk.py` — idempotent script. Kan kjøres på nytt (`uv run python scripts/t158_verify_lovverk.py`) før nye leveranser som siterer lovparagrafer — det tar ~1 min å verifisere alle 51 filer.
-
-**Konsekvens for T147-sporet (korreksjon av affiserte leveranser):**
-
-Siden ingen paragraf-fil hadde reelt verbatim-avvik, trenger ingen av de affiserte leveransene korreksjon basert på T158-funn. De tidligere identifiserte avvikene (feil § 6 vs. § 8 i forskrift-brannforebygging-sitater, § 29-4 vs. § 29-5 i pbl, kulturminneloven § 4 vs. § 15) var feil i selve leveransene — ikke i paragraf-filene. T157/T147-sporet (korreksjon av leveranser) kjører videre uavhengig; T158 ga paragraf-filene autoritativ status som kildegrunnlag framover.
-
-**Berørte filer (opprettet / endret):**
-
-- `bakgrunn/lovverk/T158_diff_rapport.md` (ny)
-- `scripts/t158_verify_lovverk.py` (ny)
-- `tmp_lovdata/` (midlertidig arbeidskatalog — slettes ved ferdigstilling)
-
-**Opprydding:** `tmp_lovdata/`-mappen er slettet etter at verifikasjonen er ferdig. Scriptet gjenoppretter mappen og caching ved neste kjøring.
-
----
-
-### T159 `[x]` Gjennomgå lovsitater i leveranse-mapper mot verifiserte paragraf-filer
-
-**Bakgrunn:** T158 ga `bakgrunn/lovverk/`-paragraf-filene autoritativ status (51/51 verbatim-match mot Lovdata). Men ingen bred gjennomgang av *leveransene* som siterer disse paragrafene er gjort — T157s «affiserte leveranser»-tabell dekker bare TBRT-sporet. Denne tasken sikrer at alle leveranser med §-sitater er sjekket mot de verifiserte paragraf-filene før de brukes videre eller sendes ut.
-
-**Scope:** 19 filer i `leveranser/` + 4 filer i `forretningsplan/` har §-sitater. `leveranser/brann/`, `stotte/` og `referat/` har ingen §-sitater og trenger ikke verifisering. Bank-pakka (`bank/*.docx`, `bank/*.pdf`) genereres fra kildene i `leveranser/` og `forretningsplan/` via pandoc — kildene er leveransen, dokx/pdf er derivater og regenereres hvis kildene endres.
-
-**Metodikk per leveranse:**
-
-1. Finn alle `§`-forekomster i fila.
-2. For hvert sitat: identifiser lov + paragrafnummer + eventuelle ordrette sitater.
-3. Slå opp korresponderende paragraf-fil i `bakgrunn/lovverk/` (eller `forretningsplan/lover/` for mval-paragrafer som ikke er i `bakgrunn/lovverk/`).
-4. Sammenlign:
-   - Paragrafreferansen stemmer (riktig § og lov)
-   - Ordrette sitater matcher verbatim-teksten
-   - Tolkning og bruk av paragrafen er forsvarlig (semantisk sjekk, ikke bare verbatim)
-5. Logg funn: OK | DIFF (sitat ikke verbatim) | FEIL REF (feil §-nummer) | TOLKNING (sitatet er korrekt men brukt feil). Dokumenter konkret hva som må korrigeres.
-6. Fiks utkast og produsert materiale direkte. For sendt materiale: lag korrigeringsnotat / ettersending.
-
-**Delleveranse 1 `[ ]` — Juridisk/forvaltnings-sporet (høyest prioritet)**
-
-Mottakere: forvaltningsorganer der feil hjemmel kan ødelegge hjemmelsgrunnlaget.
-
-| Leveranse | Status | Hastegrad |
-|---|---|---|
-| `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md` | Utkast — holdes før utsending | HØY — fiksen må inn før utsending |
-| `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md` | Sendt 06.10.2026 | HØY — ettersending via Min side ved funn |
-| `leveranser/brann/2026-10-06_sivilombudet_klage/webskjema_del2_klagen.md` | Sendt (del av Sivilombudet-klagen) | HØY — del av samme pakke |
-| `leveranser/brann/2026-06-17_tbrt_klage_innkrevinger_2026.md` | Sendt, avvist 25.08.2026 | LAV — arkiv-dokument, kun arkivfiks |
-| `leveranser/2026-09-04_ra_henvendelse_oppstart_dialog.md` | Sendt 04.09.2026 | MIDDELS — kulml. §§ 3, 4, 8, 15 |
-| `leveranser/2026-09-01_bya_epost_kjeller_arbeidsavgrensning.md` | Sendt | MIDDELS — kulml. §§ |
-| `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` | Sendt (opphengt) | MIDDELS — kulml. § 8 andre ledd meldeplikt |
-| `leveranser/2026-10-02_svar_om_bya_befaring.md` | Sendt | LAV |
-| `leveranser/brann/2026-09-04_teamoppdatering_tbrt_status.md` | Sendt | LAV |
-
-Særlig fokus: forskrift om brannforebygging § 6 vs. § 8 (dokumentert feil i T157), pbl § 29-4 vs. § 29-5, kulturminneloven § 4 vs. § 15, fvl §§ 17/24/25-sitater, sivilombudet 2010-uttalelsen (nøkkelsitat verbatim mot sivilombudet.no).
-
-**Delleveranse 2 `[ ]` — Bank-/forretningsplan-sporet**
-
-Mottaker: DNB m.fl. (bankpakke under ferdigstilling). Lavere risiko fordi dokumentasjonen ikke bygger juridisk hjemmelsgrunnlag — men feil skatterefererer kan undergrave troverdigheten.
-
-| Leveranse | Status | Særlig fokus |
-|---|---|---|
-| `forretningsplan/forretningsplan.md` | Produsert | skatteloven § 14-42, § 14-43 j |
-| `forretningsplan/mva_strategi.md` | Produsert | mval §§ 2-3, 3-1, 3-11, 8-6, 9-2 |
-| `forretningsplan/fg30_selskapsstruktur_mva.md` | Produsert | mval-paragrafer, selskapsrett |
-| `forretningsplan/kilde_mva_regelverk.md` | Produsert | 43 §-sitater — høyest tetthet |
-| `leveranser/2026-06-26_tilskudd_som_egenkapital.md` | Produsert (bankpakke 06) | 28 §-sitater — tilskudd/EK-regelverk |
-| `leveranser/2026-06-26_groent_laan.md` | Produsert (bankpakke 07) | — |
-| `leveranser/2026-06-26_stoetteoversikt.md` | Produsert (bankpakke 05) | — |
-| `leveranser/2026-06-28_bankhenvendelse.md` | Produsert (bankpakke 00) | — |
-| `leveranser/2026-06-28_finansieringsplan.md` | Produsert (bankpakke 02) | — |
-
-Særlig: skatteloven § 14-42 (3) om tilskudd ↔ korrekt henvisning er § 14-42 (2) a; § 14-43 j (fast teknisk installasjon = 10 %) er ikke lagt til grunn. Bank-docx/pdf regenereres med pandoc etter at kildene er oppdatert.
-
-**Delleveranse 3 `[ ]` — Arbeidsavtaler og diverse**
-
-Lavest hastegrad. aml.-sitater er ikke verifisert av T158 (arbeidsmiljøloven var ikke i scope). Må verifiseres mot Lovdata ved samme metodikk.
-
-| Leveranse | Status | Særlig fokus |
-|---|---|---|
-| `leveranser/2026-08-14_arbeidsavtale_ain_hansumae.md` | Signert | aml. §§ 10-6, 10-9, 14-6, 14-9, ferieloven § 10 |
-| `leveranser/2026-09-17_arbeidsavtale_marko_kiivet.md` | Signert | samme |
-| `leveranser/2026-09-02_bestridelse_intrum_hrp.md` | Sendt | finansavtaleloven, inkassoloven |
-| `leveranser/2026-08-05_driftsbeskrivelse_fjordgata30.md` | Sendt Skatteetaten | mval-paragrafer (sjekkes mot `forretningsplan/lover/`) |
-| `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md` | Sendt KMF/BYA | — |
-| `leveranser/2026-06-29_fg30_tilbakemelding_hrp_energirapport.md` | Sendt HRP | — |
-
-Hvis aml.-paragrafer siteres ordrett i avtalene, må de hentes verbatim fra Lovdata og legges i `bakgrunn/lovverk/` som egne paragraf-filer — jf. CLAUDE.md-regel «Lovparagrafer siteres mot verbatim ned-lastet kilde».
-
-**Avhengighet:** T160 må være løst først — bank-/forretningsplan-sporet bruker mval-paragrafer fra `forretningsplan/lover/` som ikke er dekket av T158.
-
-**Berørte filer:**
-
-- Alle leveransene listet over
-- Egen rapport-fil pr. delleveranse (f.eks. `leveranser/T159_delleveranse_1_juridisk_sporet.md`) eller én samlerapport
-- Korrigeringsnotater / ettersendinger for sendt materiale
-- Kobling: T147 (TBRT-sporet, overlapper med delleveranse 1), T157 (opprinnelig audit), T158 (verifiserte paragraf-filer), T160 (mval-paragrafer i forretningsplan/lover/)
-
-**Estimat:** Hver delleveranse 2–4 timer avhengig av antall funn og om sendt materiale må korrigeres.
-
-#### Løst 07.10.2026
-
-Gjennomgang av alle 23 leveranser med §-sitater. 7 reelle feil i §-attribusjoner avdekket, totalt ~30 forekomster. **Hovedleveranse:** `leveranser/T159_lovsitater_rapport.md` med funn, aksjoner og peker til alle oppdaterte filer.
-
-**Hovedfunn:**
-
-| Feil | Omfang | Status |
-|---|---|---|
-| Skatteloven § 14-42 (3) → **§ 14-42 (2) a** (tilskuddsbestemmelsen ligger i annet ledd bokstav a, ikke tredje ledd som gjelder kombinerte bygg) | 14 forekomster i 3 bankpakke-leveranser | Alle rettet direkte |
-| Forskrift om brannforebygging **§ 6 → § 8** (§ 6 handler om fyringsanlegg, § 8 om oppgradering og kompenserende tiltak) | ~15 forekomster i 5 leveranser | 1 utkast rettet direkte, 3 sendte flagget med MERK + korrigeringsnotat sendt via Sivilombudets Min side, 1 avvist klage flagget |
-| Forskrift om brannforebygging §§ 4/5/9-mapping forvekslet (§ 4 = kunnskap, § 5 = kontroll/vedlikehold, § 9 = systematisk sikkerhetsarbeid) | 3 forekomster i DSB-utkast | Rettet |
-| Finansavtaleloven **§ 1-5 → § 1-1** (§ 1-5 er definisjoner, § 1-1 er virkeområde) | 2 forekomster | Rettet |
-| Finansavtaleloven **§ 3-1 → § 5-2** (§ 3-1 er tjenesteyterens alminnelige plikter, § 5-2 er kredittvurdering) | 1 forekomst | Rettet |
-| Fvl. § 51 **«fjerde ledd» → femte ledd** om særskilt klagerett | 2 forekomster i avvist klage | Flagget i MERK, dokumentert i korrigeringsnotat til Sivilombudet |
-
-**Delleveranse 1 (juridisk/forvaltnings-sporet) — 9 filer:**
-
-- DSB-utkast `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md` rettet før utsending. Verbatim § 8-tekst satt inn.
-- Sivilombudet-brev `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md` (sendt) og webskjema del 2: MERK-header lagt til i kildefilene, selve brev-/skjema-teksten uendret («bevart som sendt»).
-- **Nytt korrigeringsnotat:** `leveranser/2026-10-07_sivilombudet_korrigering_paragrafreferanse.md` — forklarer feilen og at innholdet er materielt uendret. Må lastes opp via Sivilombudets Min side.
-- TBRT-klage 06.17 (sendt, avvist): MERK-header som arkivdokument-flagg.
-- Teamoppdatering TBRT (sendt): MERK-header.
-- RA-henvendelse, BYA-epost kjeller, arbeidsinstruks kjeller, svar om BYA-befaring: paragrafhenvisninger (kulturminneloven §§ 3, 4, 8, 10, 14, 15) alle **korrekt attribuert**, ingen fiks nødvendig.
-
-**Delleveranse 2 (bank-/forretningsplan-sporet) — 9 filer:**
-
-- 3 bankpakke-kilder (`tilskudd_som_egenkapital`, `stoetteoversikt`, `finansieringsplan`) rettet direkte for § 14-42-feilen. Verbatim § 14-42 (2) a-sitat satt inn der sitatet var parafrasert.
-- Tilskudd-som-egenkapital også rettet for finansavtaleloven-feilene (§ 1-5 → § 1-1 og § 3-1 → § 5-2).
-- Forretningsplan-filene (`forretningsplan.md`, `mva_strategi.md`, `fg30_selskapsstruktur_mva.md`, `kilde_mva_regelverk.md`) bruker paragrafhenvisninger som er **materielt korrekte** etter T160-regenereringen av `forretningsplan/lover/`-filene. Ingen verbatim-sitater i blockquote.
-- **Bank-docx-filene** (`bank/00_bankhenvendelse.docx` m.fl.) må regenereres via pandoc før neste utsending — bestilles av bruker ved behov (jf. CLAUDE.md-regel).
-
-**Delleveranse 3 (arbeidsavtaler + diverse) — 6 filer:**
-
-- Arbeidsmiljøloven og ferielov-paragrafer stikkprøvet mot Lovdata — alle korrekt attribuert: aml. § 6-1 (verneombud), § 10-6 (overtid), § 10-9 (pauser), § 14-6 (minimumskrav til arbeidsavtale), § 14-9 (fast og midlertidig ansettelse), ferieloven § 10 (beregning av feriepenger).
-- Ingen fiks nødvendig i arbeidsavtalene, bestridelse-brevet eller Skatteetaten-driftsbeskrivelsen.
-- Utbetalingsanmodnings-vedlegget bruker interne «§»-referanser (dokument-seksjoner), ikke lovsitater.
-
-**Ikke uttømmende verifisert (lav risiko, flagget for senere runder):**
-
-- Skatteloven §§ 11-4, 11-7, 13-1, 13-2 (fisjon og armlengdes) — stikkprøve bekrefter paragraftitler
-- Energimerkeforskriften §§ 5, 10, 10b (forskrift, ikke på T158-listen)
-- Inkassoloven §§ 8, 9, 10, 17 og forsinkelsesrenteloven § 2
-- Aksjeloven § 14-7 (kreditorvarsel ved fisjon)
-- Mval. § 6-14 (virksomhetsoverdragelse)
-- SKD-prinsipputtalelse 2014 og SKNS1-2020-134 — flagget i T160-rapporten som ikke-lov-dokumenter
-
-Dette er ikke identifiserte feil, men manglende uttømmende verifikasjon. Lav risiko fordi de brukes uten verbatim-sitering. Kan tas opp separat ved neste bruk eller behov for verbatim-sitering.
-
-**Berørte filer:**
-
-- `leveranser/T159_lovsitater_rapport.md` (ny — hovedrapport)
-- `leveranser/2026-10-07_sivilombudet_korrigering_paragrafreferanse.md` (ny)
-- `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md` (rettet, ikke sendt)
-- `leveranser/2026-06-26_tilskudd_som_egenkapital.md` (rettet)
-- `leveranser/2026-06-26_stoetteoversikt.md` (rettet)
-- `leveranser/2026-06-28_finansieringsplan.md` (rettet)
-- `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md` (MERK-header)
-- `leveranser/brann/2026-10-06_sivilombudet_klage/webskjema_del2_klagen.md` (MERK-header)
-- `leveranser/brann/2026-06-17_tbrt_klage_innkrevinger_2026.md` (MERK-header)
-- `leveranser/brann/2026-09-04_teamoppdatering_tbrt_status.md` (MERK-header)
-
-**Neste skritt (utenfor T159):**
-
-- Bruker laster opp korrigeringsnotatet til Sivilombudet via Min side
-- Bruker vurderer om DSB-utkastet skal sendes (nå materielt korrekt)
-- Ved bank-utsending: regenerer docx med pandoc fra oppdaterte kilder
-
----
-
-### T160 `[x]` Verifiser lovfiler i `forretningsplan/lover/` mot Lovdata
-
-**Bakgrunn:** T158 verifiserte 51 paragraf-filer i `bakgrunn/lovverk/` mot Lovdata (51/51 MATCH). Men det finnes en parallell samling i `forretningsplan/lover/` med 8 mval-paragraf-filer + 2 ikke-lov-dokumenter som ikke ble verifisert i T158. Disse brukes som kildegrunnlag for MVA-strategien (`forretningsplan/mva_strategi.md`, `fg30_selskapsstruktur_mva.md`, `kilde_mva_regelverk.md`) og dermed bankpakka. Må antas uverifiserte inntil denne tasken er løst.
-
-**Innhold i `forretningsplan/lover/`:**
-
-Paragraf-filer å verifisere mot Lovdata (lov 2009-06-19-58, merverdiavgiftsloven):
-
-| Fil | Paragraf | Overlapp med `bakgrunn/lovverk/`? |
-|---|---|---|
-| `mval_2-1_registreringsplikt.md` | § 2-1 | Nei — ny |
-| `mval_2-3_frivillig_registrering.md` | § 2-3 | Ja — men forretningsplan-versjon har annet format (bold ledd-markers) og eldre hentedato (23.06.2026) |
-| `mval_3-11_fast_eiendom.md` | § 3-11 | Ja (samme som over) |
-| `mval_8-1_fradragsrett.md` | § 8-1 | Nei — ny |
-| `mval_8-2_forholdsvis_fradrag.md` | § 8-2 | Nei — ny |
-| `mval_8-6_tilbakegaende_avgiftsoppgjor.md` | § 8-6 | Ja (samme som over) |
-| `mval_9-1_kapitalvarer.md` | § 9-1 | Nei — ny |
-| `mval_9-4_justeringsperiode.md` | § 9-4 | Nei — ny |
-
-Ikke-lov-dokumenter (verifiseres mot primærkilde ved tvil, ikke mot Lovdata):
-
-- `prinsipputtalelse_2014_minilager.md` — SKD-prinsipputtalelse 18.11.2014 (må verifiseres mot skatteetaten.no eller original PDF)
-- `prinsipputtalelse_2014_minilager_tekst.txt` — råtekst, antakelig kilde for forrige
-- `skatteklagenemnda_datasenter_2020.md` — SKNS1-2020-134 (verifiseres mot skatteetaten.no eller Rettsdata)
-
-**Metodikk (samme som T158):**
-
-Utvid `scripts/t158_verify_lovverk.py` med en `--target-dir`-parameter (eller lag en ny SPEC-oppføring som peker på `forretningsplan/lover/`-filene) og kjør samme pipeline:
-
-```
-curl -sL -A "Mozilla/5.0" <lovdata-URL> | pup --charset utf-8 'div#PARAGRAF_<nr>' | html2text
-```
-
-Normaliser begge sider, diff. For hver fil: MATCH eller DIFF. Ved DIFF: regenerer fila eller korriger metadata.
-
-**Edge case:** forretningsplan-versjonene har eldre format med `**(1)**` bold ledd-markers og `a)` med lukkende parentes. Normaliseringen i T158-scriptet strippet markdown-emphasis og bør håndtere dette, men bokstavpunkter `a)` vs. `a.` kan trenge egen regel. Hvis match-raten blir lavere enn T158: analyser én DIFF i detalj før alle regenereres.
-
-**Beslutning å ta:** overlappende mval-filer (2-3, 3-11, 8-6) finnes i to kataloger. Alternativer:
-- (a) Behold begge, forretningsplan-versjonen med sitt format for pandoc-rendering, bakgrunn-versjonen som arkivert kilde.
-- (b) Konsolidér — slett forretningsplan/lover/-dubletter og pek til `../bakgrunn/lovverk/`.
-- (c) Konsolidér andre vei — hvis forretningsplan-formatet er bedre for pandoc, slett bakgrunn-dublettene (men da bryter vi T158s autoritet).
-
-Default: (a) — ingen risiko hvis begge er verifisert verbatim mot samme kilde. Flagg i løsningsnotatet.
-
-**Leveranse:** `forretningsplan/lover/T160_diff_rapport.md` med samme struktur som T158-rapporten (Metode, Oversikt, Per-fil-resultat). Regenererte filer ved reelt avvik.
-
-**Berørte filer:**
-
-- Alle 8 mval-paragraf-filer i `forretningsplan/lover/`
-- `scripts/t158_verify_lovverk.py` utvides eller gjenbrukes
-- Ny rapport-fil `forretningsplan/lover/T160_diff_rapport.md`
-- Ikke-lov-dokumenter (`prinsipputtalelse_2014_minilager.md`, `skatteklagenemnda_datasenter_2020.md`) flagges for manuell verifikasjon mot primærkilde — ikke løst i denne tasken.
-
-**Kobling:** T158 (metodikk + verifiseringsscript), T159 (bank-/forretningsplan-sporet bruker disse paragrafene).
-
-**Estimat:** 30–45 min (scriptet er allerede skrevet, bare utvide SPEC og kjøre).
-
-#### Løst 06.10.2026
-
-Pipeline gjenbrukt fra T158 (curl + pup + html2text + diff) via nytt script `scripts/t160_verify_forretningsplan_lover.py` som importerer shared normalize/pup_extract/html2md fra `scripts/t158_verify_lovverk.py` og legger til en regel for `a)` → `a.`.
-
-**Resultat ved første gjennomkjøring:** 3 MATCH / 5 DIFF. **Etter regenerering: 8/8 MATCH.**
-
-**Alvorlighet av funnene:** 4 av 5 DIFF-filer var substansielt feil, ikke bare format-forskjell:
-
-| Fil | Avvikstype | Hovedfunn |
-|---|---|---|
-| `mval_8-1_fradragsrett.md` | **Oppdiktet** | 3 fiktive ledd. Lovdata § 8-1 er én ett-setnings-paragraf uten ledd. |
-| `mval_8-2_forholdsvis_fradrag.md` | **Forkortet** | 1 setning istedenfor 5 ledd. 5-%-reglene manglet. |
-| `mval_8-6_tilbakegaende_avgiftsoppgjor.md` | Formatfeil | Ledd (1) splittet i 5 paragrafer; verbatim-innhold korrekt. |
-| `mval_9-1_kapitalvarer.md` | **Parafrasert** | Ledd (1) forenklet, 31.12.2007-grense manglet, bokstav a manglet § 6-7-unntak. |
-| `mval_9-4_justeringsperiode.md` | **Parafrasert + mangler ledd** | Ledd (1) feil formulert, ledd (3) om re-innrulling manglet helt. |
-
-Samme problem som T157 fant i hele-loven-filene — forretningsplan/lover/-samlingen fra 23.06.2026 var ikke lastet ned verbatim fra Lovdata, men parafrasert/gjengitt fra hukommelsen/Merverdiavgiftshåndboken. 5 filer regenerert verbatim fra Lovdata via pipeline; «Relevans for FG30»-seksjonene i hver fil bevart.
-
-**Normaliseringen fra T158 ble patchet** underveis — gjelder også T158 (re-verifisert MATCH 51/51 etter patch):
-
-1. `RE_ENDRINGSHIST` er nå case-insensitive og tolererer innhold mellom pipe-skille og endringshistorikk-verbet (`0 | Tredje ledd er opphevet...`-fotnote fra Lovdata).
-2. `RE_SPACE_BEFORE_PUNCT` endret `[ \t]+` → `\s+` (fanger `§ 3-26\n.` når html2text wrapper rett før en setningsslutt).
-
-**Konsekvens for T159 delleveranse 2 (bank-/forretningsplan-sporet):** Alle sitater av §§ 8-1, 8-2, 8-6, 9-1, 9-4 i MVA-strategien og forretningsplanen må sjekkes mot de regenererte filene. Dokumentasjon av berørte sitater legges i T160-rapporten.
-
-**Beslutning om overlappende filer** (mval 2-3, 3-11, 8-6 finnes i både `bakgrunn/lovverk/` og `forretningsplan/lover/`): behold begge. Forretningsplan-versjonen inneholder prosjektspesifikk «Relevans for FG30»-drøfting og brukes direkte i pandoc-renderingen av bankpakka. Bakgrunn-versjonen er ren paragraf-samling for sitering i andre leveranser.
-
-**Ikke-lov-dokumenter** (`prinsipputtalelse_2014_minilager.md`, `skatteklagenemnda_datasenter_2020.md`) er ikke paragraf-filer og ikke verifisert i T160 — flagges for manuell verifisering mot primærkilde ved neste bruk.
-
-**Berørte filer (opprettet / endret):**
-
-- `forretningsplan/lover/T160_diff_rapport.md` (ny leveranse — hovedrapport)
-- `scripts/t160_verify_forretningsplan_lover.py` (nytt script)
-- `scripts/t158_verify_lovverk.py` (to patch-er i normaliseringen)
-- `forretningsplan/lover/mval_8-1_fradragsrett.md` (regenerert)
-- `forretningsplan/lover/mval_8-2_forholdsvis_fradrag.md` (regenerert)
-- `forretningsplan/lover/mval_8-6_tilbakegaende_avgiftsoppgjor.md` (regenerert — strukturfiks)
-- `forretningsplan/lover/mval_9-1_kapitalvarer.md` (regenerert)
-- `forretningsplan/lover/mval_9-4_justeringsperiode.md` (regenerert)
-
-**Opprydding:** `tmp_lovdata/`-mappen slettes etter at T159 er løst (gjenbrukes der).
-
----
-
 ### T161 `[ ]` Konkursvarsel fra Intrum/TBRT — håndtering før 14-dagersfrist
 
 **Status 06.10.2026:** Postkassen i Fjordgata 30 ble sjekket i dag og brev lest. Nye funn gjør T147 delleveranse 4 (betalingsutsettelse) aktuell igjen, og endrer forståelsen av Namsfogden-SMS-en.
@@ -3311,523 +2061,6 @@ T147 strøk delleveranse 4 (betalingsutsettelse) 06.10.2026 med begrunnelsen «l
 - T163 (statusbrev)
 
 **Estimat:** 1-2 timer utkast + review hvis det besluttes å sende.
-
----
-
-### T165 `[x]` Screening av DSBs frafallsaker — relevans for vår tvangsmulkt-sak
-
-**Prioritet:** Høy. Bør gjøres før søknaden til DSB om frafall av påløpt tvangsmulkt sendes.
-
-**Formål:** Screening. Gå gjennom hver sak vi har fått innsyn i hos DSB og beskrive hva som er relevant for vår sak mot TBRT (sak 24/1007, kr 184 000 påløpt mulkt): hva DSB la vekt på, hvilke argumenter som ble vurdert og hvordan, hvilke formuleringer DSB bruker, og hva som ligner på eller skiller seg fra vår sak. Tasken skal **ikke** gi forslag til endringer i DSB-søknaden og skal ikke konkludere med en strategi. Den skal gi et oversiktlig grunnlag som brukeren selv tar stilling til.
-
-**Kildemateriale:** `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/` (se `OVERSIKT.md` der). Bruk `_merged.txt`-filene som tekstgrunnlag; sjekk mot PDF ved tvil om tall eller sitater. Til sammenligning med vår sak leses også `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md`, `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md` og `bakgrunn/lovverk/sivilombudet_2010_tvangsmulkt_tbrt.md` — kun som referanse for hva vår sak gjelder, ikke for å foreslå endringer i dem.
-
-Sakene som screenes:
-
-| Kort-ID | DSB saksnr. | Eiendom | Utfall |
-|---|---|---|---|
-| `2016-566_dronningens_gate` | 2016/566 | Dronningens gate 20/24 og Vaterlandsveita 3 | Ikke frafalt (kr 491 000). Klage til Justis- og beredskapsdepartementet avvist som for sent fremsatt |
-| `2017-1525_kjøpmannsgata_23` | 2017/1525 | Kjøpmannsgata 23 | Ikke frafalt (kr 103 000) |
-| `2019-9486_munkegata_11` | 2019/9486 | Munkegata 11 | Ikke frafalt (kr 32 000) |
-| `2019-10121_prinsens_gate_46` | 2019/10121 | Prinsens gate 46 | Ikke frafalt (kr 32 000) |
-| `2024-8295_fossegrenda_1` | 2024/8295 | Fossegrenda 1 | Ikke frafalt (kr 312 000) |
-
-Dokumenter etterspurt men ikke mottatt: Oppdal Skiheiser AS (2013/8073, doknr. 3–5) og DSBs interne rutine for frafallsaker (2020/9148, doknr. 418). Hvis de kommer inn før tasken starter, legges de til som egne saker med samme oppsett.
-
-**Metode — agenter med ulike roller.** Fem agenter screener hver sak fra sitt ståsted. Hver agent skriver én rapport per sak (5 agenter × 5 saker = 25 rapporter). Rollene:
-
-1. **`dsb-saksbehandler` — den erfarne forvaltningsjuristen i direktoratet.**
-   Leser saken slik DSB selv gjør. Kartlegger hvilke vurderingstemaer DSB brukte (avvikenes alvor, skyld, årsak til at pålegg ikke er oppfylt, hva eier gjorde for å begrense mulkten, økonomisk evne, preventiv effekt) og hvilke standardformuleringer som går igjen. Tone: nøktern, regelorientert, ikke velvillig.
-
-2. **`partsrepresentant` — søkerens advokat.**
-   Ser på hvilke argumenter søker brukte, hvordan DSB svarte på dem, og hva som ligner på eller skiller seg fra vår sak (rettslig umulighet før byggetillatelse, alt unntatt sprinkler lukket, bygget tomt, TBRT satte selv mulkten i bero, offentlig finansiert prosjekt, forsinkelser hos andre offentlige organer). Tone: søkervennlig, men ærlig.
-
-3. **`djevelens-advokat` — TBRTs jurist.**
-   Finner det i saken som kan brukes mot oss, med ordrette sitater. Eksempler på typiske formuleringer: «tvangsmulkten har fungert etter sin hensikt», «strengere krav til næringsdrivende», «mulkten kunne løpt lenger», «eier har risikoen for mulktens størrelse». Tone: kritisk og konkret.
-
-4. **`forvaltningsrett` — prosess og frister.**
-   Ser på saksgangen: klagefrister og avvisninger, skillet mellom klage på vedtaket (kommunal klagenemnd) og søknad om frafall (DSB), krav om endelig vedtak før DSB behandler, saksbehandlingstid, og om DSB har avventet andre organer. Tone: presis, med henvisning til hvor i materialet noe står.
-
-5. **`revisor` — økonomi og dokumentasjon.**
-   Ser på hvilken økonomisk dokumentasjon DSB ba om og fikk, og hvordan den ble brukt (regnskap, selvangivelser, verdien av eiendommen, likviditet). Tone: tallorientert, praktisk.
-
-**Fast oppsett for hver rapport:**
-1. Kort om saken (eiendom, eier, mulkt, utfall, datoer)
-2. Funn fra agentens ståsted, med ordrette sitater og kilde (fil og side)
-3. Likheter med vår sak
-4. Forskjeller fra vår sak
-5. Usikkerheter og begrensninger (manglende dokumenter, `[?]`-tall i kildene)
-
-Ingen anbefalinger og ingen forslag til endringer i våre leveranser.
-
-**Leveranse — rapportmappe:**
-
-`bakgrunn/brann/YYYY-MM-DD_dsb_frafall_screening/` med:
-- `OVERSIKT.md` — formål, kilder, rollebeskrivelsene over, og en tabell som peker til de 25 rapportene (sak × agent). Ingen sammenfatning av funn.
-- 25 rapportfiler, navngitt `YYYY-MM-DD_<kort-id>_<agent>.md`, for eksempel:
-  - `YYYY-MM-DD_2016-566_dronningens_gate_dsb-saksbehandler.md`
-  - `YYYY-MM-DD_2024-8295_fossegrenda_1_djevelens-advokat.md`
-
-Datoen er datoen rapporten skrives. Alle sitater fra DSB-avgjørelsene gjengis ordrett fra `_merged.txt` og kontrolleres mot PDF. Lovparagrafer som siteres, følger regelen om verbatim kilde i `bakgrunn/lovverk/`.
-
-**Praktisk om agentene:** Agentene startes **uten** `isolation: "worktree"`. De skal kun lese og levere rapportteksten tilbake; filene skrives i hovedsesjonen. Git og gh brukes ikke. Etter kjøringen sjekkes det med `ls` at `.claude/worktrees/` ikke har `agent-*`-mapper. Finnes det rester, stoppes det og brukeren spørres. Resultatet av sjekken noteres i løsningsnotatet.
-
-**Berørte filer:**
-- Leses: `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/**/*_merged.txt`, `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md`, `leveranser/brann/2026-10-06_sivilombudet_klage_tbrt_saksbehandling.md`, `bakgrunn/lovverk/sivilombudet_2010_tvangsmulkt_tbrt.md`
-- Ny mappe: `bakgrunn/brann/YYYY-MM-DD_dsb_frafall_screening/` (OVERSIKT.md + 25 rapporter)
-
-**Kobling:**
-- T147 (delleveranse 1, DSB-søknaden)
-- T161 (konkursvarsel og strategi)
-- T162 (anmodning om betalingsutsettelse til TBRT)
-
-**Estimat:** 30–60 minutter kjøretid for fem agenter parallelt, pluss 20–30 minutter for å skrive filene og kontrollere sitater. Høyt tokenforbruk. Krever eksplisitt konfirmasjon før start.
-
-**Løsning (08.10.2026):**
-
-Screeningen er gjennomført etter spesifikasjonen over. Fem agenter (én per rolle) ble startet parallelt uten `isolation: "worktree"`. Hver agent screenet alle fem sakene og leverte fem rapporttekster tilbake. Filene ble skrevet i hovedsesjonen. Git og gh ble ikke brukt. WebFetch ble ikke brukt.
-
-- **Opprettet:** `bakgrunn/brann/2026-10-08_dsb_frafall_screening/` med `OVERSIKT.md` (formål, kilder, roller, tabell sak × rolle, ingen sammenfatning av funn) og 25 rapporter navngitt `2026-10-08_<kort-id>_<rolle>.md`. Alle rapportene har de fem faste delene. Ingen rapport inneholder anbefalinger eller forslag til endringer i egne leveranser.
-- **Tidsbruk:** agentene brukte ca. 7–11 minutter hver (parallelt). Samlet kjøretid inkludert lesing, sitatkontroll og filskriving var ca. 25 minutter. Tokenforbruk i agentene: ca. 1,25 millioner til sammen.
-- **Sitatkontroll:** alle 320 blokksitater i de 25 rapportene er kontrollert maskinelt mot oppgitt kildefil og funnet ordrette (linjeskift og gjentatte mellomrom regnet som ett mellomrom). 318 er fra `_merged.txt`-filene. To er lovsitater og er kontrollert mot `bakgrunn/lovverk/brann_eksplosjonsvernloven_39_tvangsmulkt.md` og `bakgrunn/lovverk/fvl_29_klagefrist.md`. Sidetallene er kontrollert mot `--- Side N ---`-markørene. Kontrollen er gjort mot `_merged.txt`, ikke mot PDF side for side; agentene sammenlignet med `_pdftotext.txt` og `_reader.txt` der tall var i tvil.
-- **Rettet i hovedsesjonen før skriving:** fire kildelinjer med feil sti (tre i Dronningens gate-rapporten fra `dsb-saksbehandler`, én i Fossegrenda-rapporten fra `partsrepresentant`), og tre korte vendinger i løpende tekst som sto i «» uten å være ordrette (anførselstegn fjernet eller ordlyden rettet til kildens).
-- **Kjente begrensninger:**
-  - `2017-1525_kjøpmannsgata_23/dok09_.../2017-06-13_kopi_av_brev_fra_strinda_eiendom_til_dsb_av_13.06.2017_merged.txt` har ingen sidemarkører. Sitater derfra er oppgitt som side 1.
-  - I Dronningens gate-saken er de to store brevene fra Wahl-Larsen (11.01.2016 og 09.03.2016 i vedlegg 1-9 til doknr. 8) og COWI-rapporten lest i utdrag og med søk, ikke i sin helhet. Flere småbilag (møte-e-poster 2015, tingrettens utskrift) er bare lest av noen roller.
-  - Korte ordrette vendinger i løpende tekst (utenfor blokksitat) er kontrollert mot sakens filer samlet, ikke mot side.
-  - Dokumentene som er etterspurt men ikke mottatt (Oppdal Skiheiser AS, DSBs interne rutine) er ikke screenet.
-- **Observasjoner fra agentene som gjelder egne dokumenter (ikke fulgt opp, ingen endringer gjort):**
-  - Tredje innkreving i vår sak: perioden 15.04–26.05.2026 er 42 dager og gir kr 84 000 med kr 2 000 per dag, mens innkrevd beløp er kr 94 000 (tilsvarer 47 dager, til og med 31.05.2026). Periode og beløp står slik både i DSB-søknaden og i TBRTs saksfremlegg av 26.06.2026. Innkrevingsbrevet av 03.06.2026 ble ikke lest av agenten.
-  - DSB viser i 2017 til frafallshjemmelen som § 39 «første ledd annet punktum». I prosjektets lovfil står setningen som tredje punktum i første ledd. Det er ikke undersøkt om loven er endret.
-  - TBRT oppgir kr 251 000 og kr 241 000 i Dronningens gate-saken (sum kr 492 000), mens DSB oppgir kr 491 000. Avviket står likt i alle tekstversjonene.
-  - Protokollen fra TBRTs representantskap 02.09.2016 nevner en klagesak om tvangsmulkt for Fjordgata 36 (sak 7/16). Den er ikke blant de fem sakene.
-- **Worktree-sjekk:** `ls .claude/worktrees/` etter kjøringen ga «No such file or directory». Mappen finnes ikke, og det ligger ingen `agent-*`-rester.
-- **Avvik fra «kun lese»:** agenten med rollen `revisor` lagret en arbeidskopi av sin egen tekst i sesjonens midlertidige scratchpad-mappe utenfor repoet. Ingen agent skrev i repoet.
-- **README.md:** vurdert, ikke endret. Ingen nye scripts, avhengigheter eller endret dataflyt; README lister ikke undermapper i `bakgrunn/brann/`.
-- **Docx:** ikke generert.
-
----
-
-### T166 `[x]` Gapanalyse — DSB-søknaden om frafall mot DSBs praksis
-
-**Prioritet:** Høy. Grunnlag for videre arbeid med søknaden til DSB om frafall av påløpt tvangsmulkt.
-
-**Formål:** Sammenligne søknaden til DSB med det DSB faktisk har krevd, spurt om og lagt vekt på i de fem frafallsakene som er screenet. Liste hvert gap med DSB-sitat, hva søknaden sier, og hvor alvorlig gapet er. Liste mulige grep uten å beslutte dem. Søknaden skal ikke endres i denne oppgaven.
-
-**Berørte filer:**
-- Leses: `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md`, `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/**/*_merged.txt`, `bakgrunn/brann/2026-10-08_dsb_frafall_screening/`, `historikk.md`
-- Ny: `bakgrunn/brann/2026-10-08_dsb_soknad_gapanalyse.md`
-
-**Kobling:**
-- T165 (screeningen som analysen bygger på)
-- T147 (delleveranse 1, DSB-søknaden)
-
-**Løsning (08.10.2026):**
-
-Opprettet `bakgrunn/brann/2026-10-08_dsb_soknad_gapanalyse.md`. Notatet er et internt arbeidsnotat, ikke en leveranse. Søknaden er ikke endret.
-
-- **Innhold:** ti gap (G1–G10) med alvorsgrad, hvert med DSBs praksis (ordrett sitat og kilde), hva søknaden sier, og hva gapet består i. Deretter en tabell med mulige grep (ikke besluttet), en liste over det som ikke er et gap, og usikkerheter.
-- **De fire tyngste gapene:** (1) DSB opplyste i Fossegrenda-saken at søknad skal fremmes gjennom TBRT og først behandles når alle avvik er rettet og tilsynssaken avsluttet, mens sprinkleravviket hos oss er åpent; (2) to hovedargumenter i søknaden er gyldighetsargumenter, og DSB prøver ikke gyldighet; (3) søknaden har ingen økonomisk dokumentasjon; (4) tomt bygg og forsinkelser hos andre organer er datert etter de innkrevde periodene.
-- **Sitatkontroll:** alle elleve blokksitater og fire korte vendinger er kontrollert maskinelt og funnet ordrette mot `_merged.txt`, med riktig side.
-- **Begrensninger:** analysen bygger på screeningrapportene og på egen lesing av søknaden og Fossegrenda-avgjørelsen. De øvrige avgjørelsene er bare kontrollert på de siterte stedene. DSBs interne rutine for frafallsaker er ikke mottatt.
-- **Agenter:** ingen brukt. Git og gh ikke brukt.
-- **README.md:** vurdert, ikke endret. **Docx:** ikke generert.
-
----
-
-### T167 `[x]` Omskriving av DSB-søknaden om frafall etter gapanalysen
-
-**Prioritet:** Høy. DSB-sporet håndteres før Namsfogden.
-
-**Formål:** Skrive ny versjon av søknaden til DSB om frafall av påløpt tvangsmulkt (kr 184 000, TBRT sak 24/1007), slik at den lukker gapene i gapanalysen så langt grunnlaget i repoet rekker. DSB spørres ikke på forhånd.
-
-**Føringer:**
-- Søknaden bygges opp etter DSBs egne vurderingsmomenter (avvikenes omfang og alvor, skyld, årsak til at pålegget ikke er oppfylt, hva eier har gjort for å redusere mulkten, økonomi), i DSBs rekkefølge.
-- Rettslig umulighet skrives som årsak utenfor eiers kontroll, ikke som ugyldighet.
-- Det skilles tydelig mellom forhold i mulktperiodene (01.03–26.05.2026) og forhold etter.
-- Inngangsvilkåret fra Fossegrenda-saken (alle avvik lukket, søknad via TBRT) møtes direkte i teksten.
-- Kort og ærlig historikk 2018–2024 tas inn.
-- Ny fil med ny dato. Versjonen av 06.10.2026 beholdes urørt.
-- Lovsitater kontrolleres mot filene i `bakgrunn/lovverk/`. Ingen docx.
-
-**Berørte filer:**
-- Leses: `leveranser/brann/dsb/2026-10-06_dsb_soknad_frafall_tvangsmulkt.md`, `bakgrunn/brann/2026-10-08_dsb_soknad_gapanalyse.md`, `historikk.md`, saksdokumenter i `bakgrunn/` og `bakgrunn/brann/`, `bakgrunn/lovverk/`
-- Ny: `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall_tvangsmulkt.md`
-- Nye: `bakgrunn/lovverk/pbl_20-1_tiltak_byggesaksbestemmelsene.md`, `bakgrunn/lovverk/pbl_20-2_soknadsplikt.md`
-- Lest: `bakgrunn/okonomi/*.csv`
-
-**Kobling:**
-- T166 (gapanalysen)
-- T165 (screeningen)
-- T147 (delleveranse 1, DSB-søknaden)
-
-**Estimat:** 6–10 minutter. Krever eksplisitt konfirmasjon før start.
-
-**Løsning (08.10.2026):**
-
-Ny versjon av søknaden er skrevet: `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall_tvangsmulkt.md`. Versjonen av 06.10.2026 er ikke rørt. Søknaden er ikke sendt.
-
-- **Oppbygging:** følger DSBs vurderingsmomenter: avvikenes omfang og alvor (punkt 5), årsak (6), skyld og hva eier har gjort for å begrense mulkten (7), TBRTs egen vurdering (8), økonomi (9), preventiv virkning (10). Eget punkt 2 møter inngangsvilkåret fra Fossegrenda-saken direkte. TBRT er satt som kopimottaker.
-- **Endret argumentasjon:** rettslig umulighet er skrevet som årsak utenfor eiers kontroll, ikke som ugyldighet. Punktet om at pålegget er oppfylt etter sitt innhold, med sitatet fra Sivilombudets uttalelse fra 2010, er tatt ut. DSB bes ikke lenger vente på Sivilombudet. Forhold etter mulktperioden (tomt bygg, forsinkelser hos andre organer) er skilt ut i eget underpunkt. Historikken 2018–2024 er tatt inn.
-- **Ny hjemmel:** søknadsplikten er forankret i plan- og bygningsloven § 20-2, jf. § 20-1 første ledd bokstav d, f og n. Versjonen av 06.10.2026 viste til §§ 29-4 og 31-2, som gjelder byggverkets plassering og krav ved tiltak på eksisterende byggverk, ikke søknadsplikten. §§ 20-1 og 20-2 er hentet verbatim fra lovdata.no med curl og lagret i `bakgrunn/lovverk/`.
-- **Rettet faktafeil:** tredje innkreving gjelder 15.04–31.05.2026 (47 dager, kr 94 000), ikke til 26.05.2026 som i forrige versjon. Kontrollert mot innkrevingsbrevet av 03.06.2026. Mulktperioden er dermed 01.03–31.05.2026, 92 dager, kr 184 000.
-- **Tatt inn fordi motparten vil bruke det:** vedtaket av 07.05.2025 gjengir at det fra selskapets side ble sagt i møtet 28.04.2025 at sprinkling var praktisk mulig innen 01.01.2026. Søknaden omtaler dette åpent i punkt 6.2.
-- **Sitatkontroll:** alle sitater i «» er kontrollert maskinelt mot kildefil (TBRTs brev 25.06.2026, lovfilene for brann- og eksplosjonsvernloven § 39, plan- og bygningsloven § 20-2 og forskrift om brannforebygging § 8, og Byantikvarens anbefaling).
-- **Åpne punkter som må avklares før sending:**
-  - Regnskapsfilene i `bakgrunn/okonomi/` gjelder morselskapet (kontoene viser aksjer i Kodeworks Eiendom AS, lån til datterselskapet og konsulentinntekter), ikke søkeren. Eneste tall som er brukt derfra, er lånet til datterselskapet (ca. kr 10,4 millioner per 08.10.2026). Vedlegg 24 (årsregnskap 2025 og saldobalanse for Kodeworks Eiendom AS) finnes ikke i repoet.
-  - Tre påstander i punkt 9 er ikke dokumentert i repoet og må bekreftes: at selskapet ikke har løpende driftsinntekter, at finansieringen av ombyggingen ikke er på plass, og at tilskuddene ikke kan brukes til mulkt.
-  - Forklaringen i punkt 6.2 på hvorfor anslaget fra april 2025 ikke holdt, bygger på prosjektets dokumenterte tidslinje. Den må bekreftes av prosjektleder.
-  - Vedleggsmappe er ikke satt sammen. Vedleggslisten har 27 punkter, flere nye.
-- **Agenter:** ingen brukt. Git og gh ikke brukt. WebFetch ikke brukt.
-- **README.md:** vurdert, ikke endret. **Docx:** ikke generert.
-
-**Revisjon samme dag (08.10.2026), etter tilbakemelding fra prosjektleder:**
-
-- **Regnskap:** filene i `bakgrunn/okonomi/` er byttet til rett selskap. Punkt 9 i søknaden er skrevet om med tall derfra per 08.10.2026: bokført egenkapital kr 100 000, bankinnskudd kr 705 655, lån i DNB kr 15 233 691, gjeld til morselskapet kr 10 603 122, renter på DNB-lånet hittil i år kr 831 546, leieinntekter ca. kr 1,7 millioner hittil i 2026 og ca. kr 2,6 millioner i 2025. Regnskapet viser at selskapet eier to eiendommer (Fjordgata 30 og Grønnegata 10). Punkt 3 og 9 er rettet etter det. Vedlegg 24 er endret til resultat- og balanserapporter.
-- **Tidslinje:** kontorprosjektet ble oppgitt høsten 2025, ikke i 2024. Kontrollert mot TBRTs brev av 06.01.2026 (viser til statusbrev datert 30.12.2025) og HRPs oppdragsbekreftelse for minilager datert 01.12.2025. Punkt 4.1, 4.2, 6.2 og 7 er rettet. Punkt 6.2 sier nå at anslaget fra april 2025 ble gitt med forbehold, gjaldt kontorombyggingen, og falt da de endelige entreprenørprisene kom.
-- **Avdekket feil i `historikk.md` (ikke rettet):** oppføringene «Høst 2024 (oktober)», «Medio desember 2024», «30.12.2024», «06.01.2025», «26.01.2025» og «Januar–februar 2025» om tilbud, forkastet kontorprosjekt, statusbrev, ny frist og forprosjekt minilager har feil årstall. Hendelsene skjedde ett år senere og står delvis dobbelt (06.01.2026 og 26.01.2026).
-- **Fortsatt åpent før sending:** tre setninger i punkt 9 bygger på antakelser og må bekreftes (at gjenværende leieinntekter kommer fra Grønnegata 10, at underskuddet i 2025 ble dekket med kr 1 167 173 fra morselskapet, at bankinnskuddet skal dekke drift fram til byggefinansiering). Vedleggsmappen er ikke satt sammen.
-- **Oppfølging (08.10.2026):** prosjektleder har bekreftet de tre setningene i punkt 9. Nytt kulepunkt om byggelån er lagt til i punkt 9. Årstallene i `historikk.md` er rettet: tre oppføringer flyttet fra 2024 til 2025, forprosjektet flyttet til 2026, og to dobbeltoppføringer (06.01.2025 og 26.01.2025) fjernet fordi de samme hendelsene står under 2026.
-- **Presisering (08.10.2026):** tidspunktene for entreprenørprisene er presisert i søknaden (punkt 4.2, 6.2 og 7) og i `historikk.md`: muntlige prisantydninger oktober–november 2025, skriftlig tilbud fra Astra Bygg & Entreprenør AS 16.12.2025. Kilde for datoen er e-post limt inn av prosjektleder i samtalen. E-posten og tilbudet er ikke lagret i repoet.
-- **Vedleggsmappe (08.10.2026):** opprettet `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall/` med `README.md` og 15 av 27 vedlegg. De 15 PDF-ene er kopiert uendret fra `leveranser/brann/2026-10-06_sivilombudet_klage/` og gitt nye numre etter vedleggslisten i søknaden. 12 vedlegg mangler som original og er listet i README med filnavn og henvisning til avskrift i repoet (01, 05, 06, 15, 16, 17, 18, 21, 22, 23, 24, 25). Statusbrevet til TBRT av 30.12.2025 finnes ikke i repoet. Hovedbrevet er ikke konvertert til PDF.
-- **Justeringer etter gjennomlesing (08.10.2026):** fet skrift fjernet fra brødteksten i søknaden (punkt 1–12). Setningen i punkt 2 om saker der DSB har ventet er presisert til å gjelde DSB sak 2024/8295. Punkt 6.2 har fått fire setninger om at fristen 28.02.2026 var åtte uker og at selskapet i telefonsamtalen 06.01.2026 sa den var for kort; det TBRT sa muntlig, er gjengitt som selskapets oppfatning.
-- **Nytt punkt 6.3 (08.10.2026):** «Hvorfor sprinkling uten ombygging ikke er en løsning» lagt inn i søknaden; tidligere 6.3 og 6.4 er nå 6.4 og 6.5. Tre grunner: bæringen i kjeller må forsterkes først, skjevheter (150–200 mm, tilstandsanalysen 2023) skal rettes opp, og 3.–5. etasje skal trolig plukkes ned. Nedplukkingen er etter prosjektleders opplysning ikke endelig bestemt, og teksten sier det. At fagfolk anbefaler nedplukking og at fundamenteringen forsterkes, bygger på prosjektleders opplysning. Prosjektleder har varslet flere argumenter til samme punkt.
-
-### T168 `[x]` Andre eInnsyn-bestilling — Oppdal-saken + dok05-vedlegg til 2016/566
-
-**Prioritet:** Middels. Supplerer screeningmaterialet for DSB-søknaden.
-
-**Formål:** Prosessere andre eInnsyn-bestilling fra DSB (bestilt 06.10.2026, mottatt 09.10.2026) som dekket to huller: DSB sak 2013/8073 Oppdal Skiheiser AS (helt ny sak) og 2016/566 doknr 5 (TBRTs brev 04.03.2016 med 18 vedlegg).
-
-**Berørte filer:**
-- Nye: `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/2013-8073_oppdal_skiheiser_rockoss_stolen/` (3 dok + vedlegg, 5 samlet-filer)
-- Nye: `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/2016-566_dronningens_gate_20_vaterlandsveita_3/dok05_2016-03-04_anmodning_om_frafall_av_ilagt_tvangsmulkt_tbrt/vedlegg_1-18/` (12 nye vedlegg + README)
-- Nye: 5 screeningrapporter i `bakgrunn/brann/2026-10-08_dsb_frafall_screening/2026-10-08_2013-8073_oppdal_rockoss_*.md` (en per rolle)
-- Oppdatert: `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/OVERSIKT.md` (ny seksjon «Andre bestilling»)
-- Oppdatert: `bakgrunn/brann/2026-10-08_dsb_frafall_screening/OVERSIKT.md` (Oppdal lagt til som 6. sak)
-
-**Kobling:**
-- T165 (screeningen)
-- T166 (gapanalysen)
-
-**Løsning (09.10.2026):**
-
-Alle 24 unike PDF-er fra andre bestilling konvertert med `pdftotext` + Read-verktøy, deretter sammenstilt som `_samlet.txt` (enklere format enn `_merged.txt` fra første bestilling — reader + pdftotext konkatenert, uten intelligent merging).
-
-- **Oppdal-saken:** Ny toppmappe `2013-8073_oppdal_skiheiser_rockoss_stolen/` med tre dok-undermapper (dok03 DSB-forespørsel 19.09.2013, dok04 TBRTs vurdering 23.10.2013, dok05 DSB-avgjørelse 13.01.2014). Vedlegg i undermapper for dok03 (Oppdal Bookings e-post 07.08.2013) og dok04 (39-siders saksdokumenter-TBRT-bulletin). Fem screeningrapporter skrevet for Oppdal (dsb-saksbehandler, partsrepresentant, djevelens-advokat, forvaltningsrett, revisor) etter samme mal som Trondheim-sakene; ikke sitatkontrollert maskinelt.
-- **Dronningens gate dok05:** Hoveddokumentet (TBRTs brev 04.03.2016, ref 13/200-46) var allerede lagret som vedlegg til dok08 i strukturen; ikke duplisert. Ny mappe `dok05_.../vedlegg_1-18/` med 12 av 18 vedlegg som samlet-filer (nr. 1, 2, 3, 4, 7, 9, 10, 11, 12, 13, 15, 16). Seks vedlegg (5, 6, 8, 14, 17, 18) er duplikater av eksisterende filer i dok01/bilag_1-45 eller dok08/vedlegg_1-9 og ligger kun der. README i dok05/ peker til kanonisk plassering.
-- **Nye funn fra Oppdal:** Oppdal-saken bekrefter at DSBs praksis er stabil siden 2014. Standardformuleringer «lovmessig, rimelig og nødvendig», «mulkten har fungert etter sin hensikt», «ervervelse av flere byggverk» har vært etablert praksis. To nye vinklinger som ga grunnlag for G11 og G12 i gapanalysen (se T169).
-- **Agenter:** ingen brukt (brukte Read-verktøyet direkte). **Git/gh:** ikke brukt. **WebFetch:** ikke brukt.
-
-### T169 `[x]` Revisjon av gapanalyse etter andre eInnsyn-bestilling + mindre tilleggsrevisjon av DSB-søknaden
-
-**Prioritet:** Middels. Følger av T168 og T167.
-
-**Formål:** Revidere gapanalysen (`bakgrunn/brann/2026-10-08_dsb_soknad_gapanalyse.md`) mot (1) ny søknadsversjon av 08.10.2026 og (2) utvidet screening med Oppdal. Deretter vurdere om noen av de gjenstående gapene krever endringer i søknaden.
-
-**Berørte filer:**
-- Oppdatert: `bakgrunn/brann/2026-10-08_dsb_soknad_gapanalyse.md`
-- Oppdatert: `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall_tvangsmulkt.md` (tre endringer, se løsningsnotat)
-
-**Kobling:**
-- T166 (gapanalysen)
-- T167 (søknaden)
-- T168 (nye kilder)
-
-**Løsning (09.10.2026):**
-
-- **Gapanalysen revidert:** De 10 opprinnelige gapene vurdert på nytt mot søknaden av 08.10.2026. Lukket: G2 (gyldighet), G3 (momentliste), G4 (økonomi), G5 (tidsfeil), G6 (historikk), G8 (motvirker/fungert). Redusert men åpne: G1 (inngangsvilkår), G7 (bero-beslutningen), G9 (næringsdrivende), G10 (tempo). To nye gap fra Oppdal-saken: G11 (DSBs «mulkten har fungert etter sin hensikt»-logikk ved delvis lukking), G12 («internkontroll ved ervervelse av flere byggverk»).
-- **Tre endringer i søknaden:**
-  1. Kap. 3 (G9+G12): tilføyd setning om kontinuerlig brannteknisk rådgivning (TekØk, HRP, Autronica) og etablert internkontroll for begge eiendommer. Preempter DSBs standardformulering om profesjonelle eiendomsforvaltere.
-  2. Kap. 10 (G11): utvidet 72-dager-avstanden mellom mulktoppstart og rammesøknad med konkret oppsplitting (bæreundersøkelser, Byantikvarens avslag, omprosjektering).
-  3. Kap. 9: fjernet oppramsing av tilskuddsbeløpene (750K+500K+100K+900K) og matematiske sammenligning. Erstattet med «Eksterne vurderinger»-bullet som nevner tilsagn uten konkrete beløp, rammer det som vurderingsorganer anser prosjektet realistisk, og presiserer at midlene er øremerket og at selskapet må skrape sammen gjenstående finansiering. Vedlegg 23 (tilsagnsbrev) fjernet fra pakka av samme grunn (risikerer å brukes mot søker). Vedlegg 24–27 renummerert til 23–26.
-- **Åpne grep som ikke er utført:** G1 (bero-beredskap-brev hvis DSB utsetter), G7 (ytterligere omskriving av kap. 8 kan dempe risiko mot Fossegrenda-type angrep), G10 (dobbeltsignalet i kap. 12 beholdt bevisst). Disse er beskrevet i gapanalysen men ikke besluttet som tekstendringer.
-- **Agenter:** ingen brukt. **Git/gh:** ikke brukt. **WebFetch:** ikke brukt.
-
-### T170 `[x]` Sammenstilling av DSB-søknadspakka (vedleggsmappe + PDF)
-
-**Prioritet:** Høy. Søknaden kan ikke sendes før vedleggsmappa er komplett.
-
-**Formål:** Ferdigstille `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall/` med alle 26 vedlegg og hovedbrevet som PDF.
-
-**Berørte filer:**
-- Oppdatert: `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall/README.md`
-- Nye PDF-er i mappen: 00_brev (sammenstilt), 01 tilsynsrapport (original), 05 statusbrev-korrespondanse (avskrift + Rapport 2025 original), 06 redegjørelse/status (avskrift), 15 rammesøknad-sammendrag (fire PDF-er flettet), 16 byggesak foreløpig tilbakemelding (original), 17 Byantikvaren uttalelse (original), 18 Riksantikvaren svar (avskrift), 21 Autronica (original), 22 Tensio (original), 23 regnskap (produsert av prosjektleder manuelt), 24 Intrum konkursvarsel (original)
-- Ny: `bakgrunn/2025-12-30_fjordgata_30_rapport_2025.md` (transkribert fra PDF)
-- Fjernet fra pakka: Vedlegg 23 opprinnelig (tilsagnsbrev) — se T169
-
-**Kobling:**
-- T167 (søknaden)
-- T169 (gap-oppdaterte søknad)
-
-**Løsning (09.10.2026):**
-
-Fra 15 av 27 vedlegg ved dagens start til 26 av 26 ved dagens slutt. Hovedbrev PDF generert med pandoc + xelatex (9 sider) og plassert som `00_brev_dsb_soknad_frafall.pdf`.
-
-- **Originaler lagt til (7):** 01 TBRT tilsynsrapport, 15 rammesøknad-sammendrag (fire PDF-er flettet med pdfunite: F-02 Følgebrev + D-01 Situasjonskart + D-02 Situasjonsplan + B-01 Dispensasjonssøknad — kuratert for å ikke overvelde DSB; fagnotater, tegninger og admindokumenter droppet), 16 byggesak foreløpig tilbakemelding, 17 Byantikvaren uttalelse, 21 Autronica årskontroll, 22 Tensio DLE-tilsyn, 24 Intrum konkursvarsel.
-- **Avskrifter lagt til (3):** 05 statusbrev-korrespondanse (HRP-notat + Rapport 2025 original + TBRT svar — selve statusbrevet av 30.12.2025 mangler fortsatt), 06 redegjørelse/status 26.-27.02.2026 (begge våre e-poster/notater), 18 Riksantikvarens svar (e-post). Begrunnelse: e-post og intern korrespondanse der original ikke er kritisk som bevis.
-- **Manuelt levert av prosjektleder:** 23 Resultat- og balanserapport 2024–2026 — prosjektleder genererte PDF-en fra regnskapssystemet selv (mitt påbegynte Python-script `scripts/format_regnskap_pdf.py` slettet).
-- **Rapport 2025:** Original PDF først transkribert til `bakgrunn/2025-12-30_fjordgata_30_rapport_2025.md`, deretter brukt i vedlegg 05 som flettet PDF.
-- **Fjernet fra pakka:** Vedlegg 23 (tilsagnsbrev KMF/BYA/UNI/Enova) fjernet (se T169). Vedleggsnummer 24–27 renummerert til 23–26.
-- **Åpne punkter før sending:** Statusbrevet 30.12.2025 må finnes fra e-postklient og flettes inn i vedlegg 05. Tallene i kap. 9 er låst til 08.10.2026; må sjekkes mot nye regnskapsrapporter hvis sendedato skrives senere. E-poststørrelse må kontrolleres før sending (pakka er ~5-6 MB).
-- **Agenter:** ingen brukt. **Git/gh:** ikke brukt. **WebFetch:** ikke brukt. **Docx:** ikke generert.
-
----
-
-### T171 `[x]` Kjøre iterativ dypdykksprompt for strategi mot tvangsmulkt
-
-**Prioritet:** Lav til middels — ikke en akutt leveranse, men et verktøy som skal brukes når det er rom for en lengre analyse-økt (2–4 timer).
-
-**Formål:** Produsere en grundig strategianalyse (2 000–4 000 linjer) som dekker alle lovlige måter å unngå, redusere eller forsinke TBRTs tvangsmulkt på — formelle rettsmidler, prosessuelle forsinkelser, selskapsrettslige grep, mediestrategi og kreative/ukonvensjonelle manøvre. Leveransen skal være operasjonell for en jurist eller strategirådgiver, ikke et sammendrag til styremøte.
-
-**Hvordan tasken kjøres:**
-1. Åpne `bakgrunn/2026-10-11_prompt_strategi_tvangsmulkt_dypdykk.md`.
-2. Kopiér innholdet av kodeblokken (hele oppdragsteksten mellom tre bakoverapostrofer).
-3. Lim inn i en ny Claude Code-chat (eller den chaten du vil bruke) og send.
-4. Prompten styrer resten: faktaark → iterasjoner → review → stopp når tid er ute. Du trenger ikke følge med underveis; kom tilbake etter ca. 180 minutter og les `rapport_final.md` i den opprettede iterasjonsmappen.
-
-**Konfigurerbart i prompten:**
-- Tidsbudsjett (default 180 minutter; kan overstyres ved å si «budsjett N minutter» ved start, minimum 90).
-- Faktaark-gating (default: ingen venting; kan legges til «vis faktaark og vent 2 minutter før første iterasjon» hvis manuell korrigering av fakta er ønsket før agentene starter).
-
-**Berørte filer:**
-- Ny: `bakgrunn/2026-10-11_prompt_strategi_tvangsmulkt_dypdykk.md` (selve prompten)
-- Ved kjøring opprettes: `bakgrunn/brann/strategi_tvangsmulkt_<ISO-dato>/` med faktaark, iterasjons- og review-filer, logg og rapport_final.md
-
-**Kobling:**
-- Underliggende sak: tvangsmulkt- og brannsaken i `bakgrunn/brann/` (T161–T170)
-- Bakgrunn for promptens utforming: første forsøk 11.10.2026 produserte en tynn og delvis feilaktig rapport; prompten er resultatet av iterativ feilsøking av hvorfor forsøket sviktet. Modellvalg (Sonnet for agenter, Opus for orkestrator), tidsramme-logikk og iterasjonsmekanikk er bygget inn i prompten.
-
-**Løsning (11.10.2026):** Kjørt med 180 min default-budsjett og ingen faktaark-gating. Tre iterasjoner gjennomført (full iter 01 + målrettede iter 02 og iter 03). Resultater:
-- `bakgrunn/brann/strategi_tvangsmulkt_2026-10-11/rapport_final.md` (3239 linjer)
-- Fem agent-rapporter per iterasjon bevart i sine fulle versjoner
-- Faktaark med 4 korreksjoner mot opprinnelig samlet strategianalyse (eierandel 85,79 %, skatteloven § 13-2, dekningsloven § 9-6, straffeloven kap. 31)
-- 16 nye lovkildefiler i `bakgrunn/lovverk/`
-- Review 01 og Review 02 bevart som arbeidsnotater
-- Logg og iterasjon-filer bevart
-- Sivilombudet 2023/2570 verifisert verbatim (var UKJENT i samlet strategianalyse)
-- Statsforvalter-sporet operasjonalisert med 500+ ord brevutkast (etter brukerflag mellom iter 01 og iter 02)
-- Åpen svakhet: Agent 1 iter 03 traff 32k-token-maks før rapporten var skrevet (lovfiler ble likevel verifisert); full begjæringsutkast for midlertidig forføyning er ikke levert og må enten utarbeides av advokat eller være gjenstand for ny agent-kjøring. Agent-oppdrag bør i framtiden deles i smalere kjøringer slik at én agent ikke får både omfattende verifikasjonsarbeid og store skriveoppgaver.
-
-### T172 `[x]` Fisjon av KodeWorks Eiendom AS — iterativ analyse av juridisk prosedyre, praktisk plan og timing
-
-**Løsningsnotat (14.10.2026):** T172-prosessen gjennomført i 10 faser med fem agenter + djevelens advokat + lovfil-verifisering. Resultatet er `bakgrunn/fisjon/rapport_final.md` — konsolidert fisjonsplan med vedtatt struktur og tidsplan. Hovedbeslutninger forankret i rapporten:
-
-- Struktur: mellomholding med KWE som holdingselskap under KodeWorks AS, FG30 og GG10 som datterselskaper. Alt A (dagens direkte-trippel) og alt B forkastet; alt C (mellomholding) valgt.
-- Mekanisme: tre steg. Steg 0 — pre-fisjons-stiftelse av FG30 med tre aksjonærer (KodeWorks AS ca. 97 %, Brandsegg ca. 2 %, Lagmannssveen ca. 1 % — foreløpig estimat). Steg 1 — standard fisjon KWE → FG30 (eksisterende) + GG10 (nystiftet) etter aksjeloven kap. 14 med skattemessig kontinuitet etter sktl. kap. 11 og dokumentavgift-fritak etter stortingsvedtaket § 2 bokstav k. Steg 2 — aksjeinnskudd fra KodeWorks AS til KWE etter aksjeloven kap. 10.
-- Begrunnelse pre-fisjons-stiftelse: unngår gevinstbeskatning for B/LM som ellers ville oppstått ved tingsinnskudd av egenprodusert immateriell verdi med inngangsverdi 0. B/LM tegner aksjer til pålydende i tomt selskap — markedsverdi = pålydende = ingen fordel.
-- DNB-lån fordelt 50/50 mellom FG30 og GG10 (ca. 8,03 MNOK hver).
-- Konsernlånet KodeWorks AS → KWE (10,6 MNOK) forblir uendret i KWE.
-- MVA 100 % dekning via tilbakegående avgiftsoppgjør etter mval. § 8-6 ved FG30s MVA-registrering Q2 2027.
-- Tidsmål: alt Brreg-registrert innen 31.12.2026.
-
-Fem nye lovfiler lastet ned i fase 10: `mval_9-3_overforing_rett_plikt_justering.md`, `mval_9-5_beregning_justeringsbelop.md`, `mval_9-7_tilbakeforing.md`, `asl_13-14_kreditorvarsel.md`, `sktl_14-6_framforbart_underskudd.md`. Nedlastings-script: `scripts/download_lovparagraf.py`. Bold-fjerning i brødtekst: `scripts/remove_bold_bodytext.py`. Unwrap: `scripts/unwrap_markdown.py`.
-
-Oppfølgingstasks for gjennomføring: T174–T183.
-
-**Berørte filer:**
-
-- `bakgrunn/fisjon/rapport_final.md` (hovedleveranse)
-- `bakgrunn/fisjon/mva_regnskapsanalyse.md`, `mva_justering_dypanalyse.md`, agent-filer, iterasjons-filer, review-filer, logg.md
-- `bakgrunn/lovverk/mval_9-3_*.md`, `mval_9-5_*.md`, `mval_9-7_*.md`, `asl_13-14_*.md`, `sktl_14-6_*.md`
-- `scripts/download_lovparagraf.py`, `scripts/remove_bold_bodytext.py`, `scripts/unwrap_markdown.py`
-- `leveranser/2026-10-13_epost_varder_fisjonsplan.md`
-
-**Opprinnelig taskbeskrivelse (bevart for historikk):**
-
-**Prioritet:** Middels. Analyse-task — ikke selve gjennomføringen. Resultatet skal gi grunnlag for beslutning om fisjonen skal igangsettes nå, utsettes til etter DSB/Sivilombudet, eller vente til etter bero-slutt 01.01.2027.
-
-**Formål:** Utrede om, hvordan og når KodeWorks Eiendom AS skal fisjoneres i tre selskaper: **Fjordgata 30 AS**, **Grønnegata 10 AS** og **KodeWorks Eiendom AS** (fortsettende). Fisjonen tjener MVA-driftsmodellen (dokumentert i CLAUDE.md og `forretningsplan/`), strukturell adskillelse av eiendomsmasse og driftsselskap, mulig vern av Fjordgata 30 mot inndriving fra TBRT/Intrum innenfor lovens rammer, og forenkler framtidig bank- og tilskuddsstruktur.
-
-**Scope-grenser:**
-
-- Analyse-only. Ingen kontakt med regnskapsfører, advokat, bank eller tilskuddsgivere som ledd i denne tasken.
-- Fisjonsstruktur er låst til tre selskaper (ikke flere, ikke færre).
-- Lovfil-nedlasting (verbatim verifisering mot Lovdata til `bakgrunn/lovverk/`) gjøres i **fase 10, etter at analysen er ferdig** — ikke før. Agentene leser lov underveis via Lovdata/WebSearch og noterer kildehenvisninger, men paragrafverifikasjon og nedlasting skjer samlet mot slutten.
-
-**Spørsmål som skal besvares:**
-
-1. Juridisk prosedyre for fisjon steg for steg (aksjeloven kap. 14, varslingsfrister, generalforsamling, revisor, Brreg, skatt, dokumentavgift).
-2. Hvor plasseres påløpt tvangsmulkt (kr 184 000) i fisjonsplanen — mulighetsrom og konsekvenser.
-3. Hvor plasseres løpende tvangsmulkt (nå i bero) og pålegget om brannsikring.
-4. Dekningslovens omstøtelsesregler — konkret risikovurdering for denne saken (pågående inndriving, Intrum-konkursvarsel, bero-beslutning).
-5. Kreditorperiodens håndtering: TBRT, Intrum, bank, tilskuddsgivere — hva de kan gjøre, og hva vi kan gjøre.
-6. Samtykkekrav fra KMF, BYA, UNI, Enova — vurdert mot innholdet i hvert tilsagnsbrev.
-7. Bank og pant: hva kreves hvis Fjordgata 30 er pantsatt.
-8. Byggesak BYGG-26/81377: overføring av rammesøknad og ansvarsrett ved fisjon.
-9. Dokumentavgift og skattemessig kontinuitet — vilkår og konsekvenser.
-10. Varsling av TBRT i tråd med bero-brevet 25.06.2026 — timing og innhold.
-11. Timing-scenarier: gjennomfør nå, vent til DSB/Sivilombudet, vent til etter bero-slutt 01.01.2027. Fordeler/ulemper for hver.
-
-**Iterasjonsstruktur:**
-
-```
-Fase 1 — Første analyse-runde (parallelt)
-  Fire agenter kjøres i parallell. Hver skriver kun til egen fil.
-
-Fase 2 — Hovedsesjon merger og reviewer
-  Les alle fire v1-filer. Skriv iterasjon_01_merged.md og review_01.md
-  (hull, motsigelser, interaksjoner, nye spørsmål).
-  Leverer til bruker.
-
-Fase 3 — Bruker gir tilbakemelding
-  Avklaringer, nye retninger, scope-justeringer. STOPP og vent.
-
-Fase 4 — Målrettet andre iterasjon (parallelt)
-  Hver agent får sin v1-fil, review_01, og brukers input. Produserer
-  agent_0N_v2.md.
-
-Fase 5 — Hovedsesjon merge 2
-  iterasjon_02_merged.md og review_02.md. Leverer til bruker.
-
-Fase 6 — Bruker gir ok eller flere innspill
-  STOPP og vent. Eventuell tredje runde av Agent 1–4 hvis bruker ber om det.
-
-Fase 7 — Djevelens advokat (sekvensiell)
-  Agent 5 får hele iterasjon_02_merged som input. Angriper fra tre
-  perspektiver: TBRT som tilsynsmyndighet, Intrum som kreditor i
-  kreditorperioden, hypotetisk bostyrer med omstøtelsesvinkel.
-  Skriver agent_05_djevelen.md med minst 10 angrepspunkter + motstrategi
-  for hver.
-
-Fase 8 — Hovedsesjon syntese
-  rapport_final.md: juridisk prosedyre, praktisk plan,
-  tvangsmulkt-håndtering i fisjonsplanen, finans/tilskudd/bank/byggesak,
-  djevelens angrepspunkter med motstrategier, timing-scenarier og
-  anbefaling.
-
-Fase 9 — Bruker godkjenner rapport_final
-  STOPP og vent. Eventuelle rettelser.
-
-Fase 10 — Lovfil-nedlasting
-  Alle paragrafer rapport_final refererer til, lastes ned verbatim fra
-  Lovdata til bakgrunn/lovverk/. Rapporten verifiseres mot nedlastet
-  tekst og rettes der parafraser avviker.
-```
-
-**Agent-definisjoner:**
-
-Alle agenter kjøres som `general-purpose` (eller `Explore` for ren lesing) **uten `isolation: "worktree"`**. Hver agent skriver kun til egen fil og skal ikke røre andres filer. Unntak: Agent 1 får skrive nye lovfiler til `bakgrunn/lovverk/` i fase 10, ikke før.
-
-| Agent | Rolle | Personlighet | Output | Token-ramme |
-|---|---|---|---|---|
-| 1 — Fisjonsjurist | Norsk selskapsrett, aksjeloven kap. 14, dekningsloven, skatteloven, dokumentavgiftsloven | Metodisk, lovteksttro. Tar aldri snarveier mot lovsitater. | `agent_01_fisjonsjurist_v1.md` / `_v2.md` | 40k input + 15k output per iterasjon |
-| 2 — Prosjektleder | Praktisk gjennomføring: regnskapsfører, revisor, selskapsadvokat, Brreg, Skatteetaten, tinglysing. Tidslinjer, kostnader, aktører. | Operativ, konkret, tenker i tidslinjer og involverte parter. | `agent_02_prosjektleder_v1.md` / `_v2.md` | 25k input + 12k output per iterasjon |
-| 3 — Tvangsmulkt-strateg | Hvordan fisjon påvirker tvangsmulkt-saken konkret. Hvor krav sitter, hvordan bero påvirkes, hvordan TBRT skal varsles. | Analytisk med laserfokus på én ting: hva skjer med mulkten. | `agent_03_tvangsmulkt_v1.md` / `_v2.md` | 30k input + 15k output per iterasjon |
-| 4 — Finans- og tilskuddsanalyst | Tilsagnsbrev fra KMF, BYA, UNI, Enova. Bank, pant, kreditt. Byggesak-overføring (ansvarsrett, rammesøknad). | Detaljert. Leser avtaler med lupe. Finner klausuler om endring på eiersiden. | `agent_04_finans_tilskudd_v1.md` / `_v2.md` | 25k input + 12k output per iterasjon |
-| 5 — Djevelens advokat (tre hatter) | Angriper fisjonen fra tre perspektiver sekvensielt i samme dokument: (a) TBRT som tilsynsmyndighet, (b) Intrum/kreditor, (c) hypotetisk bostyrer. | Aggressivt kritisk. Finner angrepspunkter som hovedsesjonen vil overse. Krasjer perspektivene mot hverandre for å finne de sterkeste punktene. | `agent_05_djevelen.md` | 40k input + 15k output |
-
-**Mappestruktur:**
-
-```
-bakgrunn/fisjon_<ISO-dato>/
-├── agent_01_fisjonsjurist_v1.md
-├── agent_02_prosjektleder_v1.md
-├── agent_03_tvangsmulkt_v1.md
-├── agent_04_finans_tilskudd_v1.md
-├── iterasjon_01_merged.md
-├── review_01.md
-├── agent_01_fisjonsjurist_v2.md
-├── agent_02_prosjektleder_v2.md
-├── agent_03_tvangsmulkt_v2.md
-├── agent_04_finans_tilskudd_v2.md
-├── iterasjon_02_merged.md
-├── review_02.md
-├── agent_05_djevelen.md
-├── logg.md                     ← kort tidslogg og modellvalg per agent-kjøring
-└── rapport_final.md
-```
-
-**Brukerinvolveringspunkter:**
-
-- Etter fase 2 (merge 1 + review 1)
-- Etter fase 5 (merge 2 + review 2)
-- Etter fase 8 (rapport_final v1)
-
-Mellom brukerinvolveringspunkter kjører hovedsesjonen kontinuerlig. Hovedsesjonen stopper kun ved disse punktene og venter på eksplisitt beskjed fra bruker før den fortsetter.
-
-**Rapport_final.md skal inneholde:**
-
-1. Sammendrag (0,5 side)
-2. Juridisk prosedyre steg for steg
-3. Praktisk gjennomføringsplan med aktører og tidslinje
-4. Håndtering av tvangsmulkt i fisjonsplanen (hvor krav plasseres, hvordan)
-5. Konsekvenser for tilskudd, bank, byggesak
-6. Djevelens angrepspunkter med motstrategi for hver
-7. Dekningslov-risiko (omstøtelse) — konkret for denne saken, ikke generelt
-8. Varsling av TBRT — timing og innhold
-9. Timing-scenarier (tre scenarier: nå / etter DSB-svar / etter 01.01.2027) med fordeler og ulemper
-10. Anbefaling om timing
-11. Åpne spørsmål som krever ekstern juridisk eller forretningsmessig avklaring (advokat, revisor, bank)
-
-**Operasjonelle regler for hovedsesjonen:**
-
-- Agentene startes **uten `isolation: "worktree"`**. CLAUDE.md regelen gjelder.
-- Agentene får i sin prompt beskjed om å kun skrive til egen fil og ikke endre andre filer i prosjektet. Lovfil-nedlasting er fase 10, ikke før.
-- Agenter som leser lov underveis bruker Lovdata eller WebSearch og noterer kildehenvisninger. Verbatim-sitater **unngås i fase 1–8**; der referanse er nødvendig, bruk «aksjeloven kap. 14» og lignende uten paragrafnummer, eller marker [verifiseres i fase 10].
-- Hovedsesjonen sjekker etter hver agent-kjøring med `ls .claude/worktrees/` at det ikke ligger igjen `agent-*`-mapper. Logg resultat i `logg.md`.
-- Mellom brukerpunktene skal hovedsesjonen ikke pause unødvendig. Beveger seg kontinuerlig fra fase til fase.
-- Hvis en agent treffer kontekst-maks, deles oppgaven og re-kjøres smalere. Observert feil i T171 skal unngås.
-
-**Kjør-prompt for ny chat:**
-
-Enten (a) referer til denne tasken: *«Utfør T172 i TASKS.md. Les CLAUDE.md og historikk.md først. Opprett mappen `bakgrunn/fisjon_$(dato)/` og start Fase 1.»* — eller (b) bruk den detaljerte copy-paste-blokken fra chat 12.10.2026 som inneholder samme oppdragstekst.
-
-**Berørte filer (opprettes under kjøring):**
-
-- Ny mappe: `bakgrunn/fisjon_<ISO-dato>/`
-- Nye filer i mappen etter struktur over
-- I fase 10: nye lovfiler i `bakgrunn/lovverk/` (aksjeloven kap. 14-paragrafer, dekningslov-paragrafer, skattelov-paragrafer om fisjon, dokumentavgiftslov)
-- Oppdateres etter fullført task: `TASKS.md` (status + løsningsnotat), `historikk.md`
-
-**Kobling:** MVA-driftsmodellen (CLAUDE.md og `forretningsplan/fg30_vurderinger_mva.md`), tvangsmulkt-sporet (T147, T161–T171).
-
-**Estimat:** ~250k tokens agent-arbeid + hovedsesjonens kontekst. Aktiv arbeidstid 60–75 min hovedsesjon + 15–30 min brukertid fordelt på tre punkter. Lovfil-nedlasting (fase 10) ca. 30 min.
-
-### T173 `[x]` Strukturvurdering — tre alternativer for konsernoppsett etter fisjon
-
-**Løsningsnotat (14.10.2026):** Analysen ble innlemmet i T172 fase 7-utvidelsen og dokumentert i `bakgrunn/fisjon/struktur_alternativer_T173.md`. Konklusjon: Alt C (mellomholdingstruktur med KWE som holdingselskap, FG30 og GG10 som datterselskaper) er valgt. Begrunnelse i rapport_final.md: alt A ga «tom skalk» i fortsettende KWE (bokført EK –10,5 MNOK) som ville svekket dekningsgrunnlaget for konsernlånet; alt B gjorde KWE borte som rettssubjekt og brøt partsstatus i DSB/Sivilombud/tvangsmulkt-sakene. Alt C ivaretar partsstatus hos KWE, holder konsernlånet (10,6 MNOK) der det er, og gir dekningsgrunnlag via aksjer i FG30 og GG10. Mekanisme: standard fisjon (sktl. kap. 11) etterfulgt av aksjeinnskudd fra KodeWorks AS til KWE etter aksjeloven kap. 10 med fritaksmetoden i sktl. § 2-38. Dokumentavgift-fritak gjennom fisjonstrinnet (stortingsvedtaket § 2 bokstav k). Konserninternoverdragelse etter sktl. § 11-21 forkastet fordi den hjemmelen ikke er listet i dokumentavgift-fritaket.
-
-**Berørte filer:** `bakgrunn/fisjon/struktur_alternativer_T173.md`, `bakgrunn/fisjon/rapport_final.md`.
-
-**Opprinnelig taskbeskrivelse (bevart for historikk):**
-
-**Prioritet:** Høy. Må besvares før fisjonsplanen ferdigstilles. Interagerer direkte med Agent 1s dekningslov- og styreansvarsvurdering, Agent 3s plassering av tvangsmulkt-dekning, Agent 4s åpningsbalanser og tilskuddsoverføring, og med konsernlånet (10,6 MNOK) som brukeren vil beholde.
-
-**Formål:** Vurdere hvilken konsernstruktur som er best etter at eiendomsmassen i KodeWorks Eiendom AS (KWE) deles i Fjordgata 30 AS (FG30 AS) og Grønnegata 10 AS (GG10 AS). Tre alternativer skal analyseres:
-
-- **Alt A — Trippel-utfisjonering under KodeWorks AS (dagens plan):** FG30 AS + GG10 AS + fortsettende KWE som holding, alle tre direkte eid av KodeWorks AS.
-- **Alt B — Dobbel fisjon under KodeWorks AS:** KWE opphører; FG30 AS og GG10 AS blir eneste nye enheter direkte eid av KodeWorks AS. Vurder konsekvens for partsstatus i DSB/Sivilombud/tvangsmulkt-sakene.
-- **Alt C — FG30 AS og GG10 AS som datterselskaper av KWE:** KWE forblir som mellomholding under KodeWorks AS, med FG30 AS og GG10 AS som heleide datterselskaper. Lånet KW→KWE kan videreføres uendret og evt. videreformidles til FG30 AS. **Vurder hvilken skatterettslig mekanisme som er mulig (fisjon-fusjon, konserninternoverdragelse etter sktl. § 11-2, fisjon + etterfølgende tingsinnskudd av aksjer, eller annet).** Må kunne gjennomføres uten å utløse skatt eller dokumentavgift.
-
-**Spørsmål som skal besvares for hver struktur:**
-
-1. Skatterettslig gjennomførbarhet uten realisasjonsskatt (sktl. kap. 11).
-2. Dokumentavgift ved hjemmelsoverganger (fritak eller 2,5 %).
-3. MVA-konsekvenser (justeringsregler mval. kap. 9, tidsrekkefølge registrering).
-4. Konsernlån KW→KWE (10,6 MNOK) — hvor plasseres det og hvordan betjenes det?
-5. Tilskuddsoverføring (KMF, BYA, UNI, Enova) — enklere eller vanskeligere?
-6. Partsstatus i pågående saker (DSB, Sivilombudet, Intrum, TBRT).
-7. Omstøtelsesrisiko etter dekningsloven kap. 5.
-8. Operativ kompleksitet (dokumenter, Brreg-prosess, revisor-attestasjon).
-9. Framtidige søknader og bankfinansiering.
-10. Konsekvens for Brandsegg/Lagmannssveen-emisjonen i FG30 AS.
-
-**Scope-grenser:**
-
-- Analyse-only.
-- Lovreferanser merkes [verifiseres fase 10] med unntak av mval. kap. 9 som allerede er lastet.
-- Må koordineres med Varder AS (revisor) senere — men ingen kontakt tas fra denne tasken.
-
-**Berørte filer:**
-
-- Egen analyse-fil: `bakgrunn/fisjon_<ISO-dato>/struktur_alternativer_T173.md`
-- Berører: alle fase 4-leveranser i `bakgrunn/fisjon/`
-- Oppdateres etter fullført task: `TASKS.md`, `historikk.md`
-
-**Kobling:** T172 (fisjonsanalyse), MVA-driftsmodellen, konsernlåns-restrukturering, tingsinnskudd fra nye aksjonærer.
-
-**Estimat:** ~30–45 min agent-arbeid + hovedsesjonens vurdering. Kan gjøres som egen Agent-kjøring eller som del av fase 7-utvidelsen i T172.
 
 ---
 
@@ -4055,373 +2288,6 @@ Enten (a) referer til denne tasken: *«Utfør T172 i TASKS.md. Les CLAUDE.md og 
 
 ---
 
-### T184 `[x]` Repository-restrukturering – nivå 1 (rydding) + nivå 2 (sak-indekser)
-
-**Formål:** Rydde `bakgrunn/`-rotet som er vokst til 100+ flate filer, og innføre sak-indekser for de to krysserssakene som er mest spredt i repoet (tvangsmulkt og kjeller-/Riksantikvar).
-
-**Diagnose:**
-
-1. `bakgrunn/` har 100+ flate filer på toppnivå med dato-prefix som eneste strukturering. Flere domener er allerede subfoldere (`brann/`, `enova/`, `mva/`, `lovverk/`, `stotte/`, `okonomi/`, `fisjon_2026-10-12/`), men mange domener har aldri blitt plukket ut.
-2. 22 TBRT/TekØk-filer 2018-01 til 2022-03 (purringer, aksept-brev, tilsynsrapporter) ligger løst og dominerer katalogbildet. CLAUDE.md flagget dette eksplisitt.
-3. 12 eiendomsdokumenter 2013–2015 (matrikkel, prospekt, kjøpekontrakt) er lavverdi for daglig arbeid men blander seg inn blant alt annet.
-4. Pågående "saker" ligger spredt. Tvangsmulktsaken har deler i `bakgrunn/brann/`, `leveranser/brann/`, `bakgrunn/okonomi/`, og flere flate 2026-filer i `bakgrunn/` – 50+ filer totalt uten én inngang.
-5. Kjeller-/Riksantikvaren-saken krysser 3 domener (kulturminne + brann-byggefase + konstruksjon) uten fellesmappe.
-6. `bakgrunn/fisjon/` bruker avvikende navnekonvensjon (dato i mappenavn).
-7. Detritus på rot: `notes.md` (0 B) + 3 `*_tmp.html`-filer uten åpenbar funksjon.
-
-**Nivå 1 – rydding:**
-
-A. Opprett `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` og flytt 22 TBRT/TekØk-filer 2018-01 til 2022-03: tilsynsrapporter, purringer, tiltaksplanakseptbrev, TekØk-skjema 2018-09, 2020-tiltaksplan status A/B, etterkontroll 2022-03.
-B. Opprett `bakgrunn/eiendom/` og flytt 12 historiske eiendomsdokumenter 2013–2015: kommuneplanens arealdel, IK-kontroll Trondheim Båtforening, matrikkel-utskrifter, grunnbok, budskjema, akseptbrev, kjøpekontrakt, prospekt/salgsoppgave, situasjonskart, skattetakst.
-C. Omdøp `bakgrunn/fisjon/` → `bakgrunn/fisjon/` for å følge konvensjonen om dato bare i filnavn, ikke mappenavn.
-D. Flagg detritus-filer på rot (`notes.md` 0 B, `belvl_kap5_tmp.html`, `fvl_kap5_tmp.html`, `fvl28_tmp.html`) til brukeren – disse er mistenkt dødt materiale, men rm-regelen krever eksplisitt tillatelse for sletting av filer AI ikke selv har opprettet. Flytting/sletting overlates til bruker.
-
-**Nivå 2 – sak-indekser:**
-
-E. Opprett `saker/` på rotnivå.
-F. `saker/tvangsmulkt/OVERSIKT.md` – indeksfil som samler tråden fra TBRT 2022-vedtak via klage, klageorgan, Sivilombudet og DSB-søknad til Intrum-saken i 2026. Komplett filpekerliste på tvers av `bakgrunn/brann/`, `bakgrunn/`-rot, `leveranser/brann/`, `bakgrunn/okonomi/kw(e)`, pluss relevante lovkilder i `bakgrunn/lovverk/`. Ingen filer dupliseres; indeksen peker.
-G. `saker/kjeller-ra/OVERSIKT.md` – samler kjellerarbeid/Riksantikvar-dialog som krysser kulturminne + brann-byggefase + konstruksjon. Peker inn i `bakgrunn/`-rot og `leveranser/`.
-
-**Referanseoppdateringer:**
-
-- `historikk.md`: oppdater fotnote-referanser til flyttede eiendom- og TBRT-filer (8 eiendom, 8+ TBRT).
-- `TASKS.md` og `ARCHIVE.md`: oppdater referanser til flyttede filer og til `fisjon_2026-10-12` → `fisjon`.
-- `bakgrunn/fisjon/*` (etter omdøping): oppdater interne self-referanser som peker til gammelt mappenavn.
-- `docs/mappestruktur.md`: reflekter ny struktur, saker/-mappen og at TBRT-historikken er samlet.
-- Note i `docs/mappestruktur.md` om "eldre TBRT-korrespondanse fortsatt ligger løst" fjernes – vil ikke lenger stemme.
-
-**Hva som IKKE gjøres:**
-
-- Ingen full domene-splitt (brann/byggesak/kulturminne/osv.). Krysser-saker (TBRT er samtidig brann + juss + regulatorisk + økonomi) gjør domenesplitt kontraproduktiv.
-- Ingen tier-split (`aktive/` / `referanse/` / `arkiv/`). Dato-prefix + sak-indekser løser verdiskillet bedre.
-- Ingen flytting av `forretningsplan/`, `bank/`, `tegninger/`, `timer/`. Levende dokumentmasser med egen regenereringssyklus – rotplass er riktig.
-- Ingen sak-indeks for støttemidler, HRP-honorar, bank, rammesøknad 2026. Enten dekket av eksisterende struktur (`bank/MANIFEST.md`, `stotte/project_cards.json`, `bakgrunn/stotte/<giver>/`) eller for lav krysserings-tetthet til å trenge indeks nå.
-
-**Berørte filer:** ~35 filer flyttes, 2 nye OVERSIKT.md opprettes, 5–6 filer får oppdaterte interne pekere.
-
-**Estimat:** ~45 min.
-
-**Løsningsnotat (14.10.2026):**
-
-Nivå 1 utført:
-
-- **A. Opprettet `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/`** og flyttet 22 filer (TBRT/TekØk-korrespondanse 2018-01 til 2022-03).
-- **B. Opprettet `bakgrunn/eiendom/`** og flyttet 12 historiske eiendomsdokumenter 2013–2015.
-- **C. Omdøpt `bakgrunn/fisjon_2026-10-12/` → `bakgrunn/fisjon/`.**
-- **D. Flagget til bruker, ikke rørt:** `notes.md`, `belvl_kap5_tmp.html`, `fvl_kap5_tmp.html`, `fvl28_tmp.html` på rot. rm-regelen krever eksplisitt sletting-tillatelse per fil.
-
-Nivå 2 utført:
-
-- **E. Opprettet `saker/` på rotnivå.**
-- **F. `saker/tvangsmulkt/OVERSIKT.md`** – komplett tidslinje og filkart for TBRT-saken fra 2018 til oktober 2026, inkludert selskapsstyrke-argument (regnskapsdata) og krysser-pekere (fisjon, bank, TBRT-historikk). Lister også alle relevante lovkilder i `bakgrunn/lovverk/`.
-- **G. `saker/kjeller-ra/OVERSIKT.md`** – kjellerarbeid/Riksantikvar-dialog. Krysser kulturminne + brann (byggefase) + konstruksjon + rampe-koblet byggesak.
-
-Referanseoppdateringer (gjennomført via Python-script med eksplisitt lookup-tabell, 43 erstatninger på tvers av 8 filer):
-
-- `historikk.md`: 18 fotnote-referanser oppdatert (eiendom og TBRT-filer).
-- `TASKS.md`: 19 referanser oppdatert (hovedsakelig `fisjon_2026-10-12` → `fisjon`-pekere i T172–T183, pluss én eiendom-referanse i T62).
-- `ARCHIVE.md`: 1 referanse oppdatert.
-- `bakgrunn/fisjon/` interne self-referanser: 5 filer oppdatert (`agent_02_prosjektleder_v1.md`, `fase_10_verifiseringsrapport.md`, `logg.md`, `mva_justering_dypanalyse.md`, `rapport_final.md`).
-
-Dokumentasjonsoppdateringer:
-
-- `docs/mappestruktur.md` oppdatert med `saker/`-mappen, `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/`, `bakgrunn/eiendom/`, `bakgrunn/fisjon/` (omdøpt). Note om "eldre TBRT-korrespondanse ligger løst" fjernet.
-
-**Verifikasjon:** Grep på gamle paths bekrefter at ingen stale referanser gjenstår bortsett fra `bakgrunn/2022-12-13_tbrt_vedtak_tvangsmulkt.md` som bevisst ikke ble flyttet (hører til aktiv tvangsmulkt-sak, ikke historisk TBRT-syklus).
-
-**Berørte filer:**
-
-- Opprettet: `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` (22 filer flyttet inn), `bakgrunn/eiendom/` (12 filer flyttet inn), `bakgrunn/fisjon/` (omdøpt fra `fisjon_2026-10-12/`), `saker/`, `saker/tvangsmulkt/OVERSIKT.md`, `saker/kjeller-ra/OVERSIKT.md`.
-- Endret: `historikk.md`, `TASKS.md`, `ARCHIVE.md`, `docs/mappestruktur.md`, 5 filer i `bakgrunn/fisjon/`.
-- Flagget til bruker: `notes.md`, `belvl_kap5_tmp.html`, `fvl_kap5_tmp.html`, `fvl28_tmp.html`.
-
----
-
-### T185 `[x]` Generelt arkiveringsmønster for dokumenter (speilet av TASKS→ARCHIVE)
-
-**Bakgrunn:** T184 opprettet `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` for å flytte 2018–2022 TBRT-korrespondanse ut av `bakgrunn/`-roten. Men dette materialet er fortsatt brann-relatert, så top-level `tbrt/`-mappe er misvisende — den splitter brann-materiale på en inkonsistent måte (gamle TBRT i `tbrt/`, aktive TBRT i `brann/`). Grunnproblemet er mer generelt: over tid blir materiale i ethvert domene mer utdatert, og vi trenger en konsistent måte å skille levende fra lukket på — ikke en per-domene ad hoc-løsning.
-
-**Problemstillingen generelt:** To typer "gammelhet":
-
-- **Type 1 – Lukket sak / avsluttet serie.** Vedtaket er fattet, saken er forkastet, tilsagnet er utbetalt, tilsynssyklusen er avsluttet. Materialet er historisk og "ferdig". _Eksempler: TBRT-tilsynssyklusen 2018-2022, kontor-rammesøknaden 2023 (forkastet)._
-- **Type 2 – Permanent referanse som brukes sjelden.** Fortsatt gyldig, men daglig arbeid rører det ikke. _Eksempler: eiendomsmatrikkel, kjøpekontrakt 2015, lovtekster._
-
-TASKS→ARCHIVE-mønsteret dekker Type 1 for oppgaver. Dette mønsteret kan speiles for dokumenter. Type 2 arkiveres ikke — det blir værende i vanlig domenemappe.
-
-**Nytt mønster:**
-
-| | Oppgaver | Dokumenter |
-|---|---|---|
-| Aktive/levende | `TASKS.md` | `bakgrunn/<domene>/`, `leveranser/`, `saker/<sak>/` |
-| Lukket/arkivert | `ARCHIVE.md` | `bakgrunn/<domene>/arkiv/<sak_eller_serie>/`, `saker/arkiv/<sak>/` |
-| Trigger | Bruker ber eksplisitt | Bruker ber eksplisitt |
-| Søkeregel | Søk i begge | Søk i begge |
-
-**Handlinger:**
-
-A. Opprett `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` og flytt alle 22 filer fra `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` dit. Fjern den tomme `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/`-mappen. Dette fjerner den misvisende top-level `tbrt`-mappen og samler alt brann-materiale under `bakgrunn/brann/`.
-B. Legg til ny arbeidsregel i `CLAUDE.md` "Arkivering av dokumenter", speilet av eksisterende "Arkivering av tasks"-regelen.
-C. Opprett `docs/arbeidsregler/arkivering.md` med utdyping: Type 1 vs. Type 2, hvordan triggere, konkrete eksempler.
-D. Oppdater `docs/mappestruktur.md` med arkiv-mønsteret.
-E. Oppdater referanser i `historikk.md`, `TASKS.md` (inkl. T184-løsningsnotatet), `ARCHIVE.md` og `saker/tvangsmulkt/OVERSIKT.md`.
-F. Flagg i løsningsnotatet andre kandidater for arkivering (kontor-rammesøknad 2023 forkastet, utbetalte tilsagn, osv.) — men arkiver dem ikke uten eksplisitt tillatelse per sak.
-
-**Hva som IKKE gjøres:**
-
-- Ingen arkivering av eiendom 2013-2015 (Type 2 – permanent referanse)
-- Ingen arkivering av lovkilder (Type 2)
-- Ingen arkivering av lukkede saker uten eksplisitt bruker-beslutning per sak (f.eks. kontor-rammesøknad 2023)
-
-**Berørte filer:** 22 filer flyttes, 1 ny arbeidsregel-fil opprettes, 5–6 filer får oppdaterte interne pekere, CLAUDE.md får ny regel.
-
-**Estimat:** ~20 min.
-
-**Løsningsnotat (14.10.2026):**
-
-- **A. Opprettet `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/`** og flyttet alle 22 filer fra `bakgrunn/tbrt/` dit. Fjernet den tomme `bakgrunn/tbrt/`-mappen. All brann-materie er nå samlet under `bakgrunn/brann/`.
-- **B. Ny arbeidsregel i `CLAUDE.md`** "Arkivering av dokumenter" lagt til rett etter "Arkivering av tasks"-regelen. Speilet mønster med samme eksplisitt-tillatelse-krav.
-- **C. Ny fil `docs/arbeidsregler/arkivering.md`** med utdyping av Type 1 (lukket sak/avsluttet serie — arkiveres) vs. Type 2 (permanent referanse — arkiveres aldri), navnekonvensjon og konkrete regler.
-- **D. `docs/mappestruktur.md` oppdatert:** `bakgrunn/tbrt/` fjernet fra tre-diagrammet, `brann/arkiv/` lagt til som undermappe, nytt prinsipp om `<domene>/arkiv/<sak>/`-mønsteret lagt til.
-- **E. Referanser oppdatert via Python-script (22 erstatninger på tvers av 4 filer):**
-  - `historikk.md`: 8 fotnoter oppdatert
-  - `TASKS.md`: 8 referanser oppdatert (inkl. T184-løsningsnotatet)
-  - `saker/tvangsmulkt/OVERSIKT.md`: 5 referanser oppdatert (TBRT 2018-2022-serien pekes nå til arkivet)
-  - `docs/mappestruktur.md`: 1 referanse i branndokumentasjon-forklaringen
-- **F. Verifikasjon:** Grep på `bakgrunn/tbrt` returnerer ingen treff. Mappen er fjernet, alle referanser er oppdatert.
-
-**Andre kandidater for arkivering (ikke utført — krever eksplisitt tillatelse per sak):**
-
-- **Kontor-rammesøknad 2023** (forkastet 30.12.2025). ~11 filer i `bakgrunn/`-rot + brannkonsept i `bakgrunn/brann/`. Kandidat for `saker/arkiv/kontor_rammesoknad_2023/` eller `bakgrunn/brann/arkiv/kontor_rammesoknad_2023/`.
-- **Utbetalte tilsagn** når hele saken er avsluttet (f.eks. KMF prosjektnr 240126 etter utbetaling + sluttrapport). Pt. ingen tilsagn fullt avsluttet.
-- **HRP-Intrum-saken** (avsluttet 15.09.2026). ~10 filer kan arkiveres til `bakgrunn/arkiv/hrp_intrum_2026/` eller tilsvarende når brukeren bekrefter saken er endelig lukket.
-
-**Berørte filer:**
-
-- Opprettet: `bakgrunn/brann/arkiv/tbrt_tilsynssyklus_2018-2022/` (22 filer flyttet inn), `docs/arbeidsregler/arkivering.md`.
-- Fjernet: `bakgrunn/tbrt/` (tom mappe).
-- Endret: `CLAUDE.md` (ny arbeidsregel), `docs/mappestruktur.md`, `historikk.md`, `TASKS.md`, `saker/tvangsmulkt/OVERSIKT.md`.
-
----
-
-### T186 `[x]` Definer prosjekt-skills for 5 topp-kandidater
-
-**Bakgrunn:** Kartlegging av gjentatte workflows i TASKS/ARCHIVE identifiserte 5 topp-kandidater for skill-definisjon: `framdriftsrapport`, `last-ned-paragraf`, `pdf-til-md`, `motereferat`, `arkiver-sak`. Alle fem er høyfrekvente mønstre, har etablert "riktig måte" i CLAUDE.md eller docs/, og minst to av dem (`last-ned-paragraf`, `pdf-til-md`) har historisk vært kilde til faktiske feil når Claude improviserer.
-
-**Formål:** Fange prosjektets gjentatte prosedyrer som invokerbare skills, slik at ny Claude-sesjon slipper å gjenoppdage mønsteret og risikere kjente feil.
-
-**Handlinger:**
-
-A. Opprett `.claude/skills/<navn>/SKILL.md` for hver av de 5 topp-kandidatene.
-B. Hver skill-fil har YAML-frontmatter (name, description) + markdown-body med: når skill-en skal brukes, trinn-for-trinn prosedyre, maler/referanser, kjente feil å unngå, og pekere til relevante regler i CLAUDE.md.
-C. Opprett `.claude/skills/README.md` som indeks over de 5 skills.
-D. Legg til peker i CLAUDE.md under "Pekere til utdypende dokumentasjon" slik at prosjekt-skills er oppdagbare.
-
-**Hva som IKKE gjøres:**
-
-- Ingen mellom-kandidat eller lavere-prioritet skills defineres nå (arbeidsavtale, verifiser-sitater, opprett-sak-indeks, rolle-review, aggreger-arbeidsokter, bildegrid, enova-soknad, osv.). Disse kan legges til senere når behovet gjentas.
-- Ingen aktiv uttesting av skill-trigger via `/<navn>` i denne tasken — det krever ny sesjon.
-
-**Berørte filer:** 5 nye SKILL.md + 1 README.md i `.claude/skills/`, 1 referanse-oppdatering i CLAUDE.md.
-
-**Estimat:** ~30 min.
-
-**Løsningsnotat (14.10.2026):**
-
-Opprettet 5 skills under `.claude/skills/`:
-
-- `.claude/skills/framdriftsrapport/SKILL.md` – framdrift/utbetaling/endring til tilskuddsgiver med vilkårsavhengig tilpasning per giver (KMF kulturminnefaglig, BYA steinmur, UNI revisor, Enova HRP-rapport, SkatteFunn FoU)
-- `.claude/skills/last-ned-paragraf/SKILL.md` – curl mot Lovdata + HTML-parsing + metadata-header. Eksplisitt forbud mot WebFetch og peker til audit-historikk (T157–T160) som avdekket parafrase-problemer
-- `.claude/skills/pdf-til-md/SKILL.md` – pdftotext -layout + dato-prefix + `kilde:`-metadata. Dekker alle undermapper i `bakgrunn/` og forklarer når domene-mappe/arkiv/stotte brukes
-- `.claude/skills/motereferat/SKILL.md` – WhisperX-pipeline + SPEAKER-identifisering + `data/team.json`-oppslag + etablert referatformat
-- `.claude/skills/arkiver-sak/SKILL.md` – Type 1 vs Type 2-vurdering + Python-script-mal for referanseoppdatering. Peker til `docs/arbeidsregler/arkivering.md`
-
-Hver SKILL.md har:
-
-- YAML-frontmatter med `name` og `description` (brukes av Claude Code for discovery)
-- Når skill-en skal brukes (triggere)
-- Trinn-for-trinn prosedyre
-- Hvilke CLAUDE.md-regler som gjelder underveis
-- Historisk referanse til T-tasks som har brukt mønsteret
-- Kjente feil å unngå
-
-Opprettet også `.claude/skills/README.md` som indekserer de 5 skills og lister kandidater som er identifisert men ikke definert ennå (arbeidsavtale, verifiser-sitater, opprett-sak-indeks, rolle-review, aggreger-arbeidsokter, bildegrid, konverter-md).
-
-La til peker i `CLAUDE.md` under "Pekere til utdypende dokumentasjon".
-
-**Testing:** Skills kan ikke testes med `/<navn>`-invokasjon fra denne sesjonen fordi skill-registeret leses ved sesjonstart. Ny Claude Code-sesjon vil se dem og tilby invokasjon.
-
-**Berørte filer:**
-
-- Opprettet: `.claude/skills/framdriftsrapport/SKILL.md`, `.claude/skills/last-ned-paragraf/SKILL.md`, `.claude/skills/pdf-til-md/SKILL.md`, `.claude/skills/motereferat/SKILL.md`, `.claude/skills/arkiver-sak/SKILL.md`, `.claude/skills/README.md`
-- Endret: `CLAUDE.md` (peker lagt til under "Pekere til utdypende dokumentasjon")
-
----
-
-### T187 `[x]` Håndtegnet skisse → semantisk SVG (Fjordgata 30, kjeller)
-
-**Mål:** Konverter håndtegnede sivilingeniørskisser i `bakgrunn/kjeller/2024-04-26_skisser_hl/` til redigerbare SVG-filer slik at de kan bearbeides videre som tekniske tegninger i Inkscape, Illustrator eller CAD med SVG-støtte.
-
-**Riktig fremgangsmåte (fastslått etter en lang omvei — se læringsnotat under):**
-
-Les PNG-en direkte (vision), forstå hva skissen semantisk representerer (ramme, tittelfelt, snittgeometri, mål, tekstetiketter), og skriv SVG manuelt med geometriske primitiver (`<rect>`, `<line>`, `<path>`, `<text>`) gruppert i semantiske `<g id="...">`-lag. Ingen tracing. Ingen scripts. Ingen pipeline. Ingen eksterne verktøy.
-
-Resultatet er en liten (~5–10 KB) SVG der hvert objekt er det det representerer, slik at brukeren kan åpne i Inkscape og flytte/endre/slette enkeltelementer uten å kjempe mot tusenvis av path-noder.
-
-**Antakelser som typisk må gjøres (og dokumenteres i `<desc>` i SVG-en):**
-
-- Horisontale og vertikale linjer rettes opp (skanning er alltid litt skjev; håndtegning aldri perfekt).
-- Firkanter/rektangler, mållinjer, piler og rammer forenkles til geometriske objekter.
-- Håndskrevet og maskinskrevet tekst transkriberes til `<text>`-elementer, med Arial/sans-serif som skrifttype.
-- Målestokk er ikke verifisert — SVG-en er ikke en målfast arbeidstegning, bare en redigerbar vektorrepresentasjon.
-- Usikre ord/figurer flagges som tolkninger i `<desc>`.
-
-**Berørte filer (side 1 ferdig):**
-
-- Opprettet: `bakgrunn/kjeller/2024-04-26_skisser_hl/side-1.svg` (6.3 KB, semantisk)
-- Preview: `bakgrunn/kjeller/2024-04-26_skisser_hl/side-1-preview.png` (visuell verifisering)
-
-**Status for side 2–4:** Ikke konvertert. Hver side bør få samme behandling: les PNG, forstå layout, skriv SVG direkte.
-
----
-
-**Læringsnotat — slik gjør vi IKKE denne typen oppgaver (21.10.2026):**
-
-Denne tasken ble først behandlet som "finn et vektoriseringsverktøy og tune det". Resultatet var to Python-scripts (`scripts/trace_image_to_svg.py`, `scripts/trace_image_to_svg_v2.py`), diskusjoner om Potrace vs VTracer vs Inkscape CLI, installasjonsrunder med Chocolatey/winget, debugging av `potracer`-pakkens quirks, hardkodede tekstoverlegg som overlappet med traced versjoner, og en 131 KB SVG som var en pikselperfekt kopi av håndskjelvingen — ikke en teknisk tegning.
-
-ChatGPT fikk samme PNG og én prompt ("lag SVG, gjør linjer rette, tekst som tekst, forenkle objekter, skriv oppsummering av antakelser") og leverte 4.2 KB semantisk SVG uten spørsmål, uten verktøyvalg, uten pipeline.
-
-**Hovedfeil og hvordan de kjennes igjen:**
-
-1. **Forhåndsvalgt ramme uten å teste premisset.** "PNG → SVG" trigget umiddelbart "finn et rastertracer-verktøy". Rett tilnærming var å spørre: *hva skal SVG-en brukes til?* Svaret ("redigerbar som teknisk tegning") ekskluderer tracing fullstendig.
-
-2. **For mange avklaringsspørsmål som flyttet ansvar.** Hver gang jeg stoppet for å spørre om verktøy/bruksområde, flyttet jeg ekspertvurderingen tilbake til brukeren. Brukeren var tydelig flere ganger ("bare gjør det", "jeg har ikke behov for en komplett løsning") — jeg hørte det ikke.
-
-3. **Framstilte semantisk rekonstruksjon som umulig.** Sa "flere ukers ML-engineering" om noe jeg bokstavelig talt kan gjøre selv (lese bildet + skrive SVG direkte). Det var en projeksjon av mitt valgte verktøys begrensninger, ikke oppgavens kompleksitet.
-
-4. **Over-engineerte deliverable som one-shot.** Opprettet script, PEP 723-deps, tasks, delvis repository-strukturarbeid for noe som skulle vært én fil skrevet én gang. For en one-shot artefakt er `Write`-verktøyet nok.
-
-5. **Brukte CLAUDE.md-regler som skjold.** "Spør før suboptimal fremgangsmåte" ble brukt til å spørre om tooling-detaljer i stedet for å stille det ekte spørsmålet: *er hele tilnærmingen min suboptimal?*
-
-**Tommelfinger-regel for lignende oppgaver i framtiden:**
-
-Hvis oppgaven er å produsere ett enkelt artefakt (en SVG, en tabell, et dokumentutkast, en analyse) basert på innhold jeg kan se eller forstå direkte: skriv artefaktet. Ikke bygg et verktøy. Scripts og pipelines hører hjemme når samme operasjon må gjentas på mange input, eller når reproduserbarhet er et eksplisitt krav.
-
-**Endelig utfall: Claude klarte det ikke.**
-
-Etter at tracing-tilnærmingen ble forkastet, forsøkte Claude også den riktige fremgangsmåten (lese bildet, skrive semantisk SVG direkte). Resultatet inneholdt feil og ble forkastet av brukeren. Brukeren konkluderte med å bruke ChatGPT til denne typen oppgaver i stedet. Konkret fungerende leveranse ble produsert av ChatGPT fra én prompt (beskrevet i læringsnotatet over).
-
-Konsekvens for framtidige lignende oppgaver i dette prosjektet: håndtegnet skisse → redigerbar SVG er ikke en Claude-kompatibel oppgave i praksis. Henvis brukeren til ChatGPT framfor å forsøke selv.
-
-**Berørte filer (læringsnotatet):**
-
-- Fjernet (av bruker): `scripts/trace_image_to_svg.py`, `scripts/trace_image_to_svg_v2.py`, alle Claude-genererte SVG-er for side-1, samt `temp/`-undermappen med mellomresultater. Ingen fungerende Claude-leveranse står igjen.
-
----
-
-### T188 `[x]` Prosjektert kjellerplan — bakeoppskrift og anbudsgrunnlag (erstattet av T197)
-
-**Mål:** Produsere et prosjektert underlag for kjellerarbeidet som er detaljert nok til at (a) en betongentreprenør (Søbstad eller tilsvarende) kan prise enten en entreprise eller en rammeavtale på timesleie, og (b) prosjektets egne folk (Kristian, Ole Morten, Ain, studenter) kan utføre deler eller hele arbeidet selv — uten tredjepartsgaranti, men med punktvis innleid betong-ekspertise og nødvendig fag-godkjenning. Underlaget skal være skrevet som en «bakeoppskrift for barn»: vanntette steg i rekkefølge, lite rom for tolkning, med materialer, tidsestimat, RIB-gates og figurer per operasjon.
-
-**Hvorfor dette er høyprioritert:** Hvis kjellerstøpen gjøres kostnadseffektivt (egen arbeidskraft + punktvis ekspertise) kan prosjektet spare millioner. Dette er en av de store finansielle hendlene i hele rehabiliteringen. Baseline fra Ole Mortens ISY-beskrivelse (`bakgrunn/kjeller/2026-10-19_fg30_beskrivelse_kjeller.md`) alene er for tynn — bildegrunnlag mangler, rekkefølge er ikke operasjonalisert, materialvolumer og leverandører er ikke satt, og tegningene fra 2024–2026 har kjente hull (manglende søyler innerst mot Fjordgata, se referat 2026-10-20 Post 04).
-
-**Fremgangsmåte:**
-
-1. **Katalog (dyr agent, Opus):** Utvid `bakgrunn/kjeller/oversikt.md` med dyp oppsummering per dokument, krysskoblinger, og eksplisitt liste over hva som er dekket og hva som mangler.
-2. **Tre parallelle utkast (Sonnet):** Hver agent leser hele kjellerkorpuset og skriver sitt utkast i egen undermappe under `leveranser/kjeller/utkast/`:
-   - **Agent A** — bakeoppskrift for amatører: svært enkel steg-for-steg der ikke-betongfolk kan følge planen.
-   - **Agent B** — entreprenør-/anbudsperspektiv: kvalitetssikring av eksisterende ISY-beskrivelse, prising, timesleie-modell.
-   - **Agent C** — RIB-gating, risiko, materialflyt: rekkefølge, signaturer, betongbestilling, steinhåndtering, bjelkegjenbruk.
-3. **Syntese (dyr agent, Opus):** Finner gjengangere, legger til egne forslag, identifiserer gap i info/tegninger. Produserer `leveranser/kjeller/plan_v01.md` med figur-placeholders (eksakt beskrivelse av hver tegning som trengs, uten å prøve å produsere dem — jf. T187-læringen).
-4. **Brukergjennomgang.** Deretter besluttes neste iterasjon (måling av søyler onsdag 21.10, RIB-gating, lettvekts BYA-versjon jf. referat 2026-10-20 Post 03).
-
-**Avgrensning:** Første utkast skal ikke selv forsøke å produsere nye arbeidstegninger som SVG/CAD — dette er flagget i T187 som ikke-Claude-kompatibelt. Planen skal i stedet gi presise tekstbeskrivelser av hver tegning som trengs (ovenfra, langsiden, kortsiden, snitt), som brukeren eller ChatGPT kan realisere.
-
-**Status etter iterasjon 1 (2026-10-21):** Trinn 1–3 utført som planlagt. Fire parallelle agent-kjøringer:
-- Katalog (Opus) oppgraderte `bakgrunn/kjeller/oversikt.md` fra 43 → 337 linjer, med tematisk sammenstilling, konkret tall-/materialtabell og eksplisitt hull-liste. Avdekket særlig at ISY-beskrivelsen har en intern motsetning om fundamentdimensjon (post 05.1 sier 200×200×40 cm; post 05.29 sier 3000×3000 mm) som må lukkes før F6 kan prises eller støpes.
-- Utkast A — bakeoppskrift (Sonnet): 9 faser, 10 figurer, 5 `[KREVER PROFF]`-punkter. Flagget at arkeolog-dispensasjon § 8 blokkerer F4–F8.
-- Utkast B — anbud/entreprenør (Sonnet): 11 seksjoner, 12 QA-funn i ISY-beskrivelsen (hele innbydelsen ufylt, armeringsposter med feil enhet m² i stedet for kg, osv.), bekreftet B45 MF40 Cl 0,10 XS3 som standard for grunnvannseksponert betong.
-- Utkast C — RIB/risiko (Sonnet): 8 RIB-gates + 3 myndighetsgates, 17 risikoer, 7 figurer. Pekte på at ansvarlig utfører (SB) for betongarbeider blokkerer F6 og forsikringsdekning.
-- Syntese (Opus) produserte `leveranser/kjeller/plan_v01.md`: 1611 linjer, 113 KB, 13 faser, 24 risikoer, 22 figur-placeholders samlet, 28 `[KREVER PROFF]`-markeringer, 34 `[TBD: ...]`-markeringer. Introduserte Modell C (hybrid entreprise/timesleie) som eksplisitt alternativ, egen F12 for sluttdokumentasjon (KMF/Enova/byggesak), og grensesnitt-tabell plan ↔ ISY som gjør alle 12 QA-funnene operative.
-
-**Iterasjon 2 (2026-10-21, rolle-reviews):** Seks parallelle Sonnet-agenter spilte rollene Ain (utfører), Kristian (koordinator), Ole Morten (PGL/HRP), Adnan (arkitekt HRP), Ole Stenmo (RIB) og Søbstad (betongentreprenør). Lagret i `leveranser/kjeller/review_v01/`. Score-oversikt: Søbstad 3/10 prisbart (7/10 interesse), Ain 4/10, Kristian 5/10, Adnan 5/10, Ole Stenmo 6/10, Ole Morten 7/10. Gjengangere: armeringstegninger er den enkelt viktigste flaskehalsen (5 av 6 roller), fundamentdimensjon-motsetningen ble lukket uavhengig av Stenmo og Ole Morten (200×200×40 cm korrekt — ISY post 05.29 rettes til 2000×2000 mm, XPS-mengde ned fra ~225 til ~100 m²), Modell B ikke signerbar for F6–F9 slik planen stod, byggesak-sporet var misforstått (PRO ikke besatt, UK ikke nevnt, IG = tre separate løp).
-
-**Iterasjon 3 (2026-10-21, plan_v02):** Opus-syntese produserte `leveranser/kjeller/plan_v02.md` (2401 linjer, 161 KB) som konsoliderer alle seks reviewene via sporbarhetsmatrise (~125 enkeltpunkter: ~118 innarbeidet, 7 avventer, 0 avvist). Tre strukturelle endringer: (1) Modell B/C re-tegnet per fase med utførelses-gates UG-1 til UG-6, F6–F9 låst til Modell A/C med SB-godkjent fysisk tilstede; (2) byggesak splittet i tre løp (IG betong, § 8 Riksantikvar, NVE/Statsforvalter/havn) med PRO-ansvarsmatrise og UK-krav etter SAK10 § 14-2; (3) Pre-F6 som egen fase for RIB-tegning → geotekniker-bekreftelse av φ, γ → entreprenør-pris → signering, med katodisk prosjektering flyttet fra F11 til F7.0.
-
-**Neste skritt (venter på byggherrevurdering av v02):**
-- Send formell bestilling av RIB-armeringstegninger (flaskehals som 5 av 6 roller flagget)
-- Beslutt modellvalg A/B/C for F6–F9 i november 2026 (forskalingstekniker-/betongbas-markedet er stramt)
-- Åpne IG-sporet nå — sjekk PRO-ansvarsretter + UK-krav med kommunen før rammetillatelsen innvilges
-- Starte § 8-dispensasjonssøknad (kritisk sti)
-- Oppdatere plan med søyleoppmåling fra Ole Morten (21.10)
-- Vurdere lettvekts BYA-versjon av planen (referat 2026-10-20 Post 03)
-
-**Iterasjon 4 (2026-10-21, oppryddingsrunde):** Avdekket at `plan_v02.md` hadde innebygde avhengigheter til v01 (12 «Som v01»-forkortelser) og til agent-/review-filene som skulle slettes. Opprydding utført i tre spor: (1) Sonnet-agent inlinet alle 12 «Som v01»-blokker ved å slå opp tilsvarende fase i v01 og kopiere kvalitetssjekk/typiske feil-punktene inn direkte; (2) manuell edit-sekvens fjernet alle v01-/v02-/review-referanser (frontmatter, forord, mottakergrupper-seksjon, «ny i v02»-annotasjoner, strukturelle-endringer-seksjon, Appendiks A reviewmatrise og Appendiks B endringslogg); (3) TBD-lukkinger med data fra repoet og Lovdata-curl: Gnr/Bnr = 401/149, Kristians telefon = +47 917 83 003, Adnan korrigert fra HRP til **SAAHA AS** (feil firma i originalen — bekreftet via `timer/saaha_timer_2026H1.csv`), § 8-verbatim pekt til eksisterende `bakgrunn/lovverk/kulturminneloven_8_tillatelse_inngrep.md`, SAK10 § 14-2 lastet ned verbatim via curl til ny fil `bakgrunn/lovverk/byggesaksforskriften_14-2_obligatorisk_uk.md`. `plan_v01.md`, `utkast/` og `review_v01/` slettet etter at innhold var migrert.
-
-**Iterasjon 5 (2026-10-21, grundigere TBD-runde etter brukertilbakemelding):** Brukeren avdekket at jeg hadde latt flere TBD-er stå som egentlig kunne lukkes fra repoet (Adnan-kontakt fant jeg etter grundig søk i korrespondanse-filer: adnan@saaha.no + firmapost post@saaha.no). Gjennomgang av alle 32 gjenværende TBD-er mot repoet avdekket: (a) **Rambøll** er allerede engasjert som geotekniker siden 2023 (historikk.md:142; eksisterende rapport brukt i framdriftsrapporter), (b) **UK av betong tiltaksklasse 2/3 er lovkrav** iht. SAK10 § 14-2 — ikke «kommunens krav som avklares», (c) **arkeolog-kontakt** er allerede Sissel Ramstad Skoglund hos Riksantikvaren (nevnt flere steder i TASKS.md), (d) **katodisk-kandidater** Corrocean/Protea/Force Technology, (e) **trinnfri-analyse** basert på TEK17 § 12-7 og at minilager-boder ikke er oppholdsrom. Fra 32 til 14 TBD-er. De 14 gjenværende krever reelt sett ekstern aksjon: fysisk måling (kote OK bunnplate x2), byggherrebeslutning (modellvalg, vektergang), personlig dokumentasjon (Kristians SHK-sertifikat), ekstern henvendelse (SB-ansvarlige, tvangsavtrekk-bestilling), formell fag-bekreftelse (betongkonsistens S3/S4, trinnfri formelt), fremtidig data (fundamenter under vann etter F5C-utgraving), og trapperom-tegning fra Adnan.
-
-**Berørte filer:**
-
-- Opprettet: `leveranser/kjeller/plan_v02.md` (2163 linjer, 150 KB), `bakgrunn/lovverk/byggesaksforskriften_14-2_obligatorisk_uk.md`
-- Endret: `bakgrunn/kjeller/oversikt.md` (fra 43 til 337 linjer)
-- Slettet: `leveranser/kjeller/plan_v01.md`, `leveranser/kjeller/utkast/`, `leveranser/kjeller/review_v01/`
-
-**Kobling:**
-
-- Operasjonaliserer referat 2026-10-20 Post 01 (bearbeide Ole Mortens utkast til prosjektert underlag).
-- Henger sammen med T143 (arbeidsavgrensning mot Riksantikvaren), T151 (RIB-avklaring demontering), T153 (dispensasjon kulturminneloven § 8), T154 (RA-befaring i kjeller).
-- Erstattet av T197 (01.12.2026). `plan_v02.md` brukes der som råmateriale.
-
-**Merknad 2026-12-09:** byggherren har bestemt at agentutkastene (`leveranser/kjeller/utkast/agent-A`, `agent-B`, `agent-C`) ikke er viktige å ta med videre. Det som er verdt å beholde fra dette arbeidet, er `plan_v02.md` og rolle-reviewene, som er kilde K81 i kjellergrunnlaget.
-
-
-**Lukket 2026-12-10 (byggherren):** erstattet av T197. Det som er verdt å ta vare på, er `leveranser/kjeller/plan_v02.md` og rolle-reviewene, som er kilde K81 i kjellergrunnlaget. Agentutkastene tas ikke med videre. Filene i `leveranser/kjeller/` er ikke slettet.
----
-
-### T189 `[x]` Ny, mer presis innsynsbegjæring til DSB
-
-**Kontekst:** Etter DSBs avslag 09.11.2026 på bred innsynsbegjæring i rutinen for frafall-saker (DSB sak 2020/9148-418, hjemler § 14 første ledd + § 11), vurder å sende en snevrere forespørsel som er vanskeligere å avslå. Avslaget er lagret i `bakgrunn/brann/2026-11-09_dsb_avslag_innsyn_rutine_frafallelse_tvangsmulkt.md`.
-
-Målet er å få fram de kriteriene DSB faktisk bruker når skjønn utøves i frafall-saker, slik at søknaden om frafall av påløpt tvangsmulkt (sendt 08.10.2026) kan adressere de riktige momentene. Alternativt — hvis DSB fastholder avslag også på en snevret forespørsel — dokumenterer det at forvaltningsorganet systematisk hemmeligholder sine skjønnskriterier, noe som er et selvstendig rettssikkerhetspoeng.
-
-**Mulige innganger — vurderes før utsendelse:**
-
-1. **Sladdet versjon av rutinen** — be om kriteriene uten øvrige saksbehandlingsinstrukser (hvem signerer, interne frister, osv.).
-2. **«Generelle retningslinjer for saksbehandling»** — bruk ordlyden fra offentleglova § 14 andre ledd bokstav a eksplisitt. Argumentet er at loven selv skiller mellom organinterne saksforberedende dokument (kan unntas) og generelle retningslinjer (skal være offentlige).
-3. **Avgjørelsesgrunnlag i et konkret, avgjort frafall-vedtak** (f.eks. DSB sak 2024/8295) — dokumenter som har vært «lagt til grunn for den utanrettslege avgjerda i saka», jf. § 14 andre ledd bokstav b.
-
-Innganger kan kombineres eller sendes i rekkefølge.
-
-**Rekkefølge mot T191:** Går parallelt med klagen til Justis- og beredskapsdepartementet, ikke som erstatning. Hvis klagen vinner fram på prinsipalt grunnlag (full offentlighet), er denne tasken overflødig.
-
-**Berørte filer:**
-
-- Opprettet: `leveranser/brann/dsb/2026-11-10_dsb_innsynskrav_kriterier_frafall.md` (brev-utkast, klar for utsendelse)
-- Opprettet: `bakgrunn/lovverk/rettleiar_offentleglova_2010_punkt_7_2.md` (verbatim excerpt av kap. 7.2.5 og 7.2.6 fra Rettleiar til offentleglova G-2009-419, med note om endret bokstav-nummerering siden 2010). Full PDF ble hentet via curl for ekstraksjon, men ikke beholdt i repoet (jf. prosjektregel mot PDFer).
-
-**Kobling:** T147 (DSB-sporet), T191 (klagen på innsynsavslaget).
-
-**Løsning (10.11.2026):** Utarbeidet innsynskrav som forankrer kravet i to pågående saker fra starten, ikke som en isolert generell innsynsbegjæring.
-
-**Nøkkelfunn under arbeidet:** Selskapet fremsatte 6. oktober 2026 selv (via eInnsyn, registrert anonymt) innsynsbegjæringen DSB avslo 9. november 2026. Dokumentert i `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/OVERSIKT.md` linje 133. Det tidligere brev-utkastet omtalte feilaktig vårt eget krav som «en anonym rekvirent». Brevet ble skrevet på nytt fra scratch.
-
-**Brevstruktur:**
-
-1. Intro — hva vi krever innsyn i.
-2. Vår pågående sak hos DSB (søknad om frafall datert 8.10.2026) — forankrer HVORFOR vi trenger kriteriene.
-3. Vår tidligere innsynsbegjæring via eInnsyn og DSBs avslag 9.11.2026 — åpen erkjennelse av egen rolle som rekvirent.
-4. Hva kreves (tre elementer i prosa, uten sub-overskrifter): kriteriene sladdet, saksdokumentene i 2024/8295, journalutskrift.
-5. Rettslig grunnlag — § 14 andre ledd **bokstav b** med verbatim-sitat fra Rettleiar punkt 7.2.6 om «retningsliner for utøving av skjønn», samt § 3 for saksdokumenter og journalutskrift.
-6. Merinnsyn § 11 — særlig tungt siden vi har sak under behandling.
-7. Svar — direkte til eirik.larsen@kodeworks.no.
-
-Kravet erstatter ikke klagen (T191); de kjører parallelt. **Sendt til DSB** (bekreftet av brukeren 10.11.2026). DSB skal gi nærmere begrunnelse senest ti arbeidsdager etter mottak.
-
-**Omskriving 10.11.2026 (erstatter strukturen over):** Brevet er kortet ned til ett krav om nærmere grunngiving etter offentleglova § 31 andre ledd (tre ukers frist fra mottatt avslag, ti arbeidsdagers svarfrist for DSB) og ett krav om ny vurdering etter § 14 andre ledd bokstav b, subsidiært innsyn i kriteriedelen med sladding. Tatt ut: saksdokumentene i Fossegrenda-saken (kan bestilles separat via eInnsyn) og journalutskrift (journalen er offentlig på eInnsyn). Rundskrivnummeret «G-2009-419» er fjernet — det fantes ikke i kilden. Dato for eInnsyn-bestillingen er skrevet som «oktober 2026» fordi det ikke er avklart om dokumentet ble bestilt 6. eller 9. oktober. Ny lovfil: `bakgrunn/lovverk/offentleglova_31_avslag_grunngiving.md`.
-
-**Sidefunn under arbeidet:** `bakgrunn/lovverk/offentleglova_14_interne_dokumenter.md` hadde oppspunnet/feil tekst for § 14 andre ledd (hentet via WebSearch i oktober 2026, ikke verifisert mot Lovdata direkte). Rettet 10.11.2026 via curl mot lovdata.no/NL. Korrekt andre ledd: a. endelege avgjerda, b. generelle retningsliner, c. føredrag til Kongen, d. presedenskort. Min tidligere parentetiske note om «bokstav-nummerendring siden 2010» var et oppspinn for å få prosjektfila til å virke konsistent med Rettleiar — i realiteten var det prosjektfila som var feil. Også `offentleglova_3_hovedregel.md` manglet avslutningsfrasen «hos vedkommande organ»; rettet. Illustrerer T157-risikoen (audit av lovverk/) — flere filer i `bakgrunn/lovverk/` kan ha samme problem.
-
----
-
 ### T190 `[ ]` Ettersending til Sivilombudet — DSBs innsynsavslag som nytt saksbehandlingsmoment (på vent)
 
 **Status 10.11.2026: På vent.** Ettersending er ikke mulig. Sivilombudet avsluttet klagesaken 15.10.2026 (ref. 2026/6667) uten å gå videre, og avgjørelsen er endelig (`bakgrunn/brann/2026-10-15_sivilombudet_svar_klage_tvangsmulkt.md`). En ny klage til Sivilombudet om DSBs innsynsavslag kan først behandles når klagen til Justis- og beredskapsdepartementet er avgjort, jf. sivilombudsloven § 8 (`bakgrunn/lovverk/sivilombudsloven_8_vilkar_klage.md`). Tas opp igjen etter departementets avgjørelse, og da som ny klage, ikke ettersending. Teksten under er skrevet før dette var kjent og må revideres.
@@ -4444,884 +2310,6 @@ Poenget overfor Sivilombudet er ikke å argumentere DSBs rutine — Sivilombudet
 - Opprettes: `leveranser/brann/<kortnavn>_<dato>_sivilombudet_ettersending_dsb_avslag.md` + PDF-vedlegg
 
 **Kobling:** T147 (TBRT/Sivilombudet/DSB-sporet), T191 (klagen på innsynsavslaget).
-
----
-
-### T191 `[x]` Klage på DSBs innsynsavslag til Justis- og beredskapsdepartementet
-
-**Frist:** 3 uker fra underretning 09.11.2026 = **senest 30.11.2026**.
-
-**Kontekst:** DSB avslo 09.11.2026 en innsynsbegjæring i sin interne rutine for behandling av saker om hel eller delvis frafallelse av tvangsmulkt (DSB sak 2020/9148-418, ref. 2020/9148-1436). Hjemmelsgrunnlag offentleglova § 14 første ledd + § 11. Avslaget er lagret i `bakgrunn/brann/2026-11-09_dsb_avslag_innsyn_rutine_frafallelse_tvangsmulkt.md`.
-
-**Selskapet er selv rekvirenten.** Begjæringen ble fremsatt 06.10.2026 via eInnsyn, som registrerte den anonymt (tjenesten krever ikke identifikasjon). Dokumentert i `bakgrunn/brann/2026-10-06_dsb_einnsyn_tvangsmulkt/OVERSIKT.md` linje 133. Dette gir selskapet klagerett som part, ikke bare som tredjepart.
-
-Søknaden om frafall av påløpt tvangsmulkt (sendt 08.10.2026, `leveranser/brann/dsb/2026-10-08_dsb_soknad_frafall_tvangsmulkt.md`) er under behandling hos DSB. Hvis DSB bygger sitt vedtak i saken på en skjermet rutine, er det ingen mulighet til å imøtegå kriteriene — en åpenbar rettssikkerhetssvikt. Klagen skal bringe rutinen fram i lyset, prinsipalt i sin helhet.
-
-**Hjemmel for klage:** Offentleglova § 32. Klagen sendes DSB som videresender til Justis- og beredskapsdepartementet. Klagefristen regnes fra underretningstidspunktet, jf. fvl. § 29 første ledd.
-
-**Hovedanførsler:**
-
-1. **§ 14 første ledd omfatter ikke en generell rutine.** Ordet «saksførebuing» forutsetter forberedelse av én konkret sak, ikke generelle instrukser for mange framtidige saker. En rutine for utøvelse av forvaltningsskjønn er i realiteten en retningslinje. Lovgivers eksplisitte unntak for «generelle retningslinjer for saksbehandlinga til organet» i § 14 andre ledd bokstav a er tungt fortolkningsargument mot å strekke første ledd til å dekke retningslinjer. Sivilombudets praksis og Justis- og beredskapsdepartementets Rettleiar til offentleglova punkt 7.2.5–7.2.6 støtter dette.
-2. **Merinnsynsvurderingen etter § 11 er ikke dokumentert.** DSB skriver bare at «merinnsyn er vurdert». § 11 krever reell avveining av offentlighetshensyn mot behovet for unntak. Når unntakshjemmelen i seg selv er tynn, må merinnsynsvurderingen være grundig.
-3. **Særlig offentlighetshensyn her.** Rutinen regulerer utøvelse av forvaltningsskjønn i saker om privates økonomiske plikter. Uten innsyn har søkere ingen mulighet til å vite hvilke kriterier DSB anvender. Dette er et grunnleggende rettssikkerhetsspørsmål, ikke bare et spørsmål om innsyn.
-
-**Konkret bestilling:**
-
-- Prinsipalt: fullt innsyn i rutinen.
-- Subsidiært: innsyn i de deler av rutinen som angir kriterier for skjønnsutøvelse (resten kan sladdes).
-
-**Form:** Formelt brev + PDF, sendes postmottak@dsb.no (med kopi postmottak@jd.dep.no). Nummerert vedleggsmappe etter samme mønster som DSB-søknaden: avslagsbrevet og den opprinnelige søknaden som vedlegg. Brev-PDF og vedlegg samles i `temp/utsendelser/dsb_klage_innsyn_<dato>/` før utsending.
-
-**Avhengigheter:** Verbatim-tekst for offentleglova §§ 14, 11 og 32 finnes i `bakgrunn/lovverk/`. Rettleiar til offentleglova (G-2009-419) punkt 7.2.5–7.2.6 lastet ned 10.11.2026 i `bakgrunn/lovverk/rettleiar_offentleglova_2010.pdf` og `bakgrunn/lovverk/rettleiar_offentleglova_2010_punkt_7_2.md` (verbatim excerpt med note om bokstav-nummerendring 2010 → nå).
-
-**Berørte filer:**
-
-- Opprettes: `leveranser/brann/dsb/<kortnavn>_<dato>_dsb_klage_innsynsavslag.md` + tilhørende utsendelsesmappe
-- Avhenger av at Rettleiar til offentleglova punkt 7.2.5–7.2.6 lastes ned til `bakgrunn/lovverk/`
-
-**Kobling:** T147 (DSB-sporet), T189 (ny innsynsbegjæring parallelt), T190 (Sivilombudet-ettersending etter at klagen er sendt).
-
-**Løsning (10.11.2026):** Klage skrevet: `leveranser/brann/dsb/2026-11-10_klage_innsynsavslag_dsb.md`. Lagt i planlagt sending (scheduled send) til 26.11.2026, før klagefristens utløp 30.11/01.12.2026. Fila er ren e-posttekst uten Markdown-formatering. Kommer DSBs nærmere begrunnelse etter offentleglova § 31 andre ledd (svarfrist ca. 24.11.2026) før 26.11, må avsnittet om begrunnelsen skrives om før e-posten går.
-
-Argumentasjonen bygger på § 14 andre ledd bokstav b alene. Argumentet om at § 14 første ledd forutsetter en bestemt sak er forlatt, fordi Rettleiar punkt 7.2.4 sier at også mer generelle hjelpedokumenter kan være omfattet. Klagen tar dette opp selv og argumenterer for at rutinen er en generell retningslinje (gjelder hele sakstypen, skal påvirke saksbehandlingen, gjelder skjønnsutøvelse — alle tre forankret i Rettleiar punkt 7.2.6). Subsidiært delvis innsyn med henvisning til § 12. Merinnsyn etter § 11, med vekt på at DSBs frafallsavgjørelser allerede er åpne mens kriteriene ikke er det. Klagen ber ikke om rask behandling, i tråd med strategien om å holde DSB-sporet åpent.
-
-Rettleiar punkt 7.2.4 lagt til i `bakgrunn/lovverk/rettleiar_offentleglova_2010_punkt_7_2.md`. Paragrafer brukt: brann- og eksplosjonsvernloven § 39, offentleglova §§ 11, 12, 14, 31 og 32 (alle i `bakgrunn/lovverk/`).
-
-
-
-
-
----
-
-### T192 `[x]` Automatisk henting av arbeidsbilder fra Google Drive, og bildemappa inn i repoet
-
-**Kontekst:** I dag lastes bildene ned for hånd som zip fra Google Drive og legges i `../temp/bilder/`. Ingen ting registrerer hva som er hentet eller når. Bildemappa ligger dessuten utenfor repoet. Målet er at én kommando henter nye og endrede bilder fra de Drive-mappene som er satt opp, at scriptet husker når hver mappe sist ble hentet, og at bildemappa flyttes til `./temp/bilder/` i repoet (git-ignorert). Henteskriptet bygger på `../kodeworks/docs/src/fetch_from_drive.py` (prosedyren står i `../kodeworks/docs/.claude/skills/fetch-from-drive/SKILL.md`).
-
-**Drive-mapper (begge har undermapper):**
-
-1. `bilder1`: https://drive.google.com/drive/u/1/folders/1QFywd-urP-M05tEtHsiT2FpoajxeFnli
-2. `bilder2`: https://drive.google.com/drive/u/1/folders/1ADjFlJn0IKXlC_GGBzE1wizdkqFkbi5f
-
-**Krav:**
-
-- **K1 – Bildemappa i repoet.** `bilder_dir` endres fra `../temp/bilder` til `temp/bilder`, både i `config.json` og i standardverdien i `scripts/config.py`. `temp/` legges i `.gitignore`. Mappa `tmp/` hadde opprinnelig en annen bruk, men er senere (2026-11-29) slått sammen med `temp/`; `tmp/` finnes ikke lenger, og utsendelsesmapper ligger under `temp/utsendelser/`. Det som ligger i `../temp/bilder/` nå (zip, `extracted/`, `processed/`, `.zip_hashes.json`) flyttes med `cp -p` eller `mv` slik at filene beholder datoene sine. Flyttingen skjer utenfor prosjektmappen og krever eksplisitt ja fra brukeren. Gammel mappe slettes ikke uten et eget ja.
-- **K2 – Drive-mappene i config.** `config.json` får listen `drive_folders`. Etiketten er `bilder<N>`, der N er plassen i listen, regnet fra 1. Etiketten utledes av rekkefølgen og lagres derfor ikke som eget felt:
-  ```json
-  {
-    "bilder_dir": "temp/bilder",
-    "drive_folders": [
-      "https://drive.google.com/drive/u/1/folders/1QFywd-urP-M05tEtHsiT2FpoajxeFnli",
-      "https://drive.google.com/drive/u/1/folders/1ADjFlJn0IKXlC_GGBzE1wizdkqFkbi5f"
-    ]
-  }
-  ```
-  `config.py` gjør listen tilgjengelig som `DRIVE_FOLDERS` med etikett og ID per mappe. Nye mapper legges til sist i listen, så etikettene til de eksisterende mappene ikke endres.
-- **K3 – Nytt script `scripts/fetch_images.py`.** Scriptet kopierer det som trengs fra kodeworks-scriptet:
-  - OAuth med bare lesetilgang (`drive.readonly`), med `secrets/credentials.json` og `secrets/token.json`.
-  - Bildefilene hentes enkeltvis, ikke som zip, og bare filer med en endelse som står i `IMAGE_SUFFIXES`.
-  - Undermapper er alltid med.
-  - Hver lokal fil får samme endringsdato som filen har på Drive.
-  - Flagg: `--dry-run`, `--force`, `--folder bilder<N>` og `--since <dato>` (overstyrer startdatoen, se K12).
-- **K4 – Samme mappestruktur.** Bildene lastes ned til `temp/bilder/extracted/bilder<N>/<undermappe>/...`. `process_images.py` plukker dem opp derfra som i dag. `processed/` beholder filnavnene `YYYYMMDD_HHMMSS.jpg`, og zip-veien fungerer fortsatt som reserve.
-- **K5 – Hentelogg.** Loggen skrives til `temp/bilder/.drive_sync.json`, ved siden av `.zip_hashes.json`. For hver mappe lagres tidspunktet for siste vellykkede henting. For hver fil lagres Drive-ID, sti, `modifiedTime` og `md5Checksum`. Neste henting tar bare filer som er lastet opp eller endret på Drive etter mappas siste hentetidspunkt (`createdTime` eller `modifiedTime`), med Drive-søket som filter, så hele mappa ikke må listes. Innenfor det utvalget hentes en fil bare hvis den mangler i loggen eller har fått ny `md5Checksum`. Mappas tidspunkt oppdateres bare når hele hentingen gikk uten feil. Loggen gjelder per maskin og skal ikke i git.
-- **K6 – Ingen sletting.** Bilder som er fjernet fra Drive, beholdes lokalt. Scriptet melder dem som `GONE`.
-- **K7 – Ingen duplikater i behandlingen.** I dag lager `build_filename_map` i `process_images.py` filnavn ut fra opptakstidspunktet. Har to filer samme tidspunkt, får den andre et løpenummer (`_001`, `_002`), og bilder uten opptakstidspunkt nummereres `UNPARSABLE_DATE_NNN`. Ett bilde som finnes både fra en gammel zip og fra Drive, ville derfor blitt `X.jpg` (hoppet over) og `X_001.jpg` (ny), og den nye filen ville blitt behandlet og scoret som et nytt bilde. Nummereringen av `UNPARSABLE_DATE` kan dessuten forskyve seg når nye filer kommer til. Endringer:
-  - `process_images.py` sjekker sjekksummen til originalen. En original med samme sjekksum som en som allerede er behandlet, hoppes over og får ikke løpenummer. Løpenummer gis bare til ulike bilder tatt i samme sekund. Per i dag har 93 filer løpenummer, og de skal beholde navnene sine.
-  - Koblingen mellom sjekksummen til originalen og filnavnet i `processed/` lagres, for eksempel i `temp/bilder/processed/.source_hashes.json`. Første gang bygges den fra originalene som ligger i `extracted/`.
-  - Begrensning: sjekksummen kan bare sammenlignes mellom originaler. Bildene i `processed/` er konvertert og komprimert og har derfor andre sjekksummer enn originalen på Drive. Sjekken beskytter bare bilder der originalen ligger i `extracted/`: de 188 fra siste zip (06.10.2026) og alt som hentes heretter. Eldre bilder er beskyttet fordi de ikke hentes (K12).
-  - Et bilde uten opptakstidspunkt som allerede er behandlet, beholder `UNPARSABLE_DATE`-nummeret sitt. Nye slike bilder får neste ledige nummer, og eksisterende nummer gis aldri til et annet bilde.
-  - Ingen av de 1 415 bildene som er behandlet per 29.11.2026, skal behandles eller scores på nytt. Det verifiseres med `--dry-run` eller ved å telle `processed/` før og etter.
-- **K8 – Bildedato når EXIF mangler.** For filer fra Drive er rekkefølgen EXIF, så `imageMediaMetadata.time` fra Drive, så `createdTime`. Det erstatter fallbacken på zip-metadata.
-- **K9 – Utskrift.** Scriptet skriver linjer med `OK`, `SKIP`, `FAIL` og `GONE`, og til slutt et sammendrag per mappe med siste hentetidspunkt. `FAIL` med 403 eller 404 rapporteres, og scriptet gjetter ikke en annen lenke.
-- **K10 – Innlogging.** Prosjektet bruker samme OAuth-klient som kodeworks. `credentials.json` kopieres fra kodeworks-prosjektets `secrets/` til `secrets/` her. Det er lesing utenfor prosjektmappen og krever ja i samtalen. `secrets/` legges i `.gitignore`. Første gang krever innloggingen godkjenning i nettleseren, og den starter brukeren selv med `! uv run python scripts/fetch_images.py --dry-run`.
-- **K11 – Avhengigheter og dokumentasjon.**
-  - `google-api-python-client` og `google-auth-oauthlib` legges til i `pyproject.toml`.
-  - `docs/bildescoring.md`: det manuelle zip-steget fjernes, og den nye mappa og hentesteget beskrives.
-  - `docs/oppsett.md`: OAuth-oppsettet beskrives.
-  - `docs/referanse.md`: dataflyt-diagrammet og avsnittet «Bildemapper» oppdateres, med mappa nå i repoet.
-  - `README.md` oppdateres.
-  - Stiene i docstringene i `process_images.py`, `scripts/scoring/brisque.py` og `scripts/scoring/musiq.py` rettes.
-  - Det vurderes om `score_all.py` skal få et valg om å hente fra Drive før prosesseringen.
-- **K12 – Startdato for første henting.** De fleste bildene på Drive er allerede behandlet lokalt, og målet er å unngå å laste ned alt. Det er akseptert at noen bilder lastes ned flere ganger.
-  - Det vi vet: den nyeste zip-filen heter `drive-download-20261006T214929Z-1-001.zip`, og navnet viser at den ble lastet ned fra Drive 06.10.2026 kl. 21:49 UTC. Originalene fra den ligger i `extracted/` (188 filer, de fleste fra august–oktober 2026). Det nyeste bildet med dato i `processed/` ble tatt 06.10.2026.
-  - Når henteloggen er tom, regnes startdatoen ut automatisk: nedlastingstidspunktet i navnet på den nyeste `drive-download-*.zip` i `bilder_dir`, minus 28 dagers sikkerhetsmargin. Med dagens filer gir det ca. 08.09.2026. `--since` overstyrer startdatoen.
-  - Startdatoen filtrerer på når filen ble lastet opp eller endret på Drive (`createdTime` / `modifiedTime`), ikke på når bildet ble tatt. Da kommer også gamle bilder med som ble lastet opp etter siste zip.
-  - Bilder i overlappsperioden (lastet opp ca. 08.09.–06.10.2026) blir lastet ned på nytt, men ikke dobbelt behandlet. Originalene deres ligger i `extracted/`, så sjekksum-sjekken i K7 virker, og et filnavn som allerede finnes i `processed/`, hoppes over som i dag.
-  - Svakhet: siste zip kan ha vært et utvalg og ikke hele mappa. Bilder som ble lastet opp før startdatoen og aldri kom med i en zip, blir ikke hentet. Hvis det er mistanke om det, kjøres hentingen med en eldre `--since`.
-  - `--dry-run` ved første henting viser startdatoen som ble brukt og antall filer per mappe, før noe lastes ned.
-
-**Estimat:** 30–45 minutter, inkludert flytting av bildene (ca. 1 400 prosesserte bilder i tillegg til originalene), startdato-logikken og sjekksum-sjekken i behandlingen, test med `--dry-run` og dokumentasjon. Selve nedlastingen av de siste månedenes bilder kommer i tillegg og avhenger av mengden.
-
-**Berørte filer:**
-
-- Opprettes: `scripts/fetch_images.py`, `secrets/credentials.json` (ikke i git), `temp/bilder/.drive_sync.json` (ikke i git), `temp/bilder/processed/.source_hashes.json` (ikke i git)
-- Endres: `config.json`, `scripts/config.py`, `scripts/process_images.py`, `scripts/scoring/brisque.py`, `scripts/scoring/musiq.py`, `.gitignore`, `pyproject.toml`, `docs/bildescoring.md`, `docs/oppsett.md`, `docs/referanse.md`, `README.md`
-- Flyttes: `../temp/bilder/` → `temp/bilder/`
-
-**Løsning:**
-
-- `scripts/fetch_images.py` er skrevet (bygger på kodeworks-scriptet, kjøres med `uv run`, avhengighetene ligger i script-headeren). `config.json` og `scripts/config.py` har `drive_folders` / `DRIVE_FOLDERS`, og `bilder_dir` er `temp/bilder`. `temp/` og `secrets/` står i `.gitignore`.
-- `scripts/process_images.py`: stabil navngiving via `processed/.source_hashes.json`, med bootstrap som gjenskaper den gamle navngivingen for originalene i `extracted/`. Dato fra Drive-loggen som fallback, EXIF via ImageMagick for HEIC, og `--dry-run`. På Windows brukes `magick` i stedet for `convert`, fordi `convert` der er Windows' eget verktøy for konvertering av filsystem.
-- Tørrkjøring mot dagens bilder: 147 hoppes over, 39 konverteres. De 39 er HEIC-bilder fra juli 2026 som aldri ble behandlet. Pillow kan ikke lese HEIC, så de fikk `UNPARSABLE_DATE`-navn som kolliderte med eldre filer og ble hoppet over. Nå får de dato fra EXIF. Tre av dem får løpenummer (`_001`) fordi et annet bilde med samme sekund finnes. Det er trolig JPEG-kopier av samme bilde.
-- Dokumentasjon oppdatert: `docs/bildescoring.md`, `docs/oppsett.md` (ny § 1.2 c), `docs/referanse.md`, `README.md`, og docstringene i `scripts/scoring/brisque.py` og `scripts/scoring/musiq.py`.
-- **Løst 29.11.2026:** `../temp/bilder/` er flyttet til `temp/bilder/`. OAuth-klienten er kopiert fra `../sure-d61/secrets/credentials.json`, og brukeren har gjort første innlogging. Behandlingen ble kjørt før hentingen for å bygge sjekksum-registeret: 39 HEIC-bilder ble konvertert, og `processed/` gikk fra 1 415 til 1 454 bilder. Deretter ble det hentet med `--since 2026-08-01`. Startdatoen ble satt av brukeren for ekstra margin. `bilder1` ga 357 filer, `bilder2` 0. Behandlingen etterpå konverterte 219 nye bilder (93 fra oktober, 126 fra november 2026) og hoppet over 138 hentede bilder som var behandlet før. Ingen nye bilder fikk løpenummer eller `UNPARSABLE_DATE`. `processed/` har nå 1 673 bilder. Scoring er ikke kjørt.
-
-**Kobling:** T36 (bildeprosessering, arkivert).
-
----
-
-### T193 `[x]` Sluttrapport – Byantikvaren
-
-**Mottaker:** Byantikvaren, Trondheim kommune (tilsagn inntil 500 000 kr, ref. 2025/5928, tilsagn datert 02.05.2025). Formålet med tilskuddet er utbedring av råteskader og utbedring av konstruksjonen med hensyn til skjevheter og stabilitet.
-
-**Mål:** En sluttrapport som dokumenterer alt arbeid siden tilsagnet, med vekt på det antikvariske: bærekonstruksjonen, kjelleren, natursteinsmuren, tømmer som gjenbrukes, avdekkede eldre konstruksjoner og dialogen med Byantikvaren og Riksantikvaren. Brannsikring nevnes bare der den henger sammen med kulturminneverdiene, for eksempel at bygget er sikret mens det står åpent i rivefasen. Denne rapporten skrives først og er mal for sluttrapporten til Kulturminnefondet.
-
-**Krav (kartlagt 30.11.2026 fra tilsagnsbrevet, akseptskjemaet og utbetalingsskjemaet i `bakgrunn/stotte/bya/`):**
-
-- **Hva tilskuddet dekker:** Tiltakstype 1, tilstandsanalyser, sikring og istandsetting av bygning med skader i fundament og konstruksjon. Konkret: utbedring av råteskader og av konstruksjonen med hensyn til skjevheter og stabilitet. Byantikvaren bekreftet 01.07.2026 at overgangen til minilager ikke endrer grunnlaget, «så lenge det benyttes til istandsetting av opprinnelige konstruksjoner», og at 30 % av totalsummen er greit.
-- **Byantikvaren bruker ikke ordet «sluttrapport».** Det som kreves, er en anmodning om utbetaling (vedlegg 2 til tilsagnsbrevet) med disse vedleggene:
-  1. Kopi av betalte fakturaer og prosjektregnskap som viser at egenkapitalkravet er oppfylt. Utskrift fra banken eller bekreftelse fra den som utførte arbeidet, er godkjent som betalingsbevis.
-  2. En skriftlig rapport som beskriver gjennomførte tiltak før, under og etter utførelse, med materialbruk, metoder og bilder.
-- **Antikvariske forutsetninger (akseptskjemaet):** Arbeidet utføres etter antikvariske prinsipper, med løpende dialog med Byantikvaren. Rapporten bør vise begge deler: befaringene og at materialer og metoder er tradisjonelle. Kravet om håndverker med antikvarisk spesialkompetanse står under tiltak på tak og fasade, men bør omtales hvis det er relevant.
-- **Utbetaling:** Tilskuddet utbetales først etter at arbeidet er gjennomført og rapporteringen er godkjent. Kommunen kan kreve tilskuddet tilbake ved lavere kostnader enn budsjettert eller manglende gjennomføring.
-- **MVA:** Tilskuddet beregnes av beløpet uten MVA hvis foretaket er MVA-registrert, ellers med MVA. Regnskapet må vise hvilket grunnlag som er brukt.
-- **Sendes til** byantikvaren.kart@trondheim.kommune.no. Utbetalingen utløses av en EHF-faktura fra tilskuddsmottaker til Trondheim kommune på tilskuddsbeløpet, merket TK-org.kode **525000** i feltet «Deres ref.». Anmodningen (vedlegg 2) og rapporten legges ved fakturaen. **EHF-fakturaen og regnskapsvedlegget er ikke en del av denne oppgaven.** Oppgaven er sluttrapporten.
-- **Originalene** (tilsagnsbrevet, vedlegg 1 og vedlegg 2 som PDF) ble lagt i `temp/` 30.11.2026 og skal ikke ut av `temp/`. Markdown-avskriftene i `bakgrunn/stotte/bya/` er kilden, og utbetalingsanmodningen skal kunne lages ut fra dem alene. Avskriftene har avvik fra originalene, som rettes i første deloppgave.
-- **Frist:** Tilsagnsbrevet satte arbeidene til 30.10.2025 og rapport med regnskap til 01.12.2025, med forbehold om at utsettelse må søkes i god tid. Det ble søkt om forlengelse til 31.12.2026 i endringsmeldingen fra juni 2026. Ifølge brukeren 30.11.2026 er forlengelsen innvilget.
-- **Utbetalt så langt: ingenting.** Ifølge brukeren 30.11.2026 ble utbetalingsanmodningene fra august 2026 til Byantikvaren og Kulturminnefondet aldri sendt. Utbetaling ble tatt opp med tilskuddsgiverne, men de mente det var utført for lite fysisk arbeid. Derfor ble anmodningen holdt tilbake til det fysiske arbeidet kunne vise at kostnadene tidlig i prosjektet (planlegging, rådgivning, kartlegging og myndighetsdialog) var nødvendige for å få det gjort. **Dette er en hovedlinje i rapporten:** den må knytte de tidlige kostnadene til det fysiske arbeidet de gjorde mulig.
-
-**Avklares med brukeren før arbeidet starter:**
-
-- **Tidspunkt og form.** Kjellerarbeidet står stille fram til befaringen med Riksantikvaren 14.12.2026, og selve utbedringen av bærekonstruksjonen er ikke utført. Skal rapporten dekke kostnadene som er påløpt, med søknad om utsettelse for resten, eller vente til etter befaringen? Tilsagnsbrevet nevner ikke delutbetaling.
-- **Frist.** Gjelder forlengelsen til 31.12.2026?
-
-**Arbeidsform: review, iterativt.** De tre siste deloppgavene kjøres hver for seg i runder:
-
-1. Lag et utkast.
-2. Start 3–4 Opus-agenter parallelt, hver med en egen, relevant rolle (se deloppgavene). Hver agent får dokumentet og kildene og leverer tilbakemeldinger, men endrer ikke noe selv. Agentene startes uten worktree.
-3. Hovedsesjonen samler alle tilbakemeldingene og vurderer dem. Den forkaster det som er feil, går utenfor oppgaven eller strider mot kildene, og velger det som gjør dokumentet bedre. Tilbakemeldingene tas ikke rett inn.
-4. Lag en kuratert ny versjon og kjør en ny runde.
-
-Rundene stopper når dokumentet vurderes som «bra nok», det vil si at en runde ikke gir vesentlige innvendinger, bare småting. De stopper også når det har gått ca. **20 minutter** på deloppgaven. Hvis tiden stopper arbeidet, rapporteres innvendingene som gjenstår, til brukeren. Hver runde loggføres kort under deloppgaven: antall innspill, hva som ble tatt inn og hva som ble forkastet, med begrunnelse.
-
-**Påstander som skal strykes eller nyanseres (brukerens regel 30.11.2026):** Kommer påstanden fra Byantikvaren, kan den strykes eller nyanseres i kurateringen. Kommer den fra prosjektets egne folk (Ole Morten/HRP, Kristian/KMTE, SAAHA, prosjektleder, Ole Stenmo/Harboe & Leganger), skal brukeren spørres før den strykes eller nyanseres. Mangel på skriftlig kilde er ikke nok grunn til å fjerne en påstand fra egne fagfolk.
-
-**Berørte filer (samlet):**
-
-- Endres: `bakgrunn/stotte/bya/tilsagnsbrev.md`, `bakgrunn/stotte/bya/akseptskjema.md`, `bakgrunn/stotte/bya/utbetalingsskjema.md`
-- Opprettes: `stotte/<dato>_bya_sluttrapport.md`, nye bilder i `bilder/`, PDF bygget med KodeWorks-malen
-- Leses: `stotte/2026-06-25_bya_framdriftsrapport.md`, `stotte/2026-06-25_bya_endringsmelding.md`, `bakgrunn/2026-07-01_bya_bekreftelse_konseptendring.md`, `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md`, `leveranser/2026-04-20_fg30_arbeidsrapport.md`, `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, `referat/*`, `temp/bilder/processed/`, `../kodeworks/docs/`
-
-**Kobling:** T04 (utbetalingsanmodning BYA), T141 (vedleggsrapport KMF/BYA), T21 og T85 (endringsmelding BYA, arkivert), T96 (arbeidsrapport BYA, arkivert), T194 (bruker denne som mal).
-
-**Løst 30.11.2026:** Sluttrapporten er ferdig i fire deloppgaver:
-
-- avskriftene er rettet
-- teksten (v7) er ferdig etter 4 review-runder
-- 26 bilder er valgt (v8)
-- PDF-en er bygget med KodeWorks-malen
-
-**Kilde:** `stotte/2026-11-30_bya_sluttrapport.md` \
-**PDF:** `leveranser/2026-11-30_bya_sluttrapport.pdf`, 14 sider \
-**Byggescript til gjenbruk:** `scripts/build_kodeworks_pdf.py`
-
-Detaljer står under hver deloppgave. Utbetalingsanmodningen (vedlegg 2 med EHF-faktura og regnskap) er ikke en del av denne oppgaven.
-
-**Kommentarer fra Kristian 30.11.2026, tatt inn 01.12.2026 etter vurdering og avklaring med brukeren:** Kommentarene er tatt inn i alle tre sluttrapportene der den samme teksten står (Byantikvaren, Kulturminnefondet og UNI). Alle PDF-ene er bygget på nytt: Byantikvaren 15 sider, Kulturminnefondet 15, UNI 9.
-
-- **Tilpasning for byggeperioden:** Vann, avløp og strøm er tilpasset sammen med brannalarm og brannslanger, etter råd fra brannrådgiver, og av rørlegger og elektriker.
-- **Minilagercellene i 2. etasje** er beskrevet som demontert. Brukeren sier at de er ferdig når rapportene leveres. I UNI-rapporten er avsnittet om utkoblet deteksjon satt i preteritum.
-- **HMS:** Ny setning om at toalettet og oppholdsrommet skal ivareta HMS for arbeiderne og bygget fram til ferdigstillelse.
-- **Strekkstagene** er presisert til «i etasjeskillet mellom kjeller og 1. etasje».
-- **Tømmeret** er «lagret i kjelleren mot kanalen i påvente av gjenbruk», som Kristian sier. Brukeren har bekreftet det, selv om e-posten 27.11 sa 1. etasje. Bildet er byttet til `20261201_143441` (kappede stokker lagret i kjelleren). Kristian påpekte 01.12 at det forrige bildet, `20261122_103708`, viser materialer som er kastet. Det nye bildet er et skjermbilde fra Drive (`IMG_6482.PNG`), beskåret til 3:4 som nabobildet. Bildeteksten har ingen dato fordi skjermbildet ikke viser når bildet ble tatt. PDF-ene til Byantikvaren og Kulturminnefondet er bygget på nytt etter byttet, 15 sider hver.
-- **Prøvegravingen** er beskrevet uten å si hvem som ba om den: en mindre seksjon er klargjort for å se sidesnittet av massene, og prøvegravingen er gjort etter samme skriftlige instruks som alt annet arbeid i kjelleren, med stans ved fast grunn eller funn.
-- **Ellers:** «fyllittskifer-pukk», «elektrisk motorsag», «ikke brukt gravemaskin eller andre bensindrevne maskiner», «KMTE AS» (Brønnøysundregisteret, org.nr. 812 977 342), og at HRP AS også har rollen som rådgivende brann.
-
-**Tilbakemelding fra Ole Morten 01.12.2026, tatt inn samme dag:** Natursteinsmuren skal være synlig fra Nidelva. Det er det Byantikvaren er opptatt av, og det endringsmeldingen fra juni 2026 mente med «bevart synlig». Muren har aldri vært lovet synlig fra innsiden av bygget. Mot kjelleren støpes en ny betongvegg inntil muren, slik at gulv og vegger får vanntette skjøter. Grunnlaget er snittegningen fra Ole Morten og Adnan, som gjelder natursteinsmuren. Setningen «skal stå synlig i den ferdige kjelleren» er rettet i sluttrapportene til Byantikvaren og Kulturminnefondet, og begge PDF-ene er bygget på nytt. UNI-rapporten sier bare at muren bevares, og er ikke endret.
-
----
-
-### T193.01 `[x]` Rett avskriftene av tilsagnsbrevet og vedleggene
-
-**Mål:** Avskriftene i `bakgrunn/stotte/bya/` skal være så tro mot originalene at utbetalingsanmodningen kan lages ut fra dem alene, uten PDF-ene. Ingen review-runder. Det er en kontroll mot originalene.
-
-**Avvik funnet 30.11.2026 (originalene ligger i `temp/`):**
-
-- `utbetalingsskjema.md` mangler feltene «Eiendommens adresse», «Postnr./sted», «På vegne av eiendommen» og «Mobil». Originalen skriver «tilskuddsbrev med referanse», ikke «tilsagnsbrev». Fotnoten skal gjengis ordrett, med Eye-share.
-- `akseptskjema.md` er en utfylt versjon, ikke det blanke skjemaet. Skill mellom originalskjemaet og det som ble fylt inn. Det må komme fram hvilke opplysninger som var original tekst og hvilke som ble fylt inn.
-- `tilsagnsbrev.md` gjengir forutsetningstabellen omskrevet og mangler journalnr. 52191/2025, e-postadressen for klage (`eskatt.postmottak@trondheim.kommune.no`), punktet om tidligere tilskudd og ordet «primært» ved fristene 30.10.2025 og 01.12.2025. Bruk ordrett tekst der den har betydning for vilkår og frister.
-- Alle tre får `kilde:`-felt med originalt PDF-filnavn:
-  - «Fjordgata 30 - Søknad om tilskudd rehabilitering av bærekonstruksjon(ref. CS0495805).pdf»
-  - «Vedlegg 1 Akseptskjema tilskudd brygger.pdf»
-  - «Vedlegg 2 Anmodning om utbetaling av tilskudd bryggene.pdf»
-
-**Metode:** `pdftotext -layout` på PDF-ene i `temp/`, til stdout eller scratchpad, ikke til nye filer i prosjektet. PDF-ene flyttes ikke.
-
-**Estimat:** 5–10 minutter.
-
-**Løst 30.11.2026:** Alle tre avskriftene er skrevet på nytt fra `pdftotext -enc UTF-8 -layout` av originalene i `temp/`. Uttrekket ble lagt i scratchpad. Alle tre har frontmatter med `kilde:` (originalt filnavn) og en merknad om kontroll mot originalen.
-
-- `tilsagnsbrev.md`: ordrett tekst med journalnr. 52191/2025, «primært» ved begge fristene, punktet om tidligere tilskudd, e-postadressen for klage, kopimottaker og bunntekst. I forutsetningstabellen er kolonnene «Dokumentasjon» og «Vurdering» slått sammen, fordi tekstuttrekket ikke viser entydig hvilken kolonne merknadene står i. Det står forklart i filen.
-- `utbetalingsskjema.md`: alle felt fra originalen, inkludert «Eiendommens adresse», «Postnr./sted», «På vegne av eiendommen» og «Mobil». Ordlyden er «tilskuddsbrev med referanse», og fotnoten med Eye-share er gjengitt ordrett. En merknad forklarer layouten med to kolonner. Utbetalingsanmodningen kan dermed lages ut fra denne filen alene.
-- `akseptskjema.md`: delt i del 1, det blanke originalskjemaet ordrett, og del 2, de utfylte verdiene fra den tidligere avskriften. Del 2 er merket som ikke verifisert mot det som faktisk ble sendt inn. «Anmodning om sammenslåing» er merket som et tillegg som ikke er et felt i skjemaet.
-
----
-
-### T193.02 `[x]` Skriv rapportteksten (review, iterativt)
-
-**Mål:** Teksten i sluttrapporten, i Markdown, på norsk. Den dokumenterer alt arbeid siden tilsagnet 02.05.2025, før, under og etter, med materialbruk og metoder, og viser at de antikvariske forutsetningene er fulgt.
-
-**Kilder:** Bruk alle kildene som står under «Leses» i hovedoppgaven. Bruk ingen påstander som ikke står i kildene. Bruk skillen `/framdriftsrapport` og tidligere rapporter til Byantikvaren som utgangspunkt. Bildene settes inn som plassholdere med beskrivelse av hva bildet skal vise. Bildene velges i neste deloppgave.
-
-**Føringer for innholdet fra brukeren (30.11.2026):**
-
-- **Hovedlinje:** Prosjektet presenteres som en helhet. Forarbeid, rådgivning, kartlegging, myndighetsdialog og fysisk arbeid er trinn som alle var nødvendige for å komme dit prosjektet er nå. Det er svaret på tilbakemeldingen om at det var utført for lite fysisk arbeid.
-- **Ingen kostnadstall i sluttrapporten.** Økonomien rapporteres på egen mal, og tall i to dokumenter kan ikke risikere å avvike fra hverandre. Rapporten har ingen påløpte kostnader, ingen beløp per kostnadstype og ingen kobling mellom bilag eller timer og bestemte delresultater. Tall fra innvilgede vedtak (tilskuddsbeløp og godkjent budsjett) kan stå i kapittelet om tilskuddet. Prosjektet beskrives som en helhet der alle trinn var nødvendige.
-- **Budsjettet tas med:** Godkjent prosjektbudsjett var 2 285 714 kr. Det ble søkt nedjustert til 1 666 667 kr, så støtteintensiteten blir 30 %, og forlengelse og nedjustering er innvilget. Tilskuddet på 500 000 kr er uendret.
-- **Tverrstokkene beskrives som gjennomført, uten forbehold.** Grunnlaget:
-  - Fjerningen er en forutsetning i den godkjente rammesøknaden for kontorombyggingen, som er lagt på is, og den er kjent for Byantikvaren.
-  - Det er en del av ombrukskartleggingen å vurdere råte, fjerne det som er dårlig og ta vare på det som kan brukes.
-  - RIB bekreftet 05.11.2026 at bjelkene kan fjernes.
-  - Byantikvaren har hele tiden rådet at det bak muren kan fjernes kontrollert og dokumentert, og at det som kan gjenbrukes, tas vare på. Det er det som er gjort.
-  - Riksantikvarens ansvar, sammen med fylkeskommunen, gjelder graving, ikke tverrstokkene.
-- **Holdes utenfor:** Byantikvarens ønsker om lafting og rundtømmer på granittfot, og byggesaken generelt. Rapporten holder seg innenfor prosjektbeskrivelsen til Byantikvaren og Kulturminnefondet.
-- **Brannsikring:** bare korte avsnitt.
-- **Hvem som har utført arbeidet:** egne ansatte, innleid personell (KMTE, HRP, SAAHA) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. Hvilke organisasjoner det er, er ikke et tema.
-
-**Reviewer-roller (forslag):**
-
-- **Byantikvarens saksbehandler**, som skal godkjenne rapporten: dekker den vilkårene, og er det tydelig hva tilskuddet er brukt til?
-- **Bygningsvernfaglig antikvar og tradisjonshåndverker:** materialer, metoder, reversibilitet, gjenbruk og presis fagterminologi.
-- **RIB med kjennskap til bryggekonstruksjoner:** stemmer påstandene om bæring, tverrbjelker, søyler og fundamenter med notater og RIB-bekreftelser?
-- **Kritisk faktasjekker:** hver påstand mot kildene, datoer og tall, og ingen salgsspråk (jf. «Tone og format» i CLAUDE.md).
-
-**Estimat:** inntil 20 minutter.
-
-**Review-logg:**
-
-- **Runde 1 (30.11.2026, utkast v1):** 4 reviewere, 53 innspill, 28 av dem vesentlige.
-  - **Tatt inn:**
-    - Bolverket er plassert *innenfor landkaret* (det var feil plassert «mot kanalen»), med preteritum og Byantikvarens soneinndeling forklart.
-    - Tverrstokkene er beskrevet som bolverkets nederste lag, og de tre lagene i bolverket er med, med dimensjoner.
-    - Bekreftelsen 01.10 er avgrenset til det som var kappet da.
-    - RIBs resonnement er lagt til (stokkene ligger an uten innfesting, og strekkstagene tar strekkreftene).
-    - Påstander uten kilde er strøket eller nyansert: stripefundamentene, «brukbar stand», «god stand», trykkimpregnering og «ikke inngrep i muren».
-    - Massene beskrives som «vår vurdering på stedet».
-    - Riksantikvaren med Vitenskapsmuseet og NIKU.
-    - 2. etasje «pågår».
-    - Statustabell per søkt arbeid, med statusene forberedt, delvis og utført.
-    - Konkrete verktøy.
-    - Fotorutinen er knyttet til arbeidsinstruksen fra 01.09.
-    - Fagterminologi: strekkstag i stedet for strekkfisker, stolpe og søyle skilt.
-  - **Forkastet:**
-    - Å gjengi Byantikvarens reaksjon 27.10 og 27.11 på tverrstokkene. Brukerføringen er at de beskrives som gjennomført.
-    - Å fjerne budsjettallene. Brukeren ba om budsjettet, og det er vedtakstall.
-    - Å stryke setningen om rammesøknaden. Brukeren bekrefter at den er godkjent.
-    - Vedlegg av elementregister. Det finnes ikke i kildene.
-    - Antall, dimensjoner og lagring av sparte stokker. Det er ikke dokumentert.
-    - Oppstartsmøte. Ingen kilde, og kravet gjelder tak og fasade.
-    - Håndtering av fristen 31.12.2026. Det er brukerens beslutning, utenfor rapporten.
-- **Runde 2 (30.11.2026, utkast v2):** 4 reviewere, 26 innspill, 10 av dem vesentlige. Både antikvar og RIB vurderer teksten som faglig god nok etter rettinger.
-  - **Tatt inn i v3:**
-    - Tverrstokkene nevnes åpent i sammendraget.
-    - Rammesøknaden: «følger av senkingen av kjellergulvet», som er mer presist mot søknadsteksten fra 2023.
-    - Riksantikvarens føring er tidfestet: svar 24.09.2026 («ikke grav ned i faste masser», befaring når løst materiale er ryddet).
-    - Midlertidig sikring er lagt til i gjenstående arbeid.
-    - Statusrad 3 er satt til «delvis utført».
-    - Bekreftelsen 01.10 gjelder gjenbruk «utenfor den eldre steinmuren».
-    - Den tvetydige «over natursteinsmuren» er fjernet.
-    - Vestside-skadene er presisert, og vi-formen er nøytralisert.
-  - **Forkastet:**
-    - Å stryke ombrukskartleggingen. Det er oppgitt av brukeren.
-    - Endring av «2,5 m». Kilden sier høyde fra kjellertaket.
-    - Endring av dugnadsformuleringen. Brukerens ordlyd.
-    - Fein-sag strøket. Den er verifisert i arbeidsrapporten fra april.
-  - **Krever brukerens svar:**
-    - Hva skjedde med bjelkene som var mellomlagret i kjelleren (søknadspunkt 4)?
-    - Ble det funnet opprinnelige paneler eller interiør (søknadspunkt 3)?
-    - Er «tørrmuren mot kanalen» den samme muren som natursteinsmuren?
-    - Saksbehandler-reviewen godkjenner fortsatt ikke rapporten som sluttrapport, fordi istandsettingen gjenstår (statustabellen viser det). Brukeren må avgjøre om den sendes som sluttrapport eller som delrapport.
-- **Stoppet etter runde 2** på grunn av tidsrammen (ca. 20 min). Utkast v3 ligger i `stotte/2026-11-30_bya_sluttrapport.md`.
-- **Avklaringer fra brukeren 30.11.2026 (v4–v5):**
-  - Rapporten er en **sluttrapport**. Det som ikke er utført, avhenger av arbeid som må sluttføres først. Byantikvaren har muntlig sagt at de ikke ser svart-hvitt på måloppnåelse.
-  - Statustabellen er erstattet med stikkordslister: oppnådd, og gjenstående med hva det avhenger av.
-  - Mellomlagret tømmer og gulvplank: det som kunne tas vare på, er kappet for gjenbruk, og det råtne er kastet.
-  - Tørrmuren og natursteinsmuren er samme mur. Steinene er lagt i nærheten av muren, ikke på den.
-  - Påstander fra egne folk som er gjeninnført eller rettet:
-    - Fundamenteringen langs langveggene er i ok stand, men støpt rundt rundtømmer i varierende tilstand og må vurderes nærmere.
-    - Elementene er i hovedsak fotografert før, under og etter, med skadetype.
-    - Rammesøknaden: de tekniske tegningene viser betongfundamenter dypere enn stokkene. Fjerningen er derfor en forutsetning. Stokkene var ikke avdekket da søknaden ble laget.
-    - 2,60 m + 20 cm (står i e-postene).
-    - Muren er i brukbar stand.
-    - Ingen trykkimpregnering og ingen gravemaskin.
-  - Helhetsperspektivet skal komme fram implisitt, ikke som sitat. Det er ivaretatt av kapittelet om prosjektets trinn.
-  - De øvrige nyanseringene (fyllmasse og Riksantikvarens vurdering, «underlag», strekkstag, «med sikte på» gjenbruk, «store deler» råteskadet) står etter prosjektleders anbefaling, uten innvending fra brukeren.
-- **Runde 3 (v5):** 4 reviewere, 18 innspill. Påstander fra egne folk er bare stilt som spørsmål, ikke foreslått strøket.
-  - **Tatt inn i v6:**
-    - Avgrensningen fra 12.08 er sitert ordrett («ovenfor muren»).
-    - De to listene over gjenstående arbeid er slått sammen til én, med «avhenger av» per punkt. Vurdering av fundamenteringen langs langveggene og istandsetting foran landkaret er lagt til.
-    - «Med sikte på gjenbruk» står likt i begge listene.
-    - Det står eksplisitt at tømmeret innenfor landkaret er fjernet.
-    - Rammesøknaden er presisert som «lagt på is etter omleggingen til minilager».
-    - Argumenterende innledninger er strøket, så helheten kommer fram implisitt.
-    - Elementfoto kan ettersendes, og videre dokumentasjon legges fram på de faste befaringene.
-  - **Forkastet:**
-    - Å utfordre 2,60 m + 20 cm, begrunnelsen om rammesøknaden og dugnadsformuleringen. Det er brukerens bekreftede påstander.
-    - Å endre «2,5 m målt fra kjellertaket». Kilden er «3 m høyde fra tak kjeller».
-- **Runde 4 (v6, bekreftelse):** Saksbehandler, RIB og antikvar godkjenner.
-  - Antikvar og faktasjekker fant tre interne motsigelser. De er rettet i v7: sammendraget er likt med «Oppnådd», punktet om tilbakeføring er presisert, og overskriften er endret fra «Minst mulig inngrep» til «Avgrensning av inngrep».
-
-**Løst 30.11.2026:** Teksten er ferdig etter 4 review-runder, ca. 2 900 ord, i `stotte/2026-11-30_bya_sluttrapport.md` (status v7 i frontmatter). Bildene er plassholdere og velges i neste deloppgave. Saksbehandler-reviewen minner om at bildene må være på plass før innsending, fordi skjemaet krever beskrivelse «også med bilder».
-
----
-
-### T193.03 `[x]` Velg bilder (review, iterativt)
-
-**Mål:** Ca. **26 bilder** i sluttrapporten til Byantikvaren. Bildene skal underbygge teksten avsnitt for avsnitt og vise tilstanden før, under og etter. Bildetekstene skal stemme med det bildet faktisk viser. Oppgaven skal kunne løses i sin helhet fra en ny chat uten mer kontekst enn det som står her og i filene det vises til.
-
-**Hvorfor bilder er påkrevd:** Utbetalingsskjemaet (vedlegg 2) og akseptskjemaet krever en «skriftlig rapport med beskrivelser av gjennomførte tiltak, før, under og etter utførelse. Materialbruk og metoder skal være beskrevet, også med bilder». Se `bakgrunn/stotte/bya/utbetalingsskjema.md`.
-
-**Inndata:**
-
-- **Rapporten:** `stotte/2026-11-30_bya_sluttrapport.md`, teksten er ferdig (v7). Den har 21 bildeplassholdere på formen `> **[Bilde: <hva bildet skal vise>.]**`, plassert under kapitlene. Plassholderne er bildebehovet. Teksten skal **ikke** endres i denne deloppgaven, bortsett fra plassholderne og bildetekstene. Oppdager du en faktafeil i teksten via et bilde, noteres det i loggen og tas opp med brukeren.
-- **Bildearkivet:** `temp/bilder/processed/` har 1 673 JPG-er. Filnavnet `YYYYMMDD_HHMMSS.jpg` er tidspunktet bildet ble tatt (EXIF). Relevant periode er **januar 2025 til november 2026**, ca. 500 bilder. Flest er fra august, oktober og november 2026. Bilder fra januar og mars 2025, altså før tilsagnet 02.05.2025, **kan brukes** for å vise utgangspunktet (avklart av brukeren).
-- **Scorer:** `data/scores_total.csv` har kolonnene `filnavn, sharpness, exposure, brisque, musiq, tag_score, total, manual`. **Alle bildene er scoret**, også oktober og november, så scoringen skal ikke kjøres på nytt. `manual` er manuell rating der den finnes, og den overstyrer `total`. Tags fra RAM+ ligger i `data/scores_ram.csv` og kan brukes som hint om innholdet. Se `docs/bildescoring.md`.
-- **Bilder som finnes fra før:** `bilder/` har 24 bilder fra tidligere rapporter. De kan gjenbrukes, særlig som før-bilder. Sjekk at filnavnet ikke kolliderer før du kopierer inn nye bilder.
-- **Faktagrunnlag for bildetekster:** `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md` (hva som skjedde hvilken dag i oktober og november), `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md` (bolverk, kavlegulv og skader), `referat/2026-08-12_befaring_byantikvaren_kmf.md` og `referat/2026-10-01_befaring_byantikvaren.md`.
-
-**Avklart med brukeren 30.11.2026:**
-
-- Ca. 26 bilder, som gir 4–6 sider med bilder.
-- **Ansikter er ikke grunn til å utelate et bilde.** Gjenkjennelige ansikter, særlig av studenter og russ, skraveres om nødvendig.
-- Bilder fra før tilsagnet kan brukes som utgangspunkt.
-- Byantikvarens egne illustrasjoner fra uttalelsen 04.09.2026 skal **ikke** tas med.
-- Det er forhåndsgodkjent at oppgaven tar ca. 35–45 minutter, inkludert maks 20 minutter med review-runder. Det kan startes uten ny bekreftelse av tidsestimatet.
-
-**Fremgangsmåte:**
-
-1. **Bildebehov (~2 min).** Hent ut de 21 plassholderne fra rapporten. Lag en liste over behov med kapittel, hva bildet må vise, om det er før, under eller etter, sannsynlig periode (fra rapportteksten og e-postene) og sted i bygget (kjeller innenfor landkaret, foran landkaret, 1. etasje eller 2. etasje). Plassholderne kan slås sammen eller deles, så lenge totalen blir ca. 26 bilder og hvert tiltak har før/under/etter der det finnes bilder.
-
-2. **Kontaktark (~3 min).** Lag oversiktsark med miniatyrer av alle bildene i perioden 2025-01 til 2026-11, i sesjonens scratchpad-mappe og ikke i prosjektet. Bruk ImageMagick: `magick montage` på Windows, `montage` på Linux. Sjekk først med `magick -version` eller `montage -version`. Ca. 20 bilder per ark (5×4), ca. 300 px per miniatyr, og etikett med filnavn og `total`-score. Det gir ca. 25 ark. Scoren er bare informasjon og **ikke et filter**. Et teknisk svakt bilde kan være det eneste som dokumenterer et funn eller et arbeidstrinn.
-
-3. **Klassifisering (~5 min, 4 Opus-agenter parallelt, uten worktree).** Fordel arkene på periodene til og med juli 2026, august–september 2026, oktober 2026 og november 2026. Hver agent ser på arkene sine (Read på bildefilene) og leverer en tabell med én rad per relevant bilde:
-   - filnavn
-   - sted i bygget
-   - innhold, med stikkord som bolverk, kavlegulv, tverrstokk, natursteinsmur, fyllmasse, fundament fra 1980-tallet, strekkstag, demontering, sortering/container, gjenbrukstømmer, toalett/oppholdsrom, brannsentral, graving og dumper
-   - før, under eller etter
-   - teknisk brukbart, ja/nei
-   - gjenkjennelige ansikter, ja/nei
-   - hvilke behov fra steg 1 bildet kan dekke
-
-   Agentene endrer ingen filer. Irrelevante bilder (privat, dupliserte serier, uskarpe uten innhold) hopper de over.
-
-4. **Utvalg (~10 min, hovedsesjonen).** For hvert behov åpner du 2–4 kandidater i full størrelse og velger ett hovedbilde og ett reservebilde. Prioriter:
-   - innhold som dokumenterer påstanden i teksten
-   - bildepar før og etter fra samme ståsted
-   - variasjon
-   - teknisk kvalitet
-
-   Skriv bildeteksten ut fra det bildet faktisk viser, med dato (`DD.MM.YYYY` fra filnavnet) og sted i bygget, uten tolkning utover kildene. Behov uten godt bilde slås sammen med et annet, eller tas med på listen over mangler til brukeren. Det kan være brukeren har bilder på Drive eller fra Kristian som ikke er hentet.
-
-5. **Skravering av ansikter (ved behov).** Gjør det bare på kopien i `bilder/`, aldri på originalen i `temp/`. Finn ansiktsområdet visuelt og bruk `magick <inn> -region <B>x<H>+<X>+<Y> -blur 0x30 <ut>`. Bruk `-scale 5%` og `-scale 2000%` på regionen hvis du vil ha piksellering. Kontroller resultatet ved å se på bildet. Bildet får suffikset `_skravert` i filnavnet.
-
-6. **Innsetting i rapporten.**
-   - Kopier valgte bilder til `bilder/` med originalt filnavn (sporbarhet til arkivet). Skaler ned til maks ca. 1 600 px på lengste side hvis de er større, men aldri originalen.
-   - Erstatt plassholderne med **Markdown pipe-tabeller**: header-rad med to bilder, separator `:---:|:---:`, og body-rad med bildetekst i kursiv. Se arbeidsregelen om bildegrid i CLAUDE.md. Stien fra `stotte/` er `../bilder/<fil>.jpg`. Eksempel:
-
-     ```
-     | ![](../bilder/20261113_101500.jpg) | ![](../bilder/20261123_141200.jpg) |
-     |:---:|:---:|
-     | *Kjelleren innenfor landkaret før fjerning av omrørte masser, 13.11.2026.* | *Samme område etter fjerning, 23.11.2026.* |
-     ```
-
-   - Står et bilde alene, får tabellen bare én kolonne.
-   - Oppdater kapittelet «Fotodokumentasjon» hvis antallet bilder i arkivet har endret seg.
-   - Sett `status:` i frontmatter til «Tekst og bilder ferdig (v8) — bygging gjenstår» når deloppgaven er ferdig.
-
-7. **Review, iterativt (maks 20 min).** Følg arbeidsformen i hovedoppgaven: 4 Opus-agenter med hver sin rolle gir tilbakemeldinger uten å endre filer. Hovedsesjonen vurderer og kuraterer, og så tas en ny runde. Rundene stopper når en runde bare gir småting, eller når de 20 minuttene er brukt. Agentene **må se bildene**: be dem lese rapporten og åpne hver bildefil den viser til. Gjenbruk samme agenter mellom rundene med SendMessage, så slipper de å lese alt på nytt. Regelen om påstander gjelder også her: påstander fra prosjektets egne folk skal ikke strykes eller svekkes uten at brukeren er spurt.
-
-   **Reviewer-roller:**
-   - **Bilderedaktør:** komposisjon, lesbarhet i trykk (A4, to bilder per rad), variasjon, for mange like bilder og rekkefølge.
-   - **Byantikvarens saksbehandler:** dokumenterer bildene det teksten påstår? Er før, under og etter dekket for hvert tiltak? Mangler det noe vesentlig?
-   - **Faktasjekker for bildetekster:** dato (filnavn), sted i bygget og innhold, kontrollert mot bildet og mot rapporten og kildene.
-   - **Personvern og HMS:** gjenkjennelige ansikter som ikke er skravert, eller dårlig skravert. Forhold på bildene som kan virke uheldige i en rapport til en myndighet (verneutstyr, rot, risiko). Slike bilder byttes til reservebildet heller enn at de forklares bort.
-
-8. **Logg og avslutning.**
-   - Loggfør hver runde under denne deloppgaven: antall innspill, hva som ble tatt inn og hva som ble forkastet. Mønsteret er «Review-logg» under rapportteksten.
-   - Marker deloppgaven `[x]` med en **Løsning**-notis som lister bildene som er brukt, eventuelle skraverte bilder og mangler som er meldt til brukeren.
-   - Ikke kjør git, og ikke lag docx.
-   - Sjekk at det ikke ligger igjen `agent-*`-mapper i `.claude/worktrees/`.
-
-**Berørte filer:**
-
-- Endres: `stotte/2026-11-30_bya_sluttrapport.md` (plassholdere byttes ut med bildetabeller, og frontmatter-status), `TASKS.md`
-- Opprettes: ca. 26 bilder i `bilder/` (eventuelt med `_skravert`), og kontaktark i scratchpad (ikke i prosjektet)
-- Leses: `temp/bilder/processed/`, `data/scores_total.csv`, `data/scores_ram.csv`, `docs/bildescoring.md`, kildene for bildetekstene listet over
-
-**Estimat:** 35–45 minutter totalt, forhåndsgodkjent av brukeren. Bildene bruker mange tokens i klassifiseringen og review-rundene.
-
-**Review-logg:**
-
-- **Klassifisering (30.11.2026):** 27 kontaktark (507 bilder fra 2025-01 til 2026-11) i scratchpad, fordelt på 4 agenter etter periode. Bildene fra 23.05.2026 (`20260523_150000_*`) har et syntetisk klokkeslett og usikker dato, og er ikke brukt. Filnavnene settes fra EXIF DateTimeOriginal i `process_images.py`. EXIF-dataene er fjernet i de prosesserte filene, men datoene i filnavnene står seg.
-- **Utkast v8a:** 25 bilder. Brannsentralen har ikke bilde, fordi det ikke finnes noe i arkivet. Plassholderen er fjernet.
-- **Runde 1:** 4 reviewere (bilderedaktør, saksbehandler, faktasjekker, personvern/HMS), ca. 45 innspill, 11 av dem vesentlige.
-  - **Tatt inn:**
-    - Gravebildet med fritidssko er byttet med dumperbildet (`20261113_185911`), av hensyn til HMS. Bildet viser også dumperen teksten nevner.
-    - Bildet med åpen, usikret grop (`20261007_105646`) er byttet med `20261007_105633`. Det løste også spørsmålet om gropa viste natursteinsmuren eller den runde kummen.
-    - Nærbildet `20260812_130337` viste lite på trykk. Det er byttet med `20260812_131105`, svertet tømmer.
-    - `20260928_013144` er flyttet til tilstand, med tekst om råte.
-    - Meiselhammer-bildet er fjernet, fordi det ikke viste arbeidet. Etter-bildet `20261127_110027` er lagt til i stedet.
-    - Oppholdsrommet er byttet til `20261119_063941`, som er ryddigere og viser de gjenbrukte dørene.
-    - Bildetekster rettet: motorsag i stedet for «kapping», «søylene», fraksjonene, fundamentet fra 1980-tallet uten påstand om alderen på kuttene, og steinene «i nærheten av muren, ikke på den».
-  - **Forkastet:**
-    - Endringer i rapportteksten (tverrstokkene og befaringen 27.11, 2,60 m + 20 cm, manuell oppmåling, kilden for kopper/blikkbokser). Teksten er låst i denne deloppgaven, og påstandene kommer fra prosjektets egne folk.
-    - Å fjerne `20260928_013200` (før kapping). Saksbehandleren krever før/under/etter.
-    - Beskjæring og lysjustering. Det hører til byggesteget.
-- **Runde 2:** 4 reviewere, ca. 15 innspill. Bare ett var vesentlig, og det gjaldt teksten (se mangler).
-  - **Tatt inn:**
-    - Radene med bare ett bilde er fjernet ved å flytte `20261113_090400` til avsnittet om stokkene.
-    - «Forkullet» er endret til «svertet», fordi brannskaden ikke kan bekreftes ut fra bildet.
-    - Bildetekstene til `013148`, `105633` og `110027` er gjort nøytrale.
-    - Bildeteksten til oppholdsrommet nevner at dørene og platene er fra minilagercellene. Dørskiltet «221 DRATINI» er et cellenavn, ikke en person, og er ikke sladdet.
-  - **Forkastet:**
-    - Å fjerne flere oversiktsbilder fra kjelleren. De trengs for å dekke før/under/etter.
-  - **Status:** Saksbehandleren godkjenner bildedelen, med ett vilkår om teksten. Rundene er stoppet fordi det bare gjenstår småting (ca. 15 min med review).
-
-**Løsning (30.11.2026):** 26 bilder i 13 rader med to bilder i `stotte/2026-11-30_bya_sluttrapport.md`. Status i frontmatter er v8.
-
-- **Utgangspunkt:** `20250129_131458`, `20250321_141117`
-- **Rydding:** `20260713_115731`, `20260729_134818`, `20260821_024626`, `20261011_202616`, `20261123_143722`, `20261119_063941`
-- **Avdekking:** `20260217_125936_001` (fantes fra før), `20260928_013158`, `20260928_013148`, `20260928_013150`
-- **Tilstand:** `20260812_130951`, `20260928_013144`, `20260812_131105`, `20261007_105633`
-- **Stokker:** `20260928_013200`, `20261112_062142`, `20261113_090400`, `20261122_130237`
-- **Masser:** `20261113_185911`, `20261122_122119`, `20261127_110006`, `20261127_110027`
-- **Mur:** `20260812_131324`, `20261117_135238`
-
-De nye bildene er kopiert til `bilder/` med originalt filnavn og nedskalert til maks 1 600 px. Ingen bilder er skravert, fordi ingen har gjenkjennelige ansikter. Kapittelet «Fotodokumentasjon» er uendret, og arkivet har fortsatt over 1 600 bilder. Det er ikke laget docx.
-
-**Mangler, meldt til brukeren:**
-
-1. **Elementserie.** Rapportteksten sier at elementene i hovedsak er fotografert før, under og etter med skadetype, og tilbyr å ettersende elementfoto. Arkivet har ingen slik serie. Saksbehandler-reviewen krever at dette avklares før innsending: enten skaffes bildene (for eksempel fra mappen «Ain bilder»), eller så justeres påstanden.
-2. **Brannskade.** Det er usikkert om `20260812_131105` viser brannskade eller bare svertet tømmer. Kulturminneansvarlig bør bekrefte. Hvis brannskaden bekreftes, kan bildeteksten si det.
-3. **Bilder som ikke finnes:** brannsentral med O-plan, opplagringsbukken (bilde 7–8 i notatet fra august, ikke i arkivet), prøvegravingen mot Fjordgata 28, de fire ubrukte søylefundamentene, laserscanning og detalj av kavlegulvet med lafteknuter og tappehull.
-4. **Uavklart lag.** `20261007_105633` viser et tett lag rundtømmer på langs. Det er uklart hvilket lag i bolverket det er.
-5. **Byggesteget:** beskjæring til likt format i radene og lysjustering av mørke bilder.
-
----
-
-### T193.04 `[x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
-
-**Mål:** En ferdig PDF av sluttrapporten i KodeWorks' visuelle profil, med samme innhold som Markdown-kilden `stotte/2026-11-30_bya_sluttrapport.md`. Tekst og bilder er ferdige og godkjent (v8). Oppgaven skal kunne løses i sin helhet fra en ny chat uten mer kontekst enn det som står her og i filene det vises til.
-
-**Avklart med brukeren 30.11.2026:**
-
-- `../kodeworks/docs` brukes **bare** for å få riktig formatering og visuell profil. Brukeren har gitt tillatelse til å bruke repoet: lese, kjøre Typst-binæren derfra og lage én lenke i dets `tmp/`.
-- Filer skal **ikke** kopieres unødvendig fram og tilbake. Markdown-kilden og bildene i `fjordgata30` er originalene.
-- Innholdet er låst. Denne deloppgaven gjelder form, layout og at PDF-en er komplett, ikke innhold. Faktafeil som oppdages, noteres til brukeren i stedet for å rettes.
-- Det er forhåndsgodkjent at oppgaven tar ca. 30–40 minutter, inkludert maks 20 minutter med review. Den kan startes uten ny bekreftelse av tidsestimatet.
-
-**Hvordan KodeWorks-malen virker (kartlagt 30.11.2026):**
-
-- **Byggingen:** `pnpm build` i `../kodeworks/docs` finner bare `.md`-filer i `deliverable/visualprofile/document/` (`src/targets/document.ts`). Typst kjøres med `--root` lik `kodeworks/docs` og kan ikke lese filer utenfor roten. `templates/brand.typ` leser farger og grafikk med rot-absolutte stier (`/deliverable/visualprofile/profile/...`), så roten kan ikke flyttes til en felles foreldremappe.
-- **Argumentene `pnpm build` gir Typst** (`src/typst.ts`, `sharedArgs` og `compile`): `compile --root <kodeworks/docs> --ignore-system-fonts --ignore-embedded-fonts --diagnostic-format short --font-path templates/fonts --input source=<sti fra roten med / foran> <templates/document.typ> <utfil.pdf>`. Typst kjøres fra `kodeworks/docs`. Binæren er `.tools/typst-0.15.1/typst.exe` på Windows og `typst` på Linux/macOS. Mangler den, henter `pnpm install` den. Advarsler fra Typst skal regnes som feil, slik byggingen gjør.
-- **Veiledning:** `../kodeworks/docs/deliverable/visualprofile/document/README.md`. Ukjente felt i frontmatter stopper byggingen. Felt for dokumentvarianten:
-  - `title`: et kolon gir en liten etikett over tittelen
-  - `subtitle`
-  - `date` på formen `YYYY-MM-DD`
-  - `company: KodeWorks Eiendom AS`, som gir org.nr. 920 478 506 i bunnteksten
-  - `contact` med `name`, `title`, `email` og `phone`
-  - `lang: nb`
-  - `opening: band`, som er standard
-- **Hva malen støtter:**
-  - faktalinjer (`**Etikett:** verdi` med `\` til slutt, rett etter tittelen, eller `::: {.facts}`)
-  - bildetabeller med bilder i header-raden og bildetekst under (2 eller 4 per rad i tekstbredden)
-  - enkle pipe-tabeller, sitater og statusmerker (`[Utført]{.ok}`)
-- **Begrensninger:** Ingen kursiv. `*tekst*` blir halvfet, fordi fonten ikke har kursiv. Rå HTML og LaTeX støttes ikke, og tegn som mangler i profilfonten stopper byggingen med linjenummer. Bildestier leses relativt til Markdown-filas mappe.
-- **Reglene i kodeworks-repoet gjelder for arbeidet der:** Ingen commit. Skriv bare i `tmp/` (git-ignorert). Mangler i malen løses ikke lokalt i ett dokument. De meldes som forslag til endring i den felles malen. Se `../kodeworks/docs/CLAUDE.md`.
-
-**Fremgangsmåte:**
-
-1. **Lenke og test (~2 min).** Lag én mappelenke `../kodeworks/docs/tmp/fjordgata30` som peker til `fjordgata30`-roten. På Windows: `New-Item -ItemType Junction` i PowerShell. På Linux/macOS: `ln -s`. Bygg en rask test med argumentene over, med `--input source=/tmp/fjordgata30/stotte/2026-11-30_bya_sluttrapport.md` og utfil i scratchpad.
-   - **Hvis Typst nekter å lese gjennom lenken** (feil om tilgang utenfor roten), stopp og spør brukeren. Anbefalt alternativ er en liten endring i byggingen i `kodeworks/docs`, slik at den godtar en kildefil utenfor dokumentmappen. Det blir en egen oppgave der. Nødløsningen er å kopiere `.md` og `bilder/` inn i `tmp/` før hver bygging.
-   - Testen vil sannsynligvis feile på frontmatter. Det rettes i steg 2.
-
-2. **Tilpass Markdown-kilden til malen.** Gjør det i originalen i `fjordgata30`, ikke i en kopi. Fila skal fortsatt fungere med pandoc.
-   - **Frontmatter:**
-     - `title: "Fjordgata 30: Rapport om gjennomførte tiltak"`
-     - `subtitle: "Tilskudd til rehabilitering av bærekonstruksjon, Byantikvaren i Trondheim, ref. 2025/5928"`
-     - `date:` (innsendingsdato; bruk dagens dato og nevn det for brukeren)
-     - `company: KodeWorks Eiendom AS`
-     - `contact:` Eirik Larsen, daglig leder, eirik.larsen@kodeworks.no, +47 416 70 269
-     - `lang: nb`
-     - Fjern `author` og `status`. Status for rapporten loggføres i stedet i denne deloppgaven.
-   - **«Om tilskuddet»:** tabellen med tom overskrift gjøres om til faktalinjer i `::: {.facts}`.
-   - **Overskriftsnivåer:** Sjekk hvordan malen viser `#` og `##` når tittelen står i frontmatter. Hvis `#` ikke gir et kapittelnivå, senkes alle kapitteloverskrifter ett nivå.
-   - **Bildestier** `../bilder/...` beholdes. De løses relativt til fila gjennom lenken.
-   - **Tegn og bredde:** Rett det byggingen klager på. Erstatt tegn fonten mangler med ekvivalenter, og del for brede tabeller.
-
-3. **Script for gjenbruk.** Lag `scripts/build_kodeworks_pdf.py`, kjørt med `uv run python scripts/build_kodeworks_pdf.py <kilde.md> [--output <pdf>]`. Scriptet:
-   - finner `../kodeworks/docs` (eller tar `--kodeworks <sti>`)
-   - lager lenken hvis den mangler
-   - kaller Typst-binæren med de samme argumentene som `pnpm build` gir, og feiler på advarsler
-   - skriver PDF-en til `leveranser/<kildenavn>.pdf` som standard
-
-   Scriptet brukes senere for sluttrapportene til Kulturminnefondet og UNI. Dokumenter det i `README.md` (verktøy) og `docs/referanse.md`. Koden skal være på engelsk.
-
-4. **Bygg og les PDF-en.** Bygg til `leveranser/2026-11-30_bya_sluttrapport.pdf` (git-ignorert). Gjør hver side om til PNG med `pdftoppm -r 100 -png` i scratchpad, og se gjennom alle sidene selv. Sjekk mot listen «Before you send» i malveiledningen:
-   - ingen enslige ord på en linje, ingen tomme sider og ingen overskrift nederst på en side
-   - riktig avsender i bunnteksten
-   - kontaktrad og dato
-
-5. **Review, iterativt (maks 20 min).**
-
-   **Hva som reviewes:** Den ferdige PDF-en, ikke Markdown-fila, siden layoutfeil bare synes i PDF-en.
-
-   **Hver runde:**
-   1. Hovedsesjonen bygger og lager sidebilder (PNG, ca. 100 dpi).
-   2. Tre Opus-agenter (uten worktree) går gjennom parallelt, hver i sin rolle. De endrer ingen filer og leverer en nummerert liste. Hvert punkt har sidetall, alvorlighet (VESENTLIG eller SMÅTING), hva som er galt og et kort forslag.
-   3. **Hovedsesjonen vurderer hvert innspill. Agentene gjør det ikke.** Er det riktig? Se på siden selv. Strider det mot brukerens føringer (låst innhold, påstander fra egne folk)? Da skal brukeren spørres. Hvor skal det rettes?
-      - **I Markdown-kilden:** for eksempel en for lang bildetekst, bildepar som bør byttes om, en tabell som er for bred eller faktalinjer.
-      - **Som melding til malen,** når malen ikke kan løse det. Ikke lokale triks. Det samles i en liste til brukeren.
-      - **Forkastes,** med begrunnelse.
-   4. Kilden rettes, PDF-en bygges på nytt, og de endrede sidene kontrolleres.
-   5. **Ny runde med de samme agentene** (SendMessage). De beholder konteksten fra forrige runde, får vite hva som ble tatt inn og forkastet og hvorfor, og ser bare etter det som gjenstår eller er nytt. Forkastede punkter skal ikke gjentas.
-
-   **Roller:**
-   - **Grafisk designer med KodeWorks-profilen:** typografi, luft, sideflyt, bildeplassering og bildestørrelse, at bildepar står fint, og at profilen følges (grønt bånd, bunntekst med KodeWorks Eiendom AS og kontaktrad).
-   - **Mottaker hos Byantikvaren som blar i PDF-en:** er det lett å finne fram, står bildene nær teksten de dokumenterer, og er bildetekstene lesbare?
-   - **Teknisk kontroll:** får `pdftotext` av PDF-en og Markdown-kilden. Sjekker at alle kapitler, avsnitt, bilder og bildetekster i kilden finnes i PDF-en, at ingen tabeller er kuttet, at ingen tegn mangler, at det ikke er tomme sider, enslige ord eller overskrift nederst på en side, og at dato og sidetall er riktige.
-
-   **Avgrensning:** Agentene får beskjed om at innholdet er låst og godkjent. Faktafeil noteres, men rettes ikke.
-
-   **Stopp:** når en runde bare gir SMÅTING, eller etter 20 minutter. Vanligvis trengs 2–3 runder. Stopper det på tid, rapporteres det som gjenstår, til brukeren.
-
-6. **Logg og avslutning.**
-   - Loggfør hver runde under denne deloppgaven: antall innspill, hva som ble tatt inn, hva som ble forkastet med begrunnelse, og mangler i malen.
-   - Marker `[x]` med en **Løsning**-notis: PDF-sti, antall sider, scriptet, endringer i kilden og eventuelle mangler i malen som er meldt til brukeren.
-   - Lenken i `../kodeworks/docs/tmp/` kan bli stående (git-ignorert) til gjenbruk for Kulturminnefondet og UNI. Nevn det i notisen.
-   - Ikke kjør git i noe repo, og ikke lag docx.
-   - Sjekk at det ikke ligger igjen `agent-*`-mapper i `.claude/worktrees/`.
-
-**Review-logg:**
-
-- **Lenke og første bygging (30.11.2026):** Claude Codes sikkerhetsfilter avviste først `New-Item -ItemType Junction`. Brukeren ba deretter om at byggescriptet skulle kjøres. Scriptet laget lenken som junction med `mklink /J`, og PDF-en bygget uten feil eller advarsler på første forsøk (14 sider).
-- **Runde 1:** 3 reviewere (grafisk designer, mottaker hos Byantikvaren, teknisk kontroll), ca. 38 innspill. 10 av dem var merket vesentlig, og nesten alle gjaldt malen.
-  - **Tatt inn (kilden):**
-    - I «Tilstand og fjerning av skadet tømmer» står de to liggende bildene fra 12.08 nå sammen (`130951`, `131105`), og de to stående sammen (`013144`, `105633`). Da forsvinner hullet under det liggende bildet.
-    - Hardt mellomrom (U+00A0) i «1. etasje», «2. etasje», «HRP AS» og «SAAHA AS» (22 steder).
-  - **Forkastet:**
-    - Hardt mellomrom mot enslige ord. Det er et lokalt triks, og mangelen meldes til malen.
-    - Å dele før/etter-paret i 1. etasje for å få rene par.
-    - Oslo-adressen i bunnteksten. Den er bevisst: `companies.yaml` viser begge kontorene i alle bunntekster.
-    - Sjekk av `20260217_125936_001`. Bildet fantes fra tidligere rapporter.
-- **Runde 2:** Alle tre: «ingen vesentlige». De gjenstående småtingene skyldes malen: ujevne bildetekster i blandede par (s. 4, 5 og 11), tomrom nederst på s. 2, 10 og 13 fordi bildepar ikke kan deles, og faktablokken som deles over s. 1–2. Rundene ble stoppet etter ca. 12 minutter med review.
-
-**Mangler i malen, meldes som forslag til den felles malen i kodeworks-repoet (ikke løst lokalt):**
-
-1. **Bildegrid:**
-   - Bildene i en rad bør få lik høyde, eller beskjæres til et felles format.
-   - Bildeteksten bør stå rett under bildet sitt. I dag blir et liggende bilde i en rad med et stående lavt og toppjustert, med 3–4 cm hull under.
-   - Det bør finnes et valg for bildepar over hele bredden, inkludert venstre spalte. Bildene er i dag ca. 53 mm brede, i minste laget for detaljer i mørke kjellerbilder.
-2. **Faktablokk (`::: {.facts}`):** Den bør ikke kunne deles over sideskift.
-3. **Underoverskrifter (`###`):**
-   - De er i samme størrelse og vekt som uthevet brødtekst, og har ingen luft under seg. Derfor leses de som uthevet første linje.
-   - De bør ha luft under seg og gjerne være ett trinn større.
-   - En overskrift bør kreve flere linjer tekst etter seg på samme side.
-4. **Linjebryting:**
-   - Høyere straff for korte sistelinjer (`runt`), og ingen orddeling i siste ord i avsnittet.
-   - Ingen orddeling i bildetekster, og gjerne venstrejusterte bildetekster.
-   - Automatisk lim mellom tall med punktum og ordet etter, som i «1. etasje» og «12. august».
-5. **Navigasjon (valgfritt):** innholdsfortegnelse og/eller nummererte kapitler for lengre rapporter.
-
-**Løsning (30.11.2026):**
-
-- **PDF:** `leveranser/2026-11-30_bya_sluttrapport.pdf`, 14 sider, bygget med KodeWorks-malen. Den har grønt bånd med etiketten «Fjordgata 30», bunntekst med KodeWorks Eiendom AS og org.nr. 920 478 506, kontaktrad og datoen 30. november 2026. Alle 26 bilder og alle bildetekster er med (kontrollert med `pdftotext`).
-- **Script:** `scripts/build_kodeworks_pdf.py <kilde.md> [--output] [--kodeworks]`. Det lager lenken hvis den mangler, kjører Typst-binæren i `kodeworks/docs/.tools/` med de samme argumentene som `pnpm build`, og feiler på advarsler. Det er dokumentert i `docs/dokumentkonvertering.md`, `README.md` og `docs/referanse.md`.
-- **Endringer i kilden:**
-  - Frontmatter følger malen: `title`, `subtitle`, `date: 2026-11-30`, `company`, `contact` og `lang`. `author` og `status` er fjernet.
-  - «Om tilskuddet» står som faktalinjer.
-  - Alle overskrifter er senket ett nivå, fordi malen viser `#` og `##` likt.
-  - To bilder har byttet plass i «Tilstand».
-  - Hardt mellomrom i faste uttrykk.
-  - Innholdet ellers er uendret.
-- **Lenken** `../kodeworks/docs/tmp/fjordgata30` (junction) ble først stående til gjenbruk. **Endret 30.11.2026 etter beskjed fra brukeren om at midlertidige lenker skal ryddes bort:** Scriptet lager nå lenken bare mens det bygger og fjerner den i en `finally`. Det fjerner bare lenken (`os.rmdir` på junction, `unlink` på symlink) og sletter aldri rekursivt. Den gamle lenken ble fjernet ved neste bygging. Det er kontrollert at prosjektfilene er urørt.
-- Det er ikke kjørt git og ikke laget docx. Datoen 30.11.2026 må justeres hvis innsendingen skjer senere.
-
-**Berørte filer:**
-
-- Endres: `stotte/2026-11-30_bya_sluttrapport.md` (frontmatter, faktalinjer, overskriftsnivåer, tegn), `README.md`, `docs/referanse.md`, `docs/dokumentkonvertering.md`, `TASKS.md`
-- Opprettes:
-  - `scripts/build_kodeworks_pdf.py`
-  - `leveranser/2026-11-30_bya_sluttrapport.pdf` (git-ignorert)
-  - lenken `../kodeworks/docs/tmp/fjordgata30` (git-ignorert i kodeworks)
-  - sidebilder i scratchpad
-- Leses: `../kodeworks/docs/CLAUDE.md`, `../kodeworks/docs/README.md`, `../kodeworks/docs/deliverable/visualprofile/document/README.md` og `document-template.md`, `../kodeworks/docs/templates/document.typ` og `brand.typ`, `../kodeworks/docs/src/typst.ts` og `src/targets/document.ts`
-
-**Estimat:** 30–40 minutter totalt, forhåndsgodkjent av brukeren.
-
----
-
-### T194 `[x]` Sluttrapport – Kulturminnefondet
-
-**Mottaker:** Kulturminnefondet (tilsagn 750 000 kr, innvilget 13.03.2024). Fristen for ferdigstilling er utsatt til 31.12.2026, og fristen for sluttrapporten er **31.03.2027**. Kulturminnefondet har skrevet at dette er absolutt siste frist, og at tilskuddet vil bli tilbakekalt om rapporten ikke kommer inn i tide.
-
-**Mål:** En sluttrapport til Kulturminnefondet som dokumenterer alt arbeid siden tilsagnet, bygget som PDF med KodeWorks-malen. Rapporten skal være **inspirert av** sluttrapporten til Byantikvaren, `stotte/2026-11-30_bya_sluttrapport.md`, som er ferdig og har PDF i `leveranser/`. Den skal ikke være en kopi. Struktur, tone, føringer og mye av faktagrunnlaget kan gjenbrukes, men teksten skrives for Kulturminnefondets tiltak, vilkår og rapportskjema. Brannsikring holdes kort, som for Byantikvaren.
-
-**Krav (kartlagt 30.11.2026 fra tilsagnsbrevet i `bakgrunn/stotte/kmf/`, prosjekt 240126, og vedtakene om omdisponering og utsatt frist av 02.07.2026):**
-
-- **Hva tilskuddet dekker:** Prosjektet «Fjordgata 30 – Tilbakeføring bæring kjeller 1. etg», det vil si istandsetting av bæresystemet i kjeller og 1. etasje. Det omfatter å fjerne og ta vare på opprinnelige og eldre paneler, gulvplater, himlinger og interiør, og å skifte nødvendige søyler og innkassing etter at tilstanden er undersøkt. Omdisponeringen 02.07.2026 endret ikke tiltakene. Den reduserte totalkostnaden fra 5 000 000 til 2 500 000 kr, så Kulturminnefondets andel ble 30 %.
-- **Utbetalingen krever:**
-  1. Skriftlig anmodning og rapport for utført arbeid.
-  2. Bilder av arbeidene før, under og etter gjennomføring.
-  3. Fakturabilag som dokumentasjon.
-  4. **Sluttrapport** om den faglige gjennomføringen og bruken av tilskuddet. Siste del utbetales ikke før prosjektet er avsluttet. Tilskuddet utbetales etterskuddsvis i takt med framdriften, så delutbetaling er mulig.
-- **Vilkår rapporten må vise at er oppfylt:**
-  - Materialer av samme kvalitet, dimensjon og detaljer som de opprinnelige.
-  - Så lite som mulig skiftes ut, og bare der skaden gjør gjenbruk umulig. Notatet om bæresystemet og tilstanden til tømmeret er relevant her.
-  - Byantikvarens anbefalinger følges gjennom hele prosjektet.
-  - Ingen trykkimpregnerte materialer.
-- **Økonomi:**
-  - Privat andel (dugnad, egenkapital, private tilskudd) skal være minst 30 %.
-  - Hvis dugnad eller egne maskiner og materialer føres i rapporten, kreves spesifiserte timelister og en oversikt. Tilskuddet dekker ikke dugnad og egne materialer.
-  - Bekreftelse på andre tilskudd skal legges ved (Byantikvaren og UNI).
-  - Regnskapsbilag oppbevares i 5 år etter siste utbetaling.
-- **Frister:** Tiltakene skal være sluttført innen **31.12.2026**. Sluttrapporten skal være sendt innen **31.03.2027**, og det er «absolutt siste frist». Ellers starter tilbakekalling.
-- **Innsending:** Rapporten sendes i Kulturminnefondets søknadssenter. Rapportskjemaet derfra er ikke lastet ned og må hentes før rapporten skrives.
-- **Signal fra befaringen 12.08.2026:** Saksbehandleren sa at tilskuddet «henger fast i konstruksjonen», og at «så lenge man kan rapportere på noen utgifter, så er det ikke noe problem». Ca. 70 % av tilskuddsbeløpet var da påløpt i kostnader. Ingenting er utbetalt. Utbetalingsanmodningen fra august 2026 ble aldri sendt, fordi tilskuddsgiverne mente det var utført for lite fysisk arbeid. Rapporten må derfor, som rapporten til Byantikvaren, knytte de tidlige kostnadene til det fysiske arbeidet som er gjort nå.
-
-**Føringer fra brukeren (gitt for rapporten til Byantikvaren 30.11.2026, og gjelder tilsvarende her):**
-
-- **Dette er en sluttrapport.** Det som er utført, beskrives. Det som ikke er utført, er ikke utført fordi det avhenger av arbeid som må sluttføres først. Det beskrives i stikkordslister: «Oppnådd», og «Gjenstående, og hva det avhenger av». Tilskuddsgiverne har ifølge brukeren ikke et svart-hvitt syn på måloppnåelse.
-- **Prosjektet beskrives som en helhet.** Forarbeid, rådgivning, kartlegging, myndighetsdialog og fysisk arbeid var alle nødvendige trinn. Dette skal komme fram implisitt, av hvordan trinnene beskrives, ikke som argumentasjon eller sitat fra brukeren. Det svarer på tilbakemeldingen om at det var utført for lite fysisk arbeid.
-- **Ingen kostnadstall i rapporten.** Økonomien (fakturabilag, privat andel, timelister for dugnad, bekreftelse på andre tilskudd) rapporteres separat, og tall i to dokumenter skal ikke kunne avvike fra hverandre. Tall fra innvilgede vedtak (tilskuddsbeløp, godkjent budsjett og støtteintensitet) kan stå. Regnskapsdelen er **ikke** en del av denne oppgaven.
-- **Tverrstokkene beskrives som gjennomført, uten forbehold.** Begrunnelsen er:
-  - de tekniske tegningene i den godkjente rammesøknaden for kontorombygging, som nå er lagt på is, viser betongfundamenter dypere enn stokkene, så fjerningen er en forutsetning
-  - ombrukskartleggingen
-  - RIB-bekreftelsen 05.11.2026
-  - Byantikvarens råd om kontrollert, dokumentert fjerning med gjenbruk
-
-  Byantikvarens reaksjon 27.11 omtales ikke.
-- **Holdes utenfor:** Byantikvarens ønsker om lafting og rundtømmer på granittfot, og byggesaken generelt.
-- **Utført av** egne ansatte, innleid personell (KMTE, HRP AS, SAAHA AS) og dugnad fra organisasjoner med kompetanse innen tømring og grunnforhold. Hvilke organisasjoner det er, er ikke tema.
-- **Påstander fra egne folk** (Ole Morten/HRP, Kristian/KMTE, SAAHA, prosjektleder, Ole Stenmo/Harboe & Leganger) strykes eller svekkes ikke uten at brukeren er spurt. Mangel på skriftlig kilde er ikke nok. Påstander som kommer fra Byantikvaren, kan nyanseres.
-- **Fakta brukeren har bekreftet** (står allerede i rapporten til Byantikvaren og kan brukes):
-  - elementene er i hovedsak fotografert før, under og etter, med registrert skadetype
-  - natursteinsmuren er i brukbar stand, og det er ikke gjort inngrep i den (steinene er lagt i nærheten, ikke på den)
-  - fundamenteringen langs langveggene er i ok stand, men støpt rundt rundtømmer i varierende tilstand
-  - stokkene er kappet til 2,60 m med 20 cm tillegg
-  - ingen trykkimpregnerte materialer og ingen gravemaskin
-  - mellomlagret tømmer og gulvplank er gått gjennom: det brukbare er kappet for gjenbruk, det råtne er kastet, og gulvplanken var i hovedsak råtten
-  - tørrmuren og natursteinsmuren er samme mur
-
-**Arbeidsform: review, iterativt** (som for Byantikvaren):
-
-1. Lag et utkast.
-2. Start 3–4 Opus-agenter parallelt (uten worktree), hver i sin rolle. De gir tilbakemeldinger uten å endre filer.
-3. Hovedsesjonen vurderer og kuraterer innspillene og lager en ny versjon. Den forkaster det som er feil, går utenfor oppgaven eller strider mot føringene.
-4. Ny runde med de samme agentene (SendMessage). De får vite hva som ble tatt inn og forkastet, og hvorfor.
-
-Rundene stopper når en runde bare gir småting, eller etter ca. **20 minutter** per deloppgave. Hver runde loggføres under deloppgaven. **Brukeren har forhåndsgodkjent tidsbruken (30.11.2026)** for alle deloppgavene, etter estimatene som står under hver av dem, inkludert maks 20 minutter med review per deloppgave. De kan startes uten ny bekreftelse av tidsestimatet.
-
-**Berørte filer (samlet):**
-
-- Opprettes: `stotte/<dato>_kmf_sluttrapport.md`, `leveranser/<dato>_kmf_sluttrapport.pdf` (git-ignorert), eventuelt nye bilder i `bilder/`, og eventuelt en fil med tekster til webskjemaet i søknadssenteret
-- Endres: eventuelt avskrifter i `bakgrunn/stotte/kmf/`, og `TASKS.md`
-- Leses:
-  - **Byantikvaren-rapporten:** `stotte/2026-11-30_bya_sluttrapport.md`, og deloppgavene og review-loggene under Byantikvaren-oppgaven
-  - **Kulturminnefondets egne dokumenter:** `bakgrunn/stotte/kmf/*`, `bakgrunn/2026-07-02_kmf_utsettelse_innvilget.md`, `bakgrunn/2026-07-02_kmf_omdisponering_innvilget.md`
-  - **Tidligere rapporter og meldinger til Kulturminnefondet:** `stotte/2026-06-24_kmf_framdriftsrapport.md`, `stotte/2026-06-25_kmf_endringsmelding.md`, `stotte/2026-06-25_kmf_omdisponering_vedlegg.md`
-  - **Befaringer og grunnlag fra Byantikvaren:** `referat/2026-08-12_befaring_byantikvaren_kmf.md`, `bakgrunn/2026-09-04_fjordgata_30_håndtering_av_hovedkonstruksjoner_i_underetasje/*`
-  - **Tidligere rapporter og avvikling:** `leveranser/2026-04-20_fg30_arbeidsrapport.md`, `leveranser/2026-08-25_fg30_utbetalingsanmodning_vedlegg.md`
-  - **Kjelleren:** `bakgrunn/2026-08-15_notat_baeresystem_kjellergulv.md`, `bakgrunn/2026-09-24_svar_riksantikvaren_dispensasjon_befaring.md`
-  - **E-postsammenstillinger:** `bakgrunn/2026-09-20_epostkorrespondanse_rivearbeid_status.md`, `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`
-  - **Referater:** `referat/*`
-
-**Kobling:** T02 (utbetalingsanmodning KMF), T141 (vedleggsrapport KMF/BYA), T01.01, T19 og T20 (tidligere KMF-rapport og -søknader, arkivert), T193 (mal).
-
-**Løst 30.11.2026:**
-
-- **Kilde:** `stotte/2026-11-30_kmf_sluttrapport.md`
-- **PDF:** `leveranser/2026-11-30_kmf_sluttrapport.pdf`, 15 sider, KodeWorks-malen
-- **Innhold:** 22 bilder
-- **Review:** teksten fikk 2 runder, bildene 1 runde og PDF-en 1 runde.
-- **Avklart:** De åpne spørsmålene er avklart med brukeren. Formuleringen om hva som er fjernet (gulvåsen), er samordnet med Byantikvaren-rapporten, og begge PDF-ene er bygget på nytt.
-- **Utgår:** Første deloppgave, kontroll av originalene og rapportskjemaet.
-- **Adressen i bunnteksten er rettet 30.11.2026.** Brukeren ga tillatelse til endringen i kodeworks-repoet.
-  - Adressene er kontrollert mot Brønnøysundregisteret. KodeWorks AS, KodeWorks Trondheim AS og KodeWorks Eiendom AS er registrert på Beddingen 8, 7042 Trondheim. KodeWorks Oslo AS står på Grønnegata 10, 0350 Oslo.
-  - `../kodeworks/docs/templates/companies.yaml` er oppdatert med disse adressene, og kontorlisten er endret tilsvarende. Malens egen test krever at kontorene er selskapenes adresser.
-  - `tests/brand.test.ts` er oppdatert.
-  - Testene for adressene og `pnpm check` er grønne. Endringene er ikke committet i kodeworks.
-  - Begge PDF-ene er bygget på nytt og viser nå Beddingen 8 i bunnteksten.
-  - Utenfor oppdraget og ikke endret: «Fjordgata 30» som KodeWorks-adresse i kodeworks-repoets bakgrunnsnotater, i eksempelet på stillingsannonse og i designmanualen.
-
----
-
-### T194.01 `[x]` Kontroller grunnlaget fra Kulturminnefondet og hent rapportskjemaet (utgår)
-
-**Mål:** Kravene og tiltakene som rapporten skrives mot, skal være riktige og ordrette. Byantikvaren-oppgaven viste at avskriftene kan avvike fra originalene, for eksempel med felt som mangler eller «primært» ved frister.
-
-**Steg:**
-
-1. **Sammenlign avskriftene med originalene.** Gjelder `bakgrunn/stotte/kmf/tilsagnsbrev.md` og vedtakene 02.07.2026 (omdisponering og utsatt frist). Original-PDF-ene ligger ikke i repoet. Be brukeren legge dem i `temp/`. De skal ikke flyttes ut derfra.
-   - Kontroller med `pdftotext -enc UTF-8 -layout` til scratchpad.
-   - Rett avskriftene ordrett der vilkår, frister, tiltak og krav til rapport står.
-   - Legg til `kilde:` med originalt filnavn.
-2. **Hent rapportskjemaet.** Sluttrapporten sendes i Kulturminnefondets søknadssenter. Feltene der er ikke kjent i repoet. Be brukeren hente dem (skjermbilde eller avskrift til `temp/`), og lag en ordrett avskrift i `bakgrunn/stotte/kmf/rapportskjema.md` med `kilde:`.
-   - Har skjemaet egne tekstfelt, skrives rapporten slik at tekstene kan limes inn feltvis. Den fullstendige rapporten legges i tillegg ved som PDF, hvis skjemaet tillater vedlegg.
-3. **Oppdater «Krav» i hovedoppgaven** hvis noe avviker.
-
-**Estimat:** 5–10 minutter, i tillegg til at brukeren må skaffe originalene og skjemaet.
-
-**Utgår (30.11.2026):** Ifølge brukeren trengs verken originalene eller rapportskjemaet for å skrive sluttrapporten. Rapporten leveres på KodeWorks-malen (`leveranser/2026-11-30_kmf_sluttrapport.pdf`). Avskriftene i `bakgrunn/stotte/kmf/` er ikke kontrollert mot originalene.
-
----
-
-### T194.02 `[x]` Skriv rapportteksten (review, iterativt)
-
-**Mål:** Teksten i sluttrapporten i Markdown, på norsk, i `stotte/<dato>_kmf_sluttrapport.md`. Den skal dokumentere arbeidet fra tilsagnet 13.03.2024. Det er en lengre periode enn for Byantikvaren, og omfatter også forarbeidet i 2024–2025. Den skal vise tilstanden før, under og etter, med materialbruk og metoder, og vise at hvert vilkår fra Kulturminnefondet er oppfylt.
-
-**Fremgangsmåte:**
-
-- Start med strukturen og tonen fra Byantikvaren-rapporten, og skriv for Kulturminnefondet:
-  - **Om tilskuddet:** prosjekt 240126 «Fjordgata 30 – Tilbakeføring bæring kjeller 1. etg», 750 000 kr. Omdisponeringen 02.07.2026 satte totalbudsjettet til 2 500 000 kr og Kulturminnefondets andel til 30 %. Ferdigstilling er satt til 31.12.2026.
-  - **Tiltakene:** istandsetting av bæresystemet i kjeller **og 1. etasje**. Fjerne og ta vare på opprinnelige og eldre paneler, gulvplater, himlinger og interiør. Skifte nødvendige søyler og innkassing etter at tilstanden er undersøkt. Arbeidet i 1. etasje (demontering, avdekking av tømmervegger, strekkstag i etasjeskillet, oppholdsrom) skal få mer plass enn hos Byantikvaren.
-  - **Vilkårene, ett avsnitt eller én stikkordsliste per vilkår:**
-    - materialer av samme kvalitet, dimensjon og detaljer
-    - så lite som mulig skiftet ut
-    - Byantikvarens anbefalinger fulgt
-    - ingen trykkimpregnering
-  - **Befaringen 12.08.2026 med Kulturminnefondet** og hva som kom fram der.
-  - **Oppnådd og gjenstående**, med hva det gjenstående avhenger av.
-- Rapporten til Byantikvaren har allerede tatt inn fire review-runder med rettelser: landkaret og soneinndelingen, bolverkets tre lag, at Byantikvarens bekreftelse 01.10 gjaldt det som var kappet da, Riksantikvarens svar 24.09, «ovenfor muren» fra 12.08, og at tømmeret innenfor landkaret er fjernet. Bruk de presise formuleringene derfra. Ikke gå tilbake til feil som allerede er rettet. Se review-loggen under rapportteksten for Byantikvaren.
-- Bildene settes inn som plassholdere, `> **[Bilde: …]**`.
-- Bruk ingen påstander som ikke står i kildene. Kostnadstall er ikke tillatt, se føringene.
-
-**Reviewer-roller:**
-
-- **Kulturminnefondets saksbehandler**, som skal godkjenne rapporten: er vilkårene dokumentert, er det tydelig hva tilskuddet er brukt til, og stemmer tiltakene med vedtaket?
-- **Bygningsvernfaglig antikvar og tradisjonshåndverker:** materialer, metoder, gjenbruk og fagterminologi.
-- **RIB med kjennskap til bryggekonstruksjoner:** bæring, stokker, fundamenter og strekkstag.
-- **Kritisk faktasjekker:** hver påstand mot kildene, intern konsistens, ingen salgsspråk og ingen kostnadstall.
-
-**Estimat:** ca. 20 minutter, inkludert review.
-
-**Review-logg:**
-
-- **Utkast v1:** Skrevet med Byantikvaren-rapporten som utgangspunkt. Perioden starter 13.03.2024, 1. etasje og etasjeskillet har egne avsnitt, og det er lagt til et eget kapittel om vilkårene. Fire påstander som jeg hadde lagt til uten kilde, ble rettet før review.
-- **Runde 1 (v1):** 4 reviewere: saksbehandler i Kulturminnefondet (ny agent), og antikvar, RIB og faktasjekker gjenbrukt fra Byantikvaren-rapporten. 30 innspill, 12 av dem vesentlige.
-  - **Tatt inn i v2:**
-    - Gulvåsen fjernet i november 2026 og midlertidig stemplet etasjeskill (kilde: Kristian 23.11), lagt inn i avsnittet om etasjeskillet, i vilkårene og under gjenstående.
-    - Tilstanden til tømmerveggene i 1. etasje (reisverk etter vannlekkasjer, referat 01.10, post 02.01). Lafting er ikke nevnt.
-    - Vilkåret «så lite som mulig» besvart etter ordlyden.
-    - Avsnitt om andre tilskudd, budsjett, privat andel, framdrift og foto, uten beløp.
-    - Én setning om bruken av tilskuddet, som helhet.
-    - Søknadens mål om «dyptgående kartlegging og planlegging av … arbeidspakker», sitert ordrett.
-    - «Ingen etasjeskillere i 3.–5. etasje».
-    - Henvisning til vedtaket om omdisponering.
-    - Frist for sluttrapport og opprinnelig sluttdato.
-    - Utsagn om dimensjonering og bæresystem presisert.
-    - «Utgangen av november».
-  - **Forkastet:**
-    - Å stryke setningen om rammesøknaden. Brukerens begrunnelse.
-    - «Månedlig» befaring. Avtalen 01.10 om hver 2. uke gjelder.
-    - «(innenfor landkaret)» ved «ovenfor muren». Ordrett sitat.
-    - Å forklare innkassing. Søknadens ord.
-    - Å endre «i hovedsak fotografert». Brukerens bekreftelse.
-- **Runde 2 (v2):** Alle fire påpekte at gulvåsen manglet i selve vilkårsavsnittet. Det er rettet. Ellers er gjengivelsen av søknaden gjort mer ordrett, og to småting er rettet (dimensjoneringen er ikke gjort ennå, og befaringene vises med «blant annet»). Saksbehandleren godkjenner med gulvåsen inne. RIB sier at de konstruktive påstandene holder.
-
-**Spørsmål fra reviewen, avklart med brukeren 30.11.2026:** Spørsmålene var i hovedsak allerede besvart under Byantikvaren-rapporten. Det er samme prosjekt med to tilskuddsgivere, og svarene gjelder begge.
-
-1. **Gulvåsen:** Den er behandlet som alt annet materiale. Det som kan brukes, er tatt vare på, og det som er råttent, er kastet. Rapportene beskriver prinsippet, ikke hver bit. Formuleringen om hva som er fjernet, er gjort generell i begge rapportene: senere tilføyelser, råttent eller brannskadet tømmer, og konstruksjonsdeler som måtte fjernes for å komme videre, som tverrstokkene og en gulvås. Byantikvaren-rapporten har også fått gulvåsen i avsnittet om etasjeskillet og en permanent løsning under gjenstående. Begge PDF-ene er bygget på nytt.
-2. **Eldre interiør:** Besvart under Byantikvaren-rapporten. Det opprinnelige materialet var i hovedsak råtten gulvplank.
-3. **Fristen 31.12.2026:** Besvart under Byantikvaren-rapporten. Det er en sluttrapport, det som gjenstår avhenger av arbeid som må gjøres først, og tilskuddsgiverne ser ikke svart-hvitt på måloppnåelse.
-4. **Masser under «bruk av tilskuddet»:** Dekkes av helhetsprinsippet.
-
-**Lærdom:** Reviewere som gjenbrukes for en ny tilskuddsgiver, skal få beskjed om at svarene brukeren har gitt på konkrete spørsmål for den første rapporten, regnes som avklart.
-
-**Løst 30.11.2026:** Tekst v2 er ferdig etter 2 runder, ca. 3 900 ord, i `stotte/2026-11-30_kmf_sluttrapport.md`.
-
----
-
-### T194.03 `[x]` Velg bilder (review, iterativt)
-
-**Mål:** Ca. 20–26 bilder som underbygger teksten avsnitt for avsnitt og viser før, under og etter.
-
-**Fremgangsmåte:**
-
-- **Start med de 26 bildene** som allerede er valgt og ligger i `bilder/`. Bildetekstene finnes i Byantikvaren-rapporten. Gjenbruk der de passer.
-- **Suppler med bilder** fra:
-  - 2024–2025: utgangspunktet og forarbeidet
-  - 1. etasje: paneler, himlinger, tømmervegger og strekkstag
-  - befaringen 12.08.2026
-- **Kilde for nye bilder:** arkivet `temp/bilder/processed/` med scorer i `data/scores_total.csv`. Alle bildene er scoret. Scoren er bare informasjon og ikke et filter.
-- **Metode, skravering og innsetting** følger bildedeloppgaven for Byantikvaren:
-  - kontaktark og klassifisering med agenter bare hvis det trengs mange nye bilder
-  - ansikter skraveres om nødvendig, og er ikke grunn til å utelate et bilde
-  - pipe-tabeller med to bilder per rad og `../bilder/<fil>.jpg`
-  - bilder fra før tilsagnet kan brukes som utgangspunkt
-- Byantikvarens egne illustrasjoner tas ikke med.
-
-**Reviewer-roller:**
-
-- **Bilderedaktør**
-- **Kulturminnefondets saksbehandler:** dokumenterer bildene vilkårene og tiltakene?
-- **Faktasjekker for bildetekster**
-- **Personvern og HMS**
-
-Agentene må se bildene.
-
-**Estimat:** 15–25 minutter, avhengig av hvor mange nye bilder som trengs.
-
-**Løst 30.11.2026:**
-
-- **Utgangspunkt:** De 25 bildene fra Byantikvaren-rapporten, med de samme bildetekstene.
-- **Nytt bilde:** `20261122_130212`, åpningen i etasjeskillet der gulvåsen er fjernet. Bildeteksten er rettet etter faktasjekk, fordi stigen ikke står ned i kjelleren.
-- **Nytt sluttbilde av 1. etasje:** `20261123_143654`. Saksbehandleren etterlyste et oversiktsbilde fra november. Det står nå i par med førbildet fra 13.07.
-- **Fire bilder tatt ut under byggingen** for å unngå par med stående og liggende bilde og tomrom: `20260729_134818`, `20260821_024626`, `20261123_143722` og `20260812_131324`.
-- **Resultat:** 22 bilder i 11 par. Alle datoer er kontrollert mot filnavnene.
-- **Review:** saksbehandler i Kulturminnefondet og faktasjekker for bildetekstene.
-- **Mangel meldt til brukeren:** Det finnes ikke noe identifiserbart førbilde av gulvåsen.
-
----
-
-### T194.04 `[x]` Bygg rapporten med KodeWorks-malen (review, iterativt)
-
-**Mål:** En ferdig PDF i KodeWorks' visuelle profil i `leveranser/<dato>_kmf_sluttrapport.pdf`.
-
-**Fremgangsmåte:**
-
-- **Bygg** med `uv run python scripts/build_kodeworks_pdf.py stotte/<dato>_kmf_sluttrapport.md`. Scriptet finnes fra Byantikvaren-rapporten. Det lager en midlertidig lenke i `../kodeworks/docs/tmp/` og fjerner den etter byggingen. Bruken er dokumentert i `docs/dokumentkonvertering.md`.
-- **Frontmatter som i Byantikvaren-rapporten:**
-  - `title: "Fjordgata 30: …"`
-  - `subtitle` med «Kulturminnefondet, prosjekt 240126»
-  - `date`
-  - `company: KodeWorks Eiendom AS`
-  - `contact`
-  - `lang: nb`
-- **«Om tilskuddet»** skrives som faktalinjer.
-- **Review av PDF-en:** sidebilder med `pdftoppm`, og rollene designer, mottaker hos Kulturminnefondet og teknisk kontroll. Fremgangsmåten er den samme som for byggingen av Byantikvaren-rapporten. Innholdet er låst i denne deloppgaven.
-- **Mangler i malen** meldes til brukeren som forslag til den felles malen i kodeworks-repoet. Se mangellisten under bygge-deloppgaven for Byantikvaren, så den ikke meldes dobbelt.
-
-**Estimat:** ca. 15–20 minutter. Byggingen er allerede satt opp.
-
-**Løst 30.11.2026:**
-
-- **PDF:** `leveranser/2026-11-30_kmf_sluttrapport.pdf`, 15 sider, bygget med `scripts/build_kodeworks_pdf.py` uten feil eller advarsler. Den har grønt bånd, bunntekst med KodeWorks Eiendom AS og org.nr. 920 478 506, kontaktrad og datoen 30. november 2026.
-- **Review av PDF-en, 1 runde:**
-  - **Roller:** designer (ny agent), teknisk kontroll (ny agent) og saksbehandler i Kulturminnefondet som mottaker.
-  - **Tatt inn:**
-    - Bildeparene er flyttet opp til teksten de hører til, så de store tomrommene på side 4, 5, 7 og 10 er borte. Det ble gjort med et engangsscript i scratchpad.
-    - Par med stående og liggende bilde er erstattet med par i samme format.
-    - Hardt mellomrom i «1. etasje» i bildetekstene.
-    - Konflikten mellom bildeteksten og brødteksten om bukk og stempling er løst.
-  - Den tekniske kontrollen bekrefter at alt innhold, alle bildetekster og alle metadata er med.
-- **Mangler i malen**, meldes som forslag til den felles malen i kodeworks-repoet (se også mangellisten for Byantikvaren-byggingen):
-  - Mellomoverskrifter (`###`) i brødtekststørrelse er vanskelige å se, og det finnes ingen innholdsfortegnelse.
-  - Orddeling i bildetekstene.
-  - Dobbel luft mellom `##` og `###`.
-  - Mye luft etter faktaboksen.
-  - Bunnteksten viser adressen «Grønnegata 10, 0350 Oslo». Den står ikke i kilden, og må kontrolleres mot riktig adresse for KodeWorks Eiendom AS.
-- **Småting som er igjen:** noen få enslige ord på slutten av avsnitt, og litt tomrom nederst på side 6.
 
 ---
 
@@ -5594,480 +2582,90 @@ Hvert kriterium bør ha minst ett bilde der arkivet har det. Kulturminnet er bar
 
 ---
 
-### T196 `[x]` Ett uv-styrt Python-miljø per plattform – slutt på manuelle venv-er og aktivering
+### T195.04 `[x]` Avsnitt om kostnader og finansiering etter fordelingen 19.12.2026 (levert til revisor 20.12.2026, låst)
 
-**Bakgrunn:** Prosjektet kjører Python på tre forskjellige måter, og det gjør at bildeflyten ikke kan kjøres som én kommando:
+**Mål:** Sluttrapporten forklarer hva UNIs kostnader er (14 fakturaer og egne lønnstimer), med tall lik prosjektregnskapet fra `../stotte`, og en PDF brukeren kan lese. Bestilt 2026-12-19 etter `../stotte/docs/handoff_fjordgata30_2026-12-19.md`, avsnitt 3, trinn 2.
 
-1. **Manuelle venv-er** (`.venv-win` og `.venv-linux`) for bildescoringen. De installeres med `uv pip install` etter en liste i `docs/oppsett.md`, og må aktiveres i hvert terminalvindu (`docs/aktivering.md`).
-2. **Avhengigheter i toppen av scriptet** (PEP 723, kjøres med `uv run script.py`): `fetch_images.py`, `process_images.py`, `trace_image_to_svg.py` og `trace_image_to_svg_v2.py`.
-3. **Pakker hentet ad hoc ved kjøring** (`uv run python …`), uten noen fast avhengighetsliste. Det gjelder blant annet `aggregate_timeliste.py` (openpyxl), `download_lovparagraf.py` og `download_arbeidsrett_paragrafer.py` (bs4), `extract_tegninger.py` (PyMuPDF), `format_docx.py` (python-docx) og `parse_saaha_timeliste.py` (pdfplumber).
+**Avklart med brukeren 2026-12-19:** Arbeidere navngis ikke i rapportene, unntatt der det må til, som når det skal stå hvem som har hvor mange timer.
 
-Brukeren vil kjøre alt med bilder i én operasjon fra WSL2 Ubuntu, uten aktivering og uten å blande `uv run` og venv.
+**Estimat:** 20–25 min. Start 15:59.
 
-**Mål:**
+**Utført 2026-12-19:**
 
-- Alle Python-avhengigheter står i én `pyproject.toml` med en felles `uv.lock`.
-- Hver plattform har sitt eget uv-styrte miljø, som `uv sync` lager og oppdaterer.
-- Alle script kjøres med `./scripts/uvrun python scripts/<navn>.py`, uten aktivering og uten endringer i skallprofilen, på både Windows (Git Bash) og WSL2.
-- Hele bildeflyten (hente fra Drive, behandle, score, kalibrere og bygge scorefila) kan kjøres med én kommando: `./scripts/uvrun python scripts/score_all.py --fetch`.
+- **`stotte/2026-11-30_uni_sluttrapport.md`** har fått avsnittet «Kostnader og finansiering» mellom «Oppnådd og gjenstående» og «Metoder og hvem som har utført arbeidet». Det forklarer fem grupper: brannrådgivning (HRP), reduksjon av brannlasten (Franzefoss og Retura), strømforsyning tilpasset byggeperioden (Elektrikerservice), alarmoverføring (AddSecure) og lønn til egne ansatte. Fakturaene listes ikke enkeltvis, og avsnittet viser til det vedlagte prosjektregnskapet. Tallene er fordelingen av 19.12: fakturaer 237 575,94, lønn 119 422,87 (311,5 t), kostnader 356 998,81, tilskudd 99 998,94. «Egenkapital og øvrig finansiering» 256 999,87 er regnet her som differansen.
+- Setningen om regnskapet i «Om tilskuddet» sier nå at prosjektregnskapet er lagt ved, og at bekreftelsen fra revisor eller regnskapsfører leveres separat.
+- Resten av teksten er gjennomgått og ikke endret. Den navnga ingen arbeidere fra før. Bilder og bildetekster er ikke rørt.
+- **PDF til gjennomlesing:** `leveranser/2026-12-19_uni_sluttrapport.pdf`, 12 sider, bygget med `scripts/build_kodeworks_pdf.py` og `--output`. PDF-en av 01.12 er ikke skrevet over. Lenken i `../kodeworks/docs/tmp/` er fjernet.
+- **Kontroll (nivå 3, forenklet: én tallkontroll, ingen saksbehandlerrolle, fordi brukeren leser selv før noe sendes):** Alle tall, delsummer og prosenter stemmer med `../stotte/data/kodeworks_eiendom/voucher_alloc.csv` og notatet av 19.12. Avsnittet nevner ingen annen ordning.
 
-**Analyse 01.12.2026, det som må løses:**
+**Etter brukerens gjennomlesing 2026-12-19** (rapporten ellers vurdert som meget solid):
 
-1. **Det finnes ingen `pyproject.toml`.** Oppgaven om bildehenting fra Drive skulle legge Google-bibliotekene inn der, men endte med PEP 723 i scriptet. Fila må lages fra bunnen, med `requires-python = "==3.11.*"`. `pyiqa` trekker inn `numba` og `llvmlite`, som ikke lar seg løse på Python 3.12+ (se `docs/oppsett.md` § 1.2 b).
-2. **Grupper av avhengigheter,** så verktøy som ikke trenger maskinlæring slipper å installere `torch`. Forslag til grupper, med `[dependency-groups]` eller extras:
-   - **`bilder`:**
-     - Pillow, numpy, requests
-     - opencv-contrib-python
-     - pyiqa, torch, open-clip-torch
-     - scikit-learn
-     - `transformers<4.41` og fairscale
-     - recognize-anything fra GitHub
-     - google-api-python-client og google-auth-oauthlib
-   - **`dokument`:** python-docx, pdfplumber, pymupdf, beautifulsoup4, openpyxl
-   - **`tegning`:** pypotrace eller tilsvarende for `trace_image_to_svg*`, med numpy og Pillow
+- Avsnittet «Brannkonsept og plan for byggeperioden» åpner nå med hvem som skrev notatet om branntiltak fra mars 2025, og hva det er. Før kom notatet uten innledning.
+- «som krever oppfølging» er tatt ut begge steder der tilsynet med elanlegget omtales. Formuleringen kom fra Tensios rapport, men leses som et forbehold. Tilsynet fant ingen feil eller mangler (`bakgrunn/2026-09-20_tensio_dle_tilsynsrapport_elanlegg.md`).
+- Brukeren ville ikke ha «regnskapsfører» rettet til tildelingsbrevets «registrert regnskapsfører».
+- PDF-en er bygget på nytt med samme filnavn.
 
-   Sjekk hver import mot scriptene (`grep` etter `import`) og ta ikke med pakker som ikke brukes.
-3. **Ett miljø per plattform i samme mappe, uten å endre brukerens skallprofil.** Windows og WSL2 deler arbeidstreet (`/mnt/c/...`), så de kan ikke dele én `.venv`. Brukeren vil ikke ha variabler i `~/.bashrc` eller profilen til Git Bash (01.12.2026). Lag derfor et lite innpakningsscript i repoet, `scripts/uvrun` (bash, kjørbart i både Git Bash og WSL2). Det setter `UV_PROJECT_ENVIRONMENT` ut fra `uname -s` (`.venv-linux` for Linux, `.venv-win` for MINGW/MSYS) bare for dette kallet, og kjører `uv run "$@"`. All bruk dokumenteres som `./scripts/uvrun python scripts/<navn>.py`. Ingenting settes globalt.
-4. **Låsefila må fungere på tvers av plattformer.** `uv lock` lager en universell lås, men må testes for tre ting:
-   - **Samme pakker som i dag:** Dagens venv-er fungerer på begge plattformer (installert fra PyPI etter `docs/oppsett.md` § 1.2 b). Gjenskap dem i stedet for å velge på nytt. Les ut faktiske versjoner med `uv pip freeze --python .venv-linux` og `--python .venv-win`, og lås `pyproject.toml` og `uv.lock` til de samme versjonene, også torch fra PyPI som i dag. Det er ingen ny avgjørelse om CPU eller CUDA.
-   - **recognize-anything** er en git-avhengighet (`git+https://github.com/xinyu1205/recognize-anything.git`). Lås den til en commit, og sjekk at den bygger uten de manuelle stegene som brukes i dag.
-   - **Konflikter:** `transformers<4.41` mot det `open-clip-torch` og `pyiqa` krever, og at `opencv-contrib-python` ikke kolliderer med `opencv-python` eller `opencv-python-headless`, som noen pakker kan trekke inn transitivt. Bruk eventuelt `override-dependencies` eller `conflicts` i `[tool.uv]`.
-5. **PEP 723-headerne** i `fetch_images.py`, `process_images.py` og `trace_image_to_svg*.py` fjernes eller beholdes. Med `uv run script.py` ignorerer uv prosjektmiljøet. Med `uv run python script.py` brukes prosjektmiljøet. Velg én konvensjon (anbefalt: prosjektmiljøet, og headerne fjernes), og bruk den i all dokumentasjon.
-6. **`scripts/score_all.py`** får valget `--fetch` (og `--since`, `--folder`, `--dry-run` sendes videre). Det kjører `fetch_images.py` først med samme Python (`sys.executable`). Uten `--fetch` virker scriptet som i dag. Feil i hentingen stopper kjøringen.
-7. **Systemavhengigheter, utenfor uv:**
-   - ImageMagick med HEIC-støtte (`magick` på Windows, `convert` og `identify` på Linux, sjekk med `convert -list format | grep -i heic`)
-   - pdftotext og pdftoppm (poppler)
-   - pandoc og xelatex
+**Åpent, lagt fram for brukeren 2026-12-19:**
 
-   De dokumenteres med en sjekkliste i `docs/oppsett.md`. Installasjon krever brukerens ja (CLAUDE.md).
-8. **Modellvekter** (RAM+ ca. 2 GB i `~/.cache/ram/`, pyiqa-vekter, CLIP) ligger i hver plattforms hjemmekatalog og påvirkes ikke, men lastes ned på nytt første gang på en ny plattform. Nevn det i dokumentasjonen.
-9. **Innlogging mot Google fra WSL2:** `secrets/token.json` fungerer på tvers av plattformene. Ved ny innlogging kan ikke nettleseren åpnes fra WSL2. Kontroller at `fetch_images.py` skriver ut lenken (`run_local_server` med `open_browser=False` som fallback), og dokumenter det.
+- **HRP-faktura 146510 (156 875,00, to tredeler av fakturaene). Avklart med brukeren 2026-12-19: fakturaen blir stående på UNI, og teksten står som den er.** Fakturaen har energikartlegging (96 875,00) og prosjektleder (60 000,00). Eneste brannlinje er befaring med brannvesenet 21.04.2026 (5 000,00). Avsnittet følger beslutningen av 08.12 i `stotte/2026-12-03_okonomigjennomgang.md` (HRP beskrives som én samlet rådgiverleveranse). Tallkontrollen meldte dette som vesentlig. Søknaden om omdisponering av 02.12 sier at HRPs arbeid ikke er med i budsjettet.
+- **Fakturatekst som ikke finnes i repoet:** Elektrikerservice 16.09.2026 og Franzefoss 25.11 og 02.12.2026. Beskrivelsen bygger på e-poster og statusmøter.
+- **Dato:** forsiden sier 30.11.2026, mens avsnittet viser til søknaden av 02.12.2026 og har en faktura fra samme dag.
+- **Driftspreg:** alarmoverføring og renovasjon, og ti fakturaer fra tiden med leietakere i bygget.
+- **Tallene er kontrollert mot det nye prosjektregnskapet** (`../stotte/out/kodeworks_eiendom/reports/UNI-FG30/uni_prosjektregnskap.md`, laget 19.12 kl. 19:13): alle beløp i avsnittet er like, også «Egenkapital og øvrig finansiering» 256 999,87 og andelen 28,011 %. Bankbeviset har 14 av 14 betalinger, med samme datoer og beløp som fakturaoversikten. Regnearket, bankbeviset og en HTML-utgave av regnskapet ligger i `temp/uni_opplasting/`. PDF av regnskapet er laget samme sted med pandoc (`--embed-resources`, `profil.css` fra `../stotte`, `pagetitle`) og Edge headless, etter brukerens ja 19.12: `uni_prosjektregnskap.pdf`, 5 sider, A4 liggende. Brukeren har ikke godkjent regnskapet ennå og leser gjennom alt samlet.
+- **Portaltekstene** er ikke skrevet. Spørsmålene i portalen ligger ikke i repoet.
 
-**Steg:**
+**Låst 2026-12-20:** Brukeren meldte at UNI er låst, og at revisorpakken er levert. Sluttrapporten var en del av pakken, slik den ble bygget 19.12 kl. 22:36 (12 sider, kopi i `temp/uni_revisorpakke/uni_sluttrapport.pdf`). `stotte/2026-11-30_uni_sluttrapport.md` skal ikke endres. Punktene under «Åpent» står som de var ved leveringen: forsiden er datert 30.11.2026, og fakturatekstene for Elektrikerservice og de to siste fra Franzefoss er ikke sjekket mot fakturaene. Portaltekstene hører til oppgaven for utbetalingsanmodningen. Kildetabellen i `temp/uni/losning.md` er slettet.
 
-1. Lag `pyproject.toml` med grupper og kjør `uv lock`. Løs konflikter (punkt 4) og noter valgene i en kommentar i fila.
-2. Kjør `./scripts/uvrun sync --group bilder` (eller tilsvarende) på begge plattformer, slik at nye miljøer bygges med `UV_PROJECT_ENVIRONMENT` satt av innpakningsscriptet. **Behold de gamle venv-ene til verifiseringen er ferdig.** Bruk midlertidige navn (for eksempel `.venv-win-uv`) eller ta backup.
-3. Juster scriptene: PEP 723-headere, og `--fetch` i `score_all.py`.
-4. **Verifiser på begge plattformer:**
-   - `uv run python scripts/fetch_images.py --dry-run`
-   - `uv run python scripts/process_images.py --dry-run`
-   - `uv run python scripts/score_all.py` på et lite utvalg (`--limit` der scriptene støtter det)
-   - Sammenlign scorene for noen kjente bilder mot `data/scores_total.csv`. Avvik betyr andre modellversjoner. Fiks dem, eller dokumenter dem.
-   - Kjør også et dokumentverktøy (for eksempel `format_docx.py`) og `build_kodeworks_pdf.py`.
+**Tidsbruk:** første utgave med kontroll og PDF ca. 10 min (19.12 kl. 15:59–16:07, målt med `date`). Rettelsene etter gjennomlesing kom i flere korte runder 19.12 og er ikke målt samlet.
 
-   WSL2-delen kjøres av brukeren eller via `wsl -e bash -lc "…"` hvis brukeren godkjenner det.
-5. **Oppdater dokumentasjonen:**
-   - `docs/oppsett.md`: `./scripts/uvrun sync` i stedet for `uv pip install`-blokkene, hvordan `scripts/uvrun` velger miljø, og sjekklisten for systemverktøy
-   - `docs/aktivering.md`: aktivering for bildescoring trengs ikke lenger
-   - `docs/bildescoring.md`: én kommando for hele flyten
-   - `README.md`, `docs/referanse.md`
-   - `.claude/skills/*` som nevner venv eller aktivering
-   - Python-regelen i CLAUDE.md, hvis formuleringen må justeres
-6. **Rydd opp:** De gamle `.venv-win` og `.venv-linux` slettes først når brukeren har sagt ja (CLAUDE.md om sletting). Sjekk at `.gitignore` dekker de nye miljønavnene, og at `uv.lock` blir committet.
+**Agenter:** 1 implementer, 1 checker. Vesentlige funn: 1, lagt fram for brukeren fordi det gjelder en beslutning brukeren har tatt. Runder: 1. Ingen worktrees igjen.
 
-**Avgrensning:** Ingen endring i hva scriptene gjør, ut over `--fetch` i `score_all.py`. Scoremodeller, vekter og kalibrering skal gi samme resultat som før.
+**Kobling:** T214.09 (aktivitetslista for timene), T95 (utbetalingsanmodning).
 
-**Estimat:** 1–2 timer, inkludert nedlasting av torch og modellvekter på begge plattformer og test. Mesteparten er venting på installasjon. Krever brukerens ja til tidsbruken før start (CLAUDE.md).
-
-**Avklart med brukeren 01.12.2026:** Det er ingen åpne valg. Pakkene gjenskapes fra dagens fungerende venv-er, og miljøet velges av `scripts/uvrun`, uten endringer i skallprofilen.
-
-**Berørte filer:**
-
-- Opprettes: `pyproject.toml`, `uv.lock`, `scripts/uvrun`
-- Endres: `scripts/score_all.py`, `scripts/fetch_images.py`, `scripts/process_images.py`, `scripts/trace_image_to_svg*.py` (headere), `docs/oppsett.md`, `docs/aktivering.md`, `docs/bildescoring.md`, `docs/referanse.md`, `README.md`, `.gitignore`, eventuelt `.claude/skills/*` og `CLAUDE.md`
-- Slettes etter godkjenning: `.venv-win/`, `.venv-linux/` (gamle, manuelt installerte)
-
-**Kobling:** T192 (bildehenting fra Google Drive, som skulle legge avhengigheter i `pyproject.toml`), T195 (UNI-bildene, der behovet for én kommando i WSL2 oppsto), T36 (bildeprosessering, arkivert).
-
-**Endret plan (2026-12-07):** Siden oppgaven ble skrevet, har 30 script fått avhengighetene i toppen av scriptet (PEP 723) og kjøres med `uv run scripts/<navn>.py`, også fra `build_figures.py`. Brukeren har valgt å gå over til den måten for alle script i stedet for én felles `pyproject.toml` med innpakningsscriptet `scripts/uvrun`. Begrunnelse:
-
-- `uv run` er den vanlige måten å bruke uv på. Innpakningsscriptet trengs bare fordi et felles prosjektmiljø ligger i én `.venv` i prosjektmappa, som Windows og WSL deler.
-- Med avhengighetene i scriptet ligger miljøene i uv sin cache i hjemmemappa, så hver plattform får sitt eget uten innpakning og uten variabler i skallprofilen.
-- Hvert script kan ha sin egen Python-versjon. Bildescoringen må ha 3.11 (pyiqa), og transkriberingen krever 3.12 (WhisperX).
-
-Det må virke på Windows (Git Bash) og på Linux (WSL2 Ubuntu, men også andre distribusjoner med glibc). Målet om én kommando for hele bildeflyten står fast, nå som `uv run scripts/score_all.py --fetch`. Arbeidet er delt i deloppgavene under. Punktene om `pyproject.toml`, `uv.lock` og `scripts/uvrun` i analysen og stegene over gjelder ikke lenger.
-
-Funn ved vurderingen (2026-12-07):
-
-- `.venv-win` er tom (bare oppsettsfilene). Versjonene kan bare leses fra `.venv-linux`.
-- `.venv-linux` har både `opencv-contrib-python`, `opencv-python` og `opencv-python-headless`, enda `docs/oppsett.md` advarer mot det.
-- uv 0.10.4 på Windows har `uv lock --script`.
-
-**Status (2026-12-07):** ferdig. Alle deloppgavene er gjort, og de gamle venv-ene er slettet.
-
-**Tidsbruk:** headerne for `select_images.py` 12:38–12:39, de andre headerne for bildeflyten 12:45–12:49 (pluss ca. 3 minutter forarbeid). Resten 13:33–13:53, ca. 20 minutter, med testene i bakgrunnen samtidig. Scoringen av alle 210 bildene i WSL (13:35–13:52) var unødvendig lang som test (se headerne for bildeflyten). Før start gikk det tid til avklaringer i chatten om fremgangsmåten (`uv run` med headere i stedet for `pyproject.toml`) og til HEIC-feilen på Linux.
+**Berørte filer:** `stotte/2026-11-30_uni_sluttrapport.md`, `leveranser/2026-12-19_uni_sluttrapport.pdf` (ny, ikke i git)
 
 ---
 
-### T196.01 `[x]` Headere for bildeflyten, uten å endre hva scriptene gjør
+### T195.05 `[x]` Revisorpakke for Stiftelsen UNI (levert til revisor 20.12.2026)
 
-**Kontekst:** Første steg er å kunne kjøre hvert steg i bildeflyten med `uv run scripts/<steg>.py`, så brukeren kan teste at det virker på Linux. Ingen script skal endre hva de gjør.
+**Mål:** Et dokument til selskapets revisor som sier hva som skal bekreftes, hvilke kontroller revisor skal gjøre, og hvor grunnlaget står. Mønster: `leveranser/2026-12-16_kmf_revisorpakke.md`.
 
-**Krav:**
+**Avklart med brukeren 2026-12-19:** Bekreftelsen hentes fra revisor, ikke regnskapsfører. Revisor skal instrueres konkret om hva som skal kontrolleres. HRP-faktura 146510 blir stående på UNI.
 
-- Header (PEP 723) med avhengigheter og `requires-python = "==3.11.*"` i `score_auto.py`, `score_ram.py`, `score_clip.py`, `calibrate_combined.py`, `calibrate_auto.py`, `calibrate_tags.py`, `build_scores.py`, `select_images.py` og `scripts/scoring/*.py`. `process_images.py` og `fetch_images.py` har header fra før.
-- Bare pakker som scriptet faktisk importerer (direkte eller via `scripts/scoring/`), låst med `==` til versjonene i `.venv-linux` i dag (blant annet torch 2.14.1, torchvision 0.29.1, pyiqa 0.1.16, open_clip_torch 3.3.0, transformers 4.40.2, fairscale 0.4.13, timm 1.0.30, numpy 2.4.6, scikit-learn 1.9.1, pillow 12.3.0).
-- recognize-anything hentes som zip-arkiv av en bestemt commit (`https://github.com/xinyu1205/recognize-anything/archive/<commit>.zip`), ikke `git+https`, så uv ikke kaller git.
-- Koden under headeren endres ikke.
-- `score_all.py` kan ikke brukes med `uv run` etter denne deloppgaven, fordi den kjører stegene med sin egen Python. Det løses i neste deloppgave.
+**Estimat:** 15–20 min. Start 19:45.
 
-**Test:**
+**Utført 2026-12-19:**
 
-- På Windows: `process_images.py --dry-run`, `calibrate_combined.py --dry-run`, `build_scores.py` og `select_images.py`.
-- På Linux (brukeren): stegene ett og ett, de tunge med `--limit 3`. Se etter at `cv2` virker (opencv-konflikten) og at recognize-anything bygger.
+- **`leveranser/2026-12-19_uni_revisorpakke.md`** (ny): hva som skal bekreftes, UNIs krav etter tildelingsbrevet, budsjettet i søknaden om endring av 02.12.2026, tolv nummererte kontroller (fakturaer, betaling, merverdiavgift, lønn, summer og tilskudd), avgrensning (kostnadene, ikke den faglige vurderingen av tiltakene), hva uttalelsen må inneholde, type oppdrag (avtalte kontrollhandlinger), innholdet i pakken og et oppslagsverk med side i bankbeviset per betaling. Ingen andre ordninger nevnes, og verken den ansatte eller revisor er navngitt.
+- **Sluttrapporten** (`stotte/2026-11-30_uni_sluttrapport.md`) sier nå «bekreftelse fra revisor». PDF-en er bygget på nytt.
+- **Pakken samlet i `temp/uni_revisorpakke/`** (ikke i git): `2026-12-19_uni_revisorpakke.pdf` (6 sider), `uni_prosjektregnskap.pdf` og `.xlsx`, `uni_kontoutskrift_betalinger.pdf` og `uni_sluttrapport.pdf`. Regnearket og bankbeviset er kopiert uendret fra `../stotte`.
+- **Kontroll (nivå 3, forenklet: én tallkontroll):** alle tall, datoer, bilagsnumre, sidehenvisninger og henvisninger til deler og vedlegg stemmer med prosjektregnskapet av 19.12. Fem vesentlige funn:
+  - Tatt inn: kontroll 9 ba om noe som ikke kan etterprøves (timer per lønnskjøring står ikke i regnskapet), og er omformulert til at timene inngår i lønnsgrunnlaget. Pakken sa at fakturakopier og lønnsslipper ikke er lagt ved, mens regnskapet sier at de følger som vedlegg. Pakken forklarer nå at de sendes til UNI, og at revisor har dem i Tripletex.
+  - Avvist: at pakken bør forklare HRP-fakturaen. Brukeren har bestemt at den står, og avgrensningen i pakken dekker det.
+  - Lagt fram for brukeren: faktura 3 (bilag 132-2025) står med 927,00 uten merverdiavgift og 1 159,00 med, som ikke er 25 %. Pakken gjengir ikke forutsetningen om at prosjektet på 1 785 000 finansieres og ferdigstilles, og sier ikke om UNI har svart på søknaden om endring.
 
-**Estimat:** 20–30 minutter.
+**Etter brukerens svar 2026-12-19:** UNI har ikke svart på søknaden om endring, og brukeren sender inn uten å vente. Pakken sier nå det, gjengir forutsetningen om prosjektet på 1 785 000, og ber revisor bruke det endrede budsjettet og ikke bekrefte mot det opprinnelige. Avsnittet om type oppdrag ber om en uttalelse som bekrefter kostnadene, med rapport om faktiske funn som alternativ. Nytt avsnitt «Tidspunkt» ber om at oppdraget tas raskt. PDF-en er bygget på nytt.
 
-**Berørte filer:** `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/calibrate_auto.py`, `scripts/calibrate_tags.py`, `scripts/build_scores.py`, `scripts/select_images.py`, `scripts/scoring/*.py`
+**Svar fra `../stotte` 2026-12-19 (kveld), tatt inn:**
 
-**Delt opp (2026-12-07):** én deloppgave per script, under. Kravene over gjelder alle. Hver deloppgave legger header i ett script og testes for seg.
+- **Merverdiavgift:** avgiften er ikke fradragsført på alle 14 fakturaene. Fullt fradrag på nr. 1, 2, 3 og 6. Fradrag med 84,5 % på nr. 4, 5 og 7 (6 611,24 ikke fradragsført). Ikke fradragsført på nr. 8–14 (14 196,62), der fakturabeløpet med avgift er ført på konto 1172. Til sammen 20 807,86. Prosjektregnskapet regner likevel alt uten avgift, etter brukerens beslutning 01.12.2026 om at selskapet tar sikte på å få avgiften tilbake. Kontroll 2 i pakken ber derfor ikke lenger revisor bekrefte at avgiften er fradragsført, og pakken har fått avsnittet «Merverdiavgift» med denne oversikten.
+- **Bilag 132-2025:** 927,00 er riktig (avgift 231,75 og øreavrunding 0,25). Forklaringen står i kontroll 2.
+- **Timesatsen:** tillegget er 0. Regnskapet er laget på nytt kl. 20:09 med rettet formel, og alle tall er som før. PDF av regnskapet er bygget på nytt, og kopiene i `temp/uni_opplasting/` og `temp/uni_revisorpakke/` er oppdatert.
+- Revisorpakken er bygget på nytt, 7 sider.
 
-**Status (2026-12-07):** Alle 12 script har header. De sju lette er testet på Windows. De fem med torch er bare sjekket med oppløsning og venter på test på Linux. Funn:
+**Ordlyden om merverdiavgift, rettet 2026-12-19 kl. 22:35:** Sluttrapporten og prosjektregnskapet sa at kostnadene er regnet «uten merverdiavgiften selskapet får fradrag for». Slik det er bokført, gjelder fradraget ikke all avgiften. Begge sier nå «uten merverdiavgift». `../stotte` laget regnskapet på nytt uten endring i tall, og sluttrapporten, regnskaps-PDF-en og kopiene i `temp/uni_opplasting/` og `temp/uni_revisorpakke/` er bygget på nytt.
 
-- **opencv:** pyiqa trekker inn `opencv-python-headless` og facexlib `opencv-python`, ved siden av `opencv-contrib-python`. Alle tre er låst til 5.0.0.93, som i `.venv-linux`, så `cv2`-mappa ikke får blandede versjoner.
-- **transformers:** pyiqa 0.1.16 krever `transformers>=5.0`, mens RAM krever under 4.41. I `.venv-linux` er kravet fra pyiqa brutt (4.40.2). Med eget miljø per script får `score_auto.py` 5.26.0 og `score_ram.py` 4.40.2. Det er den eneste kjente forskjellen fra `.venv-linux` for scorene.
-- **Gammel feil:** modulene i `scripts/scoring/` kan ikke kjøres alene (`from . import _lookup` gir `ImportError`). Feilen finnes uavhengig av uv og er ikke rettet.
-- Bare pakker scriptene importerer direkte er låst. Indirekte avhengigheter kan avvike fra `.venv-linux` til låsefilene kommer (T196.03).
+**Etter brukerens gjennomlesing 2026-12-20:** Avsnittet om budsjettet hørtes verre ut enn saken er. UNI har tidligere bekreftet muntlig at selskapet kan søke om å omdisponere (brukeren, 20.12). Pakken sier nå det, og at det skriftlige svaret ikke er kommet ennå. Setningene om at selskapet sender inn uten å vente, og at revisor ikke skal bekrefte at UNI har godkjent endringen, er tatt ut. PDF-en er bygget på nytt.
 
-**Test på Linux (brukeren):**
+**Kolonnebredder i regnearket, 2026-12-20:** `uni_prosjektregnskap.xlsx` fra `../stotte` hadde for smale kolonner (kuttede overskrifter og datoer, beløp vist som ###). Kopiene i `temp/uni_opplasting/` og `temp/uni_revisorpakke/` har fått bredere kolonner på alle tre arkene med `temp/fix_xlsx_widths.py`. Bare breddene er endret, så kopiene er ikke lenger byte-like med fila i `../stotte`. Brukeren har fått tekst til `../stotte` om å rette generatoren. Lager `../stotte` regnskapet på nytt før det er gjort, må scriptet kjøres igjen.
 
-```bash
-uv run scripts/fetch_images.py          # bildene fra 3. desember gir nye bilder å teste på
-uv run scripts/process_images.py
-uv run scripts/score_auto.py --limit 3
-uv run scripts/score_ram.py --limit 3
-uv run scripts/score_clip.py --limit 3
-```
+**Levert 2026-12-20:** Brukeren meldte at revisorpakken er levert til revisor, og at UNI er låst. Pakken slik den ble levert, ligger i `temp/uni_revisorpakke/` (ikke i git): revisorpakken (7 sider, bygget 20.12 kl. 10:58), prosjektregnskapet som PDF (19.12 kl. 22:36) og regneark (med rettede kolonnebredder), bankbeviset og sluttrapporten. `leveranser/2026-12-19_uni_revisorpakke.md` skal ikke endres. Mappen beholdes til revisor har svart. `temp/fix_xlsx_widths.py` og kildelisten i `temp/uni/` er slettet.
 
-Med `--limit 3` scorer stegene bare bilder som ikke er scoret fra før. Er det ingen nye, avslutter de med «Ingenting å gjøre» før torch lastes. For å teste at torch og modellene virker, må det finnes nye bilder i `processed/`. Første kjøring installerer torch (flere GB) for hvert av de tre scriptene. uv deler pakkene mellom miljøene, så det lastes bare ned én gang.
+**Tidsbruk:** første utgave med kontroll og PDF ca. 7 min (19.12 kl. 19:45–19:52, målt med `date`). Rettelsene etter svarene fra `../stotte` og brukerens gjennomlesing kom i flere runder 19.12 og 20.12 og er ikke målt samlet.
 
-**Ferdig (2026-12-07):** alle 12 script testet, de lette på Windows og de med torch på Linux (og på Windows, se deloppgaven om bildeflyten på Windows).
+**Agenter:** 1 implementer, 1 checker. Vesentlige funn: 2 tatt inn, 1 avvist, 2 lagt fram for brukeren. Runder: 1. Ingen worktrees igjen.
 
-**Merknad om testen:** de første testene med `--limit 3` sa ingenting om `score_auto.py` og `score_ram.py`. `--limit` velger de siste filnavnene før scriptet ser etter nye bilder, og `UNPARSABLE_DATE_*` kom først, så de tre bildene var scoret fra før. Deretter ble alle 210 nye bilder scoret i stedet for et lite utvalg. Det var mer enn testen trengte (brukeren påpekte det, og kjøringen ble stoppet under CLIP-steget). En mindre test burde vært valgt.
-
----
-
-### T196.01.01 `[x]` Header i `select_images.py`
-
-**Pakker:** Ingen pakker utenfor standardbiblioteket. Headeren får bare `requires-python` og tom `dependencies`, så `uv run` ikke trenger noe prosjektmiljø.
-
-**Test:** Windows: `uv run scripts/select_images.py --from 2026-11-01 --to 2026-12-07 --count 5`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/select_images.py`
-
-**Løsning (2026-12-07):** Header øverst i `scripts/select_images.py` med `requires-python = "==3.11.*"` og `dependencies = []`. Koden og docstringen er uendret, og docstringen er fortsatt modulens docstring. Testet på Windows med `uv run scripts/select_images.py --from 2026-11-01 --to 2026-12-07 --count 5`: 126 bilder i perioden, topp 5 listet, exit 0. Bruksteksten i docstringen sier fortsatt `python scripts/...`. Den oppdateres med dokumentasjonen i en senere deloppgave.
-
-**Tidsbruk:** 12:38–12:39, ca. 1 minutt.
-
----
-
-### T196.01.02 `[x]` Header i `build_scores.py`
-
-**Pakker:** numpy.
-
-**Test:** Windows: `uv run scripts/build_scores.py` (skal melde «uendret» og hoppe over).
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/build_scores.py`
-
-**Løsning (2026-12-07):** Header med `numpy==2.4.6`. Windows: `uv run scripts/build_scores.py` meldte «uendret» og hoppet over, exit 0.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.03 `[x]` Header i `calibrate_combined.py`
-
-**Pakker:** numpy og scikit-learn.
-
-**Test:** Windows: `uv run scripts/calibrate_combined.py --dry-run`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/calibrate_combined.py`
-
-**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `uv run scripts/calibrate_combined.py --dry-run` ga R² og residualer, exit 0.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.04 `[x]` Header i `calibrate_auto.py`
-
-**Pakker:** numpy og scikit-learn.
-
-**Test:** Windows: `uv run scripts/calibrate_auto.py --dry-run`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/calibrate_auto.py`
-
-**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `--dry-run`, exit 0.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.05 `[x]` Header i `calibrate_tags.py`
-
-**Pakker:** numpy og scikit-learn.
-
-**Test:** Windows: `uv run scripts/calibrate_tags.py --dry-run`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/calibrate_tags.py`
-
-**Løsning (2026-12-07):** Header med `numpy==2.4.6` og `scikit-learn==1.9.1`. Windows: `--dry-run`, exit 0.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.06 `[x]` Header i `scoring/sharpness.py`
-
-**Pakker:** opencv-contrib-python. Headeren gjelder bare når modulen kjøres alene for å feilsøke ett bilde. Når `score_auto.py` importerer den, er det headeren i `score_auto.py` som gjelder.
-
-**Test:** Linux (brukeren): `uv run scripts/scoring/sharpness.py <bilde>`. Se etter at `cv2` importeres uten feil.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/scoring/sharpness.py`
-
-**Løsning (2026-12-07):** Header med `opencv-contrib-python==5.0.0.93`. Windows: `cv2` importeres og råscoren regnes ut, men scriptet stopper med `ImportError: attempted relative import with no known parent package` i `sharpness_normalized` (`from . import _lookup`). Feilen finnes også uten headeren (testet med `runpy` i et miljø uten header), så den er gammel og ikke en følge av `uv run`. Modulen kan altså ikke kjøres alene i dag, slik `docs/bildescoring.md` beskriver. Ikke rettet, siden koden ikke skal endres i denne runden.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.07 `[x]` Header i `scoring/exposure.py`
-
-**Pakker:** opencv-contrib-python og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
-
-**Test:** Linux (brukeren): `uv run scripts/scoring/exposure.py <bilde>`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/scoring/exposure.py`
-
-**Løsning (2026-12-07):** Header med `opencv-contrib-python==5.0.0.93` og `numpy==2.4.6`. Windows: samme gamle feil med relativ import som i sharpness (`exposure_normalized`), etter at `cv2` har virket.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
----
-
-### T196.01.08 `[x]` Header i `scoring/brisque.py`
-
-**Pakker:** pyiqa, torch og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
-
-**Test:** Linux (brukeren): `uv run scripts/scoring/brisque.py <bilde>`. Første kjøring installerer torch (flere GB).
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/scoring/brisque.py`
-
-**Løsning (2026-12-07):** Header med `pyiqa==0.1.16`, `opencv-python==5.0.0.93`, `opencv-python-headless==5.0.0.93`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `numpy==2.4.6`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 123 pakker. Ikke kjørt. Venter på test på Linux. Har trolig samme gamle feil med relativ import som sharpness når den kjøres alene.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
-**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
-
-**Test på Windows:** se deloppgaven om bildeflyten på Windows. Samme bilde ga BRISQUE 16,19 og MUSIQ 63,13 der.
-
----
-
-### T196.01.09 `[x]` Header i `scoring/musiq.py`
-
-**Pakker:** pyiqa, torch og numpy. Samme merknad om import fra `score_auto.py` som for sharpness.
-
-**Test:** Linux (brukeren): `uv run scripts/scoring/musiq.py <bilde>`.
-
-**Estimat:** 3 minutter.
-
-**Berørte filer:** `scripts/scoring/musiq.py`
-
-**Løsning (2026-12-07):** Samme header som brisque. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert). Ikke kjørt. Venter på test på Linux. Har trolig samme gamle feil med relativ import.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
-**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
-
-**Test på Windows:** se deloppgaven om bildeflyten på Windows. Samme bilde ga BRISQUE 16,19 og MUSIQ 63,13 der.
-
----
-
-### T196.01.10 `[x]` Header i `score_auto.py`
-
-**Pakker:** Det `scripts/scoring/` trenger samlet: opencv-contrib-python, numpy, pyiqa og torch.
-
-**Test:** Linux (brukeren): `uv run scripts/score_auto.py --limit 3`. Se etter at `cv2` virker, siden pyiqa kan trekke inn `opencv-python` som kolliderer med `opencv-contrib-python`.
-
-**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
-
-**Berørte filer:** `scripts/score_auto.py`
-
-**Løsning (2026-12-07):** Header med `opencv-contrib-python`, `opencv-python` og `opencv-python-headless` (alle `==5.0.0.93`), `pyiqa==0.1.16`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `numpy==2.4.6`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 124 pakker. Første oppløsning uten låste opencv-pakker ga `opencv-python` og `opencv-python-headless` 5.1.0.95 ved siden av `opencv-contrib-python` 5.0.0.93. Alle tre skriver til samme `cv2`-mappe, så alle tre er låst til samme versjon som i `.venv-linux`. transformers blir 5.26.0, fordi pyiqa 0.1.16 krever `transformers>=5.0`. I `.venv-linux` er den 4.40.2 på grunn av RAM, altså i strid med kravet fra pyiqa. Ikke kjørt. Venter på test på Linux.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
-**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
-
----
-
-### T196.01.11 `[x]` Header i `score_ram.py`
-
-**Pakker:** recognize-anything (zip-arkiv av en bestemt commit), torch, `transformers==4.40.2`, fairscale, timm, pillow og requests (nedlasting av modellvektene).
-
-**Test:** Linux (brukeren): `uv run scripts/score_ram.py --limit 3`. Se etter at recognize-anything bygger.
-
-**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
-
-**Berørte filer:** `scripts/score_ram.py`
-
-**Løsning (2026-12-07):** Header med `ram @ https://github.com/xinyu1205/recognize-anything/archive/7cb804a8609e9f4b1a50b7f31436d2df40bb9481.zip` (samme commit som i `.venv-linux`, lest fra `direct_url.json`), `torch==2.14.1`, `torchvision==0.29.1`, `transformers==4.40.2`, `fairscale==0.4.13`, `timm==1.0.30`, `scipy==1.17.1`, `pillow==12.3.0`, `requests==2.34.2` og `numpy==2.4.6`. recognize-anything oppgir ingen avhengigheter selv. Lista er satt opp fra importene i pakken langs veien `score_ram.py` bruker (`ram`, `ram.models`). openai-clip, pycocotools og pycocoevalcap brukes bare i deler som ikke importeres. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 51 pakker, og pakken ble bygd fra zip-arkivet uten git. Ikke kjørt. Venter på test på Linux.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
-**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
-
----
-
-### T196.01.12 `[x]` Header i `score_clip.py`, gjenåpnet 07.12.2026
-
-**Pakker:** open_clip_torch, torch og pillow.
-
-**Test:** Linux (brukeren): `uv run scripts/score_clip.py --limit 3`.
-
-**Estimat:** 5 minutter (oppslag av pakker og test av oppløsningen).
-
-**Berørte filer:** `scripts/score_clip.py`
-
-**Løsning (2026-12-07):** Header med `open-clip-torch==3.3.0`, `torch==2.14.1`, `torchvision==0.29.1`, `timm==1.0.30` og `pillow==12.3.0`. Oppløsningen er sjekket for alle plattformer med `uv lock --script` på en kopi i en midlertidig mappe (ingen låsefil i repoet, ingen torch installert): 51 pakker. Ikke kjørt. Venter på test på Linux.
-
-**Tidsbruk:** deloppgavene T196.01.02–12 ble gjort samlet 12:45–12:49 (ca. 4 minutter for alle 11, pluss ca. 3 minutter oppslag i `.venv-linux` før start). Tid per deloppgave er ikke målt.
-
-**Test på Linux (2026-12-07, WSL2 Ubuntu, uv 0.12.5):** kjørt av Claude med `wsl -e bash -lc` etter brukerens ja. `score_auto.py` scoret alle 210 nye bilder (13:35–13:45) og `score_ram.py` tagget alle 210 (13:45–13:49), begge med exit 0, `cv2` uten feil og recognize-anything bygd fra zip-arkivet. `score_clip.py` scoret de nye bildene og var i gang med å fylle ut 23 nye emneord for eldre bilder da kjøringen ble stoppet. Ingen bilder ble halvskrevet: alle har enten 805 emneord (ferdige) eller 782 (fylles ut ved neste kjøring). brisque og musiq kom forbi pyiqa og torch og stoppet på den gamle feilen med relativ import.
-
-**Gjenåpnet og rettet (2026-12-07, 14:06–14:08):** Testkjøringen på Linux ble stoppet 13:52 midt i utfyllingen av 23 nye emneord. Da hadde 2343 bilder fått dem, og 651 manglet dem. Ved neste kjøring meldte `score_clip.py` «0 å backfille», fordi utfyllingen bare så etter emneord som ikke fantes hos noe bilde i hele samlingen (`new_tags`), og de 23 fantes allerede hos de 2343. De 651 bildene ble derfor aldri fylt ut, og kalibreringen og totalscoren fra brukerens kjøring 14:02 regnet de manglende emneordene som 0 for dem. Kommentaren i koden lovet at utfyllingen tålte avbrudd, men det gjaldt bare før det første bildet var ferdig. Feilen fantes fra før og ble funnet fordi avbruddet traff midt i utfyllingen.
-
-Rettet i `scripts/score_clip.py`: utfyllingen ser per bilde etter emneord i hele vokabularet som mangler, og bruker tekstvektorene for hele vokabularet (`text_features_all`) i stedet for egne vektorer for de nye emneordene. Kjapp test på Windows: `uv run scripts/score_clip.py --limit 2` fylte ut 2 bilder med 23 emneord hver. Fordelingen gikk fra 651 til 649 bilder med 782 emneord. Resten fylles ut ved neste `uv run scripts/score_all.py`, som også kjører kalibreringen og totalscoren på nytt fordi `scores_clip.csv` er endret.
-
-**Tidsbruk for rettingen:** 14:06–14:08, ca. 2 minutter.
-
----
-
-### T196.02 `[x]` `score_all.py` kjører hvert steg med `uv run`, og henter fra Drive med `--fetch`
-
-**Kontekst:** Hele bildeflyten skal kjøres med én kommando, uten aktivering.
-
-**Estimat:** 20–30 minutter.
-
-**Krav:**
-
-- `score_all.py` får egen header og kjører hvert steg med `uv run scripts/<steg>.py`, slik `build_figures.py` gjør.
-- `--fetch` kjører `fetch_images.py` først. Feiler hentingen, stopper kjøringen. Uten `--fetch` hentes ingenting.
-- Oppsummeringen til slutt får en linje for hentingen.
-- `docs/bildescoring.md`, `docs/aktivering.md` og `docs/oppsett.md` oppdateres for bildeflyten.
-
-**Test:** krever tillatelse til Drive i samtalen.
-
-**Berørte filer:** `scripts/score_all.py`, `docs/bildescoring.md`, `docs/aktivering.md`, `docs/oppsett.md`
-
-**Løsning (2026-12-07):**
-
-- `scripts/score_all.py`: header uten avhengigheter. Hvert steg kjøres med `uv run scripts/<steg>.py` fra prosjektroten, slik `build_figures.py` gjør. `--fetch` legger `fetch_images.py` først, og `--since`/`--folder` sendes videre til den (og krever `--fetch`). Feiler et steg, stopper kjøringen og skriver oppsummeringen så langt. Stopper med en melding hvis `uv` ikke finnes i PATH.
-- `scripts/fetch_images.py`: skriver én linje til oppsummeringen («henting fra Drive: bilder1 N nye, bilder2 M nye»).
-- Dokumentasjon: `docs/bildescoring.md` (`uv run` overalt, `--fetch`), `docs/aktivering.md` (ingen aktivering), `docs/oppsett.md` (se deloppgaven om dokumentasjon).
-- **Test:** `--help`, og at `--since` uten `--fetch` gir feil. `fetch_images.py` kjørt mot Drive: 0 nye i begge mapper, og oppsummeringslinjen kom. Hele `score_all.py --fetch` er ikke kjørt, siden den ville scoret resten (utfylling av CLIP-emneord). Den kjører brukeren selv.
-
-**Tidsbruk:** se samlet tidsbruk på oppgaven.
-
----
-
-### T196.03 `[x]` Låsefiler og like versjoner av torch-pakkene
-
-**Kontekst:** torch og pakkene rundt står i flere script og må ha samme versjon overalt, og de indirekte avhengighetene skal være like på alle maskiner.
-
-**Estimat:** 15–20 minutter.
-
-**Krav:**
-
-- `uv lock --script` for scriptene med torch. Låsefilene ligger ved siden av scriptene og committes.
-- Et lite kontrollscript som sjekker at pakkene har samme versjon i alle headerne.
-
-**Berørte filer:** låsefiler i `scripts/`, nytt kontrollscript i `scripts/`
-
-**Løsning (2026-12-07):**
-
-- Låsefiler med `uv lock --script`: `scripts/score_auto.py.lock`, `score_ram.py.lock`, `score_clip.py.lock`, `scoring/brisque.py.lock`, `scoring/musiq.py.lock` og `transcribe_audio.py.lock`. Laget med uv 0.10.4 på Windows og brukt uten problemer av uv 0.12.5 i WSL. Ingen av dem er ignorert i `.gitignore`.
-- `scripts/check_script_deps.py` (nytt): sjekker at pakker låst med `==` har samme versjon i alle headerne, at låsefilene har samme versjon for disse pakkene, og at hver låsefil stemmer med headeren sin. Indirekte pakker som ikke er låst i noen header, sammenlignes ikke, fordi hvert script har sitt eget miljø. Tillatt forskjell: transformers (pyiqa krever 5.0 eller nyere, RAM under 4.41). `transcribe_audio.py` holdes utenfor, siden WhisperX har sin egen stabel.
-- Funn underveis: `score_auto.py`, brisque og musiq fikk pillow 13.0.0 via pyiqa, mens resten hadde 12.3.0 (som i `.venv-linux`). pillow er låst til 12.3.0 i alle tre. Den første scoringen av de 210 bildene på Linux ble kjørt før denne låsingen, altså med pillow 13.0.0 i `score_auto.py`.
-- Sjekken gir «No differences».
-
----
-
-### T196.04 `[x]` Bildeflyten på Windows
-
-**Kontekst:** `.venv-win` er tom, så hele scoringen er aldri kjørt på Windows. Det gjelder særlig recognize-anything og pyiqa.
-
-**Estimat:** 20–40 minutter, mest installasjon av torch på Windows.
-
-**Krav:** `uv run scripts/score_all.py` kjøres på Windows (Git Bash) med noen få bilder. Feil rettes eller dokumenteres.
-
-**Løsning (2026-12-07):** ett bilde (`20261206_105514.jpg`) kjørt gjennom hvert steg i miljøet til scriptet (`uv run --with-requirements scripts/<steg>.py python <testscript>`), uten å skrive til CSV-filene. Alle virket:
-
-- auto: skarphet 156,7, eksponering 0,0496, BRISQUE 16,19, MUSIQ 63,13 (37 s, inkludert installasjon av torch)
-- CLIP: scorer emneord (28 s)
-- RAM: 14 emneord (37 s). RAM+-vektene og MUSIQ-vektene fantes fra før i hjemmemappa på Windows.
-
-Ingen feil som krevde retting.
-
----
-
-### T196.05 `[x]` Headere for resten av scriptene som henter pakker ad hoc
-
-**Kontekst:** Flere script har ingen fast pakkeliste og kjøres med `uv run python …` eller i egne miljøer.
-
-**Estimat:** 30–45 minutter.
-
-**Krav:**
-
-- Header for dokumentverktøyene, blant annet `format_docx.py`, `aggregate_timeliste.py`, `download_lovparagraf.py`, `download_arbeidsrett_paragrafer.py`, `parse_saaha_timeliste.py` og `extract_tegninger.py`. Sjekk alle script i `scripts/` uten header for importer utenfor standardbiblioteket.
-- `transcribe_audio.py` får header med Python 3.12 og WhisperX, i stedet for egen venv. Skillen `/motereferat` oppdateres.
-
-**Løsning (2026-12-07):**
-
-- Header i `aggregate_timeliste.py` (openpyxl), `download_arbeidsrett_paragrafer.py` (beautifulsoup4), `download_lovparagraf.py` (beautifulsoup4, lxml), `extract_tegninger.py` (pymupdf), `format_docx.py` (python-docx) og `parse_saaha_timeliste.py` (pdfplumber). Uten låste versjoner, som de andre lette scriptene. Øvrige script uten header bruker bare standardbiblioteket (moduler som `config.py`, `figure_io.py` og `scoring_state.py` importeres av andre og trenger ingen header).
-- `transcribe_audio.py`: header med Python 3.12 og `whisperx==3.8.6` (samme som i `whisper-env`), og låsefil (torch 2.8.0, som i `whisper-env`). uv legger miljøets kommandoer i PATH ved `uv run` (testet), så `whisperx` finnes uten endring i logikken. Feilmeldingen som ba om å aktivere `whisper-env`, sier nå `uv run scripts/transcribe_audio.py`. Bruksteksten i `download_lovparagraf.py` er rettet.
-- **Test:** `--help` for scriptene med argparse, import av bs4/lxml og docx i miljøene, og i WSL `HF_TOKEN=dummy uv run scripts/transcribe_audio.py` med tom `referat/nye/`: WhisperX ble installert, `whisperx` ble funnet, og scriptet stoppet på «Ingen lydfiler».
-- Skillen `/motereferat` er oppdatert (se deloppgaven om dokumentasjon).
-
----
-
-### T196.06 `[x]` Dokumentasjon og opprydding
-
-**Krav:**
-
-**Estimat:** 20–30 minutter.
-
-- `README.md`, `docs/referanse.md`, skills i `.claude/skills/` som nevner venv eller aktivering, og Python-regelen i CLAUDE.md hvis den må justeres.
-- Sjekkliste i `docs/oppsett.md` for verktøy utenfor uv: ImageMagick med HEIC, poppler, pandoc og xelatex.
-  - **HEIC på Linux krever en egen dekoder.** ImageMagick kan melde HEIC som lesbart (`magick -list format` viser `r--`) uten å kunne dekode bildene fra iPhone. libheif trenger da HEVC-dekoderen, som på Ubuntu ligger i en egen pakke: `sudo apt install libheif-plugin-libde265`. Uten den feiler `process_images.py` med `Decoder plugin generated an error: Unspecified`. Sjekk med `ls /usr/lib/x86_64-linux-gnu/libheif/plugins/`: `libheif-libde265.so` skal være der. Funnet i WSL2 Ubuntu 2026-12-07, der bare AV1-pluginene (`aomdec`/`aomenc`) var installert. Etter installasjonen virket konverteringen. På Windows har ImageMagick dekoderen innebygd.
-- De gamle `.venv-win/` og `.venv-linux/` slettes bare med brukerens ja.
-
-**Utført (2026-12-07):**
-
-- `docs/oppsett.md`: § 1.2 skrevet om. ImageMagick med `libheif-plugin-libde265` for HEIC på Linux, og Python-avhengigheter uten venv (headere, cache, Python 3.11, låsefiler og `check_script_deps.py`, opencv, transformers). Den gamle avhengighetslista og venv-oppskriftene er fjernet. Innlogging mot Google fra WSL2 (åpne lenken i Windows) og at modellvektene lastes ned én gang per plattform. § 1.4: WhisperX uten venv.
-- `docs/aktivering.md`: ingen aktivering for bildescoring, transkribering og analyseverktøy.
-- `docs/bildescoring.md`, `docs/transkribering.md`, `docs/analyseverktoy.md`, `docs/dokumentkonvertering.md`, `docs/referanse.md` (MUSIQ-fallback, opencv, scriptlista), `docs/mappestruktur.md`, `README.md`, `bank/MANIFEST.md`.
-- Skills: `/framdriftsrapport` (`select_images.py`) og `/motereferat` (transkribering).
-- Python-regelen i CLAUDE.md trengte ingen endring.
-- Ikke endret: `timer/saaha_timeliste_aggregert.md` viser kommandoen som faktisk ble brukt den gangen.
-
-**Opprydding (2026-12-07):** brukeren testet transkriberingen med `uv run scripts/transcribe_audio.py` i WSL, og den virket. Deretter ga brukeren ja til sletting, og `.venv-win/`, `.venv-linux/` og `whisper-env/` ble slettet fra WSL (13:57–13:59). Linjene for dem i `.gitignore` står igjen og skader ikke.
+**Berørte filer:** `leveranser/2026-12-19_uni_revisorpakke.md` (ny), `stotte/2026-11-30_uni_sluttrapport.md`
 
 ---
 
@@ -6130,14 +2728,15 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Arbeidsmåte for oppfølgingsoppgavene (T197.11–T197.54), 2026-12-03:**
 
 - Svarene hentes ikke fra RIB, prosjekteringslederen eller andre. Prosjektet finner dem selv med beregning og kilder der det går. Fagpersonene kontrollerer etterpå.
-- Bare deloppgaver merket «Krever andre» venter på andre: T197.20, T197.36, T197.45 og T197.67. Skal et spørsmål til RIB eller andre, må deloppgaven si hvilket spørsmål og hvorfor prosjektet ikke kan finne svaret selv. «Kontrolleres av: RIB» brukes ikke. Den påbudte tredjepartskontrollen tas samlet (S39, 2026-12-10).
+- Bare deloppgaver merket «Krever andre» venter på andre: T197.20, T197.36, T197.41, T197.45 og T197.67. Skal et spørsmål til RIB eller andre, må deloppgaven si hvilket spørsmål og hvorfor prosjektet ikke kan finne svaret selv. «Kontrolleres av: RIB» brukes ikke. Den påbudte tredjepartskontrollen tas samlet (S39, 2026-12-10).
 - Antakelsene i grunnlaget er midlertidige. Deloppgaver som bygger på et resultat som ennå ikke er funnet, startes ikke og foreslås ikke før det er funnet.
 
 **Avhengigheter** (pil betyr «må løses før»):
 
 | Deloppgave | Avhenger av |
 |---|---|
-| T197.40 Grunnforhold fra eksisterende kilder, T197.41 Arbeidsinstruks for prøvehullet, T197.42 Gjennomgang av bildene, T197.43 Søyle-ID-plan og fotoinstruks, T197.13 XPS, T197.18 Dype søyler, T197.25 Langsgående stokker, T197.27 Permeabilitet, T197.31–T197.35 VVS og el, T197.37 Radonsperre, T197.39 Havstigning | ingen, kan startes nå |
+| T197.40 Grunnforhold fra eksisterende kilder, T197.42 Gjennomgang av bildene, T197.43 Søyle-ID-plan og fotoinstruks, T197.13 XPS, T197.18 Dype søyler, T197.25 Langsgående stokker, T197.27 Permeabilitet, T197.31–T197.35 VVS og el, T197.37 Radonsperre, T197.39 Havstigning | ingen, kan startes nå |
+| T197.41 Arbeidsinstruks for prøvehullet (klarsignal og graving. Skrevet om til tre hull 2026-12-19) | Riksantikvarens tilbakemelding på forslaget om videre graving, sendt 2026-12-18 (T154, T197.74) |
 | T197.11 Bæreevne under vann | – (bruker det estimerte resultatet fra prøvehullet, AN71) |
 | T197.14 Dype søyler, lastvei | T197.18, T197.42, T197.43 |
 | T197.26 Fundamentenes tilstand | T197.42, T197.43 |
@@ -6166,8 +2765,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.74 Plassering av prøvehullet, T197.75 Arkeologisk nytte av prøvehullet | – (kan startes nå) |
 | T197.76 Snittegninger til forslaget til Riksantikvaren | T197.74, byggherrens avklaring av «20 cm», bildene fra 14.12 |
 | T197.77 Tegning av forståelsen av trapperommet, til kommentar | – (haster: hindrer regning i T197.70) |
-| T197.78 Loggføre bildene av fundamentene i rad 5 | ingen, kan startes nå |
-| T197.79 Bildene av bakken i kjelleren | T197.78 |
+| T197.78 Loggføre bildene av fundamentene i rad 5 | – (løst 2026-12-18) |
+| T197.79 Bildene av bakken i kjelleren | T197.78 (løst) |
 | T197.22 Oppstempling | T197.18, T197.19 |
 | T197.23 Understøping | T197.11, T197.28 |
 | T197.24 Delevegger bærende | T197.19 |
@@ -6186,7 +2785,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 | T197.20 Kontroll av graveplanen (prosjekteringslederen). T197.16 (RIB) er avviklet etter S39 | T197.06 (graveplanen og tegningene må være ferdige) |
 | T197.36 Byantikvarens tilbakemelding om de tverrgående stokkene | T197.09 (planen for kjelleren til Byantikvaren) |
 | T197.68 Dybden på kantbjelken mot kanalkanten | – (T197.26 er løst). Trykksonderingen gir dybden på fyllet, men oppgaven kan regnes med de tre variantene |
-| Krever andre: T197.36, T197.45, T197.67 (T197.15 og T197.16 er lukket etter S39) | – |
+| Krever andre: T197.36, T197.41 (Riksantikvaren), T197.45, T197.67 (T197.15 og T197.16 er lukket etter S39) | – |
 
 **Utskrift 2026-12-14 (bestilt av byggherren til befaringen):** `prosjektering/kjeller/leveranser/2026-12-14_kjellerplan_utskrift.pdf`, 38 sider. PDF-en er ikke i git. Den har innhold og status på forsiden (utkast, ikke kontrollert av prosjekteringsleder eller RIB), de 16 beskrivelsene i A4 (23 sider, rekkefølgen fra `beskrivelse/README.md`), og 15 tegninger i A3 liggende (K-100, K-101, K-103, K-200, K-201, K-300–K-305, K-500 og K-400–K-402). Fotoinstruksene K-102 og K-104, notatene, beregningene, mengdene og underlaget til befaringen er ikke med. Laget i én kjøring: pandoc og xelatex for beskrivelsen, Pillow for tegningene (K-103 skalert til A3), satt sammen med `pdfunite`. Det finnes ikke noe script. Skal PDF-en lages på nytt, gjøres det på samme måte, eller med et script hvis byggherren ber om det. **Estimat:** ca. 10 min. **Tidsbruk:** 11:17–11:19 (klokkeslett fra `date`).
 
@@ -6742,7 +3341,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Estimat:** 90–120 minutter.
 
-**Kobling:** Lages ut fra T197.05 og T197.06. Kan lages parallelt med T197.08.
+**Kobling:** Lages ut fra T197.05 og T197.06. Kan lages parallelt med T197.08. Tilbudsforespørselen til heisleverandører bygger på punktene i avsnittet «Tilbudsforespørselen til heisleverandører» i `prosjektering/kjeller/notat_heis.md` (T197.21), og ber om pris for både lav og vanlig grube.
 
 ---
 
@@ -6794,6 +3393,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Review:** Byantikvaren, Riksantikvaren, brannrådgiver.
 
 **Estimat:** 30–45 minutter.
+
+**Merknad 2026-12-20 (hva underlaget til myndighetene må ha med etter beregningene 19.–20.12):** byggherren har avklart at Riksantikvaren ikke har fått graveomfanget, og at underlaget til entreprenør, eget team og Byantikvaren lages når kjellergrunnlaget er ferdig, trolig med samme underlag til Riksantikvaren (S46 i `prosjektering/kjeller/avklaringer.md`). Arbeidsdokumentene fra befaringen 14.12 i `prosjektering/kjeller/leveranser/` og utkastet `leveranser/2026-12-18_epost_ra_forslag_graving.md` har eldre tall og rettes ikke. Nytt som må med: tennene er 0,75 m dype og går til +0,10 (grøftene 64 m³, samlet graving 536 m³), understøpingen av sydveggen går til +0,10, gravingen under vann ved kanalkanten er ca. 22 m³ (ca. 10 m³ før), og det settes friksjonspeler gjennom massene under landkaret mot kanalen. Gjeldende tall står i `prosjektering/kjeller/mengder.md`.
 
 **Kobling:** Lages til slutt, ut fra T197.05, T197.06 og T197.04.
 
@@ -7324,7 +3925,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Estimat:** 20–30 min, pluss ca. 5–10 min for å rette grunnlaget (gitt i chatten 2026-12-14).
 
-**Status:** gjenåpnet 2026-12-14 for research før tilbud (se «Research før tilbud» under). Den første runden ble ferdig 2026-12-14. Byggherrens valg av heistype gjenstår, og grunnlaget bygger på anbefalingen til valget er tatt. Arbeidet ble gjort før befaringen med Riksantikvaren og revideres etter tilbakemeldingen derfra (byggherren 2026-12-14).
+**Status:** researchen før tilbud ble ferdig 2026-12-18 (se «Løsning, research før tilbud» under). Den første runden ble ferdig 2026-12-14. Byggherrens valg gjenstår: lav eller vanlig grube, og valgene i det åpne punktet A12 i `avklaringer.md`. Grunnlaget bygger på den betingede anbefalingen til valget er tatt. Arbeidet revideres ikke etter befaringen med Riksantikvaren: byggherren opplyste 2026-12-18 at det ikke er noe å melde tilbake derfra, og at det skal graves mer etter forslaget som er sendt (S40).
 
 **Løsning (2026-12-14):** `prosjektering/kjeller/notat_heis.md`. Tallene står der.
 - **Tre typer heis er sammenlignet ut fra leverandørenes datablad (K140–K142):** vanlig personheis med grube på 1 000–1 050 mm, personheis med lav grube på 450 mm, og plattformheis med grube på 50 mm. Lav grube er typeprøvd for nye heiser i eksisterende bygg, ifølge leverandøren.
@@ -7339,7 +3940,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ingen spørsmål til SAAHA:** kabinstørrelsen (minst 1,1 × 2,1 m) og at plattformheis ikke er tillatt, følger av TEK17 § 12-3 (T197.73). Anbefalingen er rettet til personheis med lav grube, 1 000 kg, kabin 1100 × 2100.
 
-**Research før tilbud (lagt til 2026-12-14, ikke startet):** de tre spørsmålene over skal ikke sendes til en leverandør nå. Prosjektet er i planleggingsfasen, og planleggingen skal blant annet brukes til å be om tilbud fra heisleverandører senere. Grunnlaget og tilbudsforespørselen trenger svar på et nivå som research kan gi. Det bindende svaret kommer i tilbudet. Det de tre spørsmålene står igjen med etter researchen, går inn i tilbudsforespørselen (anbudsgrunnlaget, T197.07).
+**Research før tilbud (lagt til 2026-12-14, løst 2026-12-18, se løsningen under):** de tre spørsmålene over skal ikke sendes til en leverandør nå. Prosjektet er i planleggingsfasen, og planleggingen skal blant annet brukes til å be om tilbud fra heisleverandører senere. Grunnlaget og tilbudsforespørselen trenger svar på et nivå som research kan gi. Det bindende svaret kommer i tilbudet. Det de tre spørsmålene står igjen med etter researchen, går inn i tilbudsforespørselen (anbudsgrunnlaget, T197.07).
 
 1. **Lav grube i dette bygget, og vilkårene for sikkerhetsrommet.** *Tas først, fordi det kan endre anbefalingen.*
    - *Hvordan:* finne åpne annenhåndskilder om EN 81-21, som veiledninger fra leverandører, bransjeforeninger og heisrådgivere, og det som gjelder i Norge (DSB og forskriften om heis). Sjekke hvilke vilkår som gjelder for å bruke EN 81-21, særlig om standarden bare gjelder der bygget gjør det umulig å oppfylle EN 81-20. Her *kan* vi grave dypere, det koster bare. Vurdere om arkeologiske hensyn, tidevannet og grunnvannet er en god nok begrunnelse. Finne hvilke tiltak som erstatter det fulle sikkerhetsrommet.
@@ -7356,13 +3957,47 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Estimat for researchen:** ca. 20–30 min, med spørsmål 1 først. Startes bare på instruksjon fra byggherren.
 
+**Tidsbruk for researchen:** ca. 27 min (20:38–21:05 den 2026-12-18, målt med `date`), innenfor estimatet.
+
+**Løsning, research før tilbud (2026-12-18, rettet etter kontroll samme dag):** `prosjektering/kjeller/notat_heis.md` har to nye avsnitt, «Research før tilbud (2026-12-18)» og «Tilbudsforespørselen til heisleverandører (2026-12-18)». Avsnittet om lastene, anbefalingen og tabellen over grubedybden er revidert. Kildene er K157–K167. Tallene står i notatet.
+
+- **Anbefalingen er betinget:** anbefalingen om personheis med lav grube, 1 000 kg, kabin 1100 × 2100, står. Grunnlaget beholder 0,5 m (AN10). Men lav grube er nå en betinget forutsetning. Den er bare forsvarlig hvis dispensasjonssøknaden viser gruben med vanlig dybde og lar Riksantikvaren ta stilling til den. Vanlig grube på ca. 1,1–1,2 m er reserve til det åpne punktet A12 er avklart.
+- **1. Lav grube:** TEK17 § 15-11 annet ledd (ordrett, K157) tillater andre midler enn fritt sikkerhetsrom bare «I eksisterende bygning der det ikke er mulig å oppnå tilfredsstillende sikkerhetsrom». EN 81-21:2009 (forhåndsvisning, K159) har samme vilkår. Irsk myndighet (2025, K160, ikke norsk rett) regner bare fysiske og juridiske hindre, for eksempel vern, og ikke kostnad. En dypere grube er fysisk mulig. Det sterkeste grunnlaget er at Riksantikvaren avslår graving ned til vanlig grube. Ber prosjektet selv om en begrensning, er hinderet selvskapt og står svakt. Kommunen håndhever vilkåret i byggesaken, før eller i søknaden om igangsetting. DiBK kan få et generelt tolkningsspørsmål. Ingen norsk prosedyre for forhåndsgodkjenning er funnet.
+- **Reserven (1,1–1,2 m):** grubedybden er tatt fra Kleemanns tegning for samme heis (1 100 mm, K163) og fra variant A (1,2 m). Konsekvensene (bunnkote, gravevolum, dybde under middel høyvann og sprang i plata ved søylene) står i tabellen i notatet.
+- **2. Laster:** EN 81-20:2014 (uoffisiell kopi, K162) oppgir summen under bufferne, ikke lasten per buffer. Notatet har nå et spenn per lasttilfelle med kilde, og det tidligere overslaget var omtrent halvparten av det kildene viser. Heisen forventes ikke å dimensjonere plata. Gjennomlokking under bufferfoten, punktlasten fra skinnefoten ved spranget og vanntrykket kontrolleres i detaljen av gruben (K-306). Om støtet regnes som ulykkeslast eller variabel last, avgjøres i dimensjoneringen. Overslaget var ikke brukt i andre notater, beregninger eller registre i `prosjektering/kjeller/`.
+- **3. Vann:** EN 81-20:2014 punkt 5.2.1.9 krever tett grube og nevner drenering, men krever verken sluk eller pumpe. Gruben prosjekteres som del av det vanntette karet uten sluk, med pumpekummen utenfor sjakta. Det bærende argumentet er tetthet og fare for tilbakestrømning under grunnvannsnivå. Vannføler som parkerer heisen er et krav, og gruben tømmes med bærbar pumpe. Forbehold: gruben er byggets laveste punkt, og brannheis, evakueringsheis og sprinkler i sjakta er ikke avklart.
+- **4. Tilbudsforespørselen:** tolv punkter om grube og sikkerhetsrom, laster og vann står i notatet og erstatter «Spørsmål som må besvares». Forespørselen ber om pris og tegning for både vanlig og lav grube.
+
+**Endret:**
+- `prosjektering/kjeller/notat_heis.md`: tabellen over grubedybden med reserven, søylene, nye avsnitt, lastene, anbefalingen, tilbudsforespørselen og grunnlaget
+- `prosjektering/kjeller/kilder.md`: K157–K167, og en merknad om vann i K143
+- `prosjektering/kjeller/antakelser.md`: AN10 er betinget, med reserve på 1,1–1,2 m
+- `prosjektering/kjeller/avklaringer.md`: nytt åpent punkt A12, beslutningsloggen 2026-12-18, og raden fra 2026-12-14 er merket som erstattet
+- `prosjektering/kjeller/README.md`: raden om heisnotatet og kildespennet (K1–K167)
+- `bakgrunn/lovverk/tek17_15-10_rom_og_sjakt_for_heis.md` (ny, TEK17 § 15-10 og § 15-11) og `bakgrunn/lovverk/heisforskriften_4_28_29_krav_og_markedstilsyn.md` (ny), begge ordrett fra Lovdata
+
+Tallet i AN10, mengdene og tegningene er ikke endret.
+
+**Byggherrens valg (ikke tatt):**
+1. Om dispensasjonssøknaden skal vise gruben med vanlig dybde og la Riksantikvaren ta stilling til den. Prosjektet anbefaler det. Alternativet er å be om at gravingen begrenses, men det gir et selvskapt hinder.
+2. Om det bør tas et prøvehull ved heisgruben i gravingen som nå skal gjøres.
+3. Om vilkåret skal tas opp med kommunen før eller i søknaden om igangsetting, og om DiBK skal spørres.
+4. Brannheis, evakueringsheis og sprinkler i sjakta, avklart med brannrådgiveren.
+5. Lav eller vanlig grube.
+
+**Åpent:** A12, som venter på svar fra Riksantikvaren og kommunen. Ikke lest: EN 81-20:2020, EN 81-21:2018 og EN 81-21:2022, og heisdirektivet vedlegg I fra primærkilde. Én kilde for lastene (K165) er ikke lest ordrett og er merket slik.
+
+**Kontroll (nivå 2):** Én Opus-agent vurderte notatet som heisrådgiver, og to Sonnet-agenter kontrollerte sitater og tall mot de nedlastede kildene og lovtekstene (15 sitater og 31 tall og regnestykker) og sammenhengen mellom notatet og registrene. Fem vesentlige funn ble kontrollert mot kildene og tatt inn: kommunen manglet blant dem som skal spørres, faren for selvskapt hinder var ikke nevnt, reserven var satt for grunt (1,0–1,05 m), ett avsnitt sa fortsatt at RIB kontrollerer detaljen av gruben, og kjeller-README beskrev den gamle anbefalingen. Tretten småting ble også tatt inn. I runde 2 regnet én Sonnet-agent etter de nye tallene for reserven og fant ingen avvik. Den faglige vurderingen ble ikke gjentatt, fordi konklusjonen ikke ble endret i rettingen.
+
+**Agenter:** 3 søkeagenter (Sonnet), 1 implementer, 1 reviewer, 2 checkere. Vesentlige funn: 5 tatt inn, 0 avvist. Runder: 2. Ingen worktrees igjen.
+
 **Tidsbruk:** 10:49–10:54 (klokkeslett fra `date`). Det er under estimatet på 25–40 min. Ingen avbrudd.
 
 **Merknad 2026-12-14 (spørsmålene):** byggherren ba om en begrunnelse for hvert spørsmål. Spørsmål 4 og 5 kan prosjektet finne selv, og spørsmål 2, 6 og 7 delvis. Oppfølgingen er skilt ut i tre deloppgaver: spørsmålene (T197.71), lastene i gruben (T197.72) og kravene i TEK17 (T197.73). Spørsmålslista over gjelder til de er løst. Spørsmålet om pumpekummen ble besvart i chatten før start.
 
-**Kobling:** Leverer til detaljen av heisgruben (K-306) i T197.06. Henger sammen med T197.70 (trappegangen) og T153 (dispensasjonssøknaden).
+**Kobling:** Leverer til detaljen av heisgruben (K-306) i T197.06 og til tilbudsforespørselen i T197.07 (anbudsgrunnlaget). Henger sammen med T197.70 (trappegangen), T153 (dispensasjonssøknaden, som bør vise gruben med vanlig dybde) og T197.76 (snittene til forslaget til Riksantikvaren).
 
-**Berørte filer:** `prosjektering/kjeller/notat_heis.md` (ny), `prosjektering/kjeller/antakelser.md` (AN10), `prosjektering/kjeller/avklaringer.md` (D11, beslutningsloggen), `prosjektering/kjeller/kilder.md` (K140–K142), `prosjektering/kjeller/README.md` (notatene, kildene)
+**Berørte filer:** `prosjektering/kjeller/notat_heis.md` (ny), `prosjektering/kjeller/antakelser.md` (AN10), `prosjektering/kjeller/avklaringer.md` (D11, beslutningsloggen), `prosjektering/kjeller/kilder.md` (K140–K142, K157–K167), `prosjektering/kjeller/README.md` (notatene, kildene), `bakgrunn/lovverk/tek17_15-10_rom_og_sjakt_for_heis.md` (ny), `bakgrunn/lovverk/heisforskriften_4_28_29_krav_og_markedstilsyn.md` (ny)
 
 ---
 
@@ -7393,7 +4028,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Endret 2026-12-10 (S39):** «Kontrolleres av: RIB» er fjernet. Kristians mål (07.12) viser at alle søylene i akse 9–6 må stemples (`notat_soyler_dybde.md`).
 ---
 
-### T197.23 `[ ]` Dimensjonering av understøpingen av sydveggen og langveggene
+### T197.23 `[x]` Dimensjonering av understøpingen av sydveggen og langveggene
 
 **Spørsmål:** Hvordan skal sydveggen mot Fjordgata og langveggene mot nabobyggene understøpes eller avstives når det graves ned til +0,85? Bredde, seksjonslengde, rekkefølge, og om spunt eller berm er bedre.
 
@@ -7408,7 +4043,80 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 30–40 min, pluss felles kontroll til slutt for de fire deloppgavene som løses i samme omgang (gitt 2026-12-19).
+
+**Løst 2026-12-19, revidert samme dag etter kontrollen.**
+
+Understøping i seksjoner holder, uten spunt eller jetinjeksjon, men den står ikke alene. Foten må holdes av en berm til plata er støpt inntil. Jordveggen i hver åpne seksjon må forbaues. Toppen av sydveggen må holdes i alle faser. Tallene står i `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Understøpingen av sydveggen og langveggene», og i `beregninger/understoping_resultat.json`.
+
+**Kontrollen fant i to runder (RIB-vurdering og tallsjekk).** Runde 2 rettet tallfeil i `notat_baereevne.md`, AN72, `notat_fundamentering.md` og `notat_glidning.md`, og førte tre åpne punkter (under). Resultatfilene ble kjørt på nytt mot lastkjeden fra 19:34. Bare `plate_kontroll_resultat.json` endret seg (V 919 til 921 kN, armering 930 til 940 mm²/m), og tallene er ført i `notat_fundamentering.md`.
+
+**Runde 1 fant og fikk rettet:**
+- A1: aktivt jordtrykk mot en vegg som holdes i toppen. Nå regnes jordtrykk i hvile, og toppkraften og bermen er større.
+- A2: jordveggen i den åpne seksjonen var ikke regnet. Den er nå regnet, og må forbaues.
+- A3: én av fire hvilte på ett jordsett. Observasjonsmetoden og én av fem som opsjon er lagt til.
+- A4: spennet for en fritt stående understøping er presisert.
+- A5: et foreldet volum i `murfot_resultat.json` er fjernet.
+
+**Resultat (kort, kilden gjelder):**
+- **Bredde:** like bred som muren, minst 0,6 m, i flukt med innsiden og ut under muren. Skulle understøpingen stått alene mot gata, måtte den vært 2,0–2,65 m bred med mur på 0,34–0,6 m. Med en 1,2 m tykk mur er tallet fra 1,55 m.
+- **Høyde, sydveggen:** ca. 2,0 m (1,85–2,15), fra foten (ca. +2,35) til +0,35. Den blir den første nøkkelen mot glidning (deloppgaven om tennene ved veggene).
+- **Høyde, langveggene:** opptil ca. 1,5 m, og lokalt ned til +0,35 der tennene møter dem.
+- **Seksjoner:** 1,0 m (maks 1,2). Én av fire under sydveggen og én av tre under langveggene. Én av fem er prisopsjon. Observasjonsmetoden har foreslåtte utløsende verdier: varsel ved ca. 5 mm, stans ved ca. 10 mm. Kontrollplanen for geoteknikk avgjør verdiene.
+- **Jordveggen i den åpne seksjonen** står ikke av seg selv. En 3D-kile med silovirkning trenger ca. 8–11 kN støtte per seksjon. Den forbaues med planker eller stålplater som blir stående. Lasten på forbauingen er inntil ca. 100 kN per seksjon (2D, i hvile), og arealet er ca. 74 m².
+- **Berm foran sydveggen:** topp ca. +2,25, toppbredde ca. 3,0 m, bunnbredde ca. 5,1 m, skråning 1:1,5, inntil ca. 96 m³. I basis er den 1,10 m høy med topp ca. +1,95 og ca. 62 m³.
+- **Berm langs langveggene:** 0,65–1,15 m høy, ca. 19 m³ per vegg (18–29).
+- **Toppkraft på sydveggen:** i dag ca. 20 kN/m (20–31). Med berm 44–58 kN/m, og med plata støpt 36–51 kN/m. Det er 1,6–2,2 ganger dagens.
+- **Spunt:** innenfor fasaden går det ikke, og i Fjordgata gir det graving utenfor gravegrensa. Det prises ikke.
+
+**Gjort:**
+- Nytt script med inndata og resultat. Det regner seks faser, med jordtrykk i hvile der veggen holdes og aktivt der den står fritt, og jordveggen i seksjonen.
+- Resultatet er ført i notatet, G-02, T-01, mengdene, K-305 og K-302 og registrene.
+- Lastkjeden er kjørt på nytt, med deleveggene på 921 kN.
+
+**Filer:**
+- Nye: `scripts/kjeller_understoping.py`, `beregninger/understoping.json`, `beregninger/understoping_resultat.json`.
+- Endret:
+  - `notat_natursteinsmur.md`, `notat_baereevne.md` (setningene, 1–3 mm mer)
+  - `beskrivelse/G-02_midlertidig_sikring.md`, `beskrivelse/T-01_fuger_og_gjennomforinger.md`
+  - `mengder.md` (G-02: forbauing, berm ca. 100 m³, skråstivere, opsjon én av fem; T-01: ca. 92 m skjøter ved bermene, til sammen ca. 211 m)
+  - `beregninger/beregninger.md` (§ 10), `beregninger/egenvekt_etter.json` (deleveggene 921 kN)
+  - `scripts/kjeller_murfot.py`, `beregninger/murfot.json`
+  - `scripts/kjeller_tegninger.py` (K-302, K-305), `tegninger/tegninger_grunnlag.json` (datoene), `tegninger/tegningsliste.md`
+  - `antakelser.md`, `avklaringer.md` (beslutningsloggen), `prosjektering/kjeller/README.md`, `docs/referanse.md`
+- Laget på nytt:
+  - resultatene fra lastkjeden, setningen, global stabilitet, gjennomlokking og lastveien for søylene (endret med ±0,01–0,03 og 1–3 mm)
+  - K-302 og K-305
+
+**Antakelser:**
+- AN61 er erstattet.
+- AN83 er aktiv, nå brukt i dimensjoneringen.
+- AN14 er erstattet av AN83 fra før.
+- AN87 (sydveggen), AN88 (naboene) og AN89 (seksjonene) er nye. AN87 og AN89 er revidert etter kontrollen.
+
+**Åpne punkter etter kontrollen** (`notat_natursteinsmur.md`, «Åpne punkter etter kontrollen», og G-02):
+1. **Fasen der bermen tas bort (vesentlig):**
+   - Uten berm er utnyttelsen ved foten av sydveggen 2,29.
+   - Bermen dekker de første to–tre tennene, og fasen der den graves bort i lengder på 3 m mens tanngrøftene graves, er ikke regnet.
+   - Den må regnes før utførelse, av RIB eller av prosjektet i en ny runde. Bør bli en egen deloppgave.
+   - Tiltak (ikke valgt): stivere ved foten mot plate som er støpt først, kortere lengder, eller stripestøp på tvers.
+2. **Understøpingen er varig:** første nøkkel mot glidning, uarmert B45 M40, XS3 som karet. Kontrollplanen for geoteknikk må få et punkt om at hver seksjon når +0,35 med god kontakt i bunnen. Planen er ikke endret.
+3. **Langveggene:** holdes de i toppen av jernstagene, er bermen langs dem for liten. Det avklares på befaring.
+
+**Forbehold:**
+- Foten er ikke sett.
+- Tykkelsen på sydveggen (A10, laserskanningen): er muren tykkere, blir det mer betong, men lavere berm.
+- Det er ukjent om etasjeskillet tåler toppkraften. Ellers trengs ca. 9 skråstivere.
+- Modellen med jordtrykk i hvile gir utnyttelse over 1 ved foten i dag. Den er altså konservativ for dagens tilstand.
+- Lengden bermen graves bort over av gangen (ca. 3 m), er en vurdering.
+- Søyleposisjonene påvirker ikke understøpingen.
+- `notat_glidning.md` er ikke kontrollert mot den nye globale stabiliteten (FS ±0,01–0,03).
+
+**Tidsbruk:** 16:03–16:23 (beregningen), 19:01–19:14 (rettingen etter kontrollen) og 20:17–20:20 (åpne punkter og småting), ca. 36 min mot estimert 30–40 min. Klokkeslett fra `date`. De to siste bolkene gjaldt også tennene mot glidning ved veggene og er ikke delt mellom oppgavene. Felles kontroll for de fire deloppgavene fra samme omgang: 18:52–19:01 (runde 1) og 20:10–20:17 (runde 2).
+
+**Agenter:** felles for de fire deloppgavene løst 2026-12-19 (understøpingen, tennene mot glidning, kantbjelken mot kanalen og deleveggene): 3 implementer, 1 reviewer, 2 checkere. Vesentlige funn: 5 tatt inn i runde 1, 0 avvist, og 2 nye i runde 2 ført som åpne punkter uten ny beregning. Runder: 2. Ingen worktrees igjen. **Avvik fra kontrollnivået:** én felles kontroll (én reviewer og to checkere) for fire beregninger, i stedet for én kontroll per beregning.
+
+**Endret 2026-12-20 (etter senere deloppgaver):** tallene i løsningen over gjelder 2026-12-19. Understøpingen av sydveggen går nå til +0,10, ikke +0,35, fordi tennene ble gjort 0,25 m dypere da lastfaktoren på trafikken ble lagt inn i glidningen (trafikklasten fra Fjordgata). Fasen der bermen tas bort, er regnet i en egen deloppgave: stivere fra plata, stripene langs langveggene støpes først, og bermen tas bort i én av fem lengder om gangen. Gjeldende tall står i `prosjektering/kjeller/notat_natursteinsmur.md`.
 
 **Kobling:** Avhenger av: T197.11, T197.28. Bygger på T197.05. Leverer til T197.16.
 
@@ -7422,7 +4130,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 **Merknad 2026-12-11 (fotokontrollen av murfoten):** sydveggen er tørrmur av skifer mot gropa, med betong bare øverst mot etasjeskillet. Det er tørrmuren som skal understøpes, ikke en ringmur av betong, som AN83 bygget på. Betongveggen fra 1983 ses bare på den sørlige delen av vestveggen. `beskrivelse/G-02_midlertidig_sikring.md` og K-305 er rettet samme dag (grunnlaget rettet etter fotokontrollen av murfoten). Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
 ---
 
-### T197.24 `[ ]` Skal deleveggene regnes som bærende?
+### T197.24 `[x]` Skal deleveggene regnes som bærende?
 
 **Spørsmål:** Skal deleveggene (ca. 50 m, 141 m², V-03) være bærende og avstive karet, eller kan de være lettere vegger når søylene bærer dekket?
 
@@ -7437,7 +4145,85 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Ferdig når:** resultatet er regnet ut eller funnet i kildene, ført i `avklaringer.md`, og grunnlaget er rettet. Antakelsene får status «bekreftet» eller «erstattet». Kontrollen fra fagpersonen kommer senere og hindrer ikke at deloppgaven lukkes.
 
-**Status:** ikke startet.
+**Estimat:** 20–30 min (gitt 2026-12-19).
+
+**Løsning (2026-12-19, revidert etter kontrollen samme dag):** alle de svarte veggene i E-16 er betong, 250 mm, i grunnlaget. Begrunnelsen er delt. Tallene står i `notat_fundamentering.md`, avsnittet «Deleveggene: bærende, avstivende eller ballast?» (fra `beregninger/delevegger_resultat.json`).
+
+- **(a) Betong av konstruktive grunner:** veggene rundt heisen, 9,1 m, 25,5 m² og 159 kN. De bærer heissjakta i betong over (ca. 675 kN).
+- **(b) Vegger som bare trengs som vekt:** de andre veggene, 43,5 m, 121,9 m² og 762 kN.
+  - De bærer ikke dekket, fordi søylene fører lasten inn i plata.
+  - De avstiver heller ikke ytterveggene. Ytterveggene holder som utkraget fra plata: sydveggen med utnyttelse 0,43–0,57 og langveggene med 0,05 (AN94).
+  - Med gjeldende glidning og alle veggene (921 kN) er FS 1,61 og FSd 1,11 ved +3,20. Ca. 306 kN, eller ca. 49 m² vegg, kan fjernes før kravet brytes. Ca. 456 kN av de 762 kN må altså stå.
+  - Bare veggene rundt heisen i betong gir FS 1,34 og FSd 0,92.
+  - Oppdriften holder i alle variantene (høyst 0,93).
+- **(c) Vekten regnes bare med som permanent ballast:**
+  - Vektveggene er skravert på K-100 og skal føres i FDV, slik at de ikke fjernes ved senere ombygging.
+  - Byggherren må godta det (åpent punkt i V-03).
+  - Fritt valg av veggtype krever ca. 456 kN, eller ca. 18 m³ betong, varig vekt et annet sted, eller mer margin i glidningen. Det er ikke regnet.
+- **Prisopsjon:** endeveggene på lagerblokkene som lettvegger (−44 m², −11 m³).
+  - Glidningen gir da FS 1,51 og FSd 1,04, med ca. 30 kN igjen.
+  - Opsjonen forutsetter at de andre vektveggene står som ballast, og at ingen annen vekt i karet blir lettere.
+  - Uten friksjonen under understøpingen blir FS 1,37, mot 1,47 med alle veggene.
+- **Mengder:**
+  - E-16 har også en vegg mellom heisen og trappa (2,6 m). Den manglet og er lagt til.
+  - Deleveggene er 52,6 m, 147,4 m², 36,8 m³ (37) og 921 kN, med ca. 7 400 kg armering og ca. 520 m² syrevask.
+  - Før var det 50,5 m og 141 m².
+  - Samme tall står i resultatfila, `mengder.md`, V-03, notatet, AN53, beslutningsloggen og `egenvekt_etter.json`.
+- **Brann og innbrudd:** kildene i grunnlaget sier ingenting om dem. Det er ikke vurdert, og brannrådgiveren avgjør.
+
+**Kontrollen** fant fire ting:
+- D1: vekten var ikke et robust argument for betong, og «bekreftet» var for tidlig. Rettet: variantene er regnet på nytt mot den reviderte glidningen og delt i (a), (b) og (c). Vektveggene er permanent ballast, lettvegg for endeveggene er prisopsjon, og AN53 er satt til aktiv.
+- D2: notatet viste til feil antakelse for trapperommet. Rettet: notatet viser nå til AN54 og forklarer hvorfor det er på den sikre siden.
+- D3: mengdene var ulike i ulike filer. Rettet: alle filene har nå 52,6 m og 147,4 m².
+- D4: egenvekten var allerede rettet av hovedsesjonen til 921 kN. Tallet stemmer med resultatet.
+
+**Gjort:**
+- Nytt script som regner:
+  - bæringen rundt heisen
+  - avstivningen
+  - ytterveggene som utkraget og som avstivet i toppen
+  - vekten mot glidning og oppdrift for tre varianter
+  - hvor mye vekt som kan fjernes, med deling i (a), (b) og (c)
+- Scriptet kontrollerer at veggene summerer til vekten i lastkjeden, at oppdriften gjenskapes, og at vekten som kan fjernes stemmer med en egen søking.
+- `sliding()` har fått en valgfri parameter for endret vekt, med standardverdi 0.
+- Veggen mellom heis og trapp er lest av underlaget fra E-16.
+- K-100 skiller bærende vegger (svarte) fra ballastvegger (skraverte) og er laget på nytt med `kjeller_tegninger.py`.
+
+**Filer opprettet:**
+- `scripts/kjeller_delevegger.py`
+- `prosjektering/kjeller/beregninger/delevegger.json`
+- `prosjektering/kjeller/beregninger/delevegger_resultat.json`
+
+**Filer endret:**
+- `scripts/kjeller_beregninger.py` (parameteren `weight_change_kN` i `sliding()`)
+- `scripts/kjeller_tegninger.py` (K-100: ballast skravert, tegnforklaringen)
+- `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (segment 17 og datoen for K-100)
+- `prosjektering/kjeller/tegninger/tegningsliste.md`
+- `prosjektering/kjeller/notat_fundamentering.md` (nytt avsnitt)
+- `prosjektering/kjeller/beskrivelse/V-03_delevegger.md`
+- `prosjektering/kjeller/mengder.md` (V-03 og billass betong)
+- `prosjektering/kjeller/antakelser.md` (AN53, ny AN94)
+- `prosjektering/kjeller/avklaringer.md` (beslutningsloggen)
+- `prosjektering/kjeller/beregninger/beregninger.md` (§ 10: delevegger +94 t, merknad)
+- `prosjektering/kjeller/README.md`
+- `docs/referanse.md`
+
+**Antakelser:**
+- AN53 er aktiv og revidert 2026-12-19. Betong 250 mm er grunnlagets løsning, og veggene rundt heisen er bærende. Vekten av de andre kan bare regnes med som permanent ballast, og det forutsetter at byggherren godtar det. Antakelsen ble satt til «bekreftet» i første utgave og er tatt tilbake.
+- AN94 er ny og aktiv. Ytterveggene kontrolleres uten deleveggene og dekket, som utkraget fra plata, med vann til +3,20, jordtrykk i hvile og lastfaktor 1,35. Jorda bak langveggene tas av natursteinsmuren.
+
+**Forbehold:**
+- **Søyleposisjonene er ikke målt nøyaktig.** Etter IFC og oppmålingen står søylene C-4a, C-6, C-7 og C-8 i veggen i akse C, og C-4b står 0,16 m fra den. De må enten støpes inn i veggen, eller veggen må brytes rundt dem. Konklusjonen endres ikke, fordi plata bærer søylene. Står en søyle i heisrommet, må heisen vurderes på nytt.
+- **Trapperommet mot nordøst er ikke regnet om.** AN54 regner det som en del av karet, men vekten står i landkaret og er ikke med i glidningen av karet. Det er på den sikre siden og avklares i fundamenteringen av trappegangen.
+- **Marginen gjelder glidningen og vektene slik de er nå.** Endres noe av det, regnes variantene på nytt med `kjeller_delevegger.py`. Med 20 kPa trafikk holder ingen av variantene, heller ikke grunnlaget.
+- **Ytterveggene er kontrollert grovt.** Rissvidden er ikke kontrollert. Stålspenningen i sydveggen er ca. 140–180 MPa i bruk.
+- DOCX og PDF er ikke laget.
+
+**Tidsbruk:** 18:39–18:51 (beregningen) og 19:14–19:20 (rettingen etter kontrollen), ca. 17 min mot estimert 20–30 min. Klokkeslett fra `date`.
+
+**Agenter:** 1 implementer. Felles kontroll for fire deloppgaver, se understøpingen av sydveggen og langveggene (1 reviewer, 2 checkere, 2 runder). Ingen worktrees igjen.
+
+**Endret 2026-12-20 (etter senere deloppgaver):** tallene i løsningen over gjelder 2026-12-19. Etter at trafikklasten ble fastsatt og tennene gjort dypere, må ca. 358 kN av vektveggene stå, og marginen er ca. 404 kN. Valget er tatt av prosjektet (byggherrens svar S45): betong 250 mm i alle deleveggene med vektveggene som permanent ballast, lettvegger i endeveggene som opsjon, og plata 5 cm tykkere som alternativ. Se deloppgaven om deleveggene som ballast og `prosjektering/kjeller/notat_fundamentering.md`, avsnittet «Alternativer og valg».
 
 **Kobling:** Avhenger av: T197.19. Bygger på T197.05.
 
@@ -8070,17 +4856,36 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 
 **Grunnlaget bruker til deloppgaven er løst:** RIBs antatte jordparametre og AN28 (80 kPa under vann).
 
-**Ferdig når:** instruksen er skrevet på engelsk, avklaringene over er ført i `avklaringer.md`, og instruksen er klar til å henges opp. Resultatene fra hullet føres inn i deloppgaven om grunnforhold fra eksisterende kilder.
+**Ferdig når:** instruksen er skrevet på engelsk, avklaringene over er ført i `avklaringer.md`, og instruksen er klar til å henges opp. Resultatene fra hullet føres inn i deloppgaven om grunnforhold fra eksisterende kilder. Etter 2026-12-18 gjelder i tillegg: instruksen er justert etter Riksantikvarens tilbakemelding og klarsignalet er gitt, se «Gjenstår» under.
 
-**Status:** under arbeid. Instruksen er skrevet og sendt til Kristian 2026-12-03, som går gjennom den med Ain og Marko. Gjenstår: hullet graves, og resultatene (bilder, lagskjema, prøver, vannlogg) føres inn i deloppgaven om grunnforhold fra eksisterende kilder. Skjemaene i PDF-en har lave rader og egner seg dårlig til håndskrift.
+**Status:** venter på andre. Instruksen er skrevet om 2026-12-19 til de tre hullene (`leveranser/2026-12-19_work_instruction_test_pits.md`), på bestilling fra byggherren. Instruksen fra 2026-12-03, som ble sendt til Kristian, er merket som erstattet. Den nye instruksen er ikke sendt til Kristian, og det er ikke laget PDF. Den forbyr graving i hullene til Riksantikvaren har svart på forslaget fra 2026-12-18 (`leveranser/2026-12-18_epost_ra_forslag_graving.md`) og byggherren har gitt skriftlig klarsignal.
 
-**Kobling:** Avhenger ikke av andre deloppgaver. Leverer til T197.40 og T197.11, og til T197.27 (permeabilitet), T197.29 (grunnbrudd) og T197.23 (understøping). Henger sammen med befaringen med Riksantikvaren (T154) og miljøprøvene (S22).
+**Krever andre:** Riksantikvaren må kommentere forslaget før det graves videre i prøvehullene og før instruksen kan gjøres endelig. Dispensasjon for graving er ikke gitt (svaret 24.09.2026), så prosjektet kan ikke selv bestemme hvor og hvor dypt det graves.
 
-**Berørte filer:** `leveranser/` (ny instruks), `prosjektering/kjeller/avklaringer.md`, `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` (mal)
+**Gjenstår (ført 2026-12-18, oppdatert 2026-12-19 etter omskrivingen):**
 
-**Estimat:** ca. 10 minutter (gitt i chatten før start, ca. 5 minutter for en kortere instruks til Kristian).
+- **Venter på:** Riksantikvarens kommentarer eller føringer til forslaget. Prosjektleder ba om svar før jul.
+- **Omfang (byggherren 2026-12-19):** instruksen skal gjelde tre hull som graves for hånd.
+  - Utvidelsen av det eksisterende hullet i det sørøstre hjørnet, mot Fjordgata og Fjordgata 28 (hull 3 i forslaget). Hullet er påbegynt og stoppet mot stein.
+  - De to nye hullene (hull 1 og 2 i forslaget).
+  - Form, mål og plassering står i e-posten med forslaget og gjentas ikke her.
+- **Skrevet om 2026-12-19:** se «Løsning (2026-12-19)» under. Instruksen fra 2026-12-03 gjaldt ett nytt hull på ca. 1,5 × 1,5 m i hjørnet.
+- **Før klarsignalet gis:** punktene under «Åpne punkter til byggherren» i løsningen fra 2026-12-19 avklares.
+- **Når svaret er kommet:**
+  - instruksen justeres etter Riksantikvarens føringer: hvilke hull som godtas, plassering, form, stoppkriterium og om arkeolog skal være til stede
+  - byggherren gir skriftlig klarsignal, og Kristian fyller ut boksen øverst i instruksen: hull, dybdegrense per hull under referansebjelken, og avstand til vegg og avstivning
+  - instruksen sendes til Kristian. PDF lages bare på bestilling
+- **Gropen for boreriggen** tas ikke inn i instruksen før geoteknikeren har bestemt opplegget for trykksonderingen.
+- **Deretter:** hullene graves, og resultatene (bilder, lagskjema, prøver, vannlogg) føres inn i deloppgaven om grunnforhold fra eksisterende kilder.
+- **Avvik som må ryddes ved revisjonen:** plasseringsnotatet (`prosjektering/kjeller/notat_plassering_provehull.md`) anbefaler to prøvehull og to punkter for sondering. Forslaget som ble sendt, har tre prøvehull og ett punkt med borerigg.
 
-**Tidsbruk:** ca. 1–2 minutter etter klokka (22:44–22:45). Oppgaven ble opprettet 22:35 og avbrutt i chatten (først «løs den», så «ikke løs den»). Byggherren avklarte stoppkriteriet før start. Gjenåpnet 22:48–22:51: avstandsregelen ble rettet og PDF laget på bestilling, ca. 3 minutter.
+**Kobling:** Avhenger av: Riksantikvarens tilbakemelding på forslaget om videre graving (T154, T197.74, T197.75, T197.76). Leverer til T197.40 og T197.11, og til T197.27 (permeabilitet), T197.29 (grunnbrudd) og T197.23 (understøping). Henger sammen med trykksonderingen (T197.45) og miljøprøvene (S22).
+
+**Berørte filer:** `leveranser/2026-12-19_work_instruction_test_pits.md` (gjeldende instruks, tre hull), `leveranser/2026-12-03_work_instruction_test_pit.md` (erstattet), `leveranser/2026-12-18_epost_ra_forslag_graving.md` (forslaget til Riksantikvaren), `prosjektering/kjeller/avklaringer.md` (S42 og beslutningsloggen), `scripts/kjeller_provehull_skisse.py` og `prosjektering/kjeller/skisser/provehull_snitt.svg` (hullene stanser ved planlagt bunn), `leveranser/2026-09-01_arbeidsinstruks_kjeller.md` (mal)
+
+**Estimat:** ca. 10 minutter (gitt i chatten før start, ca. 5 minutter for en kortere instruks til Kristian). Omskrivingen 2026-12-19: ca. 10–15 minutter med kontroll (gitt i chatten før start).
+
+**Tidsbruk:** ca. 1–2 minutter etter klokka (22:44–22:45). Oppgaven ble opprettet 22:35 og avbrutt i chatten (først «løs den», så «ikke løs den»). Byggherren avklarte stoppkriteriet før start. Gjenåpnet 22:48–22:51: avstandsregelen ble rettet og PDF laget på bestilling, ca. 3 minutter. Oppdatert 2026-12-18 (status, avhengighet av Riksantikvaren og hva som gjenstår): ca. 2 minutter etter klokka, 22:55–22:57. Tidtakingen startet etter de første oppslagene, så den reelle tiden er noe lengre. Omfanget presisert 2026-12-19 (tre hull): under ett minutt etter klokka, 09:30. Omskrivingen 2026-12-19 med kontroll i to runder: ca. 12 minutter etter klokka, 09:32–09:44. Dybdegrensen ved planlagt bunn lagt inn samme dag: ca. 1 minutt etter klokka, 15:42. Snittskissen, scriptet og avklaringsloggen rettet: ca. 2 minutter etter klokka, 15:46–15:48.
 
 **Løsning (2026-12-03):** `leveranser/2026-12-03_work_instruction_test_pit.md`, engelsk, i samme form som den stående arbeidsinstruksen for kjelleren.
 
@@ -8091,11 +4896,41 @@ Funnene lagres ordrett med URL og hentedato i `bakgrunn/kjeller/` og føres i `k
 - **Fundamentene:** avstanden til veggen mot Fjordgata og veggen mot Fjordgata 28, og eventuell avstivning, bestemmes av prosjekteringslederen eller Kristian før det graves. Graverne får bare den absolutte regelen: ingen graving under vegger eller fundamenter, og stans og ring hvis en veggfot blir synlig. Foten av sydveggen er antatt +2,7 (AN14), uten kilde, og ingenting er kjent om fundamentet mot Fjordgata 28.
 - **Rettet 2026-12-03:** det første utkastet hadde en fast regel om minst 1 m fra veggene. Den hadde ingen kilde og strider mot at hullet skal ligge i hjørnet, så den er fjernet.
 - **Leveransene fra graverne:** bilder (før, per lag, stoppunkt, dunger, vegger) med loddrett målestokk og lapp, et lagskjema, én prøvepose per lag, en vannlogg (minst fire målinger i ett døgn), sidenes stabilitet og eventuell veggfot, og dagslogg på e-post.
-- **Grunnlag:** Riksantikvarens svar 24.09.2026, den stående instruksen 01.09.2026, befaringen 14.12.2026 og e-postene om gravingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`). Ingen standard er brukt.
+- **Grunnlag:** Riksantikvarens svar 24.09.2026, den stående instruksen 01.09.2026, den planlagte befaringen 14.12.2026 og e-postene om gravingen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`). Ingen standard er brukt.
 - **Ikke avklart:** avstanden til veggene bestemmes på stedet før graving. Den stående instruksen sier «Ikke grav» om all jord og grus. Den er strengere enn praksisen etter Riksantikvarens svar (løse masser fjernes, faste masser røres ikke) og er ikke oppdatert.
 
 
 **Merknad 2026-12-11 (fotokontrollen av murfoten):** i hjørnet mot Fjordgata og Fjordgata 28 ligger svillen på bakken, og foten av østveggen og sydveggen er skjult. Prøvehullet er det eneste stedet foten kan ses før gravingen (S26). Instruksen har «eventuell veggfot» blant leveransene. Den bør be om bilder av foten av begge veggene i hullet, med loddrett målestokk. Se `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittet «Fotokontroll 2026-12-11».
+
+**Løsning (2026-12-19):** `leveranser/2026-12-19_work_instruction_test_pits.md`, engelsk, for de tre håndgravde prøvehullene i forslaget til Riksantikvaren: de to nye hullene (hull 1 og 2) og utvidelsen av det eksisterende hullet i det sørøstre hjørnet (hull 3). Mål, form og plassering er hentet fra e-posten med forslaget og skissene, og gjentas ikke her. Instruksen fra 2026-12-03 har fått en linje øverst om at den er erstattet, og er ellers ikke endret.
+
+- **Stopp før start:** en boks øverst forbyr graving i hullene og kapping av steinen i hull 3 til Riksantikvaren har svart og byggherren har gitt skriftlig klarsignal. Kristian fyller ut boksen: hull, dybdegrense per hull under referansebjelken, avstand til vegg og avstivning. Inntil da er bare merking, bilder og merking av referansebjelken tillatt. Stoppkriteriene, funnreglene og sikkerhetsreglene gjelder alltid, også når klarsignalet sier noe annet om hull og dybde.
+- **Dybde:** tre grenser, og den strengeste gjelder.
+  - Aldri dypere enn planlagt bunn (byggherren 2026-12-19). Grensen er den samme som i instruksen fra 2026-12-03, målt fra underkant bjelke. Når bunnen når dette nivået, holdes den flat videre.
+  - Dybden i forslaget, målt fra bakken ved hullet.
+  - Grensen i klarsignalet, målt fra bjelken. Den kan være strengere, men ikke gå dypere enn planlagt bunn.
+- **Stoppkriteriene** er de samme som i instruksen fra 2026-12-03 og gjelder hvert hull for seg. Bunnen renses ikke, og funn blir liggende.
+- **Veggfot (hull 1 og 3):** stans og ring når en fot blir synlig. Forsiden avdekkes bare i ungt fyll. Inntil veggen graves det ikke dypere enn underkant av foten uten skriftlig beslutning på forhånd fra prosjekteringslederen eller Kristian. Bildene tas som i fotoinstruksen 2026-12-10, med loddrett målestokk, og begge veggene i hull 3 (merknaden 2026-12-11).
+- **Steinen i hull 3:** Kristian merker steinen og velger verktøyet. Den kappes ikke hvis den går inn under en vegg eller er del av et fundament.
+- **Sikkerhet:** Kristian sjekker sidene før arbeidet starter hver dag og bestemmer om det trengs avstivning eller slakere sider. Aldri alene, stige i hullet, hauger unna kanten, ingen pumping, og hullene dekkes eller gjerdes inn. Instruksen viser ikke til lover eller forskrifter.
+- **Dokumentasjon:** ett lagskjema og én vannlogg per hull, laget som utfyllingslinjer med plass til håndskrift. Langsidene fotograferes i hele lengden. Prøveposer og dagslogg som før, merket med hullnummer.
+- **Ikke med:** fjerningen av massene over grunnen og gropen for boreriggen. Det er ikke laget PDF eller docx.
+- **Åpne punkter til byggherren:**
+  - *Avstiving:* forslaget sier at man kan gå ned uten avstiving. Med breddene i forslaget er sidene nesten loddrette, og den dype enden er en loddrett vegg. Trengs det avstivning eller slakere sider, blir hullene større enn foreslått. Instruksen lar Kristian avgjøre det på stedet.
+  - *Dybden (avgjort 2026-12-19):* hullene graves ikke dypere enn planlagt bunn, og instruksen er rettet. Snittskissen som fulgte forslaget til Riksantikvaren (`prosjektering/kjeller/skisser/provehull_snitt.svg`, laget av `scripts/kjeller_provehull_skisse.py`), viste bunnen av hullene under planlagt bunn. Scriptet og snittskissen er rettet samme dag, og planskissen er uendret. Beslutningen er ført som S42 og i beslutningsloggen i `prosjektering/kjeller/avklaringer.md`. Riksantikvaren har fortsatt skissen fra 2026-12-18 og er ikke varslet om at hullene blir grunnere enn den viser. Den rettede skissen er ikke sett på som bilde, bare kontrollert på tekst og koter i SVG-filen.
+  - *Hva dybden måles fra:* instruksen tolker dybden i forslaget som målt fra bakken ved hullet. Det er ikke avklart om hullene graves før eller etter at massene over grunnen er fjernet.
+  - *Veggene:* den dype enden av hull 1 og 3 ligger inntil veggen mot Fjordgata, og hull 3 også inntil veggen mot Fjordgata 28. Foten er ukjent (AN14 har ingen kilde). Avstand og avstivning må bestemmes før hvert hull.
+  - *Steinen i hull 3:* klarsignalet bør si om kappingen er godtatt av Riksantikvaren.
+  - *Høydereferansen:* koten til hver referansebjelke må måles inn. Hvem som gjør det, er ikke avklart.
+  - *Vannet:* det er ikke avklart hvor lensevann kan slippes, så instruksen forbyr pumping. Vannet kan begrense hvor dypt det går an å grave.
+  - *Plasseringen:* kolonnelinjene for hull 1 og 2 er hentet fra skissen og ikke målt på stedet. Kristian merker hullene.
+  - *Eldre henvisninger:* `avklaringer.md`, `notat_arkeologi_provehull.md` og `notat_plassering_provehull.md` viser fortsatt til instruksen fra 2026-12-03, som peker videre til den nye.
+- **Kontroll:** én reviewer i rollen grunnarbeider og HMS-ansvarlig, og én checker for fakta mot forslaget, instruksen fra 2026-12-03, fotoinstruksen og skissen. Det er én checker færre enn nivå 2, slik planen i chatten sa.
+  - Reviewer: seks vesentlige funn. Påstanden om at avstiving ikke trengs, motsigelsen mellom kapping av stein og forbudet mot maskin, og tre åpninger for å grave forbi en stopp eller under en fot er rettet. Manglende sikkerhetsregler er lagt inn.
+  - Checker, runde 1: to vesentlige funn. Riksantikvarens svar 24.09 var gjengitt som sitat på engelsk uten å være ordrett, og henvisningen til fotoinstruksen motsa at foten avdekkes. Begge er rettet.
+  - Checker, runde 2: rettelsene er på plass. Én småting om at klarsignalet ikke kan gå forbi dybdegrensene, er rettet av hovedsesjonen.
+  - Ikke tatt inn: en fast avstand fra kanten for haugene, og at bare prosjekteringslederen bestemmer avstanden til veggene. De er byggherrens valg. Taket fra instruksen 2026-12-03 ble tatt inn etter byggherrens beslutning samme dag, uten ny kontroll.
+- **Agenter:** 1 implementer, 1 reviewer, 1 checker. Vesentlige funn: 8 tatt inn (tre i endret form), 0 avvist. Runder: 2. Ingen worktrees igjen (`.claude/worktrees/` finnes ikke).
 ---
 
 
@@ -8291,12 +5126,21 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Status:** under arbeid. Kristian har ballen (2026-12-04). Begrunnelsen er formidlet til ham.
 
+**Merknad 2026-12-20 (måleprogrammet etter beregningene 19.–20.12):** beregningene av kanalkanten, trappegangen og den globale stabiliteten trenger mer enn omfanget over. Målelisten står i `prosjektering/kjeller/notat_fundamenter_kanal.md` (målelisten under «Alternativer og valg») og `notat_heis.md`. Samlet:
+- **Ved muren eller under karet** (v ca. 17–22, ned mot −8): trykksondering med poretrykksmåling og prøveserie. Der går de dype glideflatene, og målingen avgjør om planen holder globalt (i dag 1,17–1,45 med middels leire og 0,65–1,03 med bløt).
+- **Ved kanalkanten:** to trykksonderinger til ca. −20 og én prøveserie fra laggrensen til −10 (dybden på fyllet, su, sensitivitet og om leira er sprø). Avgjør om pelene trengs, og antall og lengde.
+- **Ved trapperommet** (u ca. 12–17, v ca. 24–30): trykksondering med dissipasjonsforsøk og ødometerforsøk på uforstyrrede prøver (M og cv). Avgjør bevegelsen i fugen og hvor ofte gulvet ved døra må justeres.
+- **Totalsondering til fast grunn eller berg,** for pelelengden.
+- Beslutningstabellene for hva hvert utfall betyr, står i de to notatene. De øvrige målingene (slammet foran kanten, fri høyde, vibrasjonsgrenser, kjerneprøver og armering i vangene) har egen deloppgave.
+
 **Kobling:** Bygger på T197.11 og T197.40. Leverer til setningsvurderingen, T197.23 og T197.29. Henger sammen med T197.15 (geotekniker og kontrollkrav).
 
 **Berørte filer:** `notat_baereevne.md`, `antakelser.md` (AN72)
 
 
 **Merknad 2026-12-11 (fundamentene mot kanalen):** et punkt ved en av vangene i landkaret, mellom muren og kanalen, vil vise om grunnen der er like god som RIBs parametre (minst ca. 33° og noe attraksjon). Da kan plata i landkaret byttes mot en utvidelse av vangene på 0,7–1,0 m (ca. 30 m³ mot ca. 44 m³). Det gir også dybden på fyllet ved kanalkanten, som avgjør hvor dyp kantbjelken må være (`notat_fundamenter_kanal.md`). Det bør tas med når punktene for sonderingen avtales. Det er ikke formidlet til Kristian eller NTNU ennå. Det er ikke et krav for å bygge plata.
+
+**Merknad 2026-12-18 (plasseringen):** vurderingen av plasseringen anbefaler to punkter, ett i karet nær natursteinsmuren og ett i landkaret ved kanalkanten, og at prøver av leira og poretrykksmålere tas med (`prosjektering/kjeller/notat_plassering_provehull.md`). Rammetillatelsen 17.12.2026 sier at bygget ligger innenfor aktsomhetsområde for kvikkleireskred (F7 i `avklaringer.md`). Det er ikke formidlet til Kristian eller NTNU ennå.
 
 ---
 
@@ -9200,7 +6044,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 ---
 
 
-### T197.65 `[ ]` Tennene mot glidning ved veggene
+### T197.65 `[x]` Tennene mot glidning ved veggene
 
 **Spørsmål:** Skal tennene mot glidning flyttes eller endres der de møter veggene, nå som foten av murene er estimert?
 
@@ -9217,6 +6061,69 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 **Løses av:** prosjektet selv. Glidningen regnes med flyttet tann (`scripts/kjeller_tannformer.py` eller `kjeller_oppdrift_tykkelse.py`), og grunnlaget rettes hvis den holder. Holder den ikke, finner prosjektet en annen løsning, for eksempel en tann til eller kortere avstand. Den påbudte tredjepartskontrollen av konstruksjonen tas samlet senere (kontrollplanene, T208), ikke i denne oppgaven.
 
 **Ferdig når:** glidningen er regnet med ny plassering, tegningene K-103, K-400 og K-305 og `tegninger_grunnlag.json` er rettet, mengdene er oppdatert, og B15 er ført i beslutningsloggen.
+
+**Estimat:** 25–35 min (gitt 2026-12-19).
+
+**Løst 2026-12-19, revidert samme dag etter kontrollen.**
+
+Alle tre forslagene i B15 er tatt, forslag 1 med litt større avstand enn foreslått. Glidningen holder kravet med margin uten passiv motstand foran den siste tanna. Tallene står i `prosjektering/kjeller/notat_glidning.md`, avsnittet «Tennene ved veggene», og i `beregninger/resultat.json` (`7_glidning`, `tenner_plassert`).
+
+**Kontrollen fant i to runder (RIB-vurdering og tallsjekk).** Runde 2 rettet tallene om vekten (+70 kN opptalt, +59 kN i normalkraften, understøpingen 342 kN) og de siste stedene med «elleve tenner» (`notat_glidning.md`, `notat_xps.md`). Den førte også understøpingen som varig konstruksjon med punkt i kontrollplanen, og fasen der bermen over de første tennene tas bort, som åpent punkt (`notat_natursteinsmur.md`, G-02). Resultatfilene for glidningen, tannformene og platetykkelsen er kjørt på nytt mot lastkjeden fra 19:34 uten endring.
+
+**Runde 1 fant og fikk rettet:**
+- B1: kravet ble bare nådd med et passivt ledd som hvilte på AN90. Nå er basis uten det leddet, og margin kommer fra friksjonen under understøpingen.
+- B2: tannformene og platetykkelsene var regnet for elleve tenner. Nå er de regnet med plasseringen.
+- B3: «elleve tenner» sto som gjeldende verdi flere steder. Det er rettet.
+- B4: datoene og K-302 er rettet.
+- Vekten av deleveggene er rettet i lastkjeden først (D4).
+
+**Resultat (kort, kilden gjelder):**
+- **Forslag 2:** understøpingen av sydveggen går til +0,35 og er den første nøkkelen.
+- **Forslag 1:** den siste tanna er flyttet fra v 19,20 til v 18,00, ca. 1,2 m fra tverrmuren. Grøfta ligger 0,9 m fra foten, og 0,06–0,36 m trengs.
+- **Forslag 3:** langveggene understøpes én seksjon ned til +0,35 der tennene møter dem. Det gjelder 18–20 steder, ca. 5 m³.
+- **Tennene:** ti, fra v 1,935 til v 18,00, med ca. 1,79 m senteravstand.
+- **Glidning ved +3,20** (vekt × 0,9, 10 kPa), basis uten passivt ledd: **FS 1,61, FSd 1,11**.
+  - Med passivt tillegg, regnet gradvis: 1,69 og 1,17.
+  - Uten friksjonen under understøpingen: 1,47.
+  - Med 20 kPa trafikk: 1,28 og 0,88.
+  - Ved fallende tidevann: 1,69 og 1,19.
+  - Før, med elleve tenner og samme metode: 1,52 og 1,04.
+- **Vekt som kan tas bort fra karet:** ca. 306 kN (31 t) før kravet brytes. Deleveggene veier 921 kN.
+- **Reserve hvis RIB krever 20 kPa trafikk samtidig med +3,20:** understøpingen til −0,15 og sju tenner à 1,0 m, med FS 1,81 og FSd 1,00 med 20 kPa. Det er vesentlig mer graving under vann.
+- **Platetykkelse:** 0,65 m holder så vidt (FS 1,55, FSd 1,07).
+- **Tannformene:** samme FS. Tann A har 55 m³ betong og 43 m³ graving.
+- **XPS:** 262 m² under plata. Ca. 85 m² er uten XPS, og U blir 0,34.
+
+**Filer:**
+- Scripts: `scripts/kjeller_beregninger.py` (`sliding`: understøpingen som nøkkel, gradvis passivt ledd, vekt som kan fjernes), `kjeller_oppdrift_tykkelse.py` og `kjeller_tannformer.py` (plasseringen), `kjeller_understoping.py`, `kjeller_tenner_figur.py`, `kjeller_graveplan.py`, `kjeller_tegninger.py`.
+- Inndata: `beregninger/inndata.json`, `oppdrift_tykkelse.json`, `tannformer.json`, `xps.json`, `understoping.json`, `murfot.json`, `tegninger_grunnlag.json` og `graveplan_grunnlag.json`.
+- Resultater og figurer laget på nytt, med tegningene K-103, K-302, K-305 og K-400–K-402.
+- Tekst:
+  - `notat_glidning.md`, `notat_fundamentering.md`, `notat_xps.md`, `notat_natursteinsmur.md`
+  - beskrivelsene P-01, G-02 og T-01
+  - `mengder.md` (tenner 55 m³ betong og 43 m³ graving, XPS 262 m², sum graving 503 m³)
+  - `beregninger/beregninger.md`, `tegningsliste.md`
+  - `antakelser.md` (AN45, AN49, AN81, AN90), `avklaringer.md` (B15 og beslutningsloggen)
+  - `prosjektering/kjeller/README.md` og `docs/referanse.md`
+
+**Antakelser:**
+- AN90 er ny. Den brukes nå bare til det passive tillegget, ikke i basis.
+- AN81 er aktiv, med en merknad.
+- `kilder.md` er uendret, fordi det ikke er brukt nye kilder.
+
+**Åpne punkter:** fasen der bermen foran sydveggen tas bort og grøftene for de første to–tre tennene graves, er ikke regnet. Den regnes før utførelse (`notat_natursteinsmur.md`, «Åpne punkter etter kontrollen»). Kontrollplanen for geoteknikk må få et punkt om at understøpingen når +0,35 med god kontakt i bunnen, fordi glidningen hviler på den (FS 1,61 med den, 1,47 uten).
+
+**Forbehold:**
+- Marginen i basis hviler på at understøpingen går til +0,35 og er minst 0,6 m bred, og på at muren er minst 0,34 m tykk.
+- Deleveggene kan ikke fjernes uten at kravet brytes. Det avgjøres når deleveggene rettes, og variantene i `notat_fundamentering.md` er merket for det.
+- Leveransen fra 14.12 er ikke rettet.
+- Søyleposisjonene påvirker ikke plasseringen.
+
+**Tidsbruk:** 16:24–16:34 (beregningen), ca. 10 min mot estimert 25–35 min. Klokkeslett fra `date`. Rettingen etter kontrollen (19:01–19:14 og 20:17–20:20) ble gjort sammen med understøpingen av sydveggen og langveggene og er ført der.
+
+**Agenter:** felles kontroll for fire deloppgaver, se understøpingen av sydveggen og langveggene (samme implementer, 1 reviewer, 2 checkere, 2 runder). Ingen worktrees igjen.
+
+**Endret 2026-12-20 (etter senere deloppgaver):** tallene i løsningen over gjelder 2026-12-19. Trafikklasten fra Fjordgata er fastsatt til 15 kPa (10,5 kPa sammen med +3,20), og lastfaktoren 1,3 er lagt inn i den dimensjonerende kontrollen. Tennene er derfor 0,75 m dype, og tennene og understøpingen av sydveggen går til +0,10. Plasseringen er uendret (ti tenner fra v 1,935 til 18,00). Glidningen er FS 1,70 og FSd 1,08 ved +3,20, og forbeholdet om 20 kPa er erstattet av følsomheten for kombinasjonsfaktoren. Gjeldende tall står i `prosjektering/kjeller/notat_glidning.md`.
 
 **Kobling:** T197.28 (foten av murene), T197.62 (tann A), T197.23 (understøping).
 
@@ -9271,7 +6178,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 ---
 
 
-### T197.68 `[ ]` Dybden på kantbjelken mot kanalkanten
+### T197.68 `[x]` Dybden på kantbjelken mot kanalkanten
 
 **Spørsmål:** Hvor dyp må kantbjelken mot kanalen være for at kanalkanten under plata i landkaret skal være stabil?
 
@@ -9282,6 +6189,91 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 **Forventet resultat** (vurdert 2026-12-11, ikke bekreftet): kantbjelken må trolig ned til ca. −1,0 eller dypere, eller plastringen må gå lenger ut i kanalen. Mer graving under vann langs kanalkanten må i så fall med i søknaden til Riksantikvaren.
 
 **Ferdig når:** dybden er regnet, K-303, F-02 og mengdene er rettet, og graveomfanget er kontrollert mot de ca. 10 m³ under vann.
+
+**Estimat:** 30–40 min (gitt 2026-12-19).
+
+**Løst 2026-12-19, med to kontrollrunder samme dag.**
+
+- **Runde 1:** skjærkapasiteten i plata (ca. 130 kN/m) hadde ingen lastvei. Tallene 0,57, 0,65, 0,40, 0,22 og 0,76 var uklare. G-01 og kantbjelken i lastkjeden var ikke rettet. Alt er rettet, og plata gir nå motstand som flyteledd i en armert kantsone.
+- **Runde 2 (RIB-vurdering):** flyteleddet er ikke vist fullt ut, og marginen er liten. Det er ført som forbehold og åpent punkt, uten ny beregning.
+
+Tallene og vurderingen står i `prosjektering/kjeller/notat_fundamenter_kanal.md`, i avsnittet «Kantbjelken og plastringen mot kanalen». Tallene er regnet i `beregninger/kanalkant_resultat.json`.
+
+**Resultat** (middels leire, laveste FS over seks vannstander, Eurokode-last ψ2, krav 1,4 antatt i AN92):
+
+| Fyll ned til | Uten kantbjelke, lokalt under kanten | Valgt løsning, flyteledd i plata | Nedre grense, plata uten styrke |
+|---|---|---|---|
+| −0,5 | 0,62 | **1,49** | 1,26 |
+| −1,5 | 0,51 | **1,50** | 1,14 |
+| −3,0 | 0,51 | **1,43** | 1,05 |
+
+- **Kanten holder kravet i modellen** med flyteleddet i kantsonen. Uten hjelp fra plata holder ingen dybde på kantbjelken opp til 2,0 m kravet (høyst ca. 1,2–1,3).
+- **Glideflaten i slammet er et modellartefakt.** Lastkjeden la lasten fra landkaret på slammet foran kanten. Tallene gjelder den samme glideflaten:
+  - 0,65 er globalt søk før plata
+  - 0,57 er det samme med plata
+  - 0,38 er finere søk i drift
+  - 0,21 er det samme med Eurokode-last
+  - 0,76 er før ombyggingen
+- Glideflatene foran kantbjelken (1,75–1,95) blir bedre fordi lasten er flyttet inn, ikke på grunn av kantbjelken. Det som tester kantbjelken, er glideflatene som går under den.
+- **Valgt løsning:**
+  - kantbjelke 0,5 × 1,0 m under plata, med underkant ca. −1,18. Den kan støpes ved springlavvann uten spunt.
+  - kantsone de siste 8,5 m mot kanalen, plata 0,4 m med toppen hevet og Ø20 c140 i begge lag langs v (M_Rd ca. 290 kNm/m per meter plate)
+  - plastring 1,5 m ut og 0,5 m tykk, der slammet graves ut, mot utvasking
+- F-02 blir ca. 59 m³ betong (44 før).
+- **Graving under vann:**
+  - kantbjelken 8,7 m³ og plastringen 13,1 m³, til sammen ca. 22 m³
+  - **ca. 12 m³ mer enn de ca. 10 m³ i ISY 03.3**
+  - Kantsonen gir ingen ny graving.
+  - Det må med i søknaden til Riksantikvaren.
+
+**Åpne punkter og forbehold (RIB-vurderingen):**
+
+- **RIG kontrollerer flyteleddet** med elementberegning med plateelement før utførelse. Følgende er ikke vist:
+  - **Kinematikken:** kuttet får også forskyvning på tvers. Det krever skjærbrudd uten bøyler, som er sprøtt, og etter det er momentkapasiteten tvilsom.
+  - **Forankringen:** et overslag gir ca. 3,1–4,9 m, mot 4,5 m i kantsonen.
+  - **Kontakttrykket** under plata (ca. 70–175 kPa mot 86 kPa) gir oppløft og ekstra bæretrykk.
+- **Marginen** er 0,03 med fyll −3,0. Det er mindre enn modellusikkerheten og følsomheten for lasten (0,05–0,1 per 5 kPa).
+- **Opsjon i F-02:** godtas ikke flyteleddet, gjelder den nedre grensen. Da krever kanten spunt eller mer graving under vann. Opsjonen er ikke dimensjonert.
+- **Bløt leire og dype glideflater:** med bløt leire er kanten 0,85–0,90, og de dype glideflatene fra muren er 1,21–1,26 med middels leire. Det er den globale stabiliteten og trykksonderingen som avgjør, ikke kanten alene.
+- Det er regnet i ett snitt, og kravet 1,4 er antatt.
+- Søyleposisjonene er ikke brukt.
+- Andelen plate er 0,68 langs flyteleddet (bredde) og 0,716 i `fundamenter_kanal_resultat.json` (areal). Forskjellen er forklart i notatet.
+
+**Gjort:**
+
+- `scripts/kjeller_skraaning.py --edge` regner Bishop vektorisert, med kantbjelken som betong. Plata regnes enten uten styrke eller med flyteledd (M_Rd/R).
+- Det er regnet 2 754 kombinasjoner, og regningen er kontrollert mot `bishop()`, med avvik under ca. 1,5 %.
+- Plata ble ca. 370 kN tyngre. Lastkjeden, setningen, den globale stabiliteten og fundamentene mot kanalen er kjørt på nytt:
+  - Den globale stabiliteten ble 0,00–0,06 lavere.
+  - Setningen midt i landkaret ble 34–83 mm.
+
+**Filer endret:**
+
+- scripts: `kjeller_skraaning.py`, `kjeller_fundamenter_kanal.py`, `kjeller_tegninger.py` (K-303) og `build_figures.py`
+- inndata i `prosjektering/kjeller/beregninger/`: `skraaning.json`, `fundamenter_kanal.json` og `egenvekt_etter.json`
+- resultater: `kanalkant_resultat.json` (ny), `fundamenter_kanal_resultat.json`, `egenvekt_for_resultat.json`, `egenvekt_etter_resultat.json`, `laster_resultat.json`, `setning_resultat.json` og `skraaning_resultat.json`
+- notater og beregning: `notat_fundamenter_kanal.md`, `notat_glidning.md`, `notat_baereevne.md` og `beregninger/beregninger.md`
+- beskrivelse og mengder: `beskrivelse/F-02_fundamenter_mot_kanalen.md`, `beskrivelse/G-01_graving_og_masser.md` og `mengder.md`
+- tegninger: `tegninger/tegninger_grunnlag.json` og `tegninger/tegningsliste.md`
+- registre: `antakelser.md` og `avklaringer.md`
+- `README.md` i kjellermappa og `docs/referanse.md`
+
+**Antakelser:**
+
+- AN86 er oppdatert og aktiv.
+- Nye, alle aktive: AN91 (steinen i plastringen), AN92 (kravet 1,4, margin 0,03) og AN93 (flyteledd i kantsonen).
+- AN93 venter på kontrollen fra RIG.
+
+**Ikke gjort:**
+
+- `notat_plassering_provehull.md` sier fortsatt at dybden på fyllet avgjør kantbjelken.
+- docx er ikke regenerert.
+
+**Tidsbruk:** 16:34–18:38 (beregningen), 19:20–20:10 (rettingen etter kontrollen) og 20:21–20:22 (forbeholdene etter runde 2), ca. 2 t 55 min mot estimert 30–40 min. Klokkeslett fra `date`, slik agenten oppga dem. Det er ikke undersøkt hvor mye av tiden som var ventetid, så tallet er upålitelig som mål på arbeidet. Stabilitetssøket med finmasket rutenett er trolig hovedårsaken.
+
+**Agenter:** 1 implementer. Felles kontroll for fire deloppgaver, se understøpingen av sydveggen og langveggene (1 reviewer, 2 checkere, 2 runder). Ingen worktrees igjen.
+
+**Endret 2026-12-20 (konklusjonen over er erstattet):** den armerte kantsonen i plata er regnet som stripe på fjærende grunn og holder ikke kanalkanten. Konklusjonen «holder kravet i modellen» (1,43–1,50) gjelder derfor ikke. Kantsonen er fjernet, og kanten holdes av friksjonspeler under de siste 4 m av plata, sammen med kantbjelken 0,5 × 1,0 m og plastringen, som står. Det åpne punktet til RIG er erstattet av prosjektets egen beregning. Se deloppgaven om kantsonen i plata mot kanalen og `prosjektering/kjeller/notat_fundamenter_kanal.md`, avsnittet «Alternativer og valg».
 
 **Kobling:** T197.26 (fundamentene mot kanalen), T197.52 (global stabilitet), T197.45 (trykksonderingen gir dybden på fyllet).
 
@@ -9333,7 +6325,7 @@ Tidsbruk for revisjonen: klokka viste 19:25 både ved start og slutt, så tiden 
 
 ---
 
-### T197.70 `[~]` Fundamentering av trappegangen
+### T197.70 `[x]` Fundamentering av trappegangen
 
 **Spørsmål:** Hvordan fundamenteres trappegangen mot nordøst (tidligere A9), og hvilket nivå har rommet mot akse 1 (AN55)? Kan trappegangen stå på plata i landkaret, og hvordan skjøtes platene?
 
@@ -9377,6 +6369,97 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 - Byggherren på befaringen 14.12: inngang fra brygga til en trappesone og et lavt lager, «under stormflo med 10–20 cm», altså ca. +3,0.
 
 **Følge:** trolig ligger bare den nedre delen (foten av trappa og døra mot kjelleren, ved muren og utvidelsen) på +1,70 i karet, mens resten ligger på ca. +3,0 (krypkjellernivået). Da blir trapperommet mye lettere, og setningsproblemet og alternativene A–E må vurderes på nytt. Mellomresultatet og skissene bygger på den feilaktige forutsetningen. AN54 og AN55 må revideres. Hvor nedre del slutter, må leses av E-16 eller avklares med SAAHA.
+
+**Gjenopptatt 2026-12-19 22:45 (klokkeslett fra `date`):** byggherren har bekreftet tegningen av trapperommet og svart at karet gjøres tett til +3,20 med flomskott eller flomdør mellom platået og inngangsrommet. Beregningen gjøres på nytt med riktig geometri. **Valget mellom alternativene A–E:** byggherren har ikke grunnlag for å velge. Prosjektet regner alternativene og velger selv, med begrunnelse i notatet. Rekkefølgen som prøves: lettere trapperom uten hulrom først, bevegelsesfuge deretter. **Estimat:** 60–80 min som revidert 2026-12-15, pluss felles kontroll med tre andre beregninger.
+
+**Løst 2026-12-19, revidert 2026-12-20 etter kontrollen:** trappegangen er en lett kasse i karet, forankret mot oppdrift og skilt fra karet med en bevegelsesfuge med klemt Omega-profil. Vurderingen, alternativene og alle tallene står i `prosjektering/kjeller/notat_heis.md`, avsnittet «Trappegangen mot nordøst» (tallene i `beregninger/trappegang_resultat.json`).
+
+**Resultat** (leira 2–5 MPa, fyll til −0,5/−1,5/−3,0, terreng +0,3):
+- **Kassen (A+B lettest):**
+  - Oppbygging: XPS 500 under karplata (ca. 0,8 m, med betongkant 0,15 m), under platået og under den nedre trappa. Karplate 0,30 m, med 0,50 m langs fugen. Vegger 250 mm med pilastre ved fugen.
+  - Vekt: 792 kN, 24,9 kPa over u 11,84–17,60, v 24,12–29,65.
+- **Fugen** (Eurokode-last ψ2, hele spennet i leira, uten vektgrense og uten krav til byggefølge):
+  - Bevegelsen (revidert 2026-12-20 med pelene ved kanalkanten under nordenden av kassen, AN125): vy er setningsforskjellen, inntil 65 mm, pluss kryp i XPS-en, 4 mm. vx er rotasjonen om pelene, ca. 41 mm, pluss svinn 2 mm og glidning av karet 5 mm. Samlet blir det 84 mm (før 60 mm).
+  - Valgt fugesystem: klemt Omega-profil Sika Waterbar Omega Clamped Type OKB 41, som tåler 65 mm ved 3,0 bar (K170, datablad 08.2025). Her er vanntrykket 0,19 bar.
+  - Profilen monteres med 35 mm forhåndsforskyvning, så den tar høyst 60 mm (utnyttelse 0,92). Uten forhåndsforskyvning er utnyttelsen 1,29, og 1,14 hvis kassen bygges et halvt år før hovedplata. Forhåndsforskyvningen er derfor nødvendig.
+- **Beslutningsregel:** målt M ved trapperommet bestemmer forhåndsforskyvningen (omtrent halve spranget: 30–39 mm bevegelse med M 5 MPa, 38–52 mm med M 3,5 MPa, 57–84 mm med M 2 MPa). Med pelene under nordenden holder FM 500 / FMS 500 HS ikke for noen av dem, og Omega-profilen beholdes.
+- **Oppdrift ved +3,35** (samme vannstand som karet), krav 0,9 · G ≥ 1,0 · U (AN27):
+  - U er 876 kN og forankringskraften 162 kN. Plata i landkaret og vangene under fotavtrykket gir 212 kN (utnyttelse 0,77).
+  - Stagene er 12 × M16 A4-70, limt 250 mm inn i vangene, regnet etter NS-EN 1992-4 med ETA-17/0979 (K172): sprukket C20/25, vannfylt hull, γinst 1,4. NRd er 46,1 kN per stag (kombinert uttrekk styrer, stål 58,8 og betongkjegle 64,8). Det gir 553 kN, utnyttelse 0,29.
+  - Det er ikke vedvarende strekk: kassen løftes først over ca. +3,09. Stagene står i glidehylse, så karplata glir ned når XPS-en kryper.
+- **Døra:** se avsnittet etter den avsluttende kontrollen nederst (54 mm etter ett år, justerbart gulv).
+- **Gulv på +1,75** (følsomhet, AN111, rettet 2026-12-20 fra +1,76): 5 cm mer XPS. Vekten blir 790 kN, oppdriften 1,05, og den nedre trappa får 7 opptrinn à 179 mm.
+- **Uendret siden 19.12:**
+  - Utvidelsen holder seg rett (0,07 av rissmomentet).
+  - Grunntrykket er 108 kPa (0,82 / 0,49).
+  - Stabiliteten i snittet gjennom trapperommet er FS 1,29 mot 1,37 uten. Den står i notatet som inndata til kantsonen.
+  - Piggingen av vangene i utvidelsen er 1,1–1,5 m³.
+
+**Kontrollen 2026-12-20 fant:**
+- **Vesentlig:** fugen (FM 500) hadde ingen margin og hvilte på faktisk last og byggefølge. Rettet: fugen er dimensjonert med ψ2 uten vektgrense, med Omega-profil OKB 41 og forhåndsforskyvning. FM 500 er bare med i beslutningsregelen.
+- **Småting:**
+  - Kryp, svinn og glidning manglet i bevegelsen. Lagt inn.
+  - Stagene var regnet med heft for innstøpt armering. Nå er de regnet som limanker etter NS-EN 1992-4 med ETA, med kjerneprøver av vangene og glidehylse.
+  - Oppdriften var regnet ved +3,20. Nå er den regnet ved +3,35.
+  - 1/500 var omtalt som krav til tetthet. Nå er det omtalt som skadekriterium, og konklusjonen står.
+  - Døra manglet gulvfugeprofil og tilgjengelighetskrav. Lagt til.
+- **Tallsjekken** fant ingen feil.
+
+**Lasten på plata i landkaret** er uendret: 792 kN, 24,9 kPa, u 11,84–17,60, v 24,12–29,65 (21,2 kPa mer enn det som er smurt ut). Lastkjeden er kjørt med 792 kN (20.12 kl. 10:18) og trenger ikke kjøres på nytt for denne revisjonen.
+
+**Antakelser:**
+- AN54 erstattet, AN55 bekreftet (S43, S44), AN56 revidert.
+- AN95, AN96 og AN99 revidert 2026-12-20.
+- AN97 og AN98 som før.
+- Nye: AN107 (grunnlaget for fugen), AN108 (svinn og glidning), AN109 (forhåndsforskyvning), AN110 (betongen i vangene, kjerneprøver) og AN111 (gulv +1,76).
+
+**Kilder** (nye 2026-12-20, lastet ned med curl, avskrift i `bakgrunn/`):
+- K170 Sika Omega Clamped Type
+- K171 XPS 500-datablad (kryp)
+- K172 ETA-17/0979
+- K173 Sika FM/FMS-datablad 2020
+- K174 Trelleborg Omega
+
+**Filer endret:**
+- Script og beregningsfiler: `scripts/kjeller_trappegang.py`, `scripts/build_figures.py`, `beregninger/trappegang.json` og `_resultat.json`, `beregninger/egenvekt_etter.json`, `beregninger/fundamenter_kanal.json`, `beregninger/beregninger.md`, og resultatfilene fra lastkjeden, setningen, fundamentene mot kanalen og den globale stabiliteten (19.–20.12).
+- Notater: `notat_heis.md`, `notat_baereevne.md`, `notat_glidning.md` (global stabilitet, 19.12), `notat_fundamenter_kanal.md` (to setninger, 19.12) og `notat_plassering_provehull.md`.
+- Grunnlaget: `beskrivelse/V-04_trappegang.md`, `mengder.md` (V-04 og A-01), `antakelser.md`, `avklaringer.md`, `kilder.md`, `prosjektering/kjeller/README.md` og `docs/referanse.md`.
+- Kilder: `bakgrunn/2026-12-19_sika_tricosal_fugebaand.md` og fem nye filer `bakgrunn/2026-12-20_*`.
+
+**Mengder:**
+- Betongen i V-04 går fra 45,5 til ca. 29 m³, og levert betong fra ca. 545 til ca. 529 m³.
+- Nytt: XPS ca. 33 m³, 12 limte stag, ca. 10 m Omega-profil med vippeflens, gulvfugeprofil, flomskott, terskel, justerbart gulv (ca. 8 m²), glidende fuge mot dekket (ca. 20 m) og 2–4 kjerneprøver.
+
+**Foreldet, ikke slettet:** skissene `trappegang_iso`, `trappegang_riss` og `trappegang_problem` (.png/.svg) og `scripts/kjeller_trappegang_figur.py`, tatt ut av `build_figures.py`.
+
+**Gjenstår:**
+- Skriftlig verdi fra leverandøren for skjærforskyvning ved 0,2 bar og godkjenning av forhåndsforskyvningen. Det er det eneste som gjenstår for fugen.
+- Målinger: kjerneprøver av vangene, og M og cv ved trapperommet.
+- `notat_fundamentering.md`: linja om trapperommet i avsnittet om deleveggene sier at koblingen til karet avklares her. Svaret er bevegelsesfuge, ingen vekt på karet.
+
+**Forbehold:**
+- Leira er ikke målt.
+- Setningen er regnet fleksibelt med Boussinesq, med stiv kasse.
+- Glidningen av karet (5 mm) er antatt.
+- NS-EN 1997-1 tillegg H og TEK17 om terskler er ikke lastet ned.
+
+
+**Revidert 2026-12-20 (kontrollen av kanalkanten):** pelene under plata mot kanalen står under de nordligste 1,45 m av kassen. Kassen roterer om dem (AN125), og fugen er regnet på nytt: 84 mm uten og 60 mm med 35 mm forhåndsforskyvning (utnyttelse 0,92). Spranget ved døra blir 54 mm etter ett år og 43 mm etter avretting med cv 1 (før 44 og 35). Å flytte pelene ut av kassen holder ikke kanalkanten i snittet gjennom trapperommet (1,13), og hele kassen på peler gir 40–170 mm sprang. Filer: `scripts/kjeller_trappegang.py`, `trappegang.json`, `trappegang_resultat.json`, `notat_heis.md`, V-04, mengder (V-04), AN109, AN125, beslutningsloggen.
+
+**Etter den avsluttende kontrollen 2026-12-20 (helningen er regnet etter kontrollen og ikke kontrollert i egen runde):**
+- **Helningen av kassen** fra rotasjonen om pelene (`fuge.helning_av_kassen`): 1/55, 1/95 og 1/133 med M 2 / 3,5 / 5 MPa og Eurokode-last, og 56, 33 og 23 mm vannrett i toppen av veggene (+4,50). Gulv og platå heller opptil ca. 1,8 %, trappa får skjeve trinn, fugen mot dekket økes til minst ca. 70 mm med glidende avslutning, og veggen i akse G står fri av kassen.
+- **Døra:** spranget er ca. 54 mm etter ett år, mer enn terskelen (±20 mm) tar. Overhøyde og avretting etter 2–5 år er erstattet med et justerbart, oppforet gulv ved døra og på platået (minst ca. 60 mm), som rettes opp når spranget nærmer seg ca. 15 mm. Målt cv avgjør hvor ofte. Rampe for ca. 55 mm er alternativet. V-04 og mengdene er rettet.
+- **Alternativene** i `notat_heis.md`: (a) kassen fri fra pelene, (b) lettfylling under plata gjennom trapperommet, (c) hele kassen på peler med karet og en fuge for ±90–100 mm. Dagens løsning er dimensjonering for verste tilfelle, og 40–170 mm for hele kassen på peler gjelder til leira er målt.
+- FM 500 holder ikke med pelene under nordenden, uansett målt M. Målt M avgjør bare forhåndsforskyvningen.
+- **Gjenstår:** skanning av armeringen i vangene E og F og kontroll av skjær og moment ved overgangen ved v 28,2.
+
+**Arbeidsmåten ble endret underveis:** byggherren bestemte 2026-12-20 (S45 i `avklaringer.md`) at prosjektet velger selv mellom alternativer og belyser dem i notatet. Valget mellom alternativene A–E er derfor tatt av prosjektet og begrunnet i «Alternativer og valg» i `notat_heis.md`.
+
+**Kontrollen:** tre runder (2026-12-20 10:53, 11:36 og 12:23), med én reviewer som RIB og to checkere, felles med bermfasen, ballastveggene, kanalkanten og trafikklasten. Runde 1 fant ett vesentlig funn (fugen uten margin), rettet. Runde 2 fant ett (pelene under nordenden av kassen), rettet. Den avsluttende runden fant to (kassen heller, og teksten om døra stemte ikke med tallene). De er ført i en siste tekstrunde: helningen er regnet ut av rotasjonen som alt var regnet, og **den beregningen er ikke kontrollert i egen runde**. **Avvik fra arbeidsreglene:** tre kontrollrunder i stedet for to, fordi pelene ved kanalkanten endret forutsetningene etter runde 1.
+
+**Tidsbruk:** 2026-12-15 08:44–08:50, 2026-12-19 22:44–23:17, 2026-12-20 10:17–10:25 og 10:58–11:10, ca. 59 min mot estimert 60–80 min. I tillegg kommer endringene som ble gjort sammen med kanalkanten (pelene under kassen, 11:42–12:05, og den siste tekstrunden 12:28–12:40), som er ført der. Mellom 2026-12-19 23:17 og 2026-12-20 10:17 sto arbeidet stille, fordi et ventescript ikke stoppet ved midnatt. Klokkeslett fra `date`.
+
+**Agenter:** felles for trappegangen, bermfasen, ballastveggene, kanalkanten og trafikklasten: 4 implementer, 1 worker, 1 reviewer, 2 checkere. Vesentlige funn: 4 tatt inn i runde 1, 4 i runde 2, og 2 i den avsluttende runden ført uten ny kontroll. Ingen avvist. Ingen worktrees igjen.
 
 **Kobling:** Avhenger av: T197.26, T197.28 (løst). Leverer til detaljen av trapperommet (K-308) i T197.06. Henger sammen med T197.21 (heisen), T197.68 (kanalkanten) og T197.52 (stabiliteten).
 
@@ -9424,7 +6507,7 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 
 **Status:** ferdig 2026-12-14.
 
-**Løsning:** guidene oppgir ikke lastene. Planleggingsguidene fra KONE for MonoSpace 500 (finsk og engelsk) og MonoSpace 4 DX, og planleggingssidene for EOX fra TK Elevator, gir grubehøyde og sjaktmål, men ingen laster i gruben (K143, ny K-ID). Ifølge diskusjoner mellom konstruktører kommer lastene i leverandørens tegninger for den bestilte heisen. Det er ikke brukt som kilde. `notat_heis.md` har et nytt avsnitt, «Laster fra heisen i gruben», med et overslag på ca. 40 kN per buffer (kabin og last ca. 2 × 1 000 kg, 100 % tillegg for støt). Det er lite mot en dimensjonerende søylelast på ca. 620 kN, så plata blir ikke dimensjonert av heisen. Spørsmål 2 til leverandør blir derfor stående, men det hindrer ikke grunnlaget. RIB kontrollerer de endelige lastene i detaljen av heisgruben (K-306).
+**Løsning:** guidene oppgir ikke lastene. Planleggingsguidene fra KONE for MonoSpace 500 (finsk og engelsk) og MonoSpace 4 DX, og planleggingssidene for EOX fra TK Elevator, gir grubehøyde og sjaktmål, men ingen laster i gruben (K143, ny K-ID). Ifølge diskusjoner mellom konstruktører kommer lastene i leverandørens tegninger for den bestilte heisen. Det er ikke brukt som kilde. `notat_heis.md` har et nytt avsnitt, «Laster fra heisen i gruben», med et overslag på ca. 40 kN per buffer (kabin og last ca. 2 × 1 000 kg, 100 % tillegg for støt). *(Overslaget ble 2026-12-18 erstattet av spenn fra kilder, se avsnittet om lastene i `notat_heis.md`.)* Det er lite mot en dimensjonerende søylelast på ca. 620 kN, så plata blir ikke dimensjonert av heisen. Spørsmål 2 til leverandør blir derfor stående, men det hindrer ikke grunnlaget. RIB kontrollerer de endelige lastene i detaljen av heisgruben (K-306).
 
 **Tidsbruk:** 11:25–11:27 (klokkeslett fra `date`), under estimatet på 10–15 min.
 
@@ -9463,7 +6546,7 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 
 ---
 
-### T197.74 `[ ]` Plassering av prøvehullet for grunnundersøkelsen
+### T197.74 `[x]` Plassering av prøvehullet for grunnundersøkelsen
 
 **Bakgrunn:** trykksonderingen (T197.45) og prøvehullet (T197.41) trenger et sted. Det enkleste er rett under åpningen i dekket mellom kjelleren og 1. etasje. Da kan riggen stå over hullet i 1. etasje, eventuelt med forsterkning av dekket, siden riggen er tung (statusmøtet og befaringen 14.12). På befaringen 14.12 nevnte Riksantikvaren at de muligens vil ha et prøvehull nærmere natursteinsmuren (`referat/2026-12-14_befaring_riksantikvaren.md`). Det ble drøftet ett til tre hull.
 
@@ -9482,15 +6565,36 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 
 **Estimat:** 20–30 min.
 
-**Status:** ikke startet. Opprettet 2026-12-15 på bestilling fra byggherren.
+**Status:** ferdig 2026-12-18. Opprettet 2026-12-15 på bestilling fra byggherren.
 
 **Kobling:** T197.45 (trykksonderingen), T197.41 (prøvehullet), T197.75 (arkeologisk nytte), T197.76 (snittene til forslaget), T197.68 (kantbjelken), T154 (befaringen).
 
-**Berørte filer:** `prosjektering/kjeller/` (notat eller avsnitt), `prosjektering/kjeller/avklaringer.md`
+**Berørte filer:** `prosjektering/kjeller/notat_plassering_provehull.md` (ny), `prosjektering/kjeller/avklaringer.md` (beslutningsloggen), `prosjektering/kjeller/README.md`
+
+**Tidsbruk:** ca. 7 minutter etter klokka, 11:21–11:28 (2026-12-18). Omtrent 4 av minuttene var venting på kontrollen. De første to minuttene etter bestillingen gikk til å føre rammetillatelsen i registrene (K155, F7 og kontrollplanen for geoteknikk), som var bestilt først.
+
+**Løsning (2026-12-18):** vurderingen og anbefalingen står i `prosjektering/kjeller/notat_plassering_provehull.md`, og anbefalingen er ført i beslutningsloggen.
+
+- **Anbefaling:** Riksantikvaren bes godta ett samlet opplegg med to prøvehull og to punkter for sondering.
+  - Prøvehull A i hjørnet mot Fjordgata og Fjordgata 28 (akse G/9), for de urørte lagene og foten av murene.
+  - Prøvehull B i karet, to til tre meter innenfor natursteinsmuren, helst under åpningen i dekket.
+  - Sondering 1 i prøvehull B, så tidlig som mulig.
+  - Sondering 2 i landkaret ved kanalkanten.
+- **Hvorfor to prøvehull:** det er mest igjen å grave innerst mot Fjordgata, og der avgjøres det om gulvet må heves. Hullet ved muren er det Riksantikvaren muligens vil ha, og det er startpunktet for sonderingen.
+- **Hvorfor landkaret er med fra starten:** den kritiske glideflaten går under muren og landkaret og ut i kanalen, og dybden på fyllet ved kanalkanten avgjør kantbjelken. Ett punkt viser heller ikke om lagene faller mot kanalen.
+- **Til forslaget:** forboringen går gjennom masser ingen har sett, under bunnen av prøvehullet. Det må sies rett ut, med diameter og dybde, og med tilbud om kjerneprøve som NIKU logger.
+- **Åpent:** hvor åpningen i dekket ligger (Kristian), hva riggen veier og hvordan den holdes nede, og hvilke prøver og målere geoteknikeren vil ha. Prøver av leira trengs trolig for å avgjøre om den er kvikk.
+- **Kontroll (nivå 2):** én reviewer i rollen geotekniker og én checker for fakta.
+  - Reviewer, runde 1: fire vesentlige funn, alle tatt inn. Landkaret kan ikke vente på resultatet fra karet. Forboringen går gjennom usette masser. Prøver og poretrykksmålere manglet. Mothold for riggen manglet.
+  - Reviewer, runde 2: ingen vesentlige funn, tre småting tatt inn.
+  - Checker: ingen vesentlige funn, fire småting tatt inn (gjengivelsen av befaringen, åpningen i dekket og sammenligningen med Kjøpmannsgata).
+  - Vurderingene fra revieweren om prøver, poretrykk, utvasking ved muren og mothold er faglige vurderinger uten kilde. De er merket slik i notatet, og geoteknikeren må bekrefte dem.
+
+**Agenter:** 1 reviewer, 1 checker. Hovedsesjonen skrev notatet selv. Vesentlige funn: 4 tatt inn, 0 avvist. Runder: 2. Ingen worktrees igjen.
 
 ---
 
-### T197.75 `[ ]` Kan prøvehullet gi kunnskap om arkeologien? (research)
+### T197.75 `[x]` Kan prøvehullet gi kunnskap om arkeologien? (research)
 
 **Spørsmål:** kan prøvehullet eller boringen brukes til mer enn geotekniske undersøkelser? Kan vi lære noe om arkeologien, og hvordan?
 
@@ -9506,11 +6610,32 @@ Tallene leses fra beregningsfilene. **Estimat:** 20–30 min. **Tidsbruk:** 10:5
 
 **Estimat:** 20–30 min.
 
-**Status:** ikke startet. Opprettet 2026-12-15 på bestilling fra byggherren.
+**Status:** ferdig 2026-12-18. Opprettet 2026-12-15 på bestilling fra byggherren.
 
 **Kobling:** T197.74 (plasseringen), T197.41 (prøvehullet), T197.45 (trykksonderingen), T153 (dispensasjonssøknaden), T197.76 (forslaget).
 
-**Berørte filer:** `prosjektering/kjeller/` (notat), `prosjektering/kjeller/kilder.md`
+**Berørte filer:** `prosjektering/kjeller/notat_arkeologi_provehull.md` (ny), `prosjektering/kjeller/kilder.md` (K144–K154), `prosjektering/kjeller/README.md`, `bakgrunn/lovverk/kulturminneloven_10_utgifter_gransking.md` (ny), `bakgrunn/lovverk/kulturminneloven_11_vedlikehold_gransking.md` (ny), `saker/kjeller-ra/OVERSIKT.md`
+
+**Tidsbruk:** ca. 12 minutter etter klokka, 10:12–10:25 (2026-12-18). Omtrent 8 av minuttene var venting på søkeagentene og kontrollen. Ingen avbrudd.
+
+**Løsning (2026-12-18):** funnene, anbefalingen og spørsmålene til Riksantikvaren står i `prosjektering/kjeller/notat_arkeologi_provehull.md`.
+
+- **Svaret er ja.** Riksantikvarens veileder for middelalderbyene sier at en avklarende arkeologisk undersøkelse kan kombineres med geotekniske grunnboringer (K144).
+- **Det viktigste prøvehullet kan vise,** er koten til toppen av de urørte lagene. Den avgjør om kjelleren kan graves til planlagt dybde, eller om gulvet må heves i en del av arealet.
+- **Arkeologisk verdi krever arkeolog.** Prosjektet graver bare i det unge fyllet, stanser ved toppen av de urørte lagene og dokumenterer. Bevaringstilstanden vurderes av arkeolog (K146).
+- **Trykksonderingen gir ingen prøver** og lite arkeologi (K153). Forboringen gjennom fyllet kan gi mer hvis den tas som kjerneprøve med arkeolog til stede.
+- **Omfanget kan reduseres:** veilederne beskriver justering av tiltaket og grunnere graving (K144, K145), og vedtaket for Kjøpmannsgata 53–55 viser en brygge der arkeologisk undersøkelse ikke ble krevd (K148). Ingen kilde lover det.
+- **Vann:** miljøovervåking kan bli vilkår i dispensasjonen (K144, K146). Den kostnaden er ikke med i noen kalkyle.
+- **Ikke funnet:** beløp eller timesats for en liten sak, rapporter der geotekniske boringer i Trondheim er fulgt av arkeolog, og kilder om utfyllingen ved Fjordgata 30. Standarden for overvåking av kulturlag er ikke lest. Om prøvehull og trykksondering krever eget vedtak, må Riksantikvaren svare på.
+- **Lovtekst:** kulturminneloven §§ 10 og 11 er lastet ned ordrett til `bakgrunn/lovverk/` (K154).
+- **Byggherrens strategi** om å stanse ved funn og heve gulvet innerst mot Fjordgata (sagt i samtale 2026-12-18) er nevnt i notatet. Den er ikke ført som beslutning i `avklaringer.md`.
+- **Kontroll (nivå 1):** én kontrollagent sjekket sitatene og påstandene mot kildene.
+  - Vesentlig funn, tatt inn: sitatet om «2 - 3 meter oppfylt masse og kulturlag» i K133 gjelder bryggerekken ved Kjøpmannsgata, ikke Fjordgata. For Fjordgata beskriver rapporten sand og fyllmasser og nevner ikke kulturlag.
+  - Sju mindre funn i to runder, alle tatt inn (formuleringer som sa mer enn kilden, og kildehenvisninger).
+  - Ikke kontrollert mot selve kilden: K147, K151, K152 og K153.
+- **Sidefunn, ikke rettet:** antakelsen om silt og leire fra ca. kote 0 til −3 (AN65) bygger på det samme avsnittet i K133, som gjelder bryggerekken ved Kjøpmannsgata. Avsnittene om Fjordgata oppgir ikke dybden til silt eller leire. Trykksonderingen avgjør uansett.
+
+**Agenter:** 2 søkeagenter (Sonnet), 1 worker, 1 checker. Vesentlige funn: 1 tatt inn, 0 avvist. Runder: 2. Ingen worktrees igjen.
 
 ---
 
@@ -9545,9 +6670,33 @@ Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbe
 
 **Berørte filer:** `scripts/kjeller_graveplan.py` eller nytt script, `prosjektering/kjeller/tegninger/`, `prosjektering/kjeller/tegninger/tegningsliste.md`
 
+**Merknad 2026-12-18 (forslaget er sendt, og det finnes arbeidsskisser):** prosjektleder sendte forslaget til Riksantikvaren 18.12.2026. Siste utkast står i `leveranser/2026-12-18_epost_ra_forslag_graving.md`, og teksten som ble sendt, kan avvike fra det. Tegningene i denne oppgaven er ikke laget. Det ble bare laget arbeidsskisser, og de er ikke sett rendret.
+
+- **Bestemt av prosjektleder:**
+  - Tre prøvehull graves for hånd som grøfter på skrå. De er ca. 2 m lange, ca. 1,2 m brede øverst og ca. 0,8 m brede nederst, og bunnen faller ca. 45° mot Fjordgata.
+  - Hull 1 ligger på midten. Hull 2 ligger ett stolpefelt lenger vest og én rad lenger nord.
+  - Hull 3 er hullet i hjørnet mot Fjordgata 28, som er ca. 0,3 m dypt. Der ble det møtt stein. Steinen kappes, og hullet utvides til ca. 1,2 m øverst.
+  - Ca. 20 cm masse fjernes over hele grunnen i kjelleren. Det avklarer hvilket område «20 cm» gjaldt (oppfølgingspunkt 02 i referatet fra befaringen). Begrunnelsen er ikke oppgitt.
+  - Dette avviker fra anbefalingen i `prosjektering/kjeller/notat_plassering_provehull.md`, som har ett prøvehull i hjørnet og ett nær natursteinsmuren.
+- **Arbeidsskisser (i git):** `prosjektering/kjeller/skisser/provehull_plan.svg` og `provehull_snitt.svg`, laget med `uv run scripts/kjeller_provehull_skisse.py`. Planen er tegnet på en kopi av stolpeplanen fra naboprosjektet 3dscan (`skisser/grunnlag/stolpeplan_3dscan.svg`, kopiert 18.12.2026). Vannrette mål følger laserskanningen (K-102-rammen), og kotene hentes fra `graveplan_grunnlag.json`.
+- **Antatt i skissene, ikke bekreftet:**
+  - Hull 1 er tegnet inntil sørveggen mellom kolonnelinje D og E, og hull 2 mellom C og D. Bildene med lista kan tyde på at hullene ligger lenger øst, ved kolonne E–F.
+  - Det er ikke avgjort om muren på bildene med lista er sørveggen eller natursteinsmuren. Er det natursteinsmuren, ligger hull 1 og hull 2 feil i skissene og i utkastet.
+  - Hullet med rigg er tegnet ca. 3 m sør for natursteinsmuren, mellom kolonnelinje D og E. Stedet er ikke avklart.
+- **Funn som må avklares før tegningene lages** (sørveggen og gravingen ved muren står også som åpne punkter i `prosjektering/kjeller/avklaringer.md`):
+  - Med 45° over 2 m ender hull 1 og hull 3 på ca. +0,1 og hull 2 på ca. −0,4. Det er 0,7 m og 1,25 m under planlagt bunn (+0,85, plata som såle), og under middel høyvann. Plasseringsnotatet sier at prøvehullet stanser ved planlagt bunn eller ved toppen av de urørte lagene. **Avgjort 2026-12-19 (S42):** hullene graves ikke dypere enn planlagt bunn. Snittskissen er rettet samme dag, slik at bunnen faller på skrå til planlagt bunn og er flat derfra. Skissen som fulgte e-posten 18.12, viste hullene dypere.
+  - Sørveggen i kjelleren har innsiden på v 1,30 i laserskanningen og v 0,45 i `graveplan_grunnlag.json`. Forskjellen er ikke undersøkt, og den kan påvirke gravevolumet.
+  - Prosjektleder trodde at det ikke gjenstår graving ved natursteinsmuren. Grunnlaget sier ca. 0,75 m (AN22, anslått fra statusmøtet 24.11.2026, ikke målt). Kristian eller Ole Morten kan avklare det med et mål fra taket.
+- **Bildene fra 14.12.2026:** 48 mobilbilder ligger i `temp/bilder/`. Lenker til dem som er brukt, står i leveransen.
+  - Den hvite lista på bakken markerer foreslåtte hull (`20261214_134437`, `20261214_134454` og `20261214_134635`).
+  - Steinene som er tatt ut, ligger ifølge prosjektleder ca. ved rad 7–8, kolonne E–F (`20261214_115328` og `20261214_134635`). Stedet er ikke målt.
+  - `20261214_115137` kan være hullet i hjørnet. Det er ikke bekreftet.
+  - Ingen av bildene viser tommestokk, selv om referatet sier at det ble tatt bilder med tommestokk.
+  - Tre bilder fra kl. 12:54–12:55 viser befaringsfølget med gjenkjennelige ansikter.
+
 ---
 
-### T197.77 `[~]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
+### T197.77 `[x]` Tegning av prosjektets forståelse av trapperommet, til kommentar fra byggherren
 
 **Bakgrunn:** grunnlaget (V-04, AN54) har hatt hele trapperommet på +1,70. Det viste seg å være feil, og det ble oppdaget først etter beregning og skisser (fundamenteringen av trappegangen, T197.70). Byggherren kan ikke omsette tall i chatten til tekniske tegninger i hodet. Miskommunikasjon om geometri kan derfor føre til alvorlige regnefeil. **Arbeidsmåte (byggherren 2026-12-15):** prosjektet tegner hvordan det forstår geometrien, og stiller spørsmål ved å be byggherren kommentere tegningen. Det regnes ikke før tegningen er bekreftet.
 
@@ -9584,13 +6733,19 @@ Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbe
 
 **Revidert 2026-12-15 (byggherren: hulrom bak trappa slipper inn vann ved springflo):** under platået og under den nedre trappa skal det være massiv betong fra karplata og opp, som en del av karet (byggherren). Snittene er rettet. **Nytt spørsmål ?1 på arket**, som tegningene ikke svarer på: platået (+3,0) ligger under dimensjonerende vannstand (+3,20), og inngangsrommet har dør til brygga på samme nivå. Hvor er karet tett til +3,20: terskel eller flomdør i døra mellom platået og inngangsrommet, i døra mot brygga, eller noe annet? **Merk til beregningen:** betongen under platået gjør den nordlige delen tung (anslagsvis 5,26 × 1,96 × 2,0 m, ca. 20 m³, ikke regnet). Det kommer i fundamenteringen av trappegangen. **Tidsbruk:** 14:52–14:54 (klokkeslett fra `date`).
 
+**Bekreftet av byggherren 2026-12-19:** arket er korrekt slik det står etter siste revisjon 15.12 (den sørlige delen på +1,70 i hele bredden, platået og inngangsrommet på +3,0, massiv betong under platået og den nedre trappa). **Svar på ?1:** karet gjøres tett til +3,20 med flomskott eller flomdør i døra mellom platået og inngangsrommet (prosjektets anbefaling, godtatt av byggherren). Inngangsrommet blir stående utenfor karet. Svarene føres i `prosjektering/kjeller/avklaringer.md` sammen med fundamenteringen av trappegangen, som nå kan regnes.
+
+**Løst 2026-12-20.** Byggherren har bekreftet arket og svart på det siste spørsmålet på tegningen. Svarene er ført i `prosjektering/kjeller/avklaringer.md` som S43 (geometrien) og S44 (karet tett til +3,20 med flomskott eller flomdør mellom platået og inngangsrommet), og AN54 og AN55 er rettet etter dem. Grunnlaget og beregningene er rettet i fundamenteringen av trappegangen. De tre skissene fra 2026-12-15 med feil geometri (`trappegang_iso`, `trappegang_riss`, `trappegang_problem`) er tatt ut av `scripts/build_figures.py`. Filene ligger igjen i `prosjektering/kjeller/beregninger/` og er foreldet.
+
+**Tidsbruk:** arket 2026-12-15 11:53–11:56, 14:41–14:43, 14:47–14:48 og 14:52–14:54, ca. 8 min mot estimert 25–35 min. Føringen av svarene 2026-12-19 er gjort sammen med fundamenteringen av trappegangen.
+
 **Kobling:** T197.70 (fundamenteringen av trappegangen), T197.06 (tegningene, K-308).
 
 **Berørte filer:** nytt script i `scripts/`, ark i `prosjektering/kjeller/beregninger/` (ikke i git), `scripts/build_figures.py`
 
 ---
 
-### T197.78 `[ ]` Loggføre bildene av fundamentene i rad 5 fra 14.12
+### T197.78 `[x]` Loggføre bildene av fundamentene i rad 5 fra 14.12
 
 **Mål:** Vurdere de fem bildene av rad 5 og loggføre at det står fundamenter på denne raden, så prosjektet vet hvilke bilder det er snakk om og kan vise til dem.
 
@@ -9625,11 +6780,38 @@ Lages i samme stil som graveplanen (K-400–K-402), med de samme kotene og forbe
 
 **Estimat:** 3–5 min.
 
-**Status:** ikke startet. Opprettet 2026-12-17 på bestilling fra byggherren, og avgrenset samme dag til vurdering og loggføring.
+**Tidsbruk:** ca. 4 min (17:01–17:05 den 2026-12-18, målt med `date`).
+
+**Status:** løst 2026-12-18. Byggherren har samme dag bekreftet at det femte bildet viser et femte fundament. Opprettet 2026-12-17 på bestilling fra byggherren, og avgrenset samme dag til vurdering og loggføring.
 
 **Kobling:** T197.63 (Kristians mål), T197.43 (søyle-ID og bildene fra Kristian), T197.79 (bildene av bakken, samme runde).
 
-**Berørte filer:** `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md` (AN80)
+**Berørte filer:** `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md` (AN80), `prosjektering/kjeller/avklaringer.md` (S41), `prosjektering/kjeller/README.md`
+
+**Løsning (2026-12-18):** De fem bildene fra 14.12 er sammenholdt med Kristians åtte bilder av 5-1 til 5-4 fra 06.12. Fire av dem viser de samme fundamentene som Kristian målte. Det femte bildet er usikkert.
+
+| Kopi i `processed/` | Fundament | Fundament på bildet? | Felles kjennetegn med Kristians bilder |
+|---|---|---|---|
+| `20261214_115635` | 5-1 | ja | trepinne på plata, store løse steiner og teglbiter rundt (`20261206_104359`, `_104405`) |
+| `20261214_115640` | 5-2 | ja | flat rødlig stein på plata (`_104414`, `_104420`) |
+| `20261214_115648` | 5-3 | trolig, bare en rett kant ses | stor stein, rød teglbit og nedre kant (`_104443`, `_104449`) |
+| `20261214_115654` | 5-4 | ja | rørende med tape ved hjørnet, lys treflis og ledning (`_104500`, `_104506`) |
+| `20261214_115701` | 5-5, prosjektets nummer | usikkert | ingen. Firkantet flate med rette kanter, dekket av aske og sagflis, inntil en natursteinsmur. Materialet ses ikke |
+
+Rekkefølgen i opptaket 14.12 er den samme som Kristians. Kristians opplysning om fire fundamenter står uendret. 5-5 er ført som prosjektets egen observasjon. Om det er et femte fundament, må avklares med byggherren.
+
+- `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md`: ny seksjon «Byggherrens bilder av rekke 5, 14.12.2026» med tabell per fundament (kopi, original, vurdering, hva som ses, felles kjennetegn). Under «Åpent» står nå også spørsmålet om 5-5.
+- `prosjektering/kjeller/kilder.md`: ny kilde K156 (byggherrens bilder, 14.12.2026, med filnavn på originaler og kopier) etter K155 i oversikten.
+- `prosjektering/kjeller/antakelser.md`: AN80, statuskolonnen viser til bildene (K138, K156) og bildelista, og har en merknad om at byggherren mener det er fem, med 5-5 som ikke avklart. Tallene er uendret.
+- `prosjektering/kjeller/README.md`: kildespennet er oppdatert til K1–K156.
+
+**Avklart med byggherren (2026-12-18, etter vurderingen over):** Flata på det femte bildet er et femte fundament av samme type som de fire andre. Det står altså fem fundamenter i rekke 5. Svaret er ført som S41 i `prosjektering/kjeller/avklaringer.md`, og bildelista, K156 og AN80 er rettet fra «usikkert, ikke avklart» til bekreftet. Vurderingen ut fra bildet alene står fortsatt som usikker. Det femte fundamentet er ikke målt. Byggherren opplyste samtidig at plasseringen av fundamentene er bestemt i `../3dscan`. Den er ikke hentet inn her, siden plassering ikke er del av oppgaven.
+
+**Kontroll (nivå 1):** Én Sonnet-agent paret de fem bildene med Kristians åtte uten å kjenne koblingen eller bildelista. Den kom til samme fire par (to «sikker», to «trolig»), fant ingen match for det femte bildet og vurderte det som usikkert om det viser et fundament. Ingen avvik fra løsningen.
+
+**Ikke gjort:** høyder, plassering, mengder og beregninger. Bilde 5 er ikke sett i full oppløsning (beskjæring ble forsøkt, men bildebiblioteket var ikke installert).
+
+**Agenter:** 1 implementer, 1 checker. Vesentlige funn: 0. Runder: 1. Ingen worktrees igjen.
 
 ---
 
@@ -9705,6 +6887,533 @@ De fem neste bildene (`_115634` – `_115700`) er fundamentene i rad 5 og hører
 **Kobling:** Avhenger av T197.78 (fundamentene i rad 5). Leverer til T197.74 (plasseringen av prøvehullet), T197.76 (snittene til forslaget til Riksantikvaren) og T197.22 (oppstempling og rekkefølge). Bygger på T197.42 (bildene fra gravingen) og T154 (befaringen).
 
 **Berørte filer:** nytt notat `prosjektering/kjeller/notat_bilder_grunn.md`, `prosjektering/kjeller/README.md`, `prosjektering/kjeller/kilder.md` (bildene som ny kilde), `prosjektering/kjeller/antakelser.md` (AN22, AN23)
+
+---
+
+### T197.80 `[x]` Understøpingen av sydveggen i fasen der bermen tas bort
+
+**Mål:** Regne fasen der bermen foran sydveggen graves bort i lengder mens platestripen og de første tennene støpes, og velge tiltaket som holder foten av understøpingen i den fasen.
+
+**Bakgrunn:** Understøpingen av sydveggen står ikke alene mot gropa. Til plata er støpt inntil, holdes foten av en berm. Kontrollen 2026-12-19 fant at fasen der bermen tas bort, ikke er regnet: uten berm er utnyttelsen ved foten 2,29, bermen er ca. 5,1 m bred i bunnen og dekker de første to–tre tennene, og den skal graves bort i lengder på ca. 3 m mens tanngrøftene graves til +0,35 i tidevannsvinduer. Tiltakene står i dag som alternativer uten valg (stivere ved foten fra ferdig støpt plate, kortere lengder, stripestøp på tvers).
+
+**Avklart med brukeren:** prosjektet regner alt selv og overlater ikke åpne punkter til andre (2026-12-19). Det samme gjelder om langveggene er holdt i toppen av jernstagene: det regnes som følsomhet med jordtrykk i hvile.
+
+**Les:** `prosjektering/kjeller/notat_natursteinsmur.md` (avsnittene «Understøpingen av sydveggen og langveggene» og «Åpne punkter etter kontrollen»), `scripts/kjeller_understoping.py` med `beregninger/understoping.json`, `beskrivelse/G-02_midlertidig_sikring.md`.
+
+**Ferdig når:** fasen er regnet for hvert alternativ, ett tiltak er valgt og ført i notatet, G-02, mengdene og K-305, bermen langs langveggene er regnet med jordtrykk i hvile, og de åpne punktene er lukket eller erstattet med det som faktisk gjenstår.
+
+**Kontroll:** nivå 2, felles med de tre andre beregningene fra samme omgang (én reviewer som RIB og to checkere).
+
+**Estimat:** 20–30 min, pluss felles kontroll.
+
+**Løst 2026-12-19, revidert 2026-12-20 etter to kontroller.**
+
+Fasen der bermen foran sydveggen tas bort, holder med stivere i platas nivå mot plata og korte lengder, én av fem om gangen. Stripene langs langveggene støpes først. Det trengs ikke spunt, jetinjeksjon eller mer graving under vann. Tallene står i `prosjektering/kjeller/notat_natursteinsmur.md`, avsnittene «Fasen der bermen tas bort» og «Alternativer og valg», og i `beregninger/understoping_resultat.json` (`bermfase_sydvegg` med `midterste_plate`, og `langvegger_holdt_i_toppen`).
+
+**Kontrollene fant og fikk rettet:**
+- *Runde 1:*
+  - Lastveien for stiverne inn i plata er regnet.
+  - Bæreevnen i den åpne lengden er regnet med loddrett last, og det er gått over til én av fem.
+  - Tennene støpes rett i grøftene.
+  - Teksten om tann 3 er rettet.
+- *Runde 2:*
+  - Stiverkraften (2 × 2,1 m × 123 kN/m = 519 kN) er sjekket mot én av fem.
+  - Skjøtene ved bermene er regnet om til ca. 122 m.
+  - Rekkefølgen i hjørnene er beskrevet.
+  - Alternativene er samlet under «Alternativer og valg».
+  - K-302 og K-305 er laget på nytt med dato 2026-12-20.
+  - Den gamle raden i beslutningsloggen er merket som erstattet.
+- *Følgen av glidningen (2026-12-20):* tennene og understøpingen går nå til +0,10, og fasen er regnet om med det.
+
+**Resultat (kort, kilden gjelder):**
+- **Uten tiltak** (bunn +0,10): reaksjonen ved foten er 2,20–2,70 ganger det som tas, med et underskudd på 43–61 kN/m. Bæreevnen er 0,94 med RIBs sett og opptil 2,68 med fyllsettene.
+- **Tiltakene som ikke holder:** stivere alene, kortere lengder alene, annenhver stripe på tvers, og én av fire, som har for liten margin.
+- **Valgt:**
+  - Stivere CHS 139,7 × 8 (S355), ca. 5,55 m, midt i plata (+1,35), én per meter vegg. Kraften er 102–123 kN, utnyttelse ≤ 0,32, og stiverne støpes inn.
+  - Lengder på ca. 2,1 m, én av fem, i fem runder. Buen er 1,82 m innenfor understøpingen (2,25 m), og naboene får høyst 0,89 med berm og 0,88 med plate.
+  - Toppkraften er 36–51 kN/m.
+- **Plata som tar stiverne:** den er 17,05 m bred, 229 m², med stripene langs langveggene støpt først. Med vann under plata på +1,71 gir stiverne alene 0,30, og stivere og skråstivere 0,81. Den midterste plata alene ville gitt 1,19.
+- **Rekkefølgen:**
+  1. Stripene langs langveggene: lengder på 1,4 m, én av fem, med stivere fra Fjordgata til ca. v 8.
+  2. I hjørnene tas den sørligste delen av stripene langs langveggene sammen med hjørnelengden foran sydveggen, som siste lengde.
+  3. Foran sydveggen: bermen ned i en lengde, stiverne settes, og grøftene til +0,10 graves og fylles med betong i samme lavvann. +0,10 er tørt 52–72 % av tiden med 0,2 m margin.
+  4. Platestripen støpes de neste dagene. Neste runde starter etter ca. 2 døgn.
+- **Langveggene holdt i toppen** (jordtrykk i hvile): bermen som trengs, er 0,65–0,70 m. Bermen i grunnlaget dekker det.
+- **Byggefasen:** regnet med 20 kPa (AN112).
+- **Mengdene:**
+  - Stivere: 17 stk. ved sydveggen og ca. 16 ved langveggene, ca. 3,7 t.
+  - Bermen er ca. 131 m³.
+  - Forbauingen er ca. 83 m².
+  - Skjøtene ved bermene er ca. 122 m, og T-01 er ca. 241 m.
+- **Glidningen:** bermfasen endrer den ikke.
+
+**Det som gjenstår, kan bare avklares ved å se eller måle:**
+- foten av murene (AN82, AN83)
+- tykkelsen på sydveggen (A10, AN87)
+- om etasjeskillet holder toppen av sydveggen (ellers skråstivere, som plata tåler)
+- fyllet (AN65, AN73), gjennom observasjonsmetoden
+- terrenget hos naboene (AN88)
+
+**Filer:**
+- `scripts/kjeller_understoping.py`
+- `beregninger/understoping.json` og `understoping_resultat.json`
+- `notat_natursteinsmur.md`: nytt avsnitt «Fasen der bermen tas bort», «Alternativer og valg» og hjørnene
+- `beskrivelse/G-02_midlertidig_sikring.md`, `beskrivelse/T-01_fuger_og_gjennomforinger.md`
+- `mengder.md` (G-02, T-01)
+- `scripts/kjeller_tegninger.py` (K-302, K-305), `tegninger/tegninger_grunnlag.json` (datoene), `tegninger/tegningsliste.md`
+- `antakelser.md` (AN100), `avklaringer.md`
+- K-302 og K-305 er laget på nytt.
+
+**Forbehold:**
+- Bunnen av understøpingen er +0,10 fra 2026-12-20 (tenner 0,75 m), ikke +0,35. Uten vekten av understøpingen er FSd mot glidning 1,00. Kontrollplanen for geoteknikk trenger derfor punkter om at hver seksjon når +0,10 med god kontakt, og om at hver lengde i bermfasen graves og støpes i ett tørt vindu. Planen i `bakgrunn/` er ikke endret.
+- Buemodellen og fordelingen n/(n−1) (AN89, AN100) er forenklinger. Én av fem gir over 10 % margin.
+- Hjørnelengden på ca. 1,5 m og bredden på stripene langs langveggene (ca. 2,75 m) er vurdert, ikke regnet.
+
+**Tidsbruk:** 2026-12-19 22:44–22:52 (beregningen), 2026-12-20 10:58–11:09 (rettingen etter kontrollen, sammen med trafikklasten) og 11:42–11:53 (regnet om med dypere tenner), ca. 30 min mot estimert 20–30 min. Klokkeslett fra `date`. De to siste bolkene er delt med trafikklasten fra Fjordgata og er ikke fordelt.
+
+**Agenter:** 1 implementer. Felles kontroll med de andre beregningene fra samme omgang, se fundamenteringen av trappegangen. Ingen worktrees igjen.
+
+**Kobling:** T197.23 (understøpingen), T197.65 (tennene mot glidning).
+
+**Berørte filer:** `scripts/kjeller_understoping.py`, `beregninger/understoping.json`, `notat_natursteinsmur.md`, `beskrivelse/G-02_midlertidig_sikring.md`, `mengder.md` (G-02), K-305
+
+---
+
+### T197.81 `[x]` Kantsonen i plata mot kanalen: lastvei, skjær og forankring
+
+**Mål:** Vise med egen beregning om den armerte kantsonen i plata mot kanalen kan holde kanalkanten, eller finne løsningen som gjør det, slik at konklusjonen ikke hviler på en modell som ikke er vist.
+
+**Bakgrunn:** Kanalkanten holder kravet 1,4 bare når plata hjelper til (1,43–1,50 med flyteledd i en kantsone på 8,5 m, 0,4 m tykk, Ø20 c140; 1,05–1,26 uten). Kontrollen 2026-12-19 fant at flyteleddet ikke er vist: glideflaten gir også skjærforskyvning i plata, som er sprøtt uten bøyler, forankringen (overslag 3,1–4,9 m mot 4,5 m) og endringen i kontakttrykket (70–175 kPa mot ca. 86 kPa) er ikke sjekket, og marginen er 0,03 ved dypest fyll.
+
+**Avklart med brukeren:** prosjektet regner dette selv (2026-12-19). Det som mangler, skal finnes og skaffes eller regnes med spenn.
+
+**Fremgangsmåte:** (1) plata regnes som stripe på fjærende grunn (bjelke på Winkler-fjærer, eget script) der grunnen under bruddlegemet faller bort og lasten fra legemet henger på plata: moment, skjær, forankringslengde og kontakttrykk bak. Fjærstivheten tas fra setningsparametrene i grunnlaget, med spenn. (2) skjærarmering (bøyler) dimensjoneres så bruddet blir seigt. (3) stabiliteten kjøres med motstanden plata faktisk kan gi. (4) holder det ikke med margin større enn usikkerheten, velges en løsning som gjør det (lengre eller tykkere kantsone, lasten trukket inn, dypere kantbjelke), og graving under vann føres. (5) lasten fra trappegangen tas fra fundamenteringen av trappegangen, som regnes først.
+
+**Stopp og spør:** krever løsningen spunt, peler eller vesentlig mer graving under vann enn ca. 22 m³, legges alternativene fram for byggherren.
+
+**Ferdig når:** lastveien er regnet og ført i `notat_fundamenter_kanal.md`, F-02, mengdene og K-303 er rettet, AN93 er oppdatert, og det åpne punktet er lukket eller erstattet med det som faktisk gjenstår (trykksonderingen).
+
+**Kontroll:** nivå 2, felles med de tre andre beregningene fra samme omgang.
+
+**Estimat:** 60–90 min, pluss felles kontroll. Beregningen av kantbjelken tok tre ganger estimatet.
+
+**Løst 2026-12-20.** Tallene, alternativene og valget står i `prosjektering/kjeller/notat_fundamenter_kanal.md`, i avsnittet «Kanalkanten: kantbjelke, plastring og peler». Tallene er regnet i `beregninger/kantsone_resultat.json` med `scripts/kjeller_kantsone.py --stability`.
+
+**Kontrollen** gikk i flere runder.
+
+- **Første runde:** kantsonen med flyteledd hadde ingen lastvei, tallene for glideflaten i slammet var uklare, og det var følgefeil. Kantsonen er forkastet etter beregning på fjærende grunn.
+- **Andre runde (RIB):**
+  - Pelene tok lasten bort helt i stabiliteten. Nå regnes lasten langs skaftet.
+  - Pelene er dimensjonert for hver leire, med negativ friksjon.
+  - Pelene står under nordenden av trapperommet, og fugen er regnet på nytt.
+  - Kravet var brukt ulikt for kanten og for de dype glideflatene. Det står nå rett ut.
+
+**Resultat:**
+
+- **Kantsonen i plata holder ikke kanten.** Regnet som stripe på fjærende grunn (k 275–10 000 kN/m³) bærer den bare 22, 8 og 3,6 kPa av 50,5 kPa tilbake fra et bruddlegeme 1, 2 og 3 m fra kanten. Grunnen bak er for bløt.
+- **Før og etter**, middels leire, for fyll −0,5 / −1,5 / −3,0:
+
+| Tilstand | Fyll −0,5 | Fyll −1,5 | Fyll −3,0 |
+|---|---|---|---|
+| I dag, faktisk last | 1,18 | 1,14 | 1,14 |
+| I dag, med samme lagerlast som etter | 0,96 | 0,92 | 0,92 |
+| Etter, kantbjelke og plastring, Eurokode-last | 1,32 | 1,16 | 1,06 |
+| **Etter, med pelene (valgt), lokalt** | **1,95** | **1,81** | **1,64** |
+| Etter, med pelene, dype glideflater fra muren | 1,43 | 1,41 | 1,36 |
+
+  Med bløt leire er kanten 1,42–1,51 med pelene, og de dype glideflatene 0,77–0,78. Prosjektet gjør kanten bedre enn i dag, også uten pelene.
+- **Kravet:** NVE veileder 1/2019 (K169), «Fcu ≥ 1,40*fs og Fcφ ≥ 1,25», gjelder sprøbruddmateriale. Det er ikke påvist her. 1,4 er brukt som nivå for nye laster (AN92).
+- **Ikke likt for kanten og de dype glideflatene:** planen når ikke 1,4 for de dype glideflatene med middels leire (under karet 1,17–1,45, fra muren 1,36–1,43).
+  - Tiltak som løser det globale, løser også kanten. Med faktisk lagerlast er glideflatene under karet 1,40–1,83, og kanten uten peler 1,21–1,78. Motfylling og jordforbedring er ikke regnet for de dype glideflatene, fordi data mangler.
+  - Pelene er valgt som prisgrunnlag, og valget låses etter trykksonderingen.
+- **Valgt:** kantbjelke 0,5 × 1,0 m (underkant ca. −1,18), plastring 1,5 m og **60 stålrør Ø273×10, ca. 16,8 m (ca. 1 010 pelemeter), presset ned** under plata de siste 4 m, i fire rader.
+  - Dimensjonerende last ca. 5 800 kN. Hver pel har R_d 134 kN, og negativ friksjon er ca. 37 kN.
+  - Med bløt leire trengs 148 peler med spiss −16,5, eller 60 peler med spiss −22,5. Med fast leire trengs 38.
+  - Blokkbrudd er ikke styrende (0,14–0,35).
+  - Sideveis last fra fyllet tåles. Leire som strømmer forbi (AN126), regnes når su-profilen fra trykksonderingen foreligger, med p-y-kurver for bløt leire (Matlock), innspent pelehode og 9 su D som øvre grense.
+  - Plata over pelene er 0,3 m, og den flyter ved overgangen ved v 28,2 med 0,01–0,02 rad rotasjon.
+- **Trapperommet:**
+  - Å flytte pelene ut av kassen holder ikke (FS 1,29 i snitt A og 1,12–1,13 gjennom trapperommet, middels leire, varianten «b3» i `kantsone_resultat.json`), og hele kassen på peler gir 40–170 mm sprang til leira er målt.
+  - Kassen står derfor delvis på pelene og roterer om dem (AN125). Fugen blir 84 mm uten og 60 mm med 35 mm forhåndsforskyvning (utnyttelse 0,92). Før var det 59 og 37 mm med 25 mm.
+  - FM 500 holder ikke lenger, uansett målt M. Spranget ved døra blir 54 mm etter ett år, og gulvet ved døra blir justerbart.
+  - Kassen heller 1/55, 1/95 og 1/133 med M 2 / 3,5 / 5 MPa (ψ2), og toppen av veggene flytter seg 56, 33 og 23 mm vannrett. Regnet etter den avsluttende kontrollen, ikke kontrollert i egen runde.
+  - Alternativene (a) kassen fri fra pelene, (b) lettfylling gjennom trapperommet og (c) hele kassen på peler med karet står i `notat_heis.md`. Dagens løsning er dimensjonering for verste tilfelle.
+- **Graving under vann:** ca. 22 m³, **ca. 12 m³ mer enn de ca. 10 m³** i søknaden. Pelene gir ingen graving, men går gjennom urørte masser. Det må med til Riksantikvaren.
+- **Beslutningstabell (i notatet):**
+  - fyll grunnere enn −0,5 og fast leire: pelene sløyfes (1,89)
+  - fyll til −1,5 eller dypere: pelene
+  - bløt eller sprø leire: global stabilitet først
+- **Det som må måles:**
+  - to CPTU ved kanten til −20, med prøveserie og totalsondering
+  - én CPTU med prøveserie ved muren eller under karet (v ca. 17–22, ned mot −8)
+  - én CPTU med dissipasjonsforsøk ved trapperommet
+  - lodding av slammet foran kanten
+  - fri høyde i krypkjelleren og vibrasjonsgrenser
+
+**Vekt:** plata i landkaret er 1 209 kN i `egenvekt_etter.json`. Pelene er ikke ført som last i landkaret, fordi de bærer seg selv og lasten fra plata ned i grunnen (begrunnet i `beregninger.md` § 10). Lastkjeden er kjørt samlet 2026-12-20 kl. 12, og tallene er uendret.
+
+**Filer endret:**
+
+- scripts: `kjeller_kantsone.py`, `kjeller_skraaning.py` (pelelasten langs skaftet), `kjeller_trappegang.py` (kassen på pelene), `kjeller_tegninger.py` og `build_figures.py`
+- inndata og resultater i `prosjektering/kjeller/beregninger/`: `kantsone.json`, `kantsone_resultat.json`, `trappegang.json`, `trappegang_resultat.json`, `skraaning.json` og `egenvekt_etter.json`. `kanalkant_resultat.json` og `kanalkant_snitt` er fjernet.
+- notater og beregning: `notat_fundamenter_kanal.md`, `notat_glidning.md`, `notat_heis.md`, `notat_baereevne.md` og `beregninger/beregninger.md`
+- beskrivelse og mengder: F-02, V-04 og `mengder.md`
+- tegninger: K-303
+- registre: `antakelser.md` (AN93, AN109, AN120, nye AN125 og AN126), `avklaringer.md` og `kilder.md`
+- `README.md` i kjellermappa og `docs/referanse.md`
+
+**Antakelser:**
+
+- AN92 (kravet, med kilde), AN93, AN106, AN120 (pelene) og AN125 (kassen roterer om pelene) er aktive.
+- AN126 (negativ friksjon og sideveis last) er aktiv. Negativ friksjon er regnet, strømmende leire gjenstår.
+- AN109 er endret: forhåndsforskyvningen er 35 mm.
+
+**Forbehold:**
+
+- Leira, fyllet og slammet er ikke målt.
+- Pelene er et overslag.
+- Overgangen i plata ved v 28,2 er vurdert med et enkelt overslag. Armeringen i vangene E og F skal skannes, og skjær og moment ved overgangen kontrolleres med den.
+- Det er regnet i ett snitt, og i snittet gjennom trapperommet med trapperommet som en uendelig lang stripe.
+- Søyleposisjonene er ikke brukt.
+
+**Ikke gjort:**
+
+- `notat_plassering_provehull.md` er bare endret i raden om leira under trapperommet og i punktet om sondering 2 (fugetypen avgjøres ikke av målingen).
+- docx er ikke regenerert.
+
+**Arbeidsmåten ble endret underveis:** oppgaven ble opprettet med «Stopp og spør» hvis løsningen krevde peler eller spunt. Byggherren bestemte 2026-12-20 (S45 i `avklaringer.md`) at prosjektet velger selv og belyser alternativene i notatet. Pelene er derfor valgt av prosjektet som prisgrunnlag, og valget låses etter trykksonderingen.
+
+**Kontrollen:** to runder (2026-12-20 11:36 og 12:23), med én reviewer som RIG og to checkere. Runde 1 fant tre vesentlige funn (pelemodellen, pelene under trapperommet, og at kravet ikke brukes likt i planen), alle rettet. Den avsluttende runden lukket dem, bortsett fra følgene for trapperommet, som er ført i fundamenteringen av trappegangen.
+
+**Tidsbruk:** 2026-12-20 10:25–10:50 (stripen på fjærer), 10:53–11:08 (før og etter, kravet og alternativene), 11:42–12:05 (rettingen etter kontrollen) og 12:28–12:40 (siste tekstrunde), ca. 75 min mot estimert 60–90 min. I tillegg kjørte samme agent lastkjeden samlet for alle deloppgavene 11:18–11:35 og 12:06–12:22. Klokkeslett fra `date`.
+
+**Agenter:** 1 implementer. Felles kontroll med de andre beregningene fra samme omgang, se fundamenteringen av trappegangen. Ingen worktrees igjen.
+
+**Kobling:** T197.68 (kantbjelken), T197.70 (trappegangen gir lasten), T197.52 (global stabilitet), T197.45 (trykksonderingen).
+
+**Berørte filer:** nytt script og inndatafil i `beregninger/`, `scripts/kjeller_skraaning.py`, `notat_fundamenter_kanal.md`, `notat_glidning.md`, `beskrivelse/` (F-02), `mengder.md`, K-303, `antakelser.md` (AN91–AN93)
+
+---
+
+### T197.82 `[x]` Deleveggene som ballast: hva det innebærer, og hva som skal til for å slippe
+
+**Mål:** Gi byggherren et grunnlag for å velge mellom deleveggene som permanent ballast og en løsning der veggtypen kan velges fritt, med mengder for hvert alternativ.
+
+**Bakgrunn:** Deleveggene bærer ikke og avstiver ikke, bortsett fra veggene rundt heisen. Men ca. 456 kN av vekten deres trengs for at karet ikke skal gli ved vannstand +3,20 (margin 306 kN). Grunnlaget har derfor betong 250 mm i alle veggene, merket som ballast som ikke kan fjernes. Byggherren kan ikke ta stilling til dette uten å se hva det betyr og hva alternativene koster.
+
+**Fremgangsmåte:** regn hva som skal til for at glidningen holder kravet uten vekten av deleveggene (bortsett fra heisveggene), for hvert av disse: tykkere plate eller påstøp, dypere eller flere tenner, dypere understøping av sydveggen som nøkkel, og vekt et annet sted i karet. For hvert alternativ: mengder (betong, graving, graving under vann), virkning på oppdrift og takhøyde, og hva det betyr for senere ombygging. Skriv en kort sammenligning i klart språk til byggherren.
+
+**Stopp og spør:** valget mellom alternativene er byggherrens. Grunnlaget endres ikke før valget er tatt.
+
+**Ferdig når:** alternativene er regnet med script, sammenligningen står i `notat_fundamentering.md` og V-03, og spørsmålet til byggherren er stilt i chatten med anbefaling.
+
+**Kontroll:** nivå 2, felles med de tre andre beregningene fra samme omgang.
+
+**Estimat:** 20–30 min, pluss felles kontroll.
+
+**Løsning (2026-12-20):** alle deleveggene er betong, 250 mm. Vektveggene (43,5 m, 121,9 m², 762 kN) er permanent ballast, skravert på K-100 og merket i FDV. Prosjektet har tatt valget selv (S45). Alternativene, konsekvensene og begrunnelsen står i `notat_fundamentering.md`, avsnittet «Alternativer og valg». Tallene står i `beregninger/delevegger_resultat.json`, under `vekt` og `alternativer_uten_ballast`.
+
+- **Glidningen ved +3,20** (10,5 kPa, γQ 1,3, tennene og understøpingen til +0,10) med alle veggene: FS 1,70 og FSd 1,08. Marginen er ca. 404 kN, ca. 65 m² vegg. Ca. 358 kN av vektveggene må stå.
+- **Opsjon:** endeveggene som lettvegger (276 kN) holder: FS 1,61 og FSd 1,03, med ca. 128 kN margin. Opsjonen forutsetter at de andre vektveggene står som ballast.
+- **Hovedalternativet:** plata støpes 5 cm tykkere oppover, i ett med plata. Da trengs 0,041 m, plata blir 0,75 m og gulvet +1,75. Det gir ca. 17 m³ betong og ca. 3 500 kg armering, uten mer graving, med ca. 76 kN margin. Veggtypen blir fri.
+  - Takhøyden under bjelkene blir ca. 2,35 m.
+  - Det blir et fast sprang på ca. 5 cm ved døra til trapperommet, i tillegg til setningen der.
+  - Heisgruben og dørhøydene endres.
+  - Kotene i arkitektens tegninger, som rammetillatelsen bygger på, må endres.
+  - En påstøp i stedet kan fjernes og må da merkes i FDV, akkurat som veggene.
+- **Andre alternativer:**
+
+  | Alternativ | Hvor mye | Graving under vann | Merknad |
+  |---|---|---|---|
+  | Plata tykkere nedover | +0,11 m | 37 m³ | |
+  | Dypere tenner | +0,27 m, til ca. −0,17 | 23 m³ | Flere tenner hjelper ikke. |
+  | Dypere understøping | ca. 2,3 m | | Forkastet. |
+  | Vekt et annet sted | ca. 360 kN | | Like låst som veggene. |
+  | Reserveplasseringen med sju tenner til −0,15 | | | Holder ikke uten vektveggene (FSd 0,99), så den gir ikke fri veggtype. |
+
+- **Begrunnelse for valget:** ballastveggene krever ingen endring i resten av planen og ingen mer graving under vann. Betong oppfyller brannkravet (EI 60), og prosjektet har ingen enhetspriser.
+- **Hvis ψ0 er 1,0:** reserveplasseringen er løsningen for glidningen. Med alle veggene og 15 kPa er FS 1,61 og FSd 1,01, men marginen er bare 55 kN. Ca. 707 kN av vektveggene må da stå, og opsjonen faller bort. Valget står.
+
+**Kontrollen fant og er rettet:**
+- Ett tall for platetykkelsen: 5 cm, der 0,041 m trengs.
+- Hovedalternativet er en plate støpt i ett. Påstøpen er vist som variant med FDV-merking.
+- Konsekvensene for trapperommet, heisgruben og dørene er skrevet inn.
+- Opsjonen er sjekket mot marginen.
+- Følgen av ψ0 = 1,0 er beskrevet.
+- Avviket i tallsjekken (−23 og −24 kN) er borte etter ny kjøring. Marginen med lettvegger i endeveggene er 128 kN både i varianten og i oppsummeringen.
+- Tallene er rettet etter at glidningen ble endret 2026-12-20 (γQ 1,3, tennene til +0,10).
+
+**Gjort:**
+- `kjeller_delevegger.py` bruker den fastsatte trafikklasten (`dim_trafikk`) og den valgte plasseringen fra `delevegger.json`.
+- Søket bruker vekten som kan fjernes fra `sliding()`, og tykkelsen rundes opp til hele cm.
+- Reserveplasseringen og tilfellet med full trafikk (ψ0 = 1,0) er regnet.
+- K-100 er laget på nytt 2026-12-20. Tegnforklaringen har ingen tall.
+
+**Filer endret:**
+- `scripts/kjeller_delevegger.py`
+- `scripts/kjeller_tegninger.py` (tegnforklaringen)
+- `prosjektering/kjeller/beregninger/delevegger.json` og `delevegger_resultat.json`
+- `prosjektering/kjeller/notat_fundamentering.md` (avsnittet om deleveggene og «Alternativer og valg»)
+- `prosjektering/kjeller/beskrivelse/V-03_delevegger.md`
+- `prosjektering/kjeller/mengder.md` (bare tekst om deleveggene)
+- `prosjektering/kjeller/antakelser.md` (AN53, AN105)
+- `prosjektering/kjeller/avklaringer.md` (raden 2026-12-20 og merknad på raden 2026-12-19)
+- `prosjektering/kjeller/README.md`
+- `prosjektering/kjeller/tegninger/tegninger_grunnlag.json` (dato)
+- `prosjektering/kjeller/tegninger/tegningsliste.md`
+- `docs/referanse.md`
+
+**Antakelser:**
+- AN53 er aktiv, revidert 2026-12-20, med valget, opsjonen og tallene.
+- AN105 er aktiv, revidert 2026-12-20. Den gjelder bare påstøpvarianten.
+
+**Forbehold:**
+- Søyleposisjonene er ikke målt.
+- ψ0 er ikke kontrollert mot det nasjonale tillegget.
+- Marginene gjelder glidningen og vektene slik de er nå. Variantene regnes på nytt med `kjeller_delevegger.py`.
+- AN111 og V-04, som eies av en annen agent, nevner fortsatt gulv på +1,76 og 6 cm for alternativet. Det er nå +1,75 og 5 cm.
+
+**Arbeidsmåten ble endret underveis:** oppgaven ble opprettet med valget som byggherrens. Byggherren bestemte 2026-12-20 (S45 i `avklaringer.md`) at prosjektet velger selv og belyser alternativene i notatet. Punktet «Stopp og spør» over gjelder derfor ikke lenger. Fakta til valget (takhøyde og gulvnivå i tegninger og rammetillatelse, TEK17 § 12-7, brannkonseptet, innbrudd, priser og senere ombygging) ble hentet av en egen agent, og er brukt i «Alternativer og valg».
+
+**Tidsbruk:** 2026-12-19 23:05–23:09 (alternativene), 2026-12-20 11:09–11:17 (valget og ny trafikklast) og 11:53–11:56 (dypere tenner), ca. 15 min mot estimert 20–30 min. Faktainnhentingen tok ca. 2 min. Klokkeslett fra `date`.
+
+**Agenter:** 1 implementer og 1 worker. Felles kontroll med de andre beregningene fra samme omgang, se fundamenteringen av trappegangen. Ingen worktrees igjen.
+
+**Kobling:** T197.24 (deleveggene), T197.65 (glidningen).
+
+**Berørte filer:** `scripts/kjeller_delevegger.py`, `beregninger/delevegger.json`, `notat_fundamentering.md`, `beskrivelse/V-03_delevegger.md`
+
+---
+
+### T197.83 `[x]` Trafikklasten fra Fjordgata på sydveggen: 10 eller 20 kPa
+
+**Mål:** Fastsette med kilde hvilken trafikklast fra Fjordgata som skal regnes mot sydveggen og karet, og samtidig med hvilken vannstand, og regne glidningen med den.
+
+**Bakgrunn:** Glidningen av karet holder kravet med 10 kPa trafikk samtidig med vannstand +3,20 (FS 1,61, FSd 1,11). Med 20 kPa er FSd 0,84, og da må tennene være 1,0 m dype og understøpingen av sydveggen ned til ca. −0,15, under vann. Til nå har det stått som forbehold «hvis RIB krever 20 kPa». Kontrollen 2026-12-20 pekte på at valget mellom ballastvegger og tykkere plate ikke kan tas før lasten er fastsatt, fordi ingen av variantene holder med 20 kPa.
+
+**Avklart med brukeren:** prosjektet regner alt selv og skaffer det som trengs for å velge selv (2026-12-19 og 2026-12-20).
+
+**Fremgangsmåte:** (1) finn og last ned kilder for trafikklast på terreng bak støttekonstruksjoner og kjellervegger (vegvesenets håndbøker, Eurokode 1 del 2 med nasjonalt tillegg så langt den er tilgjengelig), og for hvilke laster som kombineres med ekstrem vannstand (kombinasjonsfaktorer). (2) beskriv Fjordgata ved sydveggen: avstand fra kjørebane til vegg, fortau, tungtrafikk og varelevering, fra det prosjektet har. (3) fastsett lasten og kombinasjonen med begrunnelse. (4) regn glidningen og understøpingen med den. (5) endrer det løsningen (dypere tenner, graving under vann), legges det fram før grunnlaget rettes.
+
+**Stopp og spør:** endres tennene eller understøpingen slik at det blir mer graving under vann, rettes ikke grunnlaget før byggherren har sett følgen.
+
+**Ferdig når:** lasten og kombinasjonen står med kilde i `antakelser.md` og `notat_glidning.md`, glidningen er regnet med den, og forbeholdet om 20 kPa er fjernet eller erstattet med løsningen.
+
+**Kontroll:** nivå 2, sammen med rettingen av bermfasen.
+
+**Estimat:** 30–40 min.
+
+**Løst 2026-12-20, revidert samme dag etter kontrollen.**
+
+Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er lagt inn i den dimensjonerende kontrollen av glidningen. Med γQ ga tennene til +0,35 for liten margin, så tennene og understøpingen av sydveggen er ført til +0,10. Tallene står i `prosjektering/kjeller/notat_glidning.md`, avsnittene «Tennene ved veggene» og «Trafikklasten fra Fjordgata» (med «Alternativer og valg»), og i `beregninger/resultat.json` (`7_glidning`, `tenner_plassert`).
+
+**Kontrollen fant og fikk rettet (2026-12-20):**
+- γQ 1,3 manglet i FSd. Den er lagt inn. Med tenner til +0,35 ga det FSd 1,01 og 61 kN, så tennene er gjort 0,75 m dype.
+- Kildeteksten er gjort ærlig:
+  - At ψ0 ≥ ψ1 er prosjektets slutning og ikke N400s tekst. ψ0 må leses i NS-EN 1990 NA, som ikke er kontrollert.
+  - N400 5.3.2 gjelder et dynamisk tillegg på kjøretøyets totallast. 20 kPa i byggefasen er derfor et valg, med begrunnelse.
+  - 15 kPa er brukt som analogi fra veg, og lokale hjullaster er dekket av 20 kPa i understøpingen og V-01.
+
+**Resultat (kort, kilden gjelder):**
+- **Lasten:** 15 kPa jevnt fordelt, karakteristisk, med γQ 1,3 (N200 2018, 205.6, K175). Fortau har 10 kPa. Lasten regnes helt inntil veggen (AN112).
+- **Kombinasjonene** (AN113):
+  - +3,20 dominerende, med trafikken som følgelast ψ0 0,7 = 10,5 kPa.
+  - Trafikk dominerende (15 kPa) sammen med 50-års stormflo i 2100, +2,76.
+- **Glidningen med tenner og understøping til +0,10** (valgt):
+  - +3,20: **FS 1,70, FSd 1,08**. Ca. **404 kN** egenvekt kan tas bort fra karet.
+  - +2,76: FS 1,92, FSd 1,21.
+  - Fallende tidevann: FS 1,74, FSd 1,14.
+  - Følsomhet med ψ0 = 1,0: FSd 0,96. Da gjelder tenner på 1,0 m til −0,15 (FSd 1,01).
+- **Alternativene:**
+
+  | Dybde | FSd | Vekt som kan tas bort | Graving i grøftene |
+  |---|---|---|---|
+  | 0,5 m (+0,35) | 1,01 | 61 kN | 43 m³ |
+  | 0,6 m (+0,25) | 1,04 | 199 kN | – |
+  | **0,75 m (+0,10), valgt** | **1,08** | **404 kN** | 64 m³ |
+  | 1,0 m (−0,15), sju tenner | 1,14 | 735 kN | 60 m³, under middelvann |
+
+  0,75 m er valgt. Den gir margin, holder seg over middelvann og kan graves og støpes i ett tidevannsvindu: +0,10 er tørt 52–72 % av tiden med 0,2 m margin, med vinduer på 6,5–8,6 timer.
+- **Mengdene:**
+  - grøftene 64 m³ (+21), og sum graving 536 m³
+  - tennene 77 m³ betong (+22)
+  - understøpingen av sydveggen ca. 23 m³ (+2,6) og ved langveggene ca. 8 m³ (+3)
+  - betong levert ca. 546 m³ (ca. 73 billass)
+- **Byggefasen:** 20 kPa (AN112).
+
+**Filer:**
+- Scripts: `scripts/kjeller_beregninger.py` (γQ på trafikken i den dimensjonerende kontrollen av `tenner_plassert`, én linje).
+- Inndata:
+  - `beregninger/inndata.json` (`gamma_Q`, trafikklastene, tilstanden +2,76 og plasseringene med 0,6 og 0,75 m)
+  - `tegninger/tegninger_grunnlag.json` (`tenner`: `under_bunn_grop_m` 0,75, `forste_nokkel.bunn` 0,10, datoene)
+  - `beregninger/murfot.json` (`bunn_tenner` 0,10), `oppdrift_tykkelse.json`, `tannformer.json` (dybde og former)
+  - `grunnvann.json` (nytt nivå +0,10, de andre resultatene er uendret), `graveplan_grunnlag.json` (datoene)
+- Resultater laget på nytt: `resultat.json`, `murfot_resultat.json`, `understoping_resultat.json`, `oppdrift_tykkelse_resultat.json`, `tannformer_resultat.json` med figur, `graveplan_resultat.json` og `grunnvann_resultat.json`. `plate_kontroll_resultat.json` er uendret.
+- Tegninger: K-103, K-302, K-305 og K-400–K-402, datert 2026-12-20.
+- Tekst:
+  - `notat_glidning.md`, `notat_natursteinsmur.md`, `notat_fundamentering.md` (mine rader)
+  - P-01, G-02, T-01, `mengder.md` (G-01, G-02, P-01, T-01 og betong levert)
+  - `beregninger/beregninger.md`, `tegningsliste.md`, `prosjektering/kjeller/README.md`
+  - `antakelser.md` (AN45, AN61, AN73, AN87, AN90, AN112, AN113), `kilder.md` (K175, K176), `avklaringer.md`
+  - nye kilder i `bakgrunn/` fra første runde
+
+**For dem som arbeider med deleveggene:** vekten som kan tas bort, er nå ca. **404 kN**. Radene om deleveggene har fortsatt 252 kN (AN53, V-03, `notat_fundamentering.md` om deleveggene, `mengder.md` V-03). De er ikke rørt.
+
+**Forbehold etter den avsluttende kontrollen:** uten vekten av understøpingen er FSd 1,00. Understøpingen må derfor nå +0,10 i hver seksjon, og hver lengde i bermfasen graves og støpes i ett tørt vindu. Kontrollplanen for geoteknikk trenger punkter om begge (`notat_glidning.md`, `notat_natursteinsmur.md`). Rettet i samme runde: FS 1,70 / FSd 1,08 i `notat_glidning.md`, oppdriften 0,85 / 0,92 og tennene 0,75 m i `notat_fundamentering.md`, AN81 (+0,10), AN87 (1,6–2,3) og den erstattede trafikkraden i `avklaringer.md`.
+
+**Ikke kontrollert:**
+- ψ0 i NS-EN 1990 NA, og NS-EN 1991-2 (betalte).
+- V220 og nyere utgaver av N200 og N400.
+- Tørrtiden ved +0,10 er fra modellen for grunnvannet, som vannloggen fra prøvehullet skal kontrollere.
+
+**Arbeidsmåten ble endret underveis:** byggherren bestemte 2026-12-20 (S45 i `avklaringer.md`) at prosjektet velger selv. Da lastfaktoren ga for liten margin, ble tennene og understøpingen derfor gjort dypere uten at arbeidet stanset, og alternativene står i «Alternativer og valg» i `notat_glidning.md`.
+
+**Tidsbruk:** 2026-12-20 10:58–11:09 (lasten og kombinasjonen) og 11:42–11:53 (lastfaktoren og dypere tenner), ca. 22 min mot estimert 30–40 min. Begge bolkene er delt med bermfasen og er ikke fordelt. Klokkeslett fra `date`.
+
+**Agenter:** 1 implementer. Felles kontroll med de andre beregningene fra samme omgang, se fundamenteringen av trappegangen. Ingen worktrees igjen.
+
+**Kobling:** T197.65 (tennene mot glidning), T197.23 (understøpingen), T197.82 (ballastveggene).
+
+**Berørte filer:** `antakelser.md`, `kilder.md`, `notat_glidning.md`, `notat_natursteinsmur.md`, `beregninger/inndata.json`, avskrifter i `bakgrunn/`
+
+---
+
+### T197.84 `[ ]` Global stabilitet under karet: tiltak for de dype glideflatene
+
+**Mål:** Finne og regne tiltaket som gir sikkerhet 1,4 for de dype glideflatene under karet og fra muren mot kanalen, og avgjøre om det samme tiltaket kan erstatte pelene ved kanalkanten.
+
+**Bakgrunn:** Kontrollen 2026-12-20 viste at kravet 1,4 (AN92) ikke brukes likt i planen. Kanalkanten peles til minst 1,64, mens de dype glideflatene fra muren har 1,36–1,43 og flatene under karet 1,17–1,45 med middels leire, og 0,65–1,03 med bløt leire. Ingen tiltak i planen løser det. Lavere nyttelast hjelper (1,40–1,83 under karet med faktisk last), men ikke nok ved kanten når fyllet går til −3,0 (1,21), og en vektgrense i driften er et svakere tiltak enn noe som bygges. Motfylling og jordforbedring er ikke regnet, fordi data mangler. Den forrige beregningen av global stabilitet er løst og står i `notat_glidning.md`.
+
+**Avklart med brukeren:** prosjektet regner selv, velger selv og belyser alternativene i notatet (S39 og S45 i `prosjektering/kjeller/avklaringer.md`). Bare trykksonderingen kan gi fastheten i leira.
+
+**Les:** `prosjektering/kjeller/notat_glidning.md` (avsnittene om global stabilitet og «Alternativer og valg»), `notat_fundamenter_kanal.md` («Alternativer og valg», beslutningstabellen og målelisten), `scripts/kjeller_skraaning.py`, `beregninger/skraaning.json`, kilden for kravet (`bakgrunn/2026-12-20_nve_veileder_1_2019_sikkerhetskrav_utdrag.md`).
+
+**Fremgangsmåte:** (1) regn hvert tiltak for bløt, middels og fast leire og de tre dybdene på fyllet: lavere nyttelast med vektgrense, lettfylling eller kompensert fundamentering, motfylling i kanalen, jordforbedring, peler under større deler av karet, og kombinasjoner. (2) mengder, graving og arbeid under vann, og forholdet til gravegrensa og Riksantikvaren for hvert. (3) velg, rett grunnlaget og skriv «Alternativer og valg». (4) beslutningstabell for hva trykksonderingen endrer.
+
+**Ferdig når:** tiltaket er valgt og regnet, grunnlaget er rettet, og notatet sier hva som låses når trykksonderingen foreligger.
+
+**Kontroll:** nivå 2 (én reviewer som geotekniker og to checkere).
+
+**Estimat:** 60–90 min pluss kontroll. Kan regnes med spenn nå, og låses etter trykksonderingen.
+
+**Kobling:** T197.45 (trykksonderingen), T197.52 (global stabilitet, løst), T197.81 (kanalkanten), T197.29 (grunnbrudd og grunnvann mot naboene), T197.86 (pelene).
+
+**Berørte filer:** `scripts/kjeller_skraaning.py`, `beregninger/skraaning.json`, `notat_glidning.md`, `notat_fundamenter_kanal.md`, `mengder.md`, `antakelser.md`, `avklaringer.md`
+
+---
+
+### T197.85 `[ ]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
+
+**Mål:** Regne alternativene til dagens løsning, der kassen i trapperommet roterer om pelene ved kanalkanten, og få kontrollert beregningen av helningen.
+
+**Bakgrunn:** Pelene ved kanalkanten må stå under nordenden av kassen (uten dem er sikkerheten 1,13 i snittet gjennom trapperommet). Kassen roterer da om pelene: helning opptil 1/55, fugen mot karet 92 % utnyttet med 35 mm forhåndsforskyvning, 23–56 mm vannrett bevegelse i toppen av veggene, og opptil 54 mm sprang ved døra etter ett år. Løsningen står som dimensjonering for verste tilfelle. Tre alternativer er beskrevet i «Alternativer og valg» i `notat_heis.md`, men ikke regnet: (a) kassen fri fra pelene med et mykt sjikt eller avbrutt plate over pelesonen, (b) lettfylling eller avlastning under plata i snittet gjennom trapperommet i stedet for peler der, (c) hele kassen på peler med karet og et fugesystem som tar ±90–100 mm. Helningen ble regnet etter den avsluttende kontrollen 2026-12-20 og er ikke kontrollert i egen runde.
+
+**Les:** `prosjektering/kjeller/notat_heis.md` (trappegangen, «Fugen: bevegelse og kapasitet», «Tidsforløpet og døra» og «Alternativer og valg»), `beskrivelse/V-04_trappegang.md`, `scripts/kjeller_trappegang.py`, `beregninger/trappegang.json`, AN95–AN99, AN107–AN111 og AN125.
+
+**Fremgangsmåte:** (1) regn (a), (b) og (c) for M 2, 3,5 og 5 MPa: bevegelsen i fugen, helningen, spranget ved døra, oppdriften og stabiliteten i snittet gjennom trapperommet. (2) velg og rett grunnlaget, med «Alternativer og valg». (3) kontroller skjær og moment i vangene E og F ved overgangen v 28,2 så langt armeringen er kjent. (4) kontrollen går også gjennom helningen.
+
+**Rydding (krever byggherrens ja):** skissene `trappegang_iso`, `trappegang_riss` og `trappegang_problem` (.png og .svg) i `prosjektering/kjeller/beregninger/` og `scripts/kjeller_trappegang_figur.py` viser geometrien som ble forkastet 2026-12-15 og er tatt ut av `scripts/build_figures.py`. De slettes ikke uten at byggherren har sagt fra.
+
+**Ferdig når:** alternativene er regnet, løsningen er valgt eller bekreftet, helningen er kontrollert, og notatet sier hva som låses når stivheten i leira er målt.
+
+**Kontroll:** nivå 2.
+
+**Estimat:** 45–60 min pluss kontroll.
+
+**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.81 (kanalkanten), T197.45 (trykksonderingen), T197.87 (kjerneprøver og armering i vangene), T197.89 (leverandørens bekreftelse).
+
+**Berørte filer:** `scripts/kjeller_trappegang.py`, `beregninger/trappegang.json`, `notat_heis.md`, `beskrivelse/V-04_trappegang.md`, `mengder.md`, `antakelser.md`
+
+---
+
+### T197.86 `[ ]` Pelene ved kanalkanten: sideveis last, settemetode og endelig antall
+
+**Mål:** Gjøre pelene ved kanalkanten ferdig dimensjonert: sideveis last fra leire som beveger seg mot kanalen, hvordan de settes under et vernet bygg med lav høyde, og antall og lengde når leira er målt.
+
+**Bakgrunn:** Pelene (60 stålrør Ø273, ca. 1 010 pelemeter, spiss −16,5 for middels leire, AN120) er valgt som prisgrunnlag. Negativ friksjon og blokkbrudd er regnet. Leire som strømmer forbi pelene, er ikke dimensjonert for (AN126). Metoden er antatt som nedpressing i korte lengder, som krever ca. 300–400 kN mothold. Boring omrører leira og gir lavere friksjon enn antatt, og ramming gir vibrasjoner. Antallet er 38 med fast leire og 148 med bløt (eller 60 med spiss −22,5).
+
+**Les:** `prosjektering/kjeller/notat_fundamenter_kanal.md` (pelene, «Alternativer og valg», beslutningstabellen og målelisten), `scripts/kjeller_kantsone.py`, `beregninger/kantsone.json`, AN120 og AN126.
+
+**Fremgangsmåte:** (1) sideveis last etter Brinch Hansen eller tilsvarende, med mål for forskyvning og innspent pelehode. (2) settemetode ut fra fri høyde og vibrasjonsgrenser, med mothold og følger for friksjonen. (3) forbindelsen mellom pel og plate. (4) antall og lengde låses med su-profilen fra trykksonderingen og dybden til fast grunn. (5) om løsningen i den globale stabiliteten gjør pelene overflødige.
+
+**Ferdig når:** pelene er dimensjonert for sideveis last og metode, F-02, mengdene og K-303 er rettet, og antallet er låst eller står med regelen for hva målingene gir.
+
+**Kontroll:** nivå 2.
+
+**Estimat:** 45–60 min pluss kontroll. Punkt 1–3 kan regnes med spenn nå, punkt 4 venter på målingene.
+
+**Kobling:** T197.81 (kanalkanten), T197.84 (global stabilitet), T197.45 (trykksonderingen), T197.87 (fri høyde og vibrasjonsgrenser).
+
+**Berørte filer:** `scripts/kjeller_kantsone.py`, `beregninger/kantsone.json`, `notat_fundamenter_kanal.md`, `beskrivelse/` (F-02), `mengder.md`, K-303
+
+---
+
+### T197.87 `[ ]` Målinger og prøver utenom trykksonderingen
+
+**Mål:** Få målt det kjellerplanen venter på og som ikke hører til trykksonderingen, og føre resultatene inn der de brukes.
+
+**Bakgrunn:** Beregningene 2026-12-19 og 2026-12-20 hviler på størrelser som bare kan måles. Trykksonderingen har egen oppgave. Dette er resten:
+
+| Måling | Hvor | Hva den avgjør | Brukes i |
+|---|---|---|---|
+| Lodding eller lett sondering av slammet og skråningen ved lavvann | Foran kanalkanten | Plastringen og de lokale glideflatene | `notat_fundamenter_kanal.md` |
+| Fri høyde under bjelkelaget | Krypkjelleren i landkaret | Hvordan pelene kan settes | `notat_fundamenter_kanal.md` |
+| Vibrasjonsgrenser for bygget og naboene | Hele bygget | Om ramming er mulig | `notat_fundamenter_kanal.md` |
+| Kjerneprøver av betongen | Vangene E og F fra 1983 | Om stagene til trapperommet kan bores inn (minst C20/25, AN110) | `notat_heis.md` |
+| Skanning av armeringen | Vangene E og F, ved v ca. 28,2 | Skjær og moment i vangene der pelene slutter | `notat_heis.md` |
+| Bredde på fortau og kjørebane | Fjordgata ved sydveggen | Lokal trafikklast mot fasaden (AN112) | `notat_glidning.md` |
+| Foten og tykkelsen på sydveggen og langveggene, og om etasjeskillet tåler toppstøtten | Ved prøvehullene | Høyde og volum på understøpingen, toppstøtten | `notat_natursteinsmur.md` |
+| Om langveggene er holdt i toppen av jernstagene | Langveggene | Bermen langs langveggene | `notat_natursteinsmur.md` |
+
+**Løses av:** eget team på stedet (Kristian og Ole Morten), etter en kort arbeidsbeskrivelse fra prosjektet. Kjerneprøver og armeringsskanning kan kreve innleid utstyr.
+
+**Ferdig når:** hver måling er utført og ført i `prosjektering/kjeller/kilder.md` med bilde eller måleblad, og antakelsene som hviler på den, har status «bekreftet» eller «erstattet».
+
+**Estimat:** 20–30 min for arbeidsbeskrivelsen. Målingene er fysisk arbeid og er ikke estimert.
+
+**Kobling:** T197.45 (trykksonderingen), T197.41 (arbeidsinstruksen for prøvehullet), T197.85 (trapperommet), T197.86 (pelene).
+
+**Berørte filer:** ny arbeidsbeskrivelse i `leveranser/`, `prosjektering/kjeller/kilder.md`, `antakelser.md`
+
+---
+
+### T197.88 `[ ]` Standardene med nasjonale tillegg: kombinasjonsfaktoren for trafikk og materialfaktoren for stabilitet
+
+**Mål:** Kontrollere to verdier mot standardene de står i, fordi prosjektet i dag bruker dem uten å ha lest kilden.
+
+**Bakgrunn:** (1) Glidningen regner trafikken fra Fjordgata med kombinasjonsfaktoren ψ0 = 0,7 sammen med vannstand +3,20 (AN113). Verdien er prosjektets slutning fra vegvesenets håndbøker, ikke lest i NS-EN 1990 med nasjonalt tillegg (tabell NA.A1.1 eller NA.A2.1). Er den 1,0, er den dimensjonerende sikkerheten 0,96, og tennene må være 1,0 m dype og gå til −0,15, med ca. 707 kN av vektveggene som ballast. (2) Kravet 1,4 for stabilitet (AN92) er hentet fra NVEs veileder for sprøbruddmateriale. Materialfaktoren i NS-EN 1997-1 med nasjonalt tillegg er ikke kontrollert. Begge standardene er betalte.
+
+**Stopp og spør:** kjøp av standarder er byggherrens beslutning.
+
+**Fremgangsmåte:** (1) byggherren kjøper eller skaffer tilgang til NS-EN 1990 og NS-EN 1997-1 med nasjonale tillegg. (2) de aktuelle tabellene skrives av til `bakgrunn/` med kilde. (3) AN92 og AN113 får status «bekreftet» eller «erstattet». (4) avviker verdiene, regnes glidningen og stabiliteten på nytt, og alternativet som alt står i «Alternativer og valg» i `notat_glidning.md`, blir løsningen.
+
+**Ferdig når:** verdiene er lest i standardene og ført, og følgene er regnet hvis de avviker.
+
+**Estimat:** 15–20 min når standardene foreligger, og 30–45 min til hvis glidningen må regnes om.
+
+**Kobling:** T197.83 (trafikklasten), T197.65 (tennene mot glidning), T197.82 (ballastveggene), T197.84 (global stabilitet).
+
+**Berørte filer:** `antakelser.md` (AN92, AN113), `kilder.md`, `notat_glidning.md`, avskrift i `bakgrunn/`
+
+---
+
+### T197.89 `[ ]` Leverandørens bekreftelse av fugeprofilen ved trapperommet
+
+**Mål:** Få skriftlig fra leverandøren at fugeprofilen mellom trapperommet og karet tåler bevegelsen den er dimensjonert for.
+
+**Bakgrunn:** Fugen er en klemt omegaprofil (Sika Waterbar Omega Clamped OKB 41, K170). Databladet oppgir 65 mm ved 3,0 bar. Her er vanntrykket ca. 0,2 bar, bevegelsen er nesten bare et loddrett sprang på tvers av profilen (84 mm uten og 60 mm med 35 mm forhåndsforskyvning, utnyttelse 0,92), og forhåndsforskyvningen er prosjektets forutsetning (AN109). Kontrollen 2026-12-20 pekte på at verdien for skjærforskyvning ved dette trykket og godkjenning av forhåndsforskyvningen bare kan komme fra leverandøren.
+
+**Fremgangsmåte:** (1) prosjektet skriver en kort henvendelse med geometri, vanntrykk og bevegelser, uten mer om prosjektet enn nødvendig. (2) byggherren sender den. (3) svaret føres i `kilder.md`, og AN109 får status «bekreftet» eller «erstattet». (4) holder ikke profilen, velges fugesystemet for ±90–100 mm som alt står som alternativ.
+
+**Stopp og spør:** henvendelsen sendes av byggherren, ikke av prosjektet.
+
+**Ferdig når:** svaret er ført, og fugen er bekreftet eller byttet.
+
+**Estimat:** 10–15 min for henvendelsen.
+
+**Kobling:** T197.70 (fundamenteringen av trappegangen), T197.85 (trapperommet og pelene).
+
+**Berørte filer:** utkast i `leveranser/`, `kilder.md`, `antakelser.md` (AN109), `notat_heis.md`
 
 ---
 
@@ -9855,238 +7564,6 @@ De fem neste bildene (`_115634` – `_115700`) er fundamentene i rad 5 og hører
 **Berørte filer:** `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-03_kostnader_og_timer_sluttrapport.md` (fjernet 2026-12-11), `stotte/2026-11-30_{kmf,bya,uni}_sluttrapport.md` (KMF endret 2026-12-09), `bakgrunn/stotte/`, `stotte/README.md`
 
 **Kobling:** T193 (Byantikvaren), T194 (Kulturminnefondet), T195 (UNI)
-
-### T199 `[x]` PDF-er ut av git
-
-**Bakgrunn:** Det er committet mange PDF-er i repoet, og det kommer stadig nye. Det ønsker ikke byggherren. PDF-er skal lages fra `.md`, `.csv`, `.svg` og bilder, og bare committes unntaksvis når ingen annen løsning finnes (2026-12-04). Ingen pre-commit-hook (byggherren 2026-12-04).
-
-**Status per 2026-12-04:**
-
-- 108 PDF-er er sporet, 44 MB. Historikken har 94 PDF-versjoner, ca. 38 MB. Repoet er ca. 25 MB pakket.
-- Tre PDF-er er staget nå: `prosjektering/kjeller/tegninger/K-102_plan_soyle_id.pdf` og to tegninger i `tegninger/`.
-- `.gitignore` stopper bare PDF-er rett i `leveranser/` og `bank/`.
-- Oversikten per fil står i `docs/pdf_opprydding.md`, laget med `scripts/pdf_inventory.py` (bare lesing, inkludert `git ls-files` og `git hash-object`):
-
-| Forslag | Antall | Størrelse |
-|---|---|---|
-| fjernes, kan lages på nytt fra kilden | 4 | 0,3 MB |
-| fjernes, original på Drive | 14 | 7,8 MB |
-| fjernes, identisk kopi av annen PDF i repoet | 15 | 4,6 MB |
-| sjekk, trolig på Drive under annet navn | 15 | 10,1 MB |
-| last opp til Drive først, konvertering finnes i repoet | 37 | 7,0 MB |
-| last opp til Drive først, ingen kopi funnet | 23 | 3,9 MB |
-
-**Plan:**
-
-1. **Regel og `.gitignore`:**
-   - `*.pdf` og `*.PDF` ignoreres globalt, med `!`-linjer for unntak.
-   - Regelen skrives i CLAUDE.md.
-   - Unntak føres med begrunnelse.
-2. **Bekrefte Drive-treffene** med sjekksum (md5) fra Drive-API-et. Krever tillatelse til Drive.
-3. **Last opp** det som ikke finnes på Drive (60 filer), særlig vedleggspakkene til Sivilombudet og DSB og DSB-arkivet i `bakgrunn/brann/nye/`. Byggherren gjør dette, siden Drive-tilgangen er bare lesing.
-4. **Fjern fra sporing** med `git rm --cached` gruppe for gruppe, etter byggherrens godkjenning. Krever tillatelse til å skrive med git.
-5. **Historikken** endres ikke (anbefalt), med mindre PDF-ene inneholder opplysninger som ikke skal ligge der.
-6. **Etterpå:** vurdere andre binærfiler (ca. 260 docx, xlsx, jpg, png).
-
-**Løst så langt:** oversikten (punktet før planen). Ingen filer er fjernet eller endret i git.
-
-**Sjekk mot Drive (2026-12-05, med tillatelse til Drive):** `scripts/pdf_drive_match.py` sammenligner MD5 for alle PDF-er i git med MD5 for de 3 644 filene i Drive-mappa. Listingen tok 24 sekunder. Resultatet er lagt til i `docs/pdf_opprydding.md`.
-
-- **Identisk kopi på Drive: 26 PDF-er, 12,7 MB:**
-  - `tegninger/` (8)
-  - `bakgrunn/nye/kjeller/` (8)
-  - 10 vedlegg i pakkene til Sivilombudet og DSB (pålegg, vedtak, 3. gangs innkreving, brannkonsept, notat om byggefasen)
-- **Kan lages på nytt fra kilden i repoet:** 4 (K-102, de to følgebrevene, merknaden til DSB).
-- **Verken på Drive eller med kilde: 78 PDF-er, ca. 20 MB:**
-  - DSB-arkivet for andre saker i `bakgrunn/brann/nye/` (43). Tekstkonverteringen finnes i repoet.
-  - resten av vedleggene i pakkene til Sivilombudet og DSB (ca. 30, hvorav mange er like i begge pakkene)
-  - DSB-brevene i `bakgrunn/nye/dsb/` (2)
-  - timeoversikten fra SAAHA (1)
-
-**Beslutning (byggherren 2026-12-05):** det som mangler på Drive, er ikke til hinder for å fjerne det fra git. Det som ligger på Drive, skal det lenkes til fra `.md`-filene.
-
-**Lenker til originalene på Drive (2026-12-05):** `drive:` (sti) og `drive_url:` er lagt i forsiden av 16 konverteringer (`bakgrunn/kjeller/`, `bakgrunn/brann/`, `bakgrunn/2026-09-24_e-5_e-8_fasade_planlagt.md`). I vedleggstabellene i `README.md` for pakkene til Sivilombudet og DSB er det lagt inn en lenke «original på Drive» for 10 vedlegg. Konverteringene av eldre versjoner av E-tegningene er kontrollert, så de lenker til riktig versjon: februarversjonen i «Vedlegg E (tegninger)», og augustversjonen i «Tilleggsdokumentasjon (24.09.2026)». `scripts/pdf_drive_match.py --json` skriver Drive-ID-ene.
-
-**Berørte filer:** `scripts/pdf_inventory.py` (ny), `docs/pdf_opprydding.md` (ny), `.gitignore`, `CLAUDE.md`, `docs/referanse.md`
-
-**Utført 2026-12-05:**
-
-- Alle 108 PDF-er er fjernet fra sporing med `git rm --cached`. 105 står som slettet i indeksen, og de 3 som var staget, er tatt ut. Filene ligger fortsatt på disken. Ingen commit er gjort.
-- `.gitignore`: `*.pdf` og `*.PDF` ignoreres globalt, med kommentar om unntak. De gamle linjene `bank/*.pdf` og `leveranser/*.pdf` er fjernet, siden de dekkes av den nye.
-- `CLAUDE.md`: ny regel om at PDF ikke committes, og at originaler hentes fra Drive via `drive:`/`drive_url:`.
-- Konverteringene av februar-, mai- og augustversjonene av E-tegningene er beholdt. De eldste har fått `erstattet_av:` som peker til den nyere versjonen.
-- `docs/referanse.md` og `docs/pdf_opprydding.md` er oppdatert.
-- **Ikke gjort:** historikken er ikke skrevet om. `git gc` er ikke kjørt (ca. 55 MB rester etter en avbrutt pakking i `.git`). Det kan gjøres på bestilling.
-
-**Tidsbruk:** ikke målt samlet. Arbeidet gikk over flere økter med spørsmål og avklaringer i chatten (2026-12-04 og 2026-12-05). Siste økt 15:05–15:06.
-
----
-
-### T200 `[x]` Bildescoring: tydelig fremdrift, og steg som selv ser om de har noe å gjøre
-
-**Kontekst:** Ved kjøring av `score_all.py` uten nye bilder (07.12.2026) var utskriften misvisende og kjøringen unødvendig treg. `process_images.py` skrev «2884 bilde(r) funnet» og «Steg 3: Konverter til JPEG», og ble så stående stille lenge. Det så ut som alle 2884 bildene skulle konverteres, men scriptet leste dato fra alle originalene (også ImageMagick for bilder uten dato), og skrev deretter én `SKIP`-linje per bilde. Etterpå brukte `score_ram.py` og `score_clip.py` tid på å laste PyTorch og modellene før de fant ut at det ikke var noe nytt, og `calibrate_combined.py` og `build_scores.py` regnet alt på nytt uansett.
-
-**Krav:**
-
-- **K1 – Fremdrift i behandlingen.** Steg 3 i `process_images.py` deles i en sjekk av hvilke bilder som er nye (med fremdrift) og en konvertering. Før konverteringen skrives antall kjente og antall nye. `SKIP`-linje per bilde vises bare med `--verbose`. Hver konvertering viser `(n/N)`.
-- **K2 – Raskere sjekk.** Dato leses bare for bilder som ikke er kjent fra før (sjekksummen er cachet på størrelse og endringstid). Navn og hvilke bilder som konverteres, blir som før.
-- **K3 – Tunge steg avslutter tidlig.** `score_ram.py` og `score_clip.py` teller nye bilder før PyTorch og modellen lastes.
-- **K4 – Kalibrering og totalscore kjøres bare ved endret grunnlag.** `calibrate_combined.py` og `build_scores.py` lagrer sjekksummen av filene de leser (og av resultatfilen), og hopper over kjøringen når ingenting er endret. Nye manuelle vurderinger i `scores_manual.csv` fanges opp automatisk. `--force` kjører uansett.
-- **K5 – Bakoverkompatibelt.** Ingen bilder som allerede er behandlet, tagget eller scoret, skal behandles på nytt fordi sjekksummene mangler.
-- **K6 – Oppsummering.** `score_all.py` skriver til slutt én linje per steg om hva som ble gjort.
-- **K7 – Dokumentasjon:** `docs/bildescoring.md`.
-
-**Estimat:** 10–15 minutter inkludert test med tørrkjøring.
-
-**Berørte filer:**
-
-- Endres: `scripts/process_images.py`, `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/build_scores.py`, `scripts/score_all.py`, `docs/bildescoring.md`
-- Opprettes: `data/scoring_state.json`
-
-**Løsning (2026-12-07):**
-
-- `scripts/scoring_state.py` (ny): sjekksum (SHA256) per fil og parametere per steg i `data/scoring_state.json`, og en felles `OPPSUMMERING:`-linje som `score_all.py` samler opp.
-- `scripts/process_images.py`: steg 3 «Finn ut hvilke bilder som er nye» med fremdrift for hver 250. original, og antall kjente, nye og kopier før noe konverteres. Steg 4 konverterer bare de nye, med `(n/N)`. `SKIP` per bilde bare med `--verbose`. Sjekksummene regnes først, og dato leses bare for ukjente originaler. Det var datolesingen (også ImageMagick for bilder uten EXIF) som gjorde at steget sto stille. Navngivingen er uendret: en test med 40 originaler gjort ukjente ga identisk plan med gammel og ny kode.
-- `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`: teller nye bilder før scoringsmodulene, PyTorch og modellene lastes.
-- `scripts/calibrate_combined.py` og `scripts/build_scores.py`: hopper over kjøringen når filene de leser og skriver er uendret, og sier hvilke filer som er endret når de kjører. `--force` kjører uansett. Endringer i `scores_manual.csv` fanges opp automatisk.
-- `scripts/score_all.py`: viser stegenes utskrift fortløpende og skriver til slutt én linje per steg.
-- Dokumentasjon: `docs/bildescoring.md`, `docs/referanse.md` (`scoring_state.py` og `scoring_state.json`).
-- **Bakoverkompatibilitet:** behandling, råscore, RAM og CLIP brukte fra før sjekksum-registeret og filnavnene i CSV-ene, så ingen bilder behandles eller scores på nytt. Kalibreringen og totalscoren har ingen lagret sjekksum første gang og kjører derfor én gang (sekunder) og lagrer den. Ved testen ble `scores_total.csv` byte-identisk, mens `weights_combined.json` fikk en annen sjekksum, trolig avrundingsforskjeller fordi testmiljøet (`uv run --with numpy --with scikit-learn`) har andre versjoner enn Linux-venv-en. Totalscoren ble likevel identisk.
-- **Test:** hele `score_all.py` uten nye bilder tok ca. 4 sekunder på Windows. Andre kjøring av kalibrering og totalscore hoppet over begge. Endringsdeteksjonen er testet mot kopier i en midlertidig mappe (endret fil, ny fil, endret `alpha`).
-
-**Tidsbruk:** 08:36–08:42, ca. 6 minutter.
-
-**Kobling:** T192 (henting fra Drive og sjekksum-registeret i behandlingen).
-
----
-
-### T201 `[x]` Figurer og tegninger fra scriptene ut av git, og lages likt hver gang
-
-**Kontekst:** Scriptene for kjelleren lager figurer og tegninger som PNG og SVG, og de ligger i git. De kan lages på nytt fra kilden, slik som PDF-ene som ble tatt ut av git tidligere. SVG-ene ble i tillegg ulike for hver kjøring (tidsstempel og tilfeldige ID-er), så en kjøring uten endringer ga diff i git. Byggherren (2026-12-07): PNG, SVG og PDF skal ikke ligge i repoet hvis det kan unngås. Et script skal ikke lage ulike versjoner av samme fil. Det skal være dokumentert og enkelt å lage innholdet på nytt, og script som mangler, skal lages. Bilder som er trukket ut av en PDF og tatt med i `.md`-avskriften av den, blir liggende i git.
-
-**Plan:**
-
-1. Kartlegge sporede PNG-, SVG- og PDF-filer og dele dem i (A) laget av script fra kilder i git, (B) laget av script med inndata fra Drive eller `temp/`, og (C) originaler og bilder i PDF-avskrifter, som blir liggende.
-2. Felles lagringsfunksjon som gir like filer hver gang.
-3. `scripts/build_figures.py` lager alle figurene i riktig rekkefølge og sjekker inndata utenfor git først. Tegningene som trenger underlaget fra E-16, feiler med melding i stedet for å lages uten underlag.
-4. `.gitignore` per mappe, og `git rm --cached` på gruppe A og B (tillatelse til git gitt 2026-12-07 for `ls-files`, `check-ignore`, `rm --cached` og `status`, ingen commit).
-5. Dokumentasjon og kontroll (to kjøringer gir like sjekksummer, bildelenkene i `.md` finnes etter en kjøring).
-
-**Estimat:** 30–45 minutter.
-
-**Utført 2026-12-07:**
-
-- **Kartlegging** (`git ls-files`): 40 figurer fra scriptene er sporet, i `prosjektering/kjeller/tegninger/` (32) og `prosjektering/kjeller/beregninger/` (8). Resten av de sporede PNG- og SVG-filene blir liggende: bildene i PDF-avskriftene i `bakgrunn/`, skjermbildene i `timer/` og arkitektarkene i `tegninger/` (spørsmål til byggherren, se under).
-- **Samme fil hver gang:** ny `scripts/figure_io.py` med `save_figure()`, som fjerner tidsstempel og versjonsstrenger og bruker fast salt for ID-ene i SVG. De sju figurscriptene lagrer gjennom den (`kjeller_graveplan.py`, og dermed `kjeller_tegninger.py`, `kjeller_tenner_figur.py`, `kjeller_skraaning.py`, `kjeller_tannformer.py`, `kjeller_grunnvann.py` og `kjeller_vanger_punktsky.py`).
-- **Datoen i tittelfeltet** var et argument (`--date`) som ikke sto noe sted. K-400–K-402 var laget med 2026-12-06 og K-102 med 2026-12-04, mens standarden var 2026-12-03. Datoen står nå i `tegningsdato` i `graveplan_grunnlag.json` og `tegninger_grunnlag.json`, og `--date` overstyrer bare.
-- **Underlaget:** `kjeller_tegninger.py` stopper med melding når E-16 mangler, i stedet for å tegne planene uten underlag. `--no-underlay` gjør det med vilje.
-- **`scripts/build_figures.py`** (ny): kjører de sju scriptene, sjekker inndata utenfor git først (E-16, punktskyen og IFC fra Drive, tidevannsprognosen fra Kartverket) og sier hvordan de hentes. `--list`, `--only`, `--no-underlay` og `--check-links` (lenker i `.md` til figurer som ikke finnes).
-- **Kontroll:** alle 20 figurene ble laget på nytt og er like de forrige piksel for piksel, og alle resultat-JSON-er er uendret. To kjøringer etter hverandre gir byte-identiske filer, også SVG. Hele bygget tar ca. 3 minutter. Lenkesjekken finner en figur som er flyttet bort, og gir 0 når alt er bygget. Bygget er ikke testet i en ren klone, siden det ville krevd `git clone`.
-- **`.gitignore`:** de to mappene ignoreres for `*.png` og `*.svg`. `git check-ignore --no-index` viser at reglene treffer figurene og ikke bildene i `bakgrunn/`, `tegninger/` eller `timer/`.
-- **Dokumentasjon:** ny regel i `CLAUDE.md`, nytt avsnitt «Figurer og tegninger» i `docs/referanse.md` med lenke fra `README.md`, og oppdatert `tegningsliste.md`, README for kjelleren og beslutningsloggen i `avklaringer.md`.
-
-- **Ut av git:** første `git rm --cached` stoppet uten å endre noe. 16 av filene hadde en staget versjon som var ulik både filen og HEAD, og git krever da `-f`. Det var ikke flagget som en usikkerhet før kommandoen ble lagt fram (ny regel i `CLAUDE.md` om å flagge usikkerhet). Etter byggherrens godkjenning ble det gjort slik:
-  1. sjekksum av de 40 filene på disk og kopi av `.git/index`
-  2. kontroll av at `GIT_INDEX_FILE` styrer git til kopien
-  3. `git rm --cached -f` mot kopien, og `git ls-files -s` og `git status` mot kopien sammenlignet med den ekte indeksen
-  4. den ekte kjøringen, etter at `cmp` viste at indeksen var uendret siden kopien
-  5. kontroll av at den ekte indeksen og statusen er identiske med prøvekjøringen
-- **Resultat:** de 40 filene er tatt ut av indeksen (1411 → 1371 sporede filer). 32 står som slettet og forsvinner fra git ved neste commit. 8 var nye filer som aldri var committet (grunnvann, tannformer, vanger_punktsky og K-103), og de er nå bare ignorert. Alt annet som var staget, er urørt, og filene på disk er uendret. Ingen commit er gjort. Kontrollpunktet i prøvekjøringen sa feilaktig at alle 40 skulle stå som slettet. De 8 nye kan ikke stå som slettet, fordi de ikke finnes i HEAD. Avviket ble rapportert før den ekte kjøringen.
-
-**Åpent:** skal arkitektarkene i `tegninger/` (32 PNG fra `extract_tegninger.py`, ingen `.md`-avskrift tar dem med) ut av git? Venter på byggherren.
-
-**Tidsbruk:** 10:02–10:13 for arbeidet til første stopp i git. Deretter avklaringer i chatten om git og usikkerhet, og den ekte kjøringen 10:20–10:51, der det meste var venting på svar. Selve kjøringene og kontrollene tok noen minutter.
-
-**Berørte filer:** `scripts/figure_io.py` (ny), `scripts/build_figures.py` (ny), `scripts/kjeller_graveplan.py`, `scripts/kjeller_tegninger.py`, `scripts/kjeller_tenner_figur.py`, `scripts/kjeller_skraaning.py`, `scripts/kjeller_tannformer.py`, `scripts/kjeller_grunnvann.py`, `scripts/kjeller_vanger_punktsky.py`, `prosjektering/kjeller/tegninger/graveplan_grunnlag.json`, `prosjektering/kjeller/tegninger/tegninger_grunnlag.json`, `.gitignore`, `CLAUDE.md`, `README.md`, `docs/referanse.md`, `prosjektering/kjeller/tegninger/tegningsliste.md`, `prosjektering/kjeller/README.md`, `prosjektering/kjeller/avklaringer.md`
-
-**Kobling:** T199 (PDF-er ut av git), T197 (kjellergrunnlaget).
-
----
-
-### T202 `[x]` Nyeste arkitekttegninger som bilder i git, i stedet for mai-versjonene
-
-**Kontekst:** `tegninger/` har 32 PNG-er laget med `scripts/extract_tegninger.py` fra arkitektens PDF-er fra mai 2026 (laget 19.05, prefiks `2026-05-12`). Arbeidet bruker de nyere versjonene fra tilleggsdokumentasjonen til rammesøknaden (24.09.2026). Byggherren (2026-12-07): versjonene fra august skal ligge i git og erstatte mai-versjonene, uten flere versjoner av samme ark. Begrunnelse: tegningene er svært viktige for prosjektet, og de er trukket ut av en PDF på samme måte som bildene i en PDF-avskrift. Det er tungvint å hente PDF-ene og trekke ut bildene på nytt.
-
-**Avklart med byggherren:** nyeste versjon av hvert ark:
-- E-5–E-8: 24.09
-- E-9–E-15: 13.08
-- E-16–E-22: 24.09
-- E-25–E-26: 14.08
-- E-27 (ny): 14.08
-- E-1–E-4 og E-23–E-24 har ingen nyere versjon og beholdes.
-
-Prefikset er datoen settet ble sendt inn (`2026-09-24` for tilleggsdokumentasjonen). Git-kommandoene og slettingen av mai-PNG-ene er godkjent: kontroll, prøvekjøring mot en kopi av indeksen, så `git rm` og `git add`, uten commit.
-
-**Estimat:** 15–20 minutter.
-
-**Utført 2026-12-07:**
-
-- **`scripts/extract_tegninger.py`:** leser nå PDF-ene fra Drive-speilet i `temp/drive_fjordgata30/` etter tabellen `SOURCES` (kilde, prefiks, E-område, kategori og om settet har omslag), i stedet for alle PDF-er i `tegninger/` med fast prefiks. Nye valg: `--list` og `--only`. Mangler en PDF, sier scriptet fra og gir exit 1.
-- **25 nye PNG-er** med prefiks `2026-09-24`: E-5–E-8, E-9–E-15, E-16–E-22 og E-25–E-26 med omslag, og E-27. Navnene er de samme som før bortsett fra prefikset. Tittelfeltene er kontrollert på E-16 og E-27 (14.08.2026).
-- **Git**, med samme metode som for figurene fra scriptene:
-  - kontroll av at de 24 mai-PNG-ene var sporet uten endringer, så `git rm` virker uten `-f`
-  - kontroll av at de nye ikke er ignorert
-  - prøvekjøring med `git rm --cached` og `git add` mot en kopi av indeksen
-  - den ekte kjøringen med `git rm` (sletter fra disk og indeks) og `git add`, og kontroll av at indeksen er lik prøvekjøringen
-  - 1371 → 1372 sporede filer (−24, +25). Ingen commit.
-- **Beholdt:** E-1–E-4 og E-23–E-24 med omslag (prefiks `2026-05-12`), som ikke har nyere versjon. Kilden for E-1–E-4 er lagt til i `prosjektering/kjeller/drive_utvalg.txt`. PDF-en er ikke lastet ned, så de PNG-ene er ikke laget på nytt.
-- **Rettet:** to rader i `docs/pdf_opprydding.md` (E-5–E-8 og E-25–E-26) sa at mai-PDF-en var identisk med filen i tilleggsdokumentasjonen. Sjekksummene er ulike.
-- **Dokumentasjon:** `docs/analyseverktoy.md` (kilder, prefiks og hvordan en ny versjon byttes inn), `docs/referanse.md` (mappetreet), og unntaket i `CLAUDE.md` om at arkitekttegningene i `tegninger/` skal ligge i git.
-- **Ikke gjort:** PDF-ene i `tegninger/` (mai-versjonene og to fra august) ligger fortsatt lokalt. De er ikke i git, brukes ikke av scriptet og er ikke slettet. K-100, K-101 og K-500 bruker fortsatt E-16 fra `temp/` som underlag, ikke PNG-en i git.
-
-**Tidsbruk:** 11:12–11:14 etter klokka (`date`), ca. 2–3 minutter.
-
-**Kontroll mot Drive og tillegg (2026-12-07, med tillatelse til Drive):**
-
-- **Kontrollen:** ny fillist fra Drive (`temp/drive_fjordgata30_ls-R_2026-12-07.txt`) viser ingen nye eller endrede tegningsfiler siden 01.12. MD5 for hver E- og D-fil i «Minilager/Rammesøknad» er sammenlignet med de lokale kopiene. Alle E-tegningene i tilleggsdokumentasjonen er identiske med kildene til PNG-ene i git.
-- **Manglet:** D-01 situasjonskart og D-02 situasjonsplan (24.09). Byggherren ville ha dem inn.
-- **Utført:**
-  - lastet ned med `drive_fetch.py --select` (utvalg med bare de to filene)
-  - lagt til i `SOURCES` med arknummer og beskrivelse, siden de ikke har E-nummer
-  - laget som `tegninger/2026-09-24_D-01_situasjonskart.png` og `2026-09-24_D-02_situasjonsplan.png`
-  - lagt til i git med prøvekjøring mot en kopi av indeksen først (1372 → 1374)
-  - D-01 og D-02 lagt til i `drive_utvalg.txt`
-- **Avklart samtidig:** mai-versjonene av E-5–E-8 og E-25–E-26 ligger i «Vedlegg E (tegninger)» (ført inn i `docs/pdf_opprydding.md`). Alle de 8 PDF-ene i `tegninger/` har en identisk kopi på Drive.
-- **Tidsbruk:** 11:25–11:26 for nedlasting, uttrekk og git, etter kontrollen mot Drive.
-- **Lokale PDF-er slettet (byggherren 2026-12-07):** de 8 PDF-ene i `tegninger/` (ikke i git, alle med identisk kopi på Drive) er slettet fra disk etter kopi og sjekksum. Henvisningene i avskriftene av E-16–E-22 og E-25–E-26 i `bakgrunn/kjeller/` peker nå til Drive.
-
-**Berørte filer:** `scripts/extract_tegninger.py`, `tegninger/2026-09-24_*.png` (25 nye), `tegninger/2026-05-12_*.png` (24 slettet), `prosjektering/kjeller/drive_utvalg.txt`, `docs/analyseverktoy.md`, `docs/referanse.md`, `docs/pdf_opprydding.md`, `CLAUDE.md`
-
-**Kobling:** T201 (figurer ut av git), T199 (PDF-er ut av git).
-
----
-
-### T203 `[x]` Behandlingen av bilder sjekker bare nye originaler, og `--rescan` sjekker alle
-
-**Kontekst:** `process_images.py` henter størrelse og endringstid for alle originalene i `extracted/` (3203 per 07.12.2026) for å se om noen er endret, før den slår opp den lagrede sjekksummen. I WSL mot `/mnt/c` går hvert oppslag gjennom broen til Windows, og hele behandlingen tok ca. 16 sekunder uten noe nytt (målt 07.12.2026). På Windows tar det under ett sekund.
-
-**Krav:**
-
-- En original som står i sjekksum-registeret (`processed/.source_hashes.json`), stoles på uten oppslag. Bare originaler som ikke står der, sjekkes og får sjekksum.
-- Unntak der en kjent original likevel sjekkes:
-  - Hentingsloggen fra Drive har en annen `md5` for filen enn da sjekksummen ble lagret (bildet er endret på Drive og hentet på nytt).
-  - Registeret mangler `md5` for en fil fra Drive (registre fra før denne endringen). Da sjekkes filen én gang, og `md5` lagres.
-  - Et zip-arkiv ble pakket ut på nytt i samme kjøring.
-- `--rescan` sjekker alle originalene som før.
-- Navngivingen og hva som konverteres, blir som før.
-- Dokumentasjon i `docs/bildescoring.md`.
-
-**Estimat:** 10–15 minutter. Normaliseringen berører ca. 500 filer.
-
-**Berørte filer:** `scripts/process_images.py`, `docs/bildescoring.md`
-
-**Løsning (2026-12-07):**
-
-- `scripts/process_images.py`: `_cached_sha256` bruker den lagrede sjekksummen uten å se på filen når originalen står i registeret. Registeret lagrer nå også `md5` fra hentingsloggen for filer fra Drive (`[størrelse, endringstid, sha256, md5]`). Er `md5` i loggen en annen, eller mangler den i registeret, sjekkes filen som før. `extract_zips` sier fra om et arkiv ble pakket ut på nytt, og da sjekkes alle. Nytt flagg `--rescan` sjekker alle. Ny funksjon `load_drive_md5`. Docstringen er oppdatert.
-- `docs/bildescoring.md`: avsnitt om at kjente originaler ikke sjekkes, og om `--rescan`.
-- **Bakoverkompatibelt:** første kjøring etter endringen sjekker filene fra Drive én gang og lagrer `md5`. Den ble gjort på Windows (3203 behandlet før, 0 konvertert).
-- **Test:** i WSL tok `process_images.py --dry-run` 0,5 s, og med `--rescan` 7,5 s. Begge ga «3203 behandlet før, 0 nye». En fil fra Drive med endret `md5` blir sjekket (ett oppslag), og med samme `md5` ingen.
-
-**Tidsbruk:** 14:13–14:15, ca. 2 minutter.
-
-**Kobling:** T200 (fremdrift og sjekksum-cache i behandlingen), T192 (hentingen fra Drive og sjekksum-registeret).
-
----
 
 ### T204 `[~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
 
@@ -10367,263 +7844,6 @@ Omtrent 10 minutter av tiden gikk til dette. Rettingen av filnavnene ved slutten
 
 Gjøres når svarene fra Kristian og Ole Morten hentes inn fra regnearket, så ingen svar går tapt.
 
-### T205 `[x]` Bildepipelinen støtter at bilder slettes eller flyttes på Drive
-
-**Kontekst:** To ting ble fjernet fra Drive 2026-12-07:
-
-1. **Mappa `processed`** i bilder2, slettet av byggherren.
-   - **Innhold:** 1 256 bilder som en tidlig versjon av bildebehandlingen hadde nedskalert. De ble lastet opp for å slippe å behandle dem på nytt på en annen maskin. De skulle ikke ha ligget i en mappe som pipelinen henter fra.
-   - **Hvorfor de ble egne bilder:** de er nedskalert og har derfor en annen sjekksum enn originalene. Bildebehandlingen ga dem egne navn, vanligvis originalens navn med løpenummer (`20230112_101228_001.jpg`).
-   - **Hvordan de finnes lokalt:** i `temp/bilder/.drive_sync.json` har de en sti som inneholder `/processed/` under `extracted/bilder2/`. Navnet i `processed/` finnes via `temp/bilder/processed/.source_hashes.json` (`by_path` → sjekksum → `by_hash`).
-2. **113 identiske kopier (samme md5),** lagt i papirkurven under oversikten over tømmerbildene. Det ble gjort med en egen token med skrivetilgang, `secrets/token_write.json`. Den vanlige `secrets/token.json` har bare lesetilgang og er nok for denne oppgaven.
-   - Lista over kopiene er `prosjektering/ombruk/slettes_drive.csv`. Kolonnen `slettet` viser status per fil:
-     - 113 er lagt i papirkurven
-     - 17 er beholdt, fordi originalen allerede lå i papirkurven
-     - 17 originaler lå allerede i papirkurven, lagt der av andre enn prosjektet
-   - `scripts/stokker_bilder.py` (`deleted_ids()`) hopper midlertidig over disse filene. Når pipelinen selv håndterer sletting, kan den løsningen fjernes.
-
-Pipelinen fanger ikke opp noe av dette:
-
-- `fetch_images.py` henter bare filer som er nye eller endret siden forrige henting. `--full` skriver `GONE`, men fjerner ingenting.
-- `process_images.py` behandler det som ligger i `extracted/`. Originalen blir liggende, og dermed blir bildet i `processed/` værende.
-- `score_auto`, `score_ram` og `score_clip` legger bare til rader. `calibrate_combined` og `build_scores` tar med alt.
-- Zip-fila `drive-download-20261006T214929Z-1-001.zip` pakkes ut på nytt i `extracted/` og kan bringe slettede bilder tilbake.
-
-Følgene (2026-12-07):
-- De 1 256 kopiene står fortsatt som egne bilder i `processed/` og i alle score-CSV-ene.
-- 1 132 rader i `prosjektering/ombruk/stokker_bilder.csv` kommer fra dem. Det er 667 bilder.
-  - 554 av bildene har en original med samme tidspunkt, og den har egne rader i 553 tilfeller.
-  - 113 bilder har ingen original med samme tidspunkt. De fleste er bildene datert 11.11.2022, som trolig har fått en annen dato enn originalene fra 08.12 og 16.11.2022.
-- 1 042 rader i `prosjektering/ombruk/dubletter.csv` peker på dem.
-- I oversikten over tømmerbildene er bilder med løpenummer kommentert som «Dublett eller samme motiv som bildet før», med serie- eller HDR-kopier som forklaring. For de fleste er forklaringen feil, fordi de er kopier fra den slettede mappa.
-
-Byggherren: det skal holde å kjøre `score_all` på nytt, og det skal støttes at bilder slettes, fordi feil bilder kan havne på Drive igjen. En engangsopprydding (å fjerne radene for hånd) er ikke nok.
-
-**Mål:** `uv run scripts/score_all.py --fetch` gir riktig tilstand etter at bilder er slettet, lagt i papirkurven, flyttet eller gjenopprettet på Drive.
-
-**Løsning (forslag, diskutert med byggherren 2026-12-08):**
-
-1. **Henting:** hver kjøring lister alle fil-ID-ene i mappene. Det er noen få kall mot API-et. Filinnholdet hentes fortsatt bare for nye og endrede filer.
-   - **Borte** (slettet eller i papirkurven): fjernes fra `.drive_sync.json`, og den lokale originalen flyttes til `temp/bilder/removed/<dato>/`.
-   - **Flyttet** (samme ID, ny sti): stien oppdateres, og filen regnes verken som slettet eller ny.
-2. **Behandlingen:** et navn i `processed/` som ingen gjenværende original har sjekksummen til, fjernes.
-   - Navnet pensjoneres og gis aldri til et annet bilde. Navnene står i `stokker.json` og notater.
-   - Et gjenopprettet bilde får samme navn igjen.
-3. **Scoringen:** en felles funksjon fjerner rader i `scores_auto/ram/clip.csv` for bilder som ikke finnes. Den kalles først i hvert steg. Manuelle scorer (`scores_manual.csv`) flyttes til en arkivfil og slettes ikke.
-4. **Zip-fila:** sjekk med sjekksum om alt i den også hentes fra Drive. Pensjoner den i så fall. Ellers dokumenteres den som en kilde som ikke kan slette.
-5. **Referanser utenfor pipelinen:**
-   - `score_all` avslutter med en sjekk som lister referanser i repoet (`.md`, `.json`, `.csv`) til bilder som ikke finnes lenger.
-   - `stokker_bilder.py` utelater rader for slettede bilder i CSV-en, men beholder dem i `stokker.json` med en merknad, så svar fra Kristian og Ole Morten ikke går tapt.
-
-**Sikringer:**
-
-- Det slettes bare når listingen av Drive gikk uten feil.
-- Terskel: forsvinner mer enn ca. 50 filer eller 10 % i én kjøring, stopper scriptet og krever `--confirm-removals`.
-- Karantene i stedet for sletting, lokalt og for manuelle scorer.
-- `--dry-run` gjennom hele kjeden.
-
-**Testplan:**
-
-0. **Testbarhet:**
-   - Miljøvariabel (f.eks. `FG30_CONFIG`) for en annen `config.json` med `bilder_dir` og et nytt felt `data_dir`, så hele pipelinen kan kjøres i en sandkasse.
-   - Hentingen deles i «list Drive» og «avstem mot loggen», så tester kan gi inn en falsk listing.
-1. **Enhetstester** i `tests/` med `uv run --with pytest`, uten bilder og uten Drive:
-   - avstemming mot loggen: ny, endret, flyttet eller borte
-   - opprydding i `processed/` med pensjonerte navn
-   - opprydding i scoring med arkiv for manuelle scorer
-   - terskel
-2. **Hele kjeden i sandkasse** med ca. 10 testbilder laget med Pillow (EXIF-dato, to i samme sekund) og falsk listing:
-   - a. utgangspunkt
-   - b. 2 slettet: karantene, borte fra `processed/` og scoring, resten byte-likt
-   - c. 1 flyttet: samme navn, ingen ny scoring
-   - d. slettet bilde gjenopprettet: samme navn
-   - e. nytt bilde i samme sekund som et pensjonert navn: nytt løpenummer
-   - f. listingen feiler: ingenting slettes, og kjøringen avslutter med feil
-   - g. 60 % borte: stopper, og går gjennom med `--confirm-removals`
-   - h. to like kjøringer: den andre endrer ingenting
-   - i. `--dry-run`: ingen endringer
-   - j. bilde som også ligger i zip-fila
-3. **Ekte data på en kopi** av `temp/bilder` og `data/`. Sjekk størrelsen først.
-   - **Prøvekjøring** mot Drive med `--fetch --dry-run`. Den krever tillatelse til Drive i samtalen, se CLAUDE.md. Forventet:
-     - de 1 256 filene i `bilder2/processed`
-     - de 113 kopiene og de 17 originalene i papirkurven (se `slettes_drive.csv`)
-     - eventuelt filer byggherren har slettet senere
-
-     Alt annet undersøkes før videre kjøring. Terskelen skal slå inn.
-   - **Ekte kjøring på kopien,** sammenlignet med de ekte dataene: nøyaktig de forventede navnene fjernet, og bare deres rader borte i score-CSV-ene.
-4. **Ekte kjøring:** først etter at byggherren har sett rapporten fra kopien og sagt ja. Kjør deretter `score_all` en gang til og sjekk at ingenting endres.
-
-**Usikkert:**
-- om scoringsmodellene laster uten problemer med en annen datamappe
-- om kopien av `temp/bilder` er praktisk stor nok til lag 3
-
-**Estimat:** 3,5–4,5 timer:
-- henting: 45–60 min
-- behandling: 30–45 min
-- scoring: ca. 30 min
-- referansesjekk og `stokker_bilder.py`: 20–30 min
-- zip-fila: ca. 15 min
-- testbarhet og tester: ca. 60 min
-- dokumentasjon: ca. 15 min
-
-Den minste nyttige versjonen er punkt 1–3 i løsningen med sikringene, ca. 2 timer pluss tester.
-
-**Berørte filer:**
-- `scripts/config.py`, `scripts/fetch_images.py`, `scripts/process_images.py`
-- `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/score_all.py`
-- `scripts/stokker_bilder.py`
-- ny `tests/`
-- `docs/bildescoring.md`, `docs/referanse.md`, `README.md`
-- `data/scores_*.csv` endres ved første ekte kjøring
-
-**Etterarbeid i oversikten over tømmerbildene** (gjøres når pipelinen er ferdig):
-- Rett kommentarene på radene fra den slettede mappa.
-- Lag `stokker_bilder.csv` og `dubletter.csv` på nytt.
-- Rydd i `temp/stokker_crop/`.
-
-**Kobling:** T200 og T203 (bildescoringens steg og sjekk av originaler), T204 (stokker-CSV-en og dublettlista som peker på de slettede bildene).
-
-**Løsning (2026-12-08), punkt 1–5 i løsningsforslaget med sikringene, lag 0–3 i testplanen:**
-
-- **Henting** (`scripts/fetch_images.py`): hver kjøring lister alle filene i mappene og avstemmer mot henteloggen. Listingen og avstemmingen er skilt: `reconcile()` er en ren funksjon, og miljøvariabelen `FG30_FAKE_DRIVE` gir en falsk listing.
-  - **Ny eller endret:** hentes.
-  - **Flyttet eller omdøpt:** flyttes lokalt.
-  - **Borte:** tas ut av loggen og flyttes til `temp/bilder/removed/<dato>/`.
-  - **Flytting mellom mappene** regnes som flyttet.
-  - **Startdato:** startdatoen per mappe lagres i loggen (`start`), så nye filer eldre enn den fortsatt ikke hentes, også etter at zip-fila er pensjonert. `--full` er ikke lenger nødvendig (godtas fortsatt).
-- **Behandlingen** (`scripts/process_images.py`): et navn uten gjenværende original med samme sjekksum pensjoneres. Bildet flyttes til `removed/<dato>/processed/`, og navnet føres under `retired` i `.source_hashes.json`. `by_hash` beholder koblingen, så navnet aldri gis bort, og et gjenopprettet bilde får samme navn og konverteres på nytt. `--retire-local-copies` flytter lokale originaler og zip-arkiv der alt innholdet også ligger på Drive.
-- **Scoringen:** `prune_scores()` i ny `scripts/removals.py` kalles først i `score_auto.py`, `score_ram.py` og `score_clip.py`. Manuelle scorer flyttes til `data/scores_manual_archive.csv`. Linjeskift i CSV-ene bevares, så rader som ikke røres, er byte-like.
-- **Sikringer** (`removals.py`):
-  - Det fjernes ingenting når listingen feiler.
-  - Med `--folder` fjernes ingenting.
-  - Terskel: over 50 eller over 10 % (og over 5) stopper med kode 3 til kjøringen får `--confirm-removals`.
-  - Karantene i stedet for sletting, og logg i `removed/removed.json`.
-  - `--dry-run` og `--confirm-removals` sendes gjennom `score_all.py`.
-- **Referanser:** ny `scripts/check_image_refs.py` kjøres sist i `score_all.py`. Den lister `.md`-, `.json`- og `.csv`-filer i repoet som nevner et pensjonert navn eller en fjernet Drive-ID.
-- **`stokker_bilder.py`:** bruker `config.py`. Unntaket for slettelista er fjernet, fordi henteloggen ikke lenger har de slettede filene. `csv` setter feltet `fjernet` på stokker med pensjonert bilde i `stokker.json`, utelater dem i CSV-en og lenker om til en beholdt kopi når originalen er fjernet.
-- **Testbarhet:** `FG30_CONFIG` peker på en annen `config.json`, med nytt felt `data_dir`. Alle steg leser datamappen fra `config.py`.
-- **Feilretting:** `score_all.py` skriver nå UTF-8. Før stoppet kjøringen med `UnicodeEncodeError` når utskriften gikk til fil på Windows.
-
-**Zip-fila:** alle 32 bildene i den ligger også på Drive (lik md5). Det samme gjelder de 154 løse filene øverst i `extracted/`. Ingen av dem gir egne navn. De kan pensjoneres med `process_images.py --retire-local-copies`. Det er ikke gjort ennå.
-
-**Tester:**
-
-- **Enhetstester:** 24, alle grønne. Ligger i `tests/` og kjøres med `uv run --with pytest --with pillow pytest tests`.
-- **Kjedetest** (`tests/test_chain.py`): scenario a–j med 30 testbilder og de ekte modellene. Kjøres med `FG30_CHAIN=1`.
-
-**Prøvekjøring mot Drive på en kopi** (`temp/t205_kopi/`, 7,6 GB):
-
-- **Fjernet:** 1 386 filer. Det er nøyaktig de 1 256 i `bilder2/processed`, de 113 kopiene og de 17 originalene som allerede lå i papirkurven. Terskelen slo inn.
-- **Flyttet:** 21 filer fra «Kristian 2026 minilager» til «Sorterte bilder OM» på Drive. De flyttes lokalt og beholder navnet.
-- **Ikke hentet:** 211 filer i `bilder2` (HRP AS/Mats, SAAHA, Rambøll, lastet opp desember 2023). De er eldre enn startdatoen, er aldri hentet før og finnes ikke lokalt. Det er uendret oppførsel.
-
-**Ekte kjøring på kopien,** sammenlignet med de ekte dataene:
-
-- **Navn:** nøyaktig de 1 256 forventede navnene er pensjonert og flyttet til karantene.
-- **Score-CSV-ene:** `scores_auto`, `scores_ram`, `scores_clip` og `scores_manual` er lik de ekte minus radene for disse navnene, linje for linje.
-- **Manuelle scorer:** 145 er arkivert. Kalibreringen går fra 455 til 387 manuelt vurderte bilder (R² 0,689). Resten av de 145 radene hadde ingen score.
-- **Totalscoren** har 1 738 bilder.
-- **Andre kjøring:** endret ingenting.
-- **Stokkene:** 1 132 stokk-rader fra 667 bilder ville blitt tatt ut av `stokker_bilder.csv`, som i konteksten over.
-- **Referanser:** referansesjekken fant 5 755 referanser i 9 filer, de fleste i `prosjektering/ombruk/`. Treffene i leveransene (KMF, BYA, UNI) gjelder kopier i `bilder/` i repoet og påvirkes ikke.
-
-**Ekte kjøring (2026-12-08, etter ja fra byggherren):** `uv run scripts/score_all.py --fetch --confirm-removals`.
-
-- **Resultat:** samme oppsummering som på kopien. `processed/`, `scores_*.csv`, `scores_manual_archive.csv` og `weights_combined.json` er byte-like med kopien.
-- **Andre kjøring:** endret ingenting.
-- **Data:** `data/scores_*.csv`, `data/weights_combined.json` og `data/scoring_state.json` er endret, og `data/scores_manual_archive.csv` er ny.
-
-**Opprydding (2026-12-08, etter ja fra byggherren):** estimat 5–10 min, tidsbruk 10:25–10:28.
-
-- **Lokale kopier:** `process_images.py --retire-local-copies` har flyttet zip-fila og 186 lokale originaler (154 løse filer og de 32 bildene fra zip-fila) til `temp/bilder/removed/2026-12-08/`. Ingen navn er pensjonert, og en ny kjøring av `score_all` endret verken bildene i `processed/` eller `data/`. Drive er nå eneste kilde.
-- **Kopien:** `temp/t205_kopi/` er slettet.
-- **Etterarbeidet i oversikten over tømmerbildene:**
-  - `stokker_bilder.py csv` har gitt 1 132 rader feltet `fjernet` i `stokker.json`. `stokker_bilder.csv` har nå 1 988 rader.
-  - Dublettkommentarer som pekte på et fjernet bilde, er rettet: 748 «bildet før» og 135 «samme tidspunkt» er tatt bort, og 17 er skrevet om til «samme tidspunkt» der et annet bilde fra samme sekund er igjen.
-  - `dubletter.csv` er laget på nytt: 58 rader, hvorav 32 «slett?».
-  - 1 132 beskårne bilder er slettet fra `temp/stokker_crop/`. Ingen av dem var lastet opp til Drive.
-  - `prosjektering/ombruk/README.md` er oppdatert.
-- **Referanser:** referansesjekken finner nå 2 535 referanser i 7 filer. Det er de fjernede radene i `stokker.json`, den historiske `slettes_drive.csv`, konteksten i denne oppgaven og navnelikhet i fire leveranser der bildene ligger i `bilder/`.
-
-**Ingen startdato (2026-12-08, etter beslutning fra byggherren):**
-
-- **Hvorfor de 211 aldri ble hentet:** startdatoen ved første henting var zip-fila sin nedlastingstid minus 28 dager. Den bygde på en antakelse om at alt eldre lå i zip-fila, men zip-fila hadde bare 33 filer.
-- **Beslutning:** `--since` skal finnes, men ikke være standard noe sted.
-- **Endret:** `fetch_images.py` har ikke lenger startdato, `first_run_start()` eller `start` i loggen. Alt som ikke står i loggen, hentes. `--since` er et frivillig filter for én kjøring.
-- **Tester og dokumentasjon:** enhetstesten for startdato er erstattet, og kjedetesten trenger ikke `--since`. `docs/bildescoring.md` og `docs/referanse.md` er oppdatert.
-- **Henting:** `score_all.py --fetch` hentet og scoret de 211 filene (10:35–11:05, mot estimert ca. 15 min). Nedlasting, konvertering og CLIP-backfill av 1 738 bilder mot nye tagger tok mest tid. Totalscoren har nå 1 949 bilder, og kalibreringen har R² 0,690.
-- **Kontroll:** en ny kjøring endret ingenting, og alle 26 testene består, også kjedetesten.
-
-**Navn på originalene til slettede kopier (beslutning):** 202 av de 211 er tatt i samme sekund som et pensjonert navn. De er trolig originalene som mappa `processed` var nedskalerte kopier av. Et pensjonert navn brukes aldri igjen, så de har fått løpenummer, for eksempel `20230126_131611_001.jpg`. Pipelinen sammenligner bare på sjekksum, aldri på likhet, fordi serie- og HDR-bilder også er tatt i samme sekund. Regelen er dokumentert i `docs/bildescoring.md`, i docstringen i `scripts/process_images.py` og i `prosjektering/ombruk/README.md`. Originalene kommer med i oversikten over tømmerbildene ved neste `candidates`-runde, og radene med `fjernet` blir stående som historikk.
-
-**Berørte filer (faktisk):**
-
-- **Endret:** `scripts/config.py`, `scripts/fetch_images.py`, `scripts/process_images.py`, `scripts/score_auto.py`, `scripts/score_ram.py`, `scripts/score_clip.py`, `scripts/calibrate_combined.py`, `scripts/build_scores.py`, `scripts/scoring_state.py`, `scripts/score_all.py` og `scripts/stokker_bilder.py`.
-- **Nye:** `scripts/removals.py`, `scripts/check_image_refs.py`, `tests/conftest.py`, `tests/test_fetch_reconcile.py`, `tests/test_removals.py`, `tests/test_process_retire.py` og `tests/test_chain.py`.
-- **Dokumentasjon:** `docs/bildescoring.md`, `docs/referanse.md` og `README.md`.
-- **Data:** endret ved den ekte kjøringen (se over).
-
-**Tidsbruk:** start 09:53 og slutt 10:10 etter klokka (`date`). Den ekte kjøringen kom etter ja fra brukeren, 10:21–10:22, med kontroll. Det er mye kortere enn estimatet på 3,5–4,5 timer, og det er klokkeslettene som står her. Kjedetesten ble kjørt tre ganger: de to første stoppet på feil i selve testen (rekkefølgen av to bilder fra samme sekund og koding av utskrift). Feilene ble rettet, og tredje kjøring gikk gjennom (alle scenarioene a–j, ca. 2 minutter). En kort melding fra brukeren underveis ble besvart uten å stoppe arbeidet.
-
-### T206 `[x]` Bildepipelinen gir samme tilstand ved en frisk checkout
-
-**Kontekst:** score-, RAM- og CLIP-resultatene committes, så de ikke må regnes på nytt. Bildenavnet, som er nøkkelen i CSV-ene, lages likevel av lokal tilstand som ikke er i git (`temp/bilder/processed/.source_hashes.json`). Etter oppryddingen av bilder fjernet fra Drive (2026-12-08) gir en frisk checkout pluss `score_all.py --fetch` en annen tilstand enn den lokale:
-
-- **Navn:** uten registeret deles navnene ut på nytt, og pensjonerte navn er ikke reservert. 202 originaler som heter `..._001.jpg` lokalt, ville fått navnet uten løpenummer.
-- **Rekkefølge:** løpenummer for bilder fra samme sekund følger rekkefølgen fra filsystemet, ikke noe stabilt.
-- **Kriteriet for å fjerne score-rader** er at bildet mangler i den lokale `processed/`. Hos en annen utvikler mangler det fordi det ikke er hentet eller konvertert ennå, og radene ville blitt fjernet og bildene scoret på nytt.
-- **Pensjonering:** et navn pensjoneres når originalen mangler lokalt, ikke når den er bekreftet borte fra Drive.
-- **Bilder uten original:** 107 bilder i `processed/` har ingen original noe sted. 77 av dem har manuelle vurderinger.
-
-**Prinsipp:** alt som avgjør hva et resultat gjelder, ligger i git. Lokalt ligger bare bytes som kan hentes eller lages på nytt.
-
-**Mål:** en frisk checkout pluss `score_all.py --fetch` gir samme navn og samme CSV-er som lokalt, uten at noe scores på nytt.
-
-**Løsning (plan):**
-
-1. **Navneregisteret i git:** `data/image_register.json` (sjekksum → navn og Drive-md5, pensjonerte navn). `by_path` (størrelse og endringstid) blir liggende lokalt som hurtigbuffer. Registeret bygges første gang fra det lokale registeret og hentingsloggen. De 107 bildene uten original registreres med sjekksummen til den prosesserte fila, så de beholder navnet hvis de lastes opp til Drive.
-2. **Pensjonering etter Drive:** et navn pensjoneres bare når ingen original med samme sjekksum finnes lokalt og md5-en ikke står i hentingsloggen. Hentingsloggen må dessuten være komplett, det vil si at alle mappene har en vellykket henting. Navn uten kjent md5 (bilder uten original, lokale kilder) pensjoneres ikke automatisk.
-3. **Opprydding i scorene etter registeret:** rader fjernes bare for pensjonerte navn. Et aktivt navn som mangler lokalt, beholder radene sine og scores ikke på nytt.
-4. **Stabil rekkefølge:** løpenummer innen samme sekund avgjøres av sjekksummen.
-5. **Tester:** enhetstester for de nye reglene, og en kjedetest for frisk checkout: tom `temp/bilder`, registeret og CSV-ene fra forrige kjøring. Ingenting skal regnes på nytt og ingen navn endres.
-6. **Ekte data:** en sandkasse med kopi av originalene og hentingsloggen, men uten `processed/` og lokalt register. Behandling og scoring i tørrkjøring skal gi nøyaktig de samme navnene og 0 nye bilder å score.
-
-**Estimat:** 60–90 min (kode 30–40, tester 20–30, verifisering med ekte data og dokumentasjon 15–20).
-
-**Berørte filer:** `scripts/process_images.py`, `scripts/removals.py`, `scripts/stokker_bilder.py`, `scripts/check_image_refs.py`, `tests/`, `docs/bildescoring.md`, `docs/referanse.md`, ny `data/image_register.json`.
-
-**Kobling:** T205 (bildepipelinen støtter at bilder slettes eller flyttes på Drive).
-
-**Løsning (2026-12-08):**
-
-- **Navneregisteret i git:** `data/image_register.json` (`process_images.py`, `load_state()` og `save_state()`) har sjekksum → navn og Drive-md5 (`images`) og pensjonerte navn (`retired`). Fila er sortert, så samme tilstand gir samme fil. `processed/.source_hashes.json` har bare `by_path`, som er en lokal hurtigbuffer. Mangler registeret mens `processed/` har bilder, stopper scriptet i stedet for å dele ut navn på nytt.
-- **Pensjonering etter Drive** (`find_retired()`): et navn pensjoneres bare når hentingsloggen er komplett, ingen original med navnets sjekksum finnes lokalt, og ingen av navnets md5-er står i loggen. Et navn med ukjent md5 pensjoneres aldri automatisk.
-- **Opprydding i scorene etter registeret** (`removals.prune_scores()`): rader fjernes bare for pensjonerte navn. Navn som ikke står i registeret, gir en advarsel, og radene beholdes.
-- **Stabil rekkefølge:** løpenummer innen samme sekund avgjøres av sjekksummen.
-- **Andre scripts:** `stokker_bilder.py` og `check_image_refs.py` leser registeret.
-- **Bilder uten original** (107): de er registrert med sjekksummen til den prosesserte fila. 79 av dem har samme bytes som et bilde som alt har navn, og står under nøkkelen `orphan:<navn>`.
-- **Tester:** enhetstestene dekker pensjonering etter Drive, bilde som mangler lokalt, ukjent md5, rekkefølge, registerfila og sperren mot ny navngiving. Kjedetesten har fått scenario k (frisk checkout). Alle 31 består.
-- **Ekte data:**
-  - En full `score_all --fetch` etter migreringen endret ingenting i `data/`.
-  - En sandkasse med originalene og hentingsloggen, men uten `processed/` og hurtigbuffer, planla nøyaktig de 1 842 navnene med original på Drive.
-  - Scoringen i tørrkjøring så 0 nye bilder og fjernet ingen rader.
-- **Dokumentasjon:** `docs/bildescoring.md`, `docs/referanse.md` og `README.md`.
-
-**Uhell underveis (11:35–11:55):**
-
-- **Hva skjedde:** den første migreringen skrev den lokale fila med bare `by_path`. Registeret ble deretter slettet for å bygges på nytt, og den neste kjøringen trodde det var første kjøring. Den delte ut navn fra bunnen av, skrev et feil register og konverterte 91 bilder før den ble stoppet.
-- **Ikke rørt:** score-CSV-ene, karantenen og de 1 949 bildene i `processed/`.
-- **Ryddet bort:** de 91 bildene og det feile registeret.
-- **Gjenoppretting:** koblingen original → navn ble bygd opp igjen. 546 originaler ga byte-like filer ved ny konvertering. De øvrige 1 296 ble koblet ved å sammenligne 64×64-miniatyrer, med største avstand 0,37 av 255. De pensjonerte navnene ble hentet fra `removed/removed.json` og karantenen. Resultatet stemmer med tilstanden før uhellet: 1 842 aktive, 107 uten original og 1 256 pensjonerte.
-- **Usikkert:** der ett bilde ligger byte-likt under flere navn, kan ikke avgjøres hvilket navn som var aktivt før. Der er navnet med tidspunkt nærmest originalen valgt. Det endrer ingen score-rader, men `dubletter.csv` fikk 7 rader mer enn den ellers ville hatt (74 i alt, 9 av dem fra de 211 nye bildene).
-- **Tiltak:** sperren mot ny navngiving når `processed/` har bilder.
-
-**Tidsbruk:** 11:28–12:00, mot estimert 60–90 min. Rundt 20 minutter gikk med til uhellet og gjenopprettingen.
-
-**Gjenstår:** commit `data/image_register.json` sammen med `data/scores_*.csv`, `data/scoring_state.json` og koden. Før det har en annen utvikler ikke registeret.
-
----
-
 ### T207 `[~]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
 
 **Bakgrunn:** Spørsmålet om kontrollkrav og ansvarsrett for kjelleren gjelder hvilken tiltaksklasse geoteknikken og konstruksjonen har, og hva uavhengig kontroll er. Bare byggesaksforskriften § 14-2 lå i repoet. Brukeren ba om alle lovtekster som definerer tiltaksklasser og uavhengig kontroll, og hvilke fagområder som kan få tiltaksklasse, lastet ned med curl, ikke WebFetch.
@@ -10764,6 +7984,32 @@ Oppgaven står som under arbeid til dette er gjort. Deloppgavene er ferdige som 
 **Løsning (2026-12-09):** `bakgrunn/2026-12-09_kontrollplan_brannsikkerhet.md`. Kontrollen gjelder bare prosjekteringen av brannkonseptet. Planen peker ut de fire fravikene med analytisk prosjektering som det viktigste å kontrollere. HRPs sjekkliste er HRPs egen kvalitetssikring og sendes med. To måter å tidfeste kontrollen på: anbefalingen er å kontrollere fravikene nå. Branntegningene er ikke sett, og fila på Drive er antatt å være dem.
 
 **Berørte filer:** ny `bakgrunn/2026-12-09_kontrollplan_brannsikkerhet.md`, `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md` (lenke).
+
+---
+
+### T208.04 `[ ]` Kontrollplanen for geoteknikk: nye punkter etter kjellerberegningene 19.–20.12
+
+**Mål:** Føre inn i kontrollplanen for geoteknikk de kontrollpunktene som løsningene fra 2026-12-19 og 2026-12-20 forutsetter.
+
+**Bakgrunn:** Beregningene av understøpingen, bermfasen, glidningen, kanalkanten og trappegangen viser til kontrollpunkter som ikke står i `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`. Planen ble ikke endret da beregningene ble gjort.
+
+**Punkter som mangler:**
+- hver seksjon av understøpingen av sydveggen når +0,10 med god kontakt i bunnen (uten vekten av understøpingen er den dimensjonerende sikkerheten mot glidning 1,00)
+- hver lengde i bermfasen graves og støpes i ett tørt vindu, med stiverne montert før bermen tas bort, og stripene langs langveggene støpt først
+- observasjonsmetoden for seksjonsrekkefølgen: setningsmåling av sydveggen og hos naboene med utløsende verdier ca. 5 og 10 mm
+- forbauingen av jordveggen i hver åpen seksjon
+- pelene ved kanalkanten: settemetode, kontroll av bæreevne, og vibrasjoner mot det vernede bygget
+- fugeprofilen ved trapperommet: montert med forhåndsforskyvning, og stagene i vangene E og F satt etter kjerneprøver
+
+**Les:** `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`, `notat_natursteinsmur.md`, `notat_glidning.md`, `notat_fundamenter_kanal.md` og `notat_heis.md` (det hvert notat sier om kontroll).
+
+**Ferdig når:** punktene står i kontrollplanen med henvisning til notatet de kommer fra, og beskrivelsene viser til kontrollplanen.
+
+**Estimat:** 20–30 min.
+
+**Kobling:** T208.02 (kontrollplan geoteknikk, løst), T197.23, T197.80, T197.81, T197.70.
+
+**Berørte filer:** `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `prosjektering/kjeller/beskrivelse/G-02_midlertidig_sikring.md`
 
 ---
 
@@ -10929,6 +8175,10 @@ Lønnstimer for Ain og Marko i juli–desember 2026 (1 293,5 t) og fakturaene fr
 ### T211.03 `[ ]` Stiftelsen UNI
 
 Ains timer i august og september 2026 (271,5 t) og de brannrelaterte fakturaene (236 000).
+
+**Utdatert 2026-12-19:** Beskrivelsen over gjelder en eldre fordeling. Etter fordelingen i `../stotte` 19.12.2026 er UNIs kostnader Marko Kiivets 311,5 timer (07.09–23.11.2026) og 14 fakturaer, til sammen 356 998,81. Redegjørelsen for kostnadene er skrevet som avsnittet «Kostnader og finansiering» i `stotte/2026-11-30_uni_sluttrapport.md`.
+
+**Kobling:** T195.04, T214.09.
 
 **Estimat:** ca. 10 min.
 
@@ -11204,49 +8454,6 @@ Svar med begrunnelse på hvert spørsmål, ut fra sluttrapporten og historikken.
 - **Lavt satt:** energieffektivitet (1), og allmenn opplevelse, allmenn tilgang, kulturmiljø og klima (2). Arbeidet har vært innvendig, og bygget er stengt under arbeidet.
 
 **Tidsbruk (siden «Sluttrapport», bildene og vedleggene, og spørreskjemaet samlet):** Systemklokka viste 10:07–10:12, altså ca. 5 min. Det er urimelig kort for arbeidet som er gjort, og klokka virker upålitelig i denne økten. Tallet bør ikke brukes til å sammenligne med estimatet. Før dette gikk ca. 10 min (09:57–10:07 etter klokka) til å lese kildene og stille avklaringene. Arbeidet ble også avbrutt av et spørsmål fra brukeren om skravering av ansikter.
-
----
-
-### T213 `[x]` Linjeskift: alle tekstfiler lagres med LF, som i ../stotte
-
-**Opprettet 2026-12-11.** Byggherren ba om at oppgaven løses etter mønsteret i `../stotte` (der løst 2026-11-17).
-
-**Problem:** repoet har ingen `.gitattributes`. Både `.git/config` og `~/.gitconfig` har `core.autocrlf = false`, og `core.eol = lf` i `~/.gitconfig` virker ikke uten `.gitattributes`. Git lagrer derfor linjeskiftene slik de ligger på disk. På Windows skriver Python (`write_text`) og redigeringsverktøyene CRLF, og på Linux LF. Når en fil redigeres på en annen plattform enn der den sist ble lagret, blir hele fila endret i diffen. Det skjedde med `TASKS.md` 2026-12-10, der en endring på noen hundre linjer ga ca. 21 000 endrede linjer. Arbeidskopien på Windows-maskinen har 493 tekstfiler med CRLF, 652 med LF og 7 med blandede linjeskift (telt med Python 2026-12-11, utenfor mapper som er ignorert). De blandede er `.gitignore`, `bakgrunn/stotte/kmf/webskjema_sluttutbetaling.md` og fem filer i `bakgrunn/`. Merk: `grep -c $'\r'` i Git Bash ga feil svar (alle linjer) og kan ikke brukes til å telle CRLF.
-
-**Løsning (som i `../stotte`):**
-
-1. **`.gitattributes`:** `* text=auto eol=lf`, og `binary` for bilder, PDF, Office-filer, arkiver og lyd og video.
-2. **Normalisering** i en commit som bare endrer linjeskift: `git add --renormalize .`. Kontrollen er at `git diff --cached --ignore-cr-at-eol --stat` ikke viser andre endringer enn `.gitattributes`.
-3. **Arbeidsfilene skrives på nytt med LF:** filer som fortsatt har CRLF på disk, fjernes og sjekkes ut på nytt fra HEAD, med rent arbeidstre. I `../stotte` holdt ikke `git checkout -- .` alene, fordi git ikke skriver om en fil den regner som uendret.
-4. **Kontroll:** `git ls-files --eol` viser `i/lf w/lf` for alle tekstfiler.
-5. **Den andre maskinen:** hent endringene med `git pull`.
-
-Scriptene trenger ikke endres. Med `.gitattributes` lagrer git LF ved `git add`, selv om et verktøy skriver CRLF på disk. `scripts/tasks_index.py` bevarer linjeskiftene i fila (`newline=""`).
-
-**Krever git (tillatelse fra byggherren for denne oppgaven):** `git status`, `git add`, `git diff --cached`, `git commit`, `git checkout` og `git ls-files --eol`. Det pushes ikke.
-
-**Estimat:** 10–15 minutter. Normaliseringen berører ca. 500 filer.
-
-**Status:** ferdig 2026-12-11. Byggherren tillot git-kommandoene og slettingen og hentingen av filer for denne oppgaven. Tillatelsen gjelder bare denne oppgaven.
-
-**Løsning (2026-12-11):** tre commits. Ingenting er pushet.
-
-1. `fb2505e`: oppgaven opprettet.
-2. `613d16a`: `.gitattributes` med `* text=auto eol=lf` og `binary` for png, jpg, jpeg, gif, heic, webp, tif, tiff, pdf, docx, xlsx, xls, pptx, zip, mp3, m4a, wav og mp4.
-   - `git add --renormalize .` lagret om 476 filer.
-   - `git diff --cached --ignore-cr-at-eol` viste ingen endring utenom `.gitattributes`.
-3. **Arbeidsfilene:** de 476 filene som fortsatt hadde CRLF eller blandede linjeskift på disk, ble slettet og hentet på nytt med `git checkout -- .`, på rent tre etter commit 2.
-4. **To filer var lagret som binære:** `bakgrunn/2026-08-14_dispensasjonssoknad_revidert.md` og `bakgrunn/2026-09-24_folgebrev_tilleggsdokumentasjon_rammesoknad.md`. Linjene endte på `\r\r\n` (CRLF gjort til CRLF én gang til), og git regner frittstående CR som binært. Begge er gjort om til LF. Teksten er uendret uten CR-tegnene (kontrollert byte for byte). Committet sammen med denne løsningen.
-
-**Kontroll:** `git ls-files --eol` gir 1 193 tekstfiler `i/lf w/lf`, 249 binære (jpg, png og xlsx) og 3 tomme filer. Arbeidstreet er rent.
-
-**Den andre maskinen:** kjør `git pull`. Filene som er endret i commitene, skrives med LF. Filer med lokale endringer som ikke er committet, bør committes eller legges til side først.
-
-**Tidsbruk:** 10:21–10:23 etter klokka (`date`), mot estimert 10–15 minutter. Kontrollen av de to filene som var lagret som binære, kom i tillegg til planen.
-
-**Kobling:** T497 i `../stotte` (mønsteret).
-
-**Berørte filer:** `.gitattributes` (ny), `TASKS.md`, alle tekstfiler med CRLF (bare linjeskift)
 
 ---
 
@@ -11594,266 +8801,496 @@ Lag `leveranser/<dato>_enova_kl_webskjema_sluttrapport.md` med teksten som limes
 
 ---
 
-### T215 `[x]` Byantikvaren: anmodning om utbetaling med prosjektregnskap, rapport og vedlegg 2 (sendt 16.12.2026, venter på svar)
 
-**Bakgrunn:** Bestilling fra `../stotte` 2026-12-16, bare Byantikvaren. Tilsagnet er 2025/5928, «Fjordgata 30 – Stabilisering og istandsetting av bærende konstruksjoner», med frist 31.12.2026. Prosjektregnskapet er laget i `../stotte` (`out/kodeworks_eiendom/reports/BYA-FG30/bya_prosjektregnskap.md` og `.xlsx`, 16.12 kl. 12:12):
+### T214.09 `[x]` Ny fordeling 19.12.2026: aktivitetsliste for timene til Stiftelsen UNI (låst 20.12.2026)
 
-- kostnader 1 577 501,97: 112 fakturaer på 1 575 010,00 og lønn til Marko Kiivet på 2 491,97 (6,5 t 03.08.2026)
-- tilskudd 30 % = 473 250,59
-- egenandel 30,0 % regnet i poeng, der Stiftelsen UNI regnes som egenkapital
-- alle fakturaene er betalt
+**Bakgrunn:** `../stotte` fordelte på nytt 19.12.2026 med Kulturminnefondet, Byantikvaren og Enovas energikartlegging låst. Instruksen står i `../stotte/docs/handoff_fjordgata30_2026-12-19.md`, avsnitt 3, og går foran notatet av 15.12 for Stiftelsen UNI, Enovas ombrukskartlegging og SkatteFUNN. Denne oppgaven er trinn 1 der. Trinn 2–4 (forklaring av UNIs 14 fakturaer, notatene med tall per ordning, og ombrukskartleggingens kostnadsoppstilling og sluttrapport) er ikke startet og har ingen egen oppgave ennå.
 
-Det leses bare i `../stotte`, ingenting kjøres eller skrives der. Tall og tekster legges fram før noe sendes.
+**Mål:** `stotte/aktivitet/uni_timer.csv` med Marko Kiivets timer per måned lik `../stotte`, og en aktivitetstekst som ikke nevner andre ordninger eller givere. Brukeren melder fra til `../stotte` når lista er godkjent.
 
-**Deloppgaver (estimat):**
+**Estimat:** ca. 10 min med kartlegging. Start 15:48.
 
-1. PDF av prosjektregnskapet med pandoc, `profil.css` og Edge, i dette repoet. Ca. 5 min.
-2. Skriftlig rapport om tiltakene før, under og etter, med materialbruk, metoder og bilder. Sluttrapporten til Byantikvaren fra 30.11 (`stotte/2026-11-30_bya_sluttrapport.md`) finnes allerede og er rettet mot Byantikvarens tiltak. Den oppdateres med det som har skjedd etter 30.11, i stedet for at det skrives en ny rapport. Ca. 20–30 min.
-3. Vedlegg 2 utfylt, uten dato og signatur. Ca. 10 min.
-4. Liste over hva som skal sendes. Ca. 5 min.
-5. Opprydding: henvisninger til de tre dokumentene som er slettet i `../stotte/docs/` (`kodeworks_eiendom_split_2026-12.md`, `kodeworks_eiendom_invoices_and_hours_2026-12.md`, `kodeworks_eiendom_utilization_2026-12.md`), i `stotte/2026-12-03_okonomigjennomgang.md`, `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, `stotte/README.md` og `TASKS.md`. Ca. 10 min.
+**Utført 2026-12-19:**
 
-**Estimat samlet:** 50–60 min.
+- **`stotte/aktivitet/uni_timer.csv`** er ny. Den fantes ikke fra før, selv om notatene av 15.12 og 19.12 omtaler den. Tre rader for Marko Kiivet, `type` = `lønn`, sats 383,38:
 
-**Kobling:** T193 (sluttrapporten til Byantikvaren), T04 (utbetalingsanmodning til Byantikvaren), T214 (ny fordeling i `../stotte`)
+  | Måned | Timer | Beløp |
+  |---|---:|---:|
+  | 2026-09 | 140,5 | 53 864,89 |
+  | 2026-10 | 86,0 | 32 970,68 |
+  | 2026-11 | 85,0 | 32 587,30 |
+  | **Sum** | **311,5** | **119 422,87** |
 
-**Utført 2026-12-16 (venter på brukerens godkjenning, ingenting er sendt):**
+  Summen er lik tallet i notatet av 19.12 (311,5 t, 119 422,87). Perioden er 07.09–23.11.2026.
+- **Dagene** er kontrollert mot `../stotte/data/kodeworks_eiendom/hour_alloc.csv` (to rader for UNI, 75,5 t og 236,0 t). Novemberdagene er 09.–13., 16.–20. og 23.11.
+- **Aktivitetstekstene** er skrevet for UNI ut fra budsjettposten «demontering og bortkjøring av brennbare materialer» i `stotte/2026-12-02_uni_omdisponering.md`. De bygger på månedstekstene i `stotte/aktivitet/forslag.json`, uten navn på andre ordninger eller givere. Novemberteksten dekker 23.11 etter e-postene den dagen (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`, punkt 16.1 og 16.5). E-postene nevner Ain ved navn for arbeidet 23.11. Markos egen timeføring sier bare «Riving/rydding Fjordgata 30», 8 t. Teksten står derfor i passiv form.
+- **Kolonner som ikke skal til UNI:** `ogsaa_paa` har «Enova KL, Enova OM, SkatteFUNN» for september og «Enova OM, SkatteFUNN» for oktober og november, etter `hour_alloc.csv`. `kilder_i_maaneden` er kopiert fra lønnsradene i `kmf_timer.csv` og nevner Riksantikvaren (september) og Byantikvaren (oktober). Bare `forslag_aktivitet` er kontrollert for navn på andre givere.
+- **`scripts/aktivitet.py --grant UNI` må ikke kjøres.** Scriptet leser `../stotte/docs/kodeworks_eiendom_split_2026-12.md`, som er eldre enn fordelingen 19.12, og skriver over fila. `forslag.json` er ikke endret, fordi nøklene der deles med de andre listene.
+- Fila ble laget med `temp/make_uni_timer.py`, som er slettet etter at UNI ble låst.
 
-Pakken ligger i `temp/bya_anmodning/` (ikke i git).
+**Importert 2026-12-19 (kveld):** Brukeren meldte fra til `../stotte` uten å godkjenne tekstene først, for å kunne lese dem i det ferdige regnskapet. `../stotte` importerte lista og laget UNIs prosjektregnskap på nytt. Vedlegg A der har de tre tekstene uendret, med dagene under hver måned.
 
-1. **Prosjektregnskapet:**
-   - `bya_prosjektregnskap.pdf` (16 sider), laget med pandoc (`--embed-resources`, `profil.css`) og Edge fra `.md`-fila i `../stotte` (12:12). HTML-fila ligger i `temp/bya_prosjektregnskap_2026-12-16.html`.
-   - `bya_prosjektregnskap.xlsx` er kopiert og byte-identisk.
-2. **Rapporten:** `stotte/2026-11-30_bya_sluttrapport.md` er oppdatert med det som har skjedd etter 30.11:
-   - befaringen med Riksantikvaren 14.12 og at prosjektet sender et forslag for videre graving
-   - forlengelsen er godtatt
-   - oppmålingen av stolpene og fundamentene i desember
-   - fotokontrollen av murfoten 11.12
-   - registreringen av stokkene for gjenbruk
-   - ny undertittel med tilsagnets navn, og dato 16.12
+**Låst 2026-12-20:** Brukeren meldte at UNI er låst, og at revisorpakken er levert. Timelisten i det leverte prosjektregnskapet har de tre tekstene slik de står her, også setningen om 23.11. `stotte/aktivitet/uni_timer.csv` skal ikke endres.
 
-   PDF: `2026-12-16_bya_rapport_gjennomforte_tiltak.pdf` (15 sider, KodeWorks-malen). PDF-en i `leveranser/2026-11-30_bya_sluttrapport.pdf` er ikke laget på nytt og er nå eldre enn kilden. «Fein-sag» står fortsatt, fordi brukeren ikke har bestemt det.
-3. **Vedlegg 2:** `leveranser/2026-12-16_bya_vedlegg2_anmodning_utbetaling.md`, med PDF `2026-12-16_bya_vedlegg2_anmodning_utbetaling.pdf` (pandoc og Edge).
-   - Oppsettet følger vår avskrift, som er kontrollert mot originalen (`bakgrunn/stotte/bya/utbetalingsskjema.md`). Avskriften i `../stotte/legacy/` har et annet oppsett.
-   - Utfylt: referanse 2025/5928, kr 473 250,59, KodeWorks Eiendom AS, Fjordgata 30, 7010 Trondheim, eiendommen gnr. 401, bnr. 149, org.nr. 920 478 506, telefon og e-post. Begge vedleggene er krysset av. Dato og signatur fylles inn av brukeren.
-   - **Kontonr. 1506.81.93556** er fra avskriften av akseptskjemaet og ikke verifisert. Brukeren må bekrefte det.
-4. **Hva som skal sendes:** EHF-faktura fra KodeWorks Eiendom AS til Trondheim kommune på 473 250,59, med TK-org.kode 525000 i «Deres ref.». Ved fakturaen legges vedlegg 2, prosjektregnskapet (PDF og regneark), rapporten, og kopi av de 112 betalte fakturaene med betalingsbevis fra Tripletex og banken. Vedleggene sendes også på e-post til byantikvaren.kart@trondheim.kommune.no.
-5. **Opprydding:**
-   - `stotte/2026-12-03_okonomigjennomgang.md` og `stotte/2026-12-09_okonomirapportering_krav_og_form.md` sier nå at tallene er utdatert, og viser til `allocs.json` og prosjektregnskapene i `../stotte/out/`.
-   - Fakturalisten i krav og form lages nå fra `allocs.json` eller prosjektregnskapet.
-   - I `stotte/README.md` er raden erstattet med de gjeldende kildene.
-   - I `TASKS.md` er de 9 henvisningene i eldre oppgavelogg merket «(slettet i `../stotte` 16.12.2026)».
+**Tidsbruk:** ca. 10 min for kartlegging og fila (19.12 kl. 15:48–15:56, målt med `date`). Senere oppfølging er ført under sluttrapporten og revisorpakken.
 
-**Prosjektregnskapet med timeliste (2026-12-16, kl. 13:21):**
+**Agenter:** 1 worker (kartlegging). Ingen kontroll (nivå 0). Ingen worktrees igjen.
 
-- `../stotte` har lest inn `stotte/aktivitet/bya_timer.csv` og laget `bya_prosjektregnskap.md` og `.xlsx` på nytt kl. 13:19.
-- Nytt i regnskapet: vedlegg A med timelisten, der aktiviteten står én gang per person og måned. Teksten er lik Ains augusttekst hos Kulturminnefondet.
-- Tallene er uendret: kostnader 1 577 501,97 og tilskudd 473 250,59.
-- PDF-en i `temp/bya_anmodning/` er laget på nytt (16 sider), og regnearket er kopiert på nytt (byte-identisk).
-
-**Betalingsdokumentasjon og fakturakopier (brukeren 2026-12-16):**
-
-- Betalingene dokumenteres med en bankutskrift. Brukeren lager den i `../stotte` og sier fra når den er klar.
-- De 112 fakturakopiene legges ikke ved. De sendes bare hvis Byantikvaren ber om dem.
-
-**Bankutskriften (2026-12-16):** `../stotte/out/kodeworks_eiendom/reports/BYA-FG30/bya_kontoutskrift_betalinger.pdf` (13:59, 39 sider) er kopiert til `temp/bya_anmodning/` (byte-identisk).
-
-- Innhold: DNB-kontoutskrifter for 1506.81.93556, med en oversikt foran over de 112 betalingene (bilag, leverandør, dato, beløp, arkivreferanse og side).
-- Sladdingen er kontrollert:
-  - Tekstlaget på kontoutskriftsidene har bare de 112 beløpene og arkivreferansene fra oversikten, og ingen saldoer. Teksten under de sladdede radene er fjernet.
-  - De innebygde bildene er bare DNB-logoen og ikonene i bunnteksten.
-  - Side 4 er sjekket visuelt.
-- Ingen interne ord eller filstier på oversiktssidene.
-
-**Sendt til regnskapsfører 2026-12-16** (ifølge brukeren): e-posten om EHF-fakturaen med vedlegg 2 og prosjektregnskapet. Venter på EHF-faktura og fakturanummer. Deretter skal e-posten til Byantikvaren sendes med rapporten, regnskapet og bankutskriften.
-
-**Sendt 2026-12-16** (ifølge brukeren): e-posten til Silje Taftø Petersen (silje-tafto.petersen@trondheim.kommune.no), roy.age.hapnes@trondheim.kommune.no og elisabeth.kahrs@trondheim.kommune.no, med de fem vedleggene i `temp/bya_anmodning/`. Det ble bedt om 473 250,59 kr, med sluttavregning for resten av tilsagnet (26 749,41) når en faktura som ventes i 2027, er kommet. EHF-fakturaen er bestilt hos regnskapsføreren.
-
-**Gjenstår:**
-
-- svaret fra Byantikvaren
-- vurdere om e-posten også skal videresendes til byantikvaren.kart@trondheim.kommune.no, som tilsagnsbrevet oppgir, så den blir journalført
-- bekreftelse på at EHF-fakturaen er sendt
-- sluttavregningen i 2027 (fakturaen må gjelde arbeid innen prosjektperioden, eller perioden må forlenges)
-
-**E-post til Byantikvaren (utkast 2026-12-16):** `leveranser/2026-12-16_epost_byantikvaren_anmodning_utbetaling.md`. Brødteksten er ren tekst, og de fem vedleggene står i forsiden: vedlegg 2 (signert), rapporten, prosjektregnskapet som PDF og XLSX, og bankutskriften. Fakturakopiene legges ikke ved, og e-posten tilbyr dem ikke. Den sier at fakturaene er dokumentert med fakturaoversikten og kontoutskriften, og at kopiene er bokført i regnskapssystemet (brukeren 2026-12-16). Avsnittet om kostnadene sier at de foreløpig er lavere enn budsjettet (1 666 667), og at vi ber om sluttavregning for resten av tilsagnet (26 749,41) når en faktura som ventes i 2027, er kommet (brukeren 2026-12-16).
-
-**E-post til regnskapsfører om EHF-fakturaen (2026-12-16):** `leveranser/2026-12-16_epost_regnskapsforer_ehf_bya.md`. Brødteksten er ren tekst i en tekstblokk.
-
-- Mottaker: Trondheim kommune, org.nr. 942 110 464 (Enhetsregisteret 16.12.2026), med «Deres ref.» 525000.
-- Beløp: 473 250,59 uten MVA. At tilskuddet er utenfor MVA, må regnskapsfører bekrefte.
-- Vedlegg 2 og prosjektregnskapet legges ved EHF-fakturaen. Rapporten (ca. 11 MB) sendes på e-post.
-- Adressen i vedlegg 2 er rettet til Beddingen 8, 7042 Trondheim, som i Enhetsregisteret (brukeren 2026-12-16). Eiendommens adresse er fortsatt Fjordgata 30, og PDF-en er laget på nytt.
-
-**Timer med aktivitet (brukeren 2026-12-16):** Byantikvaren forventer trolig en månedlig oversikt over hva timene er brukt til, som Kulturminnefondet. Aktivitetslista `stotte/aktivitet/bya_timer.csv` er laget (se aktivitetslista til Byantikvaren, T211.02). Prosjektregnskapet til Byantikvaren må lages på nytt i `../stotte` med timelisten før pakken er klar.
-
-**Svar fra brukeren 2026-12-16:**
-
-- Kontonummeret 1506.81.93556 er riktig.
-- Egenandelen avrundes til 30 %. Avviket på 2,94 kr skal ikke tas opp.
-- Det skal bare finnes den nyeste pakken for hver ordning, og utdaterte dokumenter skal ikke tas vare på.
-
-Ryddet samme dag:
-
-- Pakken til Kulturminnefondet fra 11.12 er slettet, og den nye ligger i `temp/kmf_revisorpakke/`.
-- `leveranser/2026-12-11_kmf_revisorpakke.md` er slettet.
-- Vedtaksdokumentene er flyttet til `temp/kmf_vedtak/`, fordi de er gjeldende originaler. To av dem finnes ikke på Drive (fillista fra 11.12).
-- Pakken til Byantikvaren ligger i `temp/bya_anmodning/`.
-- `leveranser/2026-11-30_bya_sluttrapport.pdf` er laget på nytt fra den oppdaterte kilden.
-
-**Funn i prosjektregnskapet** (meldt til brukeren): egenkapitalen er 473 247,65, altså 2,94 kr under 30 % av kostnadene (473 250,59). Egenandelen er dermed 29,9998 %, selv om den vises som «30,0 %» mot kravet «minst 30,0 %».
-
-**Tidsbruk:** 12:20–12:22 etter klokka (`date`), mot estimert 50–60 min. Oppstarten med lesing og plan før det tok ca. 5 min (12:17–12:20).
+**Berørte filer:** `stotte/aktivitet/uni_timer.csv` (ny)
 
 ---
 
-### T216 `[x]` CLIP-scorene ut av git, og opprydding i kopiene uten original
 
-**Mål:** `data/scores_clip.csv` (62 MB) skal bare ligge lokalt og kunne lages på nytt. De manuelle vurderingene skal bevares, og resultatet skal bli det samme på alle maskiner.
+### T217 `[x]` Gjennomføringsplan nummer 4 fra SAAHA: avskrift og sammenligning med notatet om kontroll, kontrollplanene og rollene
 
-**Bakgrunn:** GitHub advarte om filen ved push 2026-12-17. Den har én rad per bilde og tagg (2 105 × 833) og når grensen på 100 MB ved ca. 3 500 bilder. Å lage den på nytt tok under 3,5 minutter 2026-12-17. Det som hindret det, var 107 bilder som ble regnet å mangle original.
+**Bakgrunn:** Prosjektet har fått en ny gjennomføringsplan fra SAAHA, `temp/gjennomforingsplan.pdf` (5 sider). Den har nummer 4 og ble laget 17.12.2026. Det er en forhåndsvisning som ansvarlig søker ennå ikke har signert («Gjennomføringsplanen er foreløpig ikke signert»). Versjon 1–3 er skrevet av i `bakgrunn/2026-05-12_gjennomforingsplan_og_soknadsskjema_rammesoknad.md`. De hadde bare ansvarlige prosjekterende, og verken utførende, kontrollerende, geoteknikk eller bygningsfysikk. Prosjektgruppa fikk en e-post om avvikene 2026-12-09 (`leveranser/2026-12-09_epost_saaha_gjennomforingsplan_avvik.txt`). Rammetillatelsen ble gitt 17.12.2026 (`bakgrunn/2026-12-17_rammetillatelse_minilager.md`). Den krever uavhengig kontroll av detaljprosjektering og utførelse av brannsikkerhet. Notatet om uavhengig kontroll og kontrollplanene ble skrevet før både planen og tillatelsen kom.
 
-**Avklart med brukeren (2026-12-17):** filen skal ut av git, de manuelle vurderingene skal bevares, og ryddingen i git-historikken er en egen deloppgave som løses til slutt.
+**Det som skal gjøres:**
+1. **Avskrift:** konvertere PDF-en med `pdftotext -layout` til `bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`, med `kilde:` i forsiden og merket som usignert forhåndsvisning.
+2. **Hva er endret fra versjon 3:** nye og endrede ansvarsområder, tiltaksklasser, foretak, status og datoer for prosjektering, utførelse og kontroll. Er avvikene fra e-posten 2026-12-09 rettet: uavhengig kontroll, utførende, geoteknikk, bygningsfysikk og datoen for konstruksjonssikkerhet (09.04.2026 mot signert 09.02.2026)?
+3. **Sammenligning med notatet om uavhengig kontroll** (`bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`): stemmer fagområdene, tiltaksklassene og kontrollen i planen med notatets konklusjoner og med kravet i rammetillatelsen? Avsnitt 1a, «Hva er meldt til kommunen», oppdateres.
+4. **Sammenligning med kontrollplanene** (`bakgrunn/2026-12-09_kontrollplan_konstruksjonssikkerhet.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `bakgrunn/2026-12-09_kontrollplan_brannsikkerhet.md`): hvem kontrollerer, hvilket omfang, og om kontroll av utførelsen av brannsikkerhet nå er med. Avvik listes. Kontrollplanene revideres ikke i denne oppgaven.
+5. **Sammenligning med rollene:** hvem planen oppgir som prosjekterende, utførende og kontrollerende for konstruksjon og geoteknikk, sammenlignet med alternativene A–C i oppgaven om roller. Binder planen et valg av alternativ, eller er det fortsatt åpent?
+6. **Spørsmål til SAAHA før signering:** en kort liste over det som bør rettes eller avklares før planen signeres og sendes kommunen.
 
-**Kobling:** T205 (bilder som slettes fra Drive), T206 (samme tilstand ved frisk checkout), T200 (stegene i bildescoringen).
+**Leveranse:** avskriften, et oppdatert notat om uavhengig kontroll, og en kort oversikt over avvik og spørsmål til SAAHA i chatten eller som et notat i `bakgrunn/`. Hvert utsagn merkes som faktum, vurdering, antakelse eller mangler, som i notatet om uavhengig kontroll.
+
+**Ikke med:** å laste opp PDF-en til Drive (krever egen tillatelse), å sende noe til SAAHA, og å revidere kontrollplanene.
+
+**Estimat:** 25–40 min. Avskriften og endringslista fra versjon 3 kan gjøres av en `worker`. Sammenligningen og oppdateringen av notatet krever vurdering.
+
+**Løsning (2026-12-18):** En `worker` skrev av planen og lagde endringslista. Sammenligningen er gjort i hovedsesjonen.
+- **Avskrift:** `bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`. Den har prosjektering (11 rader), utførelse (13) og kontroll (4). Alle nye rader står i tiltaksklasse 2 og er uten foretak. Radene er telt mot PDF-en.
+- **Avvik og spørsmål:** `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`, med sammenligning mot rammetillatelsen, notatet, kontrollplanene og rollene, og åtte spørsmål til SAAHA før signering. De viktigste:
+  - Kontrollen av utførelsen av brannsikkerhet mangler, enda rammetillatelsen krever den (§ 14-3).
+  - Kontrollen av konstruksjon, geoteknikk og bygningsfysikk er bare planlagt ved midlertidig brukstillatelse, uten skille mellom prosjektering og utførelse.
+  - Utførelsen av grunnarbeidene har ingen rad.
+  - Geoteknikken står i tiltaksklasse 2, mens prosjektets vurdering er 3.
+  - Brannkontrollen står i tiltaksklasse 2, mens brannkonseptet er i 3.
+  - Datoen 09.04.2026 er ikke rettet.
+- **Notatet om uavhengig kontroll** er oppdatert med planen og rammetillatelsen:
+  - Brannkontrollen omfatter nå også detaljprosjektering og utførelse.
+  - Kontroll av bygningsfysikk er påbudt hvis tiltaksklasse 2 står.
+  - Geoteknikken har en foreslått tiltaksklasse.
+  - Avsnitt 1a, 4.1, 4.3, 4.4, 5 og kildelista er endret.
+- **Rollene:** Planen følger alternativ A, men binder ikke valget.
+- **Ikke gjort:** Kontrollplanene er ikke revidert. Det trengs en ny kontrollplan for bygningsfysikk, og kontrollplanen for brann må utvides med utførelsen. PDF-en er ikke lastet opp til Drive, og ingenting er sendt til SAAHA.
+
+**Tidsbruk:** 13:41–13:43 etter klokka (`date`), mot estimert 25–40 min.
+
+**Berørte filer:** `bakgrunn/2026-12-17_gjennomforingsplan_nr4.md` (ny), `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md` (ny), `bakgrunn/2026-12-09_notat_uavhengig_kontroll.md`.
+
+**Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T208 (kontrollplanene), T209 (roller i byggesaken), T210 (gjennomføringsplan versjon 1–3 og e-posten om avvikene).
 
 ---
 
-### T216.01 `[x]` Rydde bort de 107 kopiene og flytte vurderingene til originalene
+### T218 `[x]` E-post til SAAHA om gjennomføringsplan nummer 4 og rammetillatelsen
 
-**Mål:** Bare bilder med original på Drive står igjen i `processed/`, registeret og scorene, og alle manuelle vurderinger er bevart.
+**Bakgrunn:** Sammenligningen av gjennomføringsplan nummer 4 med notatet om kontroll, kontrollplanene og rollene ga åtte spørsmål til SAAHA (`bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`). Rammetillatelsen krever også en godkjent tiltaksplan for forurenset grunn. SAAHA skrev 17.12.2026 at planen ville bli sendt innen en time hvis de ikke hørte noe. Det er ukjent om den ble sendt.
 
-**Bakgrunn:** 107 bilder i `processed/` har ingen kjent original (opprettet under arbeidet med samme tilstand ved frisk checkout, 2026-12-08). Konklusjonen «ingen original noe sted» var feil. En sammenligning av bildeinnholdet 2026-12-17 viste at alle 107 har samme motiv som et bilde med original i henteloggen fra Drive (største avstand 0,34 av 255). De er behandlet flere ganger og har fått ulik dato i navnet. 50 av dem er vurdert manuelt, og de hører til 50 ulike originaler som ikke er vurdert fra før.
+**Estimat:** 10–15 min.
 
-**Les:** `scripts/process_images.py`, `scripts/removals.py`, `scripts/check_image_refs.py`, `docs/bildescoring.md`. Koblingen kopi → original ligger i `temp/t216/kopier.json`.
+**Løsning (2026-12-18):**
+- **E-postutkast:** `leveranser/2026-12-18_epost_saaha_gjennomforingsplan_nr4.txt`, til samme mottakere og i samme form som e-posten om avvikene 2026-12-09. Den spør først om planen er sendt, og ber om den signerte versjonen. Deretter kommer seks punkter som skal rettes i neste versjon, senest før igangsetting:
+  - kontroll av utførelsen av brannsikkerhet, og tiltaksklassen for brannkontrollen
+  - skille mellom kontroll av prosjektering og kontroll av utførelse
+  - tiltaksklassen for geoteknikk
+  - utførelse av grunnarbeidene
+  - bygningsfysikk
+  - forurenset grunn
+
+  Til slutt to småting: datoen for konstruksjonssikkerhet og søkers tiltaksklasse.
+- **Rettet i notatet om avvik:**
+  - Det står nå at det er ukjent om planen er sendt, ikke at den skal signeres.
+  - Forurenset grunn er lagt til.
+  - Påstanden om at ingen ansvarsretter er på plass, gjelder bare de nye radene.
+  - Spørsmålslista viser til e-posten.
+- **Rettet i avskriften:** merknaden om at planen ikke er sendt.
+- E-posten er ikke sendt. **På vent (2026-12-18):** SAAHA bekreftet på telefon at planen ble sendt kommunen 17.12.2026. Brukeren ba om å droppe e-posten for nå. Avklaringene tas i oppgaven om igangsetting.
+
+**Tidsbruk:** 14:08–14:09 etter klokka (`date`), mot estimert 10–15 min. Rettingen av notatet ble gjort i samme økt.
+
+**Berørte filer:** `leveranser/2026-12-18_epost_saaha_gjennomforingsplan_nr4.txt` (ny), `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`, `bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`.
+
+**Kobling:** T217 (sammenligningen av gjennomføringsplan nummer 4), T210 (e-posten om avvikene 2026-12-09).
+
+---
+
+### T219 `[ ]` Avklaringer før igangsetting: ansvarsretter, uavhengig kontroll, gjennomføringsplan og kravene i rammetillatelsen
+
+**Bakgrunn:** Rammetillatelsen ble gitt 17.12.2026 (`bakgrunn/2026-12-17_rammetillatelse_minilager.md`). Gjennomføringsplan nummer 4 ble sendt kommunen 17.12.2026 (SAAHA på telefon 2026-12-18). Den har rader for prosjektering, utførelse og kontroll, men ingen foretak på de nye radene (`bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`). Igangsettingstillatelse kan ikke gis før «ansvarsrett er tildelt og kontrollomfang er avgjort» (plan- og bygningsloven § 21-4). Rammetillatelsen lister i tillegg det som må dokumenteres før igangsetting. Avvikene i planen står i `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`. Oppgaven om igangsettingssøknaden er fra før rammetillatelsen og beskriver ikke dette.
+
+**Det som skal avklares:** For hvert punkt skal det stå hvem som avgjør eller leverer, hva det avhenger av, og om det blokkerer hele igangsettingen eller bare en del av den.
+
+1. **Ansvarsrett for prosjektering:**
+   - geoteknikk: tiltaksklasse 2 eller 3, og hvem som prosjekterer
+   - bygningsfysikk: hva fagområdet omfatter, og hvem
+   - miljøsanering, sanitær, slukkeinstallasjoner, varme og kulde, og løfteinnretninger: hvem
+   - konstruksjonssikkerhet: ny erklæring fra Harboe og Leganger ved igangsetting, som planen sier, eller et annet valg etter oppgaven om roller
+2. **Ansvarsrett for utførelse:** hvem som tar de 13 utførelsesradene, og om gravingen og byggegropa trenger et eget ansvarsområde. Henger sammen med valget av alternativ for rollene, og med kravene til faglig ledelse hvis KodeWorks Eiendom skal utføre.
+3. **Uavhengig kontroll:**
+   - Brannsikkerhet: kontroll av detaljprosjektering og utførelse, som rammetillatelsen krever, og om kontrollen skal stå i tiltaksklasse 3.
+   - Konstruksjon, geoteknikk og bygningsfysikk: kontroll av prosjektering og av utførelse, med kontroll av prosjekteringen på plass før igangsetting.
+   - Hvem tiltakshaver engasjerer, og hva det koster.
+4. **Neste gjennomføringsplan:** det SAAHA må legge inn, og rettingene fra nummer 4: datoen for konstruksjonssikkerhet og søkers tiltaksklasse.
+5. **Delt igangsetting:** om kjelleren kan søkes som egen del (§ 21-4: igangsettingstillatelsen «kan deles opp»), og hva det betyr for rekkefølgen. Spørsmålet går til SAAHA og eventuelt kommunen.
+6. **De andre kravene i rammetillatelsen før igangsetting,** med status og hvilken oppgave som dekker hvert av dem:
+   - samtykke fra Arbeidstilsynet
+   - redegjørelse for bruken av næringsarealet i første etasje
+   - teknisk plangodkjenning for renovasjon, eller uttalelse om at den ikke trengs
+   - vedtak om dispensasjon fra Riksantikvaren
+   - godkjent tiltaksplan for forurenset grunn: avklare hvorfor kravet er stilt, når søknaden svarte «Nei»
+   - oppdatert uttalelse fra Byantikvaren
+
+**Leveranse:** en avklaringsliste i `bakgrunn/` med én rad per punkt: krav, kilde, hvem som avgjør eller leverer, status, avhengighet og hva det blokkerer. Til slutt spørsmålene til SAAHA og kommunen, og hva byggherren må bestemme selv. Hvert utsagn merkes som faktum, vurdering, antakelse eller mangler.
+
+**Ikke med:** å sende noe, å engasjere foretak, og å revidere kontrollplanene.
+
+**Estimat:** 30–45 min.
+
+**Kobling:** T12 (igangsettingssøknaden), T153 (dispensasjonssøknaden til Riksantikvaren), T207 (notatet om uavhengig kontroll), T208 (kontrollplanene), T209 (roller i byggesaken), T210 (gjennomføringsplan versjon 1–3), T217 (sammenligningen av gjennomføringsplan nummer 4), T218 (e-posten til SAAHA, på vent).
+
+---
+
+### T220 `[ ]` Enova ombruk: mulighetsstudie med klimagassberegning, og sluttrapport innen 25.02.2027
+
+**Mål:** En ferdig mulighetsstudie for ombruk og fleksibilitet i Fjordgata 30, med dokumentert klimagevinst, og en levert sluttrapport til Enova med studie, prosjektregnskap og prosjektsammendrag.
+
+**Bakgrunn:** Enova ga tilskudd til «Mulighetsstudie ombruk og fleksibilitet» (sak 26/2555). Sluttdato og frist for sluttrapport står i `bakgrunn/stotte/enova_om/tilskuddsbrev.md`. Utbetalingen forutsetter godkjent sluttrapport. Det finnes ikke noe samlet studiedokument i repoet per 2026-12-20. Det som finnes, er befaringer, tømmerkartlegging med bilder (`prosjektering/ombruk/README.md`) og prosjektets egne vurderinger av rehabilitering.
+
+Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studien med beregnet klimagevinst, og et kort prosjektsammendrag som skrives inn i portalen. Programkriteriene stiller ingen krav til mal eller standard for studien. Kartlegging som TEK uansett krever, er ikke støtteberettiget, så studien må vise at den går lenger. Søknaden lover fem arbeidspakker: kartlegging og tilstand, ombruksanalyse og strategi, fleksibilitet, klimagassberegning og sluttrapport.
+
+**Avklart med brukeren (2026-12-20):**
+
+- Det søkes ikke om utsettelse av sluttdatoen.
+- Klimagassberegningen gjøres internt, ikke av Sastech.
+- Alt arbeid med studien gjøres selv. Det bestilles ikke nye dokumenter fra rådgiverne.
+- Brukeren henter avfallsrapportene fra Franzefoss. Tre ligger i `temp/` (`image0.png`, `image2.png`, `image3.png`, lagt der 2026-12-20).
+- Klimagassberegningen er en egen researchdel med flere agenter.
+- Det sendes ingen egen endringsmelding til Enova. Kostnadsfordelingen mot budsjettet og hvem som har utført arbeidet, forklares i sluttrapporten og i studien.
+- Avfallstabellen sjekkes mot Franzefoss sin kundeportal. Innloggingen ligger i miljøvariabler, ikke i repoet.
+
+**Les:**
+
+- `bakgrunn/stotte/enova_om/tilskuddsbrev.md` og `oppstartsbrev.md`: vilkår, budsjett, frister og rapportering.
+- `bakgrunn/stotte/enova_om/enova_soeknad_ombrukskartlegging.md`: det som er lovet.
+- `../stotte/background/laws/funders/enova/vilkaar_mulighetsstudie_ombruk_fleksibilitet.txt`: programkriteriene (lesing godkjent 2026-12-20).
+- `stotte/2026-12-09_okonomirapportering_krav_og_form.md`, kap. 4b: kostnader mot budsjett.
+- `stotte/2026-12-16_enova_kl_sluttrapport.md`: sluttrapporten for energikartleggingen, som mal for form.
+
+**Rekkefølge:** Deloppgavene står i den rekkefølgen de kan løses. De ti første er uavhengige av hverandre og kan gå samtidig. De neste bygger på dem, og avhengighetene står i **Kobling** på hver deloppgave.
+
+**Stopp og spør:**
+
+- Google Drive brukes bare når brukeren har sagt fra i samtalen der deloppgaven løses.
+- Ingenting sendes til Enova, Byantikvaren eller andre før brukeren har sagt fra.
+- Risikoer tas opp i chatten, ikke i studien eller sluttrapporten (`docs/arbeidsregler/vinkling-tilskuddsrapporter.md`).
+
+**Ferdig når:** Studien dekker alle fem arbeidspakkene og de tre temaene fra søknaden, klimagevinsten er beregnet og kontrollert, og sluttrapporten er levert i Enovas portal med kvittering.
+
+**Estimat:** 11–16 timer samlet, fordelt på deloppgavene.
+
+**Kobling:** T22 (søknad om utsettelse, uaktuell etter avklaringen 2026-12-20), T98 (framdriftsrapport og utbetalingsanmodning for samme tilskudd, dekkes av T220.19), T204 (oversikten over stokkbildene), T211.05 (aktivitetsoversikten), T214.07 (kostnadsredegjørelse og budsjettendring), T214.02 og T214.08 (sluttrapporten for energikartleggingen, som mal), T144 (SkatteFUNN om konstruktivt ombruk av rundtømmer).
+
+**Berørte filer:** `prosjektering/ombruk/` (arbeidsgrunnlaget), `leveranser/` (studien og innholdet til portalen), `scripts/` (beregning), `README.md` og `docs/referanse.md` ved nye mapper og scripts.
+
+### T220.01 `[ ]` Krav og disposisjon for mulighetsstudien
+
+**Mål:** Én fil som lister hvert krav fra Enova og hvert løfte i søknaden med ordrett sitat og kilde, og en disposisjon for studien der hvert krav og løfte har et kapittel.
+
+**Les:** Filene under **Les** i hovedoppgaven. Finn også «Generelle regler for tilskudd fra Klima- og energifondet», som programkriteriene viser til, og ta med det som gjelder sluttrapport og arbeid etter sluttdato.
+
+**Kontroll:** Nivå 1. Én Sonnet-agent sjekker sitatene mot kildene.
+
+**Ferdig når:** Hvert krav og løfte peker til et kapittel, og hvert kapittel peker til deloppgaven som leverer innholdet.
+
+**Estimat:** 20–30 min.
+
+**Berørte filer:** `prosjektering/ombruk/krav_og_disposisjon.md` (ny).
+
+### T220.02 `[ ]` Stokk-kartleggingen: hente arbeidet til Kristian og Ole Morten
+
+**Mål:** Alt de to har levert om stokkene (målinger, lister, bilder med tommestokk) ligger samlet og sporbart i repoet eller i bildebasen.
+
+**Les:** `prosjektering/ombruk/README.md`, `bakgrunn/2026-12-08_kristian_bildeliste_stolper.md` og oppgaven om oversikten over stokkbildene.
+
+**Stopp og spør:** Nedlasting fra Drive krever at brukeren ber om det i samtalen. Spør brukeren hvor arbeidet ligger hvis det ikke er i fillista.
+
+**Ferdig når:** Det er en liste over hva som er hentet, med dato for oppslaget på Drive, og hva som mangler.
+
+**Estimat:** 15–30 min.
+
+**Kobling:** T204.
+
+**Berørte filer:** `prosjektering/ombruk/README.md`.
+
+### T220.03 `[ ]` Avfallsrapportene fra Franzefoss: avskrift og tabell
+
+**Mål:** Hver rapport er skrevet av med `kilde:` i forsiden, og alle leveransene står i én tabell med dato, fraksjon, mengde og behandlingsmåte.
+
+**Les:** De tre bildefilene i `temp/` og rapportene brukeren henter senere.
+
+**Stopp og spør:** Originalene skal til Drive, og det gjør brukeren eller hovedsesjonen etter beskjed. Spør om perioden rapportene skal dekke hvis det er hull mellom dem.
+
+**Kontroll:** Nivå 1. Én Sonnet-agent sjekker tabellen mot originalene.
+
+**Ferdig når:** Summene per fraksjon stemmer med rapportene, og lista over manglende rapporter er gitt brukeren.
+
+**Estimat:** 20–30 min for de tre første, og ca. 5 min per rapport etter det.
+
+**Berørte filer:** `prosjektering/ombruk/avfall/` (ny mappe med avskrifter og `franzefoss.csv`).
+
+### T220.04 `[ ]` Avfallsbildene: finne, telle og klassifisere etter fraksjon
+
+**Mål:** En liste over bildene som viser avfall og sortering, med fraksjon, dato og om bildet viser noe som er lagt til side for ombruk.
 
 **Fremgangsmåte:**
 
-1. Kontroller koblingen på nytt, uavhengig av `kopier.json`.
-2. Flytt de 50 vurderingene til originalens navn i `scores_manual.csv`.
-3. Pensjoner de 107 navnene i registeret, med henvisning til originalen, og flytt bildene til karantene i `temp/bilder/removed/`. Ingenting slettes.
-4. Fjern radene deres i score-CSV-ene, og kjør kalibrering og totalscore på nytt.
-5. Oppdater henvisninger til navnene der det er riktig (`prosjektering/ombruk/stokker.json`). Sendte rapporter endres ikke.
+1. Finn kandidatene med taggene i `data/scores_ram.csv`, og tell dem.
+2. Klassifiser et utvalg på 20–30 bilder, og vis brukeren resultatet og kostnaden.
+3. Klassifiser resten når brukeren har godkjent metoden.
 
-**Kontroll:** én `checker`, etter brukerens valg. Gjelder også neste deloppgave.
+**Stopp og spør:** Etter utvalget, før resten klassifiseres. Bildelesing er dyrt i tokens.
 
-**Stopp og spør:** hvis en kopi ikke har en sikker original, eller en vurdering ikke kan flyttes uten konflikt. Alt prøves på en kopi av `data/` før de ekte filene endres.
+**Ferdig når:** Hvert kandidatbilde har fraksjon eller «ikke avfall», og fraksjonene bruker samme navn som Franzefoss-tabellen.
 
-**Ferdig når:** 1 998 bilder står i registeret og scorene, alle 384 vurderinger finnes, og testene består.
+**Estimat:** 30–60 min, avhengig av antall bilder.
 
-**Estimat:** 10–15 min sammen med neste deloppgave.
+**Berørte filer:** `prosjektering/ombruk/avfall/bilder.csv` (ny).
 
-**Berørte filer:** `data/` (register, scorer, vekter), `scripts/`, `tests/`, `prosjektering/ombruk/stokker.json`, `docs/bildescoring.md`
+### T220.05 `[ ]` Rehabilitering mot nyetablering: prosjektets vurderinger samlet
 
-**Løsning (2026-12-17):**
+**Mål:** En oversikt over hvert sted prosjektet har valgt mellom å la stå, reparere, ombruke eller erstatte, med begrunnelse og kilde. Bærende fundamenter og kjeller, bæresystemet i tømmer, dekker, tak, fasader og vinduer skal med.
 
-- **Koblingen** ble kontrollert på nytt i full oppløsning. Alle 107 kopiene ga samme original, og ingen var tvetydig (95 ulike originaler).
-- **Vurderingene:** 69 rader i `scores_manual.csv` har fått originalens navn, 50 med poeng og 19 uten. Alle 384 vurderinger er bevart med samme poeng.
-- **Registeret:** de 107 navnene er pensjonert, med originalens navn i feltet `copy_of`. 1 998 bilder er aktive, alle med original på Drive (henteloggen 2026-12-17 kl. 14.51).
-- **Bildene** ligger i karantene i `temp/bilder/removed/2026-12-17/processed/`. Ingenting er slettet.
-- **Scorene:** radene til kopiene er fjernet, og vekter og totalscore er regnet på nytt (R² 0,691). Oppryddingen alene endret totalscorene med høyst 0,04.
-- **`stokker.json` er ikke endret.** 87 rader står på 55 av kopinavnene. Det er ført som merknad i oppgaven om tømmeroversikten, og tas når svarene fra Kristian og Ole Morten hentes inn.
-- Sendte rapporter og arkivet, som nevner noen av de gamle navnene, er ikke endret.
+**Les:** `prosjektering/kjeller/README.md` som inngang til kjellergrunnlaget, rammesøknaden og `bakgrunn/2026-12-17_rammetillatelse_minilager.md`, tilstandsvurderingene, og SkatteFUNN-søknaden om konstruktivt ombruk av rundtømmer. En Sonnet-agent finner resten.
 
-**Kontroll:** én `checker` sammenlignet alle vurderingene, antallene og 15 bildepar. Ingen vesentlige funn.
+**Arbeidsdeling:** Sonnet finner og siterer kildene. Opus skriver oversikten.
 
-**Agenter:** 1 implementer og 1 checker, felles med neste deloppgave. Vesentlige funn: 0. Småting: 4, rettet i dokumentasjonen og løsningsteksten. Runder: 1. Ingen worktrees igjen.
+**Ferdig når:** Hver vurdering har valg, alternativet som ble valgt bort, begrunnelse, kilde med fil og linje, og om valget er endelig.
 
-**Tidsbruk:** 21:43–22:07 etter klokka (`date`) for begge deloppgavene, mot estimert 10–15 min. Løsningen tok 21:44–22:00, kontrollen ca. 6 min.
+**Estimat:** 45–75 min.
 
----
+**Kobling:** T144.
 
-### T216.02 `[x]` Ta `scores_clip.csv` ut av git og lage den på nytt lokalt
+**Berørte filer:** `prosjektering/ombruk/rehabilitering_mot_nytt.md` (ny).
 
-**Mål:** CLIP-scorene er en lokal fil. Vurderingene og de ferdige vektene ligger i git, og en ny maskin får samme vekter og totalscorer.
+### T220.06 `[ ]` Bygningsdeler utenom tømmer: oversikt for ombruk
 
-**Les:** `scripts/score_clip.py`, `scripts/scoring_state.py`, `scripts/calibrate_combined.py`, `scripts/calibrate_tags.py`, `scripts/build_scores.py`, `scripts/score_all.py`, `docs/bildescoring.md`, `docs/referanse.md`.
+**Mål:** En enkel oversikt over tegl, naturstein, gulvbord, vinduer, dører, beslag og andre bygningsdeler, med omtrentlig mengde, tilstand og planlagt bruk.
+
+**Les:** Notatene og bildene fra befaringene 11.03 og 11.04.2026 (`historikk.md`, søk på datoene), tilstandsvurderingene og bildebasen.
+
+**Ferdig når:** Hver bygningsdel har mengde med kilde, eller står som «ikke kartlagt» med hva som må måles.
+
+**Estimat:** 30–45 min.
+
+**Berørte filer:** `prosjektering/ombruk/inventar.md` (ny).
+
+### T220.07 `[ ]` Fleksibilitet og flerbruk
+
+**Mål:** En analyse av hvordan bygget kan brukes fleksibelt og tilpasses senere: demonterbare boder, få inngrep i bæresystemet, mulig annen bruk per etasje, og hva det betyr for behovet for nytt areal.
+
+**Les:** `forretningsplan/`, arkitekttegningene og rammesøknaden.
+
+**Ferdig når:** Analysen svarer på søknadens tredje arbeidspakke og gir tallene klimagassberegningen trenger for unngått areal.
+
+**Estimat:** 30–45 min.
+
+**Berørte filer:** `prosjektering/ombruk/fleksibilitet.md` (ny).
+
+### T220.08 `[ ]` Klimagass: metode
+
+**Mål:** Et metodenotat som sier hvilken standard som følges, hvilke livsløpsfaser som regnes med, hvordan biogent karbon i ombrukt tømmer håndteres, og hvordan referansescenarioet fra søknaden settes opp.
+
+**Bakgrunn:** Søknaden lover sammenligning mot konvensjonell rivning, nyproduksjon og tradisjonell arealbruk, basert på EPD-er og «One Click LCA eller tilsvarende». Brukeren har lite forkunnskap, så notatet skal kunne leses uten.
+
+**Arbeidsdeling:** To Sonnet-agenter henter kilder med `curl`, én på standard og veiledere, én på eksempler på mulighetsstudier og hva Enova har godkjent. Opus skriver notatet.
+
+**Kontroll:** Nivå 2. Opus vurderer som klimarådgiver. Sonnet sjekker påstander mot kildene.
+
+**Ferdig når:** Hvert metodevalg har kilde, og notatet lister hvilke mengder og faktorer beregningen trenger.
+
+**Estimat:** 45–60 min.
+
+**Berørte filer:** `prosjektering/ombruk/klimagass/metode.md` (ny).
+
+### T220.09 `[ ]` Klimagass: utslippsfaktorer
+
+**Mål:** En tabell med utslippsfaktorer for konstruksjonsvirke, limtre, betong, armering, stål, tegl og de andre materialene i studien, hentet fra EPD-er eller anerkjente databaser.
+
+**Arbeidsdeling:** Sonnet henter faktorene med `curl` og lagrer kilden for hver. Ingen faktor tas fra hukommelsen.
+
+**Kontroll:** Nivå 1. Én Sonnet-agent sjekker tabellen mot kildene.
+
+**Ferdig når:** Hver faktor har enhet, livsløpsfase, kilde med lenke og dato for oppslaget.
+
+**Estimat:** 30–45 min.
+
+**Berørte filer:** `prosjektering/ombruk/klimagass/faktorer.csv` (ny).
+
+### T220.10 `[ ]` Klimagass: referansescenario
+
+**Mål:** Nøkkeltall for utslipp fra riving og nybygg per kvadratmeter for et tilsvarende bygg, og for avfallshåndtering av de aktuelle fraksjonene.
+
+**Arbeidsdeling:** Sonnet henter tallene med `curl` og lagrer kildene.
+
+**Kontroll:** Nivå 1. Én Sonnet-agent sjekker tallene mot kildene.
+
+**Ferdig når:** Hvert nøkkeltall har kilde, forutsetninger og gyldighetsområde.
+
+**Estimat:** 30–45 min.
+
+**Berørte filer:** `prosjektering/ombruk/klimagass/referanse.md` (ny).
+
+### T220.11 `[ ]` Franzefoss: sjekk av avfallstabellen mot kundeportalen
+
+**Mål:** Tabellen over leveranser til Franzefoss er sjekket mot kundeportalen, slik at ingen leveranse mangler og mengdene stemmer.
+
+**Bakgrunn:** Kundeportalen er `https://kundeportal.franzefoss.no/Gjenvinning/`. Brukernavnet står i miljøvariabelen `FRANZEFOSS_USER` og passordet i `FRANZEFOSS_PASS`. De er satt av brukeren 2026-12-20 og er tilgjengelige i samtaler som er startet etter det.
 
 **Fremgangsmåte:**
 
-1. Legg filen i `.gitignore`.
-2. Kalibrering og totalscore skal ikke starte fordi CLIP-filen er ulik fra maskin til maskin. De skal starte når vurderingene, bildene, taggene eller de andre scorene er endret.
-3. Mangler filen, lages den av `score_clip.py`. Mangler den når kalibrering eller totalscore kjøres alene, skal de si fra og ikke skrive resultater uten CLIP.
-4. Tester: frisk checkout uten CLIP-filen, ny vurdering, ny tagg og nytt bilde.
-5. Dokumentasjonen rettes.
-6. Brukeren slutter å spore filen i git og committer.
+1. Se på innloggingssiden uten å logge inn, og finn ut om `curl` eller et script med `uv run` holder.
+2. Logg inn og hent oversikten over leveranser, veiesedler og rapporter for hele prosjektperioden.
+3. Sammenlign med tabellen, og list det som mangler eller avviker.
+4. Har portalen eksport av alle leveranser, brukes eksporten som kilde, og tabellen lages på nytt fra den.
 
-**Stopp og spør:** git-kommandoer kjøres ikke uten tillatelse.
+**Stopp og spør:**
 
-**Ferdig når:** en simulert ny maskin uten CLIP-filen ikke endrer vekter eller totalscorer i `data/`, testene består, og kommandoene for git er lagt fram for brukeren.
+- Innlogging gjøres bare når brukeren har bedt om det i samtalen der deloppgaven løses.
+- Det leses bare i portalen. Ingenting bestilles, endres eller sendes inn der.
+- Brukernavn og passord leses fra miljøvariablene når scriptet kjører. De skrives aldri ut, og de lagres ikke i filer, logger eller i oppgaven.
+- Krever portalen nettleser med JavaScript, stopp og spør før noe installeres.
+- Mangler miljøvariablene, si fra i stedet for å be om passordet i chatten.
 
-**Estimat:** se forrige deloppgave.
+**Kontroll:** Nivå 1. Én Sonnet-agent sjekker tabellen mot det som er hentet.
 
-**Kobling:** Avhenger av T216.01.
+**Ferdig når:** Hver leveranse i portalen står i tabellen med samme dato, fraksjon og mengde, og avvikene er forklart eller lagt fram for brukeren. Datoen for oppslaget i portalen er ført.
 
-**Berørte filer:** `.gitignore`, `scripts/`, `tests/`, `data/scoring_state.json`, `docs/bildescoring.md`, `docs/referanse.md`
+**Estimat:** 30–60 min. Portalen er ikke undersøkt.
 
-**Løsning (2026-12-17):**
+**Kobling:** T220.03.
 
-- **Lokal fil:** `data/scores_clip.csv` står i `.gitignore`. Formatet og plassen er uendret. Mangler den, lager `score_clip.py` den på nytt. Det tok 2,5 minutter for alle 1 998 bildene.
-- **Hva som starter beregningene:** kalibrering og totalscore følger bildelista, taggene (`scores_ram.csv`), vurderingene og vektene, ikke CLIP-filen. Er den borte eller ufullstendig når den trengs, stopper stegene uten å skrive noe (`clip_problem()` i `scripts/scoring_state.py`).
-- **Feil funnet og rettet:** 387 bilder hadde 0,3–3,3 poeng for lav totalscore (2,8 i snitt). Sju gamle tagger manglet for dem og ble regnet som 0. Kalibreringen bruker nå bare taggene i `scores_ram.csv`. De andre bildene endret seg høyst 0,12. Bildene det gjelder, er de sist behandlede, ikke de sist fotograferte.
-- **Ny maskin:** simulert uten CLIP-filen. Vektene og totalscorene var uendret byte for byte. En CLIP-fil laget på nytt avvek høyst 0,0001.
-- **Rettet ved commit 2026-12-17 kl. 22.18:** sjekksummene i `scoring_state.json` gjaldt filene med Windows-linjeskift, mens git leverer dem med vanlige linjeskift. En ny maskin ville derfor regnet vektene på nytt. Kontrollen fanget det ikke, fordi den kopierte filene i stedet for å hente dem fra git. Sjekksummen ser nå bort fra linjeskift, og det er prøvd med filene slik git leverer dem.
-- **Tester:** ny `tests/test_clip_local.py`, og kjedetesten dekker at filen mangler. 33 tester består. Kjedetesten besto før rettingen av linjeskift og er ikke kjørt på nytt etter den.
-- **Git:** filen spores ikke lenger. Committet og pushet 2026-12-17 etter ja fra brukeren.
+**Berørte filer:** `prosjektering/ombruk/avfall/franzefoss.csv`, `prosjektering/ombruk/avfall/` (uttrekk fra portalen), `scripts/` (eventuelt script for uthenting), `README.md` ved nytt script.
 
-**Kontroll, agenter og tidsbruk:** felles med forrige deloppgave.
+### T220.12 `[ ]` Stokkene: klassifisering til ombruk
 
----
+**Mål:** Hver kartlagte stokk har dimensjon, tilstand og klasse: bærende ombruk, annen ombruk, eller ikke egnet.
 
-### T216.03 `[x]` Rydde `scores_clip.csv` ut av git-historikken
+**Fremgangsmåte:** Kriteriene skrives først og godkjennes av brukeren. Deretter klassifiseres stokkene.
 
-**Skal løses til slutt,** når de to første deloppgavene er ferdige, committet og pushet.
+**Kontroll:** Nivå 2. Opus vurderer kriteriene som RIB. Sonnet sjekker tabellen mot målingene.
 
-**Mål:** Avgjøre om det lønner seg å fjerne filen fra gamle commits, og i så fall gjøre det trygt.
+**Ferdig når:** Tabellen gir antall, løpemeter og volum per klasse.
 
-**Fremgangsmåte:**
+**Estimat:** 60–90 min.
 
-1. Mål hvor mye av `.git` (262 MB 2026-12-17) som skyldes filen, og list de andre største filene i historikken. Legg tallene fram for brukeren, som avgjør om og hva som skal fjernes.
-2. Ta en full sikkerhetskopi av repoet, og kontroller at alle kopiene på andre maskiner og i WSL er pushet.
-3. Fjern filen fra alle commits i en egen klone med `git-filter-repo`, og kontroller at dagens filer er uendret.
-4. Tvangspush til GitHub.
-5. Oppdater de andre kopiene. Filer utenfor git (`temp/`, `secrets/`, den lokale CLIP-filen) må ikke gå tapt. En gammel kopi må ikke pushes etterpå.
-6. Rett commit-ID-ene som står i `TASKS.md` (oppgaven om linjeskift).
+**Kobling:** T220.02, T204.
 
-**Målt 2026-12-17:** historikken er på 262 MB i 93 commits. `scores_clip.csv` opptar 49 MB (12 versjoner) og to lydopptak, `referat/nye/Varder.m4a` og `referat/nye/Fg3012.m4a`, 81 MB. PDF-ene opptar 35 MB og blir liggende.
+**Berørte filer:** `prosjektering/ombruk/stokker.csv` og `prosjektering/ombruk/stokker.md` (nye).
 
-**Avklart med brukeren (2026-12-17):** både CLIP-filen og de to lydopptakene fjernes fra historikken. Sikkerhetskopien legges i `C:\dev\backup\`. Tvangspush skjer først etter eget ja.
+### T220.13 `[ ]` Avfall: bilder og rapporter sett sammen
 
-**Stopp og spør:** hver git-kommando og nedlasting av `git-filter-repo` krever tillatelse. Tvangspush krever eget ja.
+**Mål:** En kort redegjørelse for hva som er tatt ut av bygget, hvordan det er sortert, hva som er levert og hva som er beholdt for ombruk, med mengder per fraksjon.
 
-**Kontroll:** hovedsesjonen gjør dette steg for steg med brukeren, uten agenter.
+**Ferdig når:** Mengdene stemmer med Franzefoss-tabellen, og bildene som skal illustrere sorteringen, er valgt.
 
-**Ferdig når:** brukeren har valgt å la være ut fra målingen, eller filen er borte fra historikken og alle kopiene er oppdatert.
+**Estimat:** 20–30 min.
 
-**Estimat:** 2 min for målingen, 10–20 min for resten.
+**Kobling:** T220.03, T220.04, T220.11.
 
-**Kobling:** Avhenger av T216.01 og T216.02.
+**Berørte filer:** `prosjektering/ombruk/avfall/README.md` (ny).
 
-**Løsning (2026-12-17):**
+### T220.14 `[ ]` Strategi for demontering, lagring og gjenbruk
 
-- `data/scores_clip.csv` og de to lydopptakene er fjernet fra alle commits med `git-filter-repo`, i en egen kopi. Historikken er redusert fra 262 til 123 MB.
-- **Kontroll:** alle 94 commits er med. Hver commit er sammenlignet fil for fil med den gamle, og bare de tre filene mangler. Dato, forfatter og melding er uendret. 84 commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet.
-- **Tvangspush** til `main` på GitHub kl. 22.27 etter eget ja fra brukeren. Det finnes ingen andre kopier av repoet.
-- **Sikkerhetskopi:** `C:\dev\backup\fjordgata30_2026-12-17_before_history_rewrite\` har hele den gamle historikken og de to lydopptakene. Opptakene finnes ikke lenger i repoet.
+**Mål:** En beskrivelse av hvordan bygningsdeler tas ned, merkes, lagres og settes inn igjen, og hva som kan gå videre til andre prosjekter.
 
-**Tidsbruk:** 22:15–22:29 etter klokka (`date`), mot estimert 12–22 min. Venting på svar fra brukeren er med.
+**Ferdig når:** Strategien dekker hver klasse av stokker og hver bygningsdel i oversikten, og svarer på søknadens andre arbeidspakke.
 
-**Andre runde 2026-12-18:** historikken var fortsatt på 122 MB, mest filer som er slettet fra repoet. Etter ja fra brukeren ble 302 slettede binærfiler fjernet fra alle commits: 182 PDF, 76 PNG, 16 JPG, 16 SVG, 7 DOCX, 4 XLSX og den gamle plasseringen av CLIP-filen (`scripts/scoring/scores_clip.csv`), som ble oversett første gang. Slettede tekstfiler er beholdt.
+**Estimat:** 30–45 min.
 
-- **Resultat:** 77 MB (73 MiB). Det som står igjen, er i bruk: ca. 60 MB bilder og tegninger og ca. 10 MB tekst og kode.
-- **Feil underveis:** første forsøk fjernet bare 150 stier, fordi lista var laget med `git rev-list --objects`, som bare gir én sti per fil. Samme PDF hadde ligget under flere stier. Lista ble laget på nytt fra filtreet i hver commit.
-- **Kontroll:** 95 commits før og etter, sammenlignet fil for fil. Ingen PDF eller DOCX er igjen i historikken. Alle commits har fått ny ID, og de to som er nevnt i oppgaven om linjeskift, er rettet på nytt.
-- **Tvangspush** kl. 08.34 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_second_rewrite\`.
-- **Tidsbruk:** 08:30–08:35 etter klokka (`date`), mot estimert 2 min for forberedelsen. Det første forsøket måtte gjøres om.
+**Kobling:** T220.06, T220.12, T220.13.
 
-**Tredje runde 2026-12-18:** etter ja fra brukeren er også alle slettede tekstfiler fjernet, det vil si alle 400 stier som ikke finnes i repoet i dag. 118 av dem hadde innhold som ikke lenger er i bruk (1,1 MB). De øvrige 282 var tidligere navn på filer som er flyttet eller omdøpt.
+**Berørte filer:** `prosjektering/ombruk/strategi.md` (ny).
 
-- **Resultat:** 73 MB (70 MiB), ned fra 77 MB. Historikken inneholder nå bare filer som finnes i repoet i dag, med de eldre versjonene deres.
-- **Følge:** historikken til en fil som er flyttet eller omdøpt, starter der den fikk dagens navn. Eldre versjoner under det gamle navnet ligger bare i sikkerhetskopien.
-- **Kontroll:** 97 commits før og etter, sammenlignet fil for fil. Ingen sti i historikken mangler i dagens repo. Commit-ID-ene i oppgaven om linjeskift er rettet på nytt.
-- **Tvangspush** kl. 08.54 etter eget ja. Sikkerhetskopi: `C:\dev\backup\fjordgata30_2026-12-18_before_third_rewrite\`.
-- **Tidsbruk:** 08:53–08:54 etter klokka (`date`). Ikke estimert på forhånd.
+### T220.15 `[ ]` Klimagass: mengder
+
+**Mål:** Én tabell med mengdene beregningen trenger: ombrukt materiale per type, det som blir stående, det som erstattes, avfall per fraksjon og unngått areal.
+
+**Ferdig når:** Hver mengde har enhet og kilde i repoet, og det som er anslått, er merket som anslag.
+
+**Estimat:** 30–45 min.
+
+**Kobling:** T220.05, T220.06, T220.07, T220.12, T220.13.
+
+**Berørte filer:** `prosjektering/ombruk/klimagass/mengder.csv` (ny).
+
+### T220.16 `[ ]` Klimagass: beregning og kontroll
+
+**Mål:** Beregnet klimagevinst for hvert av de tre temaene i søknaden, sammenlignet med referansescenarioet, med et script som lager resultatet fra mengder og faktorer.
+
+**Arbeidsdeling:** Opus skriver scriptet og resultatnotatet. Sonnet kjører og tester.
+
+**Kontroll:** Nivå 2. Opus vurderer som klimarådgiver: metode, forutsetninger og konklusjon. To Sonnet-agenter sjekker tall mot mengder og faktorer, og scriptet mot notatet.
+
+**Ferdig når:** Resultatet kan lages på nytt med én kommando, og hvert tall i notatet kommer fra scriptet.
+
+**Estimat:** 60–90 min.
+
+**Kobling:** T220.08, T220.09, T220.10, T220.15.
+
+**Berørte filer:** `scripts/` (nytt script), `prosjektering/ombruk/klimagass/resultat.md` (ny), `README.md`.
+
+### T220.17 `[ ]` Mulighetsstudien: sammenstilling
+
+**Mål:** Den ferdige studien som ett dokument, skrevet for Enova, etter disposisjonen. Studien beskriver hvem som har utført hver del, og hvilken kompetanse de har.
+
+**Arbeidsdeling:** Opus skriver. Sonnet setter inn tabeller og bilder.
+
+**Kontroll:** Nivå 3. Opus vurderer som saksbehandler i Enova. To til tre Sonnet-agenter sjekker tall mot grunnlaget, påstander mot kildene og at hvert krav og løfte er dekket.
+
+**Stopp og spør:** PDF eller docx lages bare når brukeren bestiller det.
+
+**Ferdig når:** Kravlista er krysset av punkt for punkt, og brukeren har godkjent studien.
+
+**Estimat:** 90–120 min.
+
+**Kobling:** T220.01, T220.05, T220.07, T220.14, T220.16.
+
+**Berørte filer:** `leveranser/` (studien, med dato-prefix).
+
+### T220.18 `[ ]` Deling av funn med Byantikvaren og ombruksaktører
+
+**Mål:** Det søknaden lover om deling er gjort eller planlagt: en liste over hva som deles med hvem, og utkast til oversendelse.
+
+**Stopp og spør:** Brukeren avgjør hvem som får hva, og sender selv.
+
+**Ferdig når:** Studien sier hva som er delt, og utkastene er godkjent.
+
+**Estimat:** 15–20 min.
+
+**Kobling:** T220.17.
+
+**Berørte filer:** `leveranser/` (utkast med dato-prefix).
+
+### T220.19 `[ ]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
+
+**Mål:** Innholdet til hvert felt i portalen, prosjektsammendraget, og vedleggene klare til opplasting. Brukeren leverer.
+
+**Bakgrunn:** Fordelingen mellom egne timer og innkjøpte tjenester avviker fra budsjettet i tilskuddsbrevet. Rapporten bruker samme kostnadsfordeling som tilskuddsbrevet, og avviket forklares kort og saklig der portalen ber om avvik. Forklaringen bygger på kostnadsredegjørelsen. Enovas generelle regler (`../stotte/background/laws/funders/enova/generelle_regler_bokmaal.flow.txt`, pkt. 5.2) sier sluttrapport innen én måned etter prosjektslutt, mens tilskuddsbrevet har en senere dato. Sikt derfor mot levering i januar.
+
+**Les:** Oppgavene om sluttrapporten og webskjemaet for energikartleggingen, som viser feltene og arbeidsgangen. Prosjektregnskapet lages i `../stotte`.
+
+**Stopp og spør:** Feltene i portalen må limes inn av brukeren hvis de avviker fra energikartleggingen. Prosjektsammendraget blir offentliggjort av Enova, så brukeren godkjenner teksten særskilt.
+
+**Kontroll:** Nivå 3. Opus vurderer som saksbehandler i Enova. Sonnet sjekker tallene mot prosjektregnskapet, og at studie, rapport og skjema forteller det samme.
+
+**Ferdig når:** Sluttrapporten er levert innen fristen, og kvitteringen er ført i oppgaven.
+
+**Estimat:** 45–60 min.
+
+**Kobling:** T220.17, T211.05, T214.07, T98, T214.02, T214.08.
+
+**Berørte filer:** `leveranser/` (innhold til portalen), `stotte/project_cards.json`, `historikk.md`.
 
 ---

@@ -1,439 +1,2093 @@
 {
- "_om": "Laget av scripts/kjeller_trappegang.py fra trappegang.json.",
- "areal_m2": 27.8,
- "utstøping": {
-  "0.0": {
-   "tykkelse_m": 0.7,
-   "volum_m3": 19.4
+ "_om": "Laget av scripts/kjeller_trappegang.py fra trappegang.json (2026-12-19, bekreftet geometri).",
+ "rom_areal_m2": 27.8,
+ "fotavtrykk_areal_m2": 31.9,
+ "krav": {
+  "stopeskjot_vinkelendring": "1/500",
+  "fuge_bevegelse_mm": "kapasiteten til fugesystemet",
+  "dor_sprang_mm": 20
+ },
+ "alternativer": {
+  "0": {
+   "navn": "Betong under platået og trappa, støpt sammen med karet",
+   "karplate_m": 0.7,
+   "underkant_karplate": 1.0,
+   "fuge": false,
+   "volumer_m3": {
+    "utstoping_m3": 12.7,
+    "karplate_m3": 22.3,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 13.4,
+    "plataa_xps_m3": 0.0,
+    "trapp_betong_m3": 1.5,
+    "trapp_xps_m3": 0.0
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1583,
+    "mot_oppdrift": 1265
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 1265,
+    "U_kN": 748,
+    "forhold": 1.52
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 57.2,
+     "grunntrykk_faktisk_kPa": 83.0,
+     "grunntrykk_bruddgrense_kPa": 151.9,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.5,
+      "Fyll, middels": 0.9,
+      "Fyll, svak": 1.16,
+      "Fyll, svak og lett (mye koks)": 1.59
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.34,
+      "Fyll, middels": 0.55,
+      "Fyll, svak": 0.69,
+      "Fyll, svak og lett (mye koks)": 0.82
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 49.7,
+     "grunntrykk_faktisk_kPa": 75.5,
+     "grunntrykk_bruddgrense_kPa": 141.7,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.46,
+      "Fyll, middels": 0.84,
+      "Fyll, svak": 1.08,
+      "Fyll, svak og lett (mye koks)": 1.48
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.32,
+      "Fyll, middels": 0.52,
+      "Fyll, svak": 0.64,
+      "Fyll, svak og lett (mye koks)": 0.77
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 42.2,
+     "grunntrykk_faktisk_kPa": 68.0,
+     "grunntrykk_bruddgrense_kPa": 131.6,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.43,
+      "Fyll, middels": 0.78,
+      "Fyll, svak": 1.0,
+      "Fyll, svak og lett (mye koks)": 1.38
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.3,
+      "Fyll, middels": 0.48,
+      "Fyll, svak": 0.6,
+      "Fyll, svak og lett (mye koks)": 0.71
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      17,
+      63
+     ],
+     "utvidelsen_mm": [
+      29,
+      114
+     ],
+     "trapperommet_middel_mm": [
+      41,
+      133
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/107",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/71",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 107,
+      "M 2.0 MPa, fyll til -0.5": "1/71",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 185,
+      "M 3.5 MPa, fyll til -0.5": "1/120",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 261,
+      "M 5.0 MPa, fyll til -0.5": "1/167",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 132,
+      "M 2.0 MPa, fyll til -1.5": "1/90",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 223,
+      "M 3.5 MPa, fyll til -1.5": "1/149",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 308,
+      "M 5.0 MPa, fyll til -1.5": "1/201",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 189,
+      "M 2.0 MPa, fyll til -3.0": "1/130",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 305,
+      "M 3.5 MPa, fyll til -3.0": "1/202",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 404,
+      "M 5.0 MPa, fyll til -3.0": "1/260"
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      177
+     ],
+     "muren_mm": [
+      46,
+      187
+     ],
+     "utvidelsen_mm": [
+      55,
+      214
+     ],
+     "trapperommet_middel_mm": [
+      70,
+      220
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/140",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/73",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 140,
+      "M 2.0 MPa, fyll til -0.5": "1/73",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 243,
+      "M 3.5 MPa, fyll til -0.5": "1/125",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 344,
+      "M 5.0 MPa, fyll til -0.5": "1/173",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 178,
+      "M 2.0 MPa, fyll til -1.5": "1/94",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 301,
+      "M 3.5 MPa, fyll til -1.5": "1/156",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 415,
+      "M 5.0 MPa, fyll til -1.5": "1/210",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 280,
+      "M 2.0 MPa, fyll til -3.0": "1/139",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 444,
+      "M 3.5 MPa, fyll til -3.0": "1/216",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 580,
+      "M 5.0 MPa, fyll til -3.0": "1/276"
+     }
+    }
+   },
+   "innenfor_krav": false
   },
-  "0.3": {
-   "tykkelse_m": 0.4,
-   "volum_m3": 11.1
+  "B": {
+   "navn": "Innstøpt XPS under platået og trappa, støpt sammen med karet",
+   "karplate_m": 0.7,
+   "underkant_karplate": 1.0,
+   "fuge": false,
+   "volumer_m3": {
+    "utstoping_m3": 12.7,
+    "karplate_m3": 22.3,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 2.8,
+    "plataa_xps_m3": 10.6,
+    "trapp_betong_m3": 0.8,
+    "trapp_xps_m3": 0.7
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1307,
+    "mot_oppdrift": 988
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 988,
+    "U_kN": 748,
+    "forhold": 1.19
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 48.5,
+     "grunntrykk_faktisk_kPa": 74.3,
+     "grunntrykk_bruddgrense_kPa": 140.2,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.46,
+      "Fyll, middels": 0.83,
+      "Fyll, svak": 1.07,
+      "Fyll, svak og lett (mye koks)": 1.47
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.31,
+      "Fyll, middels": 0.51,
+      "Fyll, svak": 0.64,
+      "Fyll, svak og lett (mye koks)": 0.76
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 41.0,
+     "grunntrykk_faktisk_kPa": 66.8,
+     "grunntrykk_bruddgrense_kPa": 130.0,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.42,
+      "Fyll, middels": 0.77,
+      "Fyll, svak": 0.99,
+      "Fyll, svak og lett (mye koks)": 1.36
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.29,
+      "Fyll, middels": 0.47,
+      "Fyll, svak": 0.59,
+      "Fyll, svak og lett (mye koks)": 0.71
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 33.5,
+     "grunntrykk_faktisk_kPa": 59.3,
+     "grunntrykk_bruddgrense_kPa": 119.9,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.39,
+      "Fyll, middels": 0.71,
+      "Fyll, svak": 0.91,
+      "Fyll, svak og lett (mye koks)": 1.25
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.27,
+      "Fyll, middels": 0.44,
+      "Fyll, svak": 0.55,
+      "Fyll, svak og lett (mye koks)": 0.65
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      16,
+      61
+     ],
+     "utvidelsen_mm": [
+      26,
+      103
+     ],
+     "trapperommet_middel_mm": [
+      37,
+      118
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/129",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/85",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 129,
+      "M 2.0 MPa, fyll til -0.5": "1/85",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 223,
+      "M 3.5 MPa, fyll til -0.5": "1/144",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 315,
+      "M 5.0 MPa, fyll til -0.5": "1/199",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 159,
+      "M 2.0 MPa, fyll til -1.5": "1/108",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 269,
+      "M 3.5 MPa, fyll til -1.5": "1/179",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 372,
+      "M 5.0 MPa, fyll til -1.5": "1/241",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 230,
+      "M 2.0 MPa, fyll til -3.0": "1/156",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 370,
+      "M 3.5 MPa, fyll til -3.0": "1/242",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 489,
+      "M 5.0 MPa, fyll til -3.0": "1/311"
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      177
+     ],
+     "muren_mm": [
+      46,
+      185
+     ],
+     "utvidelsen_mm": [
+      52,
+      205
+     ],
+     "trapperommet_middel_mm": [
+      66,
+      205
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/181",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/88",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 181,
+      "M 2.0 MPa, fyll til -0.5": "1/88",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 313,
+      "M 3.5 MPa, fyll til -0.5": "1/150",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 443,
+      "M 5.0 MPa, fyll til -0.5": "1/209",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 232,
+      "M 2.0 MPa, fyll til -1.5": "1/114",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 392,
+      "M 3.5 MPa, fyll til -1.5": "1/188",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 540,
+      "M 5.0 MPa, fyll til -1.5": "1/254",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 380,
+      "M 2.0 MPa, fyll til -3.0": "1/169",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 597,
+      "M 3.5 MPa, fyll til -3.0": "1/262",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 773,
+      "M 5.0 MPa, fyll til -3.0": "1/335"
+     }
+    }
+   },
+   "innenfor_krav": false
   },
-  "0.6": {
-   "tykkelse_m": 0.1,
-   "volum_m3": 2.8
+  "B tynn": {
+   "navn": "Som B, med den tynneste karplata som holder oppdriften alene",
+   "karplate_m": 0.35,
+   "underkant_karplate": 1.35,
+   "fuge": false,
+   "volumer_m3": {
+    "utstoping_m3": 23.9,
+    "karplate_m3": 11.1,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 2.8,
+    "plataa_xps_m3": 10.6,
+    "trapp_betong_m3": 0.8,
+    "trapp_xps_m3": 0.7
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1307,
+    "mot_oppdrift": 710
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 710,
+    "U_kN": 637,
+    "forhold": 1.0
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 48.5,
+     "grunntrykk_faktisk_kPa": 74.3,
+     "grunntrykk_bruddgrense_kPa": 140.2,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.46,
+      "Fyll, middels": 0.83,
+      "Fyll, svak": 1.07,
+      "Fyll, svak og lett (mye koks)": 1.47
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.31,
+      "Fyll, middels": 0.51,
+      "Fyll, svak": 0.64,
+      "Fyll, svak og lett (mye koks)": 0.76
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 41.0,
+     "grunntrykk_faktisk_kPa": 66.8,
+     "grunntrykk_bruddgrense_kPa": 130.0,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.42,
+      "Fyll, middels": 0.77,
+      "Fyll, svak": 0.99,
+      "Fyll, svak og lett (mye koks)": 1.36
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.29,
+      "Fyll, middels": 0.47,
+      "Fyll, svak": 0.59,
+      "Fyll, svak og lett (mye koks)": 0.71
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 33.5,
+     "grunntrykk_faktisk_kPa": 59.3,
+     "grunntrykk_bruddgrense_kPa": 119.9,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.39,
+      "Fyll, middels": 0.71,
+      "Fyll, svak": 0.91,
+      "Fyll, svak og lett (mye koks)": 1.25
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.27,
+      "Fyll, middels": 0.44,
+      "Fyll, svak": 0.55,
+      "Fyll, svak og lett (mye koks)": 0.65
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      16,
+      61
+     ],
+     "utvidelsen_mm": [
+      26,
+      103
+     ],
+     "trapperommet_middel_mm": [
+      37,
+      118
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/129",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/85",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 129,
+      "M 2.0 MPa, fyll til -0.5": "1/85",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 223,
+      "M 3.5 MPa, fyll til -0.5": "1/144",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 315,
+      "M 5.0 MPa, fyll til -0.5": "1/199",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 159,
+      "M 2.0 MPa, fyll til -1.5": "1/108",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 269,
+      "M 3.5 MPa, fyll til -1.5": "1/179",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 372,
+      "M 5.0 MPa, fyll til -1.5": "1/241",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 230,
+      "M 2.0 MPa, fyll til -3.0": "1/156",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 370,
+      "M 3.5 MPa, fyll til -3.0": "1/242",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 489,
+      "M 5.0 MPa, fyll til -3.0": "1/311"
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      177
+     ],
+     "muren_mm": [
+      46,
+      185
+     ],
+     "utvidelsen_mm": [
+      52,
+      205
+     ],
+     "trapperommet_middel_mm": [
+      66,
+      205
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/181",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "vinkelendring_overgangen_maks": "1/88",
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 181,
+      "M 2.0 MPa, fyll til -0.5": "1/88",
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 313,
+      "M 3.5 MPa, fyll til -0.5": "1/150",
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 443,
+      "M 5.0 MPa, fyll til -0.5": "1/209",
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 232,
+      "M 2.0 MPa, fyll til -1.5": "1/114",
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 392,
+      "M 3.5 MPa, fyll til -1.5": "1/188",
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 540,
+      "M 5.0 MPa, fyll til -1.5": "1/254",
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 380,
+      "M 2.0 MPa, fyll til -3.0": "1/169",
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 597,
+      "M 3.5 MPa, fyll til -3.0": "1/262",
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 773,
+      "M 5.0 MPa, fyll til -3.0": "1/335"
+     }
+    }
+   },
+   "innenfor_krav": false
+  },
+  "A": {
+   "navn": "Betong under platået og trappa, bevegelsesfuge med fugebånd mot karet",
+   "karplate_m": 0.7,
+   "underkant_karplate": 1.0,
+   "fuge": true,
+   "volumer_m3": {
+    "utstoping_m3": 12.7,
+    "karplate_m3": 22.3,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 13.4,
+    "plataa_xps_m3": 0.0,
+    "trapp_betong_m3": 1.5,
+    "trapp_xps_m3": 0.0
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1583,
+    "mot_oppdrift": 1265
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 1265,
+    "U_kN": 748,
+    "forhold": 1.52
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 57.2,
+     "grunntrykk_faktisk_kPa": 83.0,
+     "grunntrykk_bruddgrense_kPa": 151.9,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.5,
+      "Fyll, middels": 0.9,
+      "Fyll, svak": 1.16,
+      "Fyll, svak og lett (mye koks)": 1.59
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.34,
+      "Fyll, middels": 0.55,
+      "Fyll, svak": 0.69,
+      "Fyll, svak og lett (mye koks)": 0.82
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 49.7,
+     "grunntrykk_faktisk_kPa": 75.5,
+     "grunntrykk_bruddgrense_kPa": 141.7,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.46,
+      "Fyll, middels": 0.84,
+      "Fyll, svak": 1.08,
+      "Fyll, svak og lett (mye koks)": 1.48
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.32,
+      "Fyll, middels": 0.52,
+      "Fyll, svak": 0.64,
+      "Fyll, svak og lett (mye koks)": 0.77
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 42.2,
+     "grunntrykk_faktisk_kPa": 68.0,
+     "grunntrykk_bruddgrense_kPa": 131.6,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.43,
+      "Fyll, middels": 0.78,
+      "Fyll, svak": 1.0,
+      "Fyll, svak og lett (mye koks)": 1.38
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.3,
+      "Fyll, middels": 0.48,
+      "Fyll, svak": 0.6,
+      "Fyll, svak og lett (mye koks)": 0.71
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      17,
+      63
+     ],
+     "utvidelsen_mm": [
+      29,
+      114
+     ],
+     "trapperommet_middel_mm": [
+      41,
+      133
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/107",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      6,
+      89
+     ],
+     "apning_mm": 28,
+     "samlet_bevegelse_maks_mm": 92,
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 107,
+      "M 2.0 MPa, fyll til -0.5": 89,
+      "M 2.0 MPa, fyll til -0.5, samlet": 92,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 185,
+      "M 3.5 MPa, fyll til -0.5": 52,
+      "M 3.5 MPa, fyll til -0.5, samlet": 54,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 261,
+      "M 5.0 MPa, fyll til -0.5": 37,
+      "M 5.0 MPa, fyll til -0.5, samlet": 38,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 132,
+      "M 2.0 MPa, fyll til -1.5": 74,
+      "M 2.0 MPa, fyll til -1.5, samlet": 76,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 223,
+      "M 3.5 MPa, fyll til -1.5": 44,
+      "M 3.5 MPa, fyll til -1.5, samlet": 45,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 308,
+      "M 5.0 MPa, fyll til -1.5": 32,
+      "M 5.0 MPa, fyll til -1.5, samlet": 33,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 189,
+      "M 2.0 MPa, fyll til -3.0": 56,
+      "M 2.0 MPa, fyll til -3.0, samlet": 58,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 305,
+      "M 3.5 MPa, fyll til -3.0": 35,
+      "M 3.5 MPa, fyll til -3.0, samlet": 36,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 404,
+      "M 5.0 MPa, fyll til -3.0": 26,
+      "M 5.0 MPa, fyll til -3.0, samlet": 27
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      177
+     ],
+     "muren_mm": [
+      46,
+      187
+     ],
+     "utvidelsen_mm": [
+      55,
+      214
+     ],
+     "trapperommet_middel_mm": [
+      70,
+      220
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/140",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      6,
+      95
+     ],
+     "apning_mm": 28,
+     "samlet_bevegelse_maks_mm": 98,
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 140,
+      "M 2.0 MPa, fyll til -0.5": 95,
+      "M 2.0 MPa, fyll til -0.5, samlet": 98,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 243,
+      "M 3.5 MPa, fyll til -0.5": 55,
+      "M 3.5 MPa, fyll til -0.5, samlet": 57,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 344,
+      "M 5.0 MPa, fyll til -0.5": 40,
+      "M 5.0 MPa, fyll til -0.5, samlet": 41,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 178,
+      "M 2.0 MPa, fyll til -1.5": 79,
+      "M 2.0 MPa, fyll til -1.5, samlet": 81,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 301,
+      "M 3.5 MPa, fyll til -1.5": 47,
+      "M 3.5 MPa, fyll til -1.5, samlet": 48,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 415,
+      "M 5.0 MPa, fyll til -1.5": 34,
+      "M 5.0 MPa, fyll til -1.5, samlet": 35,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 280,
+      "M 2.0 MPa, fyll til -3.0": 60,
+      "M 2.0 MPa, fyll til -3.0, samlet": 63,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 444,
+      "M 3.5 MPa, fyll til -3.0": 37,
+      "M 3.5 MPa, fyll til -3.0, samlet": 39,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 580,
+      "M 5.0 MPa, fyll til -3.0": 28,
+      "M 5.0 MPa, fyll til -3.0, samlet": 29
+     }
+    }
+   },
+   "innenfor_krav": false
+  },
+  "A+B": {
+   "navn": "Innstøpt XPS under platået og trappa, bevegelsesfuge med fugebånd mot karet",
+   "karplate_m": 0.7,
+   "underkant_karplate": 1.0,
+   "fuge": true,
+   "volumer_m3": {
+    "utstoping_m3": 12.7,
+    "karplate_m3": 22.3,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 2.8,
+    "plataa_xps_m3": 10.6,
+    "trapp_betong_m3": 0.8,
+    "trapp_xps_m3": 0.7
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1307,
+    "mot_oppdrift": 988
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 988,
+    "U_kN": 748,
+    "forhold": 1.19
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 48.5,
+     "grunntrykk_faktisk_kPa": 74.3,
+     "grunntrykk_bruddgrense_kPa": 140.2,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.46,
+      "Fyll, middels": 0.83,
+      "Fyll, svak": 1.07,
+      "Fyll, svak og lett (mye koks)": 1.47
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.31,
+      "Fyll, middels": 0.51,
+      "Fyll, svak": 0.64,
+      "Fyll, svak og lett (mye koks)": 0.76
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 41.0,
+     "grunntrykk_faktisk_kPa": 66.8,
+     "grunntrykk_bruddgrense_kPa": 130.0,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.42,
+      "Fyll, middels": 0.77,
+      "Fyll, svak": 0.99,
+      "Fyll, svak og lett (mye koks)": 1.36
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.29,
+      "Fyll, middels": 0.47,
+      "Fyll, svak": 0.59,
+      "Fyll, svak og lett (mye koks)": 0.71
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 33.5,
+     "grunntrykk_faktisk_kPa": 59.3,
+     "grunntrykk_bruddgrense_kPa": 119.9,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.39,
+      "Fyll, middels": 0.71,
+      "Fyll, svak": 0.91,
+      "Fyll, svak og lett (mye koks)": 1.25
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.27,
+      "Fyll, middels": 0.44,
+      "Fyll, svak": 0.55,
+      "Fyll, svak og lett (mye koks)": 0.65
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      16,
+      61
+     ],
+     "utvidelsen_mm": [
+      26,
+      103
+     ],
+     "trapperommet_middel_mm": [
+      37,
+      118
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/129",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      5,
+      74
+     ],
+     "apning_mm": 24,
+     "samlet_bevegelse_maks_mm": 77,
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 129,
+      "M 2.0 MPa, fyll til -0.5": 74,
+      "M 2.0 MPa, fyll til -0.5, samlet": 77,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 223,
+      "M 3.5 MPa, fyll til -0.5": 43,
+      "M 3.5 MPa, fyll til -0.5, samlet": 45,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 315,
+      "M 5.0 MPa, fyll til -0.5": 31,
+      "M 5.0 MPa, fyll til -0.5, samlet": 32,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 159,
+      "M 2.0 MPa, fyll til -1.5": 61,
+      "M 2.0 MPa, fyll til -1.5, samlet": 63,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 269,
+      "M 3.5 MPa, fyll til -1.5": 37,
+      "M 3.5 MPa, fyll til -1.5, samlet": 38,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 372,
+      "M 5.0 MPa, fyll til -1.5": 27,
+      "M 5.0 MPa, fyll til -1.5, samlet": 28,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 230,
+      "M 2.0 MPa, fyll til -3.0": 47,
+      "M 2.0 MPa, fyll til -3.0, samlet": 49,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 370,
+      "M 3.5 MPa, fyll til -3.0": 29,
+      "M 3.5 MPa, fyll til -3.0, samlet": 30,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 489,
+      "M 5.0 MPa, fyll til -3.0": 22,
+      "M 5.0 MPa, fyll til -3.0, samlet": 23
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      177
+     ],
+     "muren_mm": [
+      46,
+      185
+     ],
+     "utvidelsen_mm": [
+      52,
+      205
+     ],
+     "trapperommet_middel_mm": [
+      66,
+      205
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/181",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      5,
+      80
+     ],
+     "apning_mm": 24,
+     "samlet_bevegelse_maks_mm": 82,
+     "innenfor_krav": false,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 181,
+      "M 2.0 MPa, fyll til -0.5": 80,
+      "M 2.0 MPa, fyll til -0.5, samlet": 82,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 313,
+      "M 3.5 MPa, fyll til -0.5": 47,
+      "M 3.5 MPa, fyll til -0.5, samlet": 48,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 443,
+      "M 5.0 MPa, fyll til -0.5": 33,
+      "M 5.0 MPa, fyll til -0.5, samlet": 34,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 232,
+      "M 2.0 MPa, fyll til -1.5": 66,
+      "M 2.0 MPa, fyll til -1.5, samlet": 69,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 392,
+      "M 3.5 MPa, fyll til -1.5": 40,
+      "M 3.5 MPa, fyll til -1.5, samlet": 41,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 540,
+      "M 5.0 MPa, fyll til -1.5": 29,
+      "M 5.0 MPa, fyll til -1.5, samlet": 30,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 380,
+      "M 2.0 MPa, fyll til -3.0": 51,
+      "M 2.0 MPa, fyll til -3.0, samlet": 53,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 597,
+      "M 3.5 MPa, fyll til -3.0": 31,
+      "M 3.5 MPa, fyll til -3.0, samlet": 33,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 773,
+      "M 5.0 MPa, fyll til -3.0": 24,
+      "M 5.0 MPa, fyll til -3.0, samlet": 25
+     }
+    }
+   },
+   "innenfor_krav": false
+  },
+  "A+B lettest": {
+   "navn": "Som A+B, med XPS også mellom plata i landkaret og karplata, den tynneste karplata, og kassen forankret til plata i landkaret og vangene mot oppdrift",
+   "karplate_m": 0.3,
+   "underkant_karplate": 1.4,
+   "fuge": true,
+   "volumer_m3": {
+    "utstoping_m3": 21.6,
+    "karplate_m3": 9.6,
+    "vegger_m3": 11.4,
+    "plataa_betong_m3": 2.8,
+    "plataa_xps_m3": 10.6,
+    "trapp_betong_m3": 0.8,
+    "trapp_xps_m3": 0.7,
+    "kant_og_fortykning_m3": 4.6
+   },
+   "vekt_kN": {
+    "over_plata_i_landkaret": 792,
+    "mot_oppdrift": 1027
+   },
+   "oppdrift_ved_dim_vannstand": {
+    "G_kN": 1027,
+    "U_kN": 876,
+    "forhold": 1.06
+   },
+   "grunntrykk": {
+    "0.0": {
+     "egenvekt_trapperommet_kPa": 25.8,
+     "grunntrykk_faktisk_kPa": 51.5,
+     "grunntrykk_bruddgrense_kPa": 109.5,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.36,
+      "Fyll, middels": 0.65,
+      "Fyll, svak": 0.83,
+      "Fyll, svak og lett (mye koks)": 1.14
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.25,
+      "Fyll, middels": 0.4,
+      "Fyll, svak": 0.5,
+      "Fyll, svak og lett (mye koks)": 0.59
+     }
+    },
+    "0.3": {
+     "egenvekt_trapperommet_kPa": 24.9,
+     "grunntrykk_faktisk_kPa": 50.6,
+     "grunntrykk_bruddgrense_kPa": 108.2,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.35,
+      "Fyll, middels": 0.64,
+      "Fyll, svak": 0.82,
+      "Fyll, svak og lett (mye koks)": 1.13
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.24,
+      "Fyll, middels": 0.39,
+      "Fyll, svak": 0.49,
+      "Fyll, svak og lett (mye koks)": 0.59
+     }
+    },
+    "0.6": {
+     "egenvekt_trapperommet_kPa": 24.0,
+     "grunntrykk_faktisk_kPa": 49.7,
+     "grunntrykk_bruddgrense_kPa": 107.0,
+     "utnyttelse_bare_plata_rundt": {
+      "RIB": 0.35,
+      "Fyll, middels": 0.63,
+      "Fyll, svak": 0.81,
+      "Fyll, svak og lett (mye koks)": 1.12
+     },
+     "utnyttelse_plata_og_egenvekt_rundt": {
+      "RIB": 0.24,
+      "Fyll, middels": 0.39,
+      "Fyll, svak": 0.49,
+      "Fyll, svak og lett (mye koks)": 0.58
+     }
+    }
+   },
+   "setning": {
+    "faktisk": {
+     "karet_mm": [
+      11,
+      45
+     ],
+     "muren_mm": [
+      15,
+      57
+     ],
+     "utvidelsen_mm": [
+      21,
+      83
+     ],
+     "trapperommet_middel_mm": [
+      29,
+      91
+     ],
+     "trapperommet_helning_mot_kanalen": "1/807",
+     "utvidelsen_vinkelendring_maks": "1/209",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/4790",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      3,
+      46
+     ],
+     "apning_mm": 13,
+     "samlet_bevegelse_maks_mm": 48,
+     "innenfor_krav": true,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 209,
+      "M 2.0 MPa, fyll til -0.5": 46,
+      "M 2.0 MPa, fyll til -0.5, samlet": 48,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 361,
+      "M 3.5 MPa, fyll til -0.5": 27,
+      "M 3.5 MPa, fyll til -0.5, samlet": 28,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 508,
+      "M 5.0 MPa, fyll til -0.5": 19,
+      "M 5.0 MPa, fyll til -0.5, samlet": 20,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 261,
+      "M 2.0 MPa, fyll til -1.5": 38,
+      "M 2.0 MPa, fyll til -1.5, samlet": 40,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 439,
+      "M 3.5 MPa, fyll til -1.5": 23,
+      "M 3.5 MPa, fyll til -1.5, samlet": 24,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 604,
+      "M 5.0 MPa, fyll til -1.5": 17,
+      "M 5.0 MPa, fyll til -1.5, samlet": 17,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 383,
+      "M 2.0 MPa, fyll til -3.0": 29,
+      "M 2.0 MPa, fyll til -3.0, samlet": 30,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 612,
+      "M 3.5 MPa, fyll til -3.0": 18,
+      "M 3.5 MPa, fyll til -3.0, samlet": 19,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 803,
+      "M 5.0 MPa, fyll til -3.0": 14,
+      "M 5.0 MPa, fyll til -3.0, samlet": 14
+     }
+    },
+    "eurokode_psi2": {
+     "karet_mm": [
+      42,
+      176
+     ],
+     "muren_mm": [
+      44,
+      181
+     ],
+     "utvidelsen_mm": [
+      47,
+      189
+     ],
+     "trapperommet_middel_mm": [
+      58,
+      177
+     ],
+     "trapperommet_helning_mot_kanalen": "1/230",
+     "utvidelsen_vinkelendring_maks": "1/390",
+     "utvidelsen_vinkelendring_uten_trapperommet": "1/448",
+     "utvidelsen_innenfor_krav": false,
+     "sprang_ved_fugen_mm": [
+      3,
+      52
+     ],
+     "apning_mm": 13,
+     "samlet_bevegelse_maks_mm": 53,
+     "innenfor_krav": true,
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 390,
+      "M 2.0 MPa, fyll til -0.5": 52,
+      "M 2.0 MPa, fyll til -0.5, samlet": 53,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 675,
+      "M 3.5 MPa, fyll til -0.5": 30,
+      "M 3.5 MPa, fyll til -0.5, samlet": 31,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 954,
+      "M 5.0 MPa, fyll til -0.5": 22,
+      "M 5.0 MPa, fyll til -0.5, samlet": 22,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 537,
+      "M 2.0 MPa, fyll til -1.5": 43,
+      "M 2.0 MPa, fyll til -1.5, samlet": 45,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 898,
+      "M 3.5 MPa, fyll til -1.5": 26,
+      "M 3.5 MPa, fyll til -1.5, samlet": 27,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 1228,
+      "M 5.0 MPa, fyll til -1.5": 19,
+      "M 5.0 MPa, fyll til -1.5, samlet": 19,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 1114,
+      "M 2.0 MPa, fyll til -3.0": 33,
+      "M 2.0 MPa, fyll til -3.0, samlet": 35,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 1644,
+      "M 3.5 MPa, fyll til -3.0": 21,
+      "M 3.5 MPa, fyll til -3.0, samlet": 21,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 2030,
+      "M 5.0 MPa, fyll til -3.0": 15,
+      "M 5.0 MPa, fyll til -3.0, samlet": 16
+     }
+    }
+   },
+   "innenfor_krav": true
+  },
+  "C": {
+   "navn": "Trapperommet utenfor karet, flomdør mot kjelleren (fylles ved høyvann)",
+   "vekt_kN": {
+    "over_plata_i_landkaret": 1116
+   },
+   "setning": {
+    "eurokode_psi2": {
+     "trapperommet_middel_mm": [
+      63,
+      195
+     ],
+     "sprang_ved_fugen_mm": [
+      4,
+      69
+     ],
+     "utvidelsen_vinkelendring_maks": "1/226",
+     "per_leire_og_fyll": {
+      "M 2.0 MPa, fyll til -0.5, utvidelsen 1/x": 226,
+      "M 2.0 MPa, fyll til -0.5": 69,
+      "M 2.0 MPa, fyll til -0.5, samlet": 71,
+      "M 3.5 MPa, fyll til -0.5, utvidelsen 1/x": 391,
+      "M 3.5 MPa, fyll til -0.5": 41,
+      "M 3.5 MPa, fyll til -0.5, samlet": 41,
+      "M 5.0 MPa, fyll til -0.5, utvidelsen 1/x": 553,
+      "M 5.0 MPa, fyll til -0.5": 29,
+      "M 5.0 MPa, fyll til -0.5, samlet": 30,
+      "M 2.0 MPa, fyll til -1.5, utvidelsen 1/x": 294,
+      "M 2.0 MPa, fyll til -1.5": 58,
+      "M 2.0 MPa, fyll til -1.5, samlet": 59,
+      "M 3.5 MPa, fyll til -1.5, utvidelsen 1/x": 495,
+      "M 3.5 MPa, fyll til -1.5": 34,
+      "M 3.5 MPa, fyll til -1.5, samlet": 35,
+      "M 5.0 MPa, fyll til -1.5, utvidelsen 1/x": 682,
+      "M 5.0 MPa, fyll til -1.5": 25,
+      "M 5.0 MPa, fyll til -1.5, samlet": 26,
+      "M 2.0 MPa, fyll til -3.0, utvidelsen 1/x": 503,
+      "M 2.0 MPa, fyll til -3.0": 44,
+      "M 2.0 MPa, fyll til -3.0, samlet": 46,
+      "M 3.5 MPa, fyll til -3.0, utvidelsen 1/x": 782,
+      "M 3.5 MPa, fyll til -3.0": 27,
+      "M 3.5 MPa, fyll til -3.0, samlet": 28,
+      "M 5.0 MPa, fyll til -3.0, utvidelsen 1/x": 1004,
+      "M 5.0 MPa, fyll til -3.0": 21,
+      "M 5.0 MPa, fyll til -3.0, samlet": 21
+     }
+    }
+   },
+   "innenfor_krav": false
+  },
+  "E": {
+   "navn": "Trapperommet på peler (setter seg ikke), karet setter seg som uten trapperommet",
+   "sprang_ved_fugen_mm": [
+    39,
+    164
+   ],
+   "per_leire_og_fyll": {
+    "M 2.0 MPa, fyll til -0.5": 164,
+    "M 3.5 MPa, fyll til -0.5": 95,
+    "M 5.0 MPa, fyll til -0.5": 67,
+    "M 2.0 MPa, fyll til -1.5": 151,
+    "M 3.5 MPa, fyll til -1.5": 88,
+    "M 5.0 MPa, fyll til -1.5": 62,
+    "M 2.0 MPa, fyll til -3.0": 132,
+    "M 3.5 MPa, fyll til -3.0": 78,
+    "M 5.0 MPa, fyll til -3.0": 56
+   },
+   "innenfor_krav": false
+  },
+  "D": {
+   "navn": "Forbelastning før fugen eller skjøten lukkes",
+   "leire_tykkelse_m": 13.5,
+   "dreneringslengde_m": 6.75,
+   "tid_90_prosent_aar": {
+    "1.0": 38.6,
+    "3.0": 12.9,
+    "10.0": 3.9
+   },
+   "innenfor_krav": null
   }
+ },
+ "valgt": "A+B lettest",
+ "last_paa_plata_i_landkaret": {
+  "fotavtrykk": {
+   "u": [
+    11.84,
+    17.6
+   ],
+   "v": [
+    24.12,
+    29.65
+   ],
+   "areal_m2": 31.9
+  },
+  "vekt_kN": 792,
+  "egenvekt_kPa": 24.9,
+  "smurt_ut_i_landkaret_kPa": 3.72,
+  "lokal_tilleggslast_kPa": 21.2,
+  "posten_i_lastkjeden_kN": 792,
+  "terreng": 0.3
  },
  "vanger": {
-  "E": {
-   "trapperommet_over_uk_karplate": {
-    "bredde_i_rommet_m": 0.9,
-    "v": [
-     24.12,
-     29.4
-    ],
-    "topp_m": [
-     1.14,
-     0.71
-    ],
-    "maks_over_m": 0.14,
-    "volum_m3": 0.11
+  "pigging_til": 0.75,
+  "per_vange": {
+   "E": {
+    "utvidelsen_over_pigging": {
+     "bredde_m": 0.9,
+     "v": [
+      21.59,
+      23.92
+     ],
+     "topp_m": [
+      1.35,
+      1.16
+     ],
+     "maks_over_m": 0.6,
+     "volum_m3": 1.06
+    },
+    "utvidelsen_over_pigging_hoyde_minus": {
+     "bredde_m": 0.9,
+     "v": [
+      21.59,
+      23.92
+     ],
+     "topp_m": [
+      1.35,
+      1.16
+     ],
+     "maks_over_m": 0.5,
+     "volum_m3": 0.85
+    },
+    "utvidelsen_over_bunn_renseskikt": {
+     "bredde_m": 0.9,
+     "v": [
+      21.59,
+      23.92
+     ],
+     "topp_m": [
+      1.35,
+      1.16
+     ],
+     "maks_over_m": 0.5,
+     "volum_m3": 0.85
+    },
+    "trapperommet_over_uk_karplate": {
+     "bredde_m": 1.15,
+     "v": [
+      24.12,
+      29.65
+     ],
+     "topp_m": [
+      1.14,
+      0.69
+     ],
+     "maks_over_m": 0.0,
+     "volum_m3": 0.0
+    },
+    "trapperommet_over_uk_karplate_hoyde_minus": {
+     "bredde_m": 1.15,
+     "v": [
+      24.12,
+      29.65
+     ],
+     "topp_m": [
+      1.14,
+      0.69
+     ],
+     "maks_over_m": 0.0,
+     "volum_m3": 0.0
+    }
    },
-   "utvidelsen_over_bunn_renseskikt": {
-    "bredde_i_rommet_m": 0.9,
-    "v": [
-     21.59,
-     23.92
-    ],
-    "topp_m": [
-     1.35,
-     1.16
-    ],
-    "maks_over_m": 0.5,
-    "volum_m3": 0.85
-   },
-   "utvidelsen_over_bunn_renseskikt_hoydesystem_minus": {
-    "bredde_i_rommet_m": 0.9,
-    "v": [
-     21.59,
-     23.92
-    ],
-    "topp_m": [
-     1.35,
-     1.16
-    ],
-    "maks_over_m": 0.4,
-    "volum_m3": 0.64
+   "F": {
+    "utvidelsen_over_pigging": {
+     "bredde_m": 1.56,
+     "v": [
+      22.83,
+      23.92
+     ],
+     "topp_m": [
+      1.05,
+      0.98
+     ],
+     "maks_over_m": 0.3,
+     "volum_m3": 0.45
+    },
+    "utvidelsen_over_pigging_hoyde_minus": {
+     "bredde_m": 1.56,
+     "v": [
+      22.83,
+      23.92
+     ],
+     "topp_m": [
+      1.05,
+      0.98
+     ],
+     "maks_over_m": 0.2,
+     "volum_m3": 0.28
+    },
+    "utvidelsen_over_bunn_renseskikt": {
+     "bredde_m": 1.56,
+     "v": [
+      22.83,
+      23.92
+     ],
+     "topp_m": [
+      1.05,
+      0.98
+     ],
+     "maks_over_m": 0.2,
+     "volum_m3": 0.28
+    },
+    "trapperommet_over_uk_karplate": {
+     "bredde_m": 1.56,
+     "v": [
+      24.12,
+      29.44
+     ],
+     "topp_m": [
+      0.97,
+      0.64
+     ],
+     "maks_over_m": 0.0,
+     "volum_m3": 0.0
+    },
+    "trapperommet_over_uk_karplate_hoyde_minus": {
+     "bredde_m": 1.56,
+     "v": [
+      24.12,
+      29.44
+     ],
+     "topp_m": [
+      0.97,
+      0.64
+     ],
+     "maks_over_m": 0.0,
+     "volum_m3": 0.0
+    }
    }
   },
-  "F": {
-   "trapperommet_over_uk_karplate": {
-    "bredde_i_rommet_m": 1.56,
-    "v": [
-     24.12,
-     29.4
-    ],
-    "topp_m": [
-     0.97,
-     0.64
-    ],
-    "maks_over_m": 0.0,
-    "volum_m3": 0.0
-   },
-   "utvidelsen_over_bunn_renseskikt": {
-    "bredde_i_rommet_m": 1.56,
-    "v": [
-     22.83,
-     23.92
-    ],
-    "topp_m": [
-     1.05,
-     0.98
-    ],
-    "maks_over_m": 0.2,
-    "volum_m3": 0.28
-   },
-   "utvidelsen_over_bunn_renseskikt_hoydesystem_minus": {
-    "bredde_i_rommet_m": 1.56,
-    "v": [
-     22.83,
-     23.92
-    ],
-    "topp_m": [
-     1.05,
-     0.98
-    ],
-    "maks_over_m": 0.1,
-    "volum_m3": 0.11
-   }
-  }
+  "pigging_m3": [
+   1.13,
+   1.51
+  ]
  },
- "oppdrift": {
+ "utstoping_valgt": {
   "0.0": {
-   "tett_ved_karplata": {
-    "G_kN": 811,
-    "U_kN": 611,
-    "forhold": 1.19
-   },
-   "tett_under_plata_i_landkaret": {
-    "G_kN": 1505,
-    "U_kN": 889,
-    "forhold": 1.52
-   }
+   "tykkelse_m": 1.1,
+   "volum_m3": 30.2
   },
   "0.3": {
-   "tett_ved_karplata": {
-    "G_kN": 811,
-    "U_kN": 611,
-    "forhold": 1.19
-   },
-   "tett_under_plata_i_landkaret": {
-    "G_kN": 1297,
-    "U_kN": 805,
-    "forhold": 1.45
-   }
+   "tykkelse_m": 0.8,
+   "volum_m3": 21.6
   },
   "0.6": {
-   "tett_ved_karplata": {
-    "G_kN": 811,
-    "U_kN": 611,
-    "forhold": 1.19
+   "tykkelse_m": 0.5,
+   "volum_m3": 13.1
+  }
+ },
+ "tidsforlop": {
+  "dreneringslengde_m": 6.75,
+  "lastfase_fugen": "eurokode_psi2",
+  "totalt": {
+   "U_leire": 0.0,
+   "sprang_mm": 60,
+   "samlet_mm": 71,
+   "per_leire_og_fyll": {
+    "M 2.0 MPa, fyll til -0.5": 71,
+    "M 3.5 MPa, fyll til -0.5": 41,
+    "M 5.0 MPa, fyll til -0.5": 30,
+    "M 2.0 MPa, fyll til -1.5": 59,
+    "M 3.5 MPa, fyll til -1.5": 35,
+    "M 5.0 MPa, fyll til -1.5": 26,
+    "M 2.0 MPa, fyll til -3.0": 45,
+    "M 3.5 MPa, fyll til -3.0": 28,
+    "M 5.0 MPa, fyll til -3.0": 21
+   }
+  },
+  "etter_at_fugen_lukkes": {
+   "1.0": {
+    "U_leire": 0.12,
+    "sprang_mm": 51,
+    "samlet_mm": 61,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 61,
+     "M 3.5 MPa, fyll til -0.5": 35,
+     "M 5.0 MPa, fyll til -0.5": 25,
+     "M 2.0 MPa, fyll til -1.5": 50,
+     "M 3.5 MPa, fyll til -1.5": 28,
+     "M 5.0 MPa, fyll til -1.5": 20,
+     "M 2.0 MPa, fyll til -3.0": 36,
+     "M 3.5 MPa, fyll til -3.0": 21,
+     "M 5.0 MPa, fyll til -3.0": 15
+    }
    },
-   "tett_under_plata_i_landkaret": {
-    "G_kN": 1089,
-    "U_kN": 722,
-    "forhold": 1.36
+   "3.0": {
+    "U_leire": 0.2,
+    "sprang_mm": 47,
+    "samlet_mm": 56,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 56,
+     "M 3.5 MPa, fyll til -0.5": 32,
+     "M 5.0 MPa, fyll til -0.5": 22,
+     "M 2.0 MPa, fyll til -1.5": 45,
+     "M 3.5 MPa, fyll til -1.5": 26,
+     "M 5.0 MPa, fyll til -1.5": 18,
+     "M 2.0 MPa, fyll til -3.0": 33,
+     "M 3.5 MPa, fyll til -3.0": 19,
+     "M 5.0 MPa, fyll til -3.0": 13
+    }
+   },
+   "10.0": {
+    "U_leire": 0.37,
+    "sprang_mm": 38,
+    "samlet_mm": 45,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 45,
+     "M 3.5 MPa, fyll til -0.5": 26,
+     "M 5.0 MPa, fyll til -0.5": 18,
+     "M 2.0 MPa, fyll til -1.5": 37,
+     "M 3.5 MPa, fyll til -1.5": 21,
+     "M 5.0 MPa, fyll til -1.5": 15,
+     "M 2.0 MPa, fyll til -3.0": 27,
+     "M 3.5 MPa, fyll til -3.0": 15,
+     "M 5.0 MPa, fyll til -3.0": 11
+    }
+   }
+  },
+  "etter_at_doren_monteres": {
+   "1.0": {
+    "U_leire": 0.17,
+    "sprang_mm": 49,
+    "samlet_mm": 58,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 58,
+     "M 3.5 MPa, fyll til -0.5": 33,
+     "M 5.0 MPa, fyll til -0.5": 23,
+     "M 2.0 MPa, fyll til -1.5": 47,
+     "M 3.5 MPa, fyll til -1.5": 27,
+     "M 5.0 MPa, fyll til -1.5": 19,
+     "M 2.0 MPa, fyll til -3.0": 34,
+     "M 3.5 MPa, fyll til -3.0": 20,
+     "M 5.0 MPa, fyll til -3.0": 14
+    }
+   },
+   "3.0": {
+    "U_leire": 0.29,
+    "sprang_mm": 42,
+    "samlet_mm": 50,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 50,
+     "M 3.5 MPa, fyll til -0.5": 29,
+     "M 5.0 MPa, fyll til -0.5": 20,
+     "M 2.0 MPa, fyll til -1.5": 41,
+     "M 3.5 MPa, fyll til -1.5": 23,
+     "M 5.0 MPa, fyll til -1.5": 16,
+     "M 2.0 MPa, fyll til -3.0": 30,
+     "M 3.5 MPa, fyll til -3.0": 17,
+     "M 5.0 MPa, fyll til -3.0": 12
+    }
+   },
+   "10.0": {
+    "U_leire": 0.53,
+    "sprang_mm": 29,
+    "samlet_mm": 35,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 35,
+     "M 3.5 MPa, fyll til -0.5": 20,
+     "M 5.0 MPa, fyll til -0.5": 14,
+     "M 2.0 MPa, fyll til -1.5": 29,
+     "M 3.5 MPa, fyll til -1.5": 16,
+     "M 5.0 MPa, fyll til -1.5": 12,
+     "M 2.0 MPa, fyll til -3.0": 21,
+     "M 3.5 MPa, fyll til -3.0": 12,
+     "M 5.0 MPa, fyll til -3.0": 9
+    }
+   }
+  },
+  "etter_avretting": {
+   "1.0": {
+    "U_leire": 0.37,
+    "sprang_mm": 38,
+    "samlet_mm": 45,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 45,
+     "M 3.5 MPa, fyll til -0.5": 26,
+     "M 5.0 MPa, fyll til -0.5": 18,
+     "M 2.0 MPa, fyll til -1.5": 37,
+     "M 3.5 MPa, fyll til -1.5": 21,
+     "M 5.0 MPa, fyll til -1.5": 15,
+     "M 2.0 MPa, fyll til -3.0": 27,
+     "M 3.5 MPa, fyll til -3.0": 15,
+     "M 5.0 MPa, fyll til -3.0": 11
+    }
+   },
+   "3.0": {
+    "U_leire": 0.64,
+    "sprang_mm": 23,
+    "samlet_mm": 28,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 28,
+     "M 3.5 MPa, fyll til -0.5": 16,
+     "M 5.0 MPa, fyll til -0.5": 11,
+     "M 2.0 MPa, fyll til -1.5": 23,
+     "M 3.5 MPa, fyll til -1.5": 13,
+     "M 5.0 MPa, fyll til -1.5": 9,
+     "M 2.0 MPa, fyll til -3.0": 17,
+     "M 3.5 MPa, fyll til -3.0": 10,
+     "M 5.0 MPa, fyll til -3.0": 7
+    }
+   },
+   "10.0": {
+    "U_leire": 0.95,
+    "sprang_mm": 6,
+    "samlet_mm": 9,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 9,
+     "M 3.5 MPa, fyll til -0.5": 5,
+     "M 5.0 MPa, fyll til -0.5": 3,
+     "M 2.0 MPa, fyll til -1.5": 7,
+     "M 3.5 MPa, fyll til -1.5": 4,
+     "M 5.0 MPa, fyll til -1.5": 3,
+     "M 2.0 MPa, fyll til -3.0": 6,
+     "M 3.5 MPa, fyll til -3.0": 3,
+     "M 5.0 MPa, fyll til -3.0": 2
+    }
+   }
+  },
+  "psi2_etter_at_doren_monteres": {
+   "1.0": {
+    "U_leire": 0.17,
+    "sprang_mm": 54,
+    "samlet_mm": 64,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 64,
+     "M 3.5 MPa, fyll til -0.5": 36,
+     "M 5.0 MPa, fyll til -0.5": 26,
+     "M 2.0 MPa, fyll til -1.5": 52,
+     "M 3.5 MPa, fyll til -1.5": 30,
+     "M 5.0 MPa, fyll til -1.5": 21,
+     "M 2.0 MPa, fyll til -3.0": 39,
+     "M 3.5 MPa, fyll til -3.0": 22,
+     "M 5.0 MPa, fyll til -3.0": 16
+    }
+   },
+   "3.0": {
+    "U_leire": 0.29,
+    "sprang_mm": 48,
+    "samlet_mm": 56,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 56,
+     "M 3.5 MPa, fyll til -0.5": 32,
+     "M 5.0 MPa, fyll til -0.5": 22,
+     "M 2.0 MPa, fyll til -1.5": 46,
+     "M 3.5 MPa, fyll til -1.5": 26,
+     "M 5.0 MPa, fyll til -1.5": 18,
+     "M 2.0 MPa, fyll til -3.0": 34,
+     "M 3.5 MPa, fyll til -3.0": 20,
+     "M 5.0 MPa, fyll til -3.0": 14
+    }
+   },
+   "10.0": {
+    "U_leire": 0.53,
+    "sprang_mm": 35,
+    "samlet_mm": 41,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 41,
+     "M 3.5 MPa, fyll til -0.5": 23,
+     "M 5.0 MPa, fyll til -0.5": 16,
+     "M 2.0 MPa, fyll til -1.5": 34,
+     "M 3.5 MPa, fyll til -1.5": 19,
+     "M 5.0 MPa, fyll til -1.5": 14,
+     "M 2.0 MPa, fyll til -3.0": 26,
+     "M 3.5 MPa, fyll til -3.0": 15,
+     "M 5.0 MPa, fyll til -3.0": 10
+    }
+   }
+  },
+  "psi2_etter_avretting": {
+   "1.0": {
+    "U_leire": 0.37,
+    "sprang_mm": 43,
+    "samlet_mm": 51,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 51,
+     "M 3.5 MPa, fyll til -0.5": 29,
+     "M 5.0 MPa, fyll til -0.5": 20,
+     "M 2.0 MPa, fyll til -1.5": 42,
+     "M 3.5 MPa, fyll til -1.5": 24,
+     "M 5.0 MPa, fyll til -1.5": 17,
+     "M 2.0 MPa, fyll til -3.0": 31,
+     "M 3.5 MPa, fyll til -3.0": 18,
+     "M 5.0 MPa, fyll til -3.0": 13
+    }
+   },
+   "3.0": {
+    "U_leire": 0.64,
+    "sprang_mm": 29,
+    "samlet_mm": 34,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 34,
+     "M 3.5 MPa, fyll til -0.5": 19,
+     "M 5.0 MPa, fyll til -0.5": 13,
+     "M 2.0 MPa, fyll til -1.5": 28,
+     "M 3.5 MPa, fyll til -1.5": 16,
+     "M 5.0 MPa, fyll til -1.5": 11,
+     "M 2.0 MPa, fyll til -3.0": 21,
+     "M 3.5 MPa, fyll til -3.0": 12,
+     "M 5.0 MPa, fyll til -3.0": 9
+    }
+   },
+   "10.0": {
+    "U_leire": 0.95,
+    "sprang_mm": 12,
+    "samlet_mm": 14,
+    "per_leire_og_fyll": {
+     "M 2.0 MPa, fyll til -0.5": 14,
+     "M 3.5 MPa, fyll til -0.5": 8,
+     "M 5.0 MPa, fyll til -0.5": 6,
+     "M 2.0 MPa, fyll til -1.5": 12,
+     "M 3.5 MPa, fyll til -1.5": 7,
+     "M 5.0 MPa, fyll til -1.5": 5,
+     "M 2.0 MPa, fyll til -3.0": 10,
+     "M 3.5 MPa, fyll til -3.0": 6,
+     "M 5.0 MPa, fyll til -3.0": 4
+    }
    }
   }
  },
- "grunntrykk": {
-  "0.0": {
-   "egen_vekt_trapperommet_kPa": 46.7,
-   "grunntrykk_faktisk_kPa": 72.5,
-   "grunntrykk_bruddgrense_kPa": 137.7,
-   "utnyttelse_bare_plata_rundt": {
-    "RIB": 0.46,
-    "Fyll, middels": 0.85,
-    "Fyll, svak": 1.09,
-    "Fyll, svak og lett (mye koks)": 1.49
-   },
-   "utnyttelse_plata_og_egenvekt_rundt": {
-    "RIB": 0.32,
-    "Fyll, middels": 0.51,
-    "Fyll, svak": 0.64,
-    "Fyll, svak og lett (mye koks)": 0.76
+ "fuge": {
+  "lastfase": "eurokode_psi2",
+  "xps_kryp_mm": {
+   "regnet": 1.9,
+   "brukt": 4.0,
+   "trykk_kPa": 21.3,
+   "xps_m": 0.8
+  },
+  "vx_tillegg_mm": {
+   "svinn": 2.0,
+   "glidning_av_karet": 5.0
+  },
+  "uten_byggefolge": {
+   "U_leire": 0.0,
+   "sprang_mm": 69,
+   "samlet_mm": 84,
+   "per_leire_og_fyll": {
+    "M 2.0 MPa, fyll til -0.5": 84,
+    "M 3.5 MPa, fyll til -0.5": 52,
+    "M 5.0 MPa, fyll til -0.5": 39,
+    "M 2.0 MPa, fyll til -1.5": 71,
+    "M 3.5 MPa, fyll til -1.5": 45,
+    "M 5.0 MPa, fyll til -1.5": 35,
+    "M 2.0 MPa, fyll til -3.0": 57,
+    "M 3.5 MPa, fyll til -3.0": 38,
+    "M 5.0 MPa, fyll til -3.0": 30
    }
   },
-  "0.3": {
-   "egen_vekt_trapperommet_kPa": 39.2,
-   "grunntrykk_faktisk_kPa": 65.0,
-   "grunntrykk_bruddgrense_kPa": 127.6,
-   "utnyttelse_bare_plata_rundt": {
-    "RIB": 0.43,
-    "Fyll, middels": 0.78,
-    "Fyll, svak": 1.01,
-    "Fyll, svak og lett (mye koks)": 1.38
-   },
-   "utnyttelse_plata_og_egenvekt_rundt": {
-    "RIB": 0.29,
-    "Fyll, middels": 0.48,
-    "Fyll, svak": 0.59,
-    "Fyll, svak og lett (mye koks)": 0.7
+  "kassen_forst": {
+   "U_leire": 0.12,
+   "sprang_mm": 61,
+   "samlet_mm": 74,
+   "per_leire_og_fyll": {
+    "M 2.0 MPa, fyll til -0.5": 74,
+    "M 3.5 MPa, fyll til -0.5": 45,
+    "M 5.0 MPa, fyll til -0.5": 34,
+    "M 2.0 MPa, fyll til -1.5": 62,
+    "M 3.5 MPa, fyll til -1.5": 39,
+    "M 5.0 MPa, fyll til -1.5": 29,
+    "M 2.0 MPa, fyll til -3.0": 48,
+    "M 3.5 MPa, fyll til -3.0": 31,
+    "M 5.0 MPa, fyll til -3.0": 24
    }
   },
-  "0.6": {
-   "egen_vekt_trapperommet_kPa": 31.7,
-   "grunntrykk_faktisk_kPa": 57.5,
-   "grunntrykk_bruddgrense_kPa": 117.4,
-   "utnyttelse_bare_plata_rundt": {
-    "RIB": 0.4,
-    "Fyll, middels": 0.72,
-    "Fyll, svak": 0.93,
-    "Fyll, svak og lett (mye koks)": 1.27
-   },
-   "utnyttelse_plata_og_egenvekt_rundt": {
-    "RIB": 0.27,
-    "Fyll, middels": 0.44,
-    "Fyll, svak": 0.55,
-    "Fyll, svak og lett (mye koks)": 0.65
+  "uten_byggefolge_med_forhandsforskyvning": {
+   "U_leire": 0.0,
+   "sprang_mm": 69,
+   "samlet_mm": 60,
+   "per_leire_og_fyll": {
+    "M 2.0 MPa, fyll til -0.5": 60,
+    "M 3.5 MPa, fyll til -0.5": 47,
+    "M 5.0 MPa, fyll til -0.5": 43,
+    "M 2.0 MPa, fyll til -1.5": 55,
+    "M 3.5 MPa, fyll til -1.5": 45,
+    "M 5.0 MPa, fyll til -1.5": 41,
+    "M 2.0 MPa, fyll til -3.0": 49,
+    "M 3.5 MPa, fyll til -3.0": 42,
+    "M 5.0 MPa, fyll til -3.0": 40
    }
-  }
- },
- "grunntrykk_hele_plata_i_landkaret_uten_trappegangen_kPa": 85.5,
- "setning": {
-  "ekstra_lokal_last_kPa": 33.6,
-  "vekt_trapperommet_kN": 1089,
-  "posten_i_lastkjeden_kN": 1188,
-  "punkter": {
+  },
+  "forhandsforskyvning_mm": 35,
+  "omega": {
+   "produkt": "Sika Waterbar Omega Clamped Type OKB 41 (fiberarmert elastomer, klemt i vippeflens)",
+   "kapasitet_mm": 65.0,
+   "kapasitet_ved_bar": 3.0,
+   "vanntrykk_her_bar": 0.19,
+   "utnyttelse_uten_byggefolge": 1.29,
+   "utnyttelse_kassen_forst": 1.14,
+   "utnyttelse_dimensjonerende": 0.92
+  },
+  "peler_under_nordenden": {
+   "v_fra": 28.2,
+   "lengde_paa_grunnen_m": 4.08,
+   "setning_ved_fugen_ganger": 1.31,
+   "andel_av_kassens_last_paa_pelene": 0.52,
+   "last_paa_pelene_kN": 409
+  },
+  "fm500_innstopt": {
+   "kapasitet_mm": 48.2,
+   "vanntrykk_m": 1.75,
+   "faktisk_last_kassen_forst_mm": 61
+  },
+  "helning_av_kassen": {
+   "hoyde_m": 3.1,
    "faktisk": {
-    "karet ved muren (innenfor)": {
-     "min_mm": 22,
-     "maks_mm": 65
+    "M 2.0 MPa": {
+     "helning_rad": 0.015,
+     "helning_1_til": 67,
+     "vannrett_i_toppen_mm": 47
     },
-    "utvidelsen ved veggen mot trapperommet": {
-     "min_mm": 35,
-     "maks_mm": 110
+    "M 3.5 MPa": {
+     "helning_rad": 0.0088,
+     "helning_1_til": 114,
+     "vannrett_i_toppen_mm": 27
     },
-    "trapperommet ved døra": {
-     "min_mm": 39,
-     "maks_mm": 122
-    },
-    "midt i trapperommet": {
-     "min_mm": 42,
-     "maks_mm": 138
-    },
-    "trapperommet mot kanalen": {
-     "min_mm": 36,
-     "maks_mm": 114
+    "M 5.0 MPa": {
+     "helning_rad": 0.0063,
+     "helning_1_til": 159,
+     "vannrett_i_toppen_mm": 19
     }
    },
    "eurokode_psi2": {
-    "karet ved muren (innenfor)": {
-     "min_mm": 60,
-     "maks_mm": 177
+    "M 2.0 MPa": {
+     "helning_rad": 0.0181,
+     "helning_1_til": 55,
+     "vannrett_i_toppen_mm": 56
     },
-    "utvidelsen ved veggen mot trapperommet": {
-     "min_mm": 68,
-     "maks_mm": 207
+    "M 3.5 MPa": {
+     "helning_rad": 0.0106,
+     "helning_1_til": 95,
+     "vannrett_i_toppen_mm": 33
     },
-    "trapperommet ved døra": {
-     "min_mm": 71,
-     "maks_mm": 218
-    },
-    "midt i trapperommet": {
-     "min_mm": 72,
-     "maks_mm": 228
-    },
-    "trapperommet mot kanalen": {
-     "min_mm": 62,
-     "maks_mm": 194
+    "M 5.0 MPa": {
+     "helning_rad": 0.0075,
+     "helning_1_til": 133,
+     "vannrett_i_toppen_mm": 23
     }
    }
   },
-  "forskjeller": {
-   "karet ved muren (innenfor) → utvidelsen ved veggen mot trapperommet": {
-    "faktisk": {
-     "avstand_m": 4.7,
-     "forskjell_mm": [
-      13,
-      45
-     ],
-     "helning": "1/104"
-    },
-    "eurokode_psi2": {
-     "avstand_m": 4.7,
-     "forskjell_mm": [
-      8,
-      30
-     ],
-     "helning": "1/157"
-    }
+  "beslutningsregel": {
+   "M 2.0 MPa": {
+    "samlet_mm": [
+     57,
+     84
+    ],
+    "fm500_holder": false
    },
-   "karet ved muren (innenfor) → trapperommet ved døra": {
-    "faktisk": {
-     "avstand_m": 5.4,
-     "forskjell_mm": [
-      17,
-      57
-     ],
-     "helning": "1/95"
-    },
-    "eurokode_psi2": {
-     "avstand_m": 5.4,
-     "forskjell_mm": [
-      11,
-      41
-     ],
-     "helning": "1/132"
-    }
+   "M 3.5 MPa": {
+    "samlet_mm": [
+     38,
+     52
+    ],
+    "fm500_holder": false
    },
-   "utvidelsen ved veggen mot trapperommet → trapperommet ved døra": {
-    "faktisk": {
-     "avstand_m": 0.7,
-     "forskjell_mm": [
-      4,
-      12
-     ],
-     "helning": "1/58"
-    },
-    "eurokode_psi2": {
-     "avstand_m": 0.7,
-     "forskjell_mm": [
-      3,
-      11
-     ],
-     "helning": "1/64"
-    }
-   },
-   "karet ved muren (innenfor) → midt i trapperommet": {
-    "faktisk": {
-     "avstand_m": 7.76,
-     "forskjell_mm": [
-      20,
-      73
-     ],
-     "helning": "1/106"
-    },
-    "eurokode_psi2": {
-     "avstand_m": 7.76,
-     "forskjell_mm": [
-      12,
-      51
-     ],
-     "helning": "1/152"
-    }
+   "M 5.0 MPa": {
+    "samlet_mm": [
+     30,
+     39
+    ],
+    "fm500_holder": false
    }
+  }
+ },
+ "gulv_folsomhet": {
+  "gulv": 1.75,
+  "vekt_kN": 790,
+  "vekt_endring_kN": -2.1,
+  "xps_under_karplata_m3": 23.0,
+  "oppdrift_forhold": 1.05,
+  "opptrinn_mm": {
+   "gulv +1,70": 186,
+   "gulv +1.75": 179
   },
-  "uten_trapperommet": {
-   "punkter": {
-    "faktisk": {
-     "karet ved muren (innenfor)": {
-      "min_mm": 19,
-      "maks_mm": 57
-     },
-     "utvidelsen ved veggen mot trapperommet": {
-      "min_mm": 24,
-      "maks_mm": 72
-     },
-     "trapperommet ved døra": {
-      "min_mm": 24,
-      "maks_mm": 72
-     },
-     "midt i trapperommet": {
-      "min_mm": 23,
-      "maks_mm": 71
-     },
-     "trapperommet mot kanalen": {
-      "min_mm": 21,
-      "maks_mm": 65
-     }
+  "vanntrykk_ved_baandet_endring_m": -0.05
+ },
+ "utvidelsen_holdes_rett": {
+  "avvik_fra_rett_linje_mm": 25,
+  "jordstivhet_kN_m3": 213,
+  "ekstra_kontakttrykk_kPa": 5.3,
+  "moment_kNm_per_m": 20.4,
+  "rissmoment_kNm_per_m": 310,
+  "utnyttelse": 0.07,
+  "leire_og_fyll": "M 2.0 MPa, fyll til -0.5"
+ },
+ "forankring": {
+  "krav": "NS-EN 1997-1 UPL: 1.0 · U ≤ 0.9 · G (inndata.json, partialfaktorer, AN27), vannstand +3.35",
+  "U_kN": 876,
+  "G_kassen_kN": 792,
+  "forankringskraft_dimensjonerende_kN": 162,
+  "holdes_av": "plata i landkaret og vangene E og F under fotavtrykket, neddykket",
+  "neddykket_betong_m3": 15.7,
+  "motstand_dimensjonerende_kN": 212,
+  "utnyttelse_vekt": 0.77,
+  "stag": {
+   "type": "gjengestang M16 A4-70 i fischer FIS EM Plus (eller tilsvarende med ETA)",
+   "antall": 12,
+   "hef_mm": 250,
+   "NRd_s_kN": 58.8,
+   "NRd_p_kN": 46.1,
+   "NRd_c_kN": 64.8,
+   "NRd_kN": 46.1,
+   "kapasitet_kN": 553,
+   "utnyttelse": 0.29,
+   "per_stag_NEd_kN": 13.5,
+   "krav_avstand_m": 0.75,
+   "krav_kantavstand_m": 0.38,
+   "vanger": [
+    {
+     "lengde_m": 5.53,
+     "avstand_m": 0.92,
+     "kantavstand_m": 0.58,
+     "tykkelse_m": 1.0
     },
-    "eurokode_psi2": {
-     "karet ved muren (innenfor)": {
-      "min_mm": 57,
-      "maks_mm": 169
-     },
-     "utvidelsen ved veggen mot trapperommet": {
-      "min_mm": 57,
-      "maks_mm": 169
-     },
-     "trapperommet ved døra": {
-      "min_mm": 56,
-      "maks_mm": 168
-     },
-     "midt i trapperommet": {
-      "min_mm": 53,
-      "maks_mm": 161
-     },
-     "trapperommet mot kanalen": {
-      "min_mm": 48,
-      "maks_mm": 146
-     }
+    {
+     "lengde_m": 5.32,
+     "avstand_m": 0.89,
+     "kantavstand_m": 0.78,
+     "tykkelse_m": 0.5
+    }
+   ],
+   "vedvarende_strekk": "ingen: kassen løftes først når vannet står over ca. +3.09, så stagene har strekk bare ved stormflo"
+  }
+ },
+ "stabilitet_gjennom_trapperommet": {
+  "lokal_tilleggslast_kPa": 21.2,
+  "v": [
+   24.12,
+   29.65
+  ],
+  "laveste": {
+   "drift, bløt": {
+    "min_uten": {
+     "FS": 0.77,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "tank_uten": {
+     "FS": 0.77,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "min_med": {
+     "FS": 0.72,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    },
+    "tank_med": {
+     "FS": 0.72,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
     }
    },
-   "forskjeller": {
-    "karet ved muren (innenfor) → utvidelsen ved veggen mot trapperommet": {
-     "faktisk": {
-      "avstand_m": 4.7,
-      "forskjell_mm": [
-       5,
-       15
-      ],
-      "helning": "1/313"
-     },
-     "eurokode_psi2": {
-      "avstand_m": 4.7,
-      "forskjell_mm": [
-       0,
-       0
-      ],
-      "helning": "1/4700"
-     }
+   "drift, middels": {
+    "min_uten": {
+     "FS": 1.39,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
     },
-    "karet ved muren (innenfor) → trapperommet ved døra": {
-     "faktisk": {
-      "avstand_m": 5.4,
-      "forskjell_mm": [
-       5,
-       15
-      ],
-      "helning": "1/360"
-     },
-     "eurokode_psi2": {
-      "avstand_m": 5.4,
-      "forskjell_mm": [
-       -1,
-       -1
-      ],
-      "helning": "1/5400"
-     }
+    "tank_uten": {
+     "FS": 1.39,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
     },
-    "utvidelsen ved veggen mot trapperommet → trapperommet ved døra": {
-     "faktisk": {
-      "avstand_m": 0.7,
-      "forskjell_mm": [
-       0,
-       0
-      ],
-      "helning": "1/700"
-     },
-     "eurokode_psi2": {
-      "avstand_m": 0.7,
-      "forskjell_mm": [
-       -1,
-       -1
-      ],
-      "helning": "1/700"
-     }
+    "min_med": {
+     "FS": 1.3,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
     },
-    "karet ved muren (innenfor) → midt i trapperommet": {
-     "faktisk": {
-      "avstand_m": 7.76,
-      "forskjell_mm": [
-       4,
-       14
-      ],
-      "helning": "1/554"
-     },
-     "eurokode_psi2": {
-      "avstand_m": 7.76,
-      "forskjell_mm": [
-       -4,
-       -8
-      ],
-      "helning": "1/970"
-     }
+    "tank_med": {
+     "FS": 1.3,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    }
+   },
+   "drift, fast": {
+    "min_uten": {
+     "FS": 1.16,
+     "vc": 37.0,
+     "zc": 13.5,
+     "R": 14.5,
+     "v_inn": 31.98,
+     "v_ut": 33.44,
+     "kutter_vange": true,
+     "tilfelle": "Middel høyvann"
+    },
+    "tank_uten": {
+     "FS": 1.98,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "min_med": {
+     "FS": 1.16,
+     "vc": 37.0,
+     "zc": 13.5,
+     "R": 14.5,
+     "v_inn": 31.98,
+     "v_ut": 33.44,
+     "kutter_vange": true,
+     "tilfelle": "Middel høyvann"
+    },
+    "tank_med": {
+     "FS": 1.88,
+     "vc": 33.0,
+     "zc": 11.0,
+     "R": 19.0,
+     "v_inn": 17.11,
+     "v_ut": 45.79,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    }
+   },
+   "drift_psi2, bløt": {
+    "min_uten": {
+     "FS": 0.65,
+     "vc": 33.0,
+     "zc": 8.0,
+     "R": 16.5,
+     "v_inn": 18.16,
+     "v_ut": 45.14,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    },
+    "tank_uten": {
+     "FS": 0.65,
+     "vc": 33.0,
+     "zc": 8.0,
+     "R": 16.5,
+     "v_inn": 18.16,
+     "v_ut": 45.14,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    },
+    "min_med": {
+     "FS": 0.61,
+     "vc": 33.5,
+     "zc": 3.5,
+     "R": 10.0,
+     "v_inn": 24.0,
+     "v_ut": 41.61,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    },
+    "tank_med": {
+     "FS": 0.61,
+     "vc": 34.0,
+     "zc": 8.5,
+     "R": 17.5,
+     "v_inn": 18.26,
+     "v_ut": 46.88,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    }
+   },
+   "drift_psi2, middels": {
+    "min_uten": {
+     "FS": 1.16,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "tank_uten": {
+     "FS": 1.16,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "min_med": {
+     "FS": 1.1,
+     "vc": 33.5,
+     "zc": 13.5,
+     "R": 20.5,
+     "v_inn": 17.38,
+     "v_ut": 45.49,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    },
+    "tank_med": {
+     "FS": 1.1,
+     "vc": 33.5,
+     "zc": 13.5,
+     "R": 20.5,
+     "v_inn": 17.38,
+     "v_ut": 45.49,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1 m høyere"
+    }
+   },
+   "drift_psi2, fast": {
+    "min_uten": {
+     "FS": 1.15,
+     "vc": 40.5,
+     "zc": 25.5,
+     "R": 27.0,
+     "v_inn": 31.84,
+     "v_ut": 33.54,
+     "kutter_vange": true,
+     "tilfelle": "Middel lavvann, grunnvann ved middelvann"
+    },
+    "tank_uten": {
+     "FS": 1.65,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
+    },
+    "min_med": {
+     "FS": 1.15,
+     "vc": 40.5,
+     "zc": 25.5,
+     "R": 27.0,
+     "v_inn": 31.84,
+     "v_ut": 33.54,
+     "kutter_vange": true,
+     "tilfelle": "Middel lavvann, grunnvann ved middelvann"
+    },
+    "tank_med": {
+     "FS": 1.56,
+     "vc": 33.5,
+     "zc": 11.5,
+     "R": 19.5,
+     "v_inn": 17.19,
+     "v_ut": 46.38,
+     "kutter_vange": false,
+     "tilfelle": "20-års lavvann, grunnvann 1,5 m høyere"
     }
    }
   }

@@ -321,7 +321,8 @@ def draw_plan(d, res, date, out: Path):
                  alpha=0.85)
         x0, y0 = P(uG, key_positions(tk)[-1])
         ax.text(*P(uG + 0.35, key_positions(tk)[len(key_positions(tk)) // 2]),
-                f"{tk['antall']} grøfter for tenner mot glidning, {fmt(tk['bredde_m'])} m brede, bunn {kote(lv['bunn_generelt'] - tk['under_bunn_grop_m'])}",
+                f"{tk['antall']} grøfter for tenner mot glidning, {fmt(tk['bredde_m'])} m brede, bunn {kote(lv['bunn_generelt'] - tk['under_bunn_grop_m'])}"
+                + (" – første nøkkel er understøpingen av sydveggen (K-305)" if tk.get("forste_nokkel") else ""),
                 fontsize=5, color="#5a2d0c", ha="center", va="bottom")
     h = d["heisgrube"]
     rect(h["u"][0], h["u"][1], h["v"][0], h["v"][1], fill=False, hatch="xxxx", edgecolor="#5a2d0c", lw=0.8)
@@ -570,7 +571,7 @@ def draw_long(d, res, date, out: Path):
         ("- -", "black", "Terreng etter E-25 (rød stiplet linje, 0,1–0,2 m høyere)"),
         ("▇", "#f6a66b", "Graveomfang ned til bunn grop"),
         ("—", RED, "Bunn grop med plate 0,70 m som såle; stiplet: ISY-løsningen (plate 0,45 m + fundamenter)"),
-        ("▇", "#f6a66b", "Grøfter for tenner mot glidning under bunn grop (0,5 × 0,5 m, ca. 1,9 m avstand)"),
+        ("▇", "#f6a66b", "Grøfter for tenner mot glidning under bunn grop (0,5 × 0,5 m, ca. 1,8 m avstand)"),
         ("▒", RED, "Tørrmur: natursteinsmuren mellom E-16-linja og yttersiden fra IFC/E-25, og sydveggen"),
         ("···", "#6a1b9a", "Gravenivå rapportert 24.11.2026 (ikke innmålt)"),
     ]

@@ -30,7 +30,7 @@ Brannalarmanlegget har vært i drift hele tiden og er kontrollert uten avvik. Se
 **Tilskudd:** Kr 100 000, øremerket brannsikring
 :::
 
-Prosjektet har i samme periode fått tilskudd fra Kulturminnefondet og Byantikvaren i Trondheim til istandsetting av bærekonstruksjonen, og sluttrapporter sendes også dit. Prosjektet ble i slutten av 2025 lagt om fra kontor til minilager. Brannsikringen er den samme uansett bruk: bygget må sikres i byggeperioden, og det ferdige bygget skal oppfylle brannkonseptet. Tilskuddet fra UNI er brukt i prosjektets samlede brannsikring, slik den er beskrevet i denne rapporten. Regnskap med bekreftelse fra revisor eller regnskapsfører leveres separat. Rapporten er vedlegg til sluttrapportskjemaet i UNIs søknadsportal.
+Prosjektet har i samme periode fått tilskudd fra Kulturminnefondet og Byantikvaren i Trondheim til istandsetting av bærekonstruksjonen, og sluttrapporter sendes også dit. Prosjektet ble i slutten av 2025 lagt om fra kontor til minilager. Brannsikringen er den samme uansett bruk: bygget må sikres i byggeperioden, og det ferdige bygget skal oppfylle brannkonseptet. Tilskuddet fra UNI er brukt i prosjektets samlede brannsikring, slik den er beskrevet i denne rapporten. Prosjektregnskapet er lagt ved, og bekreftelse fra revisor leveres separat. Rapporten er vedlegg til sluttrapportskjemaet i UNIs søknadsportal.
 
 ## Bygget og brannrisikoen ved oppstart
 
@@ -66,7 +66,7 @@ Ved oppstart var bygget delt opp i butikklokaler, kontorer, klubblokale og minil
 
 ### Brannkonsept og plan for byggeperioden
 
-Notatet om branntiltak fra mars 2025 beskriver risikoene i byggeperioden: varmgang i ledninger og utstyr, gnister fra arbeidet, inntrenging, og smittebrann fra nabobryggene og fra båter ved brygga. Fasadene mot Fjordgata 28 og 32 er særlig kritiske fordi byggene står så tett.
+Rådgivende brann i HRP AS skrev i mars 2025 et notat om branntiltak ved istandsettingen av bygget. Det beskriver risikoene i byggeperioden: varmgang i ledninger og utstyr, gnister fra arbeidet, inntrenging, og smittebrann fra nabobryggene og fra båter ved brygga. Fasadene mot Fjordgata 28 og 32 er særlig kritiske fordi byggene står så tett.
 
 Brannkonseptet fra februar 2026 legger grunnlaget for det ferdige bygget. Notatet om brannsikring i gjennomføringsfasen stiller krav til byggeperioden: utpekt brannansvarlig, risikoanalyse, branninstruks, kontrollrunde ved arbeidsdagens slutt, rutiner ved tildekking av detektorer, deteksjon i aktive arbeidsområder, håndslokkere, registrering av avvik, rømningsveier og ettersyn av elanlegget.
 
@@ -89,7 +89,7 @@ Brannansvarlig på byggeplassen er kulturminneansvarlig fra HRP AS, med to stedf
 
 ### Kontroll av brannalarm og elanlegg
 
-Autronica Fire and Security gjennomførte årlig kontroll av brannalarmanlegget 12. mai 2026 etter NS 3960:2019, uten avvik og uten anbefalinger. Alarmen videresendes automatisk til 110-sentralen, og det ble testet ved kontrollen. Tensio gjennomførte tilsyn med det faste elanlegget 18. september 2026, som stikkprøvekontroll, uten feil eller mangler som krever oppfølging.
+Autronica Fire and Security gjennomførte årlig kontroll av brannalarmanlegget 12. mai 2026 etter NS 3960:2019, uten avvik og uten anbefalinger. Alarmen videresendes automatisk til 110-sentralen, og det ble testet ved kontrollen. Tensio gjennomførte tilsyn med det faste elanlegget 18. september 2026, som stikkprøvekontroll. Det ble ikke avdekket feil eller mangler.
 
 ### Reduksjon av brannlasten
 
@@ -145,7 +145,7 @@ Brannsikringen er gjort slik at den også verner kulturminnet. Det som er fjerne
 
 - Brannkonsept for det ferdige bygget og plan for brannsikring i gjennomføringsfasen er utarbeidet av rådgivende brann.
 - Brannansvar er fordelt, og tiltaksplan, risikoanalyse, rutiner, byggeplassinstruks og sjekkliste for byggefasen er på plass.
-- Brannalarmanlegget er kontrollert uten avvik, og tilsynet med det faste elanlegget fant ingen feil eller mangler som krever oppfølging.
+- Brannalarmanlegget er kontrollert uten avvik, og tilsynet med det faste elanlegget fant ingen feil eller mangler.
 - Alle leieforhold er avviklet, og brannlasten er vesentlig redusert ved demontering av lettvegger, himlinger og innredning. Minilagercellene i 2. etasje er revet.
 - Brannalarmanlegget er tilpasset et åpent bygg, med oppdatert orienteringsplan.
 - Strømmen i 2. etasje er koblet fra, og strøm og varme er samlet i et oppholdsrom med detektordekning.
@@ -159,6 +159,38 @@ Brannsikringen er gjort slik at den også verner kulturminnet. Det som er fjerne
 - Brannsikring av det ferdige bygget etter brannkonseptet, med sprinkleranlegg, brannceller og brannskiller, rømningsveier og nytt brannsikringsutstyr. Avhenger av igangsettingstillatelse og av at bærekonstruksjonen er satt i stand.
 
 Det videre arbeidet dokumenteres på samme måte.
+
+## Kostnader og finansiering
+
+Prosjektet som tilskuddet gjelder, er brannsikringen i byggeperioden, fra vedtaket 3. september 2024 og ut 2026. Kostnadene er 356 998,81 kr, mot et budsjett på 357 000 kr i søknaden om endring av 2. desember 2026. Kostnadene er regnet uten merverdiavgift. Hver faktura står med dato, beløp og betaling i det vedlagte prosjektregnskapet, og timene står i timelisten der.
+
+**Brannrådgivning.** HRP AS er prosjektets rådgiver, som rådgivende brann og kulturminneansvarlig, og har brannansvaret på byggeplassen. HRP har levert brannkonseptet, notatet om brannsikring i gjennomføringsfasen og arbeidsnotatet om brannsikring i rivefasen, og har fulgt opp brannsikringen i bygget, blant annet på befaring med brannvesenet. HRP fakturerer bistanden samlet over tid, ikke per leveranse, og én av fakturaene er ført i dette prosjektet.
+
+**Reduksjon av brannlasten.** Franzefoss Gjenvinning AS har levert containere og tatt imot det sorterte materialet fra demonteringen på godkjent mottak, fra ryddingen av brennbart plank i kjelleren i 2025 til ryddingen i kjeller og 1. etasje i november 2026. Retura TRV AS har kjørt bort restavfall fra arbeidet i bygget.
+
+**Strømforsyning tilpasset byggeperioden.** Elektrikerservice AS la om strømforsyningen i overgangen til rivefasen sommeren 2026. Brannsentralen fikk strøm gjennom en ny kabel via kjelleren, det ble etablert byggestrøm med egen fordeler i kjelleren, og det meste av det gamle elanlegget i de tidligere leielokalene ble koblet ut.
+
+**Alarmoverføring.** AddSecure AS står for overføringen fra brannalarmanlegget, slik at alarmen går automatisk videre til 110-sentralen gjennom hele byggeperioden.
+
+**Lønn til egne ansatte.** Egne ansatte har revet vegger i 2. etasje og båret materialene ned, ryddet 1. etasje, demontert og sortert skadet tømmer og gulvkonstruksjon i kjelleren, og lastet materialene i containere til godkjent mottak. Det er ført 311,5 lønnede timer høsten 2026.
+
+| Kostnadsgruppe | Beløp (kr) |
+|---|---:|
+| Brannrådgivning (HRP AS) | 156 875,00 |
+| Reduksjon av brannlasten: containere, levering til godkjent mottak og bortkjøring av avfall (Franzefoss Gjenvinning AS, Retura TRV AS) | 60 622,74 |
+| Strømforsyning tilpasset byggeperioden (Elektrikerservice AS) | 17 267,20 |
+| Alarmoverføring fra brannalarmanlegget (AddSecure AS) | 2 811,00 |
+| **Sum kjøp av tjenester, 14 fakturaer** | **237 575,94** |
+| Lønn til egne ansatte, 311,5 timer | 119 422,87 |
+| **Sum kostnader** | **356 998,81** |
+
+| Finansiering | Beløp (kr) | Andel |
+|---|---:|---:|
+| Tilskudd fra Stiftelsen UNI | 99 998,94 | 28,0 % |
+| Egenkapital og øvrig finansiering | 256 999,87 | 72,0 % |
+| **Sum** | **356 998,81** | **100,0 %** |
+
+Tilskuddet er regnet som samme andel av de faktiske kostnadene som tilskuddet på 100 000 kr er av budsjettet på 357 000 kr (28,011 %). Ingenting er utbetalt tidligere.
 
 ## Metoder og hvem som har utført arbeidet
 

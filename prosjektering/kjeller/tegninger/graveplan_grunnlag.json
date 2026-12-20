@@ -3,10 +3,11 @@
   "tegningsdato": {
     "v": {
       "standard": "2026-12-06",
-      "K-401": "2026-12-11",
-      "K-402": "2026-12-11"
+      "K-400": "2026-12-20",
+      "K-401": "2026-12-20",
+      "K-402": "2026-12-20"
     },
-    "kilde": "Datoen i tittelfeltet per tegning (K-400–K-402), som tegningene sist ble utgitt med (tennene mot glidning lagt inn 2026-12-06, foten av murene etter fotokontrollen 2026-12-11). Endres her når en tegning revideres. --date overstyrer."
+    "kilde": "Datoen i tittelfeltet per tegning (K-400–K-402), som tegningene sist ble utgitt med (tennene mot glidning lagt inn 2026-12-06, foten av murene etter fotokontrollen 2026-12-11, tennene ved veggene 2026-12-19 i K-400 og K-401, tennene 0,75 m dype 2026-12-20 i K-400–K-402). Endres her når en tegning revideres. --date overstyrer."
   },
   "akser_u": {
     "A": 0.0,

@@ -1,3 +1,5 @@
+**Replaced 19 December 2026 by `leveranser/2026-12-19_work_instruction_test_pits.md` (three test pits). Do not use this instruction.**
+
 ---
 title: "Work instruction – test pit in the basement, Fjordgata 30"
 subtitle: "Corner towards Fjordgata and Fjordgata 28 – keep on site while digging"

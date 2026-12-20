@@ -7,16 +7,16 @@
  },
  "netto_kPa": {
   "faktisk": {
-   "kjeller": 7.6,
-   "landkar": 16.0
+   "kjeller": 7.8,
+   "landkar": 14.7
   },
   "eurokode_psi2": {
-   "kjeller": 31.9,
-   "landkar": 34.8
+   "kjeller": 32.1,
+   "landkar": 33.5
   },
   "faktisk, tungt gods": {
-   "kjeller": 12.6,
-   "landkar": 21.0
+   "kjeller": 12.8,
+   "landkar": 19.7
   }
  },
  "rader": [
@@ -26,7 +26,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 33,
+   "setning_mm": 34,
    "herav_fyll_mm": 0
   },
   {
@@ -35,7 +35,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 19,
+   "setning_mm": 20,
    "herav_fyll_mm": 0
   },
   {
@@ -53,7 +53,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 66,
+   "setning_mm": 68,
    "herav_fyll_mm": 0
   },
   {
@@ -62,7 +62,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 46,
+   "setning_mm": 47,
    "herav_fyll_mm": 0
   },
   {
@@ -89,7 +89,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 92,
+   "setning_mm": 93,
    "herav_fyll_mm": 0
   },
   {
@@ -98,7 +98,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 56,
+   "setning_mm": 57,
    "herav_fyll_mm": 0
   },
   {
@@ -107,7 +107,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 32,
+   "setning_mm": 33,
    "herav_fyll_mm": 0
   },
   {
@@ -125,7 +125,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 112,
+   "setning_mm": 113,
    "herav_fyll_mm": 0
   },
   {
@@ -134,7 +134,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 30,
+   "setning_mm": 31,
    "herav_fyll_mm": 1
   },
   {
@@ -143,7 +143,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 17,
+   "setning_mm": 18,
    "herav_fyll_mm": 1
   },
   {
@@ -152,7 +152,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 12,
+   "setning_mm": 13,
    "herav_fyll_mm": 1
   },
   {
@@ -161,7 +161,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 59,
+   "setning_mm": 60,
    "herav_fyll_mm": 1
   },
   {
@@ -197,7 +197,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 85,
+   "setning_mm": 86,
    "herav_fyll_mm": 1
   },
   {
@@ -233,7 +233,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 105,
+   "setning_mm": 106,
    "herav_fyll_mm": 1
   },
   {
@@ -269,7 +269,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 48,
+   "setning_mm": 49,
    "herav_fyll_mm": 1
   },
   {
@@ -305,7 +305,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 74,
+   "setning_mm": 75,
    "herav_fyll_mm": 1
   },
   {
@@ -341,7 +341,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 94,
+   "setning_mm": 95,
    "herav_fyll_mm": 1
   },
   {
@@ -350,87 +350,6 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 48,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 28,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 20,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 96,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 66,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 38,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 27,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 132,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 79,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
    "setning_mm": 46,
    "herav_fyll_mm": 1
   },
@@ -438,9 +357,90 @@
    "last": "faktisk",
    "punkt": "karet ved muren",
    "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 92,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 63,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 126,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 76,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 44,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 32,
+   "setning_mm": 31,
    "herav_fyll_mm": 1
   },
   {
@@ -449,7 +449,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 158,
+   "setning_mm": 152,
    "herav_fyll_mm": 1
   },
   {
@@ -458,7 +458,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 43,
+   "setning_mm": 42,
    "herav_fyll_mm": 1
   },
   {
@@ -467,7 +467,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 25,
+   "setning_mm": 24,
    "herav_fyll_mm": 1
   },
   {
@@ -476,7 +476,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 18,
+   "setning_mm": 17,
    "herav_fyll_mm": 1
   },
   {
@@ -485,7 +485,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 86,
+   "setning_mm": 82,
    "herav_fyll_mm": 1
   },
   {
@@ -494,7 +494,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 61,
+   "setning_mm": 59,
    "herav_fyll_mm": 1
   },
   {
@@ -503,7 +503,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 36,
+   "setning_mm": 34,
    "herav_fyll_mm": 1
   },
   {
@@ -512,7 +512,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 25,
+   "setning_mm": 24,
    "herav_fyll_mm": 1
   },
   {
@@ -521,7 +521,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 122,
+   "setning_mm": 117,
    "herav_fyll_mm": 1
   },
   {
@@ -530,7 +530,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 75,
+   "setning_mm": 72,
    "herav_fyll_mm": 1
   },
   {
@@ -539,7 +539,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 43,
+   "setning_mm": 41,
    "herav_fyll_mm": 1
   },
   {
@@ -548,7 +548,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 30,
+   "setning_mm": 29,
    "herav_fyll_mm": 1
   },
   {
@@ -557,7 +557,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 148,
+   "setning_mm": 142,
    "herav_fyll_mm": 1
   },
   {
@@ -566,7 +566,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 36,
+   "setning_mm": 35,
    "herav_fyll_mm": 2
   },
   {
@@ -584,7 +584,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 16,
+   "setning_mm": 15,
    "herav_fyll_mm": 2
   },
   {
@@ -593,7 +593,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 70,
+   "setning_mm": 68,
    "herav_fyll_mm": 2
   },
   {
@@ -602,7 +602,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 54,
+   "setning_mm": 52,
    "herav_fyll_mm": 2
   },
   {
@@ -611,7 +611,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 32,
+   "setning_mm": 30,
    "herav_fyll_mm": 2
   },
   {
@@ -620,7 +620,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 23,
+   "setning_mm": 22,
    "herav_fyll_mm": 2
   },
   {
@@ -629,7 +629,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 106,
+   "setning_mm": 102,
    "herav_fyll_mm": 2
   },
   {
@@ -638,7 +638,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 67,
+   "setning_mm": 64,
    "herav_fyll_mm": 2
   },
   {
@@ -647,7 +647,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 39,
+   "setning_mm": 38,
    "herav_fyll_mm": 2
   },
   {
@@ -656,7 +656,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 28,
+   "setning_mm": 27,
    "herav_fyll_mm": 2
   },
   {
@@ -665,7 +665,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 133,
+   "setning_mm": 127,
    "herav_fyll_mm": 2
   },
   {
@@ -683,7 +683,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 11,
+   "setning_mm": 12,
    "herav_fyll_mm": 0
   },
   {
@@ -701,7 +701,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 39,
+   "setning_mm": 40,
    "herav_fyll_mm": 0
   },
   {
@@ -710,7 +710,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 27,
+   "setning_mm": 28,
    "herav_fyll_mm": 0
   },
   {
@@ -737,7 +737,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 53,
+   "setning_mm": 55,
    "herav_fyll_mm": 0
   },
   {
@@ -746,7 +746,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 33,
+   "setning_mm": 34,
    "herav_fyll_mm": 0
   },
   {
@@ -764,7 +764,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 13,
+   "setning_mm": 14,
    "herav_fyll_mm": 0
   },
   {
@@ -773,7 +773,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 65,
+   "setning_mm": 67,
    "herav_fyll_mm": 0
   },
   {
@@ -782,7 +782,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 17,
+   "setning_mm": 18,
    "herav_fyll_mm": 1
   },
   {
@@ -800,7 +800,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 7,
+   "setning_mm": 8,
    "herav_fyll_mm": 1
   },
   {
@@ -809,7 +809,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 34,
+   "setning_mm": 35,
    "herav_fyll_mm": 1
   },
   {
@@ -827,7 +827,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 14,
+   "setning_mm": 15,
    "herav_fyll_mm": 1
   },
   {
@@ -845,7 +845,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 48,
+   "setning_mm": 50,
    "herav_fyll_mm": 1
   },
   {
@@ -881,7 +881,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 60,
+   "setning_mm": 61,
    "herav_fyll_mm": 1
   },
   {
@@ -890,7 +890,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 14,
+   "setning_mm": 15,
    "herav_fyll_mm": 1
   },
   {
@@ -917,7 +917,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 27,
+   "setning_mm": 28,
    "herav_fyll_mm": 1
   },
   {
@@ -926,7 +926,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 21,
+   "setning_mm": 22,
    "herav_fyll_mm": 1
   },
   {
@@ -953,7 +953,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 42,
+   "setning_mm": 43,
    "herav_fyll_mm": 1
   },
   {
@@ -962,7 +962,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 27,
+   "setning_mm": 28,
    "herav_fyll_mm": 1
   },
   {
@@ -989,7 +989,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 54,
+   "setning_mm": 55,
    "herav_fyll_mm": 1
   },
   {
@@ -1007,7 +1007,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 11,
+   "setning_mm": 12,
    "herav_fyll_mm": 0
   },
   {
@@ -1025,7 +1025,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 39,
+   "setning_mm": 40,
    "herav_fyll_mm": 0
   },
   {
@@ -1034,7 +1034,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 28,
+   "setning_mm": 29,
    "herav_fyll_mm": 0
   },
   {
@@ -1061,7 +1061,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 56,
+   "setning_mm": 57,
    "herav_fyll_mm": 0
   },
   {
@@ -1088,7 +1088,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 14,
+   "setning_mm": 15,
    "herav_fyll_mm": 0
   },
   {
@@ -1124,7 +1124,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 7,
+   "setning_mm": 8,
    "herav_fyll_mm": 1
   },
   {
@@ -1133,7 +1133,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 34,
+   "setning_mm": 35,
    "herav_fyll_mm": 1
   },
   {
@@ -1187,7 +1187,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 19,
+   "setning_mm": 20,
    "herav_fyll_mm": 1
   },
   {
@@ -1205,7 +1205,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 66,
+   "setning_mm": 67,
    "herav_fyll_mm": 1
   },
   {
@@ -1232,7 +1232,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 6,
+   "setning_mm": 7,
    "herav_fyll_mm": 1
   },
   {
@@ -1241,7 +1241,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 28,
+   "setning_mm": 29,
    "herav_fyll_mm": 1
   },
   {
@@ -1313,7 +1313,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 60,
+   "setning_mm": 61,
    "herav_fyll_mm": 1
   },
   {
@@ -1538,7 +1538,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 6,
+   "setning_mm": 7,
    "herav_fyll_mm": 0
   },
   {
@@ -1646,7 +1646,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 63,
+   "setning_mm": 58,
    "herav_fyll_mm": 1
   },
   {
@@ -1655,51 +1655,6 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 37,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 26,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 125,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 82,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 47,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
    "setning_mm": 34,
    "herav_fyll_mm": 1
   },
@@ -1707,323 +1662,323 @@
    "last": "faktisk",
    "punkt": "midt i landkaret",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 164,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 96,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 55,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 39,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 190,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 56,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 33,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 23,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 110,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 75,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 44,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 31,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 149,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 88,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 51,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 36,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 175,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 46,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 27,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 20,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 88,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 65,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 38,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 28,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 127,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 78,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 46,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 33,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 153,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 41,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
    "setning_mm": 24,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 17,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
+   "punkt": "midt i landkaret",
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 81,
+   "setning_mm": 116,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
+   "punkt": "midt i landkaret",
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 55,
+   "setning_mm": 76,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
+   "punkt": "midt i landkaret",
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 32,
+   "setning_mm": 44,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 151,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 89,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 51,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 176,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 52,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 30,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 102,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 70,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 40,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 137,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 48,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 34,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 162,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 42,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 25,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 18,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 82,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 60,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 35,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 117,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 72,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 43,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 142,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 38,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
    "setning_mm": 22,
    "herav_fyll_mm": 1
   },
@@ -2031,87 +1986,24 @@
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 108,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 65,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 37,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 26,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 129,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 36,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 21,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 15,
+   "setning_mm": 16,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 71,
+   "setning_mm": 75,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
    "setning_mm": 50,
@@ -2120,7 +2012,7 @@
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
    "setning_mm": 29,
@@ -2129,7 +2021,7 @@
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
    "setning_mm": 21,
@@ -2138,16 +2030,16 @@
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 98,
+   "setning_mm": 100,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
    "setning_mm": 60,
@@ -2156,7 +2048,7 @@
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
    "setning_mm": 35,
@@ -2165,10 +2057,118 @@
   {
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 24,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 119,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 33,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 20,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 14,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 65,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 46,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 27,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 90,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 55,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 25,
+   "setning_mm": 23,
    "herav_fyll_mm": 1
   },
   {
@@ -2177,7 +2177,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 118,
+   "setning_mm": 109,
    "herav_fyll_mm": 1
   },
   {
@@ -2186,7 +2186,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 29,
+   "setning_mm": 27,
    "herav_fyll_mm": 2
   },
   {
@@ -2195,7 +2195,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 18,
+   "setning_mm": 16,
    "herav_fyll_mm": 2
   },
   {
@@ -2204,7 +2204,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 13,
+   "setning_mm": 12,
    "herav_fyll_mm": 2
   },
   {
@@ -2213,7 +2213,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 57,
+   "setning_mm": 52,
    "herav_fyll_mm": 2
   },
   {
@@ -2222,7 +2222,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 43,
+   "setning_mm": 40,
    "herav_fyll_mm": 2
   },
   {
@@ -2231,51 +2231,6 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 25,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 18,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 84,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 53,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 31,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
    "setning_mm": 23,
    "herav_fyll_mm": 2
   },
@@ -2283,9 +2238,54 @@
    "last": "faktisk",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 17,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 77,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 49,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 29,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 21,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 104,
+   "setning_mm": 96,
    "herav_fyll_mm": 2
   },
   {
@@ -2294,7 +2294,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 136,
+   "setning_mm": 137,
    "herav_fyll_mm": 2
   },
   {
@@ -2303,7 +2303,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 78,
+   "setning_mm": 79,
    "herav_fyll_mm": 2
   },
   {
@@ -2321,7 +2321,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 270,
+   "setning_mm": 271,
    "herav_fyll_mm": 2
   },
   {
@@ -2330,7 +2330,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 184,
+   "setning_mm": 185,
    "herav_fyll_mm": 2
   },
   {
@@ -2357,7 +2357,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 366,
+   "setning_mm": 367,
    "herav_fyll_mm": 2
   },
   {
@@ -2366,7 +2366,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 219,
+   "setning_mm": 220,
    "herav_fyll_mm": 2
   },
   {
@@ -2393,7 +2393,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 436,
+   "setning_mm": 438,
    "herav_fyll_mm": 2
   },
   {
@@ -2429,7 +2429,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 240,
+   "setning_mm": 241,
    "herav_fyll_mm": 4
   },
   {
@@ -2447,7 +2447,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 98,
+   "setning_mm": 99,
    "herav_fyll_mm": 4
   },
   {
@@ -2465,7 +2465,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 336,
+   "setning_mm": 337,
    "herav_fyll_mm": 4
   },
   {
@@ -2501,7 +2501,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 406,
+   "setning_mm": 407,
    "herav_fyll_mm": 4
   },
   {
@@ -2510,7 +2510,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 100,
+   "setning_mm": 101,
    "herav_fyll_mm": 6
   },
   {
@@ -2537,7 +2537,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 195,
+   "setning_mm": 196,
    "herav_fyll_mm": 6
   },
   {
@@ -2546,7 +2546,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 148,
+   "setning_mm": 149,
    "herav_fyll_mm": 6
   },
   {
@@ -2555,7 +2555,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 87,
+   "setning_mm": 88,
    "herav_fyll_mm": 6
   },
   {
@@ -2573,7 +2573,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 291,
+   "setning_mm": 292,
    "herav_fyll_mm": 6
   },
   {
@@ -2618,7 +2618,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 143,
+   "setning_mm": 141,
    "herav_fyll_mm": 2
   },
   {
@@ -2627,7 +2627,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 83,
+   "setning_mm": 82,
    "herav_fyll_mm": 2
   },
   {
@@ -2645,7 +2645,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 284,
+   "setning_mm": 280,
    "herav_fyll_mm": 2
   },
   {
@@ -2654,7 +2654,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 195,
+   "setning_mm": 193,
    "herav_fyll_mm": 2
   },
   {
@@ -2663,7 +2663,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 112,
+   "setning_mm": 111,
    "herav_fyll_mm": 2
   },
   {
@@ -2672,7 +2672,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 79,
+   "setning_mm": 78,
    "herav_fyll_mm": 2
   },
   {
@@ -2681,7 +2681,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 388,
+   "setning_mm": 383,
    "herav_fyll_mm": 2
   },
   {
@@ -2690,7 +2690,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 234,
+   "setning_mm": 230,
    "herav_fyll_mm": 2
   },
   {
@@ -2699,7 +2699,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 134,
+   "setning_mm": 133,
    "herav_fyll_mm": 2
   },
   {
@@ -2708,7 +2708,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 95,
+   "setning_mm": 93,
    "herav_fyll_mm": 2
   },
   {
@@ -2717,7 +2717,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 465,
+   "setning_mm": 459,
    "herav_fyll_mm": 2
   },
   {
@@ -2726,87 +2726,6 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 128,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 75,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 54,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 253,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 180,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 105,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 74,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 357,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 219,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
    "setning_mm": 127,
    "herav_fyll_mm": 4
   },
@@ -2814,9 +2733,90 @@
    "last": "eurokode_psi2",
    "punkt": "karet ved muren",
    "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 74,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 249,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 178,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 103,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 73,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 352,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 216,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 125,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 90,
+   "setning_mm": 89,
    "herav_fyll_mm": 4
   },
   {
@@ -2825,7 +2825,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 434,
+   "setning_mm": 428,
    "herav_fyll_mm": 4
   },
   {
@@ -2834,7 +2834,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 106,
+   "setning_mm": 105,
    "herav_fyll_mm": 6
   },
   {
@@ -2843,7 +2843,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 63,
+   "setning_mm": 62,
    "herav_fyll_mm": 6
   },
   {
@@ -2861,7 +2861,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 206,
+   "setning_mm": 204,
    "herav_fyll_mm": 6
   },
   {
@@ -2870,7 +2870,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 158,
+   "setning_mm": 156,
    "herav_fyll_mm": 6
   },
   {
@@ -2879,7 +2879,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 93,
+   "setning_mm": 92,
    "herav_fyll_mm": 6
   },
   {
@@ -2888,7 +2888,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 67,
+   "setning_mm": 66,
    "herav_fyll_mm": 6
   },
   {
@@ -2897,7 +2897,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 311,
+   "setning_mm": 306,
    "herav_fyll_mm": 6
   },
   {
@@ -2906,7 +2906,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 197,
+   "setning_mm": 194,
    "herav_fyll_mm": 6
   },
   {
@@ -2915,7 +2915,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 115,
+   "setning_mm": 114,
    "herav_fyll_mm": 6
   },
   {
@@ -2924,7 +2924,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 82,
+   "setning_mm": 81,
    "herav_fyll_mm": 6
   },
   {
@@ -2933,7 +2933,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 388,
+   "setning_mm": 382,
    "herav_fyll_mm": 6
   },
   {
@@ -2942,7 +2942,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 82,
+   "setning_mm": 83,
    "herav_fyll_mm": 2
   },
   {
@@ -2969,7 +2969,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 162,
+   "setning_mm": 163,
    "herav_fyll_mm": 2
   },
   {
@@ -2978,7 +2978,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 111,
+   "setning_mm": 112,
    "herav_fyll_mm": 2
   },
   {
@@ -2987,7 +2987,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 64,
+   "setning_mm": 65,
    "herav_fyll_mm": 2
   },
   {
@@ -2996,7 +2996,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 45,
+   "setning_mm": 46,
    "herav_fyll_mm": 2
   },
   {
@@ -3005,7 +3005,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 220,
+   "setning_mm": 222,
    "herav_fyll_mm": 2
   },
   {
@@ -3014,7 +3014,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 134,
+   "setning_mm": 135,
    "herav_fyll_mm": 2
   },
   {
@@ -3023,7 +3023,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 77,
+   "setning_mm": 78,
    "herav_fyll_mm": 2
   },
   {
@@ -3041,7 +3041,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 266,
+   "setning_mm": 267,
    "herav_fyll_mm": 2
   },
   {
@@ -3050,7 +3050,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 72,
+   "setning_mm": 73,
    "herav_fyll_mm": 3
   },
   {
@@ -3059,7 +3059,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 42,
+   "setning_mm": 43,
    "herav_fyll_mm": 3
   },
   {
@@ -3086,7 +3086,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 101,
+   "setning_mm": 102,
    "herav_fyll_mm": 3
   },
   {
@@ -3113,7 +3113,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 199,
+   "setning_mm": 201,
    "herav_fyll_mm": 3
   },
   {
@@ -3122,7 +3122,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 124,
+   "setning_mm": 125,
    "herav_fyll_mm": 3
   },
   {
@@ -3140,7 +3140,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 51,
+   "setning_mm": 52,
    "herav_fyll_mm": 3
   },
   {
@@ -3149,7 +3149,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 245,
+   "setning_mm": 246,
    "herav_fyll_mm": 3
   },
   {
@@ -3194,7 +3194,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 88,
+   "setning_mm": 89,
    "herav_fyll_mm": 4
   },
   {
@@ -3221,7 +3221,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 172,
+   "setning_mm": 173,
    "herav_fyll_mm": 4
   },
   {
@@ -3239,7 +3239,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 65,
+   "setning_mm": 66,
    "herav_fyll_mm": 4
   },
   {
@@ -3257,7 +3257,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 217,
+   "setning_mm": 218,
    "herav_fyll_mm": 4
   },
   {
@@ -3266,7 +3266,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 79,
+   "setning_mm": 80,
    "herav_fyll_mm": 2
   },
   {
@@ -3293,7 +3293,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 157,
+   "setning_mm": 158,
    "herav_fyll_mm": 2
   },
   {
@@ -3302,7 +3302,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 111,
+   "setning_mm": 112,
    "herav_fyll_mm": 2
   },
   {
@@ -3320,7 +3320,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 45,
+   "setning_mm": 46,
    "herav_fyll_mm": 2
   },
   {
@@ -3329,7 +3329,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 221,
+   "setning_mm": 222,
    "herav_fyll_mm": 2
   },
   {
@@ -3401,7 +3401,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 139,
+   "setning_mm": 140,
    "herav_fyll_mm": 3
   },
   {
@@ -3437,7 +3437,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 202,
+   "setning_mm": 203,
    "herav_fyll_mm": 3
   },
   {
@@ -3446,7 +3446,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 128,
+   "setning_mm": 129,
    "herav_fyll_mm": 3
   },
   {
@@ -3473,7 +3473,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 254,
+   "setning_mm": 255,
    "herav_fyll_mm": 3
   },
   {
@@ -3509,7 +3509,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 113,
+   "setning_mm": 114,
    "herav_fyll_mm": 4
   },
   {
@@ -3518,7 +3518,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 90,
+   "setning_mm": 91,
    "herav_fyll_mm": 4
   },
   {
@@ -3554,7 +3554,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 116,
+   "setning_mm": 117,
    "herav_fyll_mm": 4
   },
   {
@@ -3617,7 +3617,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 55,
+   "setning_mm": 56,
    "herav_fyll_mm": 0
   },
   {
@@ -3833,7 +3833,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 50,
+   "setning_mm": 51,
    "herav_fyll_mm": 0
   },
   {
@@ -3914,7 +3914,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 142,
+   "setning_mm": 137,
    "herav_fyll_mm": 2
   },
   {
@@ -3923,7 +3923,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 82,
+   "setning_mm": 79,
    "herav_fyll_mm": 2
   },
   {
@@ -3932,7 +3932,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 58,
+   "setning_mm": 56,
    "herav_fyll_mm": 2
   },
   {
@@ -3941,7 +3941,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 281,
+   "setning_mm": 272,
    "herav_fyll_mm": 2
   },
   {
@@ -3950,7 +3950,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 188,
+   "setning_mm": 182,
    "herav_fyll_mm": 2
   },
   {
@@ -3959,7 +3959,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 109,
+   "setning_mm": 105,
    "herav_fyll_mm": 2
   },
   {
@@ -3968,114 +3968,69 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 77,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 375,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 222,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 128,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 90,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 442,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 126,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
    "setning_mm": 74,
-   "herav_fyll_mm": 4
+   "herav_fyll_mm": 2
   },
   {
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 53,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 249,
-   "herav_fyll_mm": 4
+   "setning_mm": 362,
+   "herav_fyll_mm": 2
   },
   {
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 173,
-   "herav_fyll_mm": 4
+   "setning_mm": 215,
+   "herav_fyll_mm": 2
   },
   {
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 100,
+   "setning_mm": 124,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 87,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 428,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 122,
    "herav_fyll_mm": 4
   },
   {
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
    "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
    "setning_mm": 71,
    "herav_fyll_mm": 4
   },
@@ -4083,9 +4038,54 @@
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
    "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 51,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 240,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 167,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 97,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 69,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 342,
+   "setning_mm": 331,
    "herav_fyll_mm": 4
   },
   {
@@ -4094,7 +4094,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 207,
+   "setning_mm": 200,
    "herav_fyll_mm": 4
   },
   {
@@ -4103,7 +4103,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 120,
+   "setning_mm": 116,
    "herav_fyll_mm": 4
   },
   {
@@ -4112,7 +4112,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 85,
+   "setning_mm": 82,
    "herav_fyll_mm": 4
   },
   {
@@ -4121,7 +4121,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 409,
+   "setning_mm": 397,
    "herav_fyll_mm": 4
   },
   {
@@ -4130,7 +4130,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 103,
+   "setning_mm": 100,
    "herav_fyll_mm": 6
   },
   {
@@ -4139,6 +4139,51 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
+   "setning_mm": 60,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 44,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 194,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 145,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 86,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
    "setning_mm": 62,
    "herav_fyll_mm": 6
   },
@@ -4146,261 +4191,216 @@
    "last": "eurokode_psi2",
    "punkt": "midt i landkaret",
    "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 284,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 178,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 104,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 75,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 350,
+   "herav_fyll_mm": 6
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 87,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 51,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 36,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 172,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 117,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 68,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 48,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 233,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 141,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 81,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 58,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 280,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 76,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 45,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 32,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 150,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 107,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 62,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
    "setning_mm": 45,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 200,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 150,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 88,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 64,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 294,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 184,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 108,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 77,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 361,
-   "herav_fyll_mm": 6
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 90,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 52,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 37,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 179,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 122,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 70,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 50,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 241,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 146,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 84,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 60,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 290,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 79,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 47,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 34,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 156,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 111,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 65,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 46,
    "herav_fyll_mm": 3
   },
   {
@@ -4409,7 +4409,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 218,
+   "setning_mm": 211,
    "herav_fyll_mm": 3
   },
   {
@@ -4418,7 +4418,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 135,
+   "setning_mm": 130,
    "herav_fyll_mm": 3
   },
   {
@@ -4427,7 +4427,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 79,
+   "setning_mm": 76,
    "herav_fyll_mm": 3
   },
   {
@@ -4436,7 +4436,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 56,
+   "setning_mm": 54,
    "herav_fyll_mm": 3
   },
   {
@@ -4445,7 +4445,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 267,
+   "setning_mm": 258,
    "herav_fyll_mm": 3
   },
   {
@@ -4454,7 +4454,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 65,
+   "setning_mm": 62,
    "herav_fyll_mm": 5
   },
   {
@@ -4463,7 +4463,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 39,
+   "setning_mm": 38,
    "herav_fyll_mm": 5
   },
   {
@@ -4472,7 +4472,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 29,
+   "setning_mm": 28,
    "herav_fyll_mm": 5
   },
   {
@@ -4481,51 +4481,6 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 125,
-   "herav_fyll_mm": 5
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 96,
-   "herav_fyll_mm": 5
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 57,
-   "herav_fyll_mm": 5
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 41,
-   "herav_fyll_mm": 5
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 187,
-   "herav_fyll_mm": 5
-  },
-  {
-   "last": "eurokode_psi2",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
    "setning_mm": 120,
    "herav_fyll_mm": 5
   },
@@ -4533,9 +4488,54 @@
    "last": "eurokode_psi2",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 93,
+   "herav_fyll_mm": 5
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 55,
+   "herav_fyll_mm": 5
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 40,
+   "herav_fyll_mm": 5
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 181,
+   "herav_fyll_mm": 5
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 116,
+   "herav_fyll_mm": 5
+  },
+  {
+   "last": "eurokode_psi2",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 71,
+   "setning_mm": 69,
    "herav_fyll_mm": 5
   },
   {
@@ -4544,7 +4544,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 51,
+   "setning_mm": 49,
    "herav_fyll_mm": 5
   },
   {
@@ -4553,7 +4553,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 236,
+   "setning_mm": 228,
    "herav_fyll_mm": 5
   },
   {
@@ -4580,7 +4580,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 22,
+   "setning_mm": 23,
    "herav_fyll_mm": 1
   },
   {
@@ -4589,7 +4589,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 108,
+   "setning_mm": 110,
    "herav_fyll_mm": 1
   },
   {
@@ -4598,7 +4598,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 75,
+   "setning_mm": 76,
    "herav_fyll_mm": 1
   },
   {
@@ -4607,7 +4607,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 43,
+   "setning_mm": 44,
    "herav_fyll_mm": 1
   },
   {
@@ -4616,7 +4616,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 30,
+   "setning_mm": 31,
    "herav_fyll_mm": 1
   },
   {
@@ -4625,7 +4625,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 149,
+   "setning_mm": 150,
    "herav_fyll_mm": 1
   },
   {
@@ -4634,7 +4634,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 90,
+   "setning_mm": 91,
    "herav_fyll_mm": 1
   },
   {
@@ -4661,7 +4661,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 180,
+   "setning_mm": 181,
    "herav_fyll_mm": 1
   },
   {
@@ -4670,7 +4670,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 49,
+   "setning_mm": 50,
    "herav_fyll_mm": 1
   },
   {
@@ -4688,7 +4688,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 20,
+   "setning_mm": 21,
    "herav_fyll_mm": 1
   },
   {
@@ -4697,7 +4697,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 96,
+   "setning_mm": 98,
    "herav_fyll_mm": 1
   },
   {
@@ -4706,7 +4706,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 69,
+   "setning_mm": 70,
    "herav_fyll_mm": 1
   },
   {
@@ -4715,7 +4715,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 40,
+   "setning_mm": 41,
    "herav_fyll_mm": 1
   },
   {
@@ -4733,7 +4733,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 137,
+   "setning_mm": 138,
    "herav_fyll_mm": 1
   },
   {
@@ -4769,7 +4769,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 168,
+   "setning_mm": 169,
    "herav_fyll_mm": 1
   },
   {
@@ -4805,7 +4805,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 79,
+   "setning_mm": 80,
    "herav_fyll_mm": 2
   },
   {
@@ -4841,7 +4841,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 119,
+   "setning_mm": 120,
    "herav_fyll_mm": 2
   },
   {
@@ -4850,7 +4850,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 76,
+   "setning_mm": 77,
    "herav_fyll_mm": 2
   },
   {
@@ -4877,7 +4877,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 150,
+   "setning_mm": 151,
    "herav_fyll_mm": 2
   },
   {
@@ -4886,7 +4886,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 70,
+   "setning_mm": 68,
    "herav_fyll_mm": 1
   },
   {
@@ -4895,7 +4895,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 40,
+   "setning_mm": 39,
    "herav_fyll_mm": 1
   },
   {
@@ -4913,7 +4913,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 139,
+   "setning_mm": 135,
    "herav_fyll_mm": 1
   },
   {
@@ -4922,7 +4922,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 96,
+   "setning_mm": 93,
    "herav_fyll_mm": 1
   },
   {
@@ -4931,7 +4931,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 55,
+   "setning_mm": 53,
    "herav_fyll_mm": 1
   },
   {
@@ -4940,7 +4940,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 39,
+   "setning_mm": 38,
    "herav_fyll_mm": 1
   },
   {
@@ -4949,7 +4949,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 190,
+   "setning_mm": 185,
    "herav_fyll_mm": 1
   },
   {
@@ -4958,7 +4958,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 114,
+   "setning_mm": 111,
    "herav_fyll_mm": 1
   },
   {
@@ -4967,7 +4967,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 66,
+   "setning_mm": 64,
    "herav_fyll_mm": 1
   },
   {
@@ -4976,7 +4976,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 46,
+   "setning_mm": 45,
    "herav_fyll_mm": 1
   },
   {
@@ -4985,7 +4985,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 228,
+   "setning_mm": 222,
    "herav_fyll_mm": 1
   },
   {
@@ -4994,7 +4994,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 63,
+   "setning_mm": 61,
    "herav_fyll_mm": 2
   },
   {
@@ -5003,51 +5003,6 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 37,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 26,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 124,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 89,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 51,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
    "setning_mm": 36,
    "herav_fyll_mm": 2
   },
@@ -5055,9 +5010,54 @@
    "last": "faktisk, tungt gods",
    "punkt": "karet ved muren",
    "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 25,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 121,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 86,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 50,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 35,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 176,
+   "setning_mm": 171,
    "herav_fyll_mm": 2
   },
   {
@@ -5066,7 +5066,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 108,
+   "setning_mm": 104,
    "herav_fyll_mm": 2
   },
   {
@@ -5075,7 +5075,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 62,
+   "setning_mm": 60,
    "herav_fyll_mm": 2
   },
   {
@@ -5084,70 +5084,70 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
+   "setning_mm": 43,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 207,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 51,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 30,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 22,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 99,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 76,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "karet ved muren",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
    "setning_mm": 44,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 213,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 52,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 31,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 23,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 102,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 78,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "karet ved muren",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 46,
    "herav_fyll_mm": 3
   },
   {
@@ -5156,7 +5156,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 33,
+   "setning_mm": 32,
    "herav_fyll_mm": 3
   },
   {
@@ -5165,7 +5165,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 153,
+   "setning_mm": 149,
    "herav_fyll_mm": 3
   },
   {
@@ -5174,7 +5174,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 97,
+   "setning_mm": 94,
    "herav_fyll_mm": 3
   },
   {
@@ -5183,7 +5183,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 57,
+   "setning_mm": 55,
    "herav_fyll_mm": 3
   },
   {
@@ -5192,7 +5192,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 40,
+   "setning_mm": 39,
    "herav_fyll_mm": 3
   },
   {
@@ -5201,7 +5201,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 191,
+   "setning_mm": 186,
    "herav_fyll_mm": 3
   },
   {
@@ -5228,7 +5228,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 13,
+   "setning_mm": 14,
    "herav_fyll_mm": 1
   },
   {
@@ -5237,7 +5237,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 64,
+   "setning_mm": 65,
    "herav_fyll_mm": 1
   },
   {
@@ -5246,7 +5246,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 44,
+   "setning_mm": 45,
    "herav_fyll_mm": 1
   },
   {
@@ -5273,7 +5273,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 88,
+   "setning_mm": 89,
    "herav_fyll_mm": 1
   },
   {
@@ -5309,7 +5309,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 107,
+   "setning_mm": 108,
    "herav_fyll_mm": 1
   },
   {
@@ -5345,7 +5345,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 56,
+   "setning_mm": 57,
    "herav_fyll_mm": 1
   },
   {
@@ -5354,7 +5354,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 40,
+   "setning_mm": 41,
    "herav_fyll_mm": 1
   },
   {
@@ -5381,7 +5381,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 80,
+   "setning_mm": 81,
    "herav_fyll_mm": 1
   },
   {
@@ -5417,7 +5417,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 99,
+   "setning_mm": 100,
    "herav_fyll_mm": 1
   },
   {
@@ -5426,7 +5426,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 23,
+   "setning_mm": 24,
    "herav_fyll_mm": 2
   },
   {
@@ -5444,7 +5444,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 10,
+   "setning_mm": 11,
    "herav_fyll_mm": 2
   },
   {
@@ -5453,7 +5453,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 45,
+   "setning_mm": 46,
    "herav_fyll_mm": 2
   },
   {
@@ -5462,7 +5462,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 35,
+   "setning_mm": 36,
    "herav_fyll_mm": 2
   },
   {
@@ -5489,7 +5489,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 69,
+   "setning_mm": 70,
    "herav_fyll_mm": 2
   },
   {
@@ -5507,7 +5507,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 26,
+   "setning_mm": 27,
    "herav_fyll_mm": 2
   },
   {
@@ -5525,7 +5525,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 88,
+   "setning_mm": 89,
    "herav_fyll_mm": 2
   },
   {
@@ -5561,7 +5561,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 63,
+   "setning_mm": 64,
    "herav_fyll_mm": 1
   },
   {
@@ -5579,7 +5579,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 26,
+   "setning_mm": 27,
    "herav_fyll_mm": 1
   },
   {
@@ -5597,7 +5597,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 90,
+   "setning_mm": 91,
    "herav_fyll_mm": 1
   },
   {
@@ -5633,7 +5633,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 113,
+   "setning_mm": 114,
    "herav_fyll_mm": 1
   },
   {
@@ -5669,7 +5669,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 56,
+   "setning_mm": 57,
    "herav_fyll_mm": 1
   },
   {
@@ -5687,7 +5687,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 24,
+   "setning_mm": 25,
    "herav_fyll_mm": 1
   },
   {
@@ -5696,7 +5696,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 17,
+   "setning_mm": 18,
    "herav_fyll_mm": 1
   },
   {
@@ -5705,7 +5705,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 83,
+   "setning_mm": 84,
    "herav_fyll_mm": 1
   },
   {
@@ -5768,7 +5768,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 10,
+   "setning_mm": 11,
    "herav_fyll_mm": 2
   },
   {
@@ -5786,7 +5786,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 37,
+   "setning_mm": 38,
    "herav_fyll_mm": 2
   },
   {
@@ -5813,7 +5813,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 73,
+   "setning_mm": 74,
    "herav_fyll_mm": 2
   },
   {
@@ -5930,7 +5930,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 30,
+   "setning_mm": 29,
    "herav_fyll_mm": 0
   },
   {
@@ -5984,7 +5984,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 4,
+   "setning_mm": 5,
    "herav_fyll_mm": 0
   },
   {
@@ -5993,7 +5993,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 22,
+   "setning_mm": 23,
    "herav_fyll_mm": 0
   },
   {
@@ -6074,7 +6074,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 10,
+   "setning_mm": 11,
    "herav_fyll_mm": 0
   },
   {
@@ -6182,7 +6182,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 84,
+   "setning_mm": 79,
    "herav_fyll_mm": 1
   },
   {
@@ -6191,7 +6191,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 48,
+   "setning_mm": 46,
    "herav_fyll_mm": 1
   },
   {
@@ -6200,7 +6200,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 34,
+   "setning_mm": 32,
    "herav_fyll_mm": 1
   },
   {
@@ -6209,7 +6209,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 166,
+   "setning_mm": 156,
    "herav_fyll_mm": 1
   },
   {
@@ -6218,7 +6218,7 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 110,
+   "setning_mm": 103,
    "herav_fyll_mm": 1
   },
   {
@@ -6227,160 +6227,160 @@
    "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 63,
+   "setning_mm": 60,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "midt i landkaret",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 45,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 218,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 128,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 74,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 52,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 254,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 74,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 43,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 31,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 146,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 100,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 58,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
    "setning_mm": 42,
-   "herav_fyll_mm": 2
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 198,
-   "herav_fyll_mm": 2
+   "setning_mm": 206,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 118,
-   "herav_fyll_mm": 2
+   "setning_mm": 121,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 69,
-   "herav_fyll_mm": 2
+   "setning_mm": 70,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "midt i landkaret",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
    "setning_mm": 49,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 240,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 70,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 41,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 29,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 138,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 95,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 55,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 39,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 187,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 112,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 65,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 46,
    "herav_fyll_mm": 2
   },
   {
@@ -6389,7 +6389,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 235,
+   "setning_mm": 222,
    "herav_fyll_mm": 2
   },
   {
@@ -6398,7 +6398,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 61,
+   "setning_mm": 57,
    "herav_fyll_mm": 4
   },
   {
@@ -6407,7 +6407,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 36,
+   "setning_mm": 34,
    "herav_fyll_mm": 4
   },
   {
@@ -6416,7 +6416,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 27,
+   "setning_mm": 25,
    "herav_fyll_mm": 4
   },
   {
@@ -6425,7 +6425,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 117,
+   "setning_mm": 111,
    "herav_fyll_mm": 4
   },
   {
@@ -6434,7 +6434,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 87,
+   "setning_mm": 82,
    "herav_fyll_mm": 4
   },
   {
@@ -6443,7 +6443,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 51,
+   "setning_mm": 48,
    "herav_fyll_mm": 4
   },
   {
@@ -6452,7 +6452,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 37,
+   "setning_mm": 35,
    "herav_fyll_mm": 4
   },
   {
@@ -6461,7 +6461,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 169,
+   "setning_mm": 160,
    "herav_fyll_mm": 4
   },
   {
@@ -6470,7 +6470,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 105,
+   "setning_mm": 99,
    "herav_fyll_mm": 4
   },
   {
@@ -6479,7 +6479,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 62,
+   "setning_mm": 58,
    "herav_fyll_mm": 4
   },
   {
@@ -6488,78 +6488,33 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 44,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "midt i landkaret",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 206,
-   "herav_fyll_mm": 4
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 54,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 31,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 22,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 107,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 72,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
    "setning_mm": 42,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "midt i landkaret",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 195,
+   "herav_fyll_mm": 4
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 51,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
    "setning_mm": 30,
    "herav_fyll_mm": 1
   },
@@ -6567,144 +6522,189 @@
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -0.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 143,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 86,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 50,
-   "herav_fyll_mm": 1
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
+   "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 35,
+   "setning_mm": 21,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -0.5,
-   "leire_bunn": -20.0,
+   "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 171,
+   "setning_mm": 101,
    "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 47,
-   "herav_fyll_mm": 2
+   "setning_mm": 68,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
    "M_leire_MPa": 3.5,
+   "setning_mm": 39,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
    "setning_mm": 28,
-   "herav_fyll_mm": 2
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 20,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -10.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 93,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 66,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 38,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 27,
-   "herav_fyll_mm": 2
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -15.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 129,
-   "herav_fyll_mm": 2
+   "setning_mm": 135,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 79,
-   "herav_fyll_mm": 2
+   "setning_mm": 81,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 46,
-   "herav_fyll_mm": 2
+   "setning_mm": 47,
+   "herav_fyll_mm": 1
   },
   {
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -1.5,
+   "fyll_bunn": -0.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
    "setning_mm": 33,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -0.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 161,
+   "herav_fyll_mm": 1
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 45,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 26,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 19,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -10.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 87,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 62,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 36,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 26,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 122,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 75,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 43,
+   "herav_fyll_mm": 2
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -1.5,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 31,
    "herav_fyll_mm": 2
   },
   {
@@ -6713,7 +6713,7 @@
    "fyll_bunn": -1.5,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 157,
+   "setning_mm": 148,
    "herav_fyll_mm": 2
   },
   {
@@ -6722,7 +6722,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 2.0,
-   "setning_mm": 39,
+   "setning_mm": 36,
    "herav_fyll_mm": 3
   },
   {
@@ -6731,7 +6731,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 23,
+   "setning_mm": 22,
    "herav_fyll_mm": 3
   },
   {
@@ -6740,7 +6740,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 17,
+   "setning_mm": 16,
    "herav_fyll_mm": 3
   },
   {
@@ -6749,51 +6749,6 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -10.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 75,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 2.0,
-   "setning_mm": 57,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 3.5,
-   "setning_mm": 34,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 5.0,
-   "setning_mm": 24,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -15.0,
-   "M_leire_MPa": 1.0,
-   "setning_mm": 111,
-   "herav_fyll_mm": 3
-  },
-  {
-   "last": "faktisk, tungt gods",
-   "punkt": "landkaret ved kanalen",
-   "fyll_bunn": -3.0,
-   "leire_bunn": -20.0,
-   "M_leire_MPa": 2.0,
    "setning_mm": 70,
    "herav_fyll_mm": 3
   },
@@ -6801,9 +6756,54 @@
    "last": "faktisk, tungt gods",
    "punkt": "landkaret ved kanalen",
    "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 53,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 3.5,
+   "setning_mm": 32,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 5.0,
+   "setning_mm": 23,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -15.0,
+   "M_leire_MPa": 1.0,
+   "setning_mm": 104,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
+   "leire_bunn": -20.0,
+   "M_leire_MPa": 2.0,
+   "setning_mm": 66,
+   "herav_fyll_mm": 3
+  },
+  {
+   "last": "faktisk, tungt gods",
+   "punkt": "landkaret ved kanalen",
+   "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 3.5,
-   "setning_mm": 42,
+   "setning_mm": 39,
    "herav_fyll_mm": 3
   },
   {
@@ -6812,7 +6812,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 5.0,
-   "setning_mm": 30,
+   "setning_mm": 28,
    "herav_fyll_mm": 3
   },
   {
@@ -6821,7 +6821,7 @@
    "fyll_bunn": -3.0,
    "leire_bunn": -20.0,
    "M_leire_MPa": 1.0,
-   "setning_mm": 138,
+   "setning_mm": 130,
    "herav_fyll_mm": 3
   }
  ]

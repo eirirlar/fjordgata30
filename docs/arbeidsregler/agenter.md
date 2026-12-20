@@ -26,14 +26,14 @@ Alt skjer i **én samtale**. Brukeren skriver med vanlige ord hva som skal gjør
 | 4. Kontrollere | `reviewer` (Opus) og `checker` (Sonnet) | Liste med funn, ingen endringer |
 | 5. Avslutte | Hovedsesjonen | Oppgaven ført og lukket, kort svar til brukeren |
 
-Hovedsesjonen er den samtalen brukeren sitter i, normalt på Fable. Oppsettet virker likt uansett hvilken modell den kjører på.
+Hovedsesjonen er den samtalen brukeren sitter i. Fra 2026-12-18 er Opus med medium effort standard, og brukeren velger Fable ved oppstart når en oppgave er tung. Oppsettet virker likt uansett hvilken modell den kjører på.
 
 Fire prinsipper styrer resten:
 
 1. **Hovedsesjonen planlegger, fordeler og avgjør.** Det tunge arbeidet gjøres av agentene. Da leser den dyreste modellen minst, og samtalen holdes kort.
 2. **Brukeren bestemmer oppsettet.** Antall, modell og kontroll i forslaget er anbefalinger.
 3. **Hver fil har én som skriver.**
-4. **Ingen agent uten grunn.** Det hovedsesjonen klarer med noen få oppslag, gjør den selv.
+4. **Ingen agent uten grunn.** Det hovedsesjonen klarer med tre–fire oppslag, gjør den selv. Trengs det mer lesing, søk eller henting av nettsider, går det til en `worker`.
 
 ## Trinn 1: Lage oppgaven
 
@@ -65,6 +65,8 @@ Fire prinsipper styrer resten:
 Små oppgaver trenger bare mål, les, ferdig når og estimat.
 
 Oppgaven er god nok når Opus kan løse den uten samtalen den ble til i. Sletting, migrering og masseendring skal alltid stå under «Stopp og spør», med krav om prøvekjøring eller kopi først.
+
+**Kjellergrunnlaget har egen regel for valg** (byggherren 2026-12-20, S45 i `prosjektering/kjeller/avklaringer.md`): valg mellom løsninger stanser ikke arbeidet. Prosjektet velger selv, skaffer selv det som trengs for å velge, gjør hele planen ferdig, og skriver alternativene, konsekvensene og begrunnelsen i notatet under «Alternativer og valg». «Stopp og spør» brukes der bare når ingen løsning holder, når noe ikke kan angres, eller når noe skal sendes eller kjøpes.
 
 ## Trinn 2: Foreslå hvordan oppgaven løses
 
@@ -112,6 +114,7 @@ Tegntelling, summer, lenkesjekk og søk etter tekst gjøres med script eller `gr
 Bruk en agent når minst ett av disse stemmer:
 
 - Arbeidet gir mye tekst som hovedsesjonen ikke trenger etterpå, som testlogger og søk i store filer.
+- Det trengs mer enn tre–fire oppslag for å finne ut av noe. Målingen i `docs/tokenforbruk.md` viste at hovedsesjonens egne kommandoer og utdataene fra dem var nær halvparten av det som fylte den største samtalen, mens svarene fra agentene var under 1 %.
 - To eller flere deler er uavhengige og kan gå samtidig.
 - Kontrollen skal gjøres av noen som ikke har laget resultatet.
 
@@ -130,6 +133,10 @@ En ny agent kjenner ikke samtalen. Bestillingen må derfor inneholde alt den tre
 ```
 
 Lange resultater skrives til `temp/<oppgave>/`, og agenten svarer bare med stien og en kort konklusjon.
+
+**Ikke be en agent vente til et klokkeslett.** Den lager da gjerne et ventescript. 2026-12-19 stoppet ikke et slikt script ved midnatt, og arbeidet sto stille i elleve timer. Skal to agenter ikke kjøre det samme samtidig, startes de etter hverandre, eller den ene får beskjed om å la være og melde fra. Bestillingen sier «ingen ventescript eller `sleep`».
+
+**Si hvilke filer agenten ikke skal røre,** også filer fra brukerens arbeid i andre samtaler. En henvisning som «der grunnlaget har ønskene til …» er ikke presis nok. 2026-12-19 skrev en agent i et notat fra en annen samtale fordi bestillingen ikke unntok det.
 
 ## Trinn 4: Kontroll
 
@@ -208,12 +215,14 @@ Søk med avkortede linjer, fordi linjene kan være svært lange:
 grep -n "søkeord" TASKS.md ARCHIVE.md | cut -c1-300
 ```
 
+Utdata fra kommandoer går til fil, og scripts skrives til fil. Begge reglene står i `CLAUDE.md`.
+
 Også andre store filer, som `kilder.md` og `avklaringer.md` for kjelleren, slås det opp i. En fil som er lest i sesjonen og ikke er endret, leses ikke på nytt.
 
 ## Hindre at agentene kommer i veien for hverandre
 
 - **Fellesfiler skrives bare av hovedsesjonen:** `TASKS.md`, `ARCHIVE.md`, `historikk.md`, `README.md` og `CLAUDE.md`. Registrene `antakelser.md`, `avklaringer.md` og `kilder.md` skrives av hovedsesjonen eller av én `implementer` som har fått dem tildelt.
-- **Nye numre deles ut av den som skriver filen.** Arbeider flere `implementer`-agenter samtidig, deler hovedsesjonen ut numrene på forhånd. Det gjelder spørsmål og svar (S), antakelser (AN) og kilder (K). Oppgavenumre (T) deles bare ut av hovedsesjonen.
+- **Nye numre deles ut av den som skriver filen.** Arbeider flere `implementer`-agenter samtidig, deler hovedsesjonen ut numrene på forhånd. Det gjelder spørsmål og svar (S), antakelser (AN) og kilder (K). Oppgavenumre (T) deles bare ut av hovedsesjonen. Seriene skal ikke overlappe, og «neste ledige» gis aldri til én agent mens en annen har en fast serie. 2026-12-20 fikk to antakelser samme nummer på den måten. Etter kjøringen sjekkes det at ingen numre er doble.
 - **Scripts som skriver mange filer, kjøres av én om gangen.** Det gjelder blant annet `build_figures.py` og `score_all.py`.
 - **Det som bygger på hverandre, går i rekkefølge.** Laster regnes før stabilitet og setninger. Adskilte støtteordninger og dokumenter kan gå samtidig.
 - **Trenger to agenter samme fil,** kjøres de etter hverandre, eller de leverer tekst som hovedsesjonen setter inn.
@@ -233,7 +242,9 @@ Priser i USD per million tokens, fra [Anthropics prisliste](https://platform.cla
 
 Dette er API-priser. Med abonnement brukes de her bare til å sammenligne valgene.
 
-**Regneeksempel.** Mengdene er antatt, ikke målt:
+**Målt forbruk.** Døgnet 2026-12-17 til 2026-12-18 er målt, se `docs/tokenforbruk.md`. Hovedsesjonene sto for 89 % av kostnaden og agentene for 11 %.
+
+**Regneeksempel.** Eksempelet er eldre enn målingen, og mengdene er antatt, ikke målt:
 
 | Valg | Dyrere variant | Valgt variant |
 |---|---|---|
@@ -247,7 +258,8 @@ Forutsetninger (kontekst / kall / svar i tusen tokens): Fable 80/25/8 og 35/25/8
 Lageret gjenbruker bare en **lik begynnelse** på samtalen. At én agent har lest en fil, gjør den ikke billigere for en ny agent.
 
 - **Hovedsesjonen bytter ikke modell.** Da må hele samtalen behandles på nytt. Andre modeller brukes gjennom agenter.
-- **Flere oppgaver kan tas i samme samtale.** Det tunge arbeidet ligger i agentene, så samtalen vokser lite.
+- **Flere oppgaver kan tas i samme samtale, men samtalen vokser med alt hovedsesjonen selv leser og kjører.** Hvert kall leser hele samtalen på nytt. I målingen startet samtalene på ca. 57 000 tokens og vokste til 240 000–560 000.
+- **En pause på over en time er dyr i en stor samtale.** Lageret til hovedsesjonen varer i en time. Etter det skrives hele samtalen til lageret på nytt ved neste melding. I målingen kostet det ca. 8 USD etter API-priser for en samtale på 500 000 tokens på Fable.
 - **Ta runde 2 raskt.** Lageret til en agent varer som standard i 5 minutter etter siste bruk. Agenten husker samtalen også etterpå, men den må behandles på nytt til full pris.
 - **Bruk fork bare unntaksvis.** En fork arver hele samtalen og leser den fra lageret, men kjører på samme modell som hovedsesjonen. Den passer når en sidejobb trenger det meste av det som allerede er lest. Den brukes aldri til kontroll, fordi den arver resonnementet som skal kontrolleres.
 

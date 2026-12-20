@@ -109,4 +109,10 @@ Prosjektleders forslag i den interne diskusjonen:
 | 07 | Send planen for kjelleren til kvalitetssikring | Prosjektleder | Når den er presentabel |
 | 08 | Bekreft deltakerlisten (hvem SPEAKER_03 er, og hvem som var med fra myndighetene) | Prosjektleder | – |
 
+**Merknad 2026-12-18 (lagt til etter referatet):**
+
+- Forslaget til Riksantikvaren ble sendt 18.12.2026 (oppfølgingspunkt 01). Siste utkast og lenker til bildene står i `leveranser/2026-12-18_epost_ra_forslag_graving.md`.
+- «20 cm» gjelder hele grunnen i kjelleren, og forslaget har tre håndgravde prøvehull og ett hull med borerigg (oppfølgingspunkt 02).
+- Bildene fra 14.12 viser en hvit list som markerer de foreslåtte hullene, ikke en tommestokk (post 02).
+
 **Utelatt som ikke relevant:** småprat, omvisningen i etasjene over kjelleren (taket, skjevheter og svill), personlige forhold, praktiske detaljer om pålogging og e-post, og gjetting om gjenstander.

@@ -109,6 +109,61 @@
       "kilde": "R.890 (K133): 50 cm slam over siltige masser i kanalen. Styrke antatt."
     }
   },
+  "kanalkant": {
+    "_om": "Søket og plastringen ved kanalkanten, brukt av scripts/kjeller_kantsone.py (stabiliteten ved kanalkanten, notat_fundamenter_kanal.md). uv run scripts/kjeller_skraaning.py --edge regner varianten fra 2026-12-19 med flyteledd i en kantsone, som er forkastet.",
+    "fil_plate": "fundamenter_kanal.json",
+    "fil_plate_resultat": "fundamenter_kanal_resultat.json",
+    "kantbjelke_dybde_under_plata_m": {
+      "verdier": [0.5, 1.0, 1.5, 2.0],
+      "kilde": "0,5 m er dybden i grunnlaget før 2026-12-19 (AN86). Dybden regnes fra underkant plate ved kanalkanten (terrenget på v 32,2, ca. −0,18). Den valgte dybden står i fundamenter_kanal.json."
+    },
+    "betong": {
+      "varianter": [
+        {"navn": "bare kantbjelken", "plate_brytes": true},
+        {"navn": "plata med flyteledd", "plate_brytes": true, "flyteledd": true}
+      ],
+      "kilde": "Kantbjelken er armert betong, og glideflatene kan ikke gå gjennom den (de må gå under den eller foran den). «Bare kantbjelken»: plata og vangene gir ingen styrke, slik at glideflater kan starte i landkaret og gå under kantbjelken (nedre grense). «Plata med flyteledd»: en glideflate kan kutte plata bak kantbjelken, men da må plata danne et flyteledd langs kuttet. Delen foran kuttet og kantbjelken dreier med bruddlegemet, og leddet gir momentkapasiteten M_Rd langs v som motstand. M_Rd er per meter plate (fundamenter_kanal_resultat.json, «flyteledd_langs_v») ganger andelen av bredden som er plate (vangene krysser linja og regnes ikke, armeringen i dem er ikke kjent). Kantsonen gir M_Rd bare for kutt inntil «flyteledd_inntil_m» fra kanten, lenger inn gjelder vanlig plate. Skjær og strekk i plata ved kuttet regnes ikke med, fordi de krever en lastvei inn i plata bak (erstattet skjærkapasiteten 130 kN/m etter kontrollen 2026-12-19). Momentet fra spennet mellom vangene (M_Ed ca. 41 kNm/m) virker om den andre aksen og tas av armeringen på tvers. Er plata uten brudd (øvre grense), kan ingen glideflate starte i landkaret, og bare glideflatene foran kantbjelken blir igjen. Den varianten regnes ikke for seg. Forkastet 2026-12-20: flyteleddet har ingen lastvei. Plata er regnet på fjærende grunn i scripts/kjeller_kantsone.py, og kanten holdes av peler (notat_fundamenter_kanal.md). kanalkant_resultat.json og kanalkant_snitt viser beregningen fra 2026-12-19."
+    },
+    "last_til_kanalkanten": {
+      "v": true,
+      "kilde": "Lasten i landkaret føres ned gjennom plata og kantbjelken. Sonen i lastkjeden går til v 32,6 (endene av vangene). Den delen som ligger utenfor kanalkanten (v 32,2), flyttes inn på plata, og summen holdes. I modellen uten kantbjelke ligger lasten som i lastkjeden, også på slammet foran kanten."
+    },
+    "stein": {
+      "phi": 40.0,
+      "gamma": 19.0,
+      "kilde": "Plastring med sprengstein på filterlag: φ 40° og γ 19 kN/m³ (neddykket under kanalnivået) er vanlige verdier for sprengt stein lagt ut i vann. Antatt (AN91)."
+    },
+    "plastring": {
+      "varianter": [
+        {"navn": "ingen", "lengde_m": 0.0, "tykkelse_m": 0.0},
+        {"navn": "1,5 m × 0,5 m", "lengde_m": 1.5, "tykkelse_m": 0.5},
+        {"navn": "3 m × 0,5 m", "lengde_m": 3.0, "tykkelse_m": 0.5}
+      ],
+      "valgt": "1,5 m × 0,5 m",
+      "kilde": "Slammet foran kantbjelken (0,5 m, su 3 kPa, lag.slam_kanal) graves ut og erstattes med stein, fra kanalkanten og ut langs skråningen. Lengden måles vannrett fra v 32,2. Tykkelsen måles fra dagens bunn og ned. Steinen legges i flukt med dagens bunn, så kanalprofilet ikke endres. Valgt 2026-12-19: 1,5 m ut og 0,5 m tykk, som sikring mot utvasking foran kantbjelken. Stabiliteten krever den ikke (notat_fundamenter_kanal.md)."
+    },
+    "faser": {
+      "v": [
+        "drift",
+        "drift_psi2"
+      ],
+      "kilde": "Kantbjelken og plastringen finnes bare etter ombyggingen. Modellen uten kantbjelke regnes også før ombyggingen, som kontroll mot at kanten har stått."
+    },
+    "krav_FS": {
+      "v": 1.4,
+      "kilde": "Antatt krav til lokal stabilitet ved kanalkanten, med vedvarende last etter Eurokode (drift_psi2) og karakteristiske jordparametre: 1,4, som for udrenert leire. Kravet er ikke lastet ned og ikke sitert (AN92)."
+    },
+    "lokalt_bak_kanten_m": {
+      "v": 4.0,
+      "kilde": "Glideflater under kantbjelken som starter inntil 4 m bak kanalkanten (v ≥ 28,2), regnes som lokale for kanten. De som starter lenger inn, går dypt i leira og hører til den globale stabiliteten. Samme grense som flyteleddet i kantsonen (fundamenter_kanal.json)."
+    },
+    "sok": {
+      "vc": [24.0, 44.0, 0.25],
+      "zc": [-1.5, 12.0, 0.25],
+      "zlow": [-8.0, -0.25, 0.25],
+      "kilde": "Rutenett for sentrum (vc, zc) og laveste punkt (zlow), fra, til og steg. Bare glideflater som starter foran muren (v 21,6) tas med. Glideflatene under karet står i skraaning_resultat.json."
+    }
+  },
   "vann": {
     "tilstander": [
       {

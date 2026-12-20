@@ -122,23 +122,26 @@ def main() -> int:
         for stn in G["tilstander"]:
             st = next(x for x in sl["tilstander"] if x["tilstand"] == stn)
             for q in ("q=10", "q=20"):
-                m = next(x for x in st["per_trafikklast"][q]["tenner_to_mekanismer"] if x["vekt"] == G["vekt"]
-                         and x["antall"] == n and x["dybde_m"] == dk and x["friksjon_plate"] == G["friksjon"]
-                         and x["mobilisering"] == G["mobilisering"])
+                # placed keys (tenner_plassert, T197.65): block between the keys, the underpinning of the south wall
+                # as the first key, no passive resistance in front of the last key (basis)
+                m = next(x for x in st["per_trafikklast"][q]["tenner_plassert"] if x["plassering"] == G["plassering"]
+                         and x["friksjon_plate"] == G["friksjon"] and x["mobilisering"] == G["mobilisering"])
                 N = m["N_kN"]
                 mob = G["mobilisering"]
+                nk = m["antall"]                                  # keys pushing a passive wedge, the underpinning included
+                Ru = m["R_understoping_kN"]
                 res = {}
-                for tag, ph_, mu_, R_a, D in (("", phi, G["friksjon"], m["R_blokk_kN"], m["skyvende_hvile_kN"]),
-                                              ("d", phid, G["friksjon"] / gM, m["R_blokk_kN"] / math.tan(phi) * math.tan(phid),
-                                               m["skyvende_hvile_d_kN"])):
+                for tag, ph_, mu_, R_a, D, Ru_ in (("", phi, G["friksjon"], m["R_blokk_kN"], m["skyvende_hvile_kN"], Ru),
+                                                   ("d", phid, G["friksjon"] / gM, m["R_blokk_d_kN"],
+                                                    m["skyvende_hvile_d_kN"], Ru / math.tan(phi) * math.tan(phid))):
                     qc = N / area
                     Pn = kp_coulomb(ph_, th_c, delta) * (qc * dk + 0.5 * gs * dk ** 2) * L        # normal to the face, per key
                     Ph, Pv = Pn * math.cos(th), Pn * math.sin(th)                                # Pv > 0 lifts the slab
-                    if Pv > 0 and mob * n * Pv > N:                                              # the slab climbs: cap at N
-                        scale = N / (mob * n * Pv)
+                    if Pv > 0 and mob * nk * Pv > N:                                             # the slab climbs: cap at N
+                        scale = N / (mob * nk * Pv)
                         Ph, Pv = Ph * scale, Pv * scale
-                    N_eff = max(0.0, N - mob * n * Pv)
-                    R_b = mu_ * N_eff + mob * n * Ph
+                    N_eff = max(0.0, N - mob * nk * Pv)
+                    R_b = mu_ * N_eff + mob * nk * Ph + Ru_
                     res["FS_hvile" if not tag else "FSd_hvile"] = round(min(R_a, R_b) / D, 2)
                     if not tag:
                         res.update({"styrende": "blokk" if R_a <= R_b else "friksjon og passiv",
@@ -216,7 +219,7 @@ def plot(d, shapes):
         ax.set_ylim(-2.45, 0.5)
         ax.set_aspect("equal")
         ax.axis("off")
-    fig.suptitle("Tannformer som kan lages på stedet, sett fra siden (Nidelva til venstre): glidning ved +3,20, løft, volumer for 11 tenner (T197.61)", fontsize=12)
+    fig.suptitle("Tannformer som kan lages på stedet, sett fra siden (Nidelva til venstre): glidning ved +3,20, løft, volumer for 10 tenner og understøpingen som første nøkkel (T197.61, T197.65)", fontsize=12)
     fig.tight_layout()
     stem = DATA.with_name("tannformer")
     from figure_io import save_figure

@@ -38,7 +38,7 @@ Graveplanen er K-400, og snittene er K-401 og K-402.
 
 ## Endringer mot ISY
 
-- Volum ca. 460 m³ (B), mot 130 + 10 m³ i 03.1 og 03.3. Se `../mengder.md`.
+- Volum ca. 515 m³ (B), mot 130 + 10 m³ i 03.1 og 03.3. Av dette er ca. 22 m³ graving under vann utenfor muren for kantbjelken og plastringen mot kanalen (F-02), mot 10 m³ i 03.3. Se `../mengder.md` (revidert 2026-12-19, før ca. 460 m³).
 - Drenslag og sand (03.7 og 03.8) er erstattet av renseskikt av betong (AN44).
 - Heisgrube, miljøprøver og prøvesjakt er lagt til.
 

@@ -2,7 +2,7 @@
 tittel: "Uavhengig kontroll i Fjordgata 30 – hvilke fagområder, hvorfor, hvem, hvordan og i hvilken rekkefølge"
 dato: 2026-12-09
 revisjon: 2 (2026-12-09). Versjon 1 listet fakta uten å trekke slutninger. Versjon 2 går gjennom hvert fagområde trinn for trinn og skiller mellom fakta, vurderinger, antakelser og manglende data.
-status: foreløpig. Revidert 2026-12-09 med gjennomføringsplanen versjon 1–3 og søknadsskjemaet fra SAAHA (avsnitt 1a). Revidert 2026-12-11: tallene for global stabilitet er erstattet med en henvisning til notatet om glidning, der de står. Tallene var endret 2026-12-10 med plata i landkaret, og konklusjonen er den samme. Rammetillatelsen er ikke gitt (byggherren, 2026-12-09).
+status: foreløpig. Revidert 2026-12-09 med gjennomføringsplanen versjon 1–3 og søknadsskjemaet fra SAAHA (avsnitt 1a). Revidert 2026-12-11: tallene for global stabilitet er erstattet med en henvisning til notatet om glidning, der de står. Tallene var endret 2026-12-10 med plata i landkaret, og konklusjonen er den samme. Revidert 2026-12-18 med rammetillatelsen 17.12.2026 og gjennomføringsplan nummer 4 (usignert forhåndsvisning): brannkontrollen omfatter nå også utførelsen, og bygningsfysikk har fått tiltaksklasse 2.
 ---
 
 # Uavhengig kontroll i Fjordgata 30
@@ -15,10 +15,10 @@ Lovtekstene står ordrett i `bakgrunn/lovverk/` (veiviser: `bakgrunn/lovverk/ove
 
 | Fagområde | Er kontrollen påbudt? | Grunnlag | Hva skal kontrolleres | Hvem kontrollerer i dag | Hva må gjøres |
 |---|---|---|---|---|---|
-| Geoteknikk | **Ja**, etter prosjektets vurdering | Vurdering: tiltaksklasse 2 eller 3 | Prosjektering og utførelse | Ingen | Engasjere geotekniker, så uavhengig kontrollør |
+| Geoteknikk | **Ja** | Faktum: tiltaksklasse 2 i gjennomføringsplan nummer 4. Vurdering: 3 | Prosjektering og utførelse | Ingen | Engasjere geotekniker, så uavhengig kontrollør |
 | Konstruksjonssikkerhet | **Ja** | Faktum: tiltaksklasse 2 | Prosjektering og utførelse | Fritt Spenn er oppført, men uten erklært ansvarsrett i repoet | Bekrefte Fritt Spenn og få erklæringene |
-| Brannsikkerhet | **Ja** | Faktum: tiltaksklasse 3 | Bare prosjekteringen av brannkonseptet | Ingen | Engasjere uavhengig kontrollør |
-| Bygningsfysikk | **Uavklart** | Mangler: ingen tiltaksklasse, ingen prosjekterende | Prosjektering og utførelse, hvis påbudt | Ingen | Avklare om fagområdet trengs |
+| Brannsikkerhet | **Ja** | Faktum: tiltaksklasse 3, og krav i rammetillatelsen (§ 14-3) | Detaljprosjektering og utførelse: sprinkleranlegg, brannalarmanlegg, brannskiller og rømningsveier | Ingen | Engasjere uavhengig kontrollør |
+| Bygningsfysikk | **Ja**, hvis tiltaksklasse 2 står | Faktum: tiltaksklasse 2 i gjennomføringsplan nummer 4, uten prosjekterende | Prosjektering og utførelse | Ingen | Avklare omfanget med SAAHA, så prosjekterende og kontrollør |
 | Arkitektur, ventilasjon og de andre fagene | **Nei**, men kommunen kan kreve det | Ikke blant fagområdene i § 14-2 | – | – | Ingenting, med mindre kommunen krever det |
 
 **Når:** igangsettingstillatelse kan ikke gis før ansvarsretten for kontroll er tildelt og kommunen har avgjort omfanget av kontrollen (fakta, avsnitt 3, trinn 7). Alle kontrollørene over må altså ha erklært ansvarsrett før søknaden om igangsetting for den delen av arbeidet de gjelder.
@@ -47,6 +47,12 @@ Lovtekstene står ordrett i `bakgrunn/lovverk/` (veiviser: `bakgrunn/lovverk/ove
 - **Geoteknikken er ikke meldt i det hele tatt.** Det er et ansvarsområde som mangler i planen, ikke bare en kontroll som mangler.
 - **Svaret «Nei» på forurenset grunn og kvikkleire** er ikke et avvik. Byggherren (2026-12-09): grunnen er ikke forurenset, og det er kjent og akseptert.
 - **Avvik:** gjennomføringsplanen oppgir dato 09.04.2026 for konstruksjonssikkerhet, mens erklæringen om ansvarsrett er signert 09.02.2026. Trolig en skrivefeil.
+
+**Gjennomføringsplan nummer 4 (17.12.2026, usignert forhåndsvisning).** *Faktum:* planen har nå tabeller for prosjektering, utførelse og kontroll (`bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`). Geoteknikk og bygningsfysikk er med som prosjektering, i tiltaksklasse 2. Det er fire kontrollrader: brannsikkerhet, bygningsfysikk, geoteknikk og konstruksjonssikkerhet, alle i tiltaksklasse 2. Ingen av de nye radene har foretak, og datoen 09.04.2026 står fortsatt.
+
+**Rammetillatelsen (17.12.2026).** *Faktum:* kommunen krever uavhengig kontroll av «detaljprosjektering og utførelse av brannsikkerhet» etter § 14-3, og gir ingen unntak etter § 14-5 (`bakgrunn/2026-12-17_rammetillatelse_minilager.md`). Før igangsetting kreves «Resterende ansvarsretter for alle relevante fagområder og oppdatert gjennomføringsplan».
+
+*Vurdering:* De fleste mangler fra versjon 3 er rettet i form, men ingen ansvarsretter er på plass. Planen mangler kontroll av utførelsen av brannsikkerhet og et ansvarsområde for utførelse av grunnarbeidene. Den skiller heller ikke mellom kontroll av prosjektering og kontroll av utførelse. Avvikene og spørsmålene til SAAHA står i `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`.
 
 ## 2. Slik leses notatet
 
@@ -96,7 +102,8 @@ Klassen settes per funksjon og fagområde (§ 9-3), og den står i erklæringen 
    - *Faktum:* gropa graves inntil natursteinsmuren og nabobyggene Fjordgata 28 og Fjordgata 32, og mot kanalen (`avklaringer.md`, punkt F4 og beslutning S11).
 2. **Står den i § 14-2?** Ja, bokstav c.
 3. **Tiltaksklasse?**
-   - *Mangler:* ingen er fastsatt. Fagoversikten har «?» som utførende (`bakgrunn/kjeller/2026-01-23_oversikt_fag_og_ansvarlige.md`), og ingen har erklært ansvarsrett for geoteknikk.
+   - *Faktum:* gjennomføringsplan nummer 4 (usignert) foreslår tiltaksklasse 2 for prosjektering og kontroll, uten foretak. Kommunen har ikke godkjent klassen.
+   - *Mangler (før nummer 4):* ingen var fastsatt. Fagoversikten har «?» som utførende (`bakgrunn/kjeller/2026-01-23_oversikt_fag_og_ansvarlige.md`), og ingen har erklært ansvarsrett for geoteknikk.
    - *Faktum:* prosjektets beregninger av global stabilitet gir sikkerhetsfaktorer for glideflater under karet i drift under 1 med bløt leire i de fleste vannstandene, og godt over 1 med middels og fast leire. Tallene står i `prosjektering/kjeller/notat_glidning.md`, avsnittet «Global stabilitet». Hvor fast leira er, er ikke målt. Trykksondering (CPTU) er foreslått for å finne det (`avklaringer.md`, punkt F4).
    - *Vurdering:* tiltaksklasse 1 er utelukket. Den krever «mindre konsekvenser», men feil ved graving under grunnvannet inntil eksisterende murer og nabobygg kan gi setninger og skader hos naboene, og prosjektets egne tall viser at stabiliteten mot kanalen kan være for lav hvis leira er bløt. Konsekvensene kan altså bli store. Kompleksiteten er minst middels: graving i tidevann, ukjent leirstyrke og et eksisterende bygg som skal stå under hele arbeidet. Det peker mot **tiltaksklasse 3** etter § 9-4 tredje ledd bokstav a, og i alle fall mot minst tiltaksklasse 2.
    - *Støtte:* fagoversikten krysser av «Ja» for uavhengig kontroll på geoteknikk. Den som fylte den ut, regnet altså med minst tiltaksklasse 2.
@@ -126,13 +133,13 @@ Klassen settes per funksjon og fagområde (§ 9-3), og den står i erklæringen 
 1. **Gjelder fagområdet?** Ja. *Faktum:* brannkonsept for minilageret (`bakgrunn/brann/2026-02-16_brannkonsept_bkl3_tek17.txt`).
 2. **Står den i § 14-2?** Ja, bokstav d.
 3. **Tiltaksklasse?** *Faktum:* tiltaksklasse 3 for brannkonseptet, HRP, signert 11.02.2026 (`bakgrunn/brann/2026-02-11_ansvarsrett_signert_11022026.md`). Brannkonseptet oppgir det samme.
-4. **Påbudt?** **Ja.** *Faktum:* brannkonseptet sier selv: «Det skal også gjennomføres uavhengig kontroll av brannteknisk prosjektering.»
-5. **Hva kontrolleres?** «kontrollkravet begrenses til prosjektering av brannsikkerhetskonsept» (§ 14-2 bokstav d). Utførelsen av brannsikringen har ingen påbudt kontroll etter § 14-2.
+4. **Påbudt?** **Ja.** *Faktum:* brannkonseptet sier selv: «Det skal også gjennomføres uavhengig kontroll av brannteknisk prosjektering.» *Faktum:* rammetillatelsen 17.12.2026 krever i tillegg uavhengig kontroll av «detaljprosjektering og utførelse av brannsikkerhet» etter § 14-3, fordi tiltaket ligger i Midtbyen.
+5. **Hva kontrolleres?** Etter § 14-2 bokstav d bare prosjekteringen av brannsikkerhetskonseptet. Etter rammetillatelsen også detaljprosjekteringen og utførelsen, med temaene «sprinkleranlegg», «brannalarmanlegg», «brannskiller internt i bygget og mot nabobygg» og «rømningsveier». *Vurdering:* gjennomføringsplan nummer 4 har én kontrollrad for brannsikkerhet, i tiltaksklasse 2 og med erklæring ved igangsetting. Det dekker ikke kontrollen av utførelsen.
 6. **Hvem?**
    - *Faktum:* i tabellen over ansvarsoppgaver i brannkonseptet står feltet «Kontrollerende av brannteknisk prosjektering» med verdien «Engasjeres av tiltakshaver». Fagoversikten har ingen kontrollerende for brann.
    - *Faktum:* HRPs sjekkliste har overskriften «Uavhengig kontroll av brannteknisk prosjektering (KPR)» (`bakgrunn/2026-02-02_sjekkliste_ribr.txt`), men innholdet er egenkontroll og sidemannskontroll av HRPs eget arbeid.
    - *Slutning:* sjekklista kan ikke være den uavhengige kontrollen, fordi kontrolløren må være «en annen juridisk enhet» enn HRP (§ 14-1). Kontrollen er ikke gjort, og tiltakshaver må engasjere kontrolløren.
-7. **Når?** Før igangsettingstillatelsen (§ 21-4). *Vurdering:* fordi kontrollen bare gjelder prosjekteringen, og brannkonseptet allerede er ferdig, kan den gjøres nå.
+7. **Når?** Kontrollen av prosjekteringen før igangsettingstillatelsen (§ 21-4). *Vurdering:* brannkonseptet er ferdig, så den delen kan gjøres nå. Kontrollen av utførelsen følger arbeidene og avsluttes før midlertidig brukstillatelse.
 
 ### 4.4 Bygningsfysikk
 
@@ -144,7 +151,7 @@ Klassen settes per funksjon og fagområde (§ 9-3), og den står i erklæringen 
 6. **Hvem?** Ingen.
 7. **Når?** Før igangsettingstillatelsen, hvis påbudt.
 
-*Faktum:* Bygningsfysikk står ikke i gjennomføringsplanen (versjon 1–3), men fagoversikten krysser av «Ja» for uavhengig kontroll. **Hva som avgjør det:** om ansvarlig søker mener fagområdet trengs, og i så fall med hvilken klasse. Det må avklares med SAAHA.
+*Faktum:* Bygningsfysikk står ikke i gjennomføringsplanen versjon 1–3, men fagoversikten krysser av «Ja» for uavhengig kontroll. *Faktum:* gjennomføringsplan nummer 4 (usignert) har bygningsfysikk som prosjektering og kontroll i tiltaksklasse 2, uten foretak. *Slutning:* står klassen, er kontrollen **påbudt** etter § 14-2 bokstav a. Hva fagområdet omfatter i dette tiltaket, må avklares med SAAHA.
 
 ### 4.5 Fagområder uten påbudt kontroll
 
@@ -162,8 +169,8 @@ Klassen settes per funksjon og fagområde (§ 9-3), og den står i erklæringen 
 
 Hva som må skje før hva, og hva som blokkerer søknaden om igangsetting:
 
-1. **Gjennomføringsplanen må oppdateres av SAAHA** før søknaden om igangsetting: ansvarlig utførende, ansvarlig kontrollerende for konstruksjon, brannkonsept og geoteknikk, geoteknikk som ansvarsområde for prosjektering, og eventuelt bygningsfysikk (avsnitt 1a). Den kan oppdateres etter hvert som foretakene blir valgt.
-2. **Brann:** tiltakshaver engasjerer en uavhengig kontrollør for brannkonseptet. Ingen avhengigheter, kan gjøres nå.
+1. **Gjennomføringsplanen må fylles ut av SAAHA** før søknaden om igangsetting. Nummer 4 har radene, men ikke foretakene. Den mangler også kontroll av utførelsen av brannsikkerhet og et ansvarsområde for grunnarbeidene (avsnitt 1a). Foretakene kan legges inn etter hvert som de blir valgt.
+2. **Brann:** tiltakshaver engasjerer en uavhengig kontrollør for detaljprosjekteringen og utførelsen av brannsikkerheten. Kontrollen av prosjekteringen har ingen avhengigheter og kan gjøres nå.
 3. **Konstruksjon:** bekrefte at Fritt Spenn er engasjert, og hente erklæringene om ansvarsrett for kontroll av prosjektering og utførelse. Ingen avhengigheter, kan gjøres nå.
 4. **Geoteknikk,** i denne rekkefølgen:
    1. Engasjere en geotekniker som prosjekterende.
@@ -200,4 +207,6 @@ Hva som må skje før hva, og hva som blokkerer søknaden om igangsetting:
 - Kommunen: `bakgrunn/2026-07-16_byggesak_forelopig_tilbakemelding_hovedombygging.md`.
 - Kjelleren: `prosjektering/kjeller/README.md`, `avklaringer.md` (A1, F4, S11, S14), `antakelser.md` (AN61), `notat_glidning.md`, `notat_grunnvann.md`, `notat_fundamentering.md`.
 - Gjennomføringsplanen versjon 1–3 og søknadsskjemaet: `bakgrunn/2026-05-12_gjennomforingsplan_og_soknadsskjema_rammesoknad.md`.
+- Gjennomføringsplan nummer 4 (usignert): `bakgrunn/2026-12-17_gjennomforingsplan_nr4.md`. Avvik og spørsmål: `bakgrunn/2026-12-18_gjennomforingsplan_nr4_avvik_og_sporsmal.md`.
+- Rammetillatelsen 17.12.2026: `bakgrunn/2026-12-17_rammetillatelse_minilager.md`.
 - Ikke en gjennomføringsplan etter § 5-3: `bakgrunn/2025-11-01_veiledende_gjennomforingsplan.md` (plan for rekkefølge og metode i fase 1).
