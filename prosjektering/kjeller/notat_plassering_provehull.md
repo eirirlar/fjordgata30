@@ -1,6 +1,6 @@
 # Plassering av prøvehull og trykksondering
 
-Notat 2026-12-18. Spørsmålet er hvor prøvehullet og trykksonderingen gir mest kunnskap, særlig om leira under fyllet, og hvor det er praktisk mulig. Notatet gir en anbefaling til forslaget til Riksantikvaren om videre graving. Riksantikvaren må godta stedene, og geoteknikeren som engasjeres, avgjør det geotekniske opplegget. Det er ikke målt noe på stedet (S26).
+Notat 2026-12-18. Spørsmålet er hvor prøvehullet og trykksonderingen gir mest kunnskap, særlig om leira under fyllet, og hvor det er praktisk mulig. Notatet gir en anbefaling til forslaget til Riksantikvaren om videre graving. Riksantikvaren må godta stedene, og prosjektet avgjør det geotekniske opplegget selv (S48, `notat_sporsmal_geoteknikk.md`). Det er ikke målt noe på stedet (S26).
 
 **Merknad 2026-12-18:** forslaget som ble sendt til Riksantikvaren samme dag, følger ikke anbefalingen under på alle punkter. Det har tre håndgravde prøvehull på skrå og ett hull med borerigg nær natursteinsmuren. Se beslutningsloggen i `avklaringer.md` og `leveranser/2026-12-18_epost_ra_forslag_graving.md` i prosjektroten.
 
@@ -47,14 +47,14 @@ Koordinatene følger graveplanen (`tegninger/graveplan_grunnlag.json`): u fra ak
 Det som må stå tydelig i forslaget til Riksantikvaren:
 
 - **Forboringen går gjennom masser ingen har sett.** Prøvehull B stanser ved planlagt bunn eller ved toppen av de urørte lagene. Fyllet er antatt å gå ned til ca. −1,5, med spenn fra −0,5 til −3,0 (AN74 i `notat_glidning.md`). Under bunnen av hullet går forboringen altså gjennom en til fire meter masse som kan være urørte lag. Forslaget bør oppgi diameter og dybde på forboringen, og tilby at den tas som kjerneprøve som NIKU logger.
-- **Stoppdybden settes av geoteknikeren.** Kote −15 er prosjektets anslag. Riksantikvaren bør godta dybden uten en fast øvre grense.
+- **Stoppdybden settes av prosjektet når opplegget låses.** Kote −15 er prosjektets anslag. Riksantikvaren bør godta dybden uten en fast øvre grense.
 - **Alt som settes ned i grunnen, vises på tegningen:** prøvehull, sonderinger, prøveserier, målere og eventuelle ankre for riggen.
 
-Vurderinger fra den faglige gjennomgangen av notatet (geoteknisk rolle, ikke kontrollert mot kilde). Geoteknikeren som engasjeres, må bekrefte dem:
+Vurderinger fra den faglige gjennomgangen av notatet (geoteknisk rolle, ikke kontrollert mot kilde). Prosjektet tar stilling til dem selv når opplegget låses (S48):
 
 - *Vurdering:* trykksondering alene kan ikke vise om leira er kvikk eller sprø. Det krever prøver av leira, normalt tatt i et eget hull ved siden av sonderingen. De samme prøvene trengs for å regne setningene bedre.
 - *Vurdering:* vannloggen i et åpent prøvehull måler vannet i fyllet, ikke poretrykket i leira. Poretrykksmålere i leira hører med i opplegget.
-- *Vurdering:* prøveserien og poretrykksmålerne settes ved sondering 1 i prøvehull B, og ved sondering 2 hvis geoteknikeren ønsker det. Da kan de vises på samme tegning som resten.
+- *Vurdering:* prøveserien og poretrykksmålerne settes ved sondering 1 i prøvehull B, og ved sondering 2 hvis prosjektet ønsker det. Da kan de vises på samme tegning som resten.
 - *Vurdering:* en åpen grop inntil en gammel mur under grunnvannet kan gi utvasking under muren gjennom en springflo. Nær muren er et peilerør bedre enn en åpen grop for vannloggen.
 - *Vurdering:* riggen må holdes nede under sonderingen, med ankre i grunnen eller ved at den boltes fast. Ankre i fyllet er nye hull i massene. Står riggen i 1. etasje, går kraften opp i dekket.
 - *Vurdering:* Riksantikvaren kan komme til å kreve overvåking av grunnvannet i kulturlagene (`notat_arkeologi_provehull.md`). Det kan lønne seg å spørre om faste målebrønner bør settes samtidig.
@@ -72,7 +72,7 @@ Hvorfor ikke bare ett hull:
 |---|---|---|
 | Hvor ligger åpningen i dekket (akser), og ligger den over karet eller landkaret? | Kristian | Ikke i kildene, og det er ikke målt på stedet |
 | Hvor tung og høy er riggen, hvordan holdes den nede, og kan den stå i 1. etasje? | Kristian, med den som utfører sonderingen | Riggen er ikke valgt |
-| Hvilke prøver og målere trengs i tillegg til sonderingen, og hvor dypt skal det bores? | Geoteknikeren | Ingen geotekniker er engasjert (F4). Svaret bør foreligge før forslaget sendes, fordi hvert hull må godkjennes |
+| Hvilke prøver og målere trengs i tillegg til sonderingen, og hvor dypt skal det bores? | Prosjektet, med råd fra den som utfører sonderingen om utstyret | Prosjektet svarer selv (S48, `notat_sporsmal_geoteknikk.md`). Svaret bør foreligge før forslaget sendes, fordi hvert hull må godkjennes |
 | Hvordan kan det bores i landkaret? | Den som utfører sonderingen | Lav høyde og tidevann |
 | Godtar Riksantikvaren opplegget samlet, med rekkefølgen over? | Riksantikvaren | De avgjør |
 

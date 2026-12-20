@@ -302,7 +302,7 @@ Trapperommet er en lett kasse på pelesonen, med bevegelsesfuge mot karet ved v 
 - **Grensene:** med vx 27 mm tåler fugen et sprang på ca. 59 mm, uansett fortegn. Med spranget 31 mm tåler den en åpning på ca. 57 mm.
 - **Det er den samlede bevegelsen som måles.** Bevegelsen over fugen måles i tre retninger (åpning, sprang og langs fugen) med målepunkter i plata og i begge veggene, sammen med inklinometrene ved kanten (kontrollplanen for geoteknikk KG17, arbeidsbeskrivelsen for målinger og prøver M7 og M8). Grensene gjelder resultanten √(vx² + vy² + vz²) fra profilen ble montert:
   - **Varsel** ved 45 mm, ca. 70 % av kapasiteten.
-  - **Tiltak** ved 55 mm, ca. 85 %: profilen skiftes eller monteres om med ny nøytralstilling, og årsaken vurderes med geoteknikeren. Om profilen kan monteres om på samme flens, skal leverandøren svare på (S47).
+  - **Tiltak** ved 55 mm, ca. 85 %: profilen skiftes eller monteres om med ny nøytralstilling, og årsaken finnes fra målingene og prosjektets elementberegning (`notat_sporsmal_geoteknikk.md`). Om profilen kan monteres om på samme flens, skal leverandøren svare på (S47).
   - Grensene er valgt, ikke beregnet. Meningen er å ha tid til å skifte profilen før 65 mm, også om bevegelsen går fort, slik den kan gjøre ved stormflo.
 - **Kontrollplanen for geoteknikk (KG2):** forventet forskyvning etter at fugen er montert høyst ca. 25 mm (da er resultanten ca. 45 mm med sprang 31 mm), grensene regnes om mellom ca. 25 og 38 mm, og over ca. 38 mm nås tiltaket ved forventet bevegelse. Regnet med et engangsscript fra tallene i notatet (svinn 2 + 5 mm, sprang 31 mm): varselet 45 mm nås ved 25,6 mm, tiltaket 55 mm ved 38,4 mm, kapasiteten 65 mm ved 50,1 mm.
 - **Leverandørens bekreftelse avgjør marginen.** Med 50 mm forskyvning er fugen fullt utnyttet. Spørsmålene til leverandøren står under «Fugesystemene» (S47).
@@ -414,7 +414,7 @@ Stabiliteten i snittet gjennom trapperommet er regnet i `notat_glidning.md` («T
 - **Spranget** kommer på reposet, 0,5 m foran trappa, og ikke i det første opptrinnet.
 - **Med karet, utvidelsen og stripen på peler** er utnyttelsen 0,63–0,99, avhengig av forskyvningen før armeringen virker. Den øvre verdien gjør den samlede bevegelsen til en grense som måles. Uten pelene under utvidelsen og stripen holder fugen ikke (0,75–1,53).
 - **Reserve, hvis karet ikke kommer på peler:**
-  - (d) hvis målt M er minst ca. 3,5 MPa og åpningen er vist å bli under ca. 20–30 mm (geoteknikerens elementberegning).
+  - (d) hvis målt M er minst ca. 3,5 MPa og åpningen er vist å bli under ca. 20–30 mm (prosjektets elementberegning).
   - Ellers (e).
   - Valget tas etter trykksonderingen og før noe av kassen, stripen eller utvidelsen støpes.
 

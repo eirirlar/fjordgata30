@@ -87,7 +87,7 @@ Prosjektet fører resultatet i `prosjektering/kjeller/kilder.md` og retter antak
 
 ## Rekkefølgen
 
-Sortert etter hva som haster og hva som låser mest. «Teamet» betyr at dere gjør det selv. «Innleid» betyr at det trengs et firma eller utstyr vi ikke har. Det som venter på tillatelse eller på geoteknikeren, står til slutt.
+Sortert etter hva som haster og hva som låser mest. «Teamet» betyr at dere gjør det selv. «Innleid» betyr at det trengs et firma eller utstyr vi ikke har. Det som venter på tillatelse eller på trykksonderingen, står til slutt.
 
 | Nr. | Måling | Hvem | Kan starte | Hva den avgjør (kort) |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ Sortert etter hva som haster og hva som låser mest. «Teamet» betyr at dere gj
 | M7 | Armeringen i vangene E og F | Innleid | Før plata i landkaret | Om vange F holder (AN145) |
 | M8 | Kjerneprøver av vangene E og F | Innleid | Etter M4 og M7, når den prosjekterende har godkjent stedene | Om stagene kan limes inn (AN110, AN184) |
 | M9 | Tilstanden i bygget og fasadene til naboene | Teamet | Når byggherren sier fra | Grunnlaget for M10 og nullpunktet |
-| M10 | Vibrasjonsgrenser | Innleid fagperson | Etter M9 | Om ramming eller vibrering er mulig |
+| M10 | Vibrasjonsgrenser | Prosjektet, med standarden | Etter M9 | Om ramming eller vibrering er mulig |
 | M11 | Fastmerker, prismer og nullmåling i tre retninger | Innleid landmåler | Tidlig: nullmålingen tar 3–4 uker før graving | Observasjonsmetoden (G-02, kontrollplanen KG6, KG16) |
 | M12 | Veggene slik de står, helningen av natursteinsmuren, og jernstagene | Teamet | Samme dag som M2 | Øvre grense for foten (AN82, AN83), nullpunkt for muren (KG16) |
 | M13 | Fjordgata: fortau og kjørebane | Teamet | Når som helst | Trafikklasten mot veggen (AN112) |
@@ -324,8 +324,8 @@ Byggherren bestiller dette. Prosjektet lager grunnlaget for bestillingen. Teamet
 
 - **Hva:** grenseverdier for vibrasjoner for eget bygg, naboene, natursteinsmuren og understøpingene, og en plan for vibrasjonsmåling.
 - **Hvor:** hele bygget, Fjordgata 28 og 32, natursteinsmuren.
-- **Slik:** en fagperson (geotekniker eller rådgiver for vibrasjoner) setter grensene etter norsk standard for vibrasjoner fra byggearbeid, ut fra M9 og det som er kjent om fundamentene. Standarden er ikke skaffet til prosjektet.
-- **Utstyr:** innleid fagperson.
+- **Slik:** grensene settes etter norsk standard for vibrasjoner fra byggearbeid, ut fra M9 og det som er kjent om fundamentene. Prosjektet setter dem selv (S48 i `prosjektering/kjeller/avklaringer.md`). Standarden er ikke skaffet til prosjektet og må skaffes først. Om en rådgiver for vibrasjoner likevel skal brukes, avgjør byggherren.
+- **Utstyr:** standarden. Vibrasjonsmålere når det måles under arbeidet.
 - **Avgjør:**
   - Om pelene kan rammes eller vibreres, eller må presses (`notat_fundamenter_kanal.md`, «Det som må måles før valget kan låses»).
   - Grensene for pelesettingen i gropa ved siden av understøpingene (AN199).
@@ -382,20 +382,30 @@ Disse er klare til å gjøres, men krever noe først. Byggherren tar dem opp med
 
 ---
 
-# Bare trykksonderingen, geoteknikeren eller leverandøren kan gi dette
+# Dette gir sonderingen, laboratoriet og leverandørene, og dette regner prosjektet selv
 
-Beskrives ikke her. Listen viser hva teamet ikke skal prøve å måle selv.
+Beskrives ikke her. Listen viser hva teamet ikke skal prøve å måle selv. Sonderingen, laboratoriet og leverandørene gir data. Tolkningen og beregningene gjør prosjektet (S48). Spørsmålene og hvordan de besvares, står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
 
-- Trykksondering (CPTU) med prøveserie ved kanalkanten, ved muren og ved trapperommet. Aktiv skjærstyrke, Nkt, sensitivitet og kvikkleire (`notat_glidning.md`, «Hva trykksonderingen låser»).
-- Forholdene for direkte og passiv skjær (treaksforsøk og direkte skjær) i prøveserien (AN196).
+**Data fra sondering og laboratorium:**
+
+- Trykksondering (CPTU) med prøveserie ved kanalkanten, ved muren og ved trapperommet: spissmotstand og poretrykk meter for meter, og prøver til laboratoriet for sensitivitet og kvikkleire (`notat_glidning.md`, «Hva trykksonderingen låser»).
+- Treaksforsøk og direkte skjær på prøvene, for forholdene for direkte og passiv skjær (AN196) og for å kalibrere Nkt (AN198).
 - Totalsondering til berg eller fast grunn.
 - Ødometerforsøk og dissipasjon ved trapperommet (M og cv).
+
+**Utstyr og leverandører:**
+
 - Inklinometer og poretrykksmålere ved kanalkanten.
-- Elementberegningen av armeringsvirkningen (AN128–AN131, AN144).
 - Prøvepeler med statisk prøvebelastning, og setningen i pelegruppene (AN142).
 - Infiltrasjonsforsøk for permeabiliteten i fyllet (G1 i beregninger § 5).
 - Inklinometrene og poretrykksmålerne krever avklaring med Riksantikvaren. Det ligger på kritisk vei (kontrollplanen for geoteknikk KG6).
 - Leverandørens svar om fugeprofilen ved trapperommet. Det avgjør marginen i fugen og hentes når hele kjellerplanen er ferdig (`notat_heis.md`, S47, kontrollplanen KG17).
+
+**Prosjektet regner selv eller henter fra kilder:**
+
+- Aktiv skjærstyrke fra sonderingen, med Nkt kalibrert mot treaksforsøkene eller valgt forsiktig fra publiserte norske anbefalinger (AN198).
+- Forholdene for direkte og passiv skjær, hvis de ikke måles: fra publiserte anbefalinger, valgt forsiktig (AN196).
+- Elementberegningen av armeringsvirkningen (AN128–AN131, AN144), og grensene for overvåkingen som følger av den (kontrollplanen KG2 og KG16).
 
 # Målinger under byggingen
 

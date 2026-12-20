@@ -282,7 +282,7 @@ Tilleggsopplysningen regnes med samme regel som i 5.2 (80 % av utslippet for til
 
 ### 5.4 3.–5. etasje: reparasjon på stedet eller nedplukking
 
-Kartleggingen viser at mye av treverket i 3.–5. etasje er skadet: anslagsvis 65 % i 3., 70 % i 4. og 75 % i 5. etasje. Andelene er byggherrens anslag fra kartleggingen, opplyst 2026-12-20, og ikke målt element for element. Tilstandsanalysen fra 2023 beskriver bindingsverket i 4. og 5. etasje som «til dels sterkt angrepet av fukt og råteskader» (`bakgrunn/2023-11-01_tilstandsanalyse_nivaa1.txt:1413–1414`, `:1466–1467`). Volumet per etasje står i `STOKK` (avsnitt 5.1): bjelker, dragere og søyler fra modellen, ytterveggene regnet som lafteveggene, og gulv og dekker av tre fra modellen. Andelen skadet gjelder tømmeret og gulvene sammen.
+Kartleggingen viser at mye av treverket i 3.–5. etasje er skadet: anslagsvis 65 % i 3., 70 % i 4. og 75 % i 5. etasje. Andelene er HRPs vurdering ved prosjekteringsgruppelederen (formidlet av byggherren 2026-12-20) og ikke målt element for element. Tilstandsanalysen fra 2023 beskriver bindingsverket i 4. og 5. etasje som «til dels sterkt angrepet av fukt og råteskader» (`bakgrunn/2023-11-01_tilstandsanalyse_nivaa1.txt:1413–1414`, `:1466–1467`). Volumet per etasje står i `STOKK` (avsnitt 5.1): bjelker, dragere og søyler fra modellen, ytterveggene regnet som lafteveggene, og gulv og dekker av tre fra modellen. Andelen skadet gjelder tømmeret og gulvene sammen.
 
 Det skadde må skiftes også ved reparasjon. Det regnes derfor likt i begge alternativene: like mye nytt konstruksjonsvirke i S og T, og det skadde leveres som treavfall til energigjenvinning (C3, fossil del, avsnitt 6). Alternativene skiller seg i det uskadde:
 
@@ -418,7 +418,7 @@ NS 3720 sier at det skal utføres følsomhetsanalyse for å undersøke hvordan d
 |:---|:---|:---|:---|:---|:---|
 | Nybygg per m², A1–A5, B2, B4, 50 år | Asplan Viaks isolerte hall med 4 m takhøyde, 306 (A1–A5 263) (`REF:16`), fordi referansebygget er oppvarmet. Lavverdien i vurderingen i `REF` gjelder en uisolert hall | «Middels» i vurderingen i `REF` | «Høy» i vurderingen i `REF` | Stor: avgjør utslippet i R | Høy |
 | Areal i referansen | 2 011 m² bruttoareal, samme utleibare areal (`FLEKS:171`) | 3 456 m² bruttoareal, som bygget (7.1) | 3 456 m² | Stor | Middels: grunnflaten er et ca.-tall, 552–576 m² per plan. Med bruksarealet i søknaden (2 655 m², uten krypkjelleren) vises som følsomhet |
-| 3.–5. etasje | Nedplukking og reetablering | Nedplukking og reetablering | Nedplukking og reetablering. Reparasjon på stedet vises ved siden av i alle tilfellene | Liten for G, stor for fordelingen mellom temaene | Høy: skadeandelen er byggherrens anslag (5.4) |
+| 3.–5. etasje | Nedplukking og reetablering | Nedplukking og reetablering | Nedplukking og reetablering. Reparasjon på stedet vises ved siden av i alle tilfellene | Liten for G, stor for fordelingen mellom temaene | Høy: skadeandelen er HRPs vurdering (5.4) |
 | Riving, C1 | 3,5 kg/m² | 10 kg/m² | 13 kg/m² | Liten | Middels |
 | Mengder nye materialer i rehabiliteringen | Øvre ende av spennet i `mengder.csv` (kolonnen `hoy`) for alle rader som har et spenn, uansett status; ellers verdien. Ikke noe flatt påslag | Verdiene i `mengder.csv` og påslaget i neste rad | Som middels (verdiene) | Stor: avgjør utslippet i S og T, særlig betongkjelleren og taket | Middels for kjelleren, høy for tak og forsterkninger |
 | Kjente mengder som ikke er kartlagt | 25 % påslag | 25 % påslag | 25 % påslag | Middels | Høy. Påslaget legges på nye materialer og vedlikehold over kjelleren og dekker limtre, hovedbjelker, innlaftet tømmer, isolasjon på gavlveggene, trapper, avstiving, dører og porter, og maling, som ikke har faktor. Størrelsen er vår vurdering, satt lik DiBKs påslag for manglende data (3.2) |
@@ -438,7 +438,7 @@ Biogent karbon og modul D er ikke med i noen av tilfellene.
 1. **Nøkkeltallet for nybygg og arealet** avgjør nesten hele utslippet i referansen. Det finnes ikke et norsk tall for minilager (`REF:19`).
 2. **Grunnarbeidene på tomten og mengdene i rehabiliteringen**, særlig om kjelleren og fundamentene mot kanalen også ville trengtes for et nybygg (4.2), og materialene til nytt tak og forsterkninger. Riksantikvarens oppsummering advarer om at «En altfor omfattende oppgradering kan gi kraftig økning i de bundne utslippene» (`RA:487` (s. 22)).
 3. **Driftsenergien.** Forskjellen avhenger av energibruken et nytt minilager ville hatt, som ikke er beregnet, og av strømscenarioet (4.4).
-4. **Tilstanden til det bevarte tømmeret.** I 3.–5. etasje er det skadde treverket regnet med byggherrens anslag fra kartleggingen (5.4). For kjelleren og 1.–2. etasje forutsetter beregningen at bærende bevarte bygningsdeler varer i 50 år uten utskifting. Må deler skiftes der, øker utslippet i S og T.
+4. **Tilstanden til det bevarte tømmeret.** I 3.–5. etasje er det skadde treverket regnet med HRPs vurdering fra kartleggingen (5.4). For kjelleren og 1.–2. etasje forutsetter beregningen at bærende bevarte bygningsdeler varer i 50 år uten utskifting. Må deler skiftes der, øker utslippet i S og T.
 
 ## 9. Mengder og faktorer beregningen trenger
 
@@ -460,7 +460,7 @@ Listen styrer arbeidet med `mengder.csv` og `faktorer.csv`. «Brukes i» viser s
 | M10 | Tømmer ombrukt i bygget, per klasse (N, O): volum, nytt produkt det erstatter og mengden av det nye produktet | m³ | T | Stokkregisteret (`../stokker.json`, `../stokker_bilder.csv`) og klassifiseringen av stokkene. Diameter finnes for mange rader, lengde mangler (`../README.md:28`) | Må anslås |
 | M11 | Tømmer og bygningsdeler gitt til andre: type, volum eller vekt | m³ eller kg | T, tilleggsopplysning | Strategien for demontering, lagring og gjenbruk, og `../inventar.md` | Mangler |
 | M12 | Tømmer som blir stående i kjelleren og 1.–2. etasje | m³ | Karbonlager (6.3) | `STOKK` | Anslag |
-| M16 | Treverket i 3.–5. etasje per etasje: tømmer, gulv og andel skadet | m³, andel | S, T, karbonlager | `STOKK` (avsnitt 5.1), byggherrens anslag 2026-12-20 | Anslag |
+| M16 | Treverket i 3.–5. etasje per etasje: tømmer, gulv og andel skadet | m³, andel | S, T, karbonlager | `STOKK` (avsnitt 5.1), HRPs vurdering (formidlet av byggherren 2026-12-20) | Anslag |
 | M13 | Densitet for gammelt tømmer, tørr | kg/m³ | 6.3 | Måles helst. Ellers `REF` kapittel 6 | Må velges |
 | M14 | Energi for bygget etter tiltakene: netto energibehov 60,6 og netto levert energi 64,4 kWh/m² per år (tiltakspakke 1), og fordelingen på varme og strøm | kWh/m² per år | B6 | `EK:1127–1131`, `EK:491–502` (fordeling før tiltak) | Finnes. Fordelingen etter tiltak må leses ut |
 | M15 | Energi for nytt minilager: kontorsonen 115 kWh/m², minilagersonen 47,0 kWh/m² (varmtvann, vifter, belysning og teknisk utstyr, anslag: snittet for hele bygget før tiltak) | kWh/m² per år | B6 | `TEK:34–35`, `EK:495–499` | Anslag. Tall for minilagersonen etter tiltak finnes ikke |

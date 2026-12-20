@@ -44,10 +44,10 @@ Tallene for gjennomføringen og klimagevinsten er hentet fra studien (`leveranse
 > Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
 
 ```text
-Studien ble gjennomført innenfor prosjektperioden og fulgte de fem arbeidspakkene i søknaden. Fjordgata 30 er en laftet brygge fra 1857, og det meste av konstruksjonen var skjult bak senere kledning, gulv og innredning. Et stykke tømmer kan ikke vurderes bak en innervegg. Konstruksjonen ble derfor avdekket der den skulle vurderes, og elementer ble tatt ut der de måtte undersøkes nærmere. Da kjellergulvet ble åpnet, kom et bolverk med kavlegulv og grovt rundtømmer fram. Skadet tømmer ble tatt ut etter føringer fra Byantikvaren, og de tverrgående stokkene ble tatt ut etter bekreftelse fra rådgivende ingeniør bygg og lagt til side for ombruk. Mye av treverket i 3.–5. etasje er skadet. Alle bildene av tømmer ble gjennomgått i et tømmerregister, og de løse stokkene i kjelleren ble målt én og én. Erfaringen er at elementer bør registreres med posisjon og lengde før de tas ut og kappes. Det er tatt inn som rutine videre.
+Studien ble gjennomført innenfor prosjektperioden og fulgte de fem arbeidspakkene i søknaden. Fjordgata 30 er en laftet brygge fra 1857, og det meste av konstruksjonen var skjult bak senere kledning, gulv og innredning. Koordinatoren, prosjekteringsgruppelederen og en rådgiver for ombrukskartlegging kartla først de ombrukbare bygningsdelene på to befaringer. Deretter avdekket vi konstruksjonen der den skulle vurderes, og tok ut elementer som måtte undersøkes nærmere. Under kjellergulvet fant vi et bolverk med kavlegulv og grovt rundtømmer. Vi tok ut det skadde tømmeret etter føringer fra Byantikvaren, og kappet de tverrgående stokkene til stolpelengde etter bekreftelse fra rådgivende ingeniør bygg. Alle bildene av tømmer ble registrert, og koordinatoren og prosjekteringsgruppelederen gikk gjennom hele registeret. Erfaringen er at elementer bør registreres med posisjon og lengde før de tas ut og kappes, og det er tatt inn som rutine videre.
 ```
 
-Tegn: 927
+Tegn: 953
 
 #### Kostnader
 
@@ -60,10 +60,10 @@ Tegn: 927
 > Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
 
 ```text
-Samlet kostnad er 999 976 kroner, innenfor budsjettet på 1 000 000. Fordelingen mellom postene er endret: 479 734 kroner er ført på innkjøp av tjenester, 520 242 kroner på egne timer og ingenting på prosjektledelse. Mer av arbeidet er gjort i bygget enn budsjettet la opp til. Tømmeret kunne bare vurderes der konstruksjonen ble avdekket, og elementer måtte tas ut for å undersøkes nærmere. Det ble gjort av egne ansatte, koordinatoren fra KMTE og prosjekteringsgruppelederen fra HRP AS, som også kontrollerte tømmerregisteret. Rådgivende ingeniør bygg fra Harboe & Leganger vurderte bæresystemet. Innkjøpte tjenester omfatter også bortkjøring og veiing som dokumenterer materialstrømmene, og arbeidsplassen under kartleggingen: strøm, vann, renovasjon og brannalarm. Prosjektledelsens arbeid er ikke ført som egen kostnad. Alle kostnadene har påløpt etter søknadstidspunktet og innen sluttdatoen.
+Samlet kostnad er 999 976 kroner, innenfor budsjettet på 1 000 000. Fordelingen mellom postene er endret: 479 734 kroner er ført på innkjøp av tjenester, 520 242 kroner på egne timer og ingenting på prosjektledelse. Mer av arbeidet er gjort i bygget enn budsjettet la opp til. Tømmeret kunne bare vurderes der konstruksjonen ble avdekket, og elementer måtte tas ut for å undersøkes nærmere. Det ble gjort av egne ansatte, koordinatoren fra KMTE og prosjekteringsgruppelederen fra HRP AS, som også gikk gjennom hele tømmerregisteret. Rådgivende ingeniør bygg fra Harboe & Leganger vurderte bæresystemet. Innkjøpte tjenester omfatter også bortkjøring og veiing som dokumenterer materialstrømmene, og arbeidsplassen under kartleggingen: strøm, vann, renovasjon og brannalarm. Prosjektledelsens arbeid er ikke ført som egen kostnad. Alle kostnadene har påløpt etter søknadstidspunktet og innen sluttdatoen.
 ```
 
-Tegn: 897
+Tegn: 902
 
 Beløpene i teksten er fra økonominotatet 09.12 og må stemme med prosjektregnskapet.
 
@@ -78,10 +78,10 @@ Beløpene i teksten er fra økonominotatet 09.12 og må stemme med prosjektregns
 > Beskriv eventuelle erfaringer og utfordringer (maks 1000 tegn)
 
 ```text
-Studien har gitt et dokumentert beslutningsgrunnlag for ombruk, rehabilitering og fleksibilitet. 1 905 bilder av tømmer er gjennomgått i et register med 2 230 rader. Av de 73 løse stokkene i kjelleren er 55 kandidater til bærende ombruk. Tømmeret i kjelleren og 1.–2. etasje blir stående. I 3.–5. etasje anslås 65–75 % av treverket å være skadet, og byggherren vurderer å plukke etasjene ned og reetablere dem med det uskadde tømmeret. Det er ikke avgjort. Øvrige bygningsdeler er kartlagt, og avfallet er sortert og veid. Studien gir en strategi for demontering, merking, lagring og kontroll. De nye bodene er demonterbare, og dekkene forsterkes for høyere last enn kontor. Klimagevinsten er 756 t CO2e over 50 år i middels tilfelle, 46 % av riving og nytt minilager, når et nybygg ville trengt de samme fundamentene mot kanalen. Studien bekrefter valgene i byggesaken og brukes i detaljprosjekteringen.
+Studien har gitt et dokumentert beslutningsgrunnlag for ombruk, rehabilitering og fleksibilitet. Tømmeret fra 1 905 bilder er registrert i et register med 2 230 rader, og koordinatoren fra KMTE og prosjekteringsgruppelederen fra HRP AS har gått gjennom hele registeret. Av de 73 løse stokkene i kjelleren er 55 kandidater til bærende ombruk. Tømmeret i kjelleren og 1.–2. etasje blir stående. I 3.–5. etasje har HRP vurdert at 65–75 % av treverket er skadet. Vi har gått gjennom alternativene og anbefaler at etasjene plukkes ned og reetableres med ombruk av det uskadde tømmeret, og den videre prosjekteringen er tegnet opp i arbeidspakker. De nye bodene er demonterbare, og dekkene forsterkes for høyere last enn kontor. Klimagevinsten er 756 t CO2e over 50 år, 46 % av riving og nytt minilager på samme tomt. Studien bekrefter valgene i byggesaken og brukes i detaljprosjekteringen.
 ```
 
-Tegn: 904
+Tegn: 885
 
 ### Andre sider i skjemaet
 
@@ -112,10 +112,10 @@ Enova kan offentliggjøre sammendraget på sine nettsider. Det har ingen personn
 ### Samlet tekst
 
 ```text
-Fjordgata 30 er en laftet kjøpmannsbrygge fra 1857 ved Nidelva i Trondheim, som rehabiliteres til minilager med kontor og næring i første etasje. Studien har undersøkt tre veier til lavere klimagassutslipp: ombruk av materialer, å la bygget stå og rehabilitere det, og fleksibilitet som reduserer behovet for nytt areal. Konstruksjonen er avdekket der den skulle vurderes, tømmeret er registrert fra 1 905 bilder, og 55 av de 73 løse stokkene i kjelleren er kandidater til bærende ombruk, blant annet som nye stolper under brygga. I 3.–5. etasje anslås mye av treverket å være skadet, og det vurderes å plukke etasjene ned og reetablere dem med det uskadde tømmeret. De nye bodene er demonterbare, og dekkene forsterkes for høyere last enn kontor. Over 50 år gir rehabilitering med ombruk 756 t CO2e lavere utslipp fra materialer enn riving og nytt minilager, 46 % av referansen, når et nybygg ville trengt de samme fundamentene mot kanalen.
+Fjordgata 30 er en laftet kjøpmannsbrygge fra 1857 ved Nidelva i Trondheim, som rehabiliteres til minilager med kontor og næring i første etasje. Studien har undersøkt tre veier til lavere klimagassutslipp: ombruk av materialer, å la bygget stå og rehabilitere det, og fleksibilitet som reduserer behovet for nytt areal. Konstruksjonen er avdekket der den skulle vurderes, tømmeret er registrert fra 1 905 bilder, og 55 av de 73 løse stokkene i kjelleren er kandidater til bærende ombruk, blant annet som nye stolper under brygga. Mye av treverket i 3.–5. etasje er skadet, og prosjektet anbefaler at etasjene plukkes ned og reetableres med ombruk av det uskadde tømmeret. De nye bodene er demonterbare, og dekkene forsterkes for høyere last enn kontor. Over 50 år gir rehabilitering med ombruk 756 t CO2e lavere utslipp fra materialer enn riving og nytt minilager, 46 % av referansen, når et nybygg ville trengt de samme fundamentene mot kanalen.
 ```
 
-Tegn: 941. Teksten er under 1000 tegn i tilfelle portalen har samme grense som de andre feltene.
+Tegn: 947. Teksten er under 1000 tegn i tilfelle portalen har samme grense som de andre feltene.
 
 ### Blokker hvis portalen har egne spørsmål
 
@@ -134,25 +134,25 @@ Hovedmål: et dokumentert beslutningsgrunnlag for ombruk, rehabilitering og flek
 **Hva er kartlagt og utredet**
 
 ```text
-Konstruksjonen er avdekket der den skulle vurderes, og elementer er tatt ut der de måtte undersøkes nærmere. Alle 1 905 bildene av tømmer i bygget er gjennomgått i et tømmerregister, og de 73 løse stokkene i kjelleren er nummerert, fotografert og målt én og én. Skadeomfanget i 3.–5. etasje er anslått per etasje. Øvrige bygningsdeler, som vinduer, porter og lemmer, gulv, kledning og stein, er kartlagt med mengde, tilstand og planlagt bruk. Alt som er levert, er sortert og veid. Studien vurderer rehabilitering mot riving og nybygg for hver bygningsdel, fleksibilitet og mulig annen bruk per etasje, og klimagassutslipp over 50 år.
+De ombrukbare bygningsdelene er kartlagt på befaringer, konstruksjonen er avdekket der den skulle vurderes, og elementer er tatt ut der de måtte undersøkes nærmere. Alle 1 905 bildene av tømmer i bygget er gjennomgått i et tømmerregister, som fagpersonene i teamet har gått gjennom i sin helhet, og de 73 løse stokkene i kjelleren er nummerert, fotografert og målt én og én. Skadeomfanget i 3.–5. etasje er vurdert per etasje, og alternativene for etasjene er vurdert kriterium for kriterium. Øvrige bygningsdeler, som vinduer, porter og lemmer, gulv, kledning og stein, er kartlagt med mengde, tilstand og planlagt bruk. Alt som er levert, er sortert og veid. Studien vurderer rehabilitering mot riving og nybygg for hver bygningsdel, fleksibilitet og mulig annen bruk per etasje, og klimagassutslipp over 50 år.
 ```
 
 **Resultater og anbefalinger**
 
 ```text
-Tømmeret i kjelleren og 1.–2. etasje blir stående i sin funksjon. I 3.–5. etasje er anslagsvis 65–75 % av treverket skadet, og byggherren vurderer å plukke etasjene ned og reetablere dem med det uskadde tømmeret. Det er ikke avgjort. Av de målte kjellerstokkene er 55 kandidater til bærende ombruk. Rundtømmer er planlagt brukt som nye stolper under brygga, materialer fra de gamle bodene er brukt videre i bygget, og det som ikke trengs, tilbys andre. Hovedanbefalingen er å la bygget stå og rehabilitere det med bæresystem, dekker, laftevegger og natursteinsmur bevart til og med 2. etasje. Bodene skal være demonterbare, og dekkene forsterkes for høyere last enn kontor, så bygget kan få annen bruk uten nytt bygg.
+Tømmeret i kjelleren og 1.–2. etasje blir stående i sin funksjon. I 3.–5. etasje er 65–75 % av treverket skadet, og prosjektet anbefaler at etasjene plukkes ned og reetableres med ombruk av det uskadde tømmeret og gulvbordene. Videre prosjektering av nedplukkingen er tegnet opp i arbeidspakker. Av de målte kjellerstokkene er 55 kandidater til bærende ombruk. Rundtømmer er planlagt brukt som nye stolper under brygga, materialer fra de gamle bodene er brukt videre i bygget, og det som ikke trengs, tilbys andre. Hovedanbefalingen er å la bygget stå og rehabilitere det med bæresystem, dekker, laftevegger og natursteinsmur bevart til og med 2. etasje. Bodene skal være demonterbare, og dekkene forsterkes for høyere last enn kontor, så bygget kan få annen bruk uten nytt bygg.
 ```
 
 **Klimagevinst**
 
 ```text
-Over 50 år gir rehabilitering med ombruk 756 t CO2e lavere utslipp fra materialer enn riving og nytt minilager med samme funksjon og bruttoareal, 46 % av referansen (middels tilfelle). Det forutsetter at et nybygg ville trengt de samme fundamentene og pelene mot kanalen som rehabiliteringen. Med fundamentene regnet likt i begge tilfellene er spennet 162–906 t, og med referansen regnet på bruksarealet fra søknaden er gevinsten 492 t. Nesten hele gevinsten kommer av at bygget blir stående. Tømmeret som blir stående eller ombrukes, holder i tillegg på ca. 198 t CO2 i biogent karbon.
+Over 50 år gir rehabilitering med ombruk 756 t CO2e lavere utslipp fra materialer enn riving og nytt minilager med samme funksjon og bruttoareal på samme tomt, 46 % av referansen. Nybygget har de samme fundamentene og pelene mot kanalen, som grunnforholdene og lasten krever uansett hvilket bygg som står der. Nesten hele gevinsten kommer av at bygget blir stående. Ombruket gir i tillegg 5,2 t og beholder det opprinnelige materialet i bygget. Tømmeret som blir stående eller ombrukes, holder dessuten på ca. 198 t CO2 i biogent karbon.
 ```
 
 **Videre bruk**
 
 ```text
-Studien bekrefter valgene i byggesaken og brukes i detaljprosjekteringen, i søknaden om igangsettingstillatelse og i utførelsen. Funn og materialoversikter deles med Byantikvaren og med aktører innen ombruk, og klimagassberegningen kjøres på nytt når kjelleren og fundamentene mot kanalen er endelig prosjektert.
+Studien bekrefter valgene i byggesaken og brukes i detaljprosjekteringen, i søknaden om igangsettingstillatelse og i utførelsen. Nedplukkingen av 3.–5. etasje og det bærende ombruket prosjekteres videre i arbeidspakkene studien tegner opp. Funn og materialoversikter deles med Byantikvaren og med aktører innen ombruk, og klimagassregnskapet oppdateres med de prosjekterte mengdene.
 ```
 
 Tegnantallet for blokkene står i tabellen:
@@ -161,10 +161,10 @@ Tegnantallet for blokkene står i tabellen:
 |:---|---:|
 | Bygget og prosjektet | 246 |
 | Hovedmål og delmål | 459 |
-| Hva er kartlagt og utredet | 634 |
-| Resultater og anbefalinger | 717 |
-| Klimagevinst | 586 |
-| Videre bruk | 312 |
+| Hva er kartlagt og utredet | 813 |
+| Resultater og anbefalinger | 779 |
+| Klimagevinst | 537 |
+| Videre bruk | 382 |
 
 ---
 
@@ -186,15 +186,15 @@ Budsjettet i tilskuddsbrevet har tre poster. Beløpene som er ført, er fra øko
 | Tidligere utbetalt | 0 |
 | **Til utbetaling** | **499 988** |
 
-Forklaringen står i kostnadsfeltet i del A. Den bygger på kapittel 3.3 i studien og sier det samme:
+Forklaringen står i kostnadsfeltet i del A. Den bygger på kapittel 3 i studien og sier det samme:
 
 - Tømmeret kunne bare vurderes der konstruksjonen ble avdekket, og elementer måtte tas ut for å undersøkes nærmere. Det ble gjort i bygget, av egne ansatte, koordinatoren fra KMTE og prosjekteringsgruppelederen fra HRP AS.
 - Funnet av bolverket krevde løpende oppfølging i bygget, etter føringer fra Byantikvaren.
-- Koordinatoren kontrollerte tømmerregisteret mot bygget, prosjekteringsgruppelederen gikk gjennom det, og rådgivende ingeniør bygg fra Harboe & Leganger vurderte bæresystemet.
+- Koordinatoren gikk gjennom hele tømmerregisteret og utdypet og rettet 242 rader der kjennskapen hans til bygget ga mer enn bildet, prosjekteringsgruppelederen gikk gjennom alle radene, og rådgivende ingeniør bygg fra Harboe & Leganger vurderte bæresystemet.
 - Innkjøpte tjenester omfatter også bortkjøring og veiing som dokumenterer materialstrømmene, og arbeidsplassen under kartleggingen.
 - Prosjektledelsens arbeid er ikke ført som egen kostnad.
 
-**Setning som kan legges til i kostnadsfeltet** hvis prosjektleder vil be om at fordelingen godkjennes (81 tegn, feltet blir da 979 tegn):
+**Setning som kan legges til i kostnadsfeltet** hvis prosjektleder vil be om at fordelingen godkjennes (81 tegn, feltet blir da 984 tegn):
 
 ```text
 Vi ber om at Enova legger fordelingen mellom postene slik den er ført, til grunn.

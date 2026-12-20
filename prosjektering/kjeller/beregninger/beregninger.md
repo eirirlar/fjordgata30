@@ -1,6 +1,6 @@
 # Beregninger – kjelleren i Fjordgata 30
 
-Beregninger til felles grunnlag. Versjon 3 er fra 2026-12-03 og er revidert etter review i fire roller (faktasjekker, RIB, prosjekteringsleder og betongentreprenør) og etter rettingen av «taket» (AN1, S28): det er bare ett gulvnivå, +1,70. Hver beregning viser inndata med kilde eller antakelse, metode og resultat. Formålet er at RIB eller en innleid geotekniker kan kvalitetssikre beregningene uten å gjøre dem på nytt (S14b).
+Beregninger til felles grunnlag. Versjon 3 er fra 2026-12-03 og er revidert etter review i fire roller (faktasjekker, RIB, prosjekteringsleder og betongentreprenør) og etter rettingen av «taket» (AN1, S28): det er bare ett gulvnivå, +1,70. Hver beregning viser inndata med kilde eller antakelse, metode og resultat. Formålet er at RIB eller den uavhengige kontrolløren kan kvalitetssikre beregningene uten å gjøre dem på nytt (S14b). Geoteknikken gjør prosjektet selv (S48, `../notat_sporsmal_geoteknikk.md`).
 
 - **Inndata:** `inndata.json`. Antakelsene (AN-nummer) står i `../antakelser.md`.
 - **Utregning:** `uv run scripts/kjeller_beregninger.py`, med resultatet i `resultat.json`.
@@ -515,7 +515,7 @@ Landkaret er revidert 2026-12-10 med plata som forsterker fundamentene mot kanal
 
 **Landkaret** graves ikke ut. Der øker lasten med ca. +16 kPa med faktisk last (revidert 2026-12-19 med kantsonen og med trappegangen rettet fra 121 til 81 t, `laster_resultat.json`, før ca. +18 kPa). Trappegangen er ca. 81 t over 213 m², som gir ca. 3,7 kPa i snitt, men lasten står samlet i hjørnet mot nordøst (24,9 kPa over 31,9 m², `notat_heis.md`, avsnittet «Trappegangen mot nordøst», rettet 2026-12-19 fra 121 t). I tillegg kommer plata mot kanalen, ca. 112 t eller ca. 5,2 kPa jevnt fordelt (revidert 2026-12-10).
 
-**Faktisk last mot Eurokode-last:** faktisk minilagerlast er ca. en åttendedel av den vedvarende Eurokode-lasten. Et minilager er mest luft og lett husholdningsgods, og Eurokode-lasten er et dimensjoneringsgrunnlag med stor margin. For setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
+**Faktisk last mot Eurokode-last:** faktisk minilagerlast er ca. en åttendedel av den vedvarende Eurokode-lasten. Et minilager er mest luft og lett husholdningsgods, og Eurokode-lasten er et dimensjoneringsgrunnlag med stor margin. For setninger og varig belastning av leira er faktisk last mest relevant. Bruddkontrollene bruker Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
 
 **Konsekvens for argumentet om betongvangene** (40 år uten bevegelse): grunnen får mer last i drift enn den har båret før ombyggingen, ca. +9,5 kPa i snitt i kjellersonen, og ca. 75 kPa lokalt under heissjakten. Det er en moderat økning. Den er ikke vektnøytral, slik § 8 antydet med RIB-verdiene. Om økningen er innenfor marginen, avhenger av hvor stor historisk lagerlast grunnen har båret. Det er fortsatt ukjent (scenario 3–10 kPa per etasje).
 
@@ -546,7 +546,7 @@ Erstattet 2026-12-06 av opptellingen i § 9–11. Den første versjonen brukte 1
 **Vurdering:**
 - **Faktisk minilagerlast er ca. en åttendedel av Eurokode-lasten.** Et minilager er for det meste luft og lett husholdningsgods. Eurokode-lasten er dimensjoneringsgrunnlag med stor margin, og overvurderer belastningen på grunnen i drift.
 - **Med faktisk last er karet og minilageret nesten vektnøytralt mot grunnen:** ca. +6 kPa i kjellersonen og +4 kPa i landkaret. Det støtter Kristians poeng.
-- **Hva som brukes:** for setninger og varig belastning av leira er faktisk last mest relevant. For bruddkontroller bruker RIB og geoteknikeren Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
+- **Hva som brukes:** for setninger og varig belastning av leira er faktisk last mest relevant. Bruddkontrollene bruker Eurokode-lastene. Den nye stabilitetsberegningen skal vise begge.
 - **Historisk last** (pakkhus, trolig kull) er ukjent. Den kan ha forbelastet grunnen mer enn minilageret vil belaste den.
 - **Ikke med:** ytterveggene (laft), som går ned i langveggene, og snø.
 

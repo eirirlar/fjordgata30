@@ -78,7 +78,7 @@ Tømmeret fra kjelleren til og med 2. etasje blir stående, utenom det som er ta
 
 ### 3.3 3.–5. etasje: reparasjon på stedet eller nedplukking og reetablering
 
-Kartleggingen viser at mye av treverket i de tre øverste etasjene er skadet: anslagsvis 75 % i 5. etasje, 70 % i 4. etasje og 65 % i 3. etasje (byggherrens anslag fra kartleggingen, opplyst av byggherren 2026-12-20). Byggherren vurderer derfor å plukke etasjene helt ned og reetablere dem, fordi det trolig er billigere enn å gjenopprette dem på stedet. Valget er ikke tatt. Begrunnelsen, kildene og det som må til før valget tas, står i `rehabilitering_mot_nytt.md` 2.8. Tømmermengden per etasje og klimavirkningen av alternativene står i `stokker.md` og `klimagass/resultat.md`.
+Kartleggingen viser at mye av treverket i de tre øverste etasjene er skadet: anslagsvis 75 % i 5. etasje, 70 % i 4. etasje og 65 % i 3. etasje (HRPs vurdering ved prosjekteringsgruppelederen, formidlet av byggherren 2026-12-20). HRP vurderer derfor å plukke etasjene helt ned og reetablere dem, fordi det trolig er billigere enn å gjenopprette dem på stedet. Valget er ikke tatt. Begrunnelsen, kildene og det som må til før valget tas, står i `rehabilitering_mot_nytt.md` 2.8. Tømmermengden per etasje og klimavirkningen av alternativene står i `stokker.md` og `klimagass/resultat.md`.
 
 | | A. Reparasjon på stedet | B. Nedplukking og reetablering |
 |---|---|---|
@@ -383,4 +383,4 @@ Trevirket som er levert fra bygget, gikk til forbrenning med energiutnyttelse (`
 - `referat/2026-11-24_statusmote_14.md` og `bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md` (kappingen, transporten og lagringen av tømmeret, og lagringsbehovet hvis 3.–5. etasje tas ned)
 - `stotte/2026-11-30_kmf_sluttrapport.md` og `stotte/2026-11-30_bya_sluttrapport.md` (avdekkingen av konstruksjonen og den faglige ledelsen av demonteringen)
 - `prosjektering/ombruk/stokker_bilder_endringer_drive.csv` (revisjonshistorikken til tømmerregisteret)
-- Byggherrens anslag for skadeomfanget i 3.–5. etasje og opplysningene om de gamle bodene (opplyst av byggherren 2026-12-20)
+- HRPs vurdering av skadeomfanget i 3.–5. etasje (formidlet av byggherren 2026-12-20) og opplysningene om de gamle bodene (opplyst av byggherren 2026-12-20)

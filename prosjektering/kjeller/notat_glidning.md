@@ -269,7 +269,7 @@ Ved fallende tidevann (0,5 m etterslep) er FS 1,76 (1,16) for alle formene. Vann
    - etterslepet for grunnvannet (permeabiliteten)
    - om natursteinsmuren kan regnes med
    - global stabilitet ved trykksondering
-5. **Kontroll:** RIB kontrollerer etter Eurokode 7 med nasjonalt tillegg, og geotekniker kontrollerer jordtrykk, glideplan og global stabilitet.
+5. **Kontroll:** RIB kontrollerer etter Eurokode 7 med nasjonalt tillegg. Jordtrykk, glideplan og global stabilitet regner prosjektet på nytt med målte data (S48, `notat_sporsmal_geoteknikk.md`), og den uavhengige kontrollen kommer i tillegg.
 
 ## Følger for grunnlaget
 
@@ -312,7 +312,7 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 - **Lastene** er de opptalte per m² grunnflate i kjellersonen og landkaret (`beregninger/beregninger.md` § 9–11). Scriptet leser dem fra `laster_resultat.json`, så tallene står bare der. Tre faser:
   - **før** ombyggingen: bygget med bruk, på det opprinnelige terrenget
   - **i drift** med faktisk lagerlast
-  - **i drift med Eurokode-last** (vedvarende nyttelast, ψ2). Den er strengere og er den RIB og geoteknikeren bruker i bruddkontrollen.
+  - **i drift med Eurokode-last** (vedvarende nyttelast, ψ2). Den er strengere og er den som brukes i bruddkontrollen.
 - **Karet** er en last på +0,85. Glideflater som skjærer gjennom karet, er utelatt.
 - **Landkaret** mellom muren og kanalen har sin opptalte last i alle fasene. Natursteinsmuren er en egen last.
 - **Betongvangene** er regnet som egne bjelker på en skrå bunnlinje fra muren til kanalen (se avsnittet om vangene under).
@@ -396,7 +396,7 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 - **Trykksonderingen avgjør.** Den gir su og om leira er sprø. Til den foreligger, kan ikke global stabilitet godkjennes.
 - **De dype glideflatene (regnet om i tre kontrollrunder 2026-12-20):** med skyvet fra Fjordgata, den sammensatte flaten og karakteristisk nyttelast med γQ 1,3 holder pelene ved kanten alene ikke med middels leire (1,16–1,21, og 1,30–1,36 med ψ2). Kar på peler holder knapt hvis su er midlere skjærstyrke (1,46–1,51), og ikke hvis su er aktiv (1,10–1,11). Se «Tiltak for de dype glideflatene» under. NVE-veilederen (K169) gjelder sprøbruddmateriale, som ikke er påvist her. 1,4 er brukt som nivå for nye laster (AN92).
 - **Hvis leira er bløt,** holder ingen av tiltakene som er regnet. Da må kjellerkonseptet vurderes på nytt.
-- **Kravet:** global stabilitet ved kanaler og i områder med marin leire skal dokumenteres av geotekniker etter NVEs veiledning og byggteknisk forskrift. Kravene er ikke lastet ned og ikke sitert her.
+- **Kravet:** global stabilitet ved kanaler og i områder med marin leire skal dokumenteres geoteknisk etter NVEs veiledning og byggteknisk forskrift. Prosjektet gjør dokumentasjonen selv (S48). Hvem som har ansvarsretten, er byggherrens spørsmål (`notat_sporsmal_geoteknikk.md`). Kravene er ikke lastet ned og ikke sitert her.
 - **Beregningen er et overslag:** ett snitt, ingen tredimensjonale effekter, antatt leire og antatt kanalbunn. Den viser hvor følsomt resultatet er, men er ingen dokumentasjon.
 
 ### Tiltak for de dype glideflatene (2026-12-20, regnet om i tre kontrollrunder samme dag)
@@ -569,7 +569,7 @@ Data og kilde per punkt står i `beregninger/skraaning.json`. Snittet er tegnet 
 
 - **Natursteinsmuren** står i bruddlegemet for sirklene fra muren og under karet. Følger den jorda, flytter foten seg 20 mm (50 mm) mot kanalen i forhold til karet. Om den tåler det, avhenger av om den roterer eller forskyves. Det er ikke vist. 20 mm i rotasjon over ca. 2,6 m høyde er ca. 1:130, som er mye for en tørrmur.
 - **Fugen mellom trapperommet og karet** er dimensjonert for 20–50 mm åpning og 10 mm lukking (AN144). Med peler også under utvidelsen og stripen (AN147) er utnyttelsen 0,63–0,99, og bevegelsen måles med tiltaksgrense (`notat_heis.md`).
-- Elementmetode med styrkereduksjon har ikke prosjektet. **Armeringsvirkningen må bekreftes av en geotekniker med en slik beregning før løsningen kan låses**, også at jorda flytter seg ca. 20 mm og stopper der.
+- Beregningen over sammenligner krefter. Den sier ikke om jorda flytter seg ca. 20 mm og stopper der, om leira flyter mellom pelene, eller hvor mye muren, karet og fugen flytter seg på veien. **Armeringsvirkningen vises med prosjektets egen elementberegning med styrkereduksjon, prøvd mot et kjent regneeksempel, før løsningen kan låses.** Som kontroll dimensjoneres pelene også for full flytelast fra jorda uten antakelse om forskyvning (`notat_sporsmal_geoteknikk.md`, spørsmål 7).
 
 #### Alternativer og valg (revidert etter tredje kontrollrunde)
 
@@ -579,7 +579,7 @@ Veiene videre stilt opp mot hverandre. FS er laveste flate med γQ 1,3 og middel
 
 | Vei videre | FS, middels (midlere su) | Holder for (aktiv su) | Mengder (grove) | Krever |
 |---|---|---|---|---|
-| A. Pelene ved kanten (G-D) | 1,16–1,21 (ψ2 1,30–1,36) | ≥ ca. 1,8 × middels (36 + 2,7 kPa/m) | 60 Ø406×12,5, ca. 1 370 pelemeter, ca. 166 t stål | At armeringsvirkningen bekreftes med elementmetode |
+| A. Pelene ved kanten (G-D) | 1,16–1,21 (ψ2 1,30–1,36) | ≥ ca. 1,8 × middels (36 + 2,7 kPa/m) | 60 Ø406×12,5, ca. 1 370 pelemeter, ca. 166 t stål | At armeringsvirkningen vises med prosjektets elementberegning |
 | A2. A med spiss −28 | 1,17–1,22 (ψ2 1,31–1,39) | ≥ ca. 1,8 × middels | 60 × 28,3 m, ca. 1 700 pelemeter, ca. 206 t stål | Som A. Gir ingenting. |
 | B. A og motfylling 1,5 m i kanalen | 1,21–1,26 (ψ2 1,36–1,43) | ≥ ca. 1,7 × middels (34 + 2,5) | A, ca. 420 m³ stein og ca. 165 m³ mudring | Tillatelse til tiltak i sjø og mudring (kommunen, havnemyndigheten, og Statsforvalteren ved forurenset sjøbunn) |
 | C. A, strekkpeler med sideveis motstand og 7,5 kPa lettere kar | 1,29–1,34 (ψ2 1,46–1,53) | ≥ ca. 1,55 × middels (31 + 2,3) med 7 rader à 15 | A og 60–105 strekkpeler Ø406×12,5 til −22,5: minst 60 med ψ2 og midlere su (ca. 1 400 pelemeter, ca. 170 t), 105 ved grensen for aktiv su (ca. 2 450 pelemeter, ca. 297 t). Ca. 100 m³ mindre betong i karet. | Innspente pelehoder. Oppdriften regnes på nytt. Holder ikke med γQ 1,3 og midlere su, uansett antall (høyst 1,35–1,40). |
@@ -607,7 +607,7 @@ Veiene videre stilt opp mot hverandre. FS er laveste flate med γQ 1,3 og middel
 
 - Leira er ikke målt (AN74), og anisotropifaktorene er anslag (AN196). Alle grensene hviler på dem.
 - Lastnivået låses mot NS-EN 1997-1 og NS-EN 1990 med nasjonalt tillegg, som ikke er skaffet (AN191).
-- Armeringsvirkningen ved kanten må bekreftes av geotekniker med elementmetode (AN128–AN131).
+- Armeringsvirkningen ved kanten er ikke vist med deformasjonsberegning. Den vises med prosjektets egen elementberegning (AN128–AN131, `notat_sporsmal_geoteknikk.md`).
 - Kar på peler er et overslag. Pelenes sideveis motstand under karet er regnet ved 10 mm forskyvning med innspent hode (AN137, AN138), og pelene under karet er ikke dimensjonert.
 - Skyvet er regnet med jordtrykk i hvile, og Janbu er regnet uten korreksjonsfaktor.
 
@@ -633,7 +633,7 @@ Kontrollplanen for geoteknikk (KG1–KG3) viser til denne tabellen.
 | Ca. 1,35–1,8 × middels | E: kar på peler og pelene ved kanten (prisgrunnlaget) |
 | Under ca. 1,35 × middels (ca. 27 + 2,0 kPa/m) | Ingen vei holder. Kjelleren gjøres mindre eller lettere i tillegg, og det regnes på nytt. |
 | Bløt (ca. 11 + 1,1 kPa/m, den laveste troverdige) | Ingen løsning holder. Kjellerkonseptet må vurderes på nytt. |
-| Sprø leire eller kvikkleire | Kravet økes med fs etter NVE (K169). Armering i sprø leire må vurderes av geotekniker. |
+| Sprø leire eller kvikkleire | Kravet økes med fs etter NVE (K169). Om pelene kan regnes som armering i sprø leire, må prosjektets elementberegning vise (`notat_sporsmal_geoteknikk.md`, spørsmål 3 og 7). |
 | Fast grunn eller berg innen ca. 25 m | Spissbærende peler til fast grunn, også under karet |
 | Prøveserien gir andre forhold for direkte og passiv skjær enn 0,65 og 0,4 | Grensene regnes om med de målte forholdene før tabellen brukes |
 

@@ -157,7 +157,7 @@ Hver fase har et stoppunkt. Neste fase starter ikke før det som står i stoppun
 - *Før plata i landkaret støpes* (tillegg 2026-12-20): armeringen i vangene E og F er skannet og beslutningen om vangene er tatt, og målepunktene og inklinometrene ved kanten er satt og nullmålt (`../notat_heis.md`, «Det som låses når det støpes», kontrollplanen for geoteknikk KG5 og KG6).
 
 **Fase 2 – pelene ved kanalkanten (betinget av trykksonderingen, under revisjon 2026-12-20).** Antallet, dimensjonen og detaljene står i F-02 og `../notat_fundamenter_kanal.md`.
-- **Før pelingen** (tillegg 2026-12-20): geoteknikerens elementberegning av armeringsvirkningen er gjort, viser at natursteinsmuren tåler bevegelsen, og har satt grensene og tiltakene for muren og karet. Det er et stoppunkt (kontrollplanen for geoteknikk KG2 og KG16).
+- **Før pelingen** (tillegg 2026-12-20): prosjektets elementberegning av armeringsvirkningen er gjort, viser at natursteinsmuren tåler bevegelsen, og grensene og tiltakene for muren og karet er satt fra den (`../notat_sporsmal_geoteknikk.md`). Det er et stoppunkt (kontrollplanen for geoteknikk KG2 og KG16).
 - **To prøvepeler først,** med registrert pressekraft og plugghøyde per meter og en statisk prøvebelastning. Motholdet kontrolleres med plugg i prøvepelene før de andre settes.
 - **Åpne rør:** lukket spiss er ikke tillatt. Plugghøyden registreres i hvert rør. Henger jorda inne i røret etter, eller stiger pressekraften mot motholdet, bores eller spyles pluggen ut før pressingen fortsetter.
 - **Rekkefølgen:** fra raden ved kanalkanten og innover mot muren, annenhver pel i hver rad, så jorda presses innover og ikke mot kanalen.

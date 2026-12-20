@@ -68,6 +68,8 @@ Oppgaven er god nok når Opus kan løse den uten samtalen den ble til i. Slettin
 
 **Kjellergrunnlaget har egen regel for valg** (byggherren 2026-12-20, S45 i `prosjektering/kjeller/avklaringer.md`): valg mellom løsninger stanser ikke arbeidet. Prosjektet velger selv, skaffer selv det som trengs for å velge, gjør hele planen ferdig, og skriver alternativene, konsekvensene og begrunnelsen i notatet under «Alternativer og valg». «Stopp og spør» brukes der bare når ingen løsning holder, når noe ikke kan angres, eller når noe skal sendes eller kjøpes.
 
+**Prosjektet regner selv, også geoteknikk** (byggherren, S39 for RIB og S48 for geoteknikk i samme fil): en oppgave, et notat eller en kontrollplan skriver ikke at RIB eller geotekniker «bekrefter», «setter grensen» eller «må engasjeres». I stedet står spørsmålet prosjektet faktisk lurer på, og hva som skal til for å svare (data, utstyr, beregning eller kilde). `reviewer` kan fortsatt vurdere i rollen som RIB eller geotekniker, men funn som ender i «la en geotekniker gjøre det», skrives om til spørsmålet før de sendes til retting.
+
 ## Trinn 2: Foreslå hvordan oppgaven løses
 
 Når brukeren spør hvordan en oppgave kan løses, leser hovedsesjonen oppgaven og svarer med et kort forslag. Ingenting settes i gang. Forslaget har:

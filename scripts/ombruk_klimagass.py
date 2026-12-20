@@ -798,7 +798,7 @@ def to_md(M, res, ex, missing):
     alt_mid = res["etasjer"][("middels", vu["alternativ"])]
     w(f"**3.–5. etasje:** kartleggingen viser at mye av treverket i de øverste etasjene er skadet, anslagsvis "
       + ", ".join(f"{pct(100 * x['andel'])} i {x['etasje']}" for x in up_rows)
-      + f" (byggherrens anslag). Det skadde, ca. {num(up_tot['skadet'])} m³ med gulvene, må skiftes uansett. Det er ikke "
+      + f" (HRPs vurdering). Det skadde, ca. {num(up_tot['skadet'])} m³ med gulvene, må skiftes uansett. Det er ikke "
       f"avgjort om etasjene repareres på stedet eller plukkes ned og reetableres med ombruk av det uskadde, ca. "
       f"{num(up_tot['uskadd'])} m³. Hovedtilfellet er {UPPER_LABEL[vu['hovedtilfelle']]}, fordi det er det planene sier, og "
       f"fordi det gir lavest gevinst. Med {UPPER_LABEL[vu['alternativ']]} er gevinsten {tonnes(alt_mid['g'])} t i middels "
@@ -1019,8 +1019,8 @@ def to_md(M, res, ex, missing):
 
     w("### 2.6 3.–5. etasje: reparasjon eller nedplukking")
     w("")
-    w(f"Kartleggingen viser at mye av treverket i 3.–5. etasje er skadet. Andelen per etasje er byggherrens anslag fra "
-      f"kartleggingen, opplyst 2026-12-20, og ikke målt element for element. Tilstandsanalysen fra 2023 beskriver "
+    w(f"Kartleggingen viser at mye av treverket i 3.–5. etasje er skadet. Andelen per etasje er "
+      f"HRPs vurdering ved prosjekteringsgruppelederen (formidlet av byggherren 2026-12-20) og ikke målt element for element. Tilstandsanalysen fra 2023 beskriver "
       f"bindingsverket i 4. og 5. etasje som til dels sterkt angrepet av fukt og råte. Tømmeret er bjelker, dragere og "
       f"søyler fra modellen (IFC) og ytterveggene regnet som lafteveggene (`../stokker.md`, avsnitt 5.1). Gulv og dekker "
       f"er treverk fra modellen, modellert som massive skiver, så volumet kan være for høyt (rad M16).")

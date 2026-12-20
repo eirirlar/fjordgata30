@@ -84,7 +84,7 @@ UPPER_STOREYS = ["3. etasje", "4. etasje", "5. etasje"]
 # given 2026-12-20 (notes.md:37). Supported by the 2023 condition report (rot in the timber frame
 # of the 4th and 5th floor, bakgrunn/2023-11-01_tilstandsanalyse_nivaa1.txt:1413-1414, :1466-1467).
 DAMAGED_SHARE = {"3. etasje": 0.65, "4. etasje": 0.70, "5. etasje": 0.75}
-DAMAGED_SHARE_SRC = "byggherrens anslag fra kartleggingen, opplyst 2026-12-20 (notes.md:37)"
+DAMAGED_SHARE_SRC = "HRPs vurdering ved prosjekteringsgruppelederen (formidlet av byggherren 2026-12-20, notes.md:37)"
 IFC_TABLE_ROWS = {
     "Kjeller og krypkjeller": "-1. etasje",
     "1. etasje": "1. etasje",

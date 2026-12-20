@@ -46,6 +46,6 @@ Grunnlaget har gulv på +1,70. Blir hovedplata ca. 5 cm tykkere (gulv +1,75), le
 ## Åpne punkter
 
 - Om karet kommer på peler (trykksonderingen), og setningen i pelegruppene (AN142). Det avgjør forhåndsforskyvningen og om reserven trengs. Valget tas før noe av utvidelsen, stripen eller kassen støpes.
-- Forskyvningen før pelene virker som armering (geoteknikerens elementberegning, AN144), og målingen av åpningen i fugen.
+- Forskyvningen før pelene virker som armering (prosjektets elementberegning, AN144), og målingen av åpningen i fugen.
 - Leverandøren av Omega-profilen svarer på spørsmålene i `../notat_heis.md` («typical situation», K170). Henvendelsen sendes når hele planen er ferdig (S47).
 - Kjerneprøver av vangene E og F på pelesonen (minst C20/25, AN110), og skanning av armeringen i vange F ved v 25,8 før plata i landkaret støpes.

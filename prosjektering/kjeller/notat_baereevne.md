@@ -80,7 +80,7 @@ Det er ingen overliggende masse ved siden av fundamentet (p′ = 0), fordi plata
   - **Helning:** karet setter seg mer mot muren (24–59 mm) enn mot Fjordgata (10–25 mm). Det gir en helning mot kanalen på ca. 1:450 til 1:1 200 over ca. 19 m, som er uten betydning for et lager. Overgangen ved muren må tåle det. Landkaret setter seg mer enn karet (29–70 mm midt i landkaret), så muren mellom dem får en liten skjevhet mot kanalen.
   - **Følsomhet:** nettolasten i kjellersonen er en differanse mellom store tall (41,2 − 8,9 − 24,5 kPa). Med tyngden av massene som graves ut på 17–19 kN/m³ blir den 6,4–9,2 kPa (`setning_resultat.json`, `utgravd_kPa`), og setningen endres tilsvarende, ca. ±20 %. Er leira normalkonsolidert og bløt (M ca. 1 MPa), blir setningen midt i karet 60–106 mm med faktisk last, med laggrensen på −1,5 og leira ned til −10 til −20. Med alle variantene av laggrensen er den 49–113 mm (revidert 2026-12-20 med kantsonen fjernet, før 60–107 og 49–114 mm. Revidert 2026-12-19 med trappegangen rettet til 792 kN, før 61–109 og 50–116 mm. Revidert 2026-12-19 med kantsonen og kantbjelken i landkaret, før 60–107 og 49–115 mm. Revidert 2026-12-19 med vekten av deleveggene fra `delevegger_resultat.json`, før 59–105 og 48–112 mm. Revidert 2026-12-11. Før plata i landkaret var tallene 58–100 og 47–107 mm, og forutsetningene sto ikke her).
   - **Usikkerheten er leira:** stivheten, tykkelsen og om den er forbelastet. Trykksonderingen og eventuelt et ødometerforsøk avgjør. Er leira forbelastet av eldre lagerlast (pakkhus, trolig kull), blir setningen vesentlig mindre.
-- **Kvikkleire** er ikke vurdert i NADAG for de nærmeste borehullene. NGU har «stor» mulighet for marin leire. Nettolasten er liten og terrenget flatt, så stabiliteten er neppe et problem for selve plata. Graving i tidevann nær kanalen bør likevel vurderes av en geotekniker.
+- **Kvikkleire** er ikke vurdert i NADAG for de nærmeste borehullene. NGU har «stor» mulighet for marin leire. Nettolasten er liten og terrenget flatt, så stabiliteten er neppe et problem for selve plata. Graving i tidevann nær kanalen bør likevel vurderes geoteknisk. Prosjektet gjør det selv (S48), og om leira er sprø eller kvikk, svarer prøvene fra sonderingen på (`notat_sporsmal_geoteknikk.md`).
 
 ## Svar på spørsmålet
 
@@ -91,6 +91,6 @@ Det er ingen overliggende masse ved siden av fundamentet (p′ = 0), fordi plata
 **Anbefaling:**
 
 - AN28 erstattes: plata som såle kan regnes med minst 150 kPa dimensjonerende bæreevne (AN72), som dekker det svakeste realistiske settet.
-- Én totalsondering med trykksondering (CPTU) i kjelleren ville gi leiras tykkelse og stivhet, og om det er kvikkleire. Det er en liten undersøkelse sammenlignet med usikkerheten den fjerner. Det hører sammen med spørsmålet om geotekniker og kontrollkrav.
+- Én totalsondering med trykksondering (CPTU) i kjelleren ville gi leiras tykkelse og stivhet, og om det er kvikkleire. Det er en liten undersøkelse sammenlignet med usikkerheten den fjerner. Det hører sammen med spørsmålet om ansvarsrett og kontrollkrav for geoteknikken.
 
-**Kontrolleres av:** RIB (bæreevnen) og geotekniker (leirlaget og setningene).
+**Kontrolleres av:** RIB (bæreevnen). Leirlaget og setningene regner prosjektet på nytt med data fra trykksonderingen og ødometerforsøk (S48, `notat_sporsmal_geoteknikk.md`).

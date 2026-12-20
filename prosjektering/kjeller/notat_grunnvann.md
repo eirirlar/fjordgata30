@@ -126,4 +126,4 @@ Glidningsberegningen regner med netto vannkraft 179, 315 og 409 kN for etterslep
 - **AN73** (etterslep 0,5–1,5 m med land på +3,20) er bekreftet som konservativ.
 - **AN74** og skråningsberegningen har fått en tilstand med 1,5 m etterslep ved lavvann.
 - **Tann A:** grøftene graves i tørt ved lavvann i rolig vær, de nærmest muren i nipp.
-- **Kontroll:** geotekniker eller RIB, og vannloggen fra prøvehullet.
+- **Kontroll:** vannloggen fra prøvehullet, tolket av prosjektet (S48), eller RIB.

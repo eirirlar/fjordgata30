@@ -9,7 +9,7 @@ Dato: 2026-12-20.
 **Kjelleren prosjekteres fortsatt.** Mengdene fra kjellergrunnlaget (`prosjektering/kjeller/`) gjelder grunnlaget slik det sto da tabellen sist ble laget:
 
 <!-- BEGIN:grunnlag -->
-Kjellergrunnlaget slik det sto 2026-12-20 16:52 (sist endrede kildefil: `prosjektering/kjeller/beregninger/beregninger.md`). Kildefilene fra grunnlaget er listet i `CELLAR_SOURCES` i scriptet.
+Kjellergrunnlaget slik det sto 2026-12-20 20:40 (sist endrede kildefil: `prosjektering/kjeller/antakelser.md`). Kildefilene fra grunnlaget er listet i `CELLAR_SOURCES` i scriptet.
 <!-- END:grunnlag -->
 
 Linja over skrives av scriptet. `--check` sier fra når en kildefil i grunnlaget er endret etter at tabellen ble laget, også når mengdene er de samme. Da må radene som bygger på tall i markdown-filer (lista under «Rader som bygger på tall i markdown-filer»), sjekkes mot kilden før scriptet kjøres på nytt. Tidspunktet er endringstiden til filene, så det kan bli feil etter at repoet er klonet eller sjekket ut på nytt.
@@ -67,7 +67,7 @@ Antallet rader per status skriver scriptet ut når det kjøres.
 ## De viktigste forutsetningene
 
 - **Arealet** (M1.01) er hele bygget ut til ytterveggen, i seks plan med samme grunnflate: krypkjelleren og 1.–5. etasje, 6 × ca. 576 m² = 3 456 m² (byggherren 2026-12-20). Grunnflaten er fra brannkonseptet fra 2023 og stemmer med utvendig mål skalert fra tegningene. Aksemålene gir 3 309 m² og er nedre ende, og lavt tilfelle regner rivingen på det arealet. Arealet brukes både for tiltaket og for referansebygget, og rivingen regnes med det samme arealet. Bruksarealet i søknaden, 2 655 m² (M1.03), er uten krypkjelleren og er ikke hovedareal. Referansebygget i lavt tilfelle (M1.02) er bruttoareal med samme utleibare areal.
-- **3.–5. etasje** (M16) står per etasje med tømmer (bjelker, dragere og søyler fra modellen, ytterveggene som lafteveggene), gulv og dekker av tre fra modellen, og andelen som er skadet: 65 %, 70 % og 75 % (byggherrens anslag fra kartleggingen, opplyst 2026-12-20). Det er ikke avgjort om etasjene repareres på stedet eller plukkes ned og reetableres. Tabellen gir mengdene, og beregningen regner begge alternativene. Tømmeret som blir stående (M12), er derfor bare kjelleren og 1.–2. etasje.
+- **3.–5. etasje** (M16) står per etasje med tømmer (bjelker, dragere og søyler fra modellen, ytterveggene som lafteveggene), gulv og dekker av tre fra modellen, og andelen som er skadet: 65 %, 70 % og 75 % (HRPs vurdering ved prosjekteringsgruppelederen, formidlet av byggherren 2026-12-20). Det er ikke avgjort om etasjene repareres på stedet eller plukkes ned og reetableres. Tabellen gir mengdene, og beregningen regner begge alternativene. Tømmeret som blir stående (M12), er derfor bare kjelleren og 1.–2. etasje.
 - **Kjelleren** er regnet med alternativ B (plate 0,70 m som såle), som er anbefalt. Alternativ A står som `lav` der kilden gir det. Summen av betongradene i kjelleren er større enn «ca. 546 m³ levert» i `prosjektering/kjeller/mengder.md:33`, fordi radene også tar med understøpingen av langveggene, heisgruben og utstøpingen, og bruker de største volumene kildene oppgir. Det er det forsiktige valget. Avviket bør avklares med kjellergrunnlaget.
 - **Betongklassen** B45 M40 har ingen faktor. Raden peker på B35 M40, som er den med høyest utslipp i `faktorer.csv`. Den reelle verdien for B45 er trolig høyere.
 - **Armering** er 200 kg/m³ armert betong (AN40), med 180 og 220 kg/m³ som spenn.

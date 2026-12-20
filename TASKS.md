@@ -149,6 +149,10 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.92 [ ]` Plata i landkaret ved overgangen til pelesonen: skjær og flyteledd
   - `T197.93 [ ]` Søylene i akse 2 og 3: setningsforskjellen brygga tåler
   - `T197.94 [ ]` Oppstemplingen: vippepunktene regnes om etter prøvehullet (venter på prøvehullene)
+  - `T197.95 [ ]` Tolkning av trykksonderingen: konusfaktor og anisotropi fra publiserte kilder
+  - `T197.96 [ ]` Virker pelene som forutsatt? Egen elementberegning med styrkereduksjon
+  - `T197.97 [ ]` Natursteinsmuren: hvor mye forskyvning og rotasjon den tåler
+  - `T197.98 [ ]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
 - `T207 [x]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
@@ -204,6 +208,9 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T220.17 [~]` Mulighetsstudien: sammenstilling
   - `T220.18 [~]` Deling av funn med Byantikvaren og ombruksaktører
   - `T220.19 [~]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
+  - `T220.20 [x]` 3.–5. etasje: reparasjon på stedet mot nedplukking og reetablering
+  - `T220.21 [ ]` Studien: tegninger av bygget og forklaring av stedsnavnene
+  - `T220.22 [ ]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
 
 ## Nye oppgaver
 
@@ -2808,7 +2815,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 
 **Venter på byggherren (samlet 2026-12-20):**
 
-- Bestille trykksonderingen og engasjere geotekniker, som også må gjøre elementberegningen av pelenes virkning.
+- Bestille trykksonderingen med prøvetaking og laboratorieforsøk. Det er utstyr og laboratorium som bestilles. Tolkningen og elementberegningen av pelenes virkning gjør prosjektet selv (S48; spørsmålene står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`).
+- Avgjøre hvem som har ansvarsretten for geoteknisk prosjektering, og hvem som er uavhengig kontrollør. Det er roller regelverket krever, ikke rådgivning.
 - Melde mulig funn til Riksantikvaren: jernring og jernstang på bildet `_115136` (`prosjektering/kjeller/notat_bilder_grunn.md`).
 - Rette det som avviker fra e-posten til Riksantikvaren 18.12, i neste underlag (hvor de gravde massene ligger, jernringen, avstanden til boreriggen, mindre graving ved veggene).
 - Samtykke fra naboene og avklaring med Riksantikvaren for peilerør, inklinometre og poretrykksmålere. Dette ligger på kritisk vei.
@@ -5458,7 +5466,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Merknad 2026-12-18 (plasseringen):** vurderingen av plasseringen anbefaler to punkter, ett i karet nær natursteinsmuren og ett i landkaret ved kanalkanten, og at prøver av leira og poretrykksmålere tas med (`prosjektering/kjeller/notat_plassering_provehull.md`). Rammetillatelsen 17.12.2026 sier at bygget ligger innenfor aktsomhetsområde for kvikkleireskred (F7 i `avklaringer.md`). Det er ikke formidlet til Kristian eller NTNU ennå.
 
-**Merknad 2026-12-20 (etter omregningen av global stabilitet):** Hele kjellerkonseptet er betinget av sonderingen, og den bør gjøres før mer detaljprosjektering. Grensene resultatet leses mot, står i `prosjektering/kjeller/notat_glidning.md` (toppen og «Hva trykksonderingen låser»): én grense for kar på peler, én for pelene ved kanalkanten alene, og under den laveste holder ingen av veiene. Grensene gjelder aktiv skjærstyrke med anslåtte faktorer for anisotropi. Prøveserien må derfor også gi styrken i direkte og passiv skjær, og Nkt må kalibreres mot den (kontrollplanen for geoteknikk, avsnitt 3.3, KG1–KG3). Viser sonderingen sprøbruddmateriale, kreves utredning av områdestabiliteten. Geoteknikeren som engasjeres, må også gjøre elementberegningen som bekrefter pelenes virkning og viser at natursteinsmuren og fugen ved trapperommet tåler bevegelsen (KG2, stoppunkt før peling).
+**Merknad 2026-12-20 (etter omregningen av global stabilitet):** Hele kjellerkonseptet er betinget av sonderingen, og den bør gjøres før mer detaljprosjektering. Grensene resultatet leses mot, står i `prosjektering/kjeller/notat_glidning.md` (toppen og «Hva trykksonderingen låser»): én grense for kar på peler, én for pelene ved kanalkanten alene, og under den laveste holder ingen av veiene. Grensene gjelder aktiv skjærstyrke med anslåtte faktorer for anisotropi. Faktorene og konusfaktoren måles enten på prøver eller hentes fra publiserte norske anbefalinger (egen deloppgave; kontrollplanen for geoteknikk, avsnitt 3.3, KG1–KG3). Viser sonderingen sprøbruddmateriale, kreves utredning av områdestabiliteten.
+
+**Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Det som bestilles, er utstyr og laboratorium: sondering til ca. 25–30 m, prøver opp, omrørt styrke og ødometerforsøk, og helst forsøk som gir styrken i direkte og passiv skjær. Tolkningen gjør prosjektet selv. Elementberegningen som viser om pelene virker slik beregningen forutsetter, og om natursteinsmuren og fugen ved trapperommet tåler bevegelsen, gjør prosjektet også selv (egen deloppgave; KG2, stoppunkt før peling). Hva prosjektet faktisk lurer på, står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
 
 ---
 
@@ -7804,6 +7814,8 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 - **Ikke rettet** (filene er ikke mine): 635 kN og «regnes på nytt» i `notat_heis.md`, 241 m i T-01-beskrivelsen, `rettinger_isy_beskrivelse.md` og `tegningsliste.md` (K-302), og 28 + 2,1 kPa/m i `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`.
 - Samkjøringen er ikke kontrollert av reviewer.
 
+**Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Der teksten over sier at en geotekniker må bekrefte pelenes virkning med elementmetode eller sette grenser, gjelder i stedet at prosjektet gjør det selv. Hva prosjektet faktisk lurer på, og hvordan svaret skaffes, står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`. Elementberegningen, faktorene for tolkning av trykksonderingen og tålegrensen for natursteinsmuren er egne deloppgaver.
+
 ---
 
 ### T197.85 `[x]` Trapperommet og pelene: alternativene regnes, og helningen kontrolleres
@@ -8034,6 +8046,8 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Tidsbruk:** 16:26–16:40 og 16:44–16:51, ca. 21 min (begge oppgavene sammen, delt med kontrollplanen for geoteknikk, med rettingen etter kontrollen).
 
+**Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Punktene i arbeidsbeskrivelsen som «bare geoteknikeren kan gi», er skrevet om til det trykksonderingen og laboratoriet gir av data, og det prosjektet selv regner eller henter fra kilder (`prosjektering/kjeller/notat_sporsmal_geoteknikk.md`).
+
 ---
 
 ### T197.88 `[ ]` Standardene med nasjonale tillegg: kombinasjonsfaktoren for trafikk og materialfaktoren for stabilitet
@@ -8199,6 +8213,104 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 **Kobling:** T197.22 (oppstempling og rekkefølge), T197.41 (arbeidsinstruks for prøvehullene).
 
 **Berørte filer:** `scripts/kjeller_oppstempling.py`, `beregninger/oppstempling.json`, `beskrivelse/G-02_midlertidig_sikring.md`
+
+---
+
+### T197.95 `[ ]` Tolkning av trykksonderingen: konusfaktor og anisotropi fra publiserte kilder
+
+**Mål:** Finne og laste ned publiserte norske anbefalinger for konusfaktoren (fra spissmotstand til skjærstyrke) og for forholdet mellom aktiv, direkte og passiv skjærstyrke i leire, og velge forsiktige verdier, slik at trykksonderingen kan tolkes uten innleid rådgiver.
+
+**Bakgrunn:** Grensene for leiras styrke i `prosjektering/kjeller/notat_glidning.md` gjelder aktiv skjærstyrke og bygger på anslåtte faktorer for anisotropi (AN196). Konusfaktoren er forutsatt kalibrert mot prøver (AN198). Kildene er ikke lastet ned, så dagens faktorer er anslag uten kilde. Byggherren har bestemt at prosjektet regner selv (S48).
+
+**Les:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` (punkt 5 og 6), `notat_glidning.md` («Hva trykksonderingen låser»), AN196–AN198, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (KG1–KG3).
+
+**Fremgangsmåte:** (1) finn åpne kilder og last dem ned med `curl` til `bakgrunn/kjeller/`, med kilde og hentedato i forsiden. (2) trekk ut anbefalte verdier og hva de avhenger av. (3) velg forsiktige verdier for en leire det ikke finnes prøver av, med «Alternativer og valg»: måle på prøver mot å bruke publiserte verdier. (4) regn grensene i `notat_glidning.md` om hvis faktorene endres. (5) si hvilke laboratorieforsøk som ville gjort valget mindre forsiktig, og hva det betyr i antall peler.
+
+**Kontroll:** nivå 2, med reviewer i rollen som geotekniker og checker på sitater og tall mot nedlastet kilde.
+
+**Stopp og spør:** kilder som koster penger, kjøpes ikke. De listes.
+
+**Ferdig når:** faktorene har nedlastet kilde, AN196–AN198 er oppdatert, og grensene er regnet om.
+
+**Estimat:** 45–60 min pluss kontroll.
+
+**Kobling:** T197.84 (global stabilitet), T197.45 (trykksonderingen), T197.88 (standardene).
+
+**Berørte filer:** nye kilder i `bakgrunn/kjeller/`, `kilder.md`, `antakelser.md`, `notat_glidning.md`, `notat_sporsmal_geoteknikk.md`, `scripts/kjeller_skraaning.py` med `beregninger/skraaning.json`
+
+---
+
+### T197.96 `[ ]` Virker pelene som forutsatt? Egen elementberegning med styrkereduksjon
+
+**Mål:** Vise med prosjektets egen beregning om pelene gir den motstanden likevektsberegningen forutsetter, og hvor mye jorda, natursteinsmuren, karet og fugen ved trapperommet flytter seg.
+
+**Bakgrunn:** Likevektsberegningen sammenligner krefter og forutsetter full motstand i pelene når jorda har flyttet seg et stykke (AN129). Den sier ikke om forskyvningen stopper der, om leira flyter mellom pelene, eller hvor mye konstruksjonene flytter seg på veien. Kontrollplanen for geoteknikk har beregningen som stoppunkt før peling (KG2). Byggherren har bestemt at prosjektet gjør den selv (S48).
+
+**Les:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` (punkt 7), `notat_glidning.md`, `notat_fundamenter_kanal.md`, `scripts/kjeller_skraaning.py`, `scripts/kjeller_kantsone.py`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (KG2, KG16, KG17).
+
+**Fremgangsmåte:** (1) velg metode og verktøy med «Alternativer og valg»: egen plan elementberegning i Python med styrkereduksjon, et fritt tilgjengelig elementprogram, eller en forenklet deformasjonsberegning. (2) prøv beregningen mot kjente regneeksempler før den brukes: en skråning uten peler mot glidesirkelberegningen, og en publisert skråning med pelerad. (3) regn dagens tilstand, kar på peler og pelene ved kanten alene, for middels leire og for grenseprofilene. (4) ta ut forskyvningen ved muren, karet, fugen og kanalkanten, og forventet verdi per byggefase til overvåkingen. (5) kontroll uten antakelse om forskyvning: dimensjoner pelene for full flytelast fra jorda, og sammenlign. (6) før resultatet inn i notatene og i KG2, KG16 og KG17.
+
+**Kontroll:** nivå 2 med to reviewere, én i rollen som geotekniker og én som utvikler, fordi både metoden og koden er avgjørende, og to checkere.
+
+**Stopp og spør:** installasjon av programvare krever byggherrens ja. Viser beregningen at pelene ikke virker som forutsatt, er det et gyldig resultat.
+
+**Ferdig når:** beregningen er prøvd mot regneeksemplene, og `notat_glidning.md` sier om armeringsvirkningen holder, med forskyvninger.
+
+**Estimat:** 3–5 timer pluss kontroll. Stor oppgave som krever bekreftelse før start.
+
+**Kobling:** T197.84 (global stabilitet), T197.86 (pelene ved kanalkanten), T197.85 (trapperommet), T197.90 (følgene av kar på peler), T197.97 (natursteinsmuren), T208.04 (kontrollplanen for geoteknikk), T197.45 (trykksonderingen; kan regnes med spenn før den).
+
+**Berørte filer:** nytt script i `scripts/`, `prosjektering/kjeller/beregninger/`, `notat_glidning.md`, `notat_fundamenter_kanal.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `antakelser.md`, `docs/referanse.md`
+
+---
+
+### T197.97 `[ ]` Natursteinsmuren: hvor mye forskyvning og rotasjon den tåler
+
+**Mål:** Sette en begrunnet tålegrense for natursteinsmuren, så det kan avgjøres om peleløsningen er akseptabel, og hva overvåkingen skal måle mot.
+
+**Bakgrunn:** Muren står i bruddlegemet. Pelenes virkning forutsetter en jordforskyvning som `prosjektering/kjeller/notat_glidning.md` selv kaller mye for en tørrmur. Kontrollplanen for geoteknikk (KG2, KG16) krever at det vises at muren tåler bevegelsen før peling. Muren er vernet, så avstiving er et inngrep som må klareres. Byggherren har bestemt at prosjektet finner svaret selv (S48).
+
+**Les:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` (punkt 8), `notat_natursteinsmur.md`, `notat_glidning.md` («Hva 20 mm og 50 mm forskyvning betyr»), `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (KG16), `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` (M11 og M12).
+
+**Fremgangsmåte:** (1) finn og last ned åpne kilder om tålegrenser for tørrmurer og eldre murverk. (2) beskriv murens tilstand fra bildene og målene som finnes, og si hva loddprofilene og nullmålingen vil gi. (3) sett tålegrensen med «Alternativer og valg»: tåle bevegelsen, avstive midlertidig, avlaste muren, eller velge en løsning uten jordforskyvning. (4) før grensen inn i kontrollplanen og `notat_natursteinsmur.md`.
+
+**Kontroll:** nivå 2, med reviewer i rollen som RIB for eldre murverk.
+
+**Stopp og spør:** ingen løsningsvalg (S45). Kilder som koster penger, kjøpes ikke.
+
+**Ferdig når:** KG16 har en begrunnet grense, eller det står hva målingene må vise før den kan settes.
+
+**Estimat:** 45–60 min pluss kontroll.
+
+**Kobling:** T197.96 (elementberegningen), T197.84 (global stabilitet), T197.87 (målingene), T208.04 (kontrollplanen for geoteknikk).
+
+**Berørte filer:** `notat_natursteinsmur.md`, `notat_glidning.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `kilder.md`, nye kilder i `bakgrunn/kjeller/`
+
+---
+
+### T197.98 `[ ]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
+
+**Mål:** Gå gjennom de ni spørsmålene i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, svare på det som kan besvares med det som alt ligger i repoet eller med enkle oppslag i åpne kilder, og sørge for at hvert spørsmål som gjenstår, har en oppgave med klart mål.
+
+**Bakgrunn:** Notatet ble laget 2026-12-20 etter at byggherren bestemte at prosjektet ikke leier inn geotekniker, men sier hva det faktisk lurer på (S48). Ingen har gått gjennom spørsmålene ett for ett for å se hva som alt kan besvares. Noen har fått oppgaver uten en slik gjennomgang: konusfaktoren og anisotropien, elementberegningen av pelenes virkning, og tålegrensen for natursteinsmuren. Dataene fra grunnen (spørsmål 1–4) ligger hos trykksonderingen, og den formelle rollen (spørsmål 9) hos oppgaven om roller i byggesaken. Det kan finnes svar som ikke krever egne målinger: eldre grunnundersøkelser i nærheten, det nabosaken i Fjordgata 32 fant, offentlige kart over løsmasser, kvikkleire og dybde til berg, og kilder som alt er registrert i `prosjektering/kjeller/kilder.md`.
+
+**Les:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md` (søk etter grunnundersøkelse, boring, sondering, leire, berg og Fjordgata 32), `prosjektering/kjeller/notat_plassering_provehull.md`, `bakgrunn/kjeller/oversikt.md`, `prosjektering/kjeller/antakelser.md` (antakelsene hvert spørsmål viser til).
+
+**Fremgangsmåte:** (1) for hvert spørsmål: hva vet prosjektet alt, med kilde; hva kan finnes med oppslag i åpne kilder; og hva krever måling eller egen beregning. (2) svar ut det enkle i notatet, med kilden lastet ned til `bakgrunn/kjeller/` og ført i `kilder.md`. Et svar som bare snevrer inn spennet, føres også, med hva det gjør med antakelsen. (3) for det som gjenstår: kontroller at det finnes en oppgave med klart mål, og at den dekker hele spørsmålet. Mangler den, skrives et forslag til ny oppgave. (4) legg en kolonne i oversikten i notatet: besvart med kilde, snevret inn, eller hvilken oppgave som undersøker det. (5) oppdater det åpne punktet om global stabilitet (A13) hvis svarene endrer bildet.
+
+**Arbeidsdeling:** en `worker` søker i repoet og i åpne kilder og leverer treff med fil eller adresse. En `implementer` vurderer treffene og skriver. Hovedsesjonen oppretter nye oppgaver og deler ut numrene.
+
+**Kontroll:** nivå 1 for kildene (én checker mot nedlastet kilde). Blir et spørsmål regnet som besvart faglig, kontrolleres svaret på nivå 2 med reviewer i rollen som geotekniker.
+
+**Stopp og spør:** oppslag som sender eiendommens beliggenhet til en ekstern tjeneste, krever byggherrens ja før de gjøres. Ingenting kjøpes eller bestilles. Lovtekst og sitater hentes med `curl`, ikke WebFetch.
+
+**Ferdig når:** hvert av de ni spørsmålene i notatet står som besvart med kilde, snevret inn, eller med henvisning til oppgaven som undersøker det.
+
+**Estimat:** 45–60 min pluss kontroll.
+
+**Kobling:** T197.45 (trykksonderingen, spørsmål 1–4), T197.95 (konusfaktor og anisotropi, spørsmål 5 og 6), T197.96 (elementberegningen, spørsmål 7), T197.97 (natursteinsmuren, spørsmål 8), T209 (roller i byggesaken, spørsmål 9), T197.84 (global stabilitet).
+
+**Berørte filer:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/avklaringer.md`, nye kilder i `bakgrunn/kjeller/`
 
 ---
 
@@ -8857,6 +8969,8 @@ Oppgaven står som under arbeid til dette er gjort. Deloppgavene er ferdige som 
 
 **Tidsbruk:** 16:26–16:40 og 16:44–16:51, ca. 21 min (begge oppgavene sammen, delt med målingene og prøvene, med rettingen etter kontrollen).
 
+**Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Der kontrollplanen sa at geoteknikeren setter grenser eller gjør elementberegningen, står det nå at den prosjekterende for geoteknikk gjør det, og det er prosjektet selv. Rollene som prosjekterende, utførende og uavhengig kontrollør er uendret.
+
 ---
 
 ### T209 `[ ]` Roller i byggesaken: hvem prosjekterer, utfører og kontrollerer konstruksjon og geoteknikk
@@ -8891,6 +9005,8 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 **Leveranse:** et notat med anbefaling, i `bakgrunn/`.
 
 **Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T208 (kontrollplanene, som må oppdateres med valgt løsning), T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk), T32 (fisjon av KodeWorks Eiendom AS).
+
+**Merknad 2026-12-20 (byggherrens svar S48 i `prosjektering/kjeller/avklaringer.md`):** prosjektet leier ikke inn geotekniker og regner geoteknikken selv, slik S39 sier for konstruksjon. Det faglige arbeidet er dermed prosjektets. Det som står igjen i denne oppgaven for geoteknikk, er de formelle rollene: hvem som har ansvarsretten for geoteknisk prosjektering (kan være prosjektet hvis noen der fyller kravene), og hvem som er uavhengig kontrollør (kan ikke være prosjektet). Se punkt 9 i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
 
 ---
 
@@ -9913,6 +10029,18 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Tidsbruk for revisjonen:** 17:10–18:15 etter klokka (`date`). Den var ikke estimert i oppgaven; anslaget i chatten var 40–50 min.
 
+**Skrevet på nytt 2026-12-20 (kveld):** byggherren forkastet den reviderte studien etter tre avsnitt. Den var preget av veike og passive formuleringer, gikk ikke ut over det kildene ordrett sa, tilskrev fagfolkenes vurderinger til byggherren, og fikk ikke med alt arbeidet som er gjort. Tilbakemeldingen er ført i `docs/arbeidsregler/vinkling-tilskuddsrapporter.md` (avsnittet «Skriv som en del av teamet som har gjort jobben»).
+
+- **Nytt grunnlag:** to aktivitetslogger fra møtereferater, e-poster, timelister og rapportene til de andre tilskuddsgiverne (over 1 100 linjer, i `temp/` og slettet etter bruk), og en egen analyse av 3.–5. etasje (deloppgaven under).
+- **Studien** er skrevet på nytt fra teamets ståsted (ca. 15 700 ord, 60 sider som PDF): fyldig beskrivelse av arbeidet per arbeidspakke, vurderingene tilskrevet fagfolkene, anbefalingen om 3.–5. etasje i sammendraget, behovet for videre prosjektering av ombruk som egne arbeidspakker, og følsomheten samlet i klimakapitlet. Franzefoss sitt klimaregnskap og det sammensatte lave tilfellet i klimaberegningen er tatt ut av studien og står i grunnlaget.
+- **Kontrollen er lagt om:** en leser på teamets side (mangler arbeid, veike formuleringer, unødige spørsmål) og en faktasjekk av tall, datoer og utsagn om myndigheter og rådgivere. Ti utsagn om Byantikvaren og rådgivende ingeniør bygg gikk lenger enn kildene og er rettet. Tallene stemmer.
+- **Slutningene** (72 påstander som beskriver arbeid ut over det kildene ordrett sier) står i `temp/T220_slutninger.md`, så byggherren kan bekrefte eller tone ned. De viktigste er lagt fram i chatten.
+- **De to utkastene** (sluttrapport og deling av funn) er rettet til samme holdning og tall.
+
+**Agenter i nyskrivingen:** 4 implementer, 3 workere, 1 reviewer (prosjektleder på teamets side) og 2 checkere. Ingen worktrees igjen.
+
+**Tidsbruk for nyskrivingen:** 20:30–21:30 etter klokka (`date`). Anslaget i chatten var 60–90 min.
+
 ### T220.01 `[x]` Krav og disposisjon for mulighetsstudien
 
 **Mål:** Én fil som lister hvert krav fra Enova og hvert løfte i søknaden med ordrett sitat og kilde, og en disposisjon for studien der hvert krav og løfte har et kapittel.
@@ -10337,5 +10465,100 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 **Agenter:** 1 implementer.
 
 **Tidsbruk:** 14:48–14:56 sammen med utkastet til deling av funn, mot estimert 45–60 min.
+
+### T220.20 `[x]` 3.–5. etasje: reparasjon på stedet mot nedplukking og reetablering
+
+**Mål:** En analyse av de to alternativene for de tre øverste etasjene, med en konklusjon og et tegnet behov for videre prosjektering av ombruk.
+
+**Bakgrunn:** Prosjekteringsgruppelederen fra HRP AS vurderer at 65, 70 og 75 % av treverket i 3., 4. og 5. etasje er skadet, og at nedplukking og reetablering med ombruk av det uskadde er riktigere og billigere enn reparasjon på stedet (formidlet av byggherren 2026-12-20). Byggherren ba om at dette analyseres som egen oppgave, ikke bare gjengis.
+
+**Utført 2026-12-20:** `prosjektering/ombruk/etasje_3_5.md` beskriver konstruksjonen og mengdene per etasje, det som er kartlagt, de to alternativene vurdert kriterium for kriterium, og konklusjonen: 4. og 5. etasje plukkes ned i sin helhet, og laftet i 3. etasje demonteres antikvarisk, omfar for omfar, og legges opp igjen. Behovet for videre prosjektering står som sju arbeidspakker. Analysen er tatt inn i studien som delkapittel 5.5 og i kapittel 12. Valget er ikke tatt av byggherren.
+
+**Agenter:** 1 implementer. Kontroll: som del av kontrollen av den nyskrevne studien.
+
+**Estimat:** ikke satt på forhånd. **Tidsbruk:** ca. 20:35–20:42.
+
+**Kobling:** T220.12, T220.16, T220.17.
+
+**Berørte filer:** `prosjektering/ombruk/etasje_3_5.md` (ny).
+
+### T220.21 `[ ]` Studien: tegninger av bygget og forklaring av stedsnavnene
+
+**Mål:** En leser som aldri har vært i bygget, kan plassere alt studien omtaler: studien har tegninger av bygget slik det er i dag, og hvert stedsnavn er forklart og vist første gang det brukes.
+
+**Bakgrunn:** Byggherren påpekte 2026-12-20 at studien tidlig forutsetter at steder i bygget er kjent. Den har 20 bilder og to figurer, men ingen tegninger. Tegninger ble aldri vurdert da studien ble skrevet: de sto ikke i disposisjonen eller bestillingene, og alle som skrev og kontrollerte, kjente bygget fra repoet. Studien bruker «brygga» 18 ganger, «bolverket» 13, «de ytre stolperekkene» 9 og «krypkjelleren» 10, og dessuten «landkaret», «østre langvegg» og «tverrmuren», uten å forklare eller vise dem.
+
+**Avklart med brukeren (2026-12-20):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`: alle stedsnavn og hvor de først brukes.
+- `tegninger/`: arkitektens tegninger fra rammesøknaden. Eksisterende bygg: planene `E-09` til `E-14` (kjeller og 1.–5. etasje), takplanen `E-15`, snittene `E-23` og `E-24`, fasadene `E-01` til `E-04`, og situasjonsplanen `D-02`.
+- `prosjektering/kjeller/README.md` og kjellertegningene der (aksesystem, landkar, natursteinsmur, søylerekker), for riktige navn og plassering.
+- `docs/arbeidsregler/filer-og-konvertering.md`: reglene for tegninger og figurer i git og i PDF.
+- `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`.
+
+**Fremgangsmåte:**
+
+1. List hvert stedsnavn i studien med første forekomst, og avgjør hvilken tegning som viser det best.
+2. Prøvebygg PDF med én plan og ett snitt, og se om tegningene kan leses i malens tekstkolonne. Beskjær eller del opp tegningene der det trengs.
+3. Legg inn et delkapittel om bygget tidlig i kapittel 2: situasjonsplanen, ett snitt som viser de seks planene, kjelleren innenfor natursteinsmuren og delen som står på stolper over kanalen, og planene for kjelleren og 1. etasje, der det meste av arbeidet er gjort.
+4. Skriv en kort forklaring av stedsnavnene rett under, med henvisning til tegningene. Bildeteksten sier at planene viser bygget før innredningen i 1. og 2. etasje ble tatt ned.
+5. Legg planene for 2.–5. etasje i et vedlegg, med henvisning fra delkapitlet om 3.–5. etasje.
+6. Gå gjennom studien og vis til tegningene der et sted omtales første gang.
+7. Bygg PDF og kontroller layouten.
+
+**Arbeidsdeling:** Opus legger inn delkapitlet og forklaringene. Sonnet lister stedsnavnene, beskjærer tegningene og bygger PDF.
+
+**Kontroll:** Nivå 1. Én Sonnet-agent leser kapittel 2 og 3 som en som ikke kjenner bygget, og lister hvert sted den ikke kan plassere på tegningene. Den kontrollerer også layouten i PDF-en.
+
+**Stopp og spør:**
+
+- Om stedsnavnene skal tegnes inn på planene. Det gir best lesbarhet, men krever et script som legger tekst over arkitektens tegning, og tar lengre tid enn å sette inn tegningene som de er. Anbefaling: tegn dem inn på planen for kjelleren og på snittet, og la de andre tegningene stå som de er.
+- Om arkitekten skal krediteres ved tegningene, og om tegningene kan gjengis beskåret.
+
+**Ferdig når:** Hvert stedsnavn i studien er forklart og kan finnes på en tegning i studien, tegningene kan leses i PDF-en, og kontrollen finner ingen steder den ikke kan plassere.
+
+**Estimat:** 30–45 min, og 45–60 min hvis stedsnavnene tegnes inn.
+
+**Kobling:** T220.17 (studien).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, eventuelle beskårne tegninger og script i `scripts/`, `docs/referanse.md` ved nytt script.
+
+### T220.22 `[ ]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
+
+**Mål:** Hvert uttrykk, dokument, register og faguttrykk i studien er forklart første gang det nevnes, slik at en leser uten kjennskap til prosjektet ikke stopper opp.
+
+**Bakgrunn:** Byggherren fant 2026-12-20 at «en fotoinstruks med ID fra søyleplanen» er første gang søyleplanen nevnes, uten at leseren får vite hva den er. Studien er ikke lest gjennom med dette for øye. Kontrollene har sett på tall, fakta, holdning og layout, og alle som har lest, har hatt repoet og kjent uttrykkene. Det samme gjelder trolig prosjektets egne navn på dokumenter og registre (søyleplanen, fotoinstruksen, arbeidsinstruksen, tømmerregisteret, bygningsmodellen), stedsnavn (dekkes av oppgaven om tegninger), bygningsfaglige ord (bolverk, kavlegulv, omfar, svill, landkar, laft, rabitzpuss) og forkortelser (EPD, A1–A3, R60, FDV, RIB).
+
+**Avklart med brukeren (2026-12-20):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, fra første til siste side, i leserekkefølge.
+- `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`.
+- Grunnlagsfilene i `prosjektering/ombruk/` bare for å finne ut hva et uttrykk betyr, når det skal forklares.
+
+**Fremgangsmåte:**
+
+1. En leser som bare får studien (teksten fra PDF-en, ikke repoet), leser den forfra og lister hvert uttrykk, dokument, sted og forkortelse den ikke forstår der det står, med side og setning. Den skal ikke kunne slå opp noe.
+2. For hvert funn: forklar uttrykket i teksten første gang det brukes (en bisetning eller en setning), bytt det med et ord leseren kjenner, eller ta det ut hvis leseren ikke trenger det. Prosjektets interne navn på dokumenter beskrives med hva de er og hva de brukes til.
+3. Sjekk at uttrykket brukes likt etterpå, og at samme ting ikke har to navn.
+4. Vurder en kort ordliste i vedlegg for de bygningsfaglige ordene, i tillegg til forklaringen i teksten.
+5. La leseren fra steg 1 lese på nytt, og bygg PDF.
+
+**Arbeidsdeling:** Sonnet er leseren uten kjennskap til prosjektet (steg 1 og 5). Opus retter teksten.
+
+**Kontroll:** Nivå 1, og kontrollen er selve metoden: den andre gjennomlesingen i steg 5 skal ikke finne uttrykk som ikke er forklart.
+
+**Stopp og spør:** Om studien skal ha ordliste i vedlegg.
+
+**Ferdig når:** En leser uten kjennskap til prosjektet finner ingen uforklarte uttrykk ved andre gjennomlesing, og hvert uttrykk har ett navn gjennom hele studien.
+
+**Estimat:** 30–45 min.
+
+**Kobling:** T220.17 (studien), T220.21 (tegninger og stedsnavn, som bør løses først eller samtidig, fordi tegningene forklarer stedsnavnene).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`.
 
 ---
