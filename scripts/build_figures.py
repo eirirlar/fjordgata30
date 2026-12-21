@@ -83,6 +83,11 @@ def jobs(no_underlay: bool):
         {"name": "avfall", "script": "scripts/ombruk_avfall_figurer.py", "args": [],
          "outputs": [Path("prosjektering/ombruk/avfall/figurer") / s for s in (
              "avfall_per_maaned", "avfall_behandling_sortering", "avfall_klimaregnskap")], "external": []},
+        {"name": "ombruk_tegninger", "script": "scripts/ombruk_tegninger.py", "args": [],
+         "outputs": [Path("prosjektering/ombruk/tegninger") / s for s in (
+             "kjeller_stedsnavn", "snitt_stedsnavn", "situasjonsplan", "plan_1_etasje", "plan_2_etasje",
+             "plan_3_etasje", "plan_4_etasje", "plan_5_etasje", "plan_2_etasje_planlagt")],
+         "external": [], "formats": (".png",)},
     ]
 
 
@@ -140,7 +145,7 @@ def main(argv=None) -> int:
         for j in all_jobs:
             print(f"{j['name']}: {j['script']} {' '.join(j['args'])}".rstrip())
             for o in j["outputs"]:
-                print(f"    -> {o}.svg / .png")
+                print(f"    -> {o}{' / '.join(j.get('formats', ('.svg', '.png')))}")
             for p, what, how in j["external"]:
                 print(f"    needs {what}: {show(p)} [{'ok' if present(p) else 'MISSING'}]")
                 if not present(p):
@@ -162,7 +167,8 @@ def main(argv=None) -> int:
             print(f"FAIL {j['name']} (exit {r.returncode})")
             failed.append(j["name"])
             continue
-        lost = [o for o in j["outputs"] if not (o.with_name(o.name + ".svg").exists() and o.with_name(o.name + ".png").exists())]
+        lost = [o for o in j["outputs"] if not all(o.with_name(o.name + ext).exists()
+                                                   for ext in j.get("formats", (".svg", ".png")))]
         if lost:
             print(f"FAIL {j['name']}: expected output not written: {[str(o) for o in lost]}")
             failed.append(j["name"])

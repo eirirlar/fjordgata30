@@ -162,9 +162,13 @@ fjordgata30/
 │   ├── build_figures.py       – lager alle figurer og tegninger fra scriptene (PNG/SVG, ikke i git), sjekker inndata og lenker
 │   ├── figure_io.py           – felles lagring av figurer, byte-identisk for samme inndata
 │   ├── stokker_bilder.py      – bilder av tømmerstokker til ombruk: kandidater, beskjæring, CSV, dublettliste, sletting av vurderte dubletter, Drive-ID-er for opplastede utsnitt og nye runder (`--from-nr`) (prosjektering/ombruk/)
+│   ├── drive_revisions.py     – revisjonshistorikken til et Google-regneark på Drive: lagrer revisjonene som CSV (fetch) og lister hvem som har endret hvilke celler (changes); lesetoken, krever tillatelse til Drive
 │   ├── stokker_klassifisering.py – klassifiserer de målte kjellerstokkene til ombruk og regner mengder for tømmeret i bygget (prosjektering/ombruk/stokker.csv og stokker.md)
 │   ├── franzefoss_fetch.py    – henter avfallsleveranser, transportoppdrag og Franzefoss sitt klimaregnskap fra kundeportalen (bare lesing, FRANZEFOSS_USER/FRANZEFOSS_PASS fra miljøet, --offline lager CSV-ene på nytt uten innlogging, --temp-dir for kladd)
 │   ├── ombruk_avfall_figurer.py – figurene over levert avfall per måned, behandling og sorteringsgrad, og klimaregnskapet fra Franzefoss (prosjektering/ombruk/avfall/figurer/)
+│   ├── ombruk_tegninger.py    – arkitektens tegninger med stedsnavn tegnet inn (snitt og kjellerplan) og beskårne planer til mulighetsstudien (prosjektering/ombruk/tegninger/); etikettene står i en tabell øverst i scriptet
+│   ├── ombruk_regneark.py     – lager ombruksregnearket (xlsx i leveranser/) fra CSV-ene i prosjektering/ombruk/: framside, materialliste etter NS 3451 med bilder, kjellerstokkene og kodeliste; kontrollerer inndataene og regner miljøeffekten fra klimagass/resultat.json. Standard er den eksterne utgaven, der henvisningene er oversatt til dokumenter etter ombruksregneark_kilder.csv; --internal lager utgaven med forkortelser og linjenumre til temp/
+│   ├── ombruk_regneark_kandidater.py – plukker kandidatbilder per NS 3451-kode fra bilderegistrene (--codes, --limit, standard 10 per kode) til vurdering før de føres i ombruksregneark_bilder.csv
 │   ├── ombruk_avfallsbilder.py – slår sammen klassifiseringen av avfallsbilder til prosjektering/ombruk/avfall/bilder.csv og lager tabellene i avfall/README.md (--check)
 │   ├── ombruk_inventar.py     – teller vinduer og dører (count) og regner fasadearealer og steinvolum (areas) til prosjektering/ombruk/inventar.md
 │   ├── ombruk_mengder.py      – mengdene til klimagassberegningen (prosjektering/ombruk/klimagass/mengder.csv) fra stokker, avfall, kjellergrunnlaget og mengder_inndata.json (--check)
@@ -366,6 +370,7 @@ uv run scripts/build_figures.py --check-links   # lenker i .md til figurer som i
 | `tannformer` | `kjeller_tannformer.py` | `beregninger/tannformer` | – |
 | `grunnvann` | `kjeller_grunnvann.py` | `beregninger/grunnvann` | Kartverkets tidevannsprognose (curl-kommandoen øverst i `prosjektering/kjeller/beregninger/beregninger.md`) |
 | `vanger_punktsky` | `kjeller_vanger_punktsky.py` | `beregninger/vanger_punktsky` | Punktskyen (E57) og IFC «eksisterende» fra Drive |
+| `ombruk_tegninger` | `ombruk_tegninger.py` | `prosjektering/ombruk/tegninger/`: snitt og kjellerplan med stedsnavn tegnet inn, og beskårne kopier av situasjonsplanen og planene for 1.–5. etasje (bare PNG, ikke i git) | Arkitektens tegninger i `tegninger/` (i git) |
 | `avfall` | `ombruk_avfall_figurer.py` | `prosjektering/ombruk/avfall/figurer/`: `avfall_per_maaned`, `avfall_behandling_sortering`, `avfall_klimaregnskap` (SVG i git, PNG ikke) | – |
 
 Filene fra Drive hentes som i [Kildegrunnlaget for kjelleren på en ny maskin](#kildegrunnlaget-for-kjelleren-på-en-ny-maskin). Punktskyen står kommentert ut i utvalget. Stiene står i scriptenes inndatafiler, og `--list` skriver dem ut.

@@ -9,7 +9,7 @@ Dato: 2026-12-20.
 **Kjelleren prosjekteres fortsatt.** Mengdene fra kjellergrunnlaget (`prosjektering/kjeller/`) gjelder grunnlaget slik det sto da tabellen sist ble laget:
 
 <!-- BEGIN:grunnlag -->
-Kjellergrunnlaget slik det sto 2026-12-20 20:40 (sist endrede kildefil: `prosjektering/kjeller/antakelser.md`). Kildefilene fra grunnlaget er listet i `CELLAR_SOURCES` i scriptet.
+Kjellergrunnlaget slik det sto 2026-12-20 22:37 (sist endrede kildefil: `prosjektering/kjeller/kilder.md`). Kildefilene fra grunnlaget er listet i `CELLAR_SOURCES` i scriptet.
 <!-- END:grunnlag -->
 
 Linja over skrives av scriptet. `--check` sier fra når en kildefil i grunnlaget er endret etter at tabellen ble laget, også når mengdene er de samme. Da må radene som bygger på tall i markdown-filer (lista under «Rader som bygger på tall i markdown-filer»), sjekkes mot kilden før scriptet kjøres på nytt. Tidspunktet er endringstiden til filene, så det kan bli feil etter at repoet er klonet eller sjekket ut på nytt.

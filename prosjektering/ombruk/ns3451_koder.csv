@@ -1,0 +1,236 @@
+﻿code,name
+211,Klargjøring av tomt
+212,Byggegrop
+213,Grunnforsterkning
+214,Støttekonstruksjoner
+215,Pelefundamentering
+216,Direkte fundamentering
+217,Drenering
+218,Utstyr og komplettering
+219,Andre deler av grunn og fundamenter
+221,Rammer
+222,Søyler
+223,Bjelker
+224,Avstivende konstruksjoner
+225,Brannbeskyttelse av bærende konstruksjoner
+226,Kledning og overflate
+228,Utstyr og komplettering
+229,Andre deler av bæresystem
+231,Bærende yttervegger
+232,Ikke-bærende yttervegger
+233,Glassfasader
+234,"Vinduer, dører, porter"
+235,Utvendig kledning og overflate
+236,Innvendig overflate
+237,Solavskjerming
+238,Utstyr og komplettering
+239,Andre deler av yttervegg
+241,Bærende innervegger
+242,Ikke-bærende innervegger
+243,"Systemvegger, glassfelt"
+244,"Vinduer, dører, foldevegger"
+245,Skjørt
+246,Kledning og overflate
+248,Utstyr og komplettering
+249,Andre deler av innervegg
+251,Frittbærende dekker
+252,Gulv på grunn
+253,"Oppfôret gulv, påstøp"
+254,Gulvsystemer
+255,Gulvoverflate
+256,Faste himlinger og overflatebehandling
+257,Systemhimlinger
+258,Utstyr og komplettering
+259,Andre deler av dekker
+261,Primærkonstruksjon
+262,Taktekking
+263,"Glasstak, overlys, takluker"
+264,Takoppbygg
+265,"Gesimser, takrenner og nedløp"
+266,Himling og innvendig overflate
+267,Prefabrikkerte takelementer
+268,Utstyr og komplettering
+269,Andre deler av yttertak
+271,Murte piper og ildsteder
+272,Monteringsferdige ildsteder
+273,Kjøkkeninnredning
+274,Innredning og garnityr for våtrom
+275,Skap og reoler
+276,"Sittebenker, stolrader, bord"
+277,Skilt og tavler
+278,Utstyr og komplettering
+279,Annet fast inventar
+281,Innvendige trapper
+282,Utvendige trapper
+283,Ramper
+284,Balkonger og verandaer
+285,Tribuner og amfier
+286,Baldakiner og skjermtak
+287,"Andre rekkverk, håndlister og fendere"
+288,Utstyr og komplettering
+289,"Andre trapper, balkonger m.m."
+299,Andre bygningsmessige deler
+311,Bunnledninger for sanitærinstallasjoner
+312,Ledningsnett for sanitærinstallasjoner
+314,Armaturer for sanitærinstallasjoner
+315,Utstyr for sanitærinstallasjoner
+316,Isolasjon av sanitærinstallasjoner
+319,Andre deler av sanitærinstallasjoner
+321,Bunnledninger for varmeinstallasjoner
+322,Ledningsnett for varmeinstallasjoner
+324,Armaturer for varmeinstallasjoner
+325,Utstyr for varmeinstallasjoner
+326,Isolasjon av varmeinstallasjoner
+329,Andre deler av varmeinstallasjoner
+331,Installasjon for manuell brannslokking med vann
+332,Installasjon for brannslokking med sprinkler
+333,Installasjon for brannslokking med vanntåke
+334,Installasjon for brannslokking med pulver
+335,Installasjon for brannslokking med inertgass
+339,Andre deler av brannslokking
+341,Installasjon til gass for bygningsdrift
+342,Installasjon til gass for virksomhet
+343,Installasjon til medisinske gasser
+345,Installasjon til trykkluft for virksomhet
+346,Installasjon til medisinsk trykkluft
+347,Vakuumsystemer
+349,Andre deler av gass og trykkluft
+351,Kjøleromsystemer
+352,Fryseromsystemer
+353,Kjølesystemer for virksomhet
+354,Kjølesystemer for produksjon
+355,Kuldesystemer for innendørs idrettsbaner
+359,Andre deler av prosesskjøling
+361,Kanalnett i grunnen for luftbehandling
+362,Kanalnett for luftbehandling
+364,Utstyr for luftfordeling
+365,Utstyr for luftbehandling
+366,Isolasjon av luftbehandling
+369,Annet utstyr for luftbehandling
+371,Ledningsnett i grunnen for komfortkjøling
+372,Ledningsnett for komfortkjøling
+374,Armaturer for komfortkjøling
+375,Utstyr for komfortkjøling
+376,Isolasjon av komfortkjøling
+379,Andre deler for komfortkjøling
+381,Systemer for rensing av forbruksvann
+382,Systemer for rensing av avløpsvann
+383,Systemer for rensing av vann til svømmebasseng
+386,Innendørs fontener og springvann
+389,Andre deler for vannbehandling
+399,Andre VVS-installasjoner
+411,Systemer for kabelføring
+412,Systemer for jording
+413,Systemer for lynvern
+414,Systemer for elkraftuttak
+419,Andre basisinstallasjoner for elkraft
+421,Fordelingssystemer
+422,Nettstasjoner
+429,Andre deler for høyspent forsyning
+431,System for elkraftinntak
+432,Systemer for hovedfordeling
+433,Elkraftfordeling til alminnelig forbruk
+434,Elkraftfordeling til driftstekniske installasjoner
+435,Elkraftfordeling til virksomhet
+439,Andre deler for lavspent forsyning
+442,Belysningsutstyr
+443,Nødlysutstyr
+449,Andre deler for lys
+452,Varmeovner
+453,Varmeelementer for innebygging
+454,Vannvarmere og elektrokjeler
+459,Annen elvarme
+461,Elkraftaggregater
+462,Avbruddsfri kraftforsyning
+463,Akkumulatoranlegg
+469,Andre deler for reservekraftforsyning
+499,Andre elkraftinstallasjoner
+511,Systemer for kabelføring
+512,Jording
+514,Inntakskabler for teleanlegg
+515,Telefordelinger
+519,Andre basisinstallasjoner tele og automatisering
+521,Kabling for IKT
+522,Nettutstyr
+523,Sentralutstyr
+524,Terminalutstyr
+529,Andre deler for integrert kommunikasjon
+532,Systemer for telefoni
+534,Systemer for porttelefoner
+535,Systemer for høyttalende hustelefoner
+536,Systemer for personsøkning
+539,Andre deler for telefoni og personsøkning
+542,Brannalarm
+543,"Adgangskontroll, innbrudds- og overfallsalarm"
+544,Pasientsignal
+545,Uranlegg og tidsregistrering
+549,Andre deler for alarm og signal
+552,Fellesantenner
+553,Internfjernsyn
+554,Lyddistribusjonsanlegg
+555,Lydanlegg
+556,Bilde og AV-systemer
+559,Andre deler for lyd og bilde
+562,Sentral driftskontroll og automatisering
+569,Andre deler for automatisering
+599,Andre tele og automatisering
+611,Prefabrikkerte rom
+612,Spesialrom
+614,Prefabrikkerte skjermrom
+619,Andre prefabrikkerte rom
+621,Heiser
+622,Rulletrapper
+623,Rullebånd
+624,Løfteplattformer
+625,Lastheiser
+626,Kraner
+627,Taljer
+628,Utstyr og komplettering person- og varetransport
+629,Andre person- og varetransport
+631,Rørpost
+632,Samlebånd
+639,Andre transportanlegg for småvarer
+641,Sceneteknisk utstyr for lyd
+642,Sceneteknisk utstyr for lys
+643,Sceneteknisk utstyr for bilde
+644,Sceneteknisk utstyr for mekanikk
+649,Andre scenetekniske installasjoner
+651,Avfallssug
+652,Støvsugeranlegg
+659,Andre avfall og støvsugingsanlegg
+661,Fastmontert spesialutrustning
+662,Løs spesialutrustning
+669,Andre spesialutrustning
+699,Andre tekniske installasjoner
+711,Bearbeidet terreng
+712,Støttemurer
+713,Støyvoller og støyskjermer
+714,Andre terrengarbeider
+721,Brukonstruksjoner
+722,Trapper i terreng
+723,Tribuner i terreng
+724,Andre utendørs konstruksjoner
+731,Utendørs vannforsyning
+732,Utendørs avløp
+733,Utendørs overvann
+734,Utendørs fjernvarme
+735,Utendørs kuldeanlegg
+736,Utendørs luftbehandling
+737,Andre utendørs VVS
+741,Utendørs høyspent
+742,Utendørs lavspent
+743,Utendørs belysning
+744,Andre utendørs elkraft
+751,Utendørs tele og automatisering
+761,Veger
+762,Plasser
+763,Parkeringsanlegg
+769,Andre veger og plasser
+771,Parker
+772,Hager
+779,Andre park og hage
+781,Utendørs vann og avløpsnett
+782,Utendørs elkraftnett
+783,Utendørs tele- og datanett
+789,Andre utendørs infrastruktur
+799,Andre utendørs anlegg

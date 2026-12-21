@@ -1,0 +1,134 @@
+﻿source,value,ns3451_code,ns3451_name,note
+tommerregister,laftvegg,231,Bærende yttervegger,2023-rapporten fører laftede tømmervegger under 231 (bærende yttervegger); innvendige laftvegger kan være 241
+tommerregister,bindingsverk,231,Bærende yttervegger,"usikker: 2023-rapporten nevner bindingsverk på østre langvegg i tilstandsteksten under 223; veggen er bærende yttervegg, derfor 231"
+tommerregister,takbjelke/ås,261,Primærkonstruksjon,usikker: takbjelker og åser hører til primærkonstruksjon i tak (261); takbjelker over loftsetasje kan være 223
+tommerregister,gulvbjelke,223,Bjelker,"bjelker i etasjeskiller, som 2023-rapporten fører under 223"
+tommerregister,drager,223,Bjelker,2023-rapporten fører dragere under 223 (bjelker); stolper/søyler under dragere er 222
+tommerregister,skråstag,224,Avstivende konstruksjoner,usikker: avstivende konstruksjon (224); 2023-rapporten har ikke egen post
+tommerregister,bjelkeende,223,Bjelker,"usikker: bjelkeender fra bjelkelag; ligger de løse eller på mur, er de i praksis tømmer uten bygningsdel"
+tommerregister,bjelke,223,Bjelker,usikker: bjelke uten oppgitt plassering; kan være takbjelke (261)
+tommerregister,stolpe,222,Søyler,søyler og stolper i bæresystemet (2023-rapporten: 222)
+tommerregister,påle,215,Pelefundamentering,usikker: påler under brygga; 2023-rapporten fører betongfundament under 215/216 og søyler under brygga under 222
+tommerregister,bord/planke,255,Gulvoverflate,usikker: gulvbord er gulvoverflate (255); løse bord og planker er materialer uten bygningsdel
+tommerregister,bordport,234,"Vinduer, dører, porter","porter hører til 234 (vinduer, dører, porter)"
+tommerregister,haug/stabel,,,løse haugar og stabler er ikke bygningsdel; hører til arket for stokker eller til materiallager
+tommerregister,stokk,,,"stokk uten oppgitt funksjon: ikke bygningsdel før plasseringen er kjent (laftvegg 231, grunnmur 216 eller løs stokk)"
+tommerregister,annet,,,ikke klassifisert
+avfall_tema,tømmer,223,Bjelker,"usikker: temaet sier bare tømmer; kan være bjelke (223), stolpe (222) eller laftvegg (231)"
+avfall_tema,bygningsdel,,,temaet sier ikke hvilken bygningsdel; kode avgjøres av bildets tagger i scores_ram.csv
+avfall_tema,avdekking,,,"avdekking er en arbeidsoperasjon, ikke en bygningsdel"
+avfall_tema,sortering,,,"sortering er en arbeidsoperasjon, ikke en bygningsdel"
+avfall_tema,ombruk,,,"tema for materialer lagt til side, ikke en bygningsdel"
+avfall_tema,måling,,,"måling er en arbeidsoperasjon, ikke en bygningsdel"
+avfall_tema,ingen,,,ingen tema
+ram_tag,floor,255,Gulvoverflate,usikker: gulv kan også være 251 (frittbærende dekke) eller 253 (oppfôret gulv); taggen viser bare overflaten
+ram_tag,wood floor,255,Gulvoverflate,
+ram_tag,hardwood floor,255,Gulvoverflate,
+ram_tag,kitchen floor,255,Gulvoverflate,
+ram_tag,carpet,255,Gulvoverflate,usikker: teppe er løst tilbehør; kan være gulvoverflate
+ram_tag,plank,255,Gulvoverflate,"usikker: planke kan være gulvbord (255), løst bord eller lekt; tagg alene avgjør ikke"
+ram_tag,ceiling,256,Faste himlinger og overflatebehandling,"usikker: himling i innredede rom (256); i åpne etasjer er ""ceiling"" ofte undersiden av bjelkelaget (223)"
+ram_tag,beam,223,Bjelker,usikker: bjelke; kan være takbjelke (261) eller drager (223)
+ram_tag,pillar,222,Søyler,
+ram_tag,stilt,222,Søyler,usikker: påler eller stolper under brygga kan være 215 eller 222
+ram_tag,pole,222,Søyler,usikker: stolpe; kan også være påle (215) eller mast
+ram_tag,log,,,stokk uten oppgitt plassering; tømmerregisteret og stokkarket dekker den; kan være laftvegg (231)
+ram_tag,log cabin,231,Bærende yttervegger,"usikker: tømmervegger, laftet; vises ofte som helhetsbilde av bygget"
+ram_tag,wood wall,231,Bærende yttervegger,usikker: tømmervegg; kan være innvendig (241/242) eller panel (236)
+ram_tag,wall,231,Bærende yttervegger,"usikker: vegg uten materiale; kan være 231, 241 eller 242"
+ram_tag,tile wall,236,Innvendig overflate,usikker: fliser på vegg: innvendig overflate
+ram_tag,doorway,244,"Vinduer, dører, foldevegger",usikker: åpning uten dørblad; ytterdør er 234
+ram_tag,door,244,"Vinduer, dører, foldevegger",usikker: innerdører 244; ytterdører og porter 234
+ram_tag,barn door,234,"Vinduer, dører, porter",port
+ram_tag,garage door,234,"Vinduer, dører, porter",port
+ram_tag,screen door,234,"Vinduer, dører, porter",usikker: kan være innerdør
+ram_tag,glass door,234,"Vinduer, dører, porter",usikker: kan være innerdør (244)
+ram_tag,bathroom door,244,"Vinduer, dører, foldevegger",
+ram_tag,door handle,244,"Vinduer, dører, foldevegger",beslag på dør
+ram_tag,hinge,244,"Vinduer, dører, foldevegger",usikker: hengsel på dør eller port; kan være 234
+ram_tag,latch,244,"Vinduer, dører, foldevegger",usikker: lås eller sprinkel på dør eller port; kan være 234
+ram_tag,window,234,"Vinduer, dører, porter",
+ram_tag,window frame,234,"Vinduer, dører, porter",
+ram_tag,window sill,234,"Vinduer, dører, porter",usikker: vinduskarm; kan være innvendig overflate
+ram_tag,kitchen window,234,"Vinduer, dører, porter",
+ram_tag,skylight,263,"Glasstak, overlys, takluker",takvindu/overlys
+ram_tag,stair,281,Innvendige trapper,usikker: trapp; utvendig trapp er 282
+ram_tag,stairs,281,Innvendige trapper,usikker: trapp; utvendig trapp er 282
+ram_tag,stairwell,281,Innvendige trapper,usikker: trappeløp i trapperom
+ram_tag,balustrade,287,"Andre rekkverk, håndlister og fendere",rekkverk
+ram_tag,rail,287,"Andre rekkverk, håndlister og fendere",usikker: rekkverk eller håndløper; kan også være jernbaneskinne
+ram_tag,ramp,283,Ramper,
+ram_tag,roof,262,Taktekking,"usikker: tak; takkonstruksjonen er 261, tekkingen 262"
+ram_tag,siding,235,Utvendig kledning og overflate,utvendig kledning
+ram_tag,foundation,216,Direkte fundamentering,fundament; 2023-rapporten fører betong og gråsteinsmur under 216
+ram_tag,stone,216,Direkte fundamentering,"usikker: stein kan være gråsteinsmur i kjeller (216), støttemur eller løse steiner"
+ram_tag,concrete,216,Direkte fundamentering,usikker: betong; kan være dekke (251) eller gulv på grunn (252)
+ram_tag,pipe,312,Ledningsnett for sanitærinstallasjoner,"usikker: rør; kan være sanitær (312), varme (322) eller avløp"
+ram_tag,water pipe,312,Ledningsnett for sanitærinstallasjoner,
+ram_tag,drain,312,Ledningsnett for sanitærinstallasjoner,usikker: sluk; kan være drenering (217)
+ram_tag,sink,314,Armaturer for sanitærinstallasjoner,
+ram_tag,kitchen sink,314,Armaturer for sanitærinstallasjoner,
+ram_tag,bathroom sink,314,Armaturer for sanitærinstallasjoner,
+ram_tag,faucet,314,Armaturer for sanitærinstallasjoner,
+ram_tag,toilet bowl,314,Armaturer for sanitærinstallasjoner,
+ram_tag,toilet seat,314,Armaturer for sanitærinstallasjoner,
+ram_tag,shower,274,Innredning og garnityr for våtrom,usikker: dusj; innredning for våtrom (274) eller armatur (314)
+ram_tag,bathroom accessory,274,Innredning og garnityr for våtrom,
+ram_tag,towel bar,274,Innredning og garnityr for våtrom,
+ram_tag,kitchen,273,Kjøkkeninnredning,usikker: kjøkken som rom; innredningen er 273
+ram_tag,kitchen counter,273,Kjøkkeninnredning,
+ram_tag,counter top,273,Kjøkkeninnredning,
+ram_tag,kitchen island,273,Kjøkkeninnredning,
+ram_tag,exhaust hood,273,Kjøkkeninnredning,usikker: kjøkkenhette; kan være 365
+ram_tag,closet,275,Skap og reoler,
+ram_tag,cabinet,275,Skap og reoler,
+ram_tag,shelf,275,Skap og reoler,
+ram_tag,shelve,275,Skap og reoler,
+ram_tag,bookshelf,275,Skap og reoler,
+ram_tag,pantry,275,Skap og reoler,
+ram_tag,drawer,275,Skap og reoler,
+ram_tag,bureau,275,Skap og reoler,usikker: kommode; løst møbel
+ram_tag,locker,275,Skap og reoler,
+ram_tag,chair,276,"Sittebenker, stolrader, bord","usikker: løst møbel, ikke fast inventar"
+ram_tag,stool,276,"Sittebenker, stolrader, bord","usikker: løst møbel; ""stool"" kan også være avlang kasse"
+ram_tag,table,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,swivel chair,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,office chair,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,armchair,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,dinning table,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,computer desk,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,office desk,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,kitchen table,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,bar stool,276,"Sittebenker, stolrader, bord",usikker: løst møbel
+ram_tag,sign,277,Skilt og tavler,
+ram_tag,bulletin board,277,Skilt og tavler,oppslagstavle
+ram_tag,lamp,442,Belysningsutstyr,usikker: løs lampe eller armatur
+ram_tag,wall lamp,442,Belysningsutstyr,
+ram_tag,light,442,Belysningsutstyr,"usikker: kan være lys som motiv, ikke armatur"
+ram_tag,light fixture,442,Belysningsutstyr,
+ram_tag,chandelier,442,Belysningsutstyr,
+ram_tag,electric outlet,433,Elkraftfordeling til alminnelig forbruk,stikkontakt
+ram_tag,plug,433,Elkraftfordeling til alminnelig forbruk,usikker: støpsel eller stikk
+ram_tag,switch,433,Elkraftfordeling til alminnelig forbruk,
+ram_tag,light switch,433,Elkraftfordeling til alminnelig forbruk,
+ram_tag,socket,433,Elkraftfordeling til alminnelig forbruk,usikker: kan være pluggholder eller annen sokkel
+ram_tag,cable,411,Systemer for kabelføring,kabelføring
+ram_tag,wire,411,Systemer for kabelføring,usikker: ledning eller wire
+ram_tag,radiator,325,Utstyr for varmeinstallasjoner,"usikker: radiator (vannbåren, 325) eller elektrisk ovn (452)"
+ram_tag,heater,452,Varmeovner,usikker: varmeovn
+ram_tag,water heater,454,Vannvarmere og elektrokjeler,vannvarmer
+ram_tag,boiler,454,Vannvarmere og elektrokjeler,usikker: kjel; kan være 325
+ram_tag,vent,364,Utstyr for luftfordeling,usikker: ventil eller rist
+ram_tag,ceiling fan,365,Utstyr for luftbehandling,usikker: takvifte eller ventilasjonsvifte
+ram_tag,fan,365,Utstyr for luftbehandling,usikker: vifte
+ram_tag,mechanical fan,365,Utstyr for luftbehandling,usikker: vifte
+ram_tag,air conditioner,365,Utstyr for luftbehandling,usikker: kan være 375
+ram_tag,extinguisher,331,Installasjon for manuell brannslokking med vann,"usikker: brannslokker eller brannslangeskap; slokker er håndapparat, ikke installasjon (339)"
+ram_tag,blind,237,Solavskjerming,usikker: persienne; solavskjerming
+ram_tag,stove,271,Murte piper og ildsteder,"usikker: ovn eller ildsted (271/272), kan også være komfyr (løst)"
+ram_tag,brick,219,Andre deler av grunn og fundamenter,"usikker: tegl; kan være tegl i fyllmasse (219), murt pipe (271) eller teglbrønn (799)"
+ram_tag,plywood,242,Ikke-bærende innervegger,usikker: kryssfiner/OSB i lettvegger og boder; kan også være gulv- eller himlingsplate
+ram_tag,storage room,242,Ikke-bærende innervegger,usikker: rom med boder; viser lettvegger bare indirekte
+ram_tag,electronic,499,Andre elkraftinstallasjoner,usikker: elektronisk utstyr; kan være løsøre
+ram_tag,chain,627,Taljer,"usikker: kjetting; heisehjul med kjetting, kan være annet"
+ram_tag,wheel,627,Taljer,"usikker: hjul; heisehjul, kan være vogn eller annet"

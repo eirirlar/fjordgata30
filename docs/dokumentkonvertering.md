@@ -86,3 +86,10 @@ uv run python scripts/build_kodeworks_pdf.py stotte/2026-11-30_bya_sluttrapport.
 - Finnes lenken etter en avbrutt bygging, fjernes den neste gang scriptet kjøres. Fjern den aldri for hånd med en rekursiv kommando (`rm -rf`, `rmdir /s`). Den følger lenken og sletter prosjektfilene. Bruk `rmdir tmp\fjordgata30` i cmd (uten `/s`) eller `unlink` på Linux.
 - Kilden skrives etter malveiledningen `kodeworks/docs/deliverable/visualprofile/document/README.md`: frontmatter med `title`, `subtitle`, `date` (`YYYY-MM-DD`), `company: KodeWorks Eiendom AS`, `contact` og `lang: nb`. Ukjente felt stopper byggingen. Kapitler er `##`, underkapitler `###`. Faktalinjer står i `::: {.facts}`. Bilder i pipe-tabeller med `../bilder/...`. Malen har ikke kursiv (`*tekst*` blir halvfet), og rå HTML/LaTeX støttes ikke.
 - Mangler i malen løses ikke lokalt, men meldes som forslag til den felles malen i kodeworks-repoet.
+- **Begrensninger funnet ved prøving 2026-12-20** (mulighetsstudien for ombruk, 71 sider):
+  - **Smal tekstkolonne.** Tabeller med mange kolonner får like brede kolonner, høye rader og orddeling. Hold tabeller på fire–fem kolonner, slå sammen kolonner, eller bruk punktliste.
+  - **Lange ord uten mellomrom brytes ikke.** En egen kolonne med EPD-numre gikk inn i nabokolonnen og ble uleselig. Sett slike koder i samme celle som teksten de hører til.
+  - **Bildehøyden har et tak på ca. 8,6 cm.** Stående tegninger krympes til de ikke kan leses. Legg planer og snitt liggende, og beskjær til tegningsfeltet. Etiketter som skal leses i PDF-en, må være store i bildet (se `scripts/ombruk_tegninger.py`).
+  - **Et avsnitt som starter med tall og punktum,** som «3. etasje er …», blir en nummerert liste. Skriv «Tredje etasje».
+  - **Sideskift styres ikke fra kilden.** Overskrifter kan bli stående alene nederst på en side, og en bilderad som ikke får plass, gir en halvtom side. Flytt bildet eller teksten i kilden.
+  - **Kontroller layouten i bilder av sidene,** ikke i PDF-en direkte: `pdftoppm -r 60 -png <pdf> <mappe>/s`, og `-r 110 -f N -l N` for nærbilde. `pdftotext` trenger `-enc UTF-8` på Windows, ellers blir æ, ø og å ødelagt.

@@ -138,6 +138,8 @@ Lange resultater skrives til `temp/<oppgave>/`, og agenten svarer bare med stien
 
 **Ikke be en agent vente til et klokkeslett.** Den lager da gjerne et ventescript. 2026-12-19 stoppet ikke et slikt script ved midnatt, og arbeidet sto stille i elleve timer. Skal to agenter ikke kjøre det samme samtidig, startes de etter hverandre, eller den ene får beskjed om å la være og melde fra. Bestillingen sier «ingen ventescript eller `sleep`».
 
+**En agent retter ikke fakta på egen hånd.** Finner den at en tegning, et bilde eller en tekst sier noe annet enn prosjektets kilder eller det brukeren har sagt, melder den avviket og lar faktum stå. Hovedsesjonen ser i kilden før påstanden tas videre. 2026-12-20 endret en agent nabobygget fra Fjordgata 28 til «28B» etter en etikett på situasjonsplanen, og hovedsesjonen meldte det til brukeren som en rettet feil. Bestillingen sier «meld avvik mot kildene, ikke rett dem».
+
 **Si hvilke filer agenten ikke skal røre,** også filer fra brukerens arbeid i andre samtaler. En henvisning som «der grunnlaget har ønskene til …» er ikke presis nok. 2026-12-19 skrev en agent i et notat fra en annen samtale fordi bestillingen ikke unntok det.
 
 ## Trinn 4: Kontroll
@@ -156,12 +158,14 @@ Kontrollen starter når skrivingen er ferdig. Filene endres ikke mens den pågå
 | Type arbeid | `reviewer` vurderer som | `checker` sjekker hver sin del |
 |---|---|---|
 | Konstruksjon og grunn | RIB eller geotekniker: metode, forutsetninger, konklusjon | Tall mot inndata og notater. Følgefeil i andre filer |
-| Rapport til tilskuddsgiver | Saksbehandler hos mottakeren | Tall mot regnskapet. Påstander mot kildene. Ved PDF: layout og manglende innhold |
+| Rapport til tilskuddsgiver | En leser på vår side: en erfaren prosjektleder som kjenner arbeidet. Viser rapporten alt som er gjort, står vurderingene som fagfolkenes, og er det stoff som bare gir mottakeren spørsmål? Ikke en kritisk saksbehandler (se under) | Tall mot regnskapet og grunnlaget. Utsagn om myndigheter og rådgivere mot kildene. En leser som bare får teksten fra PDF-en, uten repoet, lister alt som ikke er forklart der det står. Ved PDF: layout og manglende innhold |
 | Brev til myndighet | Mottakeren, med juridisk blikk | Sitater mot lagret lovtekst. Datoer og saksnumre |
 | Anbud og arbeidsbeskrivelse | Entreprenøren som skal prise eller bygge | Mengder mot beregningene. Tegninger mot teksten |
 | Script | Utvikler: logikk og risiko for tap av data | Tester og grensetilfeller. Dokumentasjon mot kode |
 
 Er det to fag som begge er avgjørende, for eksempel RIB og entreprenør, kan oppgaven bestille to `reviewer`-agenter. Det skal begrunnes i oppgaven.
+
+**Rapporter til tilskuddsgivere kontrolleres ikke av en kritisk saksbehandler-rolle.** I mulighetsstudien for ombruk (2026-12-20) ble funnene fra en slik rolle tatt inn i teksten som forbehold, og brukeren forkastet rapporten som «et støtteverktøy for en Enova-ansatt som skal skyte i filler rapporten». Det en kritisk saksbehandler ville spurt om, er nyttig, men det går til brukeren i chatten og til oppgaven om sluttrapporten, ikke inn i leveransen. Beskrivelser av arbeid ut over det kildene ordrett sier, strykes ikke i kontrollen. De samles i en liste brukeren kan bekrefte eller tone ned. Se `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`.
 
 ### Gjennomføring
 

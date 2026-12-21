@@ -1,0 +1,20 @@
+﻿field,value,source
+Navn,Fjordgata 30 – ombrukskartlegging,ST:15; ST:19
+Tidligere bruk,"Fiskehandel og saltlager, kontorer, selskapslokaler og lager, og til sist kontor, butikker og minilager. 1. etasje var leid ut til butikker og kontor fram til 2025.",ST:66; ST:90
+Kommune,Trondheim,ST:19; MAT:5
+Gårdsnummer,401,RT:26; MAT:11
+Bruksnummer,149,RT:26; MAT:11
+Kartlegging utført av (firma),KodeWorks Eiendom AS (org.nr. 920 478 506),ST:18
+Ombrukskartlegger,"Prosjektledelsen (KodeWorks Eiendom AS), med prosjekteringsgruppelederen (HRP AS) og koordinatoren (KMTE AS), som kartla de ombrukbare bygningsdelene i bygget på befaringer med en rådgiver for ombrukskartlegging",ST:33; ST:194–196; ST:200
+Kvalitetssikrer,"Prosjekteringsgruppelederen fra HRP AS, som også er prosjektets kulturminneansvarlige: seniorrådgiver kulturminner og antikvarisk rehabilitering, utdannet tømrer med etterutdannelse i praktisk bygningsvern, restaureringshåndverker og tømrer 1991–2012, med kjernekompetanse i tradisjonelle konstruksjoner i tre. Koordinatoren fra KMTE AS grovsorterte, og prosjekteringsgruppelederen kvalitetssikret sorteringen og bidro selv til den. Prosjekteringsgruppelederen har gått gjennom alle radene i tømmerregisteret.",BH; ST:195; CV
+Kulturminnemyndighetens medvirkning,"Byantikvaren i Trondheim har fulgt arbeidet gjennom møter og befaringer. Sammen med prosjektet har de sett på stokkene og drøftet mulighetene for gjenbruk, hva som skal tas vare på i bygget, og hva som er antikvarisk viktig og praktisk brukbart. De ga skriftlige føringer for håndteringen av tømmeret, sa at stokkene kunne kappes i rette lengder, slik at de faktisk blir brukt igjen, og bekreftet på befaring 01.10.2026 at føringene for det skadde tømmeret var fulgt.",ST:140; ST:784; BYA; BH
+Rapportdato/Rev. dato,Utkast,
+Bilde,,
+Situasjonskart,prosjektering/ombruk/tegninger/situasjonsplan.png,ST:72
+Byggeår,"1857, påbygd med to etasjer i 1904",ST:31; ST:66
+"Byggets areal, m2","Ca. 3 456 m² bruttoareal: seks plan med samme grunnflate, ca. 576 m², målt ut til ytterveggene. Bruksareal ca. 2 655 m² uten krypkjelleren.",ST:74; ST:96–97
+Antall etasjer,5 etasjer og kjelleretasje (seks plan),ST:66; ST:74
+"Tidligere rehabiliteringer, år","1904: påbygd med to etasjer i bindingsverk. 1980-tallet: betongfundamenter, stål og limtre i kjelleretasjen og 1. etasje, og betongvanger under krypkjelleren fra 1983. 1994: støpte pilarer under brygga (antatt). 1989: takduk. Vinduer skiftet til ulike tider (1977, 1988, 2010, 2016 på noen). Store partier av tømmerveggene er tatt ut og erstattet med reisverk etter lekkasjer, årstall ukjent.",ST:66; ST:88; ST:154; OR23:23–27; INV:56–57; INV:87
+Bæresystem,"Laftet tømmer fra kjelleretasjen til og med 3. etasje, bindingsverk i 4. og 5. etasje. Søyler og dragere av tømmer, bjelkelag av rundtømmer. I kjelleretasjen og 1. etasje også stål og limtre fra 1980-tallet. Kjelleretasjen er delt av en tørrmur av skifer (landkaret). Under krypkjelleren står bygget på betongsøyler og tømmerstolper på betongvanger fra 1983.",ST:66; ST:74; ST:80; ST:86; ST:88
+Oppvarmingskilde(r),"Elektrisk, med panelovner. Bygget får vannbåren varme etter ombyggingen.",EK:35–36; INV:109; ST:429
+Beskrivelse,"Fjordgata 30 er en kjøpmannsbrygge av laftet tømmer fra 1857, påbygd med to etasjer i bindingsverk i 1904. Bygget står på tvers av Fjordgata, med sørgavlen mot gata og nordgavlen mot kanalen, og langveggene inntil Fjordgata 32 i vest og Fjordgata 28 i øst. Det har seks plan med samme grunnflate, ca. 576 m²: kjelleretasjen og 1.–5. etasje. Kjelleretasjen er delt av en tørrmur av skifer. Innenfor muren ligger kjelleren, og mot kanalen en krypkjeller over stolper og betongsøyler. Bygget har antikvarisk verdi klasse B, er bevaringsregulert og står på automatisk fredet bygrunn. Det rehabiliteres til minilager med kontor og næring i 1. etasje (rammetillatelse 17.12.2026). Konstruksjonen er avdekket i kjelleretasjen og 1.–2. etasje i 2026. Studien anbefaler at 3.–5. etasje plukkes ned og settes opp igjen med det uskadde tømmeret og gulvbordene.",ST:66; ST:70; ST:74; ST:80; ST:86; ST:104; ST:58

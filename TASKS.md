@@ -152,7 +152,8 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T197.95 [ ]` Tolkning av trykksonderingen: konusfaktor og anisotropi fra publiserte kilder
   - `T197.96 [ ]` Virker pelene som forutsatt? Egen elementberegning med styrkereduksjon
   - `T197.97 [ ]` Natursteinsmuren: hvor mye forskyvning og rotasjon den tåler
-  - `T197.98 [ ]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
+  - `T197.98 [x]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
+  - `T197.99 [ ]` Eldre grunnundersøkelser og offentlige kart nær tomta (krever byggherrens ja)
 - `T198 [~]` Økonomidelen av sluttrapportene – kritisk gjennomgang av kostnadene mot hver støtteordning
 - `T204 [~]` Oversikt over bildene av tømmerstokker, som grunnlag for klassifisering til ombruk
 - `T207 [x]` Lovtekster om tiltaksklasser, ansvarsrett og uavhengig kontroll, og oversikt over kontrollen i prosjektet
@@ -209,8 +210,9 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T220.18 [~]` Deling av funn med Byantikvaren og ombruksaktører
   - `T220.19 [~]` Sluttrapport i Enovas portal: sammendrag, regnskap og studie
   - `T220.20 [x]` 3.–5. etasje: reparasjon på stedet mot nedplukking og reetablering
-  - `T220.21 [ ]` Studien: tegninger av bygget og forklaring av stedsnavnene
-  - `T220.22 [ ]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
+  - `T220.21 [~]` Studien: tegninger av bygget og forklaring av stedsnavnene
+  - `T220.22 [~]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
+  - `T220.23 [~]` Ombruksregneark per bygningsdel etter oppsettet HRP bruker (NS 3451)
 
 ## Nye oppgaver
 
@@ -2824,6 +2826,8 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 - Sende søknaden om unntak fra kravet om radonsperre gjennom ansvarlig søker; svaret må foreligge før plata støpes.
 - Skaffe standardene med nasjonalt tillegg.
 - Klarsignal til målingene, og bestilling av armeringsskanning, kjerneprøver, vibrasjonsfagperson og landmåler.
+- Utvide laboratoriebestillingen med konsistensgrenser, og med ødometerforsøk også ved kanten og muren (merknad 2026-12-20 på oppgaven om trykksonderingen). Arbeidsbeskrivelsen for målinger og prøver er ikke rettet.
+- Ja eller nei til oppslag som sender tomtas beliggenhet til eksterne tjenester (oppgaven om eldre grunnundersøkelser og offentlige kart nær tomta).
 
 ---
 
@@ -5446,7 +5450,7 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Løses av:** Kristian har dialogen med NTNU (2026-12-04). Alternativer: Geofield, Multiconsult eller Rambøll.
 
-**Krever andre (S39):** selve sonderingen må utføres med borerigg og tolkes av en geotekniker. Prosjektet kan ikke måle leirstyrken selv, og det er den som avgjør den globale stabiliteten og setningene (`notat_glidning.md`, `notat_baereevne.md`).
+**Krever andre (S39):** selve sonderingen må utføres med borerigg og tolkes av en geotekniker. Prosjektet kan ikke måle leirstyrken selv, og det er den som avgjør den globale stabiliteten og setningene (`notat_glidning.md`, `notat_baereevne.md`). *(Erstattet 2026-12-20 av byggherrens svar S48 under: borerigg og laboratorium bestilles, og tolkningen gjør prosjektet selv.)*
 
 **Status:** under arbeid. Kristian har ballen (2026-12-04). Begrunnelsen er formidlet til ham.
 
@@ -5457,9 +5461,9 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 - **Totalsondering til fast grunn eller berg,** for pelelengden.
 - Beslutningstabellene for hva hvert utfall betyr, står i de to notatene. De øvrige målingene (slammet foran kanten, fri høyde, vibrasjonsgrenser, kjerneprøver og armering i vangene) har egen deloppgave.
 
-**Kobling:** Bygger på T197.11 og T197.40. Leverer til setningsvurderingen, T197.23 og T197.29. Henger sammen med T197.15 (geotekniker og kontrollkrav).
+**Kobling:** Bygger på T197.11 og T197.40. Leverer til setningsvurderingen, T197.23 og T197.29. Henger sammen med T197.15 (geotekniker og kontrollkrav), T197.95 (konusfaktor og anisotropi), T197.98 (spørsmålene om grunnen), T197.99 (eldre grunnundersøkelser og offentlige kart).
 
-**Berørte filer:** `notat_baereevne.md`, `antakelser.md` (AN72)
+**Berørte filer:** `notat_baereevne.md`, `antakelser.md` (AN72), `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`
 
 
 **Merknad 2026-12-11 (fundamentene mot kanalen):** et punkt ved en av vangene i landkaret, mellom muren og kanalen, vil vise om grunnen der er like god som RIBs parametre (minst ca. 33° og noe attraksjon). Da kan plata i landkaret byttes mot en utvidelse av vangene på 0,7–1,0 m (ca. 30 m³ mot ca. 44 m³). Det gir også dybden på fyllet ved kanalkanten, som avgjør hvor dyp kantbjelken må være (`notat_fundamenter_kanal.md`). Det bør tas med når punktene for sonderingen avtales. Det er ikke formidlet til Kristian eller NTNU ennå. Det er ikke et krav for å bygge plata.
@@ -5469,6 +5473,8 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 **Merknad 2026-12-20 (etter omregningen av global stabilitet):** Hele kjellerkonseptet er betinget av sonderingen, og den bør gjøres før mer detaljprosjektering. Grensene resultatet leses mot, står i `prosjektering/kjeller/notat_glidning.md` (toppen og «Hva trykksonderingen låser»): én grense for kar på peler, én for pelene ved kanalkanten alene, og under den laveste holder ingen av veiene. Grensene gjelder aktiv skjærstyrke med anslåtte faktorer for anisotropi. Faktorene og konusfaktoren måles enten på prøver eller hentes fra publiserte norske anbefalinger (egen deloppgave; kontrollplanen for geoteknikk, avsnitt 3.3, KG1–KG3). Viser sonderingen sprøbruddmateriale, kreves utredning av områdestabiliteten.
 
 **Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Det som bestilles, er utstyr og laboratorium: sondering til ca. 25–30 m, prøver opp, omrørt styrke og ødometerforsøk, og helst forsøk som gir styrken i direkte og passiv skjær. Tolkningen gjør prosjektet selv. Elementberegningen som viser om pelene virker slik beregningen forutsetter, og om natursteinsmuren og fugen ved trapperommet tåler bevegelsen, gjør prosjektet også selv (egen deloppgave; KG2, stoppunkt før peling). Hva prosjektet faktisk lurer på, står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
+
+**Merknad 2026-12-20 (laboratorieprogrammet etter gjennomgangen av spørsmålene om grunnen):** korrelasjonene for konusfaktoren (K203, K204) og anbefalingen for forholdet mellom aktiv, direkte og passiv skjær (K202) krever plastisitetsindeks, forbelastning og sensitivitet fra prøvene. Bestillingen har sensitivitet, men ikke konsistensgrensene, og ødometerforsøk bare ved trapperommet. Laboratorieprogrammet utvides med: (1) rutineundersøkelser med konsistensgrenser (flytegrense, utrullingsgrense, plastisitetsindeks), vanninnhold og densitet på prøveseriene ved kanten og ved muren, (2) ødometerforsøk for forbelastningen også på prøveseriene ved kanten og ved muren, (3) ødometer- og treaksforsøk i minst to nivåer, og prøver av god kvalitet (NVEs prosedyre, K203 trinn 4). Viser prøvene sprøbruddmateriale eller kvikkleire, opprettes en egen oppgave for utredning av områdestabiliteten (K169, kontrollplanen for geoteknikk KG1). Arbeidsbeskrivelsen for målinger og prøver (`leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`, «Data fra sondering og laboratorium») må få det samme, og er ikke rettet. Oppgaven nevner heller ikke forbelastningen ellers, selv om spørsmål 4 i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` spør om den.
 
 ---
 
@@ -8230,13 +8236,24 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Stopp og spør:** kilder som koster penger, kjøpes ikke. De listes.
 
-**Ferdig når:** faktorene har nedlastet kilde, AN196–AN198 er oppdatert, og grensene er regnet om.
+**Ferdig når:** faktorene har nedlastet kilde, AN196–AN198 er oppdatert, og grensene er regnet om, og valget sier hvilke prøvedata (plastisitetsindeks, forbelastning, sensitivitet) det forutsetter, og hva som brukes før de foreligger.
 
 **Estimat:** 45–60 min pluss kontroll.
 
-**Kobling:** T197.84 (global stabilitet), T197.45 (trykksonderingen), T197.88 (standardene).
+**Kobling:** T197.84 (global stabilitet), T197.45 (trykksonderingen), T197.88 (standardene), T197.98 (spørsmålene om grunnen).
 
-**Berørte filer:** nye kilder i `bakgrunn/kjeller/`, `kilder.md`, `antakelser.md`, `notat_glidning.md`, `notat_sporsmal_geoteknikk.md`, `scripts/kjeller_skraaning.py` med `beregninger/skraaning.json`
+**Berørte filer:** nye kilder i `bakgrunn/kjeller/`, `kilder.md`, `antakelser.md`, `notat_glidning.md`, `notat_sporsmal_geoteknikk.md`, `scripts/kjeller_skraaning.py` med `beregninger/skraaning.json`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md` (KG1)
+
+**Merknad 2026-12-20 (fra gjennomgangen av spørsmålene om grunnen):** tre kilder er lastet ned og ført, alle med utdrag i `bakgrunn/kjeller/`: NVE rapport 14/2014 om anisotropifaktorer (K202), NVE rapport 77/2014 om karakteristisk profil, med korrelasjonene fra Karlsrud m.fl. 2005 i vedlegg E (K203), og NGIs oppdaterte korrelasjoner fra 2019 (K204). Punkt (1) i fremgangsmåten er dermed delvis gjort. Utdragene dekker bare sidene med anbefalingene. PDF-ene ligger i `temp/T197.98/kilder/` så lenge mappen finnes, og adressene står i forsiden av utdragene. Opplysninger til valget, ikke vurdert ferdig:
+- Faktorene i AN196 (0,65 og 0,4) svarer til NVEs anbefaling ved plastisitetsindeks ca. 15 % for direkte skjær og ca. 23 % for passiv skjær. Det regnes på nytt i oppgavens eget script. For lavplastisk leire (plastisitetsindeks til og med 10 %) anbefaler NVE 0,63 og 0,35.
+- AN196 oppgir «vanlige forhold» for passiv skjær som 0,35–0,5. NVE oppgir dagens praksis som 0,3–0,4 (K202, side 10).
+- NVE sier at valget av anisotropifaktorer innenfor rimelige verdier gir 3–6 % variasjon i materialfaktoren (K202, side 10), mens AN196 sier at grensene «endres tydelig». Kontroller hvilket som gjelder for de dype glideflatene her.
+- NVEs anbefaling forutsetter at aktiv styrke er valgt som en forsiktig middelverdi fra blokkprøver eller korrelasjoner mot blokkprøver (K202, side 10).
+- Konusfaktoren etter Karlsrud m.fl. avhenger av forbelastningen og plastisitetsindeksen når sensitiviteten er under 15, og bare av forbelastningen når den er over (K203, vedlegg E). NGI fant i 2019 svak sammenheng med forbelastningen, og at poretrykksfaktoren korrelerer tydelig bedre enn konusfaktoren (r² 0,83 mot 0,40, K204, tabell 4). Fotnoten til tabellen sier at en faktor som er konstant med dybden, ikke bør brukes i videre tolkning. AN198 nevner bare konusfaktoren. Vurder om tolkningen også skal bruke poretrykket.
+- For sprøbruddmaterialer reduseres aktiv styrke fra blokkprøver eller korrelasjoner mot dem med 15 % etter gjeldende praksis (K203, fotnote 5 side 20). Det kan berøre AN198.
+- Kontrollplanen for geoteknikk (KG1) sier at forholdene for direkte og passiv skjær «er målt». Notatet og arbeidsbeskrivelsen tillater publiserte verdier. Valget må føres likt i KG1.
+- Rapport 77/2014 er datert 19.05.2015, selv om nummeret er fra 2014.
+- Lastet ned, men ikke ført som kilder og lite lest: NVE-rapportene 55/2013 (arbeidsmøte om anisotropi), 67/2014, 88/2014, 126/2015 og 15/2016. De ligger på `publikasjoner.nve.no`.
 
 ---
 
@@ -8282,13 +8299,15 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Estimat:** 45–60 min pluss kontroll.
 
-**Kobling:** T197.96 (elementberegningen), T197.84 (global stabilitet), T197.87 (målingene), T208.04 (kontrollplanen for geoteknikk).
+**Kobling:** T197.96 (elementberegningen), T197.84 (global stabilitet), T197.87 (målingene), T208.04 (kontrollplanen for geoteknikk), T197.98 (spørsmålene om grunnen).
 
 **Berørte filer:** `notat_natursteinsmur.md`, `notat_glidning.md`, `bakgrunn/2026-12-09_kontrollplan_geoteknikk.md`, `kilder.md`, nye kilder i `bakgrunn/kjeller/`
 
+**Merknad 2026-12-20 (fra gjennomgangen av spørsmålene om grunnen):** søket i åpne kilder fant ingen tallgrense for forskyvning eller rotasjon av tørrmur. Skadeklassene for setningsskader på bygninger gjelder murverk med mørtel og strekktøyning, ikke løs stein. Kandidater som ikke lot seg laste ned 2026-12-20, og som derfor ikke er lest: Statens vegvesens rapport nr. 220 (2018), «Tørrmurer i prosjekt E134 Stordalen – Erfaringer» (`https://kudos.dfo.no/documents/18470/files/18580.pdf` ga en HTML-side), håndbok N200 kapittel 71 om støttekonstruksjoner, og fullskalaforsøk på tørrmurer fra Frankrike og Storbritannia. Adressene står i `temp/T197.98/apne_kilder.md`, del C, så lenge filen finnes. Det er mulig at litteraturen ikke gir et tall. Da settes grensen fra tilstanden, nullmålingen og observasjonsmetoden, og det er et gyldig resultat. Tillegg til punkt 3 i fremgangsmåten: sammenlign med forventet bevegelse ved muren fra elementberegningen når den foreligger, eller med spennet i AN129 før det.
+
 ---
 
-### T197.98 `[ ]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
+### T197.98 `[x]` Spørsmålene om grunnen: svar ut det enkle, og lag oppgaver for resten
 
 **Mål:** Gå gjennom de ni spørsmålene i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, svare på det som kan besvares med det som alt ligger i repoet eller med enkle oppslag i åpne kilder, og sørge for at hvert spørsmål som gjenstår, har en oppgave med klart mål.
 
@@ -8308,9 +8327,67 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Estimat:** 45–60 min pluss kontroll.
 
-**Kobling:** T197.45 (trykksonderingen, spørsmål 1–4), T197.95 (konusfaktor og anisotropi, spørsmål 5 og 6), T197.96 (elementberegningen, spørsmål 7), T197.97 (natursteinsmuren, spørsmål 8), T209 (roller i byggesaken, spørsmål 9), T197.84 (global stabilitet).
+**Kobling:** T197.45 (trykksonderingen, spørsmål 1–4), T197.95 (konusfaktor og anisotropi, spørsmål 5 og 6), T197.96 (elementberegningen, spørsmål 7), T197.97 (natursteinsmuren, spørsmål 8), T209 (roller i byggesaken, spørsmål 9), T197.84 (global stabilitet), T197.99 (eldre grunnundersøkelser og offentlige kart nær tomta).
 
 **Berørte filer:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/avklaringer.md`, nye kilder i `bakgrunn/kjeller/`
+
+**Løsning 2026-12-20:** de ni spørsmålene i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` er gått gjennom mot repoet og åpne kilder. Ingen er besvart for tomta. Tre er snevret inn, og alle har en oppgave som undersøker dem. Hvert spørsmål har fått punktet «Kjent per 2026-12-20», og oversikten har fått kolonnen «Status».
+
+Resultat per spørsmål:
+1. Leirstyrken: ikke besvart. Ingen målt styrke nær tomta. Ligger hos trykksonderingen. Eldre laboratoriedata i bilagene til den kommunale rapporten fra 1993 (K133) er ikke lest.
+2. Laggrensene: snevret inn med kildene som alt var registrert (K132: ikke berg ned til ca. −15,7 ved borpunktet 31 m unna; K133: friksjonsmasser til kote 0 til −3, høydesystemet ikke oppgitt). Resten hos trykksonderingen.
+3. Sprø eller kvikk leire: ikke besvart. Aktsomhetsområde (K155) og stor mulighet for marin leire (K131), ingen målt sensitivitet. Hos trykksonderingen.
+4. Stivhet og setningstid: ikke besvart. Hos trykksonderingen. Forbelastningen ved kanten og muren er ikke bestilt.
+5. Konusfaktoren: snevret inn (K203, K204). Korrelasjonene krever forbelastning, plastisitetsindeks og sensitivitet. Valget gjør oppgaven om tolkning av trykksonderingen.
+6. Forholdet mellom aktiv, direkte og passiv skjær: snevret inn (K202, NVEs omforente anbefaling som funksjon av plastisitetsindeksen). AN196 er ikke endret. Valget gjør samme oppgave.
+7. Pelenes virkning: hos oppgaven om egen elementberegning, som dekker hele spørsmålet, også flytelasten som kontroll.
+8. Natursteinsmuren: ingen tallgrense for tørrmur funnet i åpne kilder. Skadeklassene for bygninger gjelder murverk med mørtel. Hos oppgaven om natursteinsmuren.
+9. Ansvarsrett og kontroll: hos oppgaven om roller i byggesaken. Tiltaksklasse 3 for geoteknikk gir strengere krav enn tiltaksklasse 2, som den oppgaven bygget på (`bakgrunn/lovverk/byggesaksforskriften_kap11_utdanning_og_praksis.md`).
+
+Funn byggherren må vite om:
+- **Laboratoriebestillingen mangler konsistensgrensene (plastisitetsindeksen),** og ødometerforsøk (forbelastning) er bare bestilt ved trapperommet. Begge trengs for å bruke de publiserte korrelasjonene og anbefalingen (K202–K204). Tillegget står som merknad på oppgaven om trykksonderingen. Arbeidsbeskrivelsen `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` er ikke rettet.
+- Den kommunale rapporten fra 2024 (K132) har ingen laboratorieforsøk i leire. Symbolene for treaks, ødometer og sensitivitet er tegnforklaringen, og borpunkt 2–5 ligger 1,8–8,2 km unna. K132 er rettet i `kilder.md`.
+- AN196 oppgir «vanlige forhold» for passiv skjær som 0,35–0,5, mens NVE oppgir dagens praksis som 0,3–0,4. Faktorene i AN196 svarer til NVEs anbefaling ved to ulike plastisitetsindekser (ca. 15 % og ca. 23 %). Opplysningene står som merknad på oppgaven om tolkningen. AN196 er ikke endret.
+
+Endret: `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md` (nye K202–K204, rettet K132 og K133), nye utdrag `bakgrunn/kjeller/2026-12-20_nve_rapport_14_2014_anisotropifaktorer_utdrag.md`, `bakgrunn/kjeller/2026-12-20_nve_rapport_77_2014_karakteristisk_cua_profil_utdrag.md` og `bakgrunn/kjeller/2026-12-20_paniagua_2019_cptu_korrelasjoner_norske_leirer_utdrag.md`. Ingen nye antakelser og ingen nye S-numre. A13 er ikke endret, fordi bildet for global stabilitet er det samme.
+
+Oppgaver: merknader datert 2026-12-20 er lagt på oppgavene om trykksonderingen (laboratorieprogrammet), tolkningen av trykksonderingen (kildene og opplysninger til valget), natursteinsmuren (hva søket fant) og roller i byggesaken (tiltaksklasse 3). Ny oppgave er opprettet for eldre grunnundersøkelser og offentlige kart nær tomta. Den krever byggherrens ja, fordi oppslagene sender tomtas beliggenhet, et gatenavn eller et stedsnavn ved tomta til eksterne tjenester. Søkene i denne oppgaven brukte ikke mer presis geografi enn «Trondheim» og «Midtbyen».
+
+**Kontroll:** nivå 1, én checker mot de nedlastede kildene, registrene og oppgavetekstene. Ingen vesentlige funn, seks småting. Fem er rettet i notatet og `kilder.md` (plastisitetsindeksen inngår i konusfaktoren bare ved lav sensitivitet, AN196 svarer til to ulike plastisitetsindekser, raden i oversikten sa at konsistensgrensene bestilles, et sitat var ikke ordrett, og høydesystemet i rapporten fra 1993 er ikke oppgitt). Ett er avvist: «−15,7» står, fordi tallet er det AN65 bruker, og avviket mot avlesningen av tegningen (ca. −15,9) er innenfor det tegningen kan leses med. Ingen reviewer, fordi ingen spørsmål ble regnet som faglig besvart.
+
+**Ikke kontrollert:** rettelsene etter kontrollen er gjort av hovedsesjonen og ikke kontrollert på nytt. Laboratoriebilagene til rapporten fra 1993 ligger ikke i repoet. AN-radene notatet viser til, er bare kontrollert for AN65 og AN196. Opplysningene om boringene i K131 i den nye oppgaven er ikke kontrollert. AN65 og statusfeltet for K133 sier fortsatt «eldre høydesystem», mens utdraget sier at høydesystemet ikke er oppgitt.
+
+**Blir liggende i `temp/T197.98/`:** søkeloggen `apne_kilder.md` og de nedlastede PDF-ene i `kilder/`, som oppgavene om tolkningen, natursteinsmuren og eldre grunnundersøkelser viser til.
+
+**Agenter:** 1 implementer, 2 søkeagenter på Sonnet (1 worker i repoet og 1 generell agent med nettsøk, fordi worker ikke har søkeverktøy), 1 checker. Vesentlige funn: 0. Småting: 5 tatt inn, 1 avvist. Runder: 1. Ingen worktrees igjen.
+
+**Tidsbruk:** 22:15–22:39 (klokkeslett fra `date`).
+
+---
+
+### T197.99 `[ ]` Eldre grunnundersøkelser og offentlige kart nær tomta (krever byggherrens ja)
+
+**Mål:** Finne målt leirstyrke, sensitivitet, vanninnhold, plastisitet, forbelastning og dybde til berg nærmest tomta, med avstand, og si hva de gjør med AN65, AN72, AN74, AN92 og AN194, før trykksonderingen.
+
+**Bakgrunn:** Ingen kilde i repoet har målt leirstyrke nær tomta (`prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, spørsmål 1–4). Den kommunale rapporten fra 2024 (K132) har bare fyll til 4 m. Den kommunale rapporten fra 1993 (K133) har laboratoriedata for Fjordgata og bryggerekken i bilag 15, 16, 21, 25, 26, 30, 31, 35, 37 og 42 og profiler VII–X, og for Fjordgata–Brattøra i bilag 27, 28, 32, 33 og 34, men bare tre tekstsider er avskrevet, og den skannede PDF-en ligger ikke i repoet. Boringer på 20–43 m innenfor ca. 110 m (K131) har ingen rapport i repoet. Kart over kvikkleiresoner og dybde til berg er ikke slått opp i punktet. Opplysningene om boringene i K131 er ikke kontrollert, og kontrolleres mot `bakgrunn/kjeller/2026-12-03_nadag_grunnundersokelser_fjordgata30.md` først.
+
+**Les:** `bakgrunn/kjeller/2026-12-03_nadag_grunnundersokelser_fjordgata30.md` (borehullene og prosjektene), `bakgrunn/kjeller/2026-12-03_nadag_r0890_kjopmannsgata_ila_utdrag.md` (adressen og bilagene), `prosjektering/kjeller/kilder.md` (K131–K134), AN65, AN72, AN74, AN92 og AN194 i `prosjektering/kjeller/antakelser.md`, og `temp/T197.98/apne_kilder.md` del A og D (adresser og tjenester), hvis filen fortsatt finnes.
+
+**Fremgangsmåte:** (1) last ned den skannede rapporten fra 1993 på nytt fra NADAG, lag sidebilder med `pdftoppm` og skriv av profilene og laboratoriedataene i bilagene for Fjordgata, bryggerekken og Fjordgata–Brattøra, med borpunkt, kote og høydesystem. (2) slå opp i NADAG om de dype boringene i K131 har rapporter, og les dem som har data under fyllet. (3) slå opp NVEs kvikkleirekart (aktsomhet, kartlagte soner, nærmeste sone og faregrad) og NGUs dybde til berg i punktet. (4) last ned kommunens to geotekniske notater for planene i Midtbyen (Kongens gate/Munkegata) og ved Ravnkloa og Kanalhavna, hvis de er åpne. Nedlastingen feilet 2026-12-20. (5) for hvert funn: avstand, dybde, verdi og hva det gjør med antakelsene. Endre en antakelse bare når en lest kilde endrer tallet eller spennet. (6) oppdater spørsmål 1–4 i `notat_sporsmal_geoteknikk.md`, og A13 i `avklaringer.md` hvis bildet for global stabilitet endres.
+
+**Arbeidsdeling:** en `worker` laster ned og skriver av med side og bilag. En `implementer` vurderer og skriver i registrene og notatet.
+
+**Kontroll:** nivå 1, én checker mot sidebildene og de nedlastede filene.
+
+**Stopp og spør:** alle oppslag i trinn 1–4 sender tomtas beliggenhet, et gatenavn eller et stedsnavn ved tomta til en ekstern tjeneste og krever byggherrens ja før oppgaven startes. Alternativ uten slikt oppslag: laste ned nasjonale datasett (NVE, NGU, NADAG) for hele landet eller fylket og gjøre punktoppslaget lokalt. Det kan kreve verktøy som må installeres, og det krever også ja. Ingenting kjøpes.
+
+**Ferdig når:** hvert funn står i `kilder.md` med nedlastet kilde i `bakgrunn/kjeller/`, eller det står at kilden ikke finnes eller ikke er åpen. Spørsmål 1–4 i notatet viser hva som ble funnet.
+
+**Estimat:** 60–90 min pluss kontroll. Avskriften av skannede bilag kan ta lengre tid.
+
+**Kobling:** T197.98 (spørsmålene om grunnen), T197.45 (trykksonderingen), T197.40 (grunnforhold fra eksisterende kilder), T197.84 (global stabilitet).
+
+**Berørte filer:** nye kilder i `bakgrunn/kjeller/`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, ev. `prosjektering/kjeller/avklaringer.md` (A13)
 
 ---
 
@@ -9004,9 +9081,11 @@ Byggherren vurderer å bytte rollene: Harboe og Leganger blir uavhengig kontroll
 
 **Leveranse:** et notat med anbefaling, i `bakgrunn/`.
 
-**Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T208 (kontrollplanene, som må oppdateres med valgt løsning), T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk), T32 (fisjon av KodeWorks Eiendom AS).
+**Kobling:** T207 (lovtekster og notatet om uavhengig kontroll), T208 (kontrollplanene, som må oppdateres med valgt løsning), T197.15 (kontrollkrav og ansvarsrett for konstruksjon og geoteknikk), T32 (fisjon av KodeWorks Eiendom AS), T197.98 (spørsmålene om grunnen, spørsmål 9).
 
 **Merknad 2026-12-20 (byggherrens svar S48 i `prosjektering/kjeller/avklaringer.md`):** prosjektet leier ikke inn geotekniker og regner geoteknikken selv, slik S39 sier for konstruksjon. Det faglige arbeidet er dermed prosjektets. Det som står igjen i denne oppgaven for geoteknikk, er de formelle rollene: hvem som har ansvarsretten for geoteknisk prosjektering (kan være prosjektet hvis noen der fyller kravene), og hvem som er uavhengig kontrollør (kan ikke være prosjektet). Se punkt 9 i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
+
+**Merknad 2026-12-20 (tiltaksklasse for geoteknikk):** prosjektets valg er tiltaksklasse 3 for geoteknikken (beslutningsloggen 2026-12-20 i `prosjektering/kjeller/avklaringer.md`; SAAHA foreslår, kommunen avgjør). Kvalifikasjonene over er skrevet for tiltaksklasse 2. Tabellen i byggesaksforskriften § 11-3 har strengere krav til utdanning og praksis i tiltaksklasse 3, både for prosjekterende og kontrollerende (`bakgrunn/lovverk/byggesaksforskriften_kap11_utdanning_og_praksis.md`, les også `bakgrunn/lovverk/byggesaksforskriften_kap09_foretak_og_tiltaksklasser.md`). Punkt 2 og 4 vurderes derfor for tiltaksklasse 3 i geoteknikk: om noen i eller utenfor KodeWorks Eiendom kan være faglig ledelse for geoteknisk prosjektering med det kravet, og hvem som kan kontrollere.
 
 ---
 
@@ -10462,6 +10541,23 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Avvik fra kontrollnivået:** kontrollen på nivå 3 er ikke gjort. Den tas når prosjektregnskapet finnes og brukeren har godkjent studien.
 
+**Risikoer tatt opp med brukeren i chatten 2026-12-20 og 2026-12-21.** De står her fordi de etter vinklingsregelen ikke skal stå i studien eller sluttrapporten, og ellers forsvinner med samtalen. Brukeren har avklart at `../stotte` har ansvaret for kostnadsfordelingen, og at dette prosjektet har ansvaret for forklaringen.
+
+- **Team og kostnadsfordeling avviker fra søknaden uten skriftlig samtykke.** Tilskuddsbrevet krever forutgående skriftlig samtykke til endringer (`bakgrunn/stotte/enova_om/tilskuddsbrev.md:34`). Økonominotatet 09.12 har innkjøp av tjenester 479 734 mot budsjett 750 000, prosjektledelse 0 mot 50 000 og egne timer 520 242 mot 200 000 (`stotte/2026-12-09_okonomirapportering_krav_og_form.md:194–200`). Fordelingen ble laget på nytt 15.–19.12, så tallene kan være utdatert. Brukeren har avklart at det ikke sendes egen endringsmelding.
+- **Firmaer i søknaden som ikke har levert:** Sastech og Astra Bygg. Klimagassberegningen er gjort internt, og søknaden nevnte One Click LCA eller tilsvarende.
+- **Timene:** noen timer i juli og september er merket både med energikartleggingen og ombrukskartleggingen. Økonominotatet har 156,5 timer for den ene ansatte til 08.09, mens aktivitetsfilene har 311,5 timer september–november merket med ombruk.
+- **Tidslinjen:** kildene har arbeidsøkter i kjelleren før 21.01.2026, og hullet i etasjeskillet ble tatt i uke 8. Kostnader godkjennes fra 21.01.2026, og forsiden av studien oppgir prosjektperiode fra 25.02.2026.
+- **Poster som ikke gjelder studien:** en agent anslo ca. 94 000 kr i driftsposter blant kostnadene. Ikke kontrollert.
+- **Annen offentlig støtte for samme arbeid:** timer er også ført på Kulturminnefondet, Byantikvaren og Stiftelsen UNI. Programkriteriene avkorter ved annen offentlig støtte.
+- **Den pliktige ombrukskartleggingen:** kartlegging forskriften krever, er ikke støtteberettiget. Studien sier at den pliktige kartleggingen er en egen leveranse i byggesaken, og sier ikke om den er laget.
+- **Tidlig fase:** programkriteriene beskriver studien som et verktøy før beslutningen om rehabilitering. Rammesøknaden ble levert 12.05.2026.
+- **Klimagevinsten:** det meste av de 756 tonnene forutsetter at et nybygg på tomten ville trengt de samme fundamentene og pelene mot kanalen (467 tonn). Regnes de bare i rehabiliteringen, er gevinsten 290 tonn. Med bruksarealet fra søknaden (2 655 m²) er den 492 tonn. Den minst gunstige kombinasjonen gir −365 tonn. Tallene står i `prosjektering/ombruk/klimagass/resultat.md`. Følsomheten står i klimakapitlet i studien, én forutsetning om gangen, og det sammensatte tilfellet er tatt ut av studien.
+- **Byantikvaren:** reagerte muntlig 27.11.2026 på at tverrstokkene i kjelleren var fjernet (`referat/2026-12-14_befaring_riksantikvaren.md`, post 07). Studien sier at Byantikvaren bekreftet at føringene for det skadde tømmeret var fulgt, og det gjelder befaringen 01.10.
+- **3.–5. etasje:** skadeandelene og vurderingen av nedplukking er prosjekteringsgruppelederens, formidlet av byggherren. Det finnes ikke noe skriftlig fra HRP i repoet.
+- **Fristen:** de generelle reglene gir sluttrapport innen 25.01.2027, tilskuddsbrevet 25.02.2027.
+
+Påstandene i studien som beskriver arbeid ut over det kildene ordrett sier, står i `prosjektering/ombruk/slutninger_til_bekreftelse.md`.
+
 **Agenter:** 1 implementer.
 
 **Tidsbruk:** 14:48–14:56 sammen med utkastet til deling av funn, mot estimert 45–60 min.
@@ -10482,7 +10578,7 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `prosjektering/ombruk/etasje_3_5.md` (ny).
 
-### T220.21 `[ ]` Studien: tegninger av bygget og forklaring av stedsnavnene
+### T220.21 `[~]` Studien: tegninger av bygget og forklaring av stedsnavnene
 
 **Mål:** En leser som aldri har vært i bygget, kan plassere alt studien omtaler: studien har tegninger av bygget slik det er i dag, og hvert stedsnavn er forklart og vist første gang det brukes.
 
@@ -10525,7 +10621,17 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 
 **Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, eventuelle beskårne tegninger og script i `scripts/`, `docs/referanse.md` ved nytt script.
 
-### T220.22 `[ ]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
+**Utført 2026-12-20, venter på brukerens bekreftelse av plasseringene:** Studien har fått delkapittel 2.1 «Bygget» med situasjonsplan, snitt, kjellerplan og plan for 1. etasje. `uv run scripts/ombruk_tegninger.py` lager tegningene fra arkitektens PNG-er til `prosjektering/ombruk/tegninger/` (ikke i git) og tegner inn stedsnavn, aksene 1–9 og A–G, nordpil, søylerekkene, de ytre stolperekkene og sonen for de nye pelene mot kanalen. Planene for 2.–5. etasje står i nytt vedlegg E, og den planlagte 2. etasje med trapperom, heis og boder står i kapittel 10. Bildetekstene krediterer SAAHA. Valgene som sto under «Stopp og spør», ble tatt etter anbefalingene, fordi brukeren ba om at oppgaven løses uten å svare på dem.
+
+**Kontroll:** fire lesere uten kjennskap til prosjektet, som bare fikk teksten fra PDF-en og sidene med tegningene. Steder som ikke kunne plasseres: 17 uforklarte i første lesing, 16 i andre, 19 i tredje (med strengere krav til aksene) og 12 i fjerde, hvorav 3 hindret forståelsen. De tre er rettet etterpå, og det er ikke lest på nytt etter siste retting.
+
+**Brukeren bør bekrefte:** at natursteinsmuren er det studien kaller landkaret, plasseringen av tverrmuren (mellom akse 3 og 4), at de ytre stolperekkene er rekkene langs akse B og F, og at krypkjelleren er hele delen nord for tverrmuren.
+
+**Agenter:** 4 implementer (sammen med oppgaven om uforklarte uttrykk), 4 workere som lesere, 1 checker for layout. Ingen worktrees igjen.
+
+**Tidsbruk:** 22:11–23:45 etter klokka (`date`) sammen med oppgaven om uforklarte uttrykk, mot estimert 45–60 min for denne og 30–45 min for den andre.
+
+### T220.22 `[~]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
 
 **Mål:** Hvert uttrykk, dokument, register og faguttrykk i studien er forklart første gang det nevnes, slik at en leser uten kjennskap til prosjektet ikke stopper opp.
 
@@ -10560,5 +10666,152 @@ Enova krever tre leveranser: dokumentasjon av prosjektregnskapet, kopi av studie
 **Kobling:** T220.17 (studien), T220.21 (tegninger og stedsnavn, som bør løses først eller samtidig, fordi tegningene forklarer stedsnavnene).
 
 **Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`.
+
+**Utført 2026-12-20, ikke i mål etter kravet i oppgaven:** Fire lesere uten kjennskap til prosjektet har lest teksten fra PDF-en forfra, uten tilgang til repoet, og studien er rettet etter hver lesing.
+
+| Lesing | Uforklarte uttrykk | Merknad |
+|---|---:|---|
+| 1 | 120 | 44 fagord, 17 steder, 16 dokumenter, 11 roller, 9 forkortelser, 13 henvisninger og dobbeltnavn |
+| 2 | 54 | Aksene uleselige, kjelleren under flere navn, rollene ikke presentert |
+| 3 | 24 | Sammendraget var blitt ca. 1 800 ord av forklaringer |
+| 4 | 37, hvorav 6 hindret forståelsen | Sammendraget 699 ord. «Ombrukskartlegging» brukt om tre ting, byggherren under flere navn, søylenavn i tre systemer |
+
+Etter fjerde lesing er de seks som hindret forståelsen, og ti småting rettet. 39 småting står igjen, ti av dem i sammendraget, som brukeren har gått gjennom og som derfor ikke ble rørt. Det er ikke lest på nytt etter siste retting, så kravet «ingen uforklarte uttrykk ved ny lesing» er ikke vist oppfylt.
+
+**Det som er gjort:** hvert fagord er forklart første gang i teksten og samlet i en ordliste (vedlegg F). Prosjektets egne navn på dokumenter og registre er beskrevet eller byttet ut («søyleplanen» er tatt ut). Hver ting har ett navn: kjelleretasjen med kjelleren og krypkjelleren, tømmerregisteret, bygningsmodellen, kjellerstokkene, ombruksrapporten fra 2023, kartleggingen i studien og den pliktige ombrukskartleggingen, byggherren og prosjektledelsen. Sammendraget er skrevet med vanlige ord. Leserne fant også to feil som er rettet: hvem som vurderte kryssavstiverne i 3. etasje (tilstandsanalysen fra HRP), og lasten i forhold til kontor (to tredeler mer, ikke 50 %).
+
+**Lærdom:** en leser som ikke kan slå opp noe, finner det folk med repoet foran seg ikke ser, og bør brukes på alle rapporter til eksterne før de legges fram. Forklaringer i parentes gjør teksten tung; vanlige ord i stedet for fagord virker bedre, særlig i sammendraget.
+
+**Agenter:** se oppgaven om tegninger og stedsnavn.
+
+**Tidsbruk:** se oppgaven om tegninger og stedsnavn.
+
+### T220.23 `[~]` Ombruksregneark per bygningsdel etter oppsettet HRP bruker (NS 3451)
+
+**Mål:** Et regneark (xlsx) for Fjordgata 30 i samme oppsett som HRPs skjema for ombrukskartlegging: framside med fakta om bygget, og materialliste med én rad per bygningsdel eller elementgruppe etter NS 3451, med bilder. Oppgaven gjelder bare regnearket. Det tas inn i studien først når byggherren er fornøyd med det.
+
+**Bakgrunn:** Byggherren la 2026-12-20 fram HRPs skjema fra et annet prosjekt (`temp/Ombrukskartlegging_TEK17_Aukraheimen.xlsx`, 82 MB med bilder, ikke i git). Det har en framside (navn, tidligere bruk, kommune, gårds- og bruksnummer, firma, ombrukskartlegger, kvalitetssikrer, dato, bilde, situasjonskart, byggeår, areal, etasjer, tidligere rehabiliteringer, bæresystem, oppvarming, beskrivelse) og en materialliste med 17 kolonner og ca. 75 rader: nr., bygningsdel med NS 3451-kode, produkttittel, plassering, mengde, dimensjoner, produksjonsår, produsent, opprinnelig dokumentasjon, tilstandsvurdering, restlevetid, demonterbarhet, miljøeffekt i kg CO2, potensial for ombruk (høy, middels, lav), anbefaling (ombruk, gjenvinning, avfall), kommentarer og bilder. Et tredje ark har lista over NS 3451-kodene.
+
+**Avklart med brukeren:**
+
+- 2026-12-21: Vi skal ha et slikt regneark. Studien brukes som den er, som kilde. En egen `.md`-fil brukes som kladd. Oppgaven gjelder bare regnearket, og innarbeidingen i studien tas etterpå.
+- 2026-12-21: Bildene skal brukes. Taggene fra bildebehandlingen og klassifiseringene som alt er gjort, skal gjøre det mulig å avgjøre relativt automatisk hva som er hva etter NS 3451. Franzefoss-rapportene kan støtte delvis.
+- 2026-12-20: Oppgaven opprettes og løses ikke før brukeren ber om det.
+
+**Slik brukes kildene:**
+
+- **Studien** (`leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`) er kilden for hva som er med, hva ting heter, og hva som er vurdert og konkludert. Den endres ikke i denne oppgaven.
+- **Tall, mål og bildelenker** hentes fra filene studien bygger på, ikke fra prosaen: `prosjektering/ombruk/stokker.csv` og `stokker.md`, `inventar.md`, `etasje_3_5.md`, `klimagass/mengder.csv` og `faktorer.csv`, `avfall/franzefoss.csv`, `avfall/bilder.csv` og tømmerregisteret (`stokker_bilder_drive_2026-12-20.csv`).
+- **Bildene:** tømmerregisteret (2 230 utsnitt med elementtype og vurdering), `avfall/bilder.csv` (413 klassifiserte bilder med tema, 128 merket som gode) og taggene i `data/scores_ram.csv` (alle 1 998 bildene).
+- **Franzefoss** viser hva som har forlatt bygget per fraksjon, ikke hvilken bygningsdel det kom fra. Tallene brukes som kontroll av radene med anbefaling «avfall» eller «gjenvinning».
+- **NS 3451-kodene:** kodelista i HRPs skjema og postene i ombruksrapporten fra 2023 (`bakgrunn/2023-06-22_ombrukskartlegging.md`).
+
+**Fremgangsmåte:**
+
+1. Opprett kladden `prosjektering/ombruk/ombruksregneark_kladd.md`: kolonnevalg, regler for kobling, åpne rader og det som er usikkert. Den er arbeidsnotat og sendes ikke.
+2. Bestem arkene og kolonnene. Forslag: framside; materialliste med HRPs 17 kolonner der de passer, og i tillegg klasse for bærende ombruk, kontroll før innbygging, planlagt bruk i bygget og kilde per rad; eget ark for de 73 kjellerstokkene. Kolonner som ikke passer for et tømmerbygg fra 1857 (produsent, opprinnelig dokumentasjon), beholdes med «ikke aktuelt» eller slås sammen.
+3. Lag en tabell fra tagg og tema til NS 3451-kode, og plukk kandidatbilder per kode med et script. Tell kandidatene per kode før noe leses.
+4. La Sonnet se på kandidatene innenfor et tak per kode (start med 10) og avgjøre: hvilken bygningsdel, hvor i bygget, og om bildet er godt nok til regnearket. Resultatet går i en CSV i git.
+5. Lag kilden `prosjektering/ombruk/ombruksregneark.csv`, én rad per bygningsdel eller elementgruppe per etasje (anslagsvis 60–100 rader), med kilde for hver verdi. Tilstand, restlevetid, potensial og anbefaling fylles fra kildene som finnes (tilstandsanalysen fra HRP, tømmerregisteret slik koordinatoren og prosjekteringsgruppelederen har gått gjennom det, strategien i studien). Miljøeffekten fylles bare der klimaberegningen har mengde og faktor.
+6. Kontroller radene med anbefaling «avfall» og «gjenvinning» mot Franzefoss-tabellen per fraksjon.
+7. Skriv et script som lager xlsx fra CSV-ene: framside, materialliste med små bilder og lenke til originalen på Drive, og arket med kjellerstokkene. Fila skal være liten nok til å sendes på e-post.
+8. Legg fram regnearket for byggherren. Innarbeidingen i studien og i utkastet til deling av funn er en egen oppgave etterpå.
+
+**Arbeidsdeling:** Sonnet lager tabellen fra tagg til kode, plukker og vurderer kandidatbildene, trekker radene ut av grunnlagsfilene og skriver scriptet. Opus bestemmer kolonnene, setter tilstand, potensial og anbefaling per rad fra kildene, og fører kladden.
+
+**Kontroll:** Nivå 2. Opus leser regnearket som en ombruksaktør som vurderer å ta imot materialer, og som HRP ville lest sitt eget skjema. To Sonnet-agenter sjekker hver rad mot grunnlaget og hvert bilde mot raden det står på.
+
+**Stopp og spør:**
+
+- Bildelesing koster. Vis antall kandidater per kode og anslått omfang før taket per kode heves over 10.
+- Regnearket sendes ikke til HRP, Byantikvaren eller andre før brukeren har sagt fra.
+- Opplasting av regnearket eller bilder til Drive krever at brukeren ber om det.
+
+**Ferdig når:** Regnearket har framside, materialliste og ark for kjellerstokkene. Hver bygningsdel i `inventar.md` og hver elementgruppe i `stokker.md` har en rad med NS 3451-kode, mengde med kilde og minst ett bilde der det finnes. Regnearket lages på nytt med én kommando, og byggherren har sett det.
+
+**Estimat:** 90–120 min.
+
+**Kobling:** T220.04, T220.06, T220.12, T220.14, T220.17, T220.18, T220.20, T220.21.
+
+**Berørte filer:** `prosjektering/ombruk/ombruksregneark.csv` (ny), `prosjektering/ombruk/ombruksregneark_kladd.md` (ny), CSV med bildevurderingene (ny), `scripts/` (nye script), `leveranser/` (xlsx, laget av script), `prosjektering/ombruk/README.md`, `docs/referanse.md`.
+
+**Laget 2026-12-21, ikke gjennomgått av byggherren ennå.** Regnearket er laget i HRPs oppsett for ombrukskartlegging: `leveranser/2026-12-21_ombruksregneark_fjordgata_30.xlsx` (0,97 MB, kan sendes på e-post). Det er ikke sendt til noen.
+
+**Hva regnearket inneholder:**
+
+- **Framside:** HRPs 18 felt med verdi og kilde: gårds- og bruksnummer, byggeår, areal, etasjer, rehabiliteringer, bæresystem, oppvarming, beskrivelse og situasjonsplan. Fagpersonene står med rolle og firma, ikke navn.
+- **Materialliste:** 90 rader, én per bygningsdel eller elementgruppe per etasje eller sted, med tresifret kode etter NS 3451 slik HRP bruker den. HRPs 17 kolonner står i samme rekkefølge, og fem kolonner er lagt til: status i dag, planlagt bruk, klasse for bærende ombruk, kontroll før innbygging og kilder for hver verdi.
+  - **Anbefaling:** Ombruk 44, Bevares 26, Avfall 11, Gjenvinning 6. Tre rader har ingen anbefaling: piper og takstein, som ikke finnes, og heller, som ingen kilde sier at finnes.
+  - **Potensial:** Høy 5, Middels 28, Lav 28. De 29 radene for det som bevares, ikke finnes eller ikke er kartlagt, har ikke potensial.
+  - **Mengde:** 64 rader har mengde med kilde. 26 står som «ikke kartlagt».
+  - **Miljøeffekt:** 18 rader, til sammen ca. 5,2 t CO2e, samme tall som studien har for ombruk av materialer. Verdien regnes bare der klimaberegningen har mengde og faktor.
+  - **3.–5. etasje:** mengden er hele volumet, men anbefalingen Ombruk gjelder den uskadde delen. Den står først i kommentaren på hver rad, til sammen 67,1 m³.
+  - **Bilder:** 36 rader har bilde, som miniatyr med lenke til originalen på Drive. Koder uten bilde på noen rad: 219, 224, 264, 265, 271, 281 og 442. Bilder med private eiendeler, firmanavn eller telefonnummer er ikke brukt.
+- **Kjellerstokker:** de 73 stokkene, én rad per stokk med mål, klasse, begrunnelse, planlagt bruk, kontroll og bilde av endeflaten. Om stokkene er tatt ut og kappet eller ligger igjen på muren, er ikke avklart. De fire som er merket «behold», blir liggende.
+- **Koder og forklaring:** forkortelsene for kildene, de tillatte verdiene og hele kodelista for NS 3451 fra HRPs skjema (235 koder).
+
+Hver bygningsdel i `inventar.md` (49) og hver elementgruppe i `stokker.md` (11) har minst én rad. Dette er kontrollert med script.
+
+**Slik lages det på nytt:** `uv run scripts/ombruk_regneark.py`. Scriptet leser CSV-ene under og bildene lokalt fra `temp/bilder/processed/` og `temp/stokker_crop/`. Begge mappene må finnes på maskinen.
+
+**Nye filer:**
+
+- `prosjektering/ombruk/ombruksregneark.csv`: materiallista, kilden for regnearket.
+- `prosjektering/ombruk/ombruksregneark_framside.csv`, `ombruksregneark_kilder.csv` og `ns3451_koder.csv`.
+- `prosjektering/ombruk/ombruksregneark_bilder.csv`: 192 vurderte bilder, 101 gode nok, med vurdering, kode og hvilke rader de står på.
+- `prosjektering/ombruk/ombruksregneark_ns3451_kobling.csv`: tabellen fra tagg og tema til kode.
+- `prosjektering/ombruk/ombruksregneark_kladd.md`: arbeidsnotatet med kolonnene, reglene for kobling, radlista, avvikene og kontrollene. Det sendes ikke.
+- `scripts/ombruk_regneark.py` (lager xlsx, med forklaringene i arket Koder og forklaring) og `scripts/ombruk_regneark_kandidater.py` (plukker kandidatbilder per kode).
+- `leveranser/2026-12-21_ombruksregneark_fjordgata_30.xlsx`, laget av scriptet.
+
+**Valg som er tatt:**
+
+- **«Bevares» er en fjerde anbefaling** i tillegg til HRPs tre, fordi å la bygningsdelen stå er det første trinnet i ombrukshierarkiet. Energigjenvinning står som «Avfall», og «Gjenvinning» betyr materialgjenvinning.
+- **Der kildene er uenige, gjelder studien for hva som er konkludert.** Det gjelder nedplukking av 3.–5. etasje, tregulvet i 2. etasje, trappene og heiseinnretningen. Grunnlagsfilene gjelder for tall. Hvert slikt valg står i kommentaren på raden og i kladden.
+- **3.–5. etasje har én rad per elementgruppe og etasje.** Skadeandelen står i kommentaren, og radene er ikke delt i skadet og uskadd. Potensialet er Lav, men anbefalingen er Ombruk, fordi den gjelder det uskadde.
+- **Åtte rader kommer fra studien og klimaberegningen** og står ikke i `inventar.md`: betongvanger, søylefundamenter, stål, strekkstag, limtre, takkonstruksjonen, bolverket som er levert, og branngipsen.
+- **Bilder er bare satt der de viser bygningsdelen på raden** og ikke gir feil inntrykk av sted. Bilder der etasjen ikke går fram, er ikke brukt på rader for en bestemt etasje.
+
+**Kontroll mot Franzefoss:** Franzefoss viser hva som har forlatt bygget per fraksjon, ikke hvilken bygningsdel det kom fra, så ingen rad har fått mengde derfra.
+
+- De fire radene som er levert, har en fraksjon som finnes i Franzefoss, og anbefalingen passer med behandlingen.
+- Rent trevirke, gips, mineralull og EE-avfall er knyttet til rader.
+- Blandet avfall (4 400 kg) har ingen rad, som ventet.
+- Behandlet trevirke (2 140 kg, levert i juni 2025) kan ikke knyttes til en bygningsdel ut fra kildene.
+
+**Åpne punkter til byggherren:**
+
+1. Hvem er kvalitetssikrer, hvilken rapportdato skal stå, og hvilket foto av bygget skal stå på framsiden? Feltene står åpne.
+2. Godtar byggherren «Bevares» som anbefaling, og én rad per elementgruppe i 3.–5. etasje?
+3. Skal installasjonene fra ombruksrapporten fra 2023 med (sanitær, ventilasjon, el-føringer og rekkverk)? Skal skråstagene av tre under brygga ha egen rad? De finnes på bildene, men ikke i grunnlagsfilene.
+4. Står teglkonstruksjonen (trolig brønn eller kum) utenfor kjelleren, slik `inventar.md` sier, eller inne i kjelleren, slik bildet ser ut?
+5. Skal limtreet i kjelleren og 1. etasje stå eller skiftes? Kildene er uenige. Skal stålplatene på langveggene sitte, ombrukes eller tilbys andre?
+6. Hva var det behandlede trevirket fra 2025? Hvor mange innerdører og bod-dører står igjen?
+7. 54 rader mangler bilde. Taket på 10 kandidatbilder per kode er ikke hevet, og koblingen fra tagg til kode traff dårlig: i 165 av 232 vurderinger viste bildet en annen bygningsdel enn koden det var plukket for. Vil byggherren at flere bilder vurderes, eller at det tas nye bilder av vinduer, dører, gulv, kledning og trapper?
+8. Skal regnearket utvides med miljøkartlegging (helse- og miljøfarlige stoffer), med egne rader for skråstagene av tre og for stolper og bjelker som skiftes, eller med egen kode for stokkene fra bolverket (samme som 251-01)?
+9. Bildene til bod-dørene og bodene viser dørskilt med kallenavn på bodene. Skal de byttes ut før regnearket deles?
+
+**Kontroll (nivå 2, to runder):**
+
+- **Runde 1:** Opus leste regnearket som ombruksaktør og som HRP ville lest sitt eget skjema (4 vesentlige funn). Én Sonnet slo opp alle 90 radene mot grunnlaget, regnet etter miljøeffekten og sammenlignet xlsx med CSV-ene celle for celle (1 vesentlig funn, ingen feil i tall eller summer). Én Sonnet åpnet alle 45 brukte bilder og et utvalg på 12 stokkutsnitt (ingen vesentlige funn, tre bilder med privat innhold eller firmanavn).
+- **Rettet:** kjellerstokkene sto som tatt ned og kappet, mens `stokker.md` sier at det ikke er avklart. De løse stokkene manglet spennet 13–40 m³ og forbeholdet om at fordelingen på klasse er et anslag. Radene for 3.–5. etasje viste hele volumet under Ombruk uten det uskadde. Bjelkelaget over 3. etasje hadde årstall 1857, men er trolig fra påbygget i 1904. I tillegg ble elleve småting rettet og ett avvist (ingen kilde sier hvordan betongen behandles). Alt står i kladden under «Rettet etter kontrollen».
+- **Ikke tatt inn, lagt fram for byggherren:** at miljøkartlegging og helse- og miljøfarlige stoffer ikke er nevnt i regnearket (åpent punkt 8).
+- **Runde 2:** én Sonnet kontrollerte rettelsene. Ingen feil i rader, tall eller tellinger. Fire småting står igjen: bildet av målerskapet (499-01) har merkenavn og målernummer, kjøkkenbildet (273-01) har dagligvarer på benken, «–» som anbefaling er ikke forklart i arket Koder og forklaring, og 242-04 har potensial Høy med tilstand «I bruk».
+
+**Tillegg samme dag: to utgaver, og Byantikvaren.**
+
+- **To utgaver fra de samme CSV-ene** (bestemt av byggherren 2026-12-21: CSV-ene har originalhenvisningene, og xlsx viser til artefaktene, ikke til filnavn i repoet). Standardkjøringen lager den eksterne utgaven i `leveranser/`. Der er hver henvisning oversatt til dokumentet slik en leser utenfor prosjektet kjenner det: studien med kapittel når innholdet står der, ellers dokumentet i datagrunnlaget med tittel og avsnitt. `uv run scripts/ombruk_regneark.py --internal` lager utgaven med forkortelser og linjenumre til `temp/`. Arket «Koder og forklaring» har i den eksterne utgaven en grunnlagsliste med 20 dokumenter og linja om at de framlegges på forespørsel. Scriptet stopper hvis en henvisning ikke lar seg oversette, hvis en celle i den eksterne utgaven har en sti eller et filnavn fra repoet, eller hvis et dokument som nevnes, mangler i lista. Koblingen står i `ombruksregneark_kilder.csv`, og reglene i kladden del 10.
+- **Byantikvaren** (bestilt av byggherren 2026-12-21): framsiden har fått feltet «Kulturminnemyndighetens medvirkning», og 23 rader har en setning som begynner med «Byantikvaren:». Kildene er studien, referatet fra befaringen 01.10.2026 og det byggherren opplyste 2026-12-21 (ordrett i kladden del 10.3). Ordet «kvalitetssikret» er ikke brukt om dem. Feltet «Kvalitetssikrer» har prosjekteringsgruppelederen fra HRP AS (bestemt av byggherren 2026-12-21: koordinatoren fra KMTE AS grovsorterte, og prosjekteringsgruppelederen kvalitetssikret og bidro til sorteringen), med kompetansen fra CV-en i tilbudsbrevet fra HRP AS 21.12.2022 (`bakgrunn/2022-12-21_cv_ole_morten_lagmannssveen_hrp.md`, trukket ut og kontrollert mot PDF-sidene samme dag). Rollen er ikke lovbestemt, se kladden del 10.3. Ønsket fra befaringen 01.10 om rundtømmer på granittfot i de ytterste stolperekkene er ikke tatt med, fordi studien beholder betongsøylene.
+- **Kontroll av tillegget:** én Sonnet i to runder. Runde 1 fant at 34 klimahenvisninger og tre påstander viste til studien for innhold som bare står i datagrunnlaget. Det ble rettet med regelen om at en henvisning peker dit innholdet står. Runde 2 fant tre setninger om Byantikvaren som sa mer enn kildene (lemmene, «avslo», rundtømmer), og de ble rettet eller strøket.
+- **Ikke kontrollert:** det siste settet med rettelser er kontrollert med script (antall rader og bilder, ingen interne henvisninger), ikke lest av en kontrollør. Typen PDF for brannkonseptet i grunnlagslista er antatt.
+- **Åpent:** om de 73 målte kjellerstokkene er tatt ut og lagret, slik studien sier (kapittel 5.1 og 5.3), eller om det ikke er avklart, slik `stokker.md` sier. Regnearket følger `stokker.md` etter rettingen i første kontrollrunde. Hovedsesjonen sjekket da funnet bare mot `stokker.md`, ikke mot studien. Byggherren er spurt.
+
+**Gjenstår:** byggherren går gjennom regnearket og svarer på de åpne punktene. Regnearket er ikke lagt inn i studien. Det er en egen oppgave etterpå, og det som nå står om Byantikvaren på framsiden, bør inn i studien samtidig.
+
+**Agenter:** 1 implementer (fire omganger), 5 workere (HRPs skjema og kandidatbilder, råuttrekk av rader, scriptet, to bildevurderinger), 1 reviewer, 2 checkere. Vesentlige funn: 4 tatt inn, 1 lagt fram for byggherren. Runder: 2. Ingen worktrees igjen.
+
+**Agenter, tillegget:** 1 implementer (to omganger), 1 checker (to runder), 1 worker til de siste rettelsene. Vesentlige funn: 6 tatt inn. Ingen worktrees igjen.
+
+**Tidsbruk:** 06:35–07:32 etter klokka (`date`), mot estimert 90–120 min. Tillegget: 07:53–08:46, mot anslått 15–20 min for de to utgavene og 10–15 min for Byantikvaren.
 
 ---

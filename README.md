@@ -19,6 +19,7 @@ Denne README-en er en lenkeindeks til dokumentasjonen under `docs/` + en rask op
 | [`docs/referanse.md`](docs/referanse.md) | Dataflyt, datafiler, kode-mappestruktur, kjente feil |
 | [`docs/mappestruktur.md`](docs/mappestruktur.md) | Prosjektets dokument-/leveransemapper |
 | [`docs/interessenter.md`](docs/interessenter.md) | Stakeholder-oversikt |
+| [`docs/prosjektteam.md`](docs/prosjektteam.md) | Prosjektteamet: hvem som gjør hva (byggherre, egne ansatte, koordinator, rådgivere), og hvordan de omtales i leveranser |
 | [`docs/tokenforbruk.md`](docs/tokenforbruk.md) | Tokenforbruk i Claude Code: måling, årsaker, tiltak og innstillinger utenfor repoet. Ny måling med `scripts/token_usage.py` |
 | [`docs/arbeidsregler/`](docs/arbeidsregler/) | Utdyping av arbeidsreglene i `CLAUDE.md` |
 
