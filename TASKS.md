@@ -213,6 +213,14 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T220.21 [~]` Studien: tegninger av bygget og forklaring av stedsnavnene
   - `T220.22 [~]` Studien: gjennomlesing for uttrykk som ikke er forklart første gang de brukes
   - `T220.23 [~]` Ombruksregneark per bygningsdel etter oppsettet HRP bruker (NS 3451)
+  - `T220.24 [x]` Studien: kravdekning punkt for punkt mot kravlista
+  - `T220.25 [x]` Studien: repetisjon og lengde
+  - `T220.26 [x]` Studien: kontroll av det som er endret etter kontrollene 20.12
+  - `T220.27 [x]` Studien: tall mot grunnlaget slik det er nå
+  - `T220.28 [~]` Studien: ny lesing uten kjennskap til prosjektet
+  - `T220.29 [~]` Studien: intern konsistens og samsvar med regnearket
+  - `T220.30 [x]` Studien: kontroll av PDF-en etter siste endring
+  - `T220.31 [x]` Studien: lesing mot vinklingsregelen for rapporter til tilskuddsgivere
 
 ## Nye oppgaver
 
@@ -234,6 +242,32 @@ Har gitt tilskudd for lenge siden og er utålmodig. Krav om at fysisk arbeid dok
 **Mottaker:** Byantikvaren (500 000 kr)
 
 Samme situasjon som Kulturminnefondet (T02). I tillegg er Byantikvaren særlig opptatt av steinmuren i kjeller – rammesøknaden foreslår å bevare muren, men støype betong foran den for bæring. Anmodningen bør adressere dette direkte og vise at antikvariske verdier ivaretas.
+
+**Svar fra Byantikvaren 21.12.2026:** den innsendte anmodningen utbetales ikke.
+
+- Ordningen dekker ikke prosjektering.
+- Byantikvaren anbefaler en søknad om å omdisponere en del av tilskuddet til utvidet tilstandsvurdering og klargjøring, sendt sammen med en ny anmodning om delutbetaling.
+- Vilkårene står i e-posten: `bakgrunn/stotte/bya/2026-12-21_bya_utbetalingsanmodning_avvist.md`.
+- Ikke besvart per 21.12.2026. Sluttrapporten `stotte/2026-11-30_bya_sluttrapport.md` og prosjektregnskapet fra `../stotte` er ikke endret etter svaret.
+
+**Bestemt av prosjektleder 21.12.2026:**
+
+- Det søkes om å omdisponere hele tilskuddet til utvidet tilstandsvurdering og klargjøring, ikke bare de 30 % Byantikvaren har tilbudt. Søknaden har ingen reserve om 30 %.
+- Kostnadsgrunnlaget fra `../stotte` endres ikke. Det som endres, er hvordan kostnadene beskrives: formål per kostnad, og innhold i stedet for leverandørnavn. Arkitektfakturaene blir stående.
+- Tilskuddene Byantikvaren ba om å få ut av finansieringsplanen, tas ut som egne linjer og samles i en linje for annen støtte til de samme aktivitetene innenfor statsstøtteregelverket. Bruken av dem endres ikke.
+- Søknaden bygger på kjeller og 1. etasje. Vurderingen av 3.–5. etasje er ikke grundig nok underbygd til å brukes.
+- Ingenting sendes til `../stotte` før prosjektleder har lest søknaden.
+
+**Utkast til søknad om omdisponering 21.12.2026:** `stotte/2026-12-21_bya_omdisponering.md`.
+
+- Kostnadene er delt i tre formål. Fordelingen per leverandør er gjort her fra regnskapet av 16.12 og er ikke bekreftet av `../stotte`.
+- Vedleggene i utkastet (regnskap med formål per kostnad, rettet finansieringsplan, ny anmodning) er ikke laget.
+- Docx er ikke laget. Ingenting er sendt.
+- Kontrollert mot kildene samme dag: sitater, datoer og tall stemmer. Ett funn er rettet (tilsagnsbrevet gjengir arbeidene søknaden gjaldt, ikke arbeider det gis støtte til).
+- Åpent: arkitektens datering og vurdering av hva som skal tas vare på, er i mulighetsstudien knyttet til 3.–5. etasje, mens søknaden gjelder kjeller og 1. etasje. Fakturaen på 950 kr fra Trondheim Management AS har ingen beskrivelse i repoet og er lagt under sikring og drift.
+- **Estimat:** ca. 10 min.
+- **Tidsbruk:** 14:20–14:28, medregnet to oppslag og én kontroll gjort av Sonnet-agenter.
+- **Agenter:** 2 workere, 1 checker. Vesentlige funn: ingen. Småfunn: 1 rettet, 3 avvist eller ført som åpne. Ingen worktrees igjen.
 
 ---
 
@@ -2826,7 +2860,7 @@ Hver deloppgave startes bare på eksplisitt instruksjon.
 - Sende søknaden om unntak fra kravet om radonsperre gjennom ansvarlig søker; svaret må foreligge før plata støpes.
 - Skaffe standardene med nasjonalt tillegg.
 - Klarsignal til målingene, og bestilling av armeringsskanning, kjerneprøver, vibrasjonsfagperson og landmåler.
-- Utvide laboratoriebestillingen med konsistensgrenser, og med ødometerforsøk også ved kanten og muren (merknad 2026-12-20 på oppgaven om trykksonderingen). Arbeidsbeskrivelsen for målinger og prøver er ikke rettet.
+- Utvide laboratoriebestillingen med konsistensgrenser, og med ødometerforsøk også ved kanten og muren (merknad 2026-12-20 på oppgaven om trykksonderingen). Arbeidsbeskrivelsen for målinger og prøver er rettet 2026-12-21, så bestillingen kan følge den.
 - Ja eller nei til oppslag som sender tomtas beliggenhet til eksterne tjenester (oppgaven om eldre grunnundersøkelser og offentlige kart nær tomta).
 
 ---
@@ -5474,7 +5508,7 @@ IFC «eksisterende» er fra 2023, før rivingen, og viser derfor mer enn det som
 
 **Byggherrens svar 2026-12-20 (S48 i `prosjektering/kjeller/avklaringer.md`):** det leies ikke inn geotekniker. Det som bestilles, er utstyr og laboratorium: sondering til ca. 25–30 m, prøver opp, omrørt styrke og ødometerforsøk, og helst forsøk som gir styrken i direkte og passiv skjær. Tolkningen gjør prosjektet selv. Elementberegningen som viser om pelene virker slik beregningen forutsetter, og om natursteinsmuren og fugen ved trapperommet tåler bevegelsen, gjør prosjektet også selv (egen deloppgave; KG2, stoppunkt før peling). Hva prosjektet faktisk lurer på, står i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`.
 
-**Merknad 2026-12-20 (laboratorieprogrammet etter gjennomgangen av spørsmålene om grunnen):** korrelasjonene for konusfaktoren (K203, K204) og anbefalingen for forholdet mellom aktiv, direkte og passiv skjær (K202) krever plastisitetsindeks, forbelastning og sensitivitet fra prøvene. Bestillingen har sensitivitet, men ikke konsistensgrensene, og ødometerforsøk bare ved trapperommet. Laboratorieprogrammet utvides med: (1) rutineundersøkelser med konsistensgrenser (flytegrense, utrullingsgrense, plastisitetsindeks), vanninnhold og densitet på prøveseriene ved kanten og ved muren, (2) ødometerforsøk for forbelastningen også på prøveseriene ved kanten og ved muren, (3) ødometer- og treaksforsøk i minst to nivåer, og prøver av god kvalitet (NVEs prosedyre, K203 trinn 4). Viser prøvene sprøbruddmateriale eller kvikkleire, opprettes en egen oppgave for utredning av områdestabiliteten (K169, kontrollplanen for geoteknikk KG1). Arbeidsbeskrivelsen for målinger og prøver (`leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`, «Data fra sondering og laboratorium») må få det samme, og er ikke rettet. Oppgaven nevner heller ikke forbelastningen ellers, selv om spørsmål 4 i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` spør om den.
+**Merknad 2026-12-20 (laboratorieprogrammet etter gjennomgangen av spørsmålene om grunnen):** korrelasjonene for konusfaktoren (K203, K204) og anbefalingen for forholdet mellom aktiv, direkte og passiv skjær (K202) krever plastisitetsindeks, forbelastning og sensitivitet fra prøvene. Bestillingen har sensitivitet, men ikke konsistensgrensene, og ødometerforsøk bare ved trapperommet. Laboratorieprogrammet utvides med: (1) rutineundersøkelser med konsistensgrenser (flytegrense, utrullingsgrense, plastisitetsindeks), vanninnhold og densitet på prøveseriene ved kanten og ved muren, (2) ødometerforsøk for forbelastningen også på prøveseriene ved kanten og ved muren, (3) ødometer- og treaksforsøk i minst to nivåer, og prøver av god kvalitet (NVEs prosedyre, K203 trinn 4). Viser prøvene sprøbruddmateriale eller kvikkleire, opprettes en egen oppgave for utredning av områdestabiliteten (K169, kontrollplanen for geoteknikk KG1). Arbeidsbeskrivelsen for målinger og prøver (`leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`, «Data fra sondering og laboratorium») har fått det samme 2026-12-21. Oppgaven nevner heller ikke forbelastningen ellers, selv om spørsmål 4 i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` spør om den.
 
 ---
 
@@ -8329,7 +8363,7 @@ Trafikklasten fra Fjordgata er fastsatt med kilde, og lastfaktoren γQ 1,3 er la
 
 **Kobling:** T197.45 (trykksonderingen, spørsmål 1–4), T197.95 (konusfaktor og anisotropi, spørsmål 5 og 6), T197.96 (elementberegningen, spørsmål 7), T197.97 (natursteinsmuren, spørsmål 8), T209 (roller i byggesaken, spørsmål 9), T197.84 (global stabilitet), T197.99 (eldre grunnundersøkelser og offentlige kart nær tomta).
 
-**Berørte filer:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/avklaringer.md`, nye kilder i `bakgrunn/kjeller/`
+**Berørte filer:** `prosjektering/kjeller/notat_sporsmal_geoteknikk.md`, `prosjektering/kjeller/kilder.md`, `prosjektering/kjeller/antakelser.md`, `prosjektering/kjeller/avklaringer.md`, nye kilder i `bakgrunn/kjeller/`, `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md`
 
 **Løsning 2026-12-20:** de ni spørsmålene i `prosjektering/kjeller/notat_sporsmal_geoteknikk.md` er gått gjennom mot repoet og åpne kilder. Ingen er besvart for tomta. Tre er snevret inn, og alle har en oppgave som undersøker dem. Hvert spørsmål har fått punktet «Kjent per 2026-12-20», og oversikten har fått kolonnen «Status».
 
@@ -8337,7 +8371,7 @@ Resultat per spørsmål:
 1. Leirstyrken: ikke besvart. Ingen målt styrke nær tomta. Ligger hos trykksonderingen. Eldre laboratoriedata i bilagene til den kommunale rapporten fra 1993 (K133) er ikke lest.
 2. Laggrensene: snevret inn med kildene som alt var registrert (K132: ikke berg ned til ca. −15,7 ved borpunktet 31 m unna; K133: friksjonsmasser til kote 0 til −3, høydesystemet ikke oppgitt). Resten hos trykksonderingen.
 3. Sprø eller kvikk leire: ikke besvart. Aktsomhetsområde (K155) og stor mulighet for marin leire (K131), ingen målt sensitivitet. Hos trykksonderingen.
-4. Stivhet og setningstid: ikke besvart. Hos trykksonderingen. Forbelastningen ved kanten og muren er ikke bestilt.
+4. Stivhet og setningstid: ikke besvart. Hos trykksonderingen. Ødometerforsøk for forbelastningen sto bare ved trapperommet, og er lagt til ved kanten og muren i arbeidsbeskrivelsen 2026-12-21.
 5. Konusfaktoren: snevret inn (K203, K204). Korrelasjonene krever forbelastning, plastisitetsindeks og sensitivitet. Valget gjør oppgaven om tolkning av trykksonderingen.
 6. Forholdet mellom aktiv, direkte og passiv skjær: snevret inn (K202, NVEs omforente anbefaling som funksjon av plastisitetsindeksen). AN196 er ikke endret. Valget gjør samme oppgave.
 7. Pelenes virkning: hos oppgaven om egen elementberegning, som dekker hele spørsmålet, også flytelasten som kontroll.
@@ -8345,7 +8379,7 @@ Resultat per spørsmål:
 9. Ansvarsrett og kontroll: hos oppgaven om roller i byggesaken. Tiltaksklasse 3 for geoteknikk gir strengere krav enn tiltaksklasse 2, som den oppgaven bygget på (`bakgrunn/lovverk/byggesaksforskriften_kap11_utdanning_og_praksis.md`).
 
 Funn byggherren må vite om:
-- **Laboratoriebestillingen mangler konsistensgrensene (plastisitetsindeksen),** og ødometerforsøk (forbelastning) er bare bestilt ved trapperommet. Begge trengs for å bruke de publiserte korrelasjonene og anbefalingen (K202–K204). Tillegget står som merknad på oppgaven om trykksonderingen. Arbeidsbeskrivelsen `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` er ikke rettet.
+- **Laboratoriebestillingen mangler konsistensgrensene (plastisitetsindeksen),** og ødometerforsøk (forbelastning) er bare bestilt ved trapperommet. Begge trengs for å bruke de publiserte korrelasjonene og anbefalingen (K202–K204). Tillegget står som merknad på oppgaven om trykksonderingen, og arbeidsbeskrivelsen `leveranser/2026-12-20_arbeidsbeskrivelse_malinger_og_prover.md` er rettet 2026-12-21 («Data fra sondering og laboratorium»).
 - Den kommunale rapporten fra 2024 (K132) har ingen laboratorieforsøk i leire. Symbolene for treaks, ødometer og sensitivitet er tegnforklaringen, og borpunkt 2–5 ligger 1,8–8,2 km unna. K132 er rettet i `kilder.md`.
 - AN196 oppgir «vanlige forhold» for passiv skjær som 0,35–0,5, mens NVE oppgir dagens praksis som 0,3–0,4. Faktorene i AN196 svarer til NVEs anbefaling ved to ulike plastisitetsindekser (ca. 15 % og ca. 23 %). Opplysningene står som merknad på oppgaven om tolkningen. AN196 er ikke endret.
 
@@ -8355,13 +8389,15 @@ Oppgaver: merknader datert 2026-12-20 er lagt på oppgavene om trykksonderingen 
 
 **Kontroll:** nivå 1, én checker mot de nedlastede kildene, registrene og oppgavetekstene. Ingen vesentlige funn, seks småting. Fem er rettet i notatet og `kilder.md` (plastisitetsindeksen inngår i konusfaktoren bare ved lav sensitivitet, AN196 svarer til to ulike plastisitetsindekser, raden i oversikten sa at konsistensgrensene bestilles, et sitat var ikke ordrett, og høydesystemet i rapporten fra 1993 er ikke oppgitt). Ett er avvist: «−15,7» står, fordi tallet er det AN65 bruker, og avviket mot avlesningen av tegningen (ca. −15,9) er innenfor det tegningen kan leses med. Ingen reviewer, fordi ingen spørsmål ble regnet som faglig besvart.
 
-**Ikke kontrollert:** rettelsene etter kontrollen er gjort av hovedsesjonen og ikke kontrollert på nytt. Laboratoriebilagene til rapporten fra 1993 ligger ikke i repoet. AN-radene notatet viser til, er bare kontrollert for AN65 og AN196. Opplysningene om boringene i K131 i den nye oppgaven er ikke kontrollert. AN65 og statusfeltet for K133 sier fortsatt «eldre høydesystem», mens utdraget sier at høydesystemet ikke er oppgitt.
+**Ikke kontrollert:** rettelsene etter kontrollen er gjort av hovedsesjonen og ikke kontrollert på nytt. Laboratoriebilagene til rapporten fra 1993 ligger ikke i repoet. AN-radene notatet viser til, er bare kontrollert for AN65 og AN196. Opplysningene om boringene i K131 i den nye oppgaven er ikke kontrollert. Rettelsen i arbeidsbeskrivelsen 2026-12-21 er kontrollert av hovedsesjonen mot utdraget av NVEs rapport (K203), ikke av en egen kontrollagent.
+
+**Rettet 2026-12-21 (på byggherrens beskjed):** arbeidsbeskrivelsen for målinger og prøver har fått konsistensgrenser, vanninnhold og densitet på prøveseriene ved kanalkanten og ved muren, ødometerforsøk også der, og ødometer- og treaksforsøk i minst to nivåer på prøver av god kvalitet. Docx er ikke laget på nytt. AN65, statusfeltet for K133 og `notat_baereevne.md` sier «eldre høydesystem» om rapporten fra 1993. Det står, fordi rapporten er eldre enn NN2000. Den oppgir ikke hvilket høydesystem kotene er i, og avviket mot NN2000 er ikke kontrollert. Notatet om spørsmålene sier det slik.
 
 **Blir liggende i `temp/T197.98/`:** søkeloggen `apne_kilder.md` og de nedlastede PDF-ene i `kilder/`, som oppgavene om tolkningen, natursteinsmuren og eldre grunnundersøkelser viser til.
 
 **Agenter:** 1 implementer, 2 søkeagenter på Sonnet (1 worker i repoet og 1 generell agent med nettsøk, fordi worker ikke har søkeverktøy), 1 checker. Vesentlige funn: 0. Småting: 5 tatt inn, 1 avvist. Runder: 1. Ingen worktrees igjen.
 
-**Tidsbruk:** 22:15–22:39 (klokkeslett fra `date`).
+**Tidsbruk:** 22:15–22:39 den 20.12, og rettingene 21.12 13:26–13:28 (klokkeslett fra `date`).
 
 ---
 
@@ -10813,5 +10849,417 @@ Hver bygningsdel i `inventar.md` (49) og hver elementgruppe i `stokker.md` (11) 
 **Agenter, tillegget:** 1 implementer (to omganger), 1 checker (to runder), 1 worker til de siste rettelsene. Vesentlige funn: 6 tatt inn. Ingen worktrees igjen.
 
 **Tidsbruk:** 06:35–07:32 etter klokka (`date`), mot estimert 90–120 min. Tillegget: 07:53–08:46, mot anslått 15–20 min for de to utgavene og 10–15 min for Byantikvaren.
+
+### T220.24 `[x]` Studien: kravdekning punkt for punkt mot kravlista
+
+**Mål:** Hvert krav i kravlista er krysset av mot studien med kapittel og avsnitt. Det er listet hva som mangler, og hvilke avsnitt i studien som ikke svarer på noe krav.
+
+**Bakgrunn:** Oppgaven om sammenstillingen har «kravlista krysset av punkt for punkt» som krav for å være ferdig. En gjennomgang 2026-12-21 fant ingen dokumentasjon på at det er gjort. Studien er ca. 20 700 ord, og avkrysningen brukes også til å avgjøre hva som kan kuttes i oppgaven om repetisjon og lengde.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `prosjektering/ombruk/krav_og_disposisjon.md`: kravene (arbeidspakkene og temaene i søknaden, beregnet klimagevinst, og at studien går lenger enn den pliktige kartleggingen).
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`: hele.
+- `bakgrunn/stotte/enova_om/tilskuddsbrev.md`: bare ved tvil om hva et krav betyr.
+
+**Fremgangsmåte:**
+
+1. Én Sonnet går gjennom kravlista og oppgir for hvert krav kapittel, avsnitt og linje der studien svarer, og om svaret er fullt, delvis eller mangler.
+2. Lista snus: hvert avsnitt på nivå 2 og 3 får kravet det svarer på, eller «ingen».
+3. Hovedsesjonen kontrollerer alle «mangler», «delvis» og «ingen» mot studien.
+4. Resultatet føres som to tabeller under denne oppgaven.
+
+**Kontroll:** Nivå 1. Kontrollen er steg 3.
+
+**Stopp og spør:** Mangler rettes ikke i denne oppgaven. De legges fram for brukeren.
+
+**Ferdig når:** Det finnes en rad per krav med henvisning eller «mangler», og en liste over avsnitt som ikke svarer på noe krav.
+
+**Estimat:** 15–25 min.
+
+**Kobling:** T220.17 (sammenstillingen, som har kravet), T220.25 (repetisjon og lengde, som bruker lista over avsnitt uten krav).
+
+**Berørte filer:** `TASKS.md` (tabellene). Studien endres ikke.
+
+**Avklart med brukeren (2026-12-21, senere samme dag):** De åtte kontrolloppgavene for studien løses samlet og parallelt i flere runder, og funnene rettes uten at brukeren spørres underveis, også i sammendraget. Brukeren leser alt samlet til slutt. Det erstatter «Stopp og spør» i alle de åtte oppgavene.
+
+**Utført 2026-12-21:** Én Sonnet krysset av 50 krav og løfter fra kravlista mot studien, og 66 avsnitt mot kravene. Før retting var 33 fullt dekket, 10 delvis dekket og 6 manglet. Etter første retting kontrollerte samme agent at kuttene ikke hadde tatt bort svar på krav. Ett krav var svekket (oppfølging etter prosjektslutt), og det ble rettet.
+
+- **Rettet i studien:** fleksibiliteten er regnet som unngått nytt areal (11.7 og tabellen i sammendraget), kapittel 6 har heisehjul, vinsj og trinser, og 12.3 har en setning om oppfølgingen etter prosjektslutt.
+- **Ikke tatt inn, lagt fram for brukeren:** planlagt byggestart innen fem år (kildene sier januar 2027, som ikke lenger gjelder). Kostnader, budsjett og tilskudd, som disposisjonen sier skal forklares i kapittel 3 og 4. Avviket fra teamet og verktøyet i søknaden. Tidsrom per arbeidspakke. Reduserte investeringer som følge av fleksibiliteten.
+- **Avsnitt som ikke svarer på noe krav:** 2.1, 2.4, 11.8 og vedlegg E og F, som alle er kontekst eller lesehjelp. 3.8 svarte heller ikke på noe krav og er tatt ut.
+
+Tabellene med én rad per krav og per avsnitt ligger i `temp/t220_review/r1_krav.md` og `r2_krav.md` til brukeren har lest studien. De er ikke lagt i en varig fil, og linjenumrene i dem gjelder eldre utgaver av studien.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.25 `[x]` Studien: repetisjon og lengde
+
+**Mål:** Studien sier hver ting ett sted og viser dit ellers, og den er kortet ned uten at krav, arbeid eller tall faller ut.
+
+**Bakgrunn:** Studien er 1 065 linjer og ca. 20 700 ord (2026-12-21), mot ca. 15 700 ord etter nyskrivingen 20.12. Ingen kontroll har sett på repetisjon eller lengde, og rollene i `docs/arbeidsregler/agenter.md` dekker det ikke. Steder der overlapp er sannsynlig, men ikke målt: sammendraget (kap. 1) mot kap. 5, 8 og 12, kap. 5 om tømmeret mot vedlegg D om kjellerstokkene, kap. 3 mot kap. 4, og kap. 11 mot sammendraget. Et sammendrag og et kapittel med anbefalinger gjentar med hensikt. Det som skal bort, er samme forklaring, tall eller begrunnelse gitt i full lengde flere steder.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`: hele.
+- Tabellene fra oppgaven om kravdekning: hvilke avsnitt som svarer på hvilke krav.
+- `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`: punktet «Ta ikke med det som ikke kreves», og at forklaringer i parentes gjør teksten tung.
+
+**Fremgangsmåte:**
+
+1. Én Sonnet lister hvert faktum, tall, resonnement og hver forklaring som står mer enn ett sted, med linjenumre for hver forekomst og antall ord. To andre Sonnet-agenter gjør det samme for hver sin halvdel av studien mot vedleggene, slik at ingen leser alt mot alt alene.
+2. Opus lager en kuttliste: hvilken forekomst som blir stående, hva som erstattes med en henvisning, hvilke avsnitt uten krav som foreslås tatt ut, og anslått antall ord spart per punkt.
+3. Kuttlista legges fram for brukeren.
+4. Opus kutter etter den godkjente lista.
+5. Én Sonnet kontrollerer mot kravtabellen at ingen krav har mistet svaret sitt, at ingen tall er endret, og at alle henvisninger til kapitler og vedlegg treffer.
+
+**Arbeidsdeling:** Sonnet finner og kontrollerer (steg 1 og 5). Opus vurderer og kutter (steg 2 og 4). Bare én agent skriver til studien.
+
+**Kontroll:** Nivå 3 for det som kuttes, fordi studien skal til Enova. Steg 5 er kontrollen. En leser på vår side (Opus `reviewer`) leser de kuttede kapitlene hvis mer enn ca. 3 000 ord er tatt ut.
+
+**Stopp og spør:** Kuttlista før noe kuttes. Sammendraget er gått gjennom av brukeren og røres ikke uten ja. Om studien skal ha et mål for lengden.
+
+**Ferdig når:** Kuttlista er godkjent og gjennomført, kontrollen i steg 5 er uten vesentlige funn, og antall ord før og etter står i oppgaven.
+
+**Estimat:** 20–30 min for kartlegging og kuttliste, 30–60 min for kutting og kontroll.
+
+**Kobling:** T220.17 (studien), T220.24 (kravdekning, løses først). T220.26–T220.31 løses etter denne, på den kuttede teksten. T220.23 (regnearket viser til kapitler i studien, og må lages på nytt hvis kapitler flyttes eller får nytt nummer).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`.
+
+**Utført 2026-12-21:** Studien er kortet fra 20 744 til 15 995 ord (`wc -w`, som også teller tabellskiller) og fra 71 til 59 sider, uten at noe krav har mistet svaret sitt. Kontrollen ble gjort samlet for alle de åtte kontrolloppgavene, i tre runder og en sluttkontroll:
+
+| Runde | Kontroller | Vesentlige funn | Ord etter retting | Sider |
+|---|---:|---:|---:|---:|
+| 1 | 10 | 71 | 17 237 | 61 |
+| 2 | 9 | 19 | 15 973 | 58 |
+| 3 | 6 | 7 | 15 994 | 59 |
+| Sluttkontroll | 2 | 0 | 15 995 | 59 |
+
+- **Repetisjon:** to Sonnet-agenter leste hver sin halvdel mot resten. Runde 1 ga 25 vesentlige gjentakelser og et anslag på 4 700 ord som kunne kuttes. Runde 2 ga 9 vesentlige og ca. 2 000 ord til.
+- **Det største som er kuttet:** kapittel 3.8 er tatt ut. Kolonnen «Grunnlag» i 12.2 er strøket. Fem arealtall i 2.1 er blitt ett. Byantikvarens omtale av stokkene står ett sted i stedet for fem. Sammendraget gjengir ikke lenger detaljer fra kapittel 3, 5, 8 og 12. Vedlegg B og C gjentar ikke kapittel 11. 8.3 viser til kapittel 6 for planlagt bruk. Ordlista har én linje per ord.
+- **Ikke kuttet:** ordlista beholdt alle ordene, fordi ingen var både forklart i teksten og brukt bare ett sted.
+
+**Gjennomføringen, felles for de åtte oppgavene:** Kontrollagentene leste en frossen kopi av studien i hver runde og skrev funn til egne filer. Funnene gikk samlet til én Opus-agent, som var den eneste som skrev til studien. Hovedsesjonen avgjorde de omstridte funnene i en beslutningsfil per runde, og PDF-en ble bygget på nytt mellom rundene. De samme agentene fortsatte fra runde til runde, bortsett fra leseren uten kjennskap til prosjektet, som var ny hver gang.
+
+**Avvik fra arbeidsreglene:**
+
+- Det ble kjørt tre runder, ikke to, fordi brukeren ba om flere runder.
+- Hovedsesjonen kontrollerte ikke hvert vesentlige funn mot kilden selv. Funnene gikk til agenten som rettet, med krav om kontroll mot kilden først, og den avviste funn med begrunnelse. Hovedsesjonen slo selv opp ett funn (hva byggherren opplyste om grovsorteringen).
+
+**Ikke kontrollert:** Repetisjon er ikke lest på nytt etter andre retting. Konsistens, henvisninger, tall og utsagn er kontrollert etter alle rettingene.
+
+**Filer endret i de åtte oppgavene:** studien og PDF-en. `prosjektering/ombruk/slutninger_til_bekreftelse.md` (punkt 44–51 er nye, og punkt 9 og 47 er rettet). `scripts/ombruk_tegninger.py` og `scripts/ombruk_avfall_figurer.py`, med figurene `plan_1_etasje.png` og `avfall_per_maaned.png` og `.svg`. `prosjektering/ombruk/ombruksregneark.csv` og `ombruksregneark_framside.csv` (bare henvisninger), og regnearket i `leveranser/`. Docx er ikke laget.
+
+**Blir liggende i `temp/t220_review/` til brukeren har lest og committet:** studien og PDF-en slik de var før kontrollen, kopier av figurene, scriptene, CSV-ene og regnearket fra før endringene, funnfilene og løsningsfilene fra hver runde (én rad per funn med tatt inn, delvis eller avvist), og beslutningsfilene.
+
+**Agenter:** 1 implementer (fire omganger), 11 checkere (åtte gikk flere runder, tre var nye lesere), 1 reviewer (tre runder), 2 workere. Vesentlige funn: 97 i alt over tre runder. De fleste er tatt inn, og avvisningene står med begrunnelse i løsningsfilene. Runder: 3. Ingen worktrees igjen (`.claude/worktrees/` finnes ikke).
+
+**Tidsbruk:** 12:11–13:24 etter klokka (`date`) for alle de åtte oppgavene samlet, mot 190–320 min om estimatene legges sammen. Kjøringen gikk uten avbrudd.
+
+### T220.26 `[x]` Studien: kontroll av det som er endret etter kontrollene 20.12
+
+**Mål:** All tekst som er lagt til eller endret etter den siste dokumenterte kontrollen, er funnet og kontrollert for tall og for utsagn om myndigheter og rådgivere.
+
+**Bakgrunn:** Den siste kontrollen av hele studien gjaldt nyskrivingen 20.12 kveld, ca. 15 700 ord. Filen er sist endret 2026-12-21 kl. 05:36 og er ca. 20 700 ord. En del av veksten kommer trolig fra oppgavene om tegninger og stedsnavn og om uforklarte uttrykk (forklaringer i teksten og ordlista i vedlegg F), men det er ikke kontrollert, og en gjennomgang 2026-12-21 fant ingen føring som beskriver endringen kl. 05:36. Etter `docs/arbeidsregler/agenter.md` skal det som er nytt etter siste kontrollrunde, stå som «Ikke kontrollert». Det gjør det ikke.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det. Lesing mot vinklingsregelen er en egen oppgave.
+
+**Les:**
+
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`.
+- Føringene under oppgavene om sammenstillingen, tegningene og de uforklarte uttrykkene: hva som er dokumentert endret, og når.
+- `prosjektering/ombruk/README.md`: hvilke grunnlagsfiler som er kilde for hva.
+- `prosjektering/ombruk/slutninger_til_bekreftelse.md`: slutninger som alt er samlet for bekreftelse.
+
+**Fremgangsmåte:**
+
+1. Finn hva som er endret. Sikreste vei er å sammenligne med versjonene i git. Det krever brukerens tillatelse. Uten den kontrolleres hele teksten på nytt.
+2. Én Sonnet kontrollerer hvert tall i de endrede delene mot grunnlaget. Én Sonnet kontrollerer hvert utsagn om Byantikvaren, Riksantikvaren, kommunen og rådgiverne mot kildene.
+3. Hovedsesjonen kontrollerer hvert vesentlige funn mot kilden før det rettes. Nye slutninger ut over kildene strykes ikke, men føres i lista til bekreftelse.
+4. Det som er endret og kontrollert, føres under oppgaven om sammenstillingen.
+
+**Arbeidsdeling:** Sonnet kontrollerer. Opus retter, som eneste agent som skriver til studien.
+
+**Kontroll:** Nivå 3, to `checker`-agenter, høyst to runder. Oppgaven er selv kontrollen.
+
+**Stopp og spør:** Bruk av git i steg 1. Funn som svekker påstander fra prosjektets egne folk.
+
+**Ferdig når:** Det står i oppgaven hva som ble endret etter 20.12, og kontrollen av det er uten vesentlige funn eller funnene er rettet.
+
+**Estimat:** 30–45 min med git, 45–60 min uten.
+
+**Kobling:** T220.17 (studien), T220.21 og T220.22 (trolig kilde til deler av veksten), T220.25 (løses først, så kuttet tekst ikke kontrolleres), T220.31 (lesingen mot vinklingsregelen).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, `prosjektering/ombruk/slutninger_til_bekreftelse.md`, `TASKS.md`.
+
+**Utført 2026-12-21:** Git ble ikke brukt. Hele teksten ble derfor kontrollert på nytt, ikke bare det som var endret. Hva som ble endret i filen 21.12 kl. 05:36, er dermed ikke funnet ut, men alt som står i studien nå, er kontrollert.
+
+- **Tall:** se oppgaven om tall mot grunnlaget.
+- **Utsagn om myndigheter og rådgivere:** én Sonnet slo opp 56 utsagn i runde 1 (3 vesentlige funn, 8 småting), 22 nye eller endrede i runde 2 og 24 i runde 3 (ingen vesentlige).
+- **Rettet:** Rammetillatelsen «slår» ikke lenger «fast» noe som er søkerens beskrivelse av tiltaket. Opprettingen av etasjene følger ordlyden i tilstandsanalysen. Brannkravet R60 er forutsatt etter brannkonseptet. Rapporten om nøkkeltall er Asplan Viaks rapport for Enova. Hvem som grovsorterte og kvalitetssikret, følger det byggherren opplyste 2026-12-21.
+- **Navn:** ingen personnavn i studien utenom kontaktpersonen på forsiden.
+- **Slutninger:** åtte nye punkter (44–51) i `prosjektering/ombruk/slutninger_til_bekreftelse.md`.
+
+**Lagt fram for brukeren:** Byantikvarens muntlige reaksjon 27.11 på at stokkene var fjernet, er ikke med i studien, som bare gjengir bekreftelsen 01.10. Rådgiveren for ombrukskartlegging er ikke navngitt i noen kilde og står uten firma i rolletabellen, og studien sier nå bare at rådgiveren deltok på de to befaringene.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.27 `[x]` Studien: tall mot grunnlaget slik det er nå
+
+**Mål:** Hvert tall i studien stemmer med grunnlagsfilene slik de står i dag.
+
+**Bakgrunn:** Den siste tallkontrollen er fra 20.12 (ca. 330 tall, ingen feil). Klimatallene i studien følger grunnlaget fra 20.12 kl. 14:44, og kjellergrunnlaget er endret av en annen samtale etterpå. Det er ikke dokumentert at kontrollscriptene for mengder og klimagass er kjørt etter det. Ett avvik er kjent: studien sier i kap. 5.1 og 5.3 at de 73 målte kjellerstokkene er tatt ut og lagret, mens `stokker.md` sier at det ikke er avklart. Byggherren er spurt.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `prosjektering/ombruk/README.md`: kommandoene for kontrollscriptene og hvilken fil som er kilde for hvilket tall.
+- `prosjektering/ombruk/resultat.md` og grunnlagsfilene README-en peker på.
+- `docs/arbeidsregler/tall-ett-sted.md`.
+
+**Fremgangsmåte:**
+
+1. Kjør kontrollscriptene for mengder (`uv run scripts/ombruk_mengder.py --check`) og klimagass. De skal svare uten avvik.
+2. Én Sonnet trekker ut hvert tall i studien med linje og slår det opp i kilden. Resultatet er en liste over avvik, ikke over treff.
+3. Avvik rettes der feilen er. Er grunnlaget riktig, rettes studien. Er studien riktig, rettes kilden og scriptet kjøres på nytt.
+
+**Kontroll:** Nivå 3 fordi studien skal til Enova, men bare én `checker`, siden oppgaven er en ren tallkontroll. Hovedsesjonen kontrollerer hvert avvik mot kilden.
+
+**Stopp og spør:** Avvik som endrer klimagevinsten eller en konklusjon i studien.
+
+**Ferdig når:** Kontrollscriptene svarer uten avvik, lista over avvik er tom eller rettet, og antall kontrollerte tall står i oppgaven.
+
+**Estimat:** 20–30 min.
+
+**Kobling:** T220.17 (studien), T220.15 og T220.16 (mengder og klimaberegning), T220.25 (løses først).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, og grunnlagsfiler i `prosjektering/ombruk/` bare hvis feilen ligger der.
+
+**Utført 2026-12-21:** `uv run scripts/ombruk_mengder.py --check` og `uv run scripts/ombruk_klimagass.py --check` svarte begge «ok». Én Sonnet kontrollerte ca. 430 tall i runde 1 (5 avvik, 2 vesentlige), ca. 320 i runde 2, ca. 150 i runde 3 og ca. 35 i sluttkontrollen. Alle 73 radene i vedlegg D er sammenlignet maskinelt med `stokker.csv`. Etter siste retting er det ingen avvik.
+
+**Rettet:**
+
+- Bilder og rader i tømmerregisteret: 1 905 bilder og 2 230 rader, der 2 157 er fra bildene og 73 er kjellerstokkene.
+- Sorteringsgraden er 93,9 %, regnet fra tabellen i 7.2 for de 35 leveransene i 2026. Franzefoss oppgir 94,1 % for alle 36 leveransene.
+- Fem ubrukte fundamenter, hvorav fire er målt.
+- Tabellen i 11.6 hadde 5,8 og 8,2 som t CO2e, men tallene var tonn tømmer. Den har nå 0,92, 1,4 og 0,84 t CO2e. Feilen ble funnet av agenten som rettet.
+- Vedlegg B: 176 t gjelder kjellerkaret, og de andre postene har egne summer.
+- 5,2 t brukes om to ulike ting som tilfeldigvis har samme verdi (gevinsten fra ombruk og utslippet fra avfallet uten ombruk). Studien sier nå hva hvert tall er.
+- Hvert areal har ett navn, og 2 655 m² kalles bruksareal.
+
+**Ikke rettet, og lagt fram for brukeren:**
+
+- `prosjektering/ombruk/stokker.md` linje 135 har 387 elementer i 5. etasje, mens bygningsmodellen og studien har 388. Feilen ligger i grunnlaget.
+- Studien sier at de 73 målte kjellerstokkene er tatt ut og tatt vare på. `stokker.md` og regnearket sier at det ikke er avklart. Studien er ikke endret, og punktet står som slutning 44.
+- 2 011 m² i følsomheten kan ikke regnes etter i studien, fordi arealene det bygger på, er tatt ut.
+- Kildelinja i figur 7.1 regner fra 21.01.2026, mens forsiden har prosjektperioden fra 25.02.2026.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.28 `[~]` Studien: ny lesing uten kjennskap til prosjektet
+
+**Mål:** En leser som bare har teksten fra PDF-en, finner ingenting som hindrer forståelsen, og de småtingene som står igjen, er listet for brukeren.
+
+**Bakgrunn:** Oppgaven om uforklarte uttrykk endte med 39 småting som ikke er rettet, ti av dem i sammendraget. Oppgaven om tegninger og stedsnavn endte med tolv uforklarte steder, der tre er rettet. Ingen av dem er lest på nytt etter siste retting, og studien er endret siden. Kravet i begge oppgavene er derfor ikke vist oppfylt.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- Teksten fra PDF-en av studien (`pdftotext -layout`), og ingenting annet for leseren.
+- For den som retter: listene over det som sto igjen, under oppgavene om uforklarte uttrykk og om tegninger og stedsnavn.
+
+**Fremgangsmåte:**
+
+1. Bygg PDF av gjeldende tekst og trekk ut teksten.
+2. Én Sonnet som ikke har lest studien før og ikke får slå opp noe, leser forfra og lister hvert uttrykk, sted, dokument og hver rolle den ikke forstår der det står, med side og setning, og merker det som hindrer forståelsen.
+3. Opus retter det som hindrer forståelsen, med vanlige ord framfor fagord med forklaring i parentes.
+4. Den samme leseren får bare de rettede avsnittene til ny lesing.
+
+**Arbeidsdeling:** Sonnet leser. Opus retter.
+
+**Kontroll:** Nivå 1. Kontrollen er steg 4.
+
+**Stopp og spør:** Rettinger i sammendraget, som brukeren har gått gjennom.
+
+**Ferdig når:** Ny lesing finner ingenting som hindrer forståelsen, og resten er listet under oppgaven.
+
+**Estimat:** 20–30 min.
+
+**Kobling:** T220.21 og T220.22 (de to oppgavene denne avslutter), T220.25–T220.27 (løses først, så teksten er endelig).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`.
+
+**Utført 2026-12-21, ikke i mål etter kravet i oppgaven:** Tre lesere uten kjennskap til prosjektet, en ny i hver runde, leste teksten fra PDF-en forfra uten tilgang til repoet.
+
+| Lesing | Vesentlige | Småting | Merknad |
+|---|---:|---:|---|
+| 1 | 15 | 40 | Roller og firma uten forklaring i sammendraget, tømmermengder og klimaregnskap som ikke kunne følges |
+| 2 | 4 | 41 | 5,2 t som ikke lot seg gjenskape, åtte arealtall, «billigere» uten tall |
+| 3 | 5 | 18 | Ett rettet (opphavet til 23,8 m³). Fire er spørsmål til innholdet, se under |
+
+Roller og firma presenteres nå første gang de nevnes, hver mur og hvert areal har ett navn, og fagord er byttet med vanlige ord eller forklart med noen få ord. Listene over småting fra de to eldre oppgavene om uforklarte uttrykk og stedsnavn er ikke gått gjennom punkt for punkt. Leserne leste i stedet hele teksten forfra.
+
+**Gjenstår:** Den siste leseren hadde fire vesentlige funn som ikke er rettet, fordi de er spørsmål en saksbehandler ville stilt, og de er lagt fram for brukeren: «billigere» om nedplukkingen av 3.–5. etasje har ingen kronetall bak seg. Fleksibiliteten står i sammendraget bare som en rad i tabellen. Det står ikke hvor mange stolper som trengs (tilstandsanalysen regnet med fem, og antallet avklares når stolpene dimensjoneres). Følsomheten 280–895 t står ikke i sammendraget. Teksten er ikke lest på nytt etter siste retting, så kravet om en lesing uten funn som hindrer forståelsen, er ikke vist oppfylt.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.29 `[~]` Studien: intern konsistens og samsvar med regnearket
+
+**Mål:** Samme tall, påstand og navn står likt overalt i studien, og likt i ombruksregnearket.
+
+**Bakgrunn:** Kontrollene har sammenlignet studien med kildene, ikke studien med seg selv. Sammendraget, kapitlene og vedleggene oppgir flere av de samme tallene, og de er skrevet og rettet i ulike omganger. Regnearket er laget fra CSV-ene og viser til kapitler i studien. Kontrollen av regnearket fant at regnearket og studien sier ulikt om kjellerstokkene er tatt ut og lagret.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`: hele.
+- Den eksterne utgaven av regnearket i `leveranser/`, og CSV-ene det lages fra (se `prosjektering/ombruk/README.md`).
+
+**Fremgangsmåte:**
+
+1. Én Sonnet lister hvert tall og hver sentrale påstand som står mer enn ett sted i studien, med alle forekomstene, og merker dem som ikke er like (verdi, enhet, avrunding, forbehold).
+2. Den samme agenten kontrollerer at hver ting har ett navn, at hver henvisning til kapittel, vedlegg, figur og tabell treffer, og at innholdsfortegnelsen stemmer.
+3. Én Sonnet sammenligner regnearket med studien: mengder, klasser, klimatall, det som står om Byantikvaren, og at kapitlene regnearket viser til, finnes og har innholdet.
+4. Avvik rettes i studien, eller i CSV-ene med ny kjøring av `uv run scripts/ombruk_regneark.py`.
+
+**Kontroll:** Nivå 3, to `checker`-agenter (steg 1–2 og steg 3). Hovedsesjonen kontrollerer hvert avvik før retting.
+
+**Stopp og spør:** Avvik der det ikke går fram av kildene hvilken versjon som er riktig.
+
+**Ferdig når:** Lista over avvik er tom eller rettet, og regnearket er laget på nytt hvis kapitler i studien er flyttet.
+
+**Estimat:** 20–30 min.
+
+**Kobling:** T220.17 (studien), T220.23 (regnearket), T220.25–T220.27 (løses først).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, CSV-ene for regnearket i `prosjektering/ombruk/` og regnearket i `leveranser/` ved avvik.
+
+**Utført 2026-12-21, med åpne punkter hos brukeren:**
+
+- **Intern konsistens:** én Sonnet leste studien mot seg selv i tre runder: 2 vesentlige funn og 16 småting, så 1 og 8, så 0 og 2. Alt er rettet. Etter siste runde treffer alle ca. 75 henvisninger til kapittel, vedlegg og figur, alle 34 bildestier finnes, figurnumrene er sammenhengende, anbefalingene i sammendraget er de samme som i 12.1, og arbeidspakkene P1–P14 omtales likt.
+- **Studien mot regnearket:** én Sonnet sammenlignet alle 90 radene og framsiden med studien (4 vesentlige funn, 7 småting). Studien sier nå det samme som framsiden om hvem som grovsorterte og kvalitetssikret, og 12.4 har det byggherren opplyste om Byantikvaren.
+- **Henvisningene fra regnearket:** 167 linjehenvisninger til studien i CSV-ene pekte feil etter kuttene og er oppdatert. Der studien ikke lenger har innholdet, peker henvisningen nå til dokumentet i datagrunnlaget. Regnearket er laget på nytt to ganger med `uv run scripts/ombruk_regneark.py` uten stopp. 15 celler er endret, alle i henvisningene. Teksten i cellene er ikke rørt.
+
+**Åpent, lagt fram for brukeren:**
+
+- Studien sier at de 73 kjellerstokkene er tatt ut og tatt vare på. Regnearket sier at det ikke er avklart.
+- Feltet «Tidligere bruk» på framsiden viser til studien for fiskehandel, saltlager og utleie til butikker og kontor fram til 2025. Det er tatt ut av studien, og kilden er ikke i grunnlagslista.
+- Rad 231-01 sier at partiene er avdekket og vist Byantikvaren. Referatet nevner avdekkingen og ønsket om innlafting, men ikke at partiene ble vist.
+- «Særdeles omfattende» står i ni celler for 3.–5. etasje, men sitatet gjelder tømmerkonstruksjonene i bygget generelt.
+- Regnearket nevnes ikke i studien.
+
+**Ikke kontrollert:** Regnearket etter siste kjøring er sammenlignet celle for celle med script, ikke lest av en kontrollør. De omskrevne henvisningene er sjekket mot linjen de peker på, ikke påstand for påstand. `prosjektering/ombruk/ombruksregneark_kladd.md` del 10 har fortsatt de gamle linjenumrene.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.30 `[x]` Studien: kontroll av PDF-en etter siste endring
+
+**Mål:** PDF-en som skal til Enova, er bygget fra den endelige teksten og kontrollert side for side for layout og manglende innhold.
+
+**Bakgrunn:** Layoutkontrollen ble gjort under oppgaven om tegninger og stedsnavn, på en eldre versjon. Teksten er endret siden, og blir endret igjen av oppgavene om repetisjon, tall, lesing og konsistens.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `prosjektering/ombruk/README.md` og `README.md`: kommandoen for å bygge PDF med `scripts/build_kodeworks_pdf.py`.
+- PDF-en, som sidebilder (`pdftoppm`) og som tekst (`pdftotext -layout`).
+
+**Fremgangsmåte:**
+
+1. Bygg PDF av gjeldende tekst.
+2. Én Sonnet ser gjennom hver side: tabeller og bilder som er kuttet eller går ut over margen, bilder og tegninger som mangler, overskrifter alene nederst på en side, tomme sider, innholdsfortegnelse og sidetall, og at alle kapitler og vedlegg fra Markdown-filen er med.
+3. Feil rettes i Markdown-filen eller i byggescriptet, og PDF-en bygges på nytt.
+4. Samme agent ser på de rettede sidene.
+
+**Kontroll:** Nivå 1. Kontrollen er steg 4.
+
+**Ferdig når:** Gjennomsynet er uten funn, og antall sider og klokkeslettet PDF-en ble bygget, står i oppgaven.
+
+**Estimat:** 10–15 min.
+
+**Kobling:** T220.17 (studien), T220.24–T220.29 og T220.31 (løses først, denne er siste kontroll før studien legges fram for godkjenning).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, PDF-en ved siden av (ikke i git), og `scripts/build_kodeworks_pdf.py` bare ved feil i bygget.
+
+**Utført 2026-12-21:** Én Sonnet så gjennom PDF-en side for side fire ganger, etter hver bygging (71, 61, 58 og 59 sider).
+
+- **Rettet:** Tabellen etter 5.5 hadde kolonneoverskrifter oppå hverandre. Søylediagrammet har fått figurnummer (7.1), desimalkomma og større skrift. Etiketten om tidligere leietakere på figur 2.4 er byttet til «1. etasje».
+- **Siste gjennomsyn:** ingen funn. Alle kapitler og vedlegg, figurene 2.1–2.4, 7.1, 10.1 og E.1–E.4 og alle 24 fotografiene er med. Det er ingen kuttede tabeller eller bilder, ingen rå Markdown og ingen nesten tomme sider.
+- **Endelig PDF:** 59 sider, bygget kl. 13:21. Den ble bygget på nytt etter gjennomsynet, med en rettelse på noen få ord i 5.4. Sidetallet er det samme, og det er bekreftet at rettelsen står i PDF-teksten.
+
+**Gjenstår, styrt av malen:** PDF-en har ingen innholdsfortegnelse, og `scripts/build_kodeworks_pdf.py` har ikke noe valg for det. Noen tabeller deles over sideskift. Kildelinja i figur 7.1 er nevnt under oppgaven om tall.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
+
+### T220.31 `[x]` Studien: lesing mot vinklingsregelen for rapporter til tilskuddsgivere
+
+**Mål:** Hele den endelige teksten er lest av en leser på vår side mot `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`, og det som bryter med regelen, er rettet eller lagt fram for brukeren.
+
+**Bakgrunn:** Den forrige versjonen av studien ble forkastet 20.12 for veike formuleringer og fordi den leste som et verktøy for en kritisk saksbehandler. Nyskrivingen samme kveld ble lest av en leser på vår side. Etter det har teksten vokst fra ca. 15 700 til ca. 20 700 ord uten slik lesing, og den blir kuttet og rettet i oppgavene om repetisjon, endringer, tall, lesing og konsistens. Rettinger etter kontroller er det stedet der forbehold lettest kommer inn igjen.
+
+**Avklart med brukeren (2026-12-21):** Oppgaven opprettes nå og løses ikke før brukeren ber om det.
+
+**Les:**
+
+- `docs/arbeidsregler/vinkling-tilskuddsrapporter.md`: hele, og særlig «Skriv som en del av teamet som har gjort jobben».
+- `docs/arbeidsregler/agenter.md`, «Trinn 4: Kontroll»: rollen for rapport til tilskuddsgiver, og at det ikke brukes en kritisk saksbehandler.
+- `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`: hele.
+- `prosjektering/ombruk/slutninger_til_bekreftelse.md`: slutninger som alt er lagt fram.
+
+**Fremgangsmåte:**
+
+1. Én Opus `reviewer` leser hele studien som en erfaren prosjektleder som kjenner arbeidet. Den lister med linje og forslag til ny tekst:
+   - veike eller passive formuleringer, og vurderinger som står som byggherrens anslag i stedet for fagpersonens,
+   - forbehold og følsomhet utenfor metodeavsnittet,
+   - svar på innvendinger som ikke er reist, og stoff som bare gir mottakeren spørsmål,
+   - arbeid som er gjort, men som teksten ikke viser,
+   - det som gjenstår, skrevet som mangel i stedet for som behov for videre arbeid.
+2. Hovedsesjonen går gjennom funnene. Omformuleringer som ikke endrer innholdet, rettes av Opus. Funn som sier mer enn kildene, føres i lista over slutninger til bekreftelse.
+3. Risikoer og svake poster leseren ser, går til brukeren i chatten og ikke inn i studien.
+4. Den samme leseren får de rettede avsnittene til ny lesing.
+
+**Arbeidsdeling:** Opus leser og retter. Bare én agent skriver til studien.
+
+**Kontroll:** Nivå 3. Oppgaven er selv `reviewer`-delen av kontrollen, og steg 4 er runde to.
+
+**Stopp og spør:** Rettinger i sammendraget, som brukeren har gått gjennom. Nye slutninger ut over kildene. Tall endres ikke i denne oppgaven.
+
+**Ferdig når:** Ny lesing er uten vesentlige funn, og antall funn som er rettet, avvist og lagt fram for brukeren, står i oppgaven.
+
+**Estimat:** 25–40 min.
+
+**Kobling:** T220.17 (studien), T220.25–T220.29 (løses først, så leseren får den endelige teksten), T220.30 (kontrollen av PDF-en, løses etter denne).
+
+**Berørte filer:** `leveranser/2026-12-20_enova_mulighetsstudie_ombruk_fleksibilitet.md`, `prosjektering/ombruk/slutninger_til_bekreftelse.md`.
+
+**Utført 2026-12-21:** Én Opus-agent leste studien som en erfaren prosjektleder på byggherrens side, i tre runder: 13 vesentlige funn og 37 småting, så 5 og 16, så 2 og 1. Etter siste lesing mente leseren at studien er klar til at byggherren leser den når de to siste vesentlige funnene er rettet, og de er rettet med leserens ordlyd.
+
+**Det viktigste som er endret:**
+
+- Sammendraget åpner ikke lenger med at studien er laget for Enova, forsvarer ikke forutsetningen om fundamentene, og har ingen forbehold. Det viser funnene fra åpningen av konstruksjonen (strekkstagene og bolverket).
+- Kapittel 4 peker ikke på en leveranse ved siden av studien, og viser alle temaene studien dekker ut over en kartlegging av det synlige.
+- Tidligere leietakere er tatt ut av teksten og av figur 2.4.
+- Revisjonshistorikken for tømmerregisteret er tatt ut av vedlegg A.
+- Alternative regnemåter og arealer står bare i metoden og følsomheten (11.8 og 11.9).
+- Det som gjenstår, er skrevet som detaljprosjektering i neste fase, ikke som mangler.
+- Vurderingene står som fagpersonens, med rolle og firma.
+- Kompetansen til prosjektledelsen begynner med ledelsen av rehabiliteringen (slutning 45, til bekreftelse).
+
+**Rettinger som førte inn nye problemer, og som ble fanget i neste runde:** Tallrettingene i runde 1 la inn «bruksarealet i søknaden til Enova» og en leveranse fra 2025. Kuttene i runde 2 tok begrunnelsen ut av konklusjonen for 3.–5. etasje. Begge deler er rettet.
+
+**Ikke kontrollert:** De to siste rettelsene (overskriften «Bygget blir stående» i sammendraget og begrunnelsen i 5.5) er ikke lest på nytt av leseren. Tallene og utsagnene i dem er kontrollert mot kildene.
+
+**Lagt fram for brukeren i chatten, ikke tatt inn i studien:** kostnader og budsjett, avviket fra teamet i søknaden, tidsrom per arbeidspakke, planlagt byggestart, Byantikvarens muntlige reaksjon 27.11, om regnearket skal nevnes i studien, og rådgiveren for ombrukskartlegging.
+
+**Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
 
 ---

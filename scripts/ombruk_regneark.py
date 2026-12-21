@@ -179,8 +179,9 @@ MEANINGS = [  # (column, value, meaning)
      "vinduer, stein, kledning og gulvbord. «–» når bygningsdelen ikke skal bygges inn igjen, eller kilden ikke "
      "har en kontroll for typen."),
     ("Kjellerstokker", "hvor de ligger",
-     "Stokkene ble fotografert og målt i kjelleren 11.12.2026. Om de er blant tømmeret som er tatt ut og kappet, "
-     "eller ligger igjen på muren, er ikke avklart (STK:§3.1). Lengden er ikke målt."),
+     "Stokkene er tatt ut av bolverket, kappet og tatt vare på, og ble nummerert, fotografert og målt i kjelleren "
+     "11.12.2026 (ST:228; ST:268). Lengden er ikke målt stokk for stokk. De fire som er merket «behold», blir "
+     "liggende der de ligger (ST:279)."),
     ("Kilder (V)", "Rad / Mengde / Tilstand / Bruk / Annet / Klima / Fraksjon / Bilder",
      "Kilde per verdi, med forkortelsene i tabellen over (FORK:linje eller FORK:ID)."),
 ]

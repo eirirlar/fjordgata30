@@ -390,8 +390,10 @@ Beskrives ikke her. Listen viser hva teamet ikke skal prøve å måle selv. Sond
 
 - Trykksondering (CPTU) med prøveserie ved kanalkanten, ved muren og ved trapperommet: spissmotstand og poretrykk meter for meter, og prøver til laboratoriet for sensitivitet og kvikkleire (`notat_glidning.md`, «Hva trykksonderingen låser»).
 - Treaksforsøk og direkte skjær på prøvene, for forholdene for direkte og passiv skjær (AN196) og for å kalibrere Nkt (AN198).
+- Rutineundersøkelser på prøveseriene ved kanalkanten og ved muren: konsistensgrenser (flytegrense, utrullingsgrense og plastisitetsindeks), vanninnhold og densitet. Plastisitetsindeksen trengs for å bruke de publiserte anbefalingene for Nkt og for direkte og passiv skjær (K202–K204 i `prosjektering/kjeller/kilder.md`).
 - Totalsondering til berg eller fast grunn.
-- Ødometerforsøk og dissipasjon ved trapperommet (M og cv).
+- Ødometerforsøk på prøveseriene ved kanalkanten, ved muren og ved trapperommet (forbelastning, M og cv), og dissipasjon ved trapperommet. Forbelastningen inngår i omregningen fra spissmotstand til skjærstyrke.
+- Ødometer- og treaksforsøk tas i minst to nivåer, på prøver av god kvalitet (Ø72 mm, eventuelt Ø54 mm), slik NVEs prosedyre for valg av skjærstyrkeprofil anbefaler (K203).
 
 **Utstyr og leverandører:**
 

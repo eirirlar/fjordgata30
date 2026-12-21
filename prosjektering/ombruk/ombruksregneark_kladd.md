@@ -57,29 +57,31 @@ Feltene i HRPs rekkefølge og med HRPs ledetekst (HRP:19–54). Kolonne C, «Kil
 
 | Felt (ledetekst som HRP) | Verdi for Fjordgata 30 | Kilde |
 |---|---|---|
-| Navn | Fjordgata 30 – ombrukskartlegging | ST:15, ST:19 |
-| Tidligere bruk | Fiskehandel og saltlager, kontorer, selskapslokaler og lager, og til sist kontor, butikker og minilager. 1. etasje var leid ut til butikker og kontor fram til 2025. | ST:66, ST:90 |
-| Kommune | Trondheim | ST:19, MAT:5 |
-| Gårdsnummer | 401 | RT:26, MAT:11 |
-| Bruksnummer | 149 | RT:26, MAT:11 |
+| Navn | Fjordgata 30 – ombrukskartlegging | ST:15; ST:19 |
+| Tidligere bruk | Kjøpmannsbrygge. Før ombyggingen var kjelleren delvis lager for en båtforening, 1. og 2. etasje hadde kontorer, butikklokaler, selskapslokaler og boder, og 3.–5. etasje sto tomme. | ST:31; ST:69; EK:259–261 |
+| Kommune | Trondheim | ST:19; MAT:5 |
+| Gårdsnummer | 401 | RT:26; MAT:11 |
+| Bruksnummer | 149 | RT:26; MAT:11 |
 | Kartlegging utført av (firma) | KodeWorks Eiendom AS (org.nr. 920 478 506) | ST:18 |
-| Ombrukskartlegger | Prosjektledelsen (KodeWorks Eiendom AS), med prosjekteringsgruppelederen (HRP AS) og koordinatoren (KMTE AS), som kartla de ombrukbare bygningsdelene i bygget på befaringer med en rådgiver for ombrukskartlegging | ST:33, ST:194–196, ST:200 |
-| Kvalitetssikrer | **Åpent.** Ingen har kvalitetssikret regnearket. Forslag: prosjekteringsgruppelederen (HRP AS), når han har gått gjennom det. Han har gått gjennom tømmerregisteret (ST:35), men ikke regnearket. | – |
-| Kulturminnemyndighetens medvirkning | Byantikvaren har fulgt arbeidet gjennom møter og befaringer, ga skriftlige føringer for tømmeret, sa at stokkene kunne kappes i rette lengder og bekreftet på befaring 01.10.2026 at føringene var fulgt. Teksten står i `ombruksregneark_framside.csv` (del 10.3). | ST:784, BYA, BH |
-| Rapportdato/Rev. dato | **Åpent.** Scriptet skriver «Utkast, <dato>» til byggherren har godkjent regnearket. Deretter dato og revisjon 01. | – |
-| Bilde | **Åpent.** Forslag: et foto av sørgavlen mot Fjordgata fra bildebasen, valgt i bildevurderingen. Finnes det ikke et godt nok foto, fasadetegningen E-03 (sørgavlen, eksisterende). | – |
-| Situasjonskart | `prosjektering/ombruk/tegninger/situasjonsplan.png` (situasjonsplanen fra SAAHA, rammesøknaden 2026, med stedsnavnene fra studien) | ST:72 |
-| Byggeår | 1857, påbygd med to etasjer i 1904 | ST:31, ST:66 |
-| Byggets areal, m2 | Ca. 3 456 m² bruttoareal: seks plan med samme grunnflate, ca. 576 m², målt ut til ytterveggene. Bruksareal ca. 2 655 m² uten krypkjelleren. | ST:74, ST:96–97 |
-| Antall etasjer | 5 etasjer og kjelleretasje (seks plan) | ST:66, ST:74 |
-| Tidligere rehabiliteringer, år | 1904: påbygd med to etasjer i bindingsverk. 1980-tallet: betongfundamenter, stål og limtre i kjelleretasjen og 1. etasje, og betongvanger under krypkjelleren fra 1983. 1994: støpte pilarer under brygga (antatt). 1989: takduk. Vinduer skiftet til ulike tider (1977, 1988, 2010, 2016 på noen). Store partier av tømmerveggene er tatt ut og erstattet med reisverk etter lekkasjer, årstall ukjent. | ST:66, ST:88, ST:154; OR23:23–27; INV:56–57, INV:87 |
-| Bæresystem | Laftet tømmer fra kjelleretasjen til og med 3. etasje, bindingsverk i 4. og 5. etasje. Søyler og dragere av tømmer, bjelkelag av rundtømmer. I kjelleretasjen og 1. etasje også stål og limtre fra 1980-tallet. Kjelleretasjen er delt av en tørrmur av skifer (landkaret). Under krypkjelleren står bygget på betongsøyler og tømmerstolper på betongvanger fra 1983. | ST:66, ST:74, ST:80, ST:86, ST:88 |
-| Oppvarmingskilde(r) | Elektrisk, med panelovner. Bygget får vannbåren varme etter ombyggingen. | EK:35–36; INV:109; ST:429 |
-| Beskrivelse | Tekst under | ST:66–90, ST:104, ST:58 |
+| Ombrukskartlegger | Prosjektledelsen (KodeWorks Eiendom AS), med prosjekteringsgruppelederen (HRP AS) og koordinatoren (KMTE AS), som kartla de ombrukbare bygningsdelene i bygget på befaringer med en rådgiver for ombrukskartlegging | ST:141; ST:197–199; ST:203 |
+| Kvalitetssikrer | Prosjekteringsgruppelederen fra HRP AS, med kompetansen fra CV-en og rollene byggherren opplyste (del 10.3). Teksten står i `ombruksregneark_framside.csv`. Bekreftet av byggherren igjen 21.12.2026 (del 11). | BH; ST:198; CV |
+| Kulturminnemyndighetens medvirkning | Byantikvaren har fulgt arbeidet gjennom møter og befaringer, ga skriftlige føringer for tømmeret, sa at stokkene kunne kappes i rette lengder og bekreftet på befaring 01.10.2026 at føringene var fulgt. Teksten står i `ombruksregneark_framside.csv` (del 10.3). | ST:756; BYA; BH |
+| Rapportdato/Rev. dato | 21.12.2026, dagens dato etter byggherrens svar 21.12.2026. Oppdateres hvis regnearket endres de neste dagene. | – |
+| Bilde | `20230116_110004_001.jpg`: hele nordgavlen sett fra kanalen, med stolpene, betongsøylene og skråstagene under, 16.01.2023. Valgt fordi det viser hele bygget utenfra og ingen personer. Studien har ikke noe foto av bygget utenfra. | – |
+| Situasjonskart | `prosjektering/ombruk/tegninger/situasjonsplan.png` (situasjonsplanen fra SAAHA, rammesøknaden 2026, med stedsnavnene fra studien) | ST:75 |
+| Byggeår | 1857, påbygd med to etasjer i 1904 | ST:31; ST:69 |
+| Byggets areal, m2 | Ca. 3 456 m² bruttoareal: seks plan med samme grunnflate, ca. 576 m², målt ut til ytterveggene. Bruksareal ca. 2 655 m² uten krypkjelleren. | ST:77; ST:97; ST:698 |
+| Antall etasjer | 5 etasjer og kjelleretasje (seks plan) | ST:69; ST:77 |
+| Tidligere rehabiliteringer, år | 1904: påbygd med to etasjer i bindingsverk. 1980-tallet: betongfundamenter, stål og limtre i kjelleretasjen og 1. etasje, og betongvanger under krypkjelleren fra 1983. 1994: støpte pilarer under brygga (antatt). 1989: takduk. Vinduer skiftet til ulike tider (1977, 1988, 2010, 2016 på noen). Store partier av tømmerveggene er tatt ut og erstattet med reisverk etter lekkasjer, årstall ukjent. | ST:69; ST:91; ST:149; OR23:23–27; INV:56–57; INV:87 |
+| Bæresystem | Laftet tømmer fra kjelleretasjen til og med 3. etasje, bindingsverk i 4. og 5. etasje. Søyler og dragere av tømmer, bjelkelag av rundtømmer. I kjelleretasjen og 1. etasje også stål og limtre fra 1980-tallet. Kjelleretasjen er delt av en tørrmur av skifer (landkaret). Under krypkjelleren står bygget på betongsøyler og tømmerstolper på betongvanger fra 1983. | ST:69; ST:77; ST:83; ST:89; ST:91 |
+| Oppvarmingskilde(r) | Elektrisk, med panelovner. Bygget får vannbåren varme etter ombyggingen. | EK:35–36; INV:109; ST:404 |
+| Beskrivelse | Tekst under | ST:69; ST:73; ST:77; ST:83; ST:89; ST:101; ST:57 |
+
+Kildene i tabellen er de samme som i `ombruksregneark_framside.csv` og viser til studien slik den er nå (949 linjer). **Tidligere bruk** sa før «Fiskehandel og saltlager … 1. etasje var leid ut til butikker og kontor fram til 2025». Studien har ikke det lenger, og det står bare i `fleksibilitet.md` og forretningsplanen, som ikke er i grunnlagslista. Feltet sier nå bare det studien (kjøpmannsbrygge, kap. 1; bryggebygning, kap. 2.1) og energikartleggingen (s. 8, bruken før ombyggingen) bærer.
 
 **Beskrivelse (forslag):** Fjordgata 30 er en kjøpmannsbrygge av laftet tømmer fra 1857, påbygd med to etasjer i bindingsverk i 1904. Bygget står på tvers av Fjordgata, med sørgavlen mot gata og nordgavlen mot kanalen, og langveggene inntil Fjordgata 32 i vest og Fjordgata 28 i øst. Det har seks plan med samme grunnflate, ca. 576 m²: kjelleretasjen og 1.–5. etasje. Kjelleretasjen er delt av en tørrmur av skifer. Innenfor muren ligger kjelleren, og mot kanalen en krypkjeller over stolper og betongsøyler. Bygget har antikvarisk verdi klasse B, er bevaringsregulert og står på automatisk fredet bygrunn. Det rehabiliteres til minilager med kontor og næring i 1. etasje (rammetillatelse 17.12.2026). Konstruksjonen er avdekket i kjelleretasjen og 1.–2. etasje i 2026. Studien anbefaler at 3.–5. etasje plukkes ned og settes opp igjen med det uskadde tømmeret og gulvbordene.
 
-Kilder for beskrivelsen: ST:66 (byggeår, vern, bruk), ST:70 (naboene), ST:74 (planene), ST:80 og ST:86 (muren og krypkjelleren), ST:104 (rammetillatelsen og avdekkingen), ST:58 (anbefalingen for 3.–5. etasje).
+Kilder for beskrivelsen: ST:69 (byggeår, vern, bruk), ST:73 (naboene), ST:77 (planene), ST:83 og ST:89 (muren og krypkjelleren), ST:101 (rammetillatelsen og avdekkingen), ST:57 (anbefalingen for 3.–5. etasje).
 
 Byggherren bør vite: HRP fører personnavn på framsiden (HRP:32–34). Prosjektet omtaler fagpersonene med rolle og firma i leveranser (`docs/prosjektteam.md`, «Slik omtales de i leveranser til eksterne»), og framsiden følger det.
 
@@ -232,6 +234,7 @@ Kolonner fra HRP som er slått sammen eller delt: HRPs «Mengde (stk/m2/lm)» er
 | leveres som avfall, til materialgjenvinning (metall, EE-avfall) | 5 | Gjenvinning |
 | leveres som avfall, til energigjenvinning eller deponi | 6 eller deponi | Avfall |
 | ikke avklart | etter forslaget i kilden | etter forslaget, og kommentaren sier at det er et forslag |
+| ikke avklart, der kildene er uenige om delen blir stående (limtreet 222-03, stålplatene 235-03 og 235-04, kanalnettet 362-01) | – | gjelder materialet hvis det tas ut; kommentaren sier at det avgjøres i prosjekteringen. Regnearket kartlegger tilstand og ombrukspotensial, ikke om delen blir stående (byggherren 21.12.2026, del 11). |
 
 ### 5.4 Miljøeffekt
 
@@ -254,7 +257,7 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 
 ## 6. Radlista (skjelett)
 
-90 rader. Kildene gir et tall innenfor anslaget på 60–100. Fordeling på kode står under tabellen. Kolonnen «Fra» er grunnlagsfila og linja raden kommer fra. «Kode?» betyr at koden er foreløpig.
+95 rader (90 i første utgave og fem lagt til etter byggherrens svar 21.12.2026: 224-03, 287-01, 312-01, 362-01 og 411-01, se del 11). Kildene gir et tall innenfor anslaget på 60–100. Fordeling på kode står under tabellen. Kolonnen «Fra» er grunnlagsfila og linja raden kommer fra. «Kode?» betyr at koden er foreløpig.
 
 | Rad-ID | NS 3451 | Bygningsdel | Etasje eller sted | Fra |
 |---|---|---|---|---|
@@ -290,6 +293,7 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 | 223-13 | 223 (kode?) | Løse stokker tatt ut av kjelleren: ikke egnet | kjelleren og 1. etasje (lager) | STK:136, STK:165 |
 | 224-01 | 224 (kode?) | Strekkstag på tvers mellom langveggene | kjelleretasjen | ST:150, ST:587 |
 | 224-02 | 224 | Kryssavstivere i stål | under brygga | INV:101 |
+| 224-03 | 224 | Skråstag av rundtømmer mellom stolpene | under brygga | REG:584, REG:554 (tømmerregisteret) |
 | 231-01 | 231 | Laftevegger (yttervegger) | flere etasjer: kjelleretasjen–2. etasje | STK:132, OR23:231.1 |
 | 231-02 | 231 | Yttervegger, laftet | 3. etasje | STK:150, E35:18 |
 | 231-03 | 231 | Yttervegger, bindingsverk | 4. etasje | STK:151, E35:18 |
@@ -339,8 +343,12 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 | 281-02 | 281 | Innvendige tretrapper fra 2. etasje (2) | 2. etasje | INV:107, OR23:281.2 |
 | 281-03 | 281 | Innvendige tretrapper fra 3. etasje (2) | 3. etasje | INV:107, OR23:281.3 |
 | 281-04 | 281 | Innvendig tretrapp fra 4. etasje (1) | 4. etasje | INV:107, OR23:281.4 |
+| 287-01 | 287 | Rekkverk, håndlister og fendere av tre | flere etasjer: 1.–4. etasje | OR23:211–213 (der ført som 235.1–4) |
+| 312-01 | 312 | Ledningsnett for sanitærinstallasjoner (kobberrør) | flere etasjer: hele bygget | OR23:312 |
 | 331-01 | 331 | Brannslangeskap | flere etasjer: alle | INV:113 |
 | 332-01 | 332 | Sprinkleranlegg | flere etasjer: alle | INV:113, OR23:330 |
+| 362-01 | 362 | Kanalnett for luftbehandling (stålkanaler) | flere etasjer: 1. og 2. etasje og kjøkkenavtrekket | OR23:362 |
+| 411-01 | 411 | Kabelføringer | flere etasjer: alle | OR23:441 (koden heter 411 i HRPs liste) |
 | 442-01 | 442 | Lysarmaturer i tak (levert) | 2. etasje | INV:111 |
 | 452-01 | 452 | Panelovner | flere etasjer: utleide lokaler | INV:109 |
 | 454-01 | 454 | Varmtvannsberedere | flere etasjer: kjøkken og toaletter | INV:110 |
@@ -349,13 +357,13 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 | 627-02 | 627 (kode?) | Elektrisk vinsj med trinser | 5. etasje (trolig) | INV:97 |
 | 799-01 | 799 (kode?) | Teglkonstruksjon utenfor kjelleren (trolig brønn eller kum) | utenfor bygget | INV:47 |
 
-**Fordeling på kode (90 rader):** 216: 8 · 219: 1 · 222: 8 · 223: 13 · 224: 2 · 231: 4 · 234: 8 · 235: 5 · 236: 1 · 242: 4 · 244: 3 · 251: 1 · 255: 7 · 256: 3 · 261: 2 · 262: 2 · 263: 1 · 264: 1 · 265: 1 · 271: 1 · 273: 1 · 281: 4 · 331: 1 · 332: 1 · 442: 1 · 452: 1 · 454: 1 · 499: 1 · 627: 2 · 799: 1. Etter hovedgruppe: 21 grunn og fundamenter 9, 22 bæresystemer 23, 23 yttervegger 18, 24 innervegger 7, 25 dekker 11, 26 yttertak 7, 27 fast inventar 2, 28 trapper 4, 3 VVS 2, 4 elkraft 4, 6 andre installasjoner 2, 7 utendørs 1.
+**Fordeling på kode (95 rader):** 216: 8 · 219: 1 · 222: 8 · 223: 13 · 224: 3 · 231: 4 · 234: 8 · 235: 5 · 236: 1 · 242: 4 · 244: 3 · 251: 1 · 255: 7 · 256: 3 · 261: 2 · 262: 2 · 263: 1 · 264: 1 · 265: 1 · 271: 1 · 273: 1 · 281: 4 · 287: 1 · 312: 1 · 331: 1 · 332: 1 · 362: 1 · 411: 1 · 442: 1 · 452: 1 · 454: 1 · 499: 1 · 627: 2 · 799: 1. Etter hovedgruppe: 21 grunn og fundamenter 9, 22 bæresystemer 24, 23 yttervegger 18, 24 innervegger 7, 25 dekker 11, 26 yttertak 7, 27 fast inventar 2, 28 trapper og rekkverk 5, 3 VVS 4, 4 elkraft 5, 6 andre installasjoner 2, 7 utendørs 1 (talt med script).
 
 **Dekning:** alle 49 radene i tabellene i `inventar.md` (INV:40–48, 56–62, 68–74, 82–90, 96–101, 107–113, 121–124) og alle 11 elementgruppene i STK 5.1 (STK:127–137) har minst én rad. Gruppene for 3., 4. og 5. etasje (STK:133–135) er delt på elementgruppene med volumene i STK:150–152. Tregulvet i 3.–5. etasje (INV:71) og gulv og dekker i STK:150–152 er de samme radene (255-04 til 255-06).
 
 **Rader som ikke står i `inventar.md` eller STK 5.1** (8), tatt med fra studien og klimaberegningen fordi de er bygningsdeler som blir stående, tas ut eller er levert: 216-07, 216-08, 222-03 (står i STK 5.1, men med annen planlagt bruk i KG), 223-07, 224-01, 251-01, 256-03, 261-01.
 
-**Ikke tatt med fra ombruksrapporten fra 2023:** 241 bærende innervegger (innkledde søylerekker, OR23:115–119, dekkes av søylene), 287 rekkverk og håndlister (OR23:211–213, der ført som 235.1–4), 312 ledningsnett for sanitær (OR23:217), 362 kanalnett for ventilasjon (OR23:227), 410 og 441 el-anlegg og kabelføring (OR23:232–240). De står ikke i `inventar.md` eller studien. Se åpne punkter.
+**Fra ombruksrapporten fra 2023 (avgjort 21.12.2026, del 11):** 287 rekkverk og håndlister (OR23:211–213, der ført som 235.1–4), 312 ledningsnett for sanitær, 362 kanalnett for ventilasjon og 441 kabelføring (koden 411 i HRPs liste) har fått hver sin rad, fordi rapporten dokumenterer dem som bygningsdeler. Mengden står som «ikke kartlagt», fordi rapporten har «ikke-beregnet», og status som «ikke kartlagt», fordi ingen kilde sier hva som står igjen etter at innredningen i 1. og 2. etasje er tatt ned. 410 el-anlegget (eldre sikringsskap, blanding av nytt og gammelt) er det samme som 499-01, som har fått OR23:410 som kilde. 241 bærende innervegger (innkledde søylerekker, OR23:115–119) dekkes av søylene og får ikke egen rad.
 
 ## 7. Åpne punkter og usikkerhet
 

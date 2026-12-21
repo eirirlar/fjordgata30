@@ -119,7 +119,7 @@ def fig_per_month(rows: list[dict]) -> None:
     fractions = [f for f in STYLE if f in data] + sorted(f for f in data if f not in STYLE)
     total = sum(sum(v.values()) for v in data.values())
 
-    fig, ax = plt.subplots(figsize=(7.2, 3.9))
+    fig, ax = plt.subplots(figsize=(7.2, 4.2))
     x = range(len(months))
     bottom = [0.0] * len(months)
     for f in fractions:
@@ -130,19 +130,20 @@ def fig_per_month(rows: list[dict]) -> None:
         bottom = [b + v for b, v in zip(bottom, vals)]
     for i, b in enumerate(bottom):
         if b > 0:
-            ax.text(i, b + 0.3, num_no(b), ha="center", va="bottom", fontsize=8)
+            ax.text(i, b + 0.3, num_no(b), ha="center", va="bottom", fontsize=10)
     ax.set_xticks(list(x), [MONTHS[m - 1] for _, m in months])
-    ax.set_ylabel("Tonn")
+    ax.set_ylabel("Tonn", fontsize=11)
+    ax.tick_params(labelsize=11)
     ax.set_ylim(0, max(bottom) * 1.15 + 0.5)
     tonnes_axis(ax)
     ax.grid(axis="y", color="#dddddd", linewidth=0.5)
     ax.set_axisbelow(True)
     tidy(ax)
-    ax.legend(frameon=False, fontsize=8, loc="upper left")
-    ax.set_title(f"Avfall levert til Franzefoss per måned i tilskuddsperioden, {GRANT_START.year} "
-                 f"(i alt {num_no(total)} tonn)", fontsize=10, loc="left")
+    ax.legend(frameon=False, fontsize=10, loc="upper left")
+    ax.set_title(f"Avfall levert til Franzefoss per måned i tilskuddsperioden, {GRANT_START.year}\n"
+                 f"(i alt {num_no(total)} tonn)", fontsize=11.5, loc="left")
     source_note(fig, f"Kilde: veide leveranser i Franzefoss sin kundeportal (franzefoss.csv). "
-                     f"Tilskuddsperioden er regnet fra {date_no(GRANT_START)} til {date_no(GRANT_END)}.")
+                     "Prosjektperioden er 25.02.2026 til 25.12.2026.")
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     save_figure(fig, OUT / "avfall_per_maaned")
     plt.close(fig)

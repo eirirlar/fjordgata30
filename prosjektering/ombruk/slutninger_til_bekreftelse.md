@@ -49,9 +49,9 @@ Hvert punkt har: **Studien** (kapittel og kort gjengivelse), **Kildene** (fil og
    - **Slutning:** plan → utført.
 
 9. **Rådgiveren for ombrukskartlegging og de to befaringene** (forrige 4 og 13)
-   - **Studien:** kap. 1 (koordinatoren og PGL «kartla det som kan brukes igjen, på to befaringer med en rådgiver for ombrukskartlegging»), 3.2 Befaringene (hva som kan stå, tas ned og undersøkes, og «Det de fant, er ført videre» i kap. 6 og i tømmerregisteret), 3.7 (egen rad med kompetanse «Ombrukskartlegging», og samme oppgave i radene for PGL og koordinator).
-   - **Kildene:** historikken 11.03 og 11.04.2026, begge merket estimert: arbeidsøkt med «rådgiver ombrukskartlegging», ca. 4 timer (`historikk.md`:306, 328). Det finnes ikke notater, referat eller mengder fra befaringene, og statusmøtene 13.03 og 14.04 sier at ombrukskartleggingen venter (`prosjektering/ombruk/inventar.md`:32).
-   - **Slutning:** hvem rådgiveren var og hva rådgiveren kan, hva befaringene fant, og at funnene er ført videre i kap. 6 og registeret.
+   - **Studien** (etter runde 2): 3.2 Befaringene (koordinatoren og PGL «gikk gjennom bygget sammen med en rådgiver for ombrukskartlegging og pekte ut hva som kan stå, hva som kan tas ned og brukes igjen, og hvor konstruksjonen måtte åpnes for å vurderes»), 3.7 (egen rad: «Deltok på de to første befaringene sammen med koordinatoren og prosjekteringsgruppelederen»). Rådgiveren er ikke lenger nevnt i sammendraget eller i radene for PGL og koordinator.
+   - **Kildene:** historikken 11.03 og 11.04.2026, begge merket estimert: arbeidsøkt med «rådgiver ombrukskartlegging», ca. 4 timer (`historikk.md`:306, 328). Det finnes ikke notater, referat eller mengder fra befaringene, og statusmøtene 13.03 og 14.04 sier at ombrukskartleggingen venter (`prosjektering/ombruk/inventar.md`:32). Ingen kilde beskriver hva rådgiveren gjorde.
+   - **Slutning:** at befaringene pekte ut hva som kan stå, tas ned og brukes igjen, og hvor konstruksjonen måtte åpnes, og hvem rådgiveren var.
 
 10. **Prosjekteringsgruppelederens gjennomgang av tømmerregisteret** (forrige 10)
     - **Studien:** kap. 1 («gikk gjennom alle radene og sluttet seg til vurderingene»), 3.2, 3.7, 4 («gjennomgått av to fagpersoner»), 5.1 pkt. 5 («med egne vurderinger av demontering og ombruk ... og sluttet seg til vurderingene»), 5.5 og 12.2 arbeidspakke 1 (diameter for 305 rader).
@@ -257,3 +257,80 @@ Byggherren har bekreftet disse. De står ikke blant de åpne punktene.
 - **Dekket av kilde, eller ikke en slutning:** 17 (`stotte/2026-06-24_kmf_framdriftsrapport.md`:204), 19, 20 (`referat/2026-08-12_befaring_byantikvaren_kmf.md`:95–102), 25 (`stotte/2026-11-30_kmf_sluttrapport.md`:137), 26 (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`:708), 44, 45, 54, 59 (`referat/2026-11-24_statusmote_14.md`:25) og 66.
 - **Flyttet til «Avklart»:** 1, 6, 35 og 55.
 - **Slått sammen:** 3+60, 4+13, 5+33+34, 9+23+27, 11+53+58, 21+22, 24+47, 28+29, 30+31, 38+69, 63+64. Punkt 49 inngår i punkt 2.
+
+## Etter første kontrollrunde (21.12.2026)
+
+Studien er rettet og kortet etter første kontrollrunde. Punktene 44–49 under er nye. Numrene i avsnittet «Forhold til forrige liste» over viser fortsatt til lista fra 20.12. Lista viser til kapitler i studien, ikke linjer, så ingen henvisninger flytter seg.
+
+44. **De 73 kjellerstokkene er tatt ut og tatt vare på** (ny)
+    - **Studien:** kap. 1 («De 73 største og friskeste er tatt vare på»), 5.1 pkt. 3 og «Slik henger tallene sammen» (tømmeret som er tatt ut av kjelleren, ca. 30 m³, er de 73 målte stokkene og annet tømmer), 5.3 («tømmeret fra bolverket som teamet valgte ut og tok vare på da de tverrgående stokkene ble tatt ut»), 5.4 («de 73 målte stokkene, 6,2 m³, og ca. 23,8 m³ annet tømmer»), 7.3, 12.2 arbeidspakke P9.
+    - **Kildene:** stokkene ble målt og fotografert i kjelleren 11.12.2026, to uker etter at kappingen var ferdig 13.–27.11. «Om de målte stokkene er blant dem, eller ligger igjen på muren, er ikke avklart» (`prosjektering/ombruk/stokker.md`:69, samme i :137, :144 og :249). De 23,8 m³ er antakelsen AN76 minus de 73, «så de ikke telles to ganger» (:144). Regnearket sier det samme som `stokker.md` (rad 223-08 til 223-13). Fire av stokkene er merket «beholdes» og skal bli liggende der de ligger (`stokker.md`:114).
+    - **Slutning:** at de 73 er blant stokkene som ble tatt ut og lagret, og dermed at tømmeret som er tatt ut, er 6,2 + 23,8 m³. Ligger de igjen på muren, er det tatt ut ca. 30 m³ i tillegg til dem, og klassetallene i 5.4 og 7.3 endres. Studien bruker byggherrens beskrivelse.
+
+45. **Prosjektledelsens kompetanse** (ny, formulert etter vinklingsleseren)
+    - **Studien:** 3.7 («Har ledet rehabiliteringen av bygget som byggherre, med prosjektering, søknader og dialog med kulturminnemyndighetene. Bruker erfaring med datamodellering og analyse fra systemutvikling til registrene, mengdene og beregningsprogrammet»).
+    - **Kildene:** `docs/prosjektteam.md`:9 (leder prosjektet, søknader og dialog med myndigheter, har bygget tømmerregisteret og laget beregningene). Forrige utgave av studien: «Teknologibakgrunn og lang erfaring fra systemutvikling, datamodellering og prosjektledelse».
+    - **Slutning:** at erfaringen fra systemutvikling er brukt til registrene og beregningsprogrammet, og formuleringen «som byggherre».
+
+46. **«Tømmerkasser» i søknaden er bolverket og kavlegulvet** (ny, fra kontrollen av utsagn)
+    - **Studien:** kap. 6 («Det søknaden til Enova omtalte som bærende «tømmerkasser» i kjelleren, viste seg ved åpningen å være bolverket og kavlegulvet»).
+    - **Kildene:** søknaden nevner «bærende tømmerkasser som er løftet for å skape takhøyde» og ikke bolverk eller kavlegulv (`bakgrunn/stotte/enova_om/enova_soeknad_ombrukskartlegging.md`:13).
+    - **Slutning:** at det søknaden kalte tømmerkasser, er det samme som bolverket og kavlegulvet.
+
+47. **Tømmeret i krypkjelleren blir liggende til Riksantikvaren har vurdert det** (ny, fra kontrollen av utsagn)
+    - **Studien:** 8.4 pkt. 1 («Bjelkene og stokkene i krypkjelleren og stolpene under den ... blir liggende etter prosjektets plan til Riksantikvaren har vurdert dem»), 12.4 («tømmeret i krypkjelleren» blant temaene for dialogen).
+    - **Kildene:** prosjektets egen plan (`prosjektering/ombruk/strategi.md`:75 og :197, `stokker.md`:131) og e-posten 27.10.2026 (`bakgrunn/2026-11-27_epostkorrespondanse_riving_kjeller_okt_nov.md`:540). Riksantikvaren har ikke uttalt seg om tømmeret i krypkjelleren.
+    - **Slutning:** at Riksantikvaren skal vurdere tømmeret før det tas ut. Studien skriver det som prosjektets plan, ikke som et krav fra Riksantikvaren.
+
+48. **De fem ubrukte fundamentene står mellom søylerekke 4 og tverrmuren** (ny)
+    - **Studien:** 2.1 («Mellom søylerekke 4 og tverrmuren står fem fundamenter fra 1980-tallet som aldri ble tatt i bruk»), 3.2, vedlegg D («rekke 5 for de ubrukte fundamentene nærmere tverrmuren»).
+    - **Kildene:** fem fundamenter, fire målt (`prosjektering/kjeller/avklaringer.md`:165, S41). Plasseringen er antakelsen AN80: rekke 5 er «trolig» akse 5, og «Plasseringen er ikke oppgitt i kildene» (`prosjektering/kjeller/antakelser.md`:111).
+    - **Slutning:** plasseringen, som følger antakelsen i kjellergrunnlaget.
+
+49. **Byantikvaren: møter, stokkene sett sammen, og kapping i rette lengder** (ny, opplyst av byggherren)
+    - **Studien:** 3.1 og 12.4 («Byantikvaren har fulgt arbeidet gjennom møter og befaringer ... sa at stokkene kunne kappes i rette lengder, slik at de faktisk blir brukt igjen»).
+    - **Kildene:** byggherrens opplysning 21.12.2026, ordrett i `prosjektering/ombruk/ombruksregneark_kladd.md` del 10.3. Ingen referat dekker uttalelsen om rette lengder.
+    - **Slutning:** ingen ut over byggherrens opplysning. Punktet står her fordi uttalelsen er fra en myndighet og bare har byggherren som kilde.
+
+**Endret i studien etter runde 1, for punktene over 44:**
+
+- **Punkt 3, 4 og 5:** Byantikvarens ros av stokkene står bare i 3.2, og som referatet sier det («alt som til da var kappet bort», «til gjenbruk i andre deler av bærekonstruksjonen utenfor steinmuren»), uten tolkningen «stolpene under krypkjelleren». Rosen er tatt ut av 8.2, 9.2 og 12.4. «Særdeles omfattende» står bare i 5.5, som Byantikvarens beskrivelse fra 2024 av skadene bak platene og pussen på langveggene, og er tatt ut av sammendraget. Punkt 5 er dermed løst.
+- **Punkt 6:** det som sto i 3.3 om arkitektens underlag, dialogen med Byantikvaren og prisunderlaget, står nå i 5.5 under «Hva som er kartlagt», med «prosjektledelsen» i stedet for «byggherren».
+- **Punkt 9:** setningen om rådgiveren for ombrukskartlegging er tatt ut av sammendraget. Befaringene står i 3.2 og raden i 3.7.
+- **Punkt 11:** «og trolig peling av mer av grunnflaten» og setningen om at fundamentene detaljprosjekteres med rådgivende ingeniør bygg og om planen for uavhengig kontroll, er tatt ut av 11.4. Punktet gjelder nå bare prosjektets vurdering av hva et nybygg ville trenge.
+- **Punkt 12:** sammendraget sier nå at rådgivende ingeniør bygg «har vurdert konstruksjonen». Den ukentlige kontakten (3.1) og kontrollen av muren (3.2, 3.7) står fortsatt.
+- **Punkt 19:** «fast befaring annenhver uke» er tatt ut. Studien sier «gjennom møter og befaringer», jf. punkt 49. Punkt 19 er dermed løst.
+- **Punkt 28:** «I neste fase» er tatt ut av 3.7. Godkjenningen av hver stokk står i 5.2 og i arbeidspakkene P4 og P8.
+- **Punkt 30 og 31:** 3.8 heter nå «Hva arbeidsformen ga», og kapittel 4 sier at kartleggingen «går ut over en kartlegging av det som er synlig».
+- **Punkt 36:** 5.5 sier nå at nedplukkingen «gir grunnlag for å dokumentere bæreevnen til gammelt rundtømmer», uten «metoden prosjektet utvikler».
+- **Punkt 39:** «med fasadevinduene som den fjerde veggen» er tatt ut av 2.1.
+
+## Etter andre kontrollrunde (21.12.2026)
+
+Punkt 9 og 47 er rettet over. Ingen nye punkter. Endret i studien:
+
+- **Punkt 2:** 5.5 sier nå at prosjekteringsgruppelederen vurderer nedplukking som billigst «ut fra erfaringen med tradisjonelt tømmerarbeid i antikvarisk istandsetting og prisunderlaget prosjektledelsen har». Setningen «Valget hviler på tre forhold» er strøket. Slutningen om at «trolig billigere» er blitt «billigst», står.
+- **Punkt 3:** omvisningen i de øvre etasjene med Riksantikvaren er tatt ut av 5.5. Riksantikvarens befaring står bare i 3.2.
+- **Punkt 12:** «ukentlig kontakt med rådgivende ingeniør bygg» er tatt ut av 3.1. Raden for PGL i 3.7 har fortsatt «Holdt kontakten med rådgivende ingeniør bygg», og kontrollen av muren står i 3.2 og 3.7.
+- **Punkt 30 og 31:** 3.8 er strøket. 3.1 har én setning: «Funnene gikk videre til den som måtte ta stilling til dem». Kapittel 4 sier igjen at kartleggingen «går langt ut over» det ombruksrapporten fra 2023 kartla.
+- **Punkt 36:** avsnittet om nedplukkingen som ombruksprosjekt i full skala er kortet til én setning, uendret i innhold.
+- **Punkt 44:** sammendraget oppgir 366 m³ med henvisning til 5.4 og sier ikke lenger at fire av stokkene blir liggende. 7.3 viser til 5.4 for tømmeret.
+
+## Etter tredje kontrollrunde (21.12.2026)
+
+50. **Grovsorteringen: hva som ble sortert** (ny)
+    - **Studien:** 3.1 pkt. 5 («Koordinatoren fra KMTE AS grovsorterte tømmeret og bygningsdelene etter hva som kan brukes igjen, og prosjekteringsgruppelederen fra HRP AS kvalitetssikret sorteringen og bidro selv til den»), 3.7 (radene for koordinator og PGL).
+    - **Kildene:** byggherrens opplysning 21.12.2026: «[Koordinatoren]/KMTE har grovsortert, [prosjekteringsgruppelederen] har kvalitetssikret og også bidratt til sortering», og kvalitetssikringen var «i hovedsak» hans rolle (`prosjektering/ombruk/ombruksregneark_kladd.md`:548). Opplysningen ble gitt om ombrukskartleggingen, men sier ikke hva som ble sortert.
+    - **Slutning:** objektet «tømmeret og bygningsdelene etter hva som kan brukes igjen», sluttet fra sammenhengen. «I hovedsak» er ikke tatt med.
+
+51. **«Funnene gikk videre til den som måtte ta stilling til dem»** (ny, fra kontrollen av utsagn)
+    - **Studien:** 3.1, avsnittet etter de fem trinnene. Setningen erstatter 3.8, der strekkstagene, stålet i 1. etasje og bolverket var eksemplene.
+    - **Kildene:** ingen samlet kilde. Eksemplene står i 3.2: strekkstagene til rådgivende ingeniør bygg (`historikk.md`:330), stålet i 1. etasje til rådgivende ingeniør bygg, bolverket til Byantikvaren og Kulturminnefondet (`referat/2026-08-12_befaring_byantikvaren_kmf.md`).
+    - **Slutning:** evaluerende generalisering om arbeidsformen.
+
+**Endret i studien etter runde 3:** R60 står nå som forutsatt av rådgivende ingeniør bygg «etter brannkonseptet» (`bakgrunn/kjeller/2026-02-10_notat_rib.md`:40). Rådgiveren for ombrukskartlegging «deltok på de to befaringene» (punkt 9). Sammendraget sier «73 stokker er tatt vare på» i stedet for «de 73 største og friskeste» (punkt 22 og 44). «Valget hviler på tre forhold» er satt inn igjen i 5.5 (punkt 2).
+
+52. **Byggestarten følger når igangsettingstillatelsen foreligger, innenfor kravet om byggestart innen fem år** (ny, 21.12.2026)
+    - **Studien:** 2.2, linje 101 («Byggestarten for kjelleren og istandsettingen av konstruksjonen og fasadene følger når igangsettingstillatelsen … foreligger, innenfor programmets krav om byggestart innen fem år»).
+    - **Kildene:** «Byggestart | Ca. januar 2027», etter «IG-godkjenning | Ca. desember 2026» (`bakgrunn/2026-06-01_arbeidsbeskrivelse.md`:132), og «Byggestart (IG innvilget) | Nov 2026 – Jan 2027» (`forretningsplan/forretningsplan.md`:468). Begge forutsatte igangsettingstillatelse i desember 2026. Rammetillatelsen kom 17.12.2026, og søknaden om igangsettingstillatelse er ikke sendt.
+    - **Slutning:** at byggestarten ligger innenfor fem år. Studien har ikke noe årstall.

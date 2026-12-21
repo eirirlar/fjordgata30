@@ -87,11 +87,10 @@ NEIGHBOURS = [
     {"text": "Fjordgata 28 (øst)", "at": (1700, 328), "size": 70},
     {"text": "Fjordgata 32 (vest)", "at": (2300, 2045), "size": 70},
 ]
-# 1st floor (E-10): the walls, the neighbours and the earlier use. The rooms of the shops and offices are not
-# told apart in the sources, so the use is given for the floor as a whole.
+# 1st floor (E-10): the walls, the neighbours and the floor name. Earlier tenants are not named in the study.
 PLAN_1_LABELS = NEIGHBOURS + [
     {"text": "Østre langvegg", "at": (1750, 700), "size": 76, "to": [(1750, 530)]},
-    {"text": "Butikker og kontor\nfram til 2025", "at": (1050, 1190), "size": 76},
+    {"text": "1. etasje", "at": (1050, 1190), "size": 76},
     {"text": "Sørgavlen mot Fjordgata", "at": (2250, 1330), "size": 76, "to": [(2830, 1330)]},
     {"text": "Nordgavlen", "at": (640, 1600), "size": 76, "to": [(290, 1600)]},
     {"text": "Vestre langvegg", "at": (2300, 1760), "size": 76, "to": [(2300, 1850)]},
