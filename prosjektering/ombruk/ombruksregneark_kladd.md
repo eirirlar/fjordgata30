@@ -64,8 +64,8 @@ Feltene i HRPs rekkefølge og med HRPs ledetekst (HRP:19–54). Kolonne C, «Kil
 | Bruksnummer | 149 | RT:26; MAT:11 |
 | Kartlegging utført av (firma) | KodeWorks Eiendom AS (org.nr. 920 478 506) | ST:18 |
 | Ombrukskartlegger | Prosjektledelsen (KodeWorks Eiendom AS), med prosjekteringsgruppelederen (HRP AS) og koordinatoren (KMTE AS), som kartla de ombrukbare bygningsdelene i bygget på befaringer med en rådgiver for ombrukskartlegging | ST:141; ST:197–199; ST:203 |
-| Kvalitetssikrer | Prosjekteringsgruppelederen fra HRP AS, med kompetansen fra CV-en og rollene byggherren opplyste (del 10.3). Teksten står i `ombruksregneark_framside.csv`. Bekreftet av byggherren igjen 21.12.2026 (del 11). | BH; ST:198; CV |
-| Kulturminnemyndighetens medvirkning | Byantikvaren har fulgt arbeidet gjennom møter og befaringer, ga skriftlige føringer for tømmeret, sa at stokkene kunne kappes i rette lengder og bekreftet på befaring 01.10.2026 at føringene var fulgt. Teksten står i `ombruksregneark_framside.csv` (del 10.3). | ST:756; BYA; BH |
+| Kvalitetssikrer | Prosjekteringsgruppelederen fra HRP AS, med kompetansen fra CV-en og rollene byggherren opplyste (del 10.3). Teksten står i `ombruksregneark_framside.csv`. Bekreftet av byggherren igjen 21.12.2026 (del 11). | BH; ST:135; ST:198; ST:199; CV |
+| Kulturminnemyndighetens medvirkning | Byantikvaren har fulgt arbeidet gjennom møter og befaringer, ga skriftlige føringer for tømmeret, sa at stokkene kunne kappes i rette lengder og bekreftet på befaringen 01.10.2026 at alt som til da var kappet bort, var i tråd med føringene. Teksten står i `ombruksregneark_framside.csv` (del 10.3). | ST:163; ST:756; BYA; BH |
 | Rapportdato/Rev. dato | 21.12.2026, dagens dato etter byggherrens svar 21.12.2026. Oppdateres hvis regnearket endres de neste dagene. | – |
 | Bilde | `20230116_110004_001.jpg`: hele nordgavlen sett fra kanalen, med stolpene, betongsøylene og skråstagene under, 16.01.2023. Valgt fordi det viser hele bygget utenfra og ingen personer. Studien har ikke noe foto av bygget utenfra. | – |
 | Situasjonskart | `prosjektering/ombruk/tegninger/situasjonsplan.png` (situasjonsplanen fra SAAHA, rammesøknaden 2026, med stedsnavnene fra studien) | ST:75 |
@@ -234,7 +234,8 @@ Kolonner fra HRP som er slått sammen eller delt: HRPs «Mengde (stk/m2/lm)» er
 | leveres som avfall, til materialgjenvinning (metall, EE-avfall) | 5 | Gjenvinning |
 | leveres som avfall, til energigjenvinning eller deponi | 6 eller deponi | Avfall |
 | ikke avklart | etter forslaget i kilden | etter forslaget, og kommentaren sier at det er et forslag |
-| ikke avklart, der kildene er uenige om delen blir stående (limtreet 222-03, stålplatene 235-03 og 235-04, kanalnettet 362-01) | – | gjelder materialet hvis det tas ut; kommentaren sier at det avgjøres i prosjekteringen. Regnearket kartlegger tilstand og ombrukspotensial, ikke om delen blir stående (byggherren 21.12.2026, del 11). |
+| ikke avklart, der kildene er uenige om delen blir stående (limtreet 222-03, stålplatene 235-03 og 235-04) | – | etter tilstanden og det kildene sier om materialet; kommentaren sier at det avgjøres i prosjekteringen. Regnearket kartlegger tilstand og ombrukspotensial, ikke om delen blir stående (byggherren 21.12.2026, del 11). Stålplatene: Ombruk, fordi studien bare har ombruk som valg (ST:400). |
+| ikke avklart uten forslag, og ingen kilde beskriver tilstanden (222-03, 362-01) | – | «–». Potensialet er også «–» (del 9). |
 
 ### 5.4 Miljøeffekt
 
@@ -367,20 +368,22 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 
 ## 7. Åpne punkter og usikkerhet
 
-### 7.1 Valg byggherren bør ta stilling til
+### 7.1 Valg byggherren bør ta stilling til (lukket 21.12.2026)
 
-1. **Kvalitetssikrer, rapportdato og bilde på framsiden** (del 2).
-2. **«Bevares» som fjerde verdi i anbefalingen,** og at energigjenvinning står som «Avfall» (3.1).
-3. **3.–5. etasje som én rad per elementgruppe og etasje,** med skadeandelen i kommentaren, ikke delt i skadet og uskadd (5.2 punkt 4). Alternativet er 24 rader.
-4. **Rader for det som er tatt ut og levert, og for det som ikke finnes** (piper, takstein). De gjør lista lengre, men viser hva som er sjekket og hva som har skjedd.
-5. **De åtte radene fra studien og klimaberegningen** som ikke står i `inventar.md` (del 6).
-6. **Om installasjonene fra 2023-rapporten skal med** (sanitær, ventilasjon, el-føringer, rekkverk). Kildene har ingen mengde eller vurdering av dem i dag.
-7. **Miljøeffekten blir tom for de fleste radene** og liten der den finnes (5.4). HRP har et tall på nesten hver rad (HRP:117–192), regnet som utslippet et nytt produkt ville gitt. Klimaberegningen her regner unngått utslipp mot rehabilitering uten ombruk, og har ikke tall per produkt for dører, stein og kledning.
+Byggherren svarte 21.12.2026 og vil ikke ha flere spørsmål: der noe er åpent, tas beslutningen etter kildene og begrunnes. Hva som er gjort med hvert punkt, står i del 11.
+
+1. **Kvalitetssikrer, rapportdato og bilde på framsiden** (del 2). Lukket.
+2. **«Bevares» som fjerde verdi i anbefalingen,** og at energigjenvinning står som «Avfall» (3.1). Lukket: beholdes.
+3. **3.–5. etasje som én rad per elementgruppe og etasje,** med skadeandelen i kommentaren, ikke delt i skadet og uskadd (5.2 punkt 4). Lukket: beholdes.
+4. **Rader for det som er tatt ut og levert, og for det som ikke finnes** (piper, takstein). De gjør lista lengre, men viser hva som er sjekket og hva som har skjedd. Lukket: beholdes, fordi regnearket kartlegger hver bygningsdel.
+5. **De åtte radene fra studien og klimaberegningen** som ikke står i `inventar.md` (del 6). Lukket: beholdes, samme grunn.
+6. **Om installasjonene fra 2023-rapporten skal med** (sanitær, ventilasjon, el-føringer, rekkverk). Lukket: fire nye rader (del 6 og 11).
+7. **Miljøeffekten blir tom for de fleste radene** og liten der den finnes (5.4). HRP har et tall på nesten hver rad (HRP:117–192), regnet som utslippet et nytt produkt ville gitt. Klimaberegningen her regner unngått utslipp mot rehabilitering uten ombruk, og har ikke tall per produkt for dører, stein og kledning. Står som før; regelen i 5.4 følger klimaberegningen i studien.
 
 ### 7.2 Avvik mellom kildene (meldt, ikke rettet)
 
 1. **Naboene på langveggene:** INV:84 sier at vestfasaden står mot Fjordgata 28 og østfasaden (INV:85) mot Fjordgata 32. Studien sier det motsatte: østre langvegg mot Fjordgata 28 og vestre mot Fjordgata 32 (ST:70, ST:72). Regnearket bruker øst og vest uten husnummer for TRP-platene og følger studien i beskrivelsen.
-2. **Limtre i kjelleretasjen og 1. etasje:** STK:128 fører limtresøylene som «blir stående». Klimaberegningen har «Limtre i plan 0 og 1 som skiftes ut» (KG:M5.35, KG:M8.12), og studien regner limtre som nytt (ST:587, ST:622). Rad 222-03 får `planned_use` `ikke avklart (forslag: leveres som avfall)` og anbefaling Avfall, etter klimaberegningen og studien (ST:587, ST:622).
+2. **Limtre i kjelleretasjen og 1. etasje:** STK:128 fører limtresøylene som «blir stående». Klimaberegningen har «Limtre i plan 0 og 1 som skiftes ut» (KG:M5.35, KG:M8.12), og studien regner limtre som nytt (ST:559, ST:594). Etter byggherrens svar 21.12.2026 sier regnearket ikke om limtreet blir stående eller skiftes: rad 222-03 har `planned_use` `ikke avklart`, og kommentaren sier at det avgjøres i prosjekteringen. Ingen kilde beskriver tilstanden, så tilstanden står som «Ikke kartlagt», og potensial og anbefaling er «–» (del 9, rettet etter kontrollen samme dag). Før sto det `ikke avklart (forslag: leveres som avfall)`, Middels og Avfall, etter klimaberegningen.
 3. **Når stål og limtre kom inn:** studien sier ombyggingen på 1980-tallet (ST:88), ombruksrapporten fra 2023 sier «trolig tilkommet ved utbedringer i 1994» (OR23:30–33). Framsiden følger studien og nevner 1994 bare for pilarene.
 4. **3.–5. etasje:** `inventar.md` og `strategi.md` sier «ikke avklart» (INV:71, STR:81). Studien anbefaler nedplukking og reetablering (ST:58, E35:9). Regnearket følger studien, og kommentaren sier at beslutningen ikke er tatt.
 5. **Takkonstruksjonen:** STR:77 sier at det gamle tømmeret går til ombruk (trinn 2, 3 eller 4). Klimaberegningen fører det som avfall (KG:M8.01). Rad 261-01 får `ikke avklart (forslag: …)` etter STR:77.
@@ -412,7 +415,8 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 - **5. etasje:** bjelkene i modellen (E35:34) kan overlappe takkonstruksjonen (KG:M8.01).
 - **Gulvet i 3. etasje:** arealet er ikke entydig (174 eller 389 m², INV:71). Raden bruker volumet fra modellen (STK:150).
 - **Vinduene:** skjemaet har 33 vinduer, teksten i tilstandsanalysen 34 (INV:52).
-- **Fraksjoner uten rad:** `Blandet avfall` (4 400 kg) og `Behandlet Trevirke` (2 140 kg fra juni 2025). Hvilken bygningsdel det behandlede trevirket kom fra, står ikke i kildene.
+- **Fraksjoner uten rad:** `Blandet avfall` (4 400 kg) og `Behandlet Trevirke` (2 140 kg fra juni 2025). Hvilken bygningsdel det behandlede trevirket kom fra, står ikke i kildene. Lukket 21.12.2026 uten nytt spørsmål: fraksjonen står uten rad, som del 8 sier.
+- **Stokkene fra bolverket (223-08 til 223-13):** koden 223 beholdes. Stokkene skal brukes som stolper og bjelker, og 251-01 gjelder bolverket som dekke, det som er levert. Lukket 21.12.2026.
 - **Gipsen** (12 720 kg) er knyttet til 242-03 og 256-03. Det er en vurdering ut fra ST:166 og INV:123, ikke registrert per bygningsdel.
 
 ### 7.4 Bilder
@@ -423,7 +427,7 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 **Bildene i materiallista (lagt inn 2026-12-21).** To Sonnet-agenter vurderte 192 kandidatbilder (232 vurderinger, fordi samme bilde kunne være plukket under flere koder). 106 ble vurdert som gode nok. Etter kontrollen er 5 av dem satt til ikke gode nok, fordi de viser private eiendeler eller firmanavn og telefonnummer, så 101 er gode nok. `ombruksregneark_bilder.csv` har alle 192 med vurderingen, kandidatkodene, lenken regnearket bruker (`drive_url`, originalen), utsnittets lenke (`drive_crop`) og radene bildet står på (`rows`). Delfilene med vurderingene og scriptet som slo dem sammen og tildelte bildene, var arbeidsfiler og er ikke tatt vare på. Tildelingen står i `image_ids` i materiallista og i kolonnen `rows` i bilde-CSV-en.
 
 - **Regler:** bare bilder med `good_enough` = `ja`, og bare der bildet viser bygningsdelen på raden og ikke et annet sted enn raden sier. Kandidatkoden fra taggene er ikke brukt, fordi bildet i 165 av 232 vurderinger viste noe annet. Koden og elementet agenten så, er brukt. Høyst to bilder per rad.
-- **36 rader har bilde, 54 har ikke.** Koder uten bilde på noen rad: 219, 224, 264, 265, 271, 281 og 442. Ellers mangler bilder av vinduer, innerdører (unntatt bod-dørene), tregulv, de fleste søylene og bjelkene i 1.–5. etasje, laft og bindingsverk i 3.–5. etasje, kledning på gavlene og trapper.
+- **36 rader har bilde, 54 har ikke** (første utgave). Etter tillegget 21.12.2026 har 38 av 95 rader bilde: 224-03 (skråstagene) og 312-01 (kobberrørene, `20230112_101259`, vurdert som godt nok fra før) har fått bilde. Koder uten bilde på noen rad nå: 219, 264, 265, 271, 281, 287, 362, 411 og 442. Det åpne punktet om flere bilder er lukket uten nytt spørsmål: radene står med «ingen bilde». Ellers mangler bilder av vinduer, innerdører (unntatt bod-dørene), tregulv, de fleste søylene og bjelkene i 1.–5. etasje, laft og bindingsverk i 3.–5. etasje, kledning på gavlene og trapper.
 - **Bilder som ikke er brukt, selv om de er gode nok:** bilder av søyler, bjelker, gulv og trapper der etasjen ikke går fram (for eksempel `20230112_151800`, `20230126_142354`, `20261203_134544`, `20230113_135018`). De ville gitt inntrykk av en bestemt etasje. Utsnittene fra registeret av bjelkelag (`0106`, `0600`, `0602`) er holdt utenfor av samme grunn.
 - **Ett bilde på tre rader:** `20261023_154134` (tørrmur i kjelleren) står på de tre radene for natursteinsmuren (216-01 til 216-03), fordi det ikke går fram hvilken del av muren det viser. Bildeteksten sier det. Det samme gjelder `20230126_125823_001` på begge radene for stålplatene (235-03 og 235-04). `20221111_100730_001` står på takduken (262-01) og overlyset (263-01), som begge vises i bildet.
 - **Kjellerstokkene:** bildeagenten la utsnittene av stokkene ved søyle 31 og 51 på kandidatene (223-08). Etter `stokker.csv` er begge i klassen annen ombruk, så de står på 223-09. Utsnittet av N1 (kandidat) står på 223-08.
@@ -431,14 +435,14 @@ Franzefoss-tallene viser hva som har forlatt bygget per fraksjon, ikke hvilken b
 
 **Avvik bildeagentene meldte, og hva som er gjort.** Fakta er ikke rettet ut fra bildene.
 
-1. **Teglkonstruksjonen (`20261124_135735`):** `inventar.md` viser selv til dette bildet for teglkonstruksjonen «utenfor kjelleren» (INV:47), men bildet ser ut til å være tatt inne i kjelleren, under nye trebjelker. «Utenfor» kan bety utenfor gravevolumet for den nye kjelleren. Bildet står på 799-01 som kilden sier, og bildeteksten nevner ikke stedet. Hvor konstruksjonen står, må avklares (`notat_bilder_graving.md` linje 26). Bildet er ikke brukt på 219-01 (tegl i fyllmassene), fordi det viser en oppmurt konstruksjon, ikke tegl i massene.
-2. **Skråstag av tre under brygga** (`0542`, `0554`, `0582`, `0584`, `0586`, `20250321_141142`): de har ingen rad. Radlista har bare kryssavstivere i stål (224-02, INV:101). Skråstagene er ikke kartlagt i grunnlagsfilene. Åpent punkt: om de skal ha en egen rad (kode 224), med tilstand fra bildene (råte og mose ved foten på `0554`).
+1. **Teglkonstruksjonen (`20261124_135735`):** `inventar.md` viser selv til dette bildet for teglkonstruksjonen «utenfor kjelleren» (INV:47), men bildet ser ut til å være tatt inne i kjelleren, under nye trebjelker. «Utenfor» kan bety utenfor gravevolumet for den nye kjelleren. Bildet står på 799-01 som kilden sier, og bildeteksten nevner ikke stedet. Hvor konstruksjonen står, må avklares (`prosjektering/kjeller/notat_bilder_graving.md` linje 26). Byggherren visste 21.12.2026 ikke hvilken konstruksjon det gjaldt. Raden følger `inventar.md`, og opplysningene er sendt hovedsesjonen så byggherren kan se bildene (del 11). Det andre bildet notatet viser til, `20261123_143713`, viser samme konstruksjon fra en annen vinkel, med en person bakfra, og er ikke brukt. Bildet er ikke brukt på 219-01 (tegl i fyllmassene), fordi det viser en oppmurt konstruksjon, ikke tegl i massene.
+2. **Skråstag av tre under brygga** (`0542`, `0554`, `0582`, `0584`, `0586`, `20250321_141142`): de har ingen rad. Radlista har bare kryssavstivere i stål (224-02, INV:101). Skråstagene er ikke kartlagt i grunnlagsfilene. Avgjort 21.12.2026: egen rad 224-03, med tilstand og diameter fra tømmerregisteret (prosjektets kommentarer til utsnittene, «sterkt værbitt», «mulig råte»), ikke fra bildene. Bilde `0584` (helbilde) og `0554` (foten).
 3. **Kryssavstivere av stål (`20260727_140344`)** står i en innvendig veggåpning, mens 224-02 gjelder avstivere under brygga. Bildet er ikke brukt.
 4. **Brannslangeskap (`20261206_105514`)** er det eneste bildet av 331 og står på 331-01.
 5. **Utsnittene `0610`, `0612`, `0614` og `0139`** viser bjelkelag og en skråstiver, ikke takbjelker eller åser slik tømmerregisteret beskriver dem. Registeret rettes ikke her. Utsnittene er ikke brukt.
 6. **`20230112_130040`:** teglveggen bak panelovnen er fototapet. Bildeteksten sier det, og bildet står på 452-01.
 7. **`20230113_140520`** (koblingsboks og motorstarter) er ikke brukt, fordi koblingen til vinsjen ikke er bekreftet.
-8. **Etasjen på bodbildene** (`20250109_122201`, `20230112_141644`) er utledet av dørnumrene (2xx) og ikke bekreftet av registeret. Bildene står på radene for minilagerbodene og bod-dørene, som `inventar.md` plasserer i 2. etasje (INV:121, INV:61), og bildetekstene nevner ikke etasjen.
+8. **Etasjen på bodbildene** (`20250109_122201`, `20230112_141644`) er utledet av dørnumrene (2xx) og ikke bekreftet av registeret. Bildene står på radene for minilagerbodene og bod-dørene, som `inventar.md` plasserer i 2. etasje (INV:121, INV:61), og bildetekstene nevner ikke etasjen. Dørskiltene med kallenavn på bodene er ikke hemmelige (byggherren 21.12.2026), så bildene beholdes.
 9. **Taklysene på `20221111_100730_001`** (sju på rekke) står på nabotaket bak takrenna, ikke på Fjordgata 30. Kontrollert ved å se på bildet. Det stemmer med ett overlys i INV:62.
 
 ## 8. Kontroll mot Franzefoss
@@ -454,10 +458,10 @@ Kontrollert med et engangsscript (arbeidsfil, ikke tatt vare på) mot `avfall/fr
 | Mineralull | 1 700 | Deponering | 2026 | 242-01, 242-03 (ombrukt, resten levert) | Isolasjonen fra bodene og lettveggene. Stemmer. |
 | Blandet EE-avfall | 760 | Materialgjenvinning | 2026 | 442-01 (Gjenvinning) | Lysarmaturene i 2. etasje. Annet elektrisk utstyr (499-01) kan også inngå, men det er ikke registrert. |
 
-**Radene med anbefaling Avfall eller Gjenvinning (17):**
+**Radene med anbefaling Avfall eller Gjenvinning (18 etter tillegget og kontrollen 21.12.2026, 17 før).** Lista under ble skrevet før kontrollen: 287-01 har siden fått Ombruk, som trappene, og 362-01 har fått «–», så de to hører ikke lenger hit.
 
 - **Levert (4):** 251-01, 255-01 (delvis), 256-03 og 442-01. Alle har en fraksjon som finnes i Franzefoss, og anbefalingen passer med behandlingen: forbrenning og deponi gir Avfall, materialgjenvinning gir Gjenvinning.
-- **Ikke levert ennå (13):** 216-08 (betongfundamenter), 219-01 (tegl i massene), 222-03 (limtre, forslag), 223-10 og 223-13 (tømmer som ikke er egnet), 235-05 (puss), 255-02 (laminat, ukjent om noe er levert), 256-02 (asfaltplater), 262-01 (takduk), 263-01 (overlys), 265-01 (renner), 331-01 og 332-01 (sprinkler og brannslangeskap, ikke avklart). De kontrolleres ikke mot Franzefoss.
+- **Ikke levert ennå, eller ukjent om noe er levert (16):** 216-08 (betongfundamenter), 219-01 (tegl i massene), 223-10 og 223-13 (tømmer som ikke er egnet), 235-05 (puss), 255-02 (laminat, ukjent om noe er levert), 256-02 (asfaltplater), 262-01 (takduk), 263-01 (overlys), 265-01 (renner), 331-01 og 332-01 (sprinkler og brannslangeskap, ikke avklart), og de nye radene fra ombruksrapporten fra 2023: 287-01 (rekkverk), 312-01 (kobberrør), 362-01 (ventilasjonskanaler) og 411-01 (kabelføringer). Kildene sier ikke om noe av dem er tatt ned med innredningen i 1. og 2. etasje; kabler kan inngå i EE-avfallet. De kontrolleres ikke mot Franzefoss. 222-03 (limtre) har ikke lenger Avfall (del 7.2 punkt 2).
 
 **Resultat:** alle fraksjoner med mer enn 1 000 kg i prosjektperioden har minst én rad. To fraksjoner står uten rad: blandet avfall, som ventet, og behandlet trevirke fra 2025, som ikke kan knyttes til en bygningsdel ut fra kildene.
 
@@ -470,7 +474,7 @@ Kontrollert med et engangsscript (arbeidsfil, ikke tatt vare på) mot `avfall/fr
 - **Høy:** kilden sier god eller funksjonell tilstand, mengden er telt, målt eller beregnet (ikke bare anslått), og det finnes en konkret bruk i bygget eller hos andre. Eksempler: ytterdørene, butikkvinduene, bod-dørene, kjellerstokkene i klassen bærende ombruk.
 - **Middels:** brukbar, men med forbehold: tilstanden varierer eller må kontrolleres, demonteringen kan skade (spikret kledning, not og fjær), eller mengden er ikke kartlagt.
 - **Lav:** TG 3, råte, nær slutten av levetiden, kilden sier at mer enn halvparten er skadet, eller bygningsdelen er levert, innstøpt eller blandet i masser, så den ikke kan brukes som den er. Alle radene for 3.–5. etasje er Lav, fordi 65–75 % av treverket i etasjene er skadet. Anbefalingen der er likevel Ombruk, fordi den gjelder det uskadde.
-- **–:** rader med anbefaling Bevares eller som gjelder noe som ikke finnes.
+- **–:** rader med anbefaling Bevares eller som gjelder noe som ikke finnes, og (fra 21.12.2026, etter kontrollen) rader der ingen kilde beskriver tilstanden: 222-03 (limtre), 312-01, 362-01 og 411-01 (tilstanden ikke vurdert i 2023). Regelen går foran «mengden er ikke kartlagt» under Middels. Den går ikke foran Lav for det som er levert, innstøpt eller blandet i masser: der følger Lav av hva som har skjedd med bygningsdelen, ikke av tilstanden (216-08 betongfundamenter som brytes ut, 256-03 branngips og 442-01 lysarmaturer som er levert, som 251-01 og 255-01). 242-02 og 242-03 har tilstand fra studien kap. 6 («Permanente installasjoner, hele», ST:394) og beholder Middels. Arket Koder og forklaring forklarer «–» for potensial og anbefaling.
 
 **Anbefaling:** etter tabellen i 5.3, fra den første verdien i planlagt bruk.
 
@@ -486,7 +490,9 @@ Kontrollert med et engangsscript (arbeidsfil, ikke tatt vare på) mot `avfall/fr
 
 **De løse stokkene per klasse:** 23,8 m³ (STK:136) ganget med andelen i registeret (STK:165): 6,9, 15,0 og 1,9 m³. STK:192–194 gir 11,9, 16,1 og 2,0 m³ for kjellerstokkene og de løse stokkene samlet. Forskjellen er avrunding.
 
-**Tall i lista (etter kontrollen):** 90 rader. Anbefaling: Ombruk 44, Bevares 26, Avfall 11, Gjenvinning 6, – 3. Potensial: Middels 28, Lav 28, Høy 5, – 29. 64 rader har mengde, 26 har «ikke kartlagt». 36 rader har bilde. Det uskadde i de tolv radene for 3.–5. etasje er til sammen 67,1 m³ (STK:153), fordelt per rad med andelen uskadd i etasjen og volumet i STK:150–152, og står først i kommentaren.
+**Tall i lista (etter kontrollen):** 90 rader. Anbefaling: Ombruk 44, Bevares 26, Avfall 11, Gjenvinning 6, – 3. Potensial: Middels 28, Lav 28, Høy 5, – 29. 64 rader har mengde, 26 har «ikke kartlagt». 36 rader har bilde.
+
+**Tall i lista etter tillegget og kontrollen 21.12.2026 (talt med script):** 95 rader. Anbefaling: Ombruk 45, Bevares 27, Avfall 10, Gjenvinning 8, – 5. Potensial: Middels 29, Lav 28, Høy 5, – 33. 64 rader har mengde, 31 har «ikke kartlagt». 38 rader har bilde. 18 rader har miljøeffekt, som før. Det uskadde i de tolv radene for 3.–5. etasje er til sammen 67,1 m³ (STK:153), fordelt per rad med andelen uskadd i etasjen og volumet i STK:150–152, og står først i kommentaren.
 
 ## 10. To utgaver og koblingen til artefakter
 
@@ -545,13 +551,13 @@ Byggherren har bestilt (21.12.2026) at Byantikvarens medvirkning gjøres synlig.
 
 **Kildene:**
 
-- Studien: linje 784 (bolverket sett på befaring, skriftlige føringer for håndteringen av tømmeret, bekreftet på befaring at føringene for det skadde tømmeret var fulgt), 377 (krav om fullstendig istandsetting av konstruksjoner og fasader, gjenbruk av brukbart tømmer fra hovedkonstruksjonen, innlafting), 39 («særdeles omfattende»), 591–592 (natursteinsmuren og bolverket), 773 (innlaftingen vist Byantikvaren).
+- Studien (linjenumrene gjelder studien slik den er nå, 949 linjer; rettet 21.12.2026 etter `temp/t220_review/regneark/stref_ny.md`): linje 756 (kap. 12.4: møter, befaringer og skriftlige føringer, stokkene sett på sammen med teamet, kapping i rette lengder), 163 (kap. 3.2: befaringen 1. oktober, alt som var kappet bort, i tråd med føringene, de største stokkene spart), 360 (kap. 5.5: krav om fullstendig istandsetting av konstruksjoner og fasader), 324 (kap. 5.5: «særdeles omfattende», skrevet i 2024 om skadene i tømmerkonstruksjonene bak platene og pussen på langveggene), 328 (kap. 5.5: Byantikvaren ønsker at partiene med reisverk laftes inn), 563–564 (kap. 9.2: natursteinsmuren og bolverket). At brukbart tømmer fra hovedkonstruksjonen skal brukes igjen, står i `etasje_3_5.md` linje 135 (E35:135) og i studien linje 163.
 - Referatet fra befaringen 01.10.2026 (BYA): alt som er kappet vekk, er i henhold til føringene, og de største stokkene er spart til gjenbruk (post 01.01); innlafting i alle partier der reisverk har erstattet tømmer (02.02); rundtømmer på granittfot i stedet for betongsøylene i de ytterste rekkene (03.01).
 - **Opplyst av byggherren 21.12.2026 (BH):** «Vi har hatt mange møter med dem og vi har sett på og diskutert stokker og muligheter for gjenbruk, hva som skal tas vare på og ikke generelt i bygget, hva som er viktig antikvarisk og hva som er praktisk brukandes. Det var de som f.eks. sa at vi kunne kappe stokkene i rette lengder slik at de faktisk ble ombrukt.» Byggherren sier også at Byantikvaren har gjort mer enn det som vises i sitater.
 
-**Framsiden:** utkastet byggherren har sett, med én endring: «rådet til å kappe stokkene i lengder» er blitt «sa at stokkene kunne kappes i rette lengder», fordi byggherrens opplysning sier «sa at vi kunne». Datoen 01.10.2026 og de skriftlige føringene er kontrollert mot referatet og studien. Kilde: ST:784; BYA; BH.
+**Framsiden:** utkastet byggherren har sett, med én endring: «rådet til å kappe stokkene i lengder» er blitt «sa at stokkene kunne kappes i rette lengder», fordi byggherrens opplysning sier «sa at vi kunne». Datoen 01.10.2026 og de skriftlige føringene er kontrollert mot referatet og studien. Kilde: ST:756; BYA; BH.
 
-**Radene med en setning om Byantikvaren (23 rader etter kontrollen):** 223-08 til 223-13 (føringene, befaringen 01.10.2026, de største stokkene spart, og kapping i rette lengder på radene utenom «ikke egnet», 223-10 og 223-13), 251-01 (befaringen 01.10.2026: alt som var kappet vekk, var i tråd med føringene), 216-01 til 216-03 (en mur utenfor ville gi visuell forringelse), 231-01 og 231-02 (innlafting), 222-06 til 222-08, 223-04 til 223-06 og 231-02 til 231-04 («særdeles omfattende», istandsetting, gjenbruk av tømmer), 235-01, 235-02 og 234-06 (istandsetting av fasadene). Setningene som fantes fra før (216-01, 234-06, 251-01), har fått samme form. Strøket etter kontrollen: setningen på 222-05 om rundtømmer på granittfot i de ytterste rekkene (studien beholder betongsøylene), leddet om lemmene på 234-06, «avslo» på 216-01 og «godtok» på 251-01, fordi de sa mer enn kildene.
+**Radene med en setning om Byantikvaren (23 rader etter kontrollen):** 223-08 til 223-13 (føringene, befaringen 01.10.2026, de største stokkene spart, og kapping i rette lengder på radene utenom «ikke egnet», 223-10 og 223-13), 251-01 (befaringen 01.10.2026: alt som var kappet vekk, var i tråd med føringene), 216-01 til 216-03 (en mur utenfor ville gi visuell forringelse), 231-01 og 231-02 (innlafting), 222-06 til 222-08, 223-04 til 223-06 og 231-02 til 231-04 («særdeles omfattende», istandsetting, gjenbruk av tømmer; etter kontrollen 21.12.2026 står sitatet bare i 231-02 til 231-04, som studien har det: «skrev i 2024 at skadene i tømmerkonstruksjonene bak platene og pussen på langveggene er «særdeles omfattende»» (brevet fra Byantikvaren 06.03.2024, ST:324). I søyle- og bjelkeradene 222-06 til 222-08 og 223-04 til 223-06 er det tatt ut, fordi sitatet gjelder langveggene), 235-01, 235-02 og 234-06 (istandsetting av fasadene). Setningene som fantes fra før (216-01, 234-06, 251-01), har fått samme form. Strøket etter kontrollen: setningen på 222-05 om rundtømmer på granittfot i de ytterste rekkene (studien beholder betongsøylene), leddet om lemmene på 234-06, «avslo» på 216-01 og «godtok» på 251-01, fordi de sa mer enn kildene.
 
 - **Opplyst av byggherren 21.12.2026 om rollene (BH):** «Vi bruker da [prosjekteringsgruppelederen] som kvalitetssikrer. Det har i hovedsak vært hans rolle også. [Koordinatoren]/KMTE har grovsortert, [prosjekteringsgruppelederen] har kvalitetssikret og også bidratt til sortering.» Navnene er byttet med rollene. Feltet «Kvalitetssikrer» på framsiden bygger på dette og på studien linje 195. Kompetansen i feltet (stilling, utdannelse, år som restaureringshåndverker og kjernekompetanse) er hentet fra CV-en i tilbudsbrevet fra HRP AS 21.12.2022 (CV), som er fra 2022 og ikke dekker arbeidet i bygget siden. Byggherren bestilte setningen 21.12.2026, og det åpne punktet om kvalitetssikrer i del 7.1 er dermed avgjort. Rollen er ikke lovbestemt: byggesaksforskriften krever at rapporten fra ombrukskartleggingen finnes (§ 12-2 bokstav e), men sier ikke hvem som skal kontrollere den, og sentral godkjenning har ikke ombrukskartlegging som eget område (§ 13-5).
 
@@ -569,7 +575,7 @@ Byggherren har bestilt (21.12.2026) at Byantikvarens medvirkning gjøres synlig.
 
 **Avvik funnet under koblingen (meldt, ikke rettet):**
 
-1. **Hvor kjellerstokkene ligger:** STK:69 sier at det ikke er avklart om de 73 stokkene er blant tømmeret som er tatt ut. Studien sier at de er tatt ut og tatt vare på (linje 238 og 278). Byggherren er spurt, og 223-08 til 223-10 står som de er til svaret kommer.
+1. **Hvor kjellerstokkene ligger:** STK:69 sier at det ikke er avklart om de 73 stokkene er blant tømmeret som er tatt ut. Studien sier at de er tatt ut og tatt vare på, og at de ble kappet til 2,60 m (kap. 5.1 linje 228, kap. 5.3 linje 268 og 277, kap. 8.2 linje 471). Rettet 21.12.2026: regnearket følger studien (223-08 til 223-13 og forklaringen i arket Koder og forklaring). `stokker.md` er ikke rettet. Punktet står til byggherrens bekreftelse i `slutninger_til_bekreftelse.md` (punkt 44).
 2. **Ombruksrapporten fra 2023:** `inventar.md` sier at SAAHA laget den. README i denne mappen sier at forfatteren ikke står i dokumentet. Grunnlagslista sier «ikke oppgitt i dokumentet».
 3. **Tømmerregisteret:** `nr` i `stokker.json` er ikke raden i registeret (Ø1 har nr 2018 og står på rad 2159). Den eksterne utgaven viser raden.
 4. **Stolpene under krypkjelleren:** Byantikvaren ønsket på befaringen 01.10.2026 rundtømmer på granittfot i stedet for betongsøylene i de ytterste rekkene. Studien kap. 9.2 har valgt bort å skifte betongsøylene med tømmerstolper. Referatet kaller ønsket en vesentlig endring som må avklares.
@@ -597,7 +603,9 @@ Tre kontrollører leste regnearket. Hovedsesjonen sjekket de vesentlige funnene 
 | 15 | Tekst: 223-03 to ganger «krypkjelleren», branndører i kontrollen for vinduer, 255-07 overlapper 242-01 | Rettet. Vinduene har «Mål mot åpningen og funksjon» (STR:256). 242-01 gjelder lettvegger av stendere og isolasjon; OSB-platene står i 255-07. |
 | 16 | Arket «Koder og forklaring» forklarer ikke S, T og U | Rettet i scriptet: forklaringer av planlagt bruk, klasse, kontroll, hvordan anbefalingen utledes, Lav med Ombruk i 3.–5. etasje og hvor kjellerstokkene ligger. |
 
-**Tas ikke inn, og går til byggherren som spørsmål:** miljøkartlegging og helse- og miljøfarlige stoffer; nye rader for skråstag av tre, stolper og bjelker som skiftes, og installasjonene; om stokkene fra bolverket skal ha samme kode som 251-01; hvor teglkonstruksjonen i 799-01 står; dørskiltene med bod-kallenavn på bildene til 244-01 og 242-01.
+**Tas ikke inn, og går til byggherren som spørsmål:** miljøkartlegging og helse- og miljøfarlige stoffer; nye rader for skråstag av tre, stolper og bjelker som skiftes, og installasjonene; om stokkene fra bolverket skal ha samme kode som 251-01; hvor teglkonstruksjonen i 799-01 står; dørskiltene med bod-kallenavn på bildene til 244-01 og 242-01. Alle er avgjort 21.12.2026, se del 11.
+
+Funn 1 i tabellen over er erstattet 21.12.2026: kjellerstokkene følger nå studien (tatt ut, kappet og lagret), se del 10.4 og 11.
 
 ## Vedlegg A: HRPs skjema
 
@@ -620,3 +628,51 @@ Ingen kolonnenavn, filnavn eller ark er endret. Tre presiseringer av verdiene, s
 5. **Scriptet for xlsx** er endret etter kontrollen: stokker med «behold» i `tilstand` får planlagt bruk «Blir liggende der den ligger» i arket Kjellerstokker, og arket Koder og forklaring har nye forklaringer (kolonnene S, T og U, hvordan anbefalingen utledes, Lav med Ombruk i 3.–5. etasje, og hvor kjellerstokkene ligger).
 6. **To utgaver** (del 10): `ombruksregneark_kilder.csv` har fått kolonnene for artefakten, og henvisningene i fritekst står i forkortelsesform, ikke med filnavn (222-03, 255-03, 261-02 og kontrollen for bærende tømmer i tolv rader). Innholdet i radene er ikke endret.
 7. **Byantikvaren og hovedregelen for henvisninger** (del 10.1 og 10.3): framsiden har feltet «Kulturminnemyndighetens medvirkning», `ombruksregneark_kilder.csv` har kolonnen `mentions` og forkortelsene BYA og BH, og kommentarene på radene i 10.3 har en setning om Byantikvaren.
+8. **Byggherrens svar 21.12.2026** (del 11): fem nye rader (224-03, 287-01, 312-01, 362-01, 411-01), rapportdato og foto på framsiden, og `planned_use` `ikke avklart` uten forslag der kildene er uenige om delen blir stående (tabellen i 5.3). Scriptet er endret på ett sted: forklaringen «Kjellerstokker, hvor de ligger» i arket Koder og forklaring følger studien. Ingen kolonner, filnavn eller ark er endret.
+
+## 11. Byggherrens svar 21.12.2026 og beslutningene
+
+Byggherren svarte 21.12.2026 på de åpne punktene og vil ikke ha flere spørsmål. Der noe var åpent, er beslutningen tatt etter kildene. Byggherren leser det ferdige regnearket og kommenterer etterpå.
+
+| Punkt | Svar eller beslutning | Gjort |
+|---|---|---|
+| Kvalitetssikrer | Prosjekteringsgruppelederen fra HRP AS, som avgjort tidligere samme dag (del 10.3) | Ingen endring |
+| Rapportdato | Dagens dato. Oppdateres hvis regnearket endres de neste dagene. | «21.12.2026» på framsiden |
+| Foto på framsiden | Valgt: `20230116_110004_001.jpg`, hele nordgavlen fra kanalen med stolpene, betongsøylene og skråstagene, uten personer. Studien har ikke noe foto av bygget utenfra. Alternativene var `bilder/20221111_103214.jpg` (nordgavlen på skrå, mindre av bygget) og bildet fra Fjordgata (med en person som kan kjennes igjen). | Bildet lagt inn |
+| «Bevares» og radene for 3.–5. etasje | Beholdes. «Bevares» svarer til temaet om å la bygget stå i Enovas program og til trinn 1 i ombrukshierarkiet (STR:36). `etasje_3_5.md` og studien kap. 5.5 har mengde per elementgruppe og etasje (E35:32–34) og skadeandel per etasje, ikke per elementgruppe. Én rad per elementgruppe og etasje med skadeandelen i kommentaren er derfor det kildene bærer; å dele i skadet og uskadd ville gitt tall kildene ikke har. | Ingen endring |
+| Miljøkartlegging | Utlysningen og søknaden (`bakgrunn/stotte/enova_om/`, `krav_og_disposisjon.md` K1–K35 og L1–L26) har ikke kartlegging av helse- og miljøfarlige stoffer. Arbeidspakke 4 «miljøanalyse» gjelder klimagassbesparelser, miljøgevinster og ressursutnyttelse (L12, SOK:74). Søknaden lover det ikke. | Regnearket sier ingenting om det, som før |
+| Installasjonene fra 2023 og skråstagene | Bygningsdeler som kildene dokumenterer, får rad. | Nye rader 224-03 (skråstag, fra tømmerregisteret), 287-01 (rekkverk), 312-01 (sanitær), 362-01 (ventilasjon), 411-01 (kabelføring). OR23:410 lagt til som kilde på 499-01. Mengdene «ikke kartlagt». Etter kontrollen: 287-01 følger trappene (Ombruk), 312-01 og 362-01 har potensial «–». |
+| Teglkonstruksjonen (799-01) | Byggherren visste ikke hvilken. Raden følger `inventar.md` (INV:47, «utenfor kjelleren»). | Ingen endring i raden. Bildene og hva de viser er meldt til hovedsesjonen. |
+| Limtreet (222-03) og stålplatene (235-03, 235-04) | Regnearket sier tilstand og ombrukspotensial, ikke om delen blir stående. | `planned_use` `ikke avklart` uten forslag; kommentaren sier at det avgjøres i prosjekteringen (detaljprosjekteringen av langveggene for platene, ST:400). 222-03 hadde først anbefaling Ombruk i stedet for Avfall; etter kontrollen er tilstanden «Ikke kartlagt» og potensial og anbefaling «–». |
+| Dørskiltene | Ikke hemmelige. | Bildene beholdes |
+| Behandlet trevirke fra 2025 | Ikke besvart, ikke spurt igjen | Står uten rad (del 8) |
+| Innerdører og bod-dører som står igjen | Ikke besvart, ikke spurt igjen | 244-03 står med 42 (anslag: 64 − 21 − 1), som før |
+| Rader uten bilde | Ikke besvart, ikke spurt igjen | «ingen bilde», som før. 57 rader. |
+| Kode for stokkene fra bolverket | Ikke besvart | 223 beholdes (7.3) |
+
+**Fire avvik mot studien, rettet samme dag** (kontrollen av studien, `temp/t220_review/r1_regneark.md` og `temp/t220_review/regneark/tvil.md`):
+
+1. **Kjellerstokkene (223-08 til 223-13):** status «tatt ned og lagret», demonterbarhet «allerede demontert (tatt ut av bolverket og kappet)», kappet til 2,60 m, og kommentaren sier at stokkene er tatt ut av bolverket, kappet og tatt vare på (ST:228, ST:268, ST:277). 223-11 til 223-13 sier at kjellerstokkene er trukket fra, så de ikke telles to ganger (ST:299). `stokker.md` er ikke rettet; punktet står til byggherrens bekreftelse i `slutninger_til_bekreftelse.md` punkt 44.
+2. **Framsiden, «Tidligere bruk»:** se del 2.
+3. **231-01:** «og partiene er avdekket og vist dem» er byttet med «Partiene er avdekket i kjelleren og 1.–3. etasje», som referatet sier (BYA post 02.01).
+4. **«Særdeles omfattende» (9 rader for 3.–5. etasje):** først «skrev i 2024 at skadene i tømmerkonstruksjonene i bygget er «særdeles omfattende»». Rettet etter kontrollen, se under.
+
+**Rettet etter kontrollen samme dag** (`temp/t220_review/regneark2/kontroll.md`, hvert funn kontrollert mot kilden):
+
+1. **«Særdeles omfattende» (F1):** brevet fra Byantikvaren 06.03.2024 (`bakgrunn/stotte/bya/anbefaling.md` linje 18) og ST:324 gjelder skadene bak platene og pussen på langveggene. 231-02 til 231-04 (yttervegger) sier det slik. I søyle- og bjelkeradene (222-06 til 222-08, 223-04 til 223-06) er sitatet tatt ut.
+2. **Bekreftelsen 01.10.2026 (F2):** ST:163 sier «alt som til da var kappet bort». 223-08 til 223-10, 251-01 og framsiden har «til da» og ST:163. På 223-11 til 223-13 er bekreftelsen tatt ut, fordi de løse stokkene ble tatt ut i november, etter befaringen. Framsiden sa «bekreftet … at føringene for det skadde tømmeret var fulgt» og sier nå det studien sier.
+3. **Datoen for de løse stokkene (F3):** `stokker.md` (STK:136, 144) har 13.–27.11.2026, studien «i november» (ST:299). 223-11 til 223-13 sier «tatt ut av bolverket i november 2026».
+4. **Limtreet (F4):** se 7.2 punkt 2. Tilstand «Ikke kartlagt», potensial og anbefaling «–».
+5. **Rekkverket (F5):** ombruksrapporten fra 2023 behandler rekkverk, håndlister og fendere «på lik linje som trapper» og skiller dem ikke fra trappene. 287-01 følger derfor trappene (281-01 til 281-04, ST:403): `ikke avklart (forslag: ombrukes et annet sted i bygget) / leveres som avfall`, Middels (TG 2) og Ombruk.
+6. **Skråstagene (F6):** plasseringen er «ved landkaret, mot kanalen», som registeret («under landkaret mot elva»). REG:542 (registerets rad 1005, «mange gamle påler og stolper») er tatt ut av kildene; fire utsnitt gjelder skråstag.
+7. **Kvalitetssikrer (F7):** kilden har fått ST:135 (grovsorteringen og kvalitetssikringen) og ST:199 (koordinatoren grovsorterte).
+8. **Kobberrørene og kanalene (F8):** «lagt synlig» er tatt ut; rapporten sier «åpent anlegg». 312-01 og 362-01 har potensial «–», fordi tilstanden ikke er vurdert (del 9). 362-01 har også anbefaling «–», fordi ingen kilde foreslår hva som skjer med kanalene.
+9. **`stokker.md` (F9):** ikke rettet. `stokker.md` linje 69, 137 og 144 sier fortsatt at det ikke er avklart om kjellerstokkene er blant tømmeret som er tatt ut, mens radene 223-08 til 223-13 og forklaringen i arket Koder og forklaring følger studien (tatt ut, kappet og lagret). `stokker.md` og regnearket må samkjøres når byggherren har bekreftet punkt 44 i `slutninger_til_bekreftelse.md`. Kjøres `stokker_klassifisering.py` før det, endres ikke regnearket, men `stokker.md` vil fortsatt si «ikke avklart».
+10. **Scriptet:** arket Koder og forklaring forklarer nå «–» for potensial («Ikke satt: bygningsdelen bevares eller finnes ikke, eller ingen kilde beskriver tilstanden») og for anbefaling (ny linje).
+
+Endringene i regnearket celle for celle: `temp/t220_review/regneark2/endringer.md` (arbeidsfil).
+
+**Etter kontrollrunde 2, ikke kontrollert** (`temp/t220_review/regneark2/kontroll2.md`):
+
+1. **Regelen om «–» (F1):** de seks radene kontrolløren nevnte, er gått gjennom mot kildene. 411-01 har samme kilde som 312-01 (ombruksrapporten fra 2023: «ikke vurdert») og har fått potensial «–», som 312-01. Anbefalingen Gjenvinning står, fordi rapporten sier at el-anlegget skal skiftes. 242-02 og 242-03 har tilstand i studien kap. 6 («Permanente installasjoner, hele»), og cellen som sa «Ikke registrert», sier nå det. Middels og Ombruk beholdes. 216-08, 256-03 og 442-01 har ingen kilde for tilstanden, men beholder Lav, fordi Lav der følger av at bygningsdelen er levert eller innstøpt og brytes ut (del 9), som for 251-01 og 255-01.
+2. **224-03 (F2):** «ved foten» er tatt ut av tilstanden. Det sto bare i registerets rad 1005, som ikke lenger er kilde. Cellen sier det rad 1021 og 1051 sier: sterkt værbitt, delvis oppsprukket, grønnalger og mulig råte.

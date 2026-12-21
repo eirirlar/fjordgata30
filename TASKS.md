@@ -218,7 +218,7 @@ Sortert på T-nummer. Søk med `Ctrl+F` på T-ID eller status-markør.
   - `T220.26 [x]` Studien: kontroll av det som er endret etter kontrollene 20.12
   - `T220.27 [x]` Studien: tall mot grunnlaget slik det er nå
   - `T220.28 [~]` Studien: ny lesing uten kjennskap til prosjektet
-  - `T220.29 [~]` Studien: intern konsistens og samsvar med regnearket
+  - `T220.29 [x]` Studien: intern konsistens og samsvar med regnearket
   - `T220.30 [x]` Studien: kontroll av PDF-en etter siste endring
   - `T220.31 [x]` Studien: lesing mot vinklingsregelen for rapporter til tilskuddsgivere
 
@@ -261,7 +261,9 @@ Samme situasjon som Kulturminnefondet (T02). I tillegg er Byantikvaren særlig o
 **Utkast til søknad om omdisponering 21.12.2026:** `stotte/2026-12-21_bya_omdisponering.md`.
 
 - Kostnadene er delt i tre formål. Fordelingen per leverandør er gjort her fra regnskapet av 16.12 og er ikke bekreftet av `../stotte`.
-- Vedleggene i utkastet (regnskap med formål per kostnad, rettet finansieringsplan, ny anmodning) er ikke laget.
+- Skrevet om samme dag etter prosjektleders merknader: kortere, uten vedlegg og uten gjentakelser av det Byantikvaren alt har fått. Regnskap med formål per kostnad, rettet finansieringsplan og ny anmodning omtales som noe som sendes hvis omdisponeringen godkjennes. Søknaden har fått et avsnitt om hva utbetalingen betyr for framdriften, og sier at det søkes om ny støtte til reetableringen.
+- Søknaden viser til to omdisponeringer i andre ordninger: Kirkebevaringsfondet for Hospitalskirken og fylkeskommunens tilskudd til Teglbrennerveien 7. Kilden er prosjekteringsgruppelederens notat, limt inn av prosjektleder 21.12.2026. Opplysningene er ikke kontrollert mot andre kilder.
+- PDF bygget 21.12.2026 med `uv run python scripts/build_kodeworks_pdf.py stotte/2026-12-21_bya_omdisponering.md`: `leveranser/2026-12-21_bya_omdisponering.pdf`, to sider. Signaturen kommer fra malen, og tre formuleringer er kortet ned for å få plass.
 - Docx er ikke laget. Ingenting er sendt.
 - Kontrollert mot kildene samme dag: sitater, datoer og tall stemmer. Ett funn er rettet (tilsagnsbrevet gjengir arbeidene søknaden gjaldt, ikke arbeider det gis støtte til).
 - Åpent: arkitektens datering og vurdering av hva som skal tas vare på, er i mulighetsstudien knyttet til 3.–5. etasje, mens søknaden gjelder kjeller og 1. etasje. Fakturaen på 950 kr fra Trondheim Management AS har ingen beskrivelse i repoet og er lagt under sikring og drift.
@@ -10842,7 +10844,26 @@ Hver bygningsdel i `inventar.md` (49) og hver elementgruppe i `stokker.md` (11) 
 - **Ikke kontrollert:** det siste settet med rettelser er kontrollert med script (antall rader og bilder, ingen interne henvisninger), ikke lest av en kontrollør. Typen PDF for brannkonseptet i grunnlagslista er antatt.
 - **Åpent:** om de 73 målte kjellerstokkene er tatt ut og lagret, slik studien sier (kapittel 5.1 og 5.3), eller om det ikke er avklart, slik `stokker.md` sier. Regnearket følger `stokker.md` etter rettingen i første kontrollrunde. Hovedsesjonen sjekket da funnet bare mot `stokker.md`, ikke mot studien. Byggherren er spurt.
 
-**Gjenstår:** byggherren går gjennom regnearket og svarer på de åpne punktene. Regnearket er ikke lagt inn i studien. Det er en egen oppgave etterpå, og det som nå står om Byantikvaren på framsiden, bør inn i studien samtidig.
+**Byggherrens svar 2026-12-21 og ferdigstilling:** Byggherren svarte på de åpne punktene og ba om at slike punkter avgjøres etter kildene i stedet for å stilles som spørsmål. Alle ni punktene er lukket. Beslutningene står med begrunnelse i `prosjektering/ombruk/ombruksregneark_kladd.md` del 11.
+
+- **Framsiden:** kvalitetssikrer er prosjekteringsgruppelederen fra HRP AS, som før. Rapportdatoen er 21.12.2026 og oppdateres hvis arbeidet fortsetter. Fotoet viser nordgavlen fra kanalen (`temp/bilder/processed/20230116_110004_001.jpg`). «Tidligere bruk» nevner ikke lenger leietakere.
+- **«Bevares» og 3.–5. etasje:** beholdt, med én rad per elementgruppe og etasje.
+- **Miljøkartlegging:** hører ikke til utlysningen eller søknaden, og regnearket sier ingenting om det.
+- **Fem nye rader,** alle med mengde «ikke kartlagt»: skråstag av tre (224-03), rekkverk (287-01), kobberrør (312-01), ventilasjonskanaler (362-01) og kabelføringer (411-01). Kildene er ombruksrapporten fra 2023 og tømmerregisteret. Regnearket har nå 95 rader.
+- **Limtreet og stålplatene:** radene sier tilstand og ombrukspotensial, og at bruken avgjøres i prosjekteringen. Limtreet har tilstand «Ikke kartlagt».
+- **Tilstand uten kilde:** potensial og anbefaling står som «–» (limtreet, kobberrørene, ventilasjonskanalene og kabelføringene), og arket «Koder og forklaring» forklarer tegnet. Rader for det som er levert eller må brytes ut, har Lav etter regelen i kladden del 9.
+- **Dørskiltene:** bildene beholdes.
+- **Teglkonstruksjonen (799-01):** ikke endret. Byggherren har fått bildefilen og det `inventar.md` sier.
+- **Rettet mot studien:** kjellerstokkene (223-08 til 223-13) står som tatt ut, kappet til 2,60 m og lagret, som i studien. Rad 231-01 sier det referatet fra befaringen 01.10 sier. «Særdeles omfattende» står bare i radene for ytterveggene, med ordlyden fra Byantikvarens brev 06.03.2024. Byantikvarens bekreftelse 01.10 gjelder det som til da var kappet bort.
+- **Henvisningene:** 167 linjehenvisninger til studien er oppdatert etter at studien ble kortet, og kladden har fått de nye linjenumrene.
+
+**Kontroll av ferdigstillingen (to runder):** én Sonnet leste alle 50 endringene i første omgang (2 vesentlige funn og 8 småting, alle rettet) og de 43 rettelsene etterpå (ingen feil, 2 småting). **Ikke kontrollert:** de fire cellene som ble endret etter siste kontroll, den interne utgaven (ikke laget på nytt), utseendet i Excel, og om alle 113 bildene står på riktig rad.
+
+**Avhengighet:** `prosjektering/ombruk/stokker.md` linje 69, 137 og 144 sier fortsatt at det ikke er avklart om kjellerstokkene er tatt ut. Filen og regnearket samkjøres når byggherren har bekreftet punkt 44 i `prosjektering/ombruk/slutninger_til_bekreftelse.md`.
+
+**Agenter, ferdigstillingen:** 1 implementer (tre omganger), 1 checker (to runder), 1 worker (linjehenvisningene). Vesentlige funn: 2 tatt inn. Runder: 2. Ingen worktrees igjen. **Tidsbruk:** 14:30–14:58 etter klokka (`date`), mot anslått 25–35 min.
+
+**Gjenstår:** byggherren leser det ferdige regnearket. Regnearket er ikke lagt inn i studien. Det er en egen oppgave etterpå, og det som nå står om Byantikvaren på framsiden, bør inn i studien samtidig.
 
 **Agenter:** 1 implementer (fire omganger), 5 workere (HRPs skjema og kandidatbilder, råuttrekk av rader, scriptet, to bildevurderinger), 1 reviewer, 2 checkere. Vesentlige funn: 4 tatt inn, 1 lagt fram for byggherren. Runder: 2. Ingen worktrees igjen.
 
@@ -10960,6 +10981,16 @@ Tabellene med én rad per krav og per avsnitt ligger i `temp/t220_review/r1_krav
 **Agenter:** 1 implementer (fire omganger), 11 checkere (åtte gikk flere runder, tre var nye lesere), 1 reviewer (tre runder), 2 workere. Vesentlige funn: 97 i alt over tre runder. De fleste er tatt inn, og avvisningene står med begrunnelse i løsningsfilene. Runder: 3. Ingen worktrees igjen (`.claude/worktrees/` finnes ikke).
 
 **Tidsbruk:** 12:11–13:24 etter klokka (`date`) for alle de åtte oppgavene samlet, mot 190–320 min om estimatene legges sammen. Kjøringen gikk uten avbrudd.
+
+**Tillegg etter brukerens tilbakemelding samme dag (14:30–14:58):** Brukeren ba om at åpne punkter avgjøres, ikke stilles som spørsmål. Punktene som står som «lagt fram for brukeren» i de åtte kontrolloppgavene, er derfor avgjort slik:
+
+- **Byggestart:** 2.2 sier nå at byggestarten følger når igangsettingstillatelsen foreligger, innenfor kravet om byggestart innen fem år, uten årstall (punkt 52 i lista til bekreftelse).
+- **Figur 7.1:** kildelinja oppgir prosjektperioden 25.02.–25.12.2026. Ingen av de 35 leveransene ligger før den.
+- **Kjellerstokkene:** studien står som den er, og regnearket er rettet til å si det samme (se oppgaven om regnearket).
+- **Kostnader og budsjett, teamet i søknaden og tidsrom per arbeidspakke:** holdes ute av studien. De to første tas i sluttrapporten når prosjektregnskapet finnes.
+- **«Billigere», sorteringsgraden og rådgiveren for ombrukskartlegging:** står som i studien. Sluttrapporten bruker 93,9 %.
+
+Studien er 949 linjer og 16 002 ord etter tillegget, og PDF-en er bygget på nytt (59 sider, kl. 14:44). Tillegget er ikke lest av en kontrollør.
 
 ### T220.26 `[x]` Studien: kontroll av det som er endret etter kontrollene 20.12
 
@@ -11110,7 +11141,7 @@ Roller og firma presenteres nå første gang de nevnes, hver mur og hvert areal 
 
 **Agenter og tidsbruk:** se oppgaven om repetisjon og lengde.
 
-### T220.29 `[~]` Studien: intern konsistens og samsvar med regnearket
+### T220.29 `[x]` Studien: intern konsistens og samsvar med regnearket
 
 **Mål:** Samme tall, påstand og navn står likt overalt i studien, og likt i ombruksregnearket.
 
@@ -11155,6 +11186,8 @@ Roller og firma presenteres nå første gang de nevnes, hver mur og hvert areal 
 - Rad 231-01 sier at partiene er avdekket og vist Byantikvaren. Referatet nevner avdekkingen og ønsket om innlafting, men ikke at partiene ble vist.
 - «Særdeles omfattende» står i ni celler for 3.–5. etasje, men sitatet gjelder tømmerkonstruksjonene i bygget generelt.
 - Regnearket nevnes ikke i studien.
+
+**Lukket senere samme dag:** De fire første åpne punktene er rettet i regnearket, som nå sier det samme som studien om kjellerstokkene, tidligere bruk, rad 231-01 og «særdeles omfattende». Endringene er lest av en kontrollør i to runder (se oppgaven om regnearket). At regnearket ikke nevnes i studien, er en egen oppgave. Det som står under, gjelder kjøringen før dette.
 
 **Ikke kontrollert:** Regnearket etter siste kjøring er sammenlignet celle for celle med script, ikke lest av en kontrollør. De omskrevne henvisningene er sjekket mot linjen de peker på, ikke påstand for påstand. `prosjektering/ombruk/ombruksregneark_kladd.md` del 10 har fortsatt de gamle linjenumrene.
 

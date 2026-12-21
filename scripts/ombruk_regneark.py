@@ -142,11 +142,12 @@ TOP_WRAP = Alignment(wrap_text=True, vertical="top")
 # References in these texts are written in the abbreviation form; the external edition translates them.
 MEANINGS = [  # (column, value, meaning)
     ("Potensial (N)", "Høy / Middels / Lav", "Hvor godt bygningsdelen egner seg til ombruk. Fargelagt som i HRPs skjema."),
-    ("Potensial (N)", "–", "Ikke aktuelt: bygningsdelen bevares eller finnes ikke."),
+    ("Potensial (N)", "–", "Ikke satt: bygningsdelen bevares eller finnes ikke, eller ingen kilde beskriver tilstanden."),
     ("Anbefaling (O)", "Bevares", "Bygningsdelen blir stående der den er (trinn 1 i ombrukshierarkiet). Tillegg til HRPs tre verdier."),
     ("Anbefaling (O)", "Ombruk", "Tas ned og brukes igjen, i bygget eller av andre (trinn 2-4)."),
     ("Anbefaling (O)", "Gjenvinning", "Materialgjenvinning (trinn 5), for eksempel metall og EE-avfall."),
     ("Anbefaling (O)", "Avfall", "Energigjenvinning eller deponi (trinn 6 og deponi)."),
+    ("Anbefaling (O)", "–", "Ikke satt: bygningsdelen finnes ikke, eller kildene gir ikke grunnlag for en anbefaling."),
     ("Status (R)", "står i bygget", "Bygningsdelen sitter eller står der i dag."),
     ("Status (R)", "tatt ned og lagret / ombrukt / levert", "Bygningsdelen er tatt ut; lagret, brukt igjen eller levert som avfall."),
     ("Status (R)", "delvis tatt ned", "Deler er tatt ut, resten står."),
