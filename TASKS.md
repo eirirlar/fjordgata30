@@ -264,7 +264,8 @@ Samme situasjon som Kulturminnefondet (T02). I tillegg er Byantikvaren særlig o
 - Skrevet om samme dag etter prosjektleders merknader: kortere, uten vedlegg og uten gjentakelser av det Byantikvaren alt har fått. Regnskap med formål per kostnad, rettet finansieringsplan og ny anmodning omtales som noe som sendes hvis omdisponeringen godkjennes. Søknaden har fått et avsnitt om hva utbetalingen betyr for framdriften, og sier at det søkes om ny støtte til reetableringen.
 - Søknaden viser til to omdisponeringer i andre ordninger: Kirkebevaringsfondet for Hospitalskirken og fylkeskommunens tilskudd til Teglbrennerveien 7. Kilden er prosjekteringsgruppelederens notat, limt inn av prosjektleder 21.12.2026. Opplysningene er ikke kontrollert mot andre kilder.
 - PDF bygget 21.12.2026 med `uv run python scripts/build_kodeworks_pdf.py stotte/2026-12-21_bya_omdisponering.md`: `leveranser/2026-12-21_bya_omdisponering.pdf`, to sider. Signaturen kommer fra malen, og tre formuleringer er kortet ned for å få plass.
-- Docx er ikke laget. Ingenting er sendt.
+- **Sendt til Byantikvaren på e-post 21.12.2026** (opplyst av prosjektleder), med PDF-en som vedlegg. Byantikvaren har ikke svart per 21.12.2026. Docx er ikke laget.
+- Ikke gjort: regnskap med formål per kostnad, rettet finansieringsplan og ny anmodning. De lages i `../stotte` hvis omdisponeringen godkjennes. Ingenting er skrevet til `../stotte`.
 - Kontrollert mot kildene samme dag: sitater, datoer og tall stemmer. Ett funn er rettet (tilsagnsbrevet gjengir arbeidene søknaden gjaldt, ikke arbeider det gis støtte til).
 - Åpent: arkitektens datering og vurdering av hva som skal tas vare på, er i mulighetsstudien knyttet til 3.–5. etasje, mens søknaden gjelder kjeller og 1. etasje. Fakturaen på 950 kr fra Trondheim Management AS har ingen beskrivelse i repoet og er lagt under sikring og drift.
 - **Estimat:** ca. 10 min.
@@ -10853,7 +10854,7 @@ Hver bygningsdel i `inventar.md` (49) og hver elementgruppe i `stokker.md` (11) 
 - **Limtreet og stålplatene:** radene sier tilstand og ombrukspotensial, og at bruken avgjøres i prosjekteringen. Limtreet har tilstand «Ikke kartlagt».
 - **Tilstand uten kilde:** potensial og anbefaling står som «–» (limtreet, kobberrørene, ventilasjonskanalene og kabelføringene), og arket «Koder og forklaring» forklarer tegnet. Rader for det som er levert eller må brytes ut, har Lav etter regelen i kladden del 9.
 - **Dørskiltene:** bildene beholdes.
-- **Teglkonstruksjonen (799-01):** ikke endret. Byggherren har fått bildefilen og det `inventar.md` sier.
+- **Teglkonstruksjonen (799-01):** byggherren opplyste 2026-12-21 at den er en slags varmeovn, at Byantikvaren ikke har regnet den som spesielt interessant på befaringene, og at teglet kan brukes som fyllmasse på bakken. Raden har anbefaling Ombruk og planlagt bruk «ikke avklart». `inventar.md` linje 47 og `strategi.md` linje 115 er rettet. Plasseringen «utenfor kjelleren» og koden 799 står som før, fordi opplysningen ikke sier hvor den står.
 - **Rettet mot studien:** kjellerstokkene (223-08 til 223-13) står som tatt ut, kappet til 2,60 m og lagret, som i studien. Rad 231-01 sier det referatet fra befaringen 01.10 sier. «Særdeles omfattende» står bare i radene for ytterveggene, med ordlyden fra Byantikvarens brev 06.03.2024. Byantikvarens bekreftelse 01.10 gjelder det som til da var kappet bort.
 - **Henvisningene:** 167 linjehenvisninger til studien er oppdatert etter at studien ble kortet, og kladden har fått de nye linjenumrene.
 

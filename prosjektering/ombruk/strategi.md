@@ -112,7 +112,7 @@ Kartleggingen viser at mye av treverket i de tre øverste etasjene er skadet: an
 | Løs stein langs foten av tverrmuren | 3: allerede lagt som fundament langs foten for å stabilisere muren | Ja, utført | Må kanskje flyttes igjen før graving. Avgjøres med RIB. |
 | Heller og annen naturstein | Ikke kartlagt. Finnes det heller, er trinn 1 eller 2 naturlig. | – | Må sjekkes ved befaring. |
 | Tegl i fyllmassene | 6 eller deponi med massene. Hele teglstein kan plukkes ut til murreparasjoner (trinn 3) hvis de skilles ut når massene uansett håndteres. | Delvis | Teglen er blandet i fyllet. Dungen skal ligge til Riksantikvaren har kunnet etterprøve den. |
-| Teglkonstruksjon utenfor kjelleren (trolig brønn eller kum) | 1: blir stående hvis den ikke berøres. Dokumenteres før noe gjøres. Demonteres den, tas teglen vare på til murreparasjoner (trinn 3). | Ja | Det er ikke kjent hva den er. |
+| Teglkonstruksjon utenfor kjelleren (rund, oppmurt, en slags eldre varmeovn) | Ikke avklart. Forslag, trinn 3: teglet brukes som fyllmasse på bakken i bygget. Dokumenteres før noe gjøres. | Ja | Opplyst av byggherren 2026-12-21: en slags varmeovn, som Byantikvaren ifølge byggherren ikke har regnet som spesielt interessant på befaringene. Teglet kan brukes som fyllmasse på bakken. |
 | Piper | Ingen registrert | – | – |
 
 **Vinduer, dører, porter og lemmer**
